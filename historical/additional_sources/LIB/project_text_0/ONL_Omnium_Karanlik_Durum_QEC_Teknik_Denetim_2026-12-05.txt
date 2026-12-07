@@ -1,0 +1,118 @@
+# ONL–0.Element Λ karanlık durumunun QEC açısından bağımsız teknik denetimi
+**Tarih:** 5 Aralık 2026  
+**Yöntem:** Kullanıcının önerdiği 3×3 Hamiltonyen, tek Lindblad sıçraması, detuning ve dephasing duyarlılıkları.  
+**Statü:** Analitik türetim + tekrar çalıştırılabilir sayısal örnek; UST/ONL'den türetilmiş fiziksel kuplaj kanıtı değildir.
+
+## 1. Postüle edilen model
+Baz `(|C>, |Ω>, |Q>)` ve boyutsuz `g_C,g_Q>0` için
+
+`H/(ℏω) = [[0,g_C,0],[g_C,0,g_Q],[0,g_Q,0]]`.
+
+`G=sqrt(g_C²+g_Q²)`, özdeğerler `0, ±ℏωG`.
+
+`|D> = (g_Q|C>-g_C|Q>)/G`, `|B> = (g_C|C>+g_Q|Q>)/G`.
+
+`H|D>=0`; `H|B>=ℏωG|Ω>` ve `H|Ω>=ℏωG|B>`. `|D>` bir tekil (1D) karanlık durumu gösterir. ONL'nin üç sayısal etiketi fiziksel qutrit bazı olduğu için ayrıca bir fiziksel varsayım gereklidir. Bu bağlantı ONL aksiyomlarının teoremi değildir.
+
+## 2. Tek sıçramalı disipatif dinamik
+
+`L = sqrt(Γ)|C><Ω|`; `dotρ = -i[H,ρ]/ℏ + LρL† - {L†L,ρ}/2`.
+
+`P_D=|D><D|` için:
+
+`d Tr(P_D ρ)/dt = Γ (g_Q²/G²) ρ_ΩΩ >= 0`.
+
+`Γ>0, ω>0, g_Q>0` koşulunda ve başka Lindblad gürültüsü yokken, genel başlangıçlardan `ρ(t)→P_D`. Bu optik pompalama/koherent popülasyon tuzağıdır, genel bir bilinmeyen-kübit QEC kodu değildir. `g_Q=0` sınırında `|Q>` karanlıktır fakat C–Ω altuzayından Q'ya akış yoktur, bu nedenle global çekim sonucu uygulanamaz.
+
+**Temel sınır:** `dim span{|D>}=1`. Bir keyfi `α|0>+β|1>` qubitini 1D altuzayda koruyamaz. Ayrıca asimptotik harita `ρ→P_D` tüm girişleri aynı duruma eşlediği için bilinmeyen kuantum bilgiyi yok eder; sadece bilinen bir hedef durum hazırlamaya yarar.
+
+## 3. Sabit katsayılar ile sayısal örnek
+
+Yalnız önceki hesaplarla çapraz karşılaştırma için `g_C=0.6335453401820732`, `g_Q=0.3664546598179268`, `ω=1` (birim frekans), `Γ=1` seçildi. Bunlar ONL tek başına ortaya konduğunda **zorunlu fiziksel sabitler değildir**.
+
+`G=0.73189392385`, `|D>=0.50069367688|C>-0.86562453866|Q>`.
+
+Başlangıç `ρ(0)=|B><B|` için `P_D(t)`:
+
+| `ωt` | `P_D` |
+|---:|---:|
+| 0 | 0 |
+| 1 | 0.0284174 |
+| 2 | 0.1286587 |
+| 5 | 0.3823291 |
+| 10 | 0.6394803 |
+| 20 | 0.8772767 |
+| 50 | 0.9951571 |
+| 100 | 0.9999778 |
+
+En yavaş Liouvillian bozunma oranı `0.1077474210 ω`.
+
+## 4. Korumanın çökmesi: detuning ve saf dephasing
+
+İki alt düzey arası detuning `H_Δ=ℏΔ(|C><C|-|Q><Q|)/2` için:
+
+`<D|H_Δ|B>/ℏ = Δ g_C g_Q/G²`.
+
+Sıfır değilse karanlık ve parlak altuzaylar karışır.
+
+| `Δ/ω` | Kararlı durumun ideal karanlığa sadakati |
+|---:|---:|
+| 0.01 | 0.9996901 |
+| 0.05 | 0.9923080 |
+| 0.10 | 0.9699026 |
+| 0.20 | 0.8892920 |
+| 0.50 | 0.5601640 |
+
+`L_φ=√γφ(|C><C|-|Q><Q|)` için saf dephasing eklenirse:
+
+`(dF_D/dt)|_{ρ=P_D}= - γφ 4g_C²g_Q²/G⁴`.
+
+Örnekte başlangıç sadakat kayıp katsayısı `0.7513863887 γφ`.
+
+| `γφ/ω` | Kararlı durumun ideal karanlığa sadakati |
+|---:|---:|
+| 0.001 | 0.9926848 |
+| 0.010 | 0.9331940 |
+| 0.050 | 0.7588766 |
+| 0.100 | 0.6420485 |
+| 0.200 | 0.5272856 |
+
+Termal yukarı sıçrama `L_↑=√γ↑|Ω><C|` bulunursa `ρ=P_D` noktasında `(dF_D/dt)=-γ↑g_Q²/G²` olur; sıfır değildir.
+
+## 5. Pompalama optimumu (Zeno sınırı)
+
+Γ arttıkça pompalama hızının sınırsız büyümesi **yanlıştır**. Bu örnekte 9×9 Liouvillian'ın spektral aralığı maksimize edilerek:
+
+`(Γ/ω)_opt = 2.0801136`; `gap/ω = 0.1440884`.
+
+| `Γ/ω` | En yavaş bozulma oranı /ω | `ωt=20` için başlangıç parlak durumdan `F_D` |
+|---:|---:|---:|
+| 0.1 | 0.0125156 | 0.2225767 |
+| 1 | 0.1077474 | 0.8772767 |
+| 2 | 0.1439500 | 0.9372432 |
+| 3 | 0.1329102 | 0.9227553 |
+| 5 | 0.0964104 | 0.8468453 |
+| 10 | 0.0522922 | 0.6431937 |
+| 20 | 0.0266787 | 0.4111578 |
+
+Asimptotik sınırlar (bu üç seviyeli model için): `gap~(g_Q²/2G²)Γ` (`Γ→0`) ve `gap~ G²ω²/Γ` (`Γ→∞`). Bu bir **model içi** optimumdur; fiziksel MHz kalibrasyonu için `ω`, `Γ` ve gürültü katsayılarının ölçülmesi gerekir.
+
+## 6. OQEC açısından doğruluk
+
+`[P,E_a†E_b]=0` ifadesi **yeterli koşul değildir**. Karşı örnek: `P=I`, `E_0=√(1-p)I`, `E_1=√p Z`. Komütatörler sıfırdır; fakat `P E_0†E_1 P=√p(1-p) Z` kod üzerinde skaler değildir. Genel altuzay düzeltilebilirliği `P E_a†E_b P = c_ab P` ile test edilir. Alt-sistem kodunda, kod üzerinde hata çarpımlarının mantıksal faktöre değil yalnız gauge faktörüne etki etmesi gerekir.
+
+3 seviyeli ancilla ile önceden doğrulanmış 17-kübit kodu birlikte örnekleyen yapı:
+
+`|Ψ(α,β)> = |D>_aux ⊗ (α|0_L>+β|1_L>)_{17}`.
+
+Bu modelde `L_aux⊗I_L` mantıksal faktörü etkilemez; tek-kübit yerel Pauli hataları ise 17-kübit kodun Knill–Laflamme koşullarının kapsadığı hata ailesi için ayrı geri-kazanım gerektirir. Mantıksal faktöre doğrudan eşlenmiş dephasing, iki-foton detuning kaynaklı mantıksal farklılaşma, iki-kübit kapı hataları ve pompa maliyeti bu basit modelle giderilmiş değildir. 17 fiziksel kübit ile UST'nin 17 skaler iç modu kendiliğinden özdeş değildir.
+
+## 7. Kesin sonuç
+
+1. 3×3 Hamiltonyenin karanlık durum çözümü matematiksel olarak doğrudur.
+2. Tek sıçramalı koşullu Lindblad modelinde hedef karanlık duruma yakınsama doğrudur.
+3. 1D karanlık durum genel QEC, kuantum bilgi korunumu ve 2D mantıksal DFS kanıtı değildir.
+4. Hamiltonyen ve sıçramanın ONL veya 0.Element aksiyomlarından zorunlu olarak çıktığı gösterilmiş değildir; bunlar fiziki ansatzlardır.
+5. Yeni hesaplanan en somut katkı, alt-düzey detuning ve saf dephasing duyarlılığı ile Zeno sınırlı pompalama optimumudur. Mevcut optik-kuantum teorisi içinde bilinen bir modelin ONL/UST parametreleriyle yeniden sınanmasıdır; yenilik veya gerçek donanım kazanımı ispatı değildir.
+
+**Tekrar üretim:** `ONL_Omnium_Lambda_QEC_analitik_sayisal.py`, sayısal sonuç `ONL_Omnium_Lambda_QEC_dogrulama.json`.

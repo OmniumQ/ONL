@@ -1,0 +1,116 @@
+# UST-MASTER-17 / DISP-17
+## ONL–Omnium ayrık gridi, dalga denklemi, 17 mod, yayıcı ve UV denetimi
+**Tarih:** 23 Kasım 2026  
+**Statü:** Yeni kuramsal model + kaynak iddialarının matematiksel denetimi; deneysel doğrulama veya UV-tamamlama teoremi değildir.
+
+### I. Kaynak metindeki yapılar ve hüküm
+1. `theta_j=2*pi*j/17`: Geçerli, eşit aralıklı 17 noktalı dairesel **iç faz** ayrımı. Fiziksel uzayın Planck ölçeğinde ayrık olduğunu kanıtlamaz.
+2. `kOm=N_b/ellP`: Birim olarak geçerli ters uzunluk ölçeği. `ellOm=ellP/N_b` bağıntısı ayrı bir UST model varsayımıdır.
+3. `a2=1/17`: `Tr(P_O)/Tr(I_17)=1/17` normalize iz hesabı doğrudur. Standart Seeley–DeWitt `a_2` katsayısı bundan otomatik çıkmaz; operatör ve eğrilik gerektirir.
+4. `cos(2*pi*k/17)`: `k` fiziksel dalga sayısı (m^-1) ise argüman boyutludur. `k` tamsayı mod indeksi ise `tanh(k/kOm)` boyutsal açıdan yanlış olur.
+5. Metinde üç farklı önerme eşdeğer deniyor: `omega^2=c^2k^2(1-F/17)^2`, `omega^2=c^2k^2(1-2 F cos/17)` ve `omega=ck(1-F cos/17)`. İlk ikisi yalnız özel durumlarda ve birinci düzey yaklaşımla benzer; sonuncunun karesi ayrıca `F^2 cos^2/289` içerir.
+6. `omega~(16/17)c k` yüksek k'de **sınırsız** büyür. `16/17` bir hız oranı sınırıdır; bir enerji tavanı değil. Eğer `cos(k ell)` ile fiziksel dalga sayısı eklenirse yüksek k'de `d omega/dk` içinde `k ell sin(k ell)/17` terimi doğar ve grup hızı sınırsızlık/süperluminal davranış sergileyebilir.
+7. Tanımlanan `+nabla^4` dalga denklemi `tanh` içeren dispersiyonun tam Fourier dönüşümü değildir. Tam Fourier karşılığı sözde-diferansiyel (nonlocal) sembol olur. Dördüncü türev ancak belirli lokal yaklaşık açılımlardan doğabilir.
+8. Kaynak eyleminde `- Box^2/M^2`, sonraki Euler–Lagrange denkleminde `+ Box^2/M^2` bulunuyor; aynı operatör değiller. Ayrıca `m_Omega` için meV değeri verilen mikroskobik operatörlerden bağımsız türetilmiyor.
+9. `1/k^4` asimptotiği bütün ilmeklerin yakınsadığını ispatlamaz. Dört boyutta tek yayıcılı tadpole integral hâlâ logaritmik ıraksar (aşağıdaki tam hesap).
+10. İki gerçek kutba ayrılmış yerel dört-türevli serbest yayıcıda negatif kalıntılı kutup bulunur. Ona 'Kanal C' demek, pozitif norm ve üniterliği çözmez.
+11. İki fermiyon yayıcısını ayrı ayrı `S_m-S_M` ile değiştirmek QED ilmeğinde **dört** katkı verir: `mm-mM-Mm+MM`; yalnız `Pi_m-Pi_M` değil. Tam Ward–Takahashi özdeşliği, modifiye eylemin ölçüm alanlarına kovaryant bağlanmasıyla tekrar incelenmelidir.
+12. `17^-100` aritmetik olarak doğru, fakat `17`-aşamalı yeniden-normalleştirme fiziksel olarak türetilmiş değil. Düzenli bir ilmek integrali doğrudan karanlık enerji problemini çözmez.
+
+### II. Yeniden üretilebilir sayılar
+- CODATA/SciPy ince-yapı sabiti: alpha = 0.0072973525643 (kullanıcının tarihsel alpha girdisiyle son basamakta küçük fark mümkündür).
+- `N_b=0.6335453401823673`, `C_cb=0.3664546598176327`, `T_Om=0.23252913467565448`.
+- `ell_P=1.6162550244e-35 m`, `ell_O=ell_P/N_b=2.5511276335e-35 m`, `k_Om=3.9198352402e34 1/m`.
+- Önerilen dört-türev ölçeği: `M_Om/M_P=sqrt(17/alpha)*N_b=30.578733714` (doğal birim; bu enerji ölçeğinin bizzat sistemin fiziksel kütlesi olduğu gösterilmedi).
+- Kaynak `omega=ck[1-tanh(k/kOm)/17]` için `vg/c = 1 - (2/(17*N_b)) E/E_P + O(E²)`; bu nedenle **lineer LIV sınamasındaki** etkili ölçek `E_QG,1/E_P=17*N_b/2=5.385135392`, metinde verilen `17/N_b=26.8` değil. Fermi 2009 1.2 E_P alt sınırını aşar; 2013 çalışmasındaki koşullu **7.6 E_P** sınırını karşılamaz. Gözlemsel çıkarım kaynak içi gecikme ve model varsayımlarına bağlıdır.
+
+### III. Ayrık Omnium için yeni, iyi tanımlı dalga operatörü (DISP-17-L)
+Ontoloji eşlemesi: `Omega_0` kurucu kaynak; `Omnium` fiziksel grid için yeni alan modeli; `|Omega>` ise Hilbert temsilinin ayrı iç durumudur. Bunlar doğrudan özdeş kabul edilmez.
+
+Uzaysal düğümler `x in ell_O*Z³`, iç halkadaki 17 faz düğümü `j in Z_17`, kanal indeksi `s in {Q,Omega,C}` olsun. İç fazlar `theta_j=2*pi*j/17`.
+
+Uzay ve iç halka fark operatörleri:
+
+`Delta_ell Phi_{x,j} = sum_{a=1}^3 (Phi_{x+ell e_a,j}-2 Phi_{x,j}+Phi_{x-ell e_a,j})/ell²`
+
+`Delta_17 Phi_{x,j}=(Phi_{x,j+1}-2Phi_{x,j}+Phi_{x,j-1})/ell_int²`.
+
+Serbest, pozitif kütle-kare matrisli üç sektörlü dalga denklemi:
+
+`d_t² Phi - c² Delta_ell Phi - c² zeta Delta_17 Phi + c² M² Phi=0`.
+
+Burada `zeta>=0`, `M²` pozitif yarıtanımlı Hermisyen matristir; özdeğerleri `mu_s²>=0` (m^-2). Genel doğrusal olmayan uzantıda `+c² lambda (Phi^dagger Phi)Phi`, `lambda>=0` eklenecektir. Vites I/II, modeldeki `M²` kuplajlarına veya kuantum durum indirgemesindeki frekansa etki eden ayrı parametredir.
+
+Plane-wave mod `Phi_{x,j,s}~exp(i k.x+i*2*pi*n*j/17-i omega*t)` için **tam dispersiyon**:
+
+`omega²_{n,s}(k)=c²[ 4/ell² sum_a sin²(k_a ell/2) + 4*zeta/ell_int² sin²(pi n/17)+mu_s² ]`.
+
+Bu, kendi tanımladığımız ayrık operatörün **gerçek özdeğer eşitliği**dir, baştan verilen bir `tanh` ansatzının yeniden yazımı değildir. `n=0..16`, `k_a ell in [-pi,pi]` (birinci Brillouin bölgesi). Sabit `n,s` için üst frekans sınırı:
+
+`omega² <= c²(12/ell² +4*zeta/ell_int² +mu_s²)`.
+
+1D, kütlesiz, n=0 dalı: `omega(k)=2c/ell*|sin(k ell/2)|`; `v_g=c cos(k ell/2)` (k>=0, Brillouin ilk yarı) ve `|v_g|<=c`.
+
+IR açılımı:
+
+`omega²=c² k² - c² ell² k⁴/12 + O(k⁶ ell⁴)` (1D). **Dördüncü türev düzeltmesinin işareti negatiftir.** Sadece bu dördüncü dereceye kesilmiş denklem `k ell>sqrt(12)` için kararsızlık üretir; dolayısıyla yüksek momentumda tam ayrık sinüs operatörü kullanılmalıdır.
+
+### IV. Vakum enerjisi: ilk gerçekten sonlu serbest alan hesabı
+Sonsuz uzaysal grid, **sonlu bir Brillouin bölgesi** içerir. Tek kütlesiz `n=0` skaler dal için:
+
+`rho_0=(hbar/2) int_BZ d³k/(2*pi)³ omega(k) = C_lat hbar c /ell⁴`.
+
+`C_lat = (2*pi)^-3 int_{[-pi,pi]^3} sqrt(sum_a sin²(q_a/2)) d³q = 1.19380112142979` (Gauss–Legendre sayısal integrasyon; n=48 ve 80 tam uyumlu).
+
+`ell=ell_P/N_b` seçilirse `rho_0 = 8.9104594572e112 J/m³`.
+
+Bu **serbest lattice alanın** sıfır-noktası enerji yoğunluğunun sonlu olduğunu gösterir. Diğer bütün alanların ve ilmeklerin renormalize edilmiş kozmolojik sabitini açıklamaz. Bugünkü karanlık enerji yoğunluğu mertebesi `~5e-10 J/m³` olduğundan ~122 mertebe büyüklük farkı hâlâ bulunmaktadır.
+
+`17^-100=9.01795081272616e-124` sayısını ayrıca çarparsak `8.0354085104e-11 J/m³` çıkar; bu örnek referans `5.25789e-10 J/m³` değerinden **6.5434 kat küçüktür**. 100 aşama bağımsız fiziksel mekanizma olarak türetilmediğinden bu çarpım bir öngörü değil, varsayıma dayalı sayısal eşleştirmedir.
+
+### V. Dört türevli yayıcı ve tam UV integral denetimi
+Kullanıcı modelindeki Minkowski yayılma paydası `D(p²)=1/[p²-m²-p⁴/M²]`. `m²<M²/4` için kökler:
+
+`r_± = M²/2(1±sqrt(1-4m²/M²))`.
+
+Kısmi kesir:
+
+`D(p²)=1/sqrt(1-4m²/M²) * [1/(p²-r_-) -1/(p²-r_+)]`.
+
+Negatif kutup kalıntısı değişmez; fiziksel yorum ve kontur reçetesi olmadan C kanalı diye tanımlanamaz.
+
+`m=0` iken Euclidean propagator `D_E(p)=1/[p²(1+p²/M²)]`. Bir ilmekli tadpole:
+
+`I(Lambda)=int_{|p|<Lambda} d⁴p/(2*pi)⁴ D_E(p)=M²/(16*pi²) ln[1+Lambda²/M²]`.
+
+`Lambda->infty` için sonsuza gider; **bütün ilmeklerin yakınsak olduğu iddiasına açık karşıörnek**.
+
+### VI. QED ve Ward–Takahashi denetimi
+- Fermiyon yayıcısını `S=(slash p +m) D(p)` yapmak tek başına gauge invariant QED eylemi oluşturmaz.
+- Ward–Takahashi gerekli biçim: `q_mu Gamma^mu(p+q,p)= S^{-1}(p+q)-S^{-1}(p)`.
+- Standart çıplak `Gamma^mu=gamma^mu` ancak standart serbest Dirac yayıcısıyla bu özdeşliği sağlar; özel yüksek türev eylemleri için ek gauge bağlantısı / vertex terimleri doğar.
+- Pauli–Villars **tüm diyagramın** ağır fermiyonla çıkarılmasıyla düzenlenebilir. Uygun ölçüm koruyan PV reçetesinde on-shell yeniden-normalize edilmiş düşük momentumlu cevap:
+
+`Pi_R(q²)=(2 alpha/pi)int_0^1 dx x(1-x) [ln(m²/(m²-q²x(1-x)-i0)) - ln(M²/(M²-q²x(1-x)-i0))]` (işaret seçimi genel Pi konvansiyonuna bağlı).
+
+`Pi_R(q²)=alpha*q²/(15*pi)*(1/m²-1/M²)+O(q⁴)`, `Pi_R(0)=0`.
+
+Bu, kaynakta yeniden-normalize edilmeden bırakılan `ln(M²/m²)` sabitinin fiziksel gözlenebilir bir doğrulama olmadığını gösterir. Kütleli regülatör modunun çıkarılması standart yöntemdir; Kanal C'nin varlığını kanıtlamaz.
+
+### VII. Zaman, dört kasa, iki vites ve GR+QFT statüsü
+- Yeni ayrık uzaysal ölçek için `t_grid=ell_O/c=8.50964580808e-44 s =1.578419*t_P`.
+- Bir kullanıcı tıkı `0.6 s` için `0.6/t_grid=7.05082225e42`. Bu **boyutsuz ölçek oranıdır**, gerçek saat akışının mikroskobik gridde aynı sayıda fiziksel işlem yaptığı gösterilmemiştir.
+- `kappa_1=pi*N_b`, `kappa_2=2*pi*N_b`: iki vites aynı serbest modeli zaman açısından yeniden ölçekler; ayrı rejim için alan kuplajının değişimi veya nonlineer terim gerekir.
+- `17` iç açısal nokta + `4` işlem aşaması bağımsız döngü birimleri olarak seçilirse ortak faz periyodu `LCM(17,4)=68`; bu yalnızca cebirsel seçim kuralıdır.
+- Etkin GR+QFT entegrasyonunda bu gridden `g_mu nu` Lorentz metriği, Einstein dinamiği, ayar bozonları/fermiyonlar ve UV-üniterlik **henüz türetilmedi**. Doğrusal dalga/serbest alan düzeyinde bir fiziksel mekanizma adayı geliştirilmiştir.
+
+### VIII. Bilimsel karar
+Bu aşamada **kapanan matematiksel altproblem**: belirli bir 17-iç-faz + sonsuz uzaysal ayrık ağ için açık özdeğer dispersiyonu, sonlu serbest alan vakum enerjisi, düşük enerji limitinde yaklaşık relativistik yayılım ve sonlu grup hızı.
+
+**Açık kalan fiziksel altproblemler:** Neden gridin bu operatörü seçtiği, gerçek Lorentz simetrisinin yüksek enerjide korunumu ya da ihlali, graviton/fermiyon dinamiği, gauge ve BRST simetrileri, ghost'suz üniterlik, tüm ilmeklerde renormalizasyon, `a_2` hesabının gerçek operatörden türetilmesi, Kanal C'nin bilgi arşivleme ve gravitasyonel etkisi ve gözlenen karanlık enerji yoğunluğunun açıklanması.
+
+### Dış doğrulama
+- Abdo ve arkadaşları, *Nature* **462** (2009): GRB 090510 için lineer LIV ölçeğinde >1.2 Planck enerjisi (kaynak-içi gecikme varsayımlarına bağlı). https://doi.org/10.1038/nature08574
+- Vasileiou ve arkadaşları, *Phys Rev D* **87** 122001 (2013): aynı sınıf ve altışık foton senaryosu için seçilen koşullarda >7.6 Planck enerjisi (%95 güven). https://doi.org/10.1103/PhysRevD.87.122001
+
+**Hesaplama yöntemi:** Aynı dizindeki `ust_dispersiyon_17_denetime.py` ile tekrar üretilebilir; JSON ve CSV sonuç dosyaları dahil.

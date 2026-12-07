@@ -1,0 +1,19 @@
+{
+  "checks": 2070,
+  "passed": 2070,
+  "by_area": {
+    "01_axioms": 13,
+    "02_jets": 1116,
+    "03_topology": 184,
+    "04_geometry": 42,
+    "05_category": 202,
+    "06_noncomm": 301,
+    "07_analysis": 45,
+    "08_multiscale": 59,
+    "09_information": 96,
+    "10_symbolic_not_lean": 12
+  },
+  "seed": 20261206,
+  "lean_executed": false,
+  "physical_experiment": false
+}

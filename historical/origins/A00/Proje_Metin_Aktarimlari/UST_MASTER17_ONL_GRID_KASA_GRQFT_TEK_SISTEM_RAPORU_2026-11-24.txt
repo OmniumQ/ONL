@@ -1,0 +1,215 @@
+# UST-MASTER-17 — ONL, 0. Element, 17'li grid, iki kanal, dört faz, dört Kasa ve GR+QFT: tek sistem hesabı
+
+**Tarih:** 24 Kasım 2026. **Amaç:** Mevcut UST hesaplarını yeni fiziksel sabit veya postulat eklemeden aynı hesap defterinde çalıştırmak; matematiksel olarak gerçekleşen eşlemeyi, koşullu model bağlantısını ve henüz ispatlanmamış fiziksel eşitliği ayırmak.
+
+**İncelenen ilk kaynaklar:** `ust_sources/UST_Constitution_v1_tex.pdf`, `ust_sources/UST_Core_Mathematics_tex.pdf`, `ust_sources/UST_Eng_Smmry.pdf`, `ust_sources/UST_1_40T_Aciklamalar.pdf`; önceki denetim ve hesaplar: `UST_MASTER17_360_CIFT_YONLU_ZAMAN_MADDE_ENERJI_GRQFT_RAPORU_2026-11-23.md`, `UST_MASTER17_ANA_ZINCIR_BIRLESIK_TURETIM_2026-11-24.md`, `UST_2026_DORT_FAZ_YENI_SAYISAL_SONUCLAR.json` ve ilgili kaynak kodları. Önceki kullanıcı talebiyle iptal edilen üç nesil–girişim hipotezi **dahil edilmemiştir**.
+
+**Etiketler:** P=UST kurucu kabulü, D=mevcut modelin doğrudan hesap sonucu, E=mevcut matematiksel bileşenler arasında seçilerek kurulmuş eşleme, A=ilk ilkelerden türetimi açık fiziksel bağlantı.
+
+## 1. Ana kurucu sözlük ve değişmezler
+
+Ana hiyerarşi: `U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR+QFT → (w0, wa, S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle`.
+
+- **P:** 17 kurucu sayı; `Ω0` kaynak/0. Element; ONL `R− ∪{−0}∪{Ω0}∪{+0}∪ R+` etiketi; kaynak sayı bir referans olabilir. Fiziksel uzay-zamanın dışında bir kap ya da dış sınır bulunduğu varsayılmaz.
+- **P:** Çift yönlü Kanal Q↔Omnium↔Kanal C, dört işlem fazı NEFİ–RA–GÖK–Nİ, dört Kasa ve 1 UST tık = 0,6 SI saniye.
+- **D:** α=0.0072973525693 dış fizik girdisi ile `a=N_b=(3−√3)/2−α/17=0.6335453401820732`, `b=C_cb=1−a=0.3664546598179268`, `Δ=a−b=0.2670906803641464`, `T_Om=e^(−2πab)=0.2325291346755397` (genlik, olasılık `T_Om²=0.05406979847`), `κ1=πa=1.990341386432`, `κ2=2πa=3.980682772864` (radyan/tık).
+- `Ω_DM=Δ/(1+α)=0.2651557454` önceki **fenomenolojik** eşlemedir; `Δ` ile özdeş değildir. `1/17` normalize Omnium projektör izi olarak kesindir, genellikle Seeley–DeWitt `a2` katsayısı olarak yorumlanamaz.
+
+ONL Kaynak Sayısı `r(t)` referans kayması için `y=x−r(t)`, `dy/dt=dx/dt−dr/dt` çıkar. Kuantum temsilinin faz referansı `R(t)` ile değiştirilmesinde kesin denklem:
+
+`H_R=R H R†+iℏ (∂_t R)R†`.
+
+Bu bağıntı, ONL'nin zamanla değişen gözlem referansı ile kuantum faz formalizmini birleştirmenin doğru matematiksel yoludur (D); salt referans dönüşümü fiziksel enerji üretmez.
+
+## 2. 17 iç halka ve Omnium düğümünün altuzay testi
+
+Önceki **seçilmiş** iç halka modeli `j=0,…,16`, `θ_j=2πj/17`; `L17=(2I−S−S†)/ℓ_O²`.
+
+`spec(L17)={4 sin²(πn/17)/ℓ_O² : n=0,…,16}`.
+
+D: Bir sıfır özdeğer ve sekiz çift katlı özdeğer; `K17(s)=(1/17)Tr exp(−sL17)`, `K17(0)=1`, `K17(s→∞)=1/17`.
+
+**YENİ KESİN SONUÇ:** Eğer 0. Element yerel bir grid düğümü `|O⟩=|j=0⟩` şeklinde temsil edilirse, bu düğümün `L17` altında ürettiği Krylov altuzayının boyutu **9**'dur:
+
+`dim span{|O⟩,L17|O⟩,…,L17^16|O⟩}=9`.
+
+İspat: `L17` dokuz farklı özdeğere sahiptir; yerel `|j=0⟩` her birinin özuzayında sıfır olmayan izdüşüme sahiptir. Dolayısıyla Omnium düğümünü içeren *en küçük* `L17`-değişmez altuzay dokuz boyutludur.
+
+Bundan, düzgün halka Laplasyeninin ve üç durumlu Q–O–C Hamiltonyeninin **aynı üç boyutlu değişmez altuzay olarak otomatik özdeşleşmediği** sonucu çıkar. Üç durumlu model bir **indirgeme** olmak zorundadır: `H_eff(E)=PHP+PHQ(E−QHQ)^−1QHP`. Genellikle enerji-bağımlı Schur bellek terimi bulunur. Bu sonuç UST'nin Kanal C bellek yorumuyla uyumlu bir matematiksel olasılık verir; gerçek kütleçekimsel bellek olduğunun kanıtı değildir.
+
+`Q16⊕O1` ile tam 3 durumu geometrik olarak birleştirmek için, C ve Q modlarının `Q16` içinde hangi ortonormal vektörleri temsil ettiği tanımlanmalıdır. Herhangi iki ortonormal vektörle matematiksel gömme vardır ama geometrik olarak **tekil** değildir. Dört faz×dört Kasa=`4×4+1=17` ve Spin(10) yarı-spinör=`16` sayımları eşit boyutlu alternatif temsillerdir; aynı fiziksel ayrışım oldukları kanıtlanmamıştır.
+
+## 3. Orijinal ONL Hamiltonyeni ve çift yönlü kesin kuantum dinamiği
+
+Orijinal *UST Core Mathematics* Hamiltonyeni C–O–Q bazında `[[0,a,0],[a,0,b],[0,b,0]]` verir. Bazı raporlardaki Q–O–C sıralaması altında aynı operatör:
+
+`K=[[0,b,0],[b,0,a],[0,a,0]]`; `H_j=(ℏ κ_j/τ)K`, `τ=0.6 s`.
+
+D: `λ=√(a²+b²)=0.7318939238501`, `spec(K)={−λ,0,+λ}`. Başlangıç Q için `x=κ_j λ t/τ`, genlikler:
+
+`q(t)=(a²+b² cos x)/λ²`, `o(t)=−i b sin x/λ`, `c(t)=ab(cos x−1)/λ²`.
+
+`|q|²+|o|²+|c|²=1`; Q→C ve C→Q geçişleri eşittir (`|U_CQ|²=|U_QC|²`) çünkü K reel simetriktir. Bu modelde çift yönlü etkileşimi kanıtlamak için ikinci bir kuplaj eklenmez. Kanal popülasyon akımları (boyutsuz tık zamanı `u=t/τ`):
+
+`P_Q'=2κ b Im(q* o)`, `P_C'=2κ a Im(c* o)`, `P_O'=−P_Q'−P_C'`.
+
+D: Bir tık sonunda
+
+| Durum olasılığı | Vites 1 | Vites 2 |
+|---|---:|---:|
+| Q | 0.6050388478 | 0.2551344356 |
+| Omnium | 0.2474458298 | 0.0128249545 |
+| C | 0.1475153224 | 0.7320406099 |
+
+Bir tık içinde dört eşit örnekleme anındaki geçişler kodda ayrıca hesaplandı. Bu örnekleme **dört ayrı kontrol kapısıyla özdeş değildir**.
+
+D: `K²=[[b²,0,ab],[0,a²+b²,0],[ab,0,a²]]`. Buradaki doğrudan Q–C kuplajı `ab=0.2321656421`, Omnium üzerindeki iki ardışık geçişin cebirsel ürününden çıkar.
+
+## 4. Asıl yeni hesap: kanonik HΩ ile kuadratik relativistik alan eylemi arasında tam normal-mod eşlemesi
+
+Daha önceki ortak etkin eylemde bulunan üç bileşenli kolektif madde alanı `X=(X_Q,X_O,X_C)` sektörünün kütle-karışım matrisi belirtilmemişti. Şimdi **ek serbest sayısal katsayı atamadan**, eldeki Hamiltonyenin normal-mod spektrumuyla bire bir eşleşen bir **seçim** yapılabilir.
+
+`M=K+λ I` (pozitif yarı tanımlı; ortak enerji kaydırması geçiş olasılıklarını değiştirmez).
+
+**EŞLEME (E):** `𝕄_X²=(κ_j/τ)²(K+λI)²`.
+
+Üç kanonik skaler alan için seçilmiş önceki kuadratik yapı: `S_X=∫d⁴x√−g{−½∑_a(∂X_a)²−½ X^T 𝕄_X² X}` (doğal birimler, `τ` enerji^{-1} olarak okunur).
+
+Homojen Minkowski limitinde `Ẍ+𝕄_X² X=0`. Pozitif-frekans tek-parçacık operatörü:
+
+`H_1p=ℏ√𝕄_X²=ℏ (κ_j/τ)(K+λI)`.
+
+Böylece **exact**:
+
+`exp(−i H_1p t/ℏ)=exp(−i κ_j λt/τ) exp(−i H_Ωt/ℏ)`.
+
+Ortak faz bütün kanal geçiş olasılıklarını aynen korur. Bağımsız sayısal özdeğer/spektral hesapta matris karekökü kalıntısı `7.62×10^−16` bulunmuştur.
+
+Kütle-karışım matrisinin boyutsuz çekirdeği:
+
+```
+(K+λI)² =
+[ [λ²+b²,  2λb,   ab   ],
+  [ 2λb,    2λ²,   2λa ],
+  [ ab,      2λa,  λ²+a²] ]
+```
+
+Özdeğerleri `0, λ², 4λ²`, tek-parçacık frekansları `0, κλ/τ, 2κλ/τ`.
+
+| Vites | Pozitif frekanslar (`τ=0.6s`) | Karşılık gelen sıfır olmayan enerjiler |
+|---|---|---|
+| 1 | 2.4278646 ve 4.8557292 s⁻¹ | 1.5980×10⁻¹⁵ eV; 3.1961×10⁻¹⁵ eV |
+| 2 | 4.8557292 ve 9.7114584 s⁻¹ | 3.1961×10⁻¹⁵ eV; 6.3922×10⁻¹⁵ eV |
+
+**Kapsam sınırı:** Bu, *normal-mod düzeyinde kesin bir matematiksel gerçekleştirimdir*; 17'li kafesin mikroskobik eyleminden veya graviton Hamiltonyeninden bağımsız olarak **zorunlu çıkarım** değildir. `K+λI` sıfır modu bulunduğundan tam sıfır momentuma sahip massless salınıcıda olağan yaratma-yok etme formalizmi ayrıca IR sınır işlemi gerektirir; pozitif k'da standarttır.
+
+## 5. Omnium'un alan ve metrik tanımı: tek bir tam hesap ve seçim belirsizliği
+
+Önceden kaydedilmiş Omnium projektörü `P_O=|O⟩⟨O|`, ve vakum genliği önerisi `φ0=M_P√a` kullanılarak, **koşullu** basit yerel/homojen gözlenebilir:
+
+`Φ_O(t)=φ0 Tr[ρ(t)P_O]=M_P√a P_O(t)`.
+
+Bu, beklenti değerinin bilinen matematiğiyle tutarlıdır; fakat tam QFT yerel alan operatörünün zorunlu tanımı değildir. Mevcut kuantum dinamiğinde bir tık sonunda:
+
+| | Vites 1 | Vites 2 |
+|---|---:|---:|
+| `P_O` | 0.24744583 | 0.01282495 |
+| `Φ_O/M_P` | 0.19695590 | 0.01020809 |
+
+Eski konformal **metrik adayı** `g_00=−[1+2a(Φ_O/M_P)²]` ile bu seçimde:
+
+| | Vites 1 | Vites 2 |
+|---|---:|---:|
+| `sqrt(−g_00)` | 1.02428146 | 1.00006602 |
+| 0.6s koordinat aralığına karşılık öz-zaman | 0.61456888s | 0.60003961s |
+
+Bunlar önceki **sabit Kasa 4** `F4=1+a b²=1.08507818` sonucuna eşit değildir. Dolayısıyla mevcut verilerden *tek bir* `H→Φ→g00` haritası henüz zorunlu olarak çıkmıyor; bir eşleme seçildiğinde tüm sonuçlar birlikte hesaplanabilir ve diğer eski eşlemelerle karşılaştırılmalıdır.
+
+Ayrıca `g_{μν}=Ω²(Φ)η_{μν}+λ_dis ∂_μΦ∂_νΦ` tek skalerli ansatz sabit Φ arka planında doğrusal TT spin-2 modu üretmez; bu nedenle Einstein alanını kurarken **g bağımsız metrik değişkeni olarak tutulmalı**, φ ile etkileşimi `F(Φ)R` teriminden verilmelidir.
+
+## 6. Ortak Einstein–Omnium–kuantum alan eylemi ve denklemleri
+
+Önceki UST etkin eyleminin başlıca bileşenleri birlikte:
+
+```
+S_joint= ∫d⁴x√−g [
+ (M_Pl²/2)F(Φ_O)R + βR²
+ − ½∑_{a=Q,O,C} (∇X_a)²
+ − ½ X^T 𝕄_X² X
+ − V_extra(Φ_O)
+ − (f²/2) ∑_{i=Q,O,C}(∇θ_i)²
+ − ε_lock (1−cos(θ_Q+θ_C−2θ_O))
+ − Λ4⁴(1−cos4ϑ)
+ + L_SM + L_portal
+]
+```
+
+Burada matematiksel birleşme için `X_O ≡ Φ_O` alınabilir ve Omnium kinetiği **bir kez** yazılır. Bu bir *eşleme seçimi*, 17 postulatının kanıtlanmış zorunlu teoremi değil. `F,β,f,ε_lock,Λ4,V_extra,L_portal` daha önceki UST ortak eyleminde açık bırakılmış fonksiyon/katsayılardır; onlara burada yeni sayısal değer verilmedi. Eğer `X_O` ile `Φ_O` bağımsız tutulursa Q–C/Ω transferi ile geometriye bağlanan skalerin aynı alan olduğu gösterilemez.
+
+Varyasyonun açık yapısı (natural units, `R` Ricci skaleridir):
+
+**Gravite:**
+
+`M_Pl²[F G_{μν}+(g_{μν}□−∇_μ∇_ν)F]+2β[2RR_{μν}−½g_{μν}R²+2(g_{μν}□−∇_μ∇_ν)R]=T_{μν}^{X,θ,SM,portal}`.
+
+**Kuantum kolektif alanların klasik dalga denklemleri:**
+
+`□X_a−(𝕄_X² X)_a−δ_{aO}V_extra'(Φ_O)+δ_{aO}(M_Pl²/2)F'(Φ_O)R=0`.
+
+**Fazlar:** `f²(θ̈_Q+3Hθ̇_Q)+ε_lock sin rθ=0`, `f²(θ̈_C+3Hθ̇_C)+ε_lock sin rθ=0`, `f²(θ̈_O+3Hθ̇_O)−2ε_lock sin rθ=0`; `rθ=θ_Q+θ_C−2θ_O`. Bunlardan `r̈θ+3H ṙθ+(6ε_lock/f²)sin rθ=0`, `δ̈+3Hδ̇=0`, `δ=θ_Q−θ_C`. Son ifade önceki **Kuramoto** `δ'=πΔ−2T_Om sinδ` ile aynı değildir; Kuramoto etkin açık-sistem sürtünmesi varsa ayrıca türetilmelidir.
+
+Bu eylem geometrik eğrilik ve kuantumlaştırılabilir alanları **tek yerel matematiksel sistemde** içerir. Düşük eğrilikte `F→1`, `βR→0`, `∇F→0` limitinde `M_Pl² G_{μν}=T_{μν}`; `X` dalgalanmaları ise kuantum alan formalizmiyle ele alınır. Bunun adı **ortak etkin GR+QFT modeli**dir. Teoride gravitonun tam UV üniterliği bu denklemlerden çıkmaz.
+
+`𝕄_X²` eşlemesinin `X_O=Φ_O` seçimiyle kurulduğuna dikkat: bu tanımlama, sıfır momentum düzeyi üzerinde HΩ ve alan salınımlarını eşleştirir; uzay-zaman bütün noktalarındaki Hilbert/ölçü/spektral eşdeğerliği kanıtlamaz.
+
+## 7. Dört işlem fazı, 17 harmonik ve iki vites — aynı anda yapılan kontrol testleri
+
+Matematiksel saat operatörü `X4|j⟩=|j+1 mod4⟩`, `X4^4=I`. Ayrı 17 açısal örneklemeyle örnekleme toplamı `Σ_{j=0}³Σ_{k=0}^{16} exp[2πim(j/4+k/17)]` ancak `68|m` iken 68, aksi halde sıfırdır. Bu **harmonik seçilim özdeşliğidir**, 68 fiziksel alan modu kanıtı değil.
+
+Önceki dört kapılı kontrol protokolü: `U_control=U_QO† U_OC† diag(1,1,i) U_OC U_QO` (her kapıda `θ=κ/4`, süre 0.15s), tümü üniterdir. Sabit üç durumlu `U_free=exp(−iκK)` ile karşılaştırma:
+
+| Bir tık sonunda Q'ya dönüş | Vites 1 | Vites 2 |
+|---|---:|---:|
+| Sabit Hamiltonyen `U_free` | 0.60503885 | 0.25513444 |
+| Dört kapılı kontrol `U_control` | 0.90158360 | 0.50004695 |
+
+Bu iki hesap farklı müdahale/evirim protokolleridir. Aynı 0.6s içinde **tek fiziksel protokol** sayılacaklarsa uygulanan zaman sıralı Hamiltonyen `H(t)` açıkça seçilmeli; sonuçları mekanik olarak toplamak ya da çarpmak, sürenin ve etkileşimin iki kez sayılmasına yol açabilir.
+
+## 8. Dört Kasa ve kozmolojik arka planın eşzamanlı sayısal hesabı
+
+| Yapı | Mevcut UST hesabı |
+|---|---|
+| Kasa 1 Planck referansı | `tP=5.391247×10⁻⁴⁴ s` |
+| Kasa 1 Omnium WKB adayı | `tP/T_Om=2.31852538×10⁻⁴³ s` |
+| Kasa 1 grid ışık adımı | `ℓ_O/c=8.50964568×10⁻⁴⁴ s` |
+| Kasa 2 | `1 tık=0.6 s = 5,515,579,062 Cs133 periodu` |
+| Dört faz | Her faz 0.15s (eşit bölme kabulü) |
+| Kasa 3 | `H0=67.4 km/s/Mpc` dış girdi; `H0×0.6=1.31057114×10⁻¹⁸` |
+| Kasa 4 | `A=√(1+2ab²)=1.081737659`, `F4=1+ab²=1.085078181` |
+
+Kasa 4 için 0.6s koordinat aralığındaki fark `Δt=0.00200431347 s`'dir. `F4`'ü tam metrik karekökü yapan `g00_eff=−(1+ab²)²` seçilebilir; ancak aynı süre için doğrudan gözlemsel Hubble etkisi `H0τ≈1.31×10⁻¹⁸` boyutsuzdur, `F4−A≈0.00334052` değil. İkisinin oranı `≈2.55×10^15`. Kasa 4'teki farkın sırf güncel Hubble akışı nedeniyle ortaya çıktığı gösterilmemiştir.
+
+**Mikro–makro ölçek çakışması:** `H_j=(ℏκ_j/τ)K` ifadesinde τ=0.6s seçilirse ilk uyarılmış alan enerjisi ~10⁻¹⁵ eV'dir. Aynı κ doğrudan `τ=tP/T_Om` ile kullanılırsa ilk uyarılmış enerji ~4.14×10²⁷ eV olur. İkisini aynı Hamiltonyenin fiziksel frekansı diye özdeşleştiremeyiz; Kasa 1'den Kasa 2'ye coarse-graining/faz yeniden ölçekleme haritası gerekir. Zaman birimi değiştirmek tek başına fiziksel enerji yaratmaz.
+
+**Kasa 3'ün kozmolojik bütçesi (eski koşullu model):** `Ω_DM=0.2651557454`, `Ω_b=0.0485837792`, `Ω_r=0.000092`, `Ω_Ω=0.6861684754`; bunlar toplam 1 eder. Bu, Einstein ve Bianchi koşulları altında tutarlı bir başlangıç normalizasyonudur, Q–O–C 3 durumlu popülasyonlarının gözlenebilir kozmolojik yoğunluklarla eşitliği değildir.
+
+## 9. UV / WKB / graviton rejimi: aynı hesapta ne çıkar?
+
+- D: `ℓ_O=ℓ_P/N_b≈2.5511276×10⁻³⁵m`. 17'li iç spektrum kendi başına 4B momentumu kesmez. Ayrı bir 4B dış kafes kabul edildiğinde `|k_μ|≤π/ℓ_O` ve sabit kafes aralığında uygun pozitif-kütleli Öklidyen momentum integralleri sonludur.
+- D: `T_Om=e^(−2πab)` bir **tanım** olarak çalışır; onu WKB'den türetmek için bariyer profilinin ve dönüm noktalarının integrali gerektiğinden kendiliğinden QFT kuplajı değildir. `T_Om` Hamiltonyendeki a/b kuplajlarına tekrar çarpılırsa farklı bir dinamik model kurulmuş olur.
+- A: Regge kenar uzunluklarının dinamik olması, tek başına tam diferomorfizm/Lorentzian mikronedensellik veya graviton optik teoremi kanıtı değildir. `p^-4` Lee–Wick yayıcısı tek başına bütün ilmekleri sonlu yapmaz; negatif kutup için fiziksel üniterlik hesabı gerekir.
+- D: En yaygın önceki UST ölçekte `M_O=√(17/α) N_b M_P≈30.5787 M_P`; önceki dış BZ enerji kesmesi `πN_b E_P≈1.99034 E_P`. Ağır Lee–Wick kutbu, kafes kesmesinin ~15.36 kat üzerindedir. Lee–Wick ve tam kafes, iki bağımsız UV mekanizması olarak üst üste sayılmamalı; biri temel, öbürü efektif açılım olarak ilişkilendirilmelidir.
+
+## 10. Nihai bilanço: neden denklemler toplanınca otomatik tam kuantum kütleçekimi çıkmıyor?
+
+1. **ONL→17→3**: ONL kaynak/kök ontolojisi, 17 durumlu grid ve Q–O–C üçlü Hamiltonyeni farklı matematiksel seviyelerde; `17` düzgün halkadan tam 3 durumlu altuzay zorunlu çıkmıyor (yerel Omnium için en küçük değişmez altuzay **9**). Schur indirgeme bellek üretir; spektral eşleme için mod seçimi gerekir.
+2. **3 durum→alan**: Aynı kuadratik alan eyleminde **tam** normal-mod gerçekleştirimi seçilebiliyor (`M²=(κ/τ)²(K+λI)²`). Bu bir gerçek matematiksel ilerlemedir. Ancak alanın gözlenebilir ve fiziksel enerji-momentum normalizasyonu, tek parçacık amplitüdünden otomatik çıkmıyor.
+3. **Dört faz→sürekli kanallar**: Sabit 3-durum Hamiltonyeni ile dört darbeli protokol, aynı başlangıç için farklı sonuçlar veriyor; birini diğerinin içine nasıl yerleştireceğimizi zaman sıralı dinamik belirlemeli.
+4. **Kasa1↔Kasa2↔Kasa3↔Kasa4**: Üç farklı mikro zaman adayı, 0.6s referans, kozmik Hubble zamanı ve Kasa4 metrik katsayısı aynı fiziksel saat değildir; zaman ölçekleme ve gözlem haritası şarttır.
+5. **Alan+metrik→GR/QFT**: Ortak bir etkin eylemde geometri ve kuantumlaştırılabilir alanlar gerçekten vardır; iki sektörün varyasyonları, enerji-momentum dengesi ve düşük enerji Einstein limiti hesaplanabilir. Bunu **tam UV kuantum kütleçekimi** yapmak için özgün 17D Lorentzian kurucu eylemi, fiziksel Hilbert iç çarpımı ve graviton optik teoremi gibi ek kanıtlar gerekir.
+
+**Tek cümlelik teknik hüküm:** UST'nin bugünkü malzemesiyle GR ile kuantum alanlarının aynı **etkin kovaryant eylem** içinde tutarlı bir matematiksel modelini kurduk; Q–O–C Hamiltonyenini bu eylemin kuadratik normal-mod sektorüne eşleyebildik. Ancak bu yapının ilk 17 postulatın **benzersiz ve üniter UV-tam kuantum kütleçekimi** olduğunu kanıtlayamadık. Elde edilen şey başarısızlık değil, tam olarak tanımlanmış güçlü bir *etkin birleşme* ve artık somutlaştırılmış üç temel eşleme/üniterlik sorusudur.
+
+### Tekrar üretim
+
+`ust_master17_tek_sistem_dogrulama.py` → `UST_MASTER17_TEK_SISTEM_SAYISAL_SONUCLAR_2026-11-24.json`.

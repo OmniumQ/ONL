@@ -1,0 +1,669 @@
+<PARSED TEXT FOR PAGE: 1 / 12>
+    ONL–0.Element–UST: 17-modlu kuantum çevreden
+            fiziksel QEC’ye birleşik türetim
+ Öz-tutarlı alan dinamiği, bilgi teorisi, kesin kuantum kanalı, doğrusal–doğrusal
+                     olmayan hesaplama ve bağımsız denetim
+
+                        Bağımsız hesaplama ve teknik inceleme
+
+                                       5 Aralık 2026
+
+
+İçindekiler
+1 Araştırmanın kapsamı ve kesin bulguları                                                     1
+
+2 Kullanılan gerçek kaynak yapıları ve yeni bağlayıcı varsayımlar                             2
+
+3 17-mod + Omnium + üç dinamik koordinat: tek eylem                                           3
+
+4 Kuantum çevresinin doğrusallaştırılması ve Gaussian Hartree kapanımı                        4
+
+5 Toplam enerji korunumunun doğrudan testi                                                    5
+
+6 17-mod dinamiğinden gürültü korelasyonlarına kesin geçiş                                    5
+
+7 Rastgele üniter kuantum kanalı, süperpozisyon ve dolanıklık                                 6
+
+8 Üç-kübit ideal faz kodunun kesin düzeltilebilirlik hesabı                                   7
+
+9 Diferansiyel/limit hesabı: Korelasyonların dördüncü dereceli etkisi                         7
+
+10 ONL’nin üç sıfır etiketi ve Bayes geri beslemesinin doğrusal olmayan çözümü                8
+
+11 Bağımsız simülasyon ve sayısal hata denetimi                                               9
+
+12 Matematiksel engellerin türetilmesi ve başarısız modellerin elenmesi                       9
+
+13 Relativistik zaman ve hız–kütle denkleminin yeri                                          10
+
+14 ONL kaynak-sayı topolojisi, limitler ve hesaplama kesinliği                               10
+
+15 Kaynak literatür: 615 arXiv başlığının fiziğe göre eşlenmesi                              10
+
+16 Enerji–hata–maliyet optimizasyonu ve kaynak sınırı                                        11
+
+17 Hangi problem çözüldü, hangisi çözülmedi?                                                 12
+
+18 Dosyalar ve yeniden üretim                                                                12
+
+
+1 Araştırmanın kapsamı ve kesin bulguları
+Bu rapor bir literatür özeti değil, yüklenen ONL, 0.Element, UST ve arXiv veri kaynaklarından
+alınmış yapılarla yeni, sınanabilir bir birleşik etkin modelin türetimi ve sayısal çözümüdür. 17
+sayısı UST’nin iç aksiyomudur; fiziksel olarak kanıtlandığı varsayılmamıştır. Doğrudan kaynakta
+bulunmayan bütün fiziksel eşlemeler açıkça yeni varsayım olarak işaretlenmiştir. Bütün sayısal
+nicelikler boyutsuzdur; hiçbir katsayı laboratuvar ölçümüne kalibre edilmemiştir.
+
+
+
+
+                                               1
+<PARSED TEXT FOR PAGE: 2 / 12>
+En sağlam hesaplama sonucu: Tek Omnium tanımı altında, 17 bileşenli UST alanının kendi yerel
+𝑋𝑗4 terimi, üç hareketli faz/kuplaj koordinatı (𝛿, 𝜃, 𝜒) ve ONL’nin üçlü ölçüm operatörü birlikte ele
+alınarak, fiziksel faz-gürültüsü kovaryansı Σ, kuantum kanalının entanglement fidelity değeri ve
+ideal üç-kübit faz kodunun mantıksal hata olasılığı hesaplanmıştır. Gauss–Hartree kapanımında
+toplam enerji bütün çözümde 10−10 mertebesinden daha küçük göreli sapma göstermiş, ayrıca
+250.000 örneklik bağımsız Monte Carlo deneyi kesin Gauss integralleriyle uyuşmuştur.
+
+Uygulama                                                   𝜆Ω = 0                            𝜆Ω = 1
+Sensörsüz mantıksal hata                              %20,122422                       %18,295423
+İkili sensör kararı                                   %13,357584                       %12,847116
+ONL üçlü, sabit eşik                                  %12,371746                       %12,017029
+ONL üçlü, eşik ve kazanç                             %12,076321                       %11,846745
+optimizasyonu
+Dört seviyeli, sabit eşik                            %12,100069                         %11,789675
+Analog, koşullu-ortalama faz                         %11,483683                         %11,327364
+geri beslemesi
+
+
+İyileştirmelerin tek başına ONL’nin yeni matematiksel fiziği olduğunu ileri sürmüyoruz: göz-
+leme erişim, gürültünün kovaryansı ve kalibrasyon işlemleri aynı derecede etkilidir. Sonuç, belirli
+bir yeni hesaplama bütünlüğünün gerçekten çalıştığını gösterir, gerçek kuantum işlemci QEC prob-
+leminin tümüyle çözüldüğünü değil.
+
+
+
+
+               Şekil 1: 17-modlu tek-Omnium modelinde mantıksal hata sonuçları
+
+
+
+2 Kullanılan gerçek kaynak yapıları ve yeni bağlayıcı varsa-
+  yımlar
+ONL / 0.Element başlangıç kaynakları: ONL_Omnium_EN.pdf ile ONL_Research_TR.pdf (2 Aralık
+2026). ONL tanımı:
+
+
+                             ONL = ℝ− ∪ {−0} ∪ {Ω0 } ∪ {+0} ∪ ℝ+ .
+
+Matematiksel realize etme, reel Puiseux cismi 𝐾 = ⋃𝑚≥1 ℝ((𝜀1/𝑚 )), sonlu değerleme halkası 𝐹 ,
+sonsuz küçük ideal 𝔪 ve reel kalıntı 𝐹 /𝔪 ≃ ℝ üzerinden tanımlanır. 𝑞 ∶ 𝐹 → 𝑂 üç merkez etiketini
+koruyan gözlemdir; halka homomorfizması değildir. −0, Ω0 , +0 fiziksel qutrit veya otomatik
+üç ortogonal Hilbert vektörü değildir. İkinci makalede bunlar, kuantum ölçümünün klasik analog
+sonucuna uygulanır.
+
+
+                                                 2
+<PARSED TEXT FOR PAGE: 3 / 12>
+0.Element kaynağı: İlk makalenin etkin skaler alan denklemi:
+
+
+                                 𝜕𝑡2 Ω − ∇2 Ω + 𝑚Ω
+                                                 2
+                                                   Ω + 𝜆Ω Ω3 = 𝐽 .
+Ontolojik ilk durum için 𝑚0 = 0, elektrik yükü 𝑞0 = 0 önerisi, EFT’nin etkin kuadratik kütle para-
+metresinin sıfır olması gerektiği sonucunu doğurmaz. Kütle terimleri birbirine karıştırılmamıştır.
+UST–MASTER17 kaynağı: Dondurulmuş 27 Kasım referansı master17.py ve TEKNIK_RAPOR.md:
+
+                                            1
+                           𝑋 ∈ ℝ17 , 𝑜 = √ (1, … , 1)𝑇 , ΦΩ = 𝑜𝑇 𝑋,
+                                            17
+                                                         𝑁𝑏
+                 𝐿17 = 2𝐼 − 𝑆 − 𝑆 𝑇 ,    𝐵17 (𝜒, 𝛿) =        𝐿 + 𝜋𝑁𝑏 (1 + 𝜒)𝑊𝛿 ,
+                                                        𝑇𝑂𝑚 17
+               2
+            𝑀17   = 𝑚20 𝐼 + 𝜇2 𝐵17
+                                2
+                                   ,    𝑊𝛿 = 𝐶𝑐𝑏 (|𝑞𝛿 ⟩⟨𝑜| + h.c.) + 𝑁𝑏 (|𝑐𝛿 ⟩⟨𝑜| + h.c.),
+                     √
+                 3 − 3 0.0072973525693
+           𝑁𝑏 =           −                   ,    𝐶𝑐𝑏 = 1 − 𝑁𝑏 ,     𝑇𝑂𝑚 = 𝑒−2𝜋𝑁𝑏 𝐶𝑐𝑏 .
+                    2                17
+
+Sektör harmonikleri kaynaktaki işaretle 𝑞𝛿 (𝑗) = √2/17 cos(2𝜋𝑗/17−𝛿) ve 𝑐𝛿 (𝑗) = √2/17 cos(4𝜋𝑗/17−
+2𝛿) olarak alınmıştır. Özgün UST kanonik dörtlü terimi 𝜆𝑋 ∑𝑗 𝑋𝑗4 /4 korunmuştur; çıkarılıp
+başka bir quartic biçimiyle değiştirilmemiştir. UST’nin önce iptal edilmiş Floquet gölge/üç
+fermiyon nesli modeli kullanılmamış; altın oran parametresi eklenmemiştir.
+Yeni test tanımları: (i) 0.Element ile UST Omnium’u tek alan olarak Ω = ΦΩ = 𝑜𝑇 𝑋 özdeşleştir-
+mesi; (ii) ilk 0.Element makalesinin kübik dinamiği için, mevcut UST EFT’ye yeni 𝜆Ω Ω4 /4 terimi;
+(iii) termal kuantum çevresinin belirli rejiminde klasik Gauss faz değişkenleriyle yaklaştırılması;
+(iv) üç kübitin seçilmiş üç 17-mod koordinatına Z tipi faz kuplajı; (v) çevre fazını kısmen ölçen ek fi-
+ziksel sensör. (iii)–(v) mevcut kaynak belgelerde belirlenmiş deneysel yasalar değildir. Bu
+varsayımların işlevi hangi niceliklerin ölçülmesi gerektiğini ve matematiksel sonucu belirlemektir.
+
+
+3 17-mod + Omnium + üç dinamik koordinat: tek eylem
+Düz uzay-zamanda ve ℏ = 𝑐 = 1 birimlerinde, QEC açısından seçilmiş skaler sektörü tek eylemle
+temsil ediyoruz:
+
+
+                            1         𝑓2       𝑓2      𝑓𝜒2
+                  𝑆 = ∫ 𝑑𝑡 { 𝑋̇ 𝑇 𝑋̇ + 𝛿 𝛿 2̇ + 𝜃 𝜃2̇ + 𝜒̇ 2 − 𝑉 (𝑋, 𝛿, 𝜃, 𝜒)} ,
+                            2          2        2       2
+
+
+                            1                 𝜆 16      𝜆
+                                  2
+                         𝑉 = 𝑋 𝑇 𝑀17 (𝜒, 𝛿)𝑋 + 𝑋 ∑ 𝑋𝑗4 + Ω (𝑜𝑇 𝑋)4
+                            2                  4 𝑗=0     4
+                               + 𝜆𝜒 𝜒2 (1 − 𝜒)2 + Λ4lock [1 − cos(17𝛿 − 4𝜃)].
+
+Kaynak UST’nin daha geniş EFT’sinde Higgs, genel görelilik, gauge alanları ve eğrilik terimleri
+de vardır. Bu türetim onların tam varyasyonunu hesaplamaz; fiziksel QEC alt sektörünün
+kontrol edilebilir, sonlu-dinamik etkili sınırını çözer. 𝜆Ω ek terimdir; 𝜆𝑋 mevcut kaynaktan-
+dır.
+Ω̄ = 𝑜𝑇 𝑋 tanımıyla Euler–Lagrange denklemleri:
+
+                                𝑋̈ + 𝑀17
+                                      2
+                                         𝑋 + 𝜆𝑋 𝑋 ∘3 + 𝜆Ω Ω̄ 3 𝑜 = 0,
+
+
+
+
+                                                   3
+<PARSED TEXT FOR PAGE: 4 / 12>
+                                    1
+                        𝑓𝛿2 𝛿 ̈ = − 𝑋 𝑇 (𝜕𝛿 𝑀17 2
+                                                   )𝑋 − 17Λ4lock sin(17𝛿 − 4𝜃),
+                                    2
+                        𝑓𝜃2 𝜃 ̈ = 4Λ4lock sin(17𝛿 − 4𝜃),
+                                    1
+                        𝑓𝜒2 𝜒̈ = − 𝑋 𝑇 (𝜕𝜒 𝑀17   2
+                                                   )𝑋 − 2𝜆𝜒 𝜒(1 − 𝜒)(1 − 2𝜒).
+                                    2
+Matris türevleri doğrudan ve kapalı biçimde elde edilir:
+
+                         2
+                     𝜕𝑎 𝑀17 = 𝜇2 [𝐵17 (𝜕𝑎 𝐵17 ) + (𝜕𝑎 𝐵17 )𝐵17 ], 𝑎 ∈ {𝜒, 𝛿},
+
+                        𝜕𝜒 𝐵17 = 𝜋𝑁𝑏 𝑊𝛿 ,          𝜕𝛿 𝐵17 = 𝜋𝑁𝑏 (1 + 𝜒)𝜕𝛿 𝑊𝛿 .
+
+Bu türetim, matrisler birbirleriyle komüte etmese bile geçerlidir; yanlış biçimde 𝜕𝑎 𝐵 2 = 2𝐵𝜕𝑎 𝐵
+varsayılmamıştır.
+
+
+4 Kuantum çevresinin                        doğrusallaştırılması                  ve   Gaussian
+  Hartree kapanımı
+17 alanı ortalama ve dalgalanmaya ayırıyoruz: 𝑋 = 𝑞 + 𝜉 , 𝔼𝜉 = 0, 𝑄 = 𝔼(𝜉𝜉 𝑇 ). Ortalama Omnium
+Ω̄ = 𝑜𝑇 𝑞 , varyansı 𝑣 = 𝑜𝑇 𝑄𝑜.
+Gauss Wick özdeşliğinden:
+
+
+                                   𝔼[𝑋𝑗4 ] = 𝑞𝑗4 + 6𝑞𝑗2 𝑄𝑗𝑗 + 3𝑄2𝑗𝑗 ,
+
+                                  𝔼[(𝑜𝑇 𝑋)4 ] = Ω̄ 4 + 6Ω̄ 2 𝑣 + 3𝑣2 .
+Bunların beklenti enerjisinde varyasyonu, aynı anda ortalama alan kuvvetini ve dalgalanma Hes-
+sian’ını belirler:
+
+                              2
+                     𝑞 ̈ = − 𝑀17                                             ̄
+                                 𝑞 − 𝜆𝑋 (𝑞 ∘3 + 3𝑞 ∘ diag(𝑄)) − 𝜆Ω (Ω̄ 3 + 3Ω𝑣)𝑜,
+                  𝐾(𝑡) = 𝑀 2 + 3𝜆 diag(𝑞 2 + 𝑄 ) + 3𝜆 (Ω̄ 2 + 𝑣)𝑜𝑜𝑇 .
+                            17       𝑋         𝑗        𝑗𝑗    Ω
+
+
+Burada ∘ bileşen bazında çarpımdır. Hareketli 𝜒, 𝛿 denklemlerinde 12 𝑋 𝑇 𝑀𝑎 𝑋 yerine zorunlu ola-
+rak
+
+                                         1 𝑇
+                                           [𝑞 𝑀𝑎 𝑞 + Tr(𝑀𝑎 𝑄)]
+                                         2
+geçer; aksi halde geri-tepme hesabı eksik kalır. Dalgalanmaların temel matris propagatörleri:
+
+
+      𝐹 ̈ + 𝐾(𝑡)𝐹 = 0, 𝐹 (0) = 𝐼, 𝐹 ̇ (0) = 0;                                      ̇ = 𝐼.
+                                                        𝐺 ̈ + 𝐾(𝑡)𝐺 = 0, 𝐺(0) = 0, 𝐺(0)
+Böylece 𝜉(𝑡) = 𝐹 (𝑡)𝜉(0) + 𝐺(𝑡)𝜋(0) ve
+
+                                    𝑄(𝑡) = 𝐹 𝑄0 𝐹 𝑇 + 𝐺𝑃0 𝐺𝑇 .
+
+İlk termal kapanım 𝑃0 = 𝑇𝑏 𝐼 ve 𝑄0 = 𝑇𝑏 𝐾(0)−1 , kendi Gaussian öz-tutarlılık denklemi çözü-
+lerek başlatılır. Bu başlangıç, ONL’nin herhangi bir sıfıra bölme işlemini gerektirmez. 𝑄0 ve 𝐾(0)
+pozitif tanımlı olarak denetlenmiştir.
+
+
+
+
+                                                    4
+<PARSED TEXT FOR PAGE: 5 / 12>
+5 Toplam enerji korunumunun doğrudan testi
+Gaussian beklenti enerjisi (kanonik faz kinetikleri ve potansiyellerle birlikte):
+
+
+                   1        1      1             1
+                𝐸 = ‖𝑞‖̇ 2 + Tr 𝑃 + 𝑞 𝑇 𝑀17
+                                          2
+                                            𝑞 + Tr(𝑀17  2
+                                                          𝑄)
+                   2        2      2             2
+                     𝜆                              𝜆
+                    + 𝑋 ∑(𝑞𝑗4 + 6𝑞𝑗2 𝑄𝑗𝑗 + 3𝑄2𝑗𝑗 ) + Ω (Ω̄ 4 + 6Ω̄ 2 𝑣 + 3𝑣2 )
+                        4 𝑗                          4
+                          1
+                      +      ∑ 𝑓 2 𝑎2̇ + 𝜆𝜒 𝜒2 (1 − 𝜒)2 + Λ4lock [1 − cos(17𝛿 − 4𝜃)].
+                          2 𝑎=𝛿,𝜃,𝜒 𝑎
+
+Bu fonksiyonun türevi, aynı Gauss–Hartree kapanımındaki hareket denklemlerine göre özdeş ola-
+rak sıfırdır. Fiziksel sistemde ısı üretiminin de sıfır olduğu iddiası değildir: çözüm, dissipatif
+kanal eklenmemiş kapalı etkin sistemin enerjisinin korunduğunu gösterir.
+11 ayrı örnek zaman noktasındaki maksimum göreli sapma 𝜆Ω = 0 için 7.64 × 10−11 , 𝜆Ω = 1 için
+2.70 × 10−11 . Kanonik matris koşulu ‖𝐹 𝑇 𝐺 ̇ − 𝐹 ̇ 𝑇 𝐺 − 𝐼‖ ise son anda sırasıyla 2.91 × 10−11 ve
+2.66 × 10−11 düzeyindedir. Bütün 𝐾 ve 𝑄 özdeğerleri test boyunca pozitif kalmıştır.
+
+
+
+
+                     Şekil 2: Hesap boyunca toplam enerji korunum denetimi
+
+
+
+6 17-mod dinamiğinden gürültü korelasyonlarına kesin ge-
+  çiş
+Üç verisel kübitin fiziksel çevresi olarak 17-modlu alandan seçilmiş üç koordinat 𝑅𝜉 = (𝜉0 , 𝜉1 , 𝜉4 )𝑇
+kullanılıyor. Bunlara bağlı koşullu Z-tipi fiziksel etkileşim:
+
+
+                                    𝜂 3
+                          𝐻int (𝑡) = ∑ 𝑍𝑖 𝜉𝑠𝑖 (𝑡),       (𝑠1 , 𝑠2 , 𝑠3 ) = (0, 1, 4).
+                                    2 𝑖=1
+
+𝜂 gözlemsel olarak belirlenmemiş bir yeni kuplajdır. Faz birikimi:
+
+                                                     𝑇
+                                         𝜙𝑖 = 𝜂 ∫ 𝜉𝑠𝑖 (𝑡) 𝑑𝑡.
+                                                 0
+
+
+
+                                                     5
+<PARSED TEXT FOR PAGE: 6 / 12>
+             𝑇
+                          ̄ ) = ∫𝑇 𝐺(𝑡)𝑑𝑡 olduğunda kovaryans matrisi:
+𝐹 ̄ (𝑇 ) = ∫0 𝐹 (𝑡)𝑑𝑡 ve 𝐺(𝑇     0
+
+                                                         ̄ 𝐺𝑇̄ ] 𝑅𝑇 .
+                               Σ = 𝜂2 𝑅 [𝐹 ̄ 𝑄0 𝐹 ̄ 𝑇 + 𝐺𝑃 0
+
+
+Burada bağımsız hata olasılığı veya Gaussian korelasyon katsayısı uydurulmamıştır: se-
+çilmiş başlangıç koşulları altındaki 17-modlu hareket denklemlerinden türetilmiştir. Fiziksel Z
+kuplajının kendisi ise deneysel olarak doğrulanmamış test hipotezidir.
+𝜆Ω = 1, 𝜂 = 4.2 için:
+
+                               1.457320 0.793427 −0.200898
+                         Σ = ( 0.793427 1.484027 −0.195983) .
+                              −0.200898 −0.195983 1.603296
+
+Bütün özdeğerler pozitiftir: 0.677095, 1.500272, 2.367274. Bunun anlamı matematiksel olarak
+geçerli Gauss kovaryansıdır; bu değerlerin herhangi bir şirketin kübitlerinden ölçüldüğü anlamına
+gelmez.
+
+
+
+
+               Şekil 3: Kübit fazlarının kovaryansından türeyen korelasyon matrisi
+
+
+
+7 Rastgele üniter kuantum kanalı, süperpozisyon ve dolanık-
+  lık
+𝑈𝜙 = exp[−𝑖 ∑𝑖 𝜙𝑖 𝑍𝑖 /2] bir üniter operatördür. Sürekli fazlardan oluşan fiziksel açık sistem ka-
+nalı:
+
+
+                               ℰ𝑇 (𝜌) = ∫ 𝒩(𝜙; 0, Σ)𝑈𝜙 𝜌𝑈𝜙† 𝑑3 𝜙.
+                                         ℝ3
+
+
+
+
+                                                 6
+<PARSED TEXT FOR PAGE: 7 / 12>
+Pozitif ve normlu Gaussian olasılık ölçüsüne göre üniter kanalların karışımı olduğundan ℰ𝑇 tam
+pozitif ve iz koruyandır (CPTP). Bu, iç tutarlılık denetimidir. Z bazındaki 𝑧, 𝑧 ′ ∈ {−1, +1}3
+koherensleri:
+
+                                                          1
+                       ⟨𝑧|ℰ𝑇 (𝜌)|𝑧 ′ ⟩ = ⟨𝑧|𝜌|𝑧 ′ ⟩ exp [− (𝑧 − 𝑧 ′ )𝑇 Σ(𝑧 − 𝑧 ′ )] .
+                                                          8
+Dolayısıyla kuramın çevre etkisi, süperpozisyon ve dolanıklık üzerinde açık biçimde hesaplanmak-
+tadır. Gaussian klasik yakınsımaya geçişte tam kuantum banyo komütatöründen gelebilecek indük-
+lenmiş 𝑍𝑍 fazları ve gerçek ölçüm geri-etkileri bu sürümde yoktur. Bu açık sınırlama nedeniyle
+tamamlanmış kuantum alan teorisi denilemez.
+
+
+8 Üç-kübit ideal faz kodunun kesin düzeltilebilirlik hesabı
+Kod sözcükleri |0𝐿 ⟩ = | + ++⟩, |1𝐿 ⟩ = | − −−⟩; stabilizatörler 𝑋1 𝑋2 ve 𝑋2 𝑋3 . Bu kod yalnız
+Z-tip hata ailesini düzeltir, genel Pauli kanallarına karşı [[3, 1, 3]] tam kodu değildir.
+𝑃 kod projektörü, 𝐸𝑎 ∈ {𝐼, 𝑍1 , 𝑍2 , 𝑍3 } için:
+
+                                           𝑃 𝐸𝑎† 𝐸𝑏 𝑃 = 𝑐𝑎𝑏 𝑃 .
+
+Doğrudan 8×8 matris hesabında maksimum sayısal skaler-artık 3.09 × 10−17 . Aynı sendromu pay-
+laşan 𝑍1 ile 𝑍2 𝑍3 için 𝑍1 𝑍2 𝑍3 kodda mantıksal 𝑋𝐿 etkisi oluşturur; bu yeni bir ONL üçlüsüyle,
+yeni ölçüm bilgisi olmadan ayırt edilemez.
+Her gerçekleşen faz için 𝑐𝑗 = cos(𝜙𝑗 /2) ve 𝑠𝑗 = sin(𝜙𝑗 /2) alınırsa ideal geri kazanımdan sonra
+mantıksal entanglement fidelity:
+
+                                                          3
+                                     𝐹𝑒 (𝜙) = ∏ 𝑐𝑗2 + ∑ 𝑠2𝑖 ∏ 𝑐𝑗2 .
+                                                𝑗        𝑖=1    𝑗≠𝑖
+
+
+Üçlü çarpım özdeşliği:
+
+
+                                 1 1 3        1
+                         𝐹𝑒 (𝜙) = + ∑ cos 𝜙𝑖 − cos 𝜙1 cos 𝜙2 cos 𝜙3 .
+                                 2 4 𝑖=1      4
+
+Gaussian karakteristik fonksiyonuyla tam integrasyon:
+
+
+                                    1 1              1            𝑇
+                         𝐹𝑒 (Σ) =    + ∑ 𝑒−Σ𝑖𝑖 /2 −       ∑ 𝑒−𝑠 Σ𝑠/2 .
+                                    2 4 𝑖           32 𝑠∈{−1,+1}3
+
+𝑝𝐿 = 1 − 𝐹𝑒 tanımı bu kod ve geri-kazanım için geçerlidir. Gaussian kaynak ile korelasyonlu
+kuantum kanalının aynı hesabı doğru şekilde kullanıldığına dikkat edilmelidir: bağımsız Pauli yak-
+laşımıyla Σ𝑖𝑗 terimleri sıfırlanırsa fiziksel bilgi kaybolur.
+
+
+9 Diferansiyel/limit hesabı: Korelasyonların dördüncü dere-
+  celi etkisi
+‖Σ‖ → 0 olduğunda Taylor–Wick hesabı:
+
+                                     1
+                              𝑝𝐿 =      ∑ (Σ Σ + 2Σ2𝑖𝑗 ) + 𝑂(‖Σ‖3 ).
+                                     16 𝑖<𝑗 𝑖𝑖 𝑗𝑗
+
+
+                                                     7
+<PARSED TEXT FOR PAGE: 8 / 12>
+Bir faz süresi 𝑇 için Σ = 𝑂(𝑇 2 ) olduğundan ideal tek-faz-hata düzeltmede kısa süreli ilk hata
+𝑂(𝑇 4 ) olur. Bu kestirimin sınırı vardır: büyük fazlarda dördüncü dereceli yaklaşım artık güvenilir
+değildir ve tam Gaussian integrali kullanılmalıdır.
+Örneğin seçilmiş fiziksel modelde 𝜂 = 1.0 için sensörsüz 𝑝𝐿 : 𝜆Ω = 0 modelinde 0.0018267491,
+𝜆Ω = 1 modelinde 0.0015541209. Bu sonuçlar boyutsuz kuplajla ölçeklenmiştir; bunları doğrudan
+gerçek donanım hata yüzdelerine çeviremeyiz.
+
+
+
+
+                             Şekil 4: Farklı faz kuplajı için hata duyarlılığı
+
+
+
+10 ONL’nin üç sıfır etiketi ve Bayes geri beslemesinin doğru-
+   sal olmayan çözümü
+Fiziksel yan sensör testi:
+
+
+                      𝑌 = ℎ𝑇 𝜙 + 𝜖, ℎ = (1/3, 1/3, 1/3)𝑇 ,          𝜖 ∼ 𝒩(0, 𝜎𝑠2 ).
+
+𝜎𝑌2 = ℎ𝑇 Σℎ + 𝜎𝑠2 , 𝐶 = Σℎ, 𝛽 = 𝐶/𝜎𝑌2 için posterior:
+
+                                                                       𝐶𝐶 𝑇
+                              𝔼(𝜙 ∣ 𝑌 = 𝑦) = 𝛽𝑦,         Σpost = Σ −        .
+                                                                        𝜎𝑌2
+
+ONL gözlem haritası ve koşula bağlı Kaynak Sayısı merkezi:
+
+
+                                                  ⎧ −0, 𝑌 < 𝑎,
+                                                  {
+                                    𝑄𝑎,𝑏 (𝑌 ) =     Ω0 , 𝑎 ≤ 𝑌 ≤ 𝑏,
+                                                  ⎨
+                                                  {
+                                                  ⎩+0, 𝑌 > 𝑏.
+Optimizasyon simetrik gürültüde 𝑎 = −𝑡, 𝑏 = 𝑡 seçimiyle başladı. Daha genel cihaz kalibrasyo-
+nunda ONL’nin 𝑁𝑠 = (𝑎 + 𝑏)/2 gözlem merkezi duruma bağlı taşınabilir. Kategori 𝑘 için Gaussian
+sansürlü ortalama:
+
+                                              𝜑(𝑙𝑘 /𝜎𝑌 ) − 𝜑(𝑢𝑘 /𝜎𝑌 )
+                                   𝑦𝑘̄ = 𝜎𝑌                           .
+                                              Φ(𝑢𝑘 /𝜎𝑌 ) − Φ(𝑙𝑘 /𝜎𝑌 )
+
+
+
+                                                     8
+<PARSED TEXT FOR PAGE: 9 / 12>
+𝜑 standart normal yoğunluk, Φ kümülatif dağılımdır. Sınırlı faz geri beslemesi 𝜙𝑘̂ = 𝑔𝛽 𝑦𝑘̄ ; 𝑔
+ve eşik 𝑡 mantıksal hata olasılığına göre sayısal olarak optimize edilmiştir. Bu, yalnızca 𝔼[𝜙|𝑄]
+yaklaşımından daha genel bir tek-kazançlı politika sağlar.
+Tam bin integrali Monte Carlo tahminine bağlı değildir. Her 𝑠 ∈ ℝ3 için:
+
+                                  𝑇
+                          𝔼 [𝑒𝑖𝑠 𝜙 1𝑙<𝑌 <𝑢 ]
+                                  𝑇            𝑢 − 𝑖𝑠𝑇 𝐶        𝑙 − 𝑖𝑠𝑇 𝐶
+                              = 𝑒−𝑠 Σ𝑠/2 [Φ(             ) − Φ(           )] .
+                                                  𝜎𝑌               𝜎𝑌
+                      𝑇   ̂
+Bin düzeltmesinin 𝑒−𝑖𝑠 𝜙𝑘 çarpanıyla, önceki 𝐹𝑒 ifadesi tek adımda kesin olarak hesaplanmıştır.
+ONL sembollerinin isimleri integralde yer almaz; etki, bölge sınırı ve koşullu karar fonksiyonundan
+gelir.
+Önemli negatif denetim: Düşük kuplajda sabit 𝑡 = 0.35 ONL üçlü okuma ikiliden daha kötü
+olabilmektedir. Örneğin 𝜆Ω = 1, 𝜂 = 1.0 durumunda ikili 𝑝𝐿 = 0.0011572990, ONL üçlü sabit eşik
+0.0011886246. Sabit üçlü yöntem ancak yaklaşık 𝜂 > 1.1564 olduğunda bu seçilmiş modelde ikili-
+den iyi hale gelir. Dolayısıyla uyarlanabilir eşik ve hatta gerektiğinde ikiliye dönme, teknik
+zorunluluktur; üç sembolün özü gereği daima üstünlük iddiası yanlıştır.
+
+
+11 Bağımsız simülasyon ve sayısal hata denetimi
+İki ayrı uygulamada bulunan denklemler, üçüncü bir programla yeniden örneklenmiştir. 250.000
+bağımsız Gauss faz ve sensör örneğiyle hesaplanan entanglement fidelity için sapmalar tüm vaka-
+larda 1.1 standart hatadan küçüktür. Kullanılan rastgele başlangıç ve bütün parametreler Python
+ve JSON dosyalarında bulunmaktadır.
+
+Denetim                                                  Gözlenen
+17 halkalı Laplasyenin tam rankı                         16; tek düzgün sıfır mod
+        2
+rank 𝑀17  test aralığında                                17; pozitif
+Örneklem/kesin Gauss karşılaştırması                     En büyük mutlak 𝑧 skoru yaklaşık 1.10
+Gaussian kovaryans pozitifliği                           Bütün test modellerinde sağlandı
+Tam enerji 𝐸(𝑡) denetimi                                 En büyük göreli sapma 7.64 ⋅ 10−11
+Symplektik Wronskiyen                                    ≲ 3 ⋅ 10−11
+İdeal üç-kübit Z hata ailesi Knill–Laflamme              ≈ 3.09 ⋅ 10−17
+
+
+Bu sonuçlar algoritma ve belirli matematiksel model için güçlü iç sayısal denetim sağlar. Deney-
+sel doğrulama veya tam fizik teorisi ispatı yerine geçmez.
+
+
+12 Matematiksel engellerin türetilmesi ve başarısız model-
+   lerin elenmesi
+A. Omnium’u iki kez sayma: Ayrı 0.Element alanı ile UST’nin 𝑜𝑇 𝑋 modunu bağımsız yazmak yeni
+bir parçacık/serbestlik derecesi ekler; eşdeğerlik koşulu gösterilmeden tek alan kabul edilemez.
+Bu nedenle nihai model Ω = 𝑜𝑇 𝑋 özdeşliğini kullanır. Ayrı iki-alanlı tanımla yapılan alternatif
+hesaplar farklı ve hatta ters eğilim üretti; ana fiziksel sonuç olarak seçilmemiştir.
+B. Korunan Fourier altuzayı, çevresel DFS değildir: Üçüncü harmonik ikilisinin projektörü 𝑃3
+için [𝐵17 , 𝑃3 ] ≃ 0 olmasına rağmen yerel site operatörü 𝐷0 = |0⟩⟨0| sıkıştırıldığında
+
+                                      spec(𝑃3 𝐷0 𝑃3 |𝒞 ) = {0, 2/17}.
+                                                     3
+
+
+Skaler olmayan bu sonuç, yerel hata karşısında Knill–Laflamme korumasının sağlanmadığını ispat-
+lar. ONL_UST_0Element_QEC_dogrulama_ve_nogo.py ile yeniden üretilebilir.
+
+
+
+                                                     9
+<PARSED TEXT FOR PAGE: 10 / 12>
+C. Sendromda görünmeyen mantıksal hata: 𝑍1 ile 𝑍2 𝑍3 aynı sendromu verebilir ve çarpımları
+kod üzerinde mantıksal 𝑋𝐿 olur. Üç ONL etiketi, hiç ölçülmeyen fiziksel bilgiyi üretip bu dejene-
+rasyonu yok edemez.
+D. Bilgi işleme sınırı: 𝑄(𝑌 ) deterministik nicemleme olduğundan
+
+
+                                       𝐼(𝐿; 𝑄(𝑌 )) ≤ 𝐼(𝐿; 𝑌 )
+zorunludur. Yalnız ONL isimleriyle tam analog Bayes yönteminden daha yüksek bilgi çıkmaz. Aynı
+ham veriyi kullanan optimal analog karar, ONL’nin bir avantajı varsa onu da taklit edebilir. Somut
+katkı; bellek, gecikme, enerji gibi kısıtlar altında daha iyi kaynak-performans dengesi olabilir.
+E. Tek sensörün eksikliği: Gürültü kovaryansı üç bağımsız pozitif özdeğere sahipken tek skaler
+sensör 𝑌 , gürültülü ölçümde bütün üç fazı kesin biçimde geri kazanamaz. Σpost = Σ − 𝐶𝐶 𝑇 /𝜎𝑌
+                                                                                            2
+
+genel olarak tam ranklıdır. Teorik mutlak sıfır hata garantisi yoktur.
+F. Isı/termodinamik: Termal 𝑇𝑏 burada boyutsuz klasik başlangıç kovaryansı parametresidir. Ha-
+miltonyenin enerji koruması 4 K kriyojenik güç tüketimini hesaplamaz. Açık sistemde ayrı soğutma
+maliyeti, taşıma fononları, ölçüm akımı ve reset bilgisi gerektiği için ısı tasarrufu sonucunu çıkar-
+madık.
+
+
+13 Relativistik zaman ve hız–kütle denkleminin yeri
+Standart özel görelilik için
+
+
+               𝐸 2 = 𝑝2 𝑐2 + 𝑚2 𝑐4 , 𝑝 = 𝛾𝑚𝑣, 𝛾 = (1 − 𝑣2 /𝑐2 )−1/2 , 𝑑𝜏 = 𝑑𝑡/𝛾.
+Kodun maruz kaldığı fiziksel süre hareketli laboratuvarın öz-zamanına bağlıysa, aynı koordinat
+süresi 2.25 altında 𝑣 = 0.8𝑐 karşılaştırması için 𝜏 = 1.35 olur. Bu koşullu modelde, 𝜆Ω = 1
+için sensörsüz mantıksal hata 0.182954 yerine 0.066940; ONL üçlü geri beslemeli hata yaklaşık
+0.042979 çıkar. Bu, fiziksel işlemciyi hızlandırmanın yararını göstermez; maruz kalma süresi
+değiştirilmiş iki ayrı dünya çizgisinin kıyaslamasıdır. Aynı öz-zaman ve aynı fiziksel gürültü
+koşulunda özel görelilikten ek hata azaltma çıkmaz. 0.Element’in ontolojik sıfır kütlesi, 𝑚(𝑣) için
+yeni bir yasayı gerektirmez.
+
+
+14 ONL kaynak-sayı topolojisi, limitler ve hesaplama kesin-
+   liği
+ONL’nin −0, Ω0 , +0 ayrımı, sayısal gözlemin merkezde farklı tek-yönlü limitlerini saklayabilir.
+UST/QEC kanalına kuantum genlikleri arasında üç yeni skaler olarak doğrudan eklenme-
+miştir; bu, ONL kaynağındaki toplama/dağılma engellerini de önler. Puiseux 𝜀 temsili bir eşik
+değişiminin asimptotik hesabını düzenlemek için kullanılabilir:
+
+                                                           1
+                           𝑃𝐿 (𝑡 + 𝜀) = 𝑃𝐿 (𝑡) + 𝑃𝐿′ (𝑡)𝜀 + 𝑃𝐿″ (𝑡)𝜀2 + ⋯ .
+                                                           2
+Risk optimumunda 𝑃𝐿′ (𝑡∗ ) = 0 ve ilk parametre duyarlılığı 𝜀2 mertebesindedir. Bu hesap, ONL’nin
+alternatif limit/yön notasyonuyla uyumludur ama tek başına yeni diferansiyel cebir teoremi
+değildir. ONL’deki 𝑓𝑛 (𝑥) = 1/(𝑥 − 𝑛) projektif kaynak temsili de standart aritmetikte 𝑛 = ∞
+veya sıfıra bölme için yeni tanım üretmez. Aritmetik düzeyde ileri bir QEC iddiası için, aynı işlemsel
+girdi/çıktıyla daha iyi kararlılık veya karmaşıklık ispatı gerekir.
+
+
+15 Kaynak literatür: 615 arXiv başlığının fiziğe göre eşlen-
+   mesi
+Kullanıcının arxqec.txt dosyasından üretildiği daha önce doğrulanmış 615 satırlık ONL_UST_QEC_615_fizik_ma
+envanteri kullanıldı: 552 quant-ph birincil kategori, 63 başka birincil kategori; önceki otomatik
+
+
+                                                 10
+<PARSED TEXT FOR PAGE: 11 / 12>
+anlam sınıflamasında 550 doğrudan QEC olası, 55 dolaylı, 10 eşsesli/başka anlamdaki kayıt. Bu
+otomatik sayılar tam metin hakem değerlendirmesi değildir. Parçacık fiziği ve hep-th gibi
+kategoriler bağlantı potansiyeli açısından korunmuştur.
+Modelin somut fiziksel problemine en güçlü bağlantıyı veren yayınlar:
+
+                                                                    Bu rapordaki doğrudan
+arXiv                             Makalenin ana problemi            matematiksel karşılığı
+2604.18968                        Sürekli kuantum çevresi /         𝑄(𝑡), Σ𝑖𝑗 ve zaman bağımlı faz
+                                  Caldeira–Leggett                  kanalı
+2606.19848                        Pauli-ötesi açık sistemden        𝐻int → ℰ𝑇 → 𝑃𝐿 zinciri
+                                  sendrom istatistiği
+2607.22503                        Korelasyonlu koherent Z           Σ2𝑖𝑗 mantıksal hata katkısı
+                                  hataları
+2611.21578                        Gerçek donanımda zamansal         17-modlu zamana bağlı
+                                  korelasyon                        eşzamanlı evrim
+2611.40533                        Non-Markov gürültüye              Geçmişe göre ONL eşiği/geri
+                                  uyarlama                          kazanım seçimi
+2611.26395                        Non-binary hata dedektörü         Üçlü çıktı ve çok-sembollü
+                                  modeli                            rekabetçi çözümleme
+2608.01939                        Gerçek ölçüm ayırıcılarının       𝑌 sensörü ve klasik
+                                  performansı                       nicemleme modeli
+2611.30676                        İyon hareketi/ısı ve QEC          Enerji maliyetinin eksik
+                                                                    fiziksel ayağı
+2611.15887                        Petz geri kazanım ve cebirsel     QEC’nin fiziksel bilgi
+                                  kuantum alanı                     geri-kazanım koşulları
+2608.03944                        Çevreye bilgi yayılımıyla QEC     İlişkisel ölçüm bilgi
+                                  sınırı                            sınırlamaları
+2611.35242                        Deneysel mantıksal qutrit         Üç klasik ONL etiketi ile
+                                                                    kuantum qutrit farkı
+2611.38575                        Enerji-silme / kontrol            Enerji ve ek ölçüm maliyeti
+                                  politikaları                      için gerçek donanım hedefi
+2611.31445                        Quarkonium Energy                 Eşsesli QEC; parçacık fiziği
+                                  Correlators                       korelasyon matematiği dolaylı
+2606.02137                        Sonlu halkalar ve QEC             ONL aritmetiği/kod cebiri
+                                                                    sınırı
+
+
+Alanların tamamı bağlamdadır, ancak 615 makalenin tüm ispatlarının tek tek bu raporda de-
+netlendiği iddia edilmemektedir. Özgün hesap için tam fiziksel türetimi sağlayan alt problemler
+seçilmiştir; bütün bibliyografik kayıtlar CSV’de korunur.
+
+
+16 Enerji–hata–maliyet optimizasyonu ve kaynak sınırı
+ONL’nin optimize edilen eşiği 𝜆Ω = 0 için yaklaşık 𝑡∗ = 0.627585, 𝜆Ω = 1 için 𝑡∗ = 0.565394
+(seçilmiş tek-parametreli eşik ailesi ve kazanç aralığı içinde). İkinci durumda üçlü karar ile ikili
+karar farkı
+
+
+                           0.128471156 − 0.118467448 = 0.010003708
+mantıksal-hata olasılığıdır. Göreli iyileşme yaklaşık %7.7867. Bu farkın daha fazla klasik veri ma-
+liyetiyle karşılaştırılması gerekir: eş olasılıklı üç sembolün ideal kod uzunluğu log2 3 ≃ 1.584963
+bittir, ikili işaretin 1 bitine karşı ek 0.584963 bit. Tüm sembollerin gerçek dağılımı eşit değildir;
+bu yalnız kapasite üst sınırı üzerinden yapılan kaba bir maliyet ölçeğidir.
+Örnek fonksiyon:
+
+
+                               𝐽 = 𝑃𝐿 + 𝛼𝐵 + 𝛽𝑡decoder + 𝛾𝐸control ,
+
+
+
+                                                 11
+<PARSED TEXT FOR PAGE: 12 / 12>
+bütün maliyetler uygun birim veya normalizasyonda tutulmalıdır. Diğer maliyetler eşit varsayılırsa,
+𝛼 için yaklaşık 0.010003708/0.584963 ≃ 0.01710 mantıksal-hata birimi/ek-bit eşiğinin üstünde
+üçlü çözümleme bu kaba hedef fonksiyonunda seçilmeyecektir. Bu bir para/ısı tahmini değil,
+bellek maliyeti duyarlılık hesabıdır.
+
+
+17 Hangi problem çözüldü, hangisi çözülmedi?
+Çözülen matematiksel problem: Seçilmiş bir etkin modelin tüm 17 alan bileşeni, UST’nin dina-
+mik üç faz/kuplaj koordinatı, yerel ve Omnium quartic etkileşimleri, Gaussian alan geri-tepmesi,
+kuantum gürültü kovaryansı ve ONL’nin üçlü klasik gözlem/geri beslemesi için birleşik, enerji-
+koruyan, sayısal olarak bağımsız doğrulanmış bir çözüm üretildi. Birçok eski ayrı simülasyo-
+nun yerini tek bir durum vektörü ve tek olasılık hesabı aldı.
+Kaynaklardan türetilmeyen ama uygulamada kullanılan: Gerçek QPU üzerindeki 0.Element–
+kübit kuplajı 𝜂 , sensörün hangi alan değişkenini ölçtüğü ve sensör gürültüsü, 17 iç modun fiziksel
+çip uzayına eşlenmesi. Bu nicelikler deneysel kalibrasyon gerektirir.
+Hâlâ açık fizik: Tam kuantize çevre ve kuantum geri-etkisi, gerçek cihazda Pauli-dışı ve genlik-
+sönümleme/kaçak hata kanalları, tam devre düzeyinde kapı/ölçüm/reset kusurları, tüm GR+QFT
+döngüleri, enerji/ısı maliyeti, evrensel eşik ve fault-tolerant ölçeklenme. Bunların çözüldüğü iddi-
+asına karşı geçerli herhangi bir sayısal kanıt üretilmedi.
+Bilimsel hüküm: ONL, UST ve 0.Element yapılarının QEC hesaplarına yerleştirilmesi matema-
+tiksel olarak mümkün ve seçilmiş koşullarda mantıksal hata azaltımı sağlayan birleşik hesap
+elde edildi. Ancak kazanımın ONL’nin üç adlandırılmış etiketine özgü yeni fizik, 0.Element’in de-
+neysel varlığı veya 17 sayısına özgü evrensel koruma olduğu henüz kanıtlanmış değildir. Yeni ve
+sınanabilir ana çıktı, 17-modlu fiziksel dinamikten QEC mantıksal hata olasılığına uzanan
+kapalı hesaplama zinciri ve bu zincirin bağımsız tutarlılık denetimidir.
+
+
+18 Dosyalar ve yeniden üretim
+ONL_UST_0Element_QEC_TAM_BIRLESIK_HARTREE_2026_12_05.py: nihai tek-Omnium, bütün 17-mod
+ve 𝛿, 𝜃, 𝜒 için eşzamanlı Hartree çözümleyici. ONL_UST_0Element_QEC_entegre_turetim_hesap.py:
+Gaussian kuantum kanalı ve ONL nicemleyicisinin tam kompleks-normal integral hesabı.
+ONL_UST_0Element_QEC_TAM_BIRLESIK_EK_DENETIM.py:        bağımsız Monte Carlo, düşük-gürültü
+limiti ve sensör gürültüsü taraması. ONL_UST_0Element_QEC_dogrulama_ve_nogo.py: KL, 17-
+mod yerel DFS engeli, göreli saat karşılaştırması. JSON/CSV dosyaları bütün örnek sayıları,
+parametreleri, rasgele tohumları ve matrisleri içerir.
+Başvuru makaleleri: ONL_Omnium_EN.pdf, ONL_Research_TR.pdf, frozen UST master17.py ve proje
+kayıtları. arXiv genel arama envanteri arxqec.txt ile ilişkili 615-kayıt CSV, bağımsız sonuçlarla
+birlikte ZIP paketinde bulunur.
+
+
+
+
+                                                12

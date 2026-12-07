@@ -1,0 +1,141 @@
+<PARSED TEXT FOR PAGE: 1 / 2>
+     Bütünsel Kaynak Teorisi (UST) Tam Kovaryant Açık
+                         Lagranjiyeni
+                               Bütünsel Kaynak Teorisi Deterministik Sentezi
+
+
+
+                       √ [︂
+              ∫︂                                                                                         ]︂
+     SUST =        d4 x −g LGrav + LOmnium + Lξ + LLW + LPortal + LAyar + LFermiyon + LYukawa + LHayalet
+
+
+
+1. Gravitasyonel Metrik ve Kasa 4 Sektörü (gµν = ηµν + κhµν )
+
+                                   1                   1
+                         LGrav = − ∂α hµν ∂ α hµν + ∂µ h∂ µ h − ∂µ hµν ∂ν h + ∂α hµν ∂ν hαµ
+                                   2 (︃                2                                      )︃
+                                        1 µν                               1 µν
+                                 +κ       h ∂µ h∂ν h − hµν ∂α hµβ ∂ β hα
+                                                                       ν +   h  ∂ h   ∂
+                                                                                 µ αβ ν  h αβ
+                                        2                                  4
+                                           (︃ )︃100 (︃                                 )︃
+                                    ΛP       1            1       1 2 2 1 2         µν
+                                 −                     1 − κh + κ h − κ hµν h
+                                   8πG0 17                2       8         4
+                                      1 (︁        2
+                                                    )︁      [︁               2
+                                                                                              ]︁
+                                 −          Nb · Ccb κh00     F4 = 1 + Nb Ccb  ≈ 1.08507818
+                                   8πG0
+
+2. İki Kanallı Dinamik Skaler Omnium Sektörü (ΦΩ = ψQ + ϕC )
+
+                          1                 1
+              LOmnium = − ∂µ ψQ ∂ µ ψQ − ∂µ ϕC ∂ µ ϕC − ∂µ ψQ ∂ µ ϕC
+                          2                 2
+                          1                     1
+                        + κhµν ∂µ ψQ ∂ν ψQ + κhµν ∂µ ϕC ∂ν ϕC + κhµν ∂µ ψQ ∂ν ϕC
+                          2                     2
+                          1 2 2       1 2 2
+                        − mQ ψQ − mC ϕC − ℏωΩ Nb (ψQ ϕC + ϕC ψQ )
+                          2           2 [︃           (︃       )︃]︃
+                                  −2πNb Ccb             ∆θ(x)
+                                                                     TOm = e−2πNb Ccb ≈ 0.23252885
+                                                                   [︁                             ]︁
+                        − ρdoku e            1 − cos
+                                                          2
+
+3. Non-Minimal Geometrik Bağlaşım Sektörü (ξ = 8/51)
+
+                                       8                         8
+                             Lξ = −                        2
+                                         (∂µ ∂ν hµν − □h) ψQ −      (∂µ ∂ν hµν − □h) ϕ2C
+                                     102                        102
+                                      16
+                                   −     (∂µ ∂ν hµν − □h) ψQ ϕC
+                                     102
+                                     8κ µν
+                                   +     h (∂µ ∂ν − ηµν □) (ψQ + ϕC )2
+                                     102
+
+4. Dördüncü Mertebe Seeley–DeWitt / Lee–Wick Regülatörü (a2 = 1/17)
+
+                              1
+                   LLW = −         (□ψQ □ψQ + □ϕC □ϕC + 2□ψQ □ϕC )
+                            2MO2
+                               1 (︁
+                                      ∂µ ∂α hα             α
+                                                                            )︁ µ          ν
+                          +       2            ν + ∂ν ∂α hµ − □hµν − ∂µ ∂ν h ∂ (ψQ + ϕC )∂ (ψQ + ϕC )
+                            34MO
+                                1
+                                         ∂α ∂β hαβ − □h (ψQ + ϕC )□(ψQ + ϕC )
+                                      (︁                 )︁
+                          −         2
+                            136MO
+                             κ
+                          + 2 hµν ∂µ ∂α (ψQ + ϕC )∂ν ∂ α (ψQ + ϕC )
+                            MO
+
+
+
+
+                                                           1
+<PARSED TEXT FOR PAGE: 2 / 2>
+5. Higgs–Omnium ve Kanal C Portal Sektörü
+                                 [︃                            ]︃
+                                           1            1
+                 LPortal = − λhΦ v hSM + h2SM + ϕ+ ϕ− + (ϕ0 )2 ψQ
+                                                                  (︁ 2
+                                                                        + ϕ2C + 2ψQ ϕC
+                                                                                       )︁
+                                           2            2
+                                             [︃                      ]︃
+                                                     1        1
+                           − ghC · Ccb MP hSM ϕ+ ϕ− + (ϕ0 )2 + h2SM
+                                                     2        2
+                             1 2
+                           − µQ−H hSM ψQ cos (πNb )
+                             2
+
+6. Kavisli Uzayda Elektrozayıf ve Güçlü Ayar Sektörü
+                                                              (︃           )︃
+                        1 (︁     a       a        abc b c 2         1          1
+                                                                1 − κh + κhµα η νβ Fµνa  a
+                                                           )︁
+              LAyar = −      ∂µ Aν − ∂ν Aµ + gf Aµ Aν                                   Fαβ
+                        4                                           2          2
+                                                                        (︃       )︃
+                        1 (︁                 )︁ (︁ µ −ν           −µ          1
+                                  +        +                  ν                     2
+                                                                                      Wµ+ W −µ
+                                                                     )︁
+                      −      ∂µ Wν − ∂ν Wµ ∂ W − ∂ W                      1 − κh + MW
+                        2                                                     2
+                                             (︃         )︃
+                        1                  2         1        1
+                      − (∂µ Zν − ∂ν Zµ ) 1 − κh + MZ2 Zµ Z µ
+                        4                            2        2
+
+7. Kiral Fermiyon, Yukawa ve Faddeev–Popov Hayalet Sektörü
+                                ∑︂                             1
+                                 ψ̄f (iγ a eµa Dµ − mf ) ψf − κψ̄f γ a h eµa − 2hba eµb Dµ ψf
+                                                                        (︁             )︁
+                  LFermiyon =
+                                                               8
+                              f
+                                ∑︂                       (︂   α )︂
+                   LYukawa = −       Yf f ′ ψ̄L,f HψR,f ′ 1 −      + h.c.
+                                   ′
+                                                              17
+                                  f,f
+
+                   LHayalet = − c̄a □ca − gf abc ∂ µ c̄a Abµ cc + κhµν ∂µ c̄a ∂ν ca
+
+
+
+
+                                                           2

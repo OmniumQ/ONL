@@ -1,0 +1,295 @@
+{
+  "hopf": {
+    "coassociative": true,
+    "counit_left": true,
+    "antipode": true,
+    "associative": true,
+    "transport_coassoc": true,
+    "transport_antipode": true
+  },
+  "yang_baxter": {
+    "polynomial_identity": true,
+    "KZ_braid_identity": true
+  },
+  "homology": [
+    {
+      "n": 2,
+      "cells": [
+        4,
+        8,
+        4
+      ],
+      "ranks": [
+        3,
+        3
+      ],
+      "betti": [
+        1,
+        2,
+        1
+      ],
+      "chain_residual": 0
+    },
+    {
+      "n": 3,
+      "cells": [
+        9,
+        18,
+        9
+      ],
+      "ranks": [
+        8,
+        8
+      ],
+      "betti": [
+        1,
+        2,
+        1
+      ],
+      "chain_residual": 0
+    },
+    {
+      "n": 4,
+      "cells": [
+        16,
+        32,
+        16
+      ],
+      "ranks": [
+        15,
+        15
+      ],
+      "betti": [
+        1,
+        2,
+        1
+      ],
+      "chain_residual": 0
+    },
+    {
+      "n": 8,
+      "cells": [
+        64,
+        128,
+        64
+      ],
+      "ranks": [
+        63,
+        63
+      ],
+      "betti": [
+        1,
+        2,
+        1
+      ],
+      "chain_residual": 0
+    }
+  ],
+  "category": {
+    "composition": true,
+    "compression_composed": 1,
+    "composed_compressions": 0
+  },
+  "modular": {
+    "unitary": true,
+    "verlinde_pass": 64,
+    "total": 64
+  },
+  "hyperbolicity": [
+    {
+      "eps": 1,
+      "time": 1.5707963267948966,
+      "norm": 1.0,
+      "symmetrizer_condition": 1.0
+    },
+    {
+      "eps": 0.1,
+      "time": 15.707963267948966,
+      "norm": 9.999999999999996,
+      "symmetrizer_condition": 99.99999999999999
+    },
+    {
+      "eps": 0.01,
+      "time": 157.07963267948966,
+      "norm": 100.0,
+      "symmetrizer_condition": 10000.0
+    },
+    {
+      "eps": 0.001,
+      "time": 1570.7963267948965,
+      "norm": 1000.0000000000001,
+      "symmetrizer_condition": 1000000.0
+    }
+  ],
+  "homogenization": [
+    {
+      "n": 1,
+      "flux": 1.732050807568877,
+      "max_error": 0.1696603972041426
+    },
+    {
+      "n": 5,
+      "flux": 1.732050807568877,
+      "max_error": 0.03393207944083032
+    },
+    {
+      "n": 20,
+      "flux": 1.7320508075688774,
+      "max_error": 0.008483019860208274
+    },
+    {
+      "n": 100,
+      "flux": 1.7320508075688774,
+      "max_error": 0.0016966039720617276
+    },
+    {
+      "n": 500,
+      "flux": 1.7320508075688774,
+      "max_error": 0.0003393207945679988
+    }
+  ],
+  "OU": [
+    {
+      "tau": 1,
+      "variance": 0.25,
+      "exact": 0.25,
+      "rms": 0.5
+    },
+    {
+      "tau": 0.1,
+      "variance": 0.045454545454545414,
+      "exact": 0.045454545454545456,
+      "rms": 0.21320071635561033
+    },
+    {
+      "tau": 0.01,
+      "variance": 0.004950495049504955,
+      "exact": 0.0049504950495049506,
+      "rms": 0.07035975447302922
+    },
+    {
+      "tau": 0.001,
+      "variance": 0.0004995004995004826,
+      "exact": 0.0004995004995004996,
+      "rms": 0.02234950781338333
+    }
+  ],
+  "area": [
+    {
+      "n": 1,
+      "max_radius": 2.0,
+      "integral": 3.141592653589793
+    },
+    {
+      "n": 10,
+      "max_radius": 0.6324555320336759,
+      "integral": 3.1415926535897936
+    },
+    {
+      "n": 100,
+      "max_radius": 0.2,
+      "integral": 3.1415926535897936
+    },
+    {
+      "n": 1000,
+      "max_radius": 0.06324555320336758,
+      "integral": 3.141592653589793
+    }
+  ],
+  "spectral": [
+    {
+      "N": 2,
+      "operator_norm_error": 1.0,
+      "vector_tail": 0.0625,
+      "resolvent_error": 0.1
+    },
+    {
+      "N": 4,
+      "operator_norm_error": 1.0,
+      "vector_tail": 0.00390625,
+      "resolvent_error": 0.038461538461538464
+    },
+    {
+      "N": 10,
+      "operator_norm_error": 1.0,
+      "vector_tail": 9.5367431640625e-07,
+      "resolvent_error": 0.00819672131147541
+    },
+    {
+      "N": 100,
+      "operator_norm_error": 1.0,
+      "vector_tail": 6.223015277861142e-61,
+      "resolvent_error": 9.801999607920016e-05
+    }
+  ],
+  "sturm": [
+    {
+      "L": 1,
+      "eigenvalues": [
+        9.869604401089358,
+        39.47841760435743,
+        88.82643960980423
+      ]
+    },
+    {
+      "L": 2,
+      "eigenvalues": [
+        2.4674011002723395,
+        9.869604401089358,
+        22.206609902451056
+      ]
+    },
+    {
+      "L": 3,
+      "eigenvalues": [
+        1.0966227112321507,
+        4.386490844928603,
+        9.869604401089358
+      ]
+    }
+  ],
+  "limits": [
+    {
+      "c": -2,
+      "weighted_limit": -0.4
+    },
+    {
+      "c": -1,
+      "weighted_limit": -0.5
+    },
+    {
+      "c": 0,
+      "weighted_limit": 0.0
+    },
+    {
+      "c": 1,
+      "weighted_limit": 0.5
+    },
+    {
+      "c": 2,
+      "weighted_limit": 0.4
+    }
+  ],
+  "ito_stratonovich": [
+    {
+      "t": 0.1,
+      "ito_mean": 1.0,
+      "stratonovich_mean": 1.0512710963760241
+    },
+    {
+      "t": 1,
+      "ito_mean": 1.0,
+      "stratonovich_mean": 1.6487212707001282
+    },
+    {
+      "t": 2,
+      "ito_mean": 1.0,
+      "stratonovich_mean": 2.718281828459045
+    },
+    {
+      "t": 4,
+      "ito_mean": 1.0,
+      "stratonovich_mean": 7.38905609893065
+    }
+  ]
+}

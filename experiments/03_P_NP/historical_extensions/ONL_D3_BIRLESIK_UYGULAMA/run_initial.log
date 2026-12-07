@@ -1,0 +1,17 @@
+0
+10
+20
+30
+40
+50
+60
+70
+original baseline 64 64 {'nodes': 1914, 'branches': 925, 'affine_merges': 0, 'splits': 0, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 1850, 'seconds': 0.33124667500487703}
+original structural 64 64 {'nodes': 394, 'branches': 165, 'affine_merges': 456, 'splits': 0, 'wfa_calls': 6, 'transitions': 1028, 'cofactors': 330, 'seconds': 0.15742806299385848}
+original onl 64 64 {'nodes': 618, 'branches': 277, 'affine_merges': 501, 'splits': 0, 'wfa_calls': 11, 'transitions': 1322, 'cofactors': 3038, 'seconds': 0.35814008200941316}
+extra baseline 12 6 {'nodes': 2360, 'branches': 1220, 'affine_merges': 0, 'splits': 0, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 2440, 'seconds': 3.4304113920006785}
+extra structural 12 12 {'nodes': 552, 'branches': 240, 'affine_merges': 480, 'splits': 8, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 480, 'seconds': 0.06702327099992544}
+extra onl 12 12 {'nodes': 672, 'branches': 300, 'affine_merges': 498, 'splits': 8, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 3600, 'seconds': 0.18547624399980123}
+all baseline 76 70 {'nodes': 4274, 'branches': 2145, 'affine_merges': 0, 'splits': 0, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 4290, 'seconds': 3.7616580670055555}
+all structural 76 76 {'nodes': 946, 'branches': 405, 'affine_merges': 936, 'splits': 8, 'wfa_calls': 6, 'transitions': 1028, 'cofactors': 810, 'seconds': 0.22445133399378392}
+all onl 76 76 {'nodes': 1290, 'branches': 577, 'affine_merges': 999, 'splits': 8, 'wfa_calls': 11, 'transitions': 1322, 'cofactors': 6638, 'seconds': 0.5436163260092144}

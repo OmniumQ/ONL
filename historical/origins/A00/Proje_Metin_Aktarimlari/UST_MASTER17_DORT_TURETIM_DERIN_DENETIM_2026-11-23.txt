@@ -1,0 +1,83 @@
+# UST-MASTER-17 — Dört yeni türetimin ayrıntılı matematiksel denetimi
+
+**Tarih:** 23 Kasım 2026. **Konu:** Kullanıcının Kasa 4 / QED α / Lee–Wick–kafes / GR+QFT sentezinin teknik kontrolü. **İlke:** 17 UST'nin kurucu postulatıdır; modelde varsayım ile ispat ayrı tutulur.
+
+## Sabitler ve yeniden üretilebilir sonuçlar
+
+`α=0.0072973525693`, `N_b=(3−√3)/2−α/17=0.6335453401820732`, `C_cb=1−N_b=0.3664546598179268`, `Δ=2N_b−1=0.2670906803641464`, `Ω_DM^UST=Δ/(1+α)=0.2651557454041567` (fenomenolojik bağıntı), `1 UST tık=0.6 SI saniyesi`.
+
+### 1. Kasa 4 / Hubble farkı
+
+`x=N_b C_cb²=0.08507818140290266`, `A=sqrt(1+2x)=1.081737658957016`, `F4=1+x=1.0850781814029027`.
+
+Doğrudan: `F4−A=0.0033405224458866734`; 0.6 saniyelik koordinat aralığı için `Δτ=0.0020043134675320038 s`. `x²/2=0.003619148475412606`, yani ikinci dereceden Taylor terimi tek başına tam fark değil. Doğru seri: `F4−A=x²/2−x³/2+5x⁴/8−…`.
+
+Kullanıcı metninin **yeni** metrik varsayımı `g00_eff=−(1+2x)−(ΔH)²r_H²/c²`, `ΔH/H=x`, `r_H=c/H` birlikte alınırsa **tam olarak** `g00_eff=−(1+x)²` ve `sqrt(−g00_eff)=F4` çıkar. Bu kesin bir matematiksel eşlemedir; fiziksel ilk-ilke türetimi değildir.
+
+Düz FLRW metriği `ds²=−c²dt²+a(t)²(dr²+r²dΩ²)` için `R=a(t)r` dönüşümü: `ds²=−(c²−H²R²)dt²−2HRdt dR+dR²+R²dΩ²`. Bu yüzden FLRW'deki `g_tt` Hubble katkısı `+H²R²` işaretlidir; metindeki `−(ΔH)²r_H²` ile otomatik eşit değildir. Ayrıca `dt dR` karışık terimi atlanamaz. Gözlemcinin dünya çizgisi belirtilmeden `g00` öz-zamanı tek başına belirleyemez. `H0≈2.18428524e−18 s⁻¹` için `H0*0.6 s≈1.31e−18`; 0.00334 mertebesindeki faktör kısa süreli yerel Hubble kayması değildir.
+
+**Durum:** F4 için seçilmiş metrikle cebirsel kapanış **var**; genel görelilikten FLRW kökeni ve evrensel 2 ms saat farkı **yok**.
+
+### 2. α / QED ilmeği / karanlık madde
+
+Ward–Takahashi özdeşliği foton polarizasyonunun transversliğini ve `Z1=Z2` ilişkisini verir. `Π_R(0)=α` veya `Ω_DM=Δ/(1+α)` sonucunu sağlamaz. On-shell yük renormalizasyonunda `Π_R(0)=0` koşulu kullanılır. Düzenlenmemiş `Π(0)` kesme ve renormalizasyon düzenine bağımlıdır.
+
+Kaynağın öncü logaritmasını doğrudan denetledik: `Π(0)≈[α/(3π)]ln(Λ²/m_e²)`. Kafes bileşen kesmesinin enerjisi `Λ_E=π N_b E_P≈2.429987895e19 GeV`, elektron kütlesi `m_e=0.000510998950 GeV`. Böylece `ln(Λ_E²/m_e²)=104.43229213` ve `Π≈0.08085912034`, **α=0.0072973525693 değil**. Bu kaba yüksek enerjili elektron-QED yaklaşımı tam bir fizik hesabı sayılmaz, fakat kaynakta ortaya konan eşitliğin verilen kesmeyle çıkmadığını gösterir. Aynı öncü-logaritma hesabında `Π=α` sonucu için kesmenin `~0.0568833 GeV` seçilmesi gerekir.
+
+`Ω_DM=Δ/(1+α)` UST'nin **kendi içinde sayısal olarak doğru fenomenolojik bağıntısıdır**. Bunun QED kaynaklı olduğu henüz kanıtlanmış değil; Omnium/Kanal C ile elektromanyetik alanların açık etkileşim eylemi, gerçek Feynman diyagramları ve enerji-momentum sonuçları gereklidir. CMB'nin fotonlarla gözlenmesi kozmolojik kütleçekimsel yoğunluğun otomatik olarak foton vakum polarizasyonuyla bölünmesini sağlamaz.
+
+**Durum:** Sayısal bağıntı **tam**, QED ilk-ilke kökeni **açık**.
+
+### 3. Kafes / yüksek türev / Lee–Wick
+
+Merkezi fark operatörü `Δ_a φ(x)=[φ(x+a)−2φ(x)+φ(x−a)]/a²` tam Taylor açılımında `Δ_a=∂_x²+(a²/12)∂_x⁴+(a⁴/360)∂_x⁶+…` üretir.
+
+4B Öklidyen hiperkübik kafeste `Δ_a^(4)=Σ_μ∂_μ²+(a²/12)Σ_μ∂_μ⁴+O(a⁴)`; **`□+(a²/12)□²` değil**. Çünkü `(Σ_μ∂_μ²)²=Σ_μ∂_μ⁴+2Σ_{μ<ν}∂_μ²∂_ν²`. `(p1,p2,p3,p4)=(1,1,0,0)` için `Σpμ⁴=2`, `(Σpμ²)²=4`; operatörlerin farkı açık.
+
+**UST postulatını koruyan tam 17+4 kafes yayılımı adayı:** `a=ℓ_P/N_b`, iç mod `n=0,…,16` ve dış momentum `p_μ∈[−π/a,π/a]` için
+
+`G_{n,E}(p)=[(4/a²)Σ_{μ=1}^4 sin²(ap_μ/2)+(4ζ/a²)sin²(π n/17)+m²]⁻¹`.
+
+Bu, **yerel komşu-düğüm karesel eyleminin** doğru Fourier propagatörüdür. Sabit `a>0` ve `m>0` ile Öklidyen dış momentum uzayı kompakt olduğundan standart serbest/pertürbatif ilmeklere sabit-kafes UV regülatörü verir. İçteki 17 mod tek başına bunu yapmaz. Tam fiziksel Lorentzian UV-tamamlanma için yansıma pozitifliği, üniterlik, ayar ve kütleçekim kısıtları gerekir.
+
+Aynı kaynak ailesinde **üç farklı ağır ölçek** var: `M_old=√(17/α)N_b E_P=30.57873370 E_P`; `M_Taylor=√12 N_b E_P=2.19466544 E_P`; `E_BZ=πN_b E_P=1.99034139 E_P`. Bu yüzden `M_Taylor/E_BZ=1.10265779`, `M_old/E_BZ=15.36356221`. İki dördüncü türev katsayısı `(a²/12)` ve `(αa²/17)` oranı **194.134332**. Aynı özgün mekanizmadan türetilmiş sayılmazlar. Taylor-EFT'de kesme üstünde görünen ek kutbun fiziksel Lee–Wick parçacığı olduğunu savunmak gerekçesizdir.
+
+**Durum:** Ayrık kafesten yüksek türevli **`Σ∂⁴`** düzeltmesi **türetildi**; tam `□²` ile eşdeğerlik, hayalet sorununun çözümü ve GR'nin UV tamamlanması **açık**.
+
+### 4. GR+QFT, lif otomorfizmleri, kovaryans
+
+`F17=C^16⊕C` ayrışımının ve Hermisyen çarpımın tüm ayrışımı koruyan üniter otomorfizm grubu **`U(16)×U(1)`**, reel boyutu `257`'dir. Standart Model ayar grubu `SU(3)×SU(2)×U(1)` reel boyutu **12**'dir. Dolayısıyla `Aut(F17)≅SU(3)×SU(2)×U(1)` eşitliği bu verilerden **çıkarılamaz**; ek grup indirgeme, fermiyon temsil içeriği, hiper-yükler ve anomali iptali gerekir.
+
+`□_g²−(1/17)R^{μν}∇_μ∇_ν+(1/68)R□_g` biçiminde bir skaler operatör difeomorfizm-kovaryant **yazılabilir**; fakat verilen `1/17`, `1/68` katsayıları UST'nin grid özdeğerlerinden zorunlu olarak türetilmiş değildir. `Tr(P_O)/17=1/17` rank oranı, genel Seeley–DeWitt `a_2` katsayısına eşdeğer değildir.
+
+Einstein–Hilbert eylemini ve Standart Model Lagrangianını bir Master Action'a **eklemek**, düşük enerji birleşmesini ispatlamak değildir. Sabit kafeste sürekli difeomorfizm/Lorentz simetrisi, Lorentzian üniterlik, kuantum anomalilerinin iptali, mikronedensellik, graviton öz-enerji ve genel yüksek enerji saçılma problemleri ayrıca çözülmelidir. `17^{-100}` bağıntısında yüz RG adımının fiziksel mekanizması ve beta fonksiyonları da halen gösterilmemiştir.
+
+**Durum:** Açık kovaryant EFT *adayı* kurulabilir; tam kuantum kütleçekimi **gösterilmedi**.
+
+### 5. UST için tutarlı, en küçük yeni çalışma eylemi (koşullu aday)
+
+17 postulatını fiziksel ispatla karıştırmadan iç indeks `j∈Z17` ve dış 4B kafes `x∈aZ4` için:
+
+`S_{E,a}=a⁴ Σ_{x,j}{ ½Σ_μ|U_{xμ}Φ_{x+aμ,j}−Φ_{x,j}|²/a² + ζ|Φ_{x,j+1}−Φ_{x,j}|²/(2a²) + (m²/2)|Φ_{x,j}|² + (λ/4)|Φ_{x,j}|⁴ } + S_Wilson[U]+S_Regge[geometry]`.
+
+Bu eylem aynı anda 4B komşu-düğüm farklarını ve 17 iç modu barındırır. `U` taşıma bağlantıları yerel ayar değişmezliği için adaydır. Wilson plaket terimi ayar alanını, Regge terimi ayrık geometriyi temsil eder. **Bütününün tutarlı, üniter, Lorentzian ve doğru Standart Model'i veren bir dinamik olduğu henüz ispatlanmamıştır.** 4 faz/iki vites/dört kasa ayrıca dinamik kontrol terimleri olarak bağlanacaktır.
+
+### 6. Durum matrisi
+
+| İncelenen başlık | Matematiksel olarak ispatlanan | Fiziksel olarak açık |
+|---|---|---|
+| Kasa 4 | Ekleme `−x²` kabul edilirse tam `F4` | FLRW'den bu eklemenin zorunlu çıkışı ve 2 ms gözlem |
+| α faktörü | `Δ/(1+α)` cebiri | `Π(0)=α` QED ilmek ispatı |
+| Kafes/Lee–Wick | Kafes spektrumu ve `Σ∂⁴` açılımı | `□²` özdeşliği, negatif kutup, Lorentzian üniterlik |
+| GR+QFT | Ortak etkin model adayları | Standart Model ayar temsili, kütleçekim kuantizasyonu, UV tamamlanma |
+
+### Doğrulama literatürü
+
+- https://www.scholarpedia.org/article/Lattice_quantum_field_theory
+- https://doi.org/10.1140/epjc/s10052-021-09636-1
+- https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FF8A95F0F22A67FABA729DBB39BA2816/9781009291002AR.pdf
+- https://doi.org/10.1103/PhysRevD.96.045009
+- https://link.springer.com/article/10.1007/JHEP05%282025%29145
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC5253799/
+
+**Sonuç:** Omnium'un dört boyutlu kafes UV düzenleme alt problemi ile Kasa 4 ansatzındaki kesin sayısal eşleme geliştirildi. Bu kazanımlar korunmalı; ancak QED kökeni, Lee–Wick hayaletsizliği ve tam GR+QFT birleşmesinin kapandığı ileri sürülmemelidir.

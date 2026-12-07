@@ -1,0 +1,32 @@
+# UST–ONL–0.Element QEC — Son eklemelerin bağımsız teknik denetimi
+
+**Tarih:** 5 Aralık 2026. **Kaynak:** Kullanıcının “Yapıştırılan metin(20261205-131611).txt” başlıklı 140 satırlık karşı-YZ ara raporu ve daha önce hazırlanmış 17-kübit kodun açık matematiksel tanımı.
+
+## 1. Gerçek yeniden hesaplanan sonuçlar
+
+- 17-kübit `3+3+3+4+4` kodu için fiziksel 17 kübitten tamamı kullanılıyor. Her kod vektöründe 7 uyarılma var. Her üç-kübit blokta `A_b=sum Z=1`, dört-kübit blokta `A_b=0`. Bu nedenle `A_global=sum_{j=1}^{17} Z_j` için `A_global P=3P` eşitliği kesin.
+- `E={I,X_1,Y_1,Z_1,...,X_17,Y_17,Z_17}` hata ailesinin 52×52=2704 sıralı çifti açık kod vektörleriyle yeniden hesaplandı: en büyük Knill–Laflamme artığı `1.9984014443252818e-15`.
+- Raporun sekiz maliyetli faktöriyel tablosunda iki yönlü etkileşim `-0.006108` (0E=0), `-0.004997` (0E=1), üçlü etkileşim `+0.001111`. Aritmetik doğru. En düşük `J` değeri `0.021461`; taban `0.080045`; göreli fark `%73.1888`.
+- Raporun 0.Element=1 senaryosunda `gamma_corr=0.002` değeri **0.00042 olarak seçilmiş**, bu yüzde **79 oranında bir azalış varsayılması** demektir. Bu düşüşün `lambda_0E=10` kuartik alan denkleminden türetildiğine ilişkin spektral kanal hesapları raporda bulunmuyor.
+- Devre sonuçlarının en düşük fiziksel hata oranı `p_phys=0.001` için ONL mantıksal hata `0.01304`; **kodsuz `0.001` değerinden 13.04 kat büyük**. Diğer örneklerde de 12.629–13.016 kat büyüktür. Dolayısıyla belirtilen devre ve hata koşullarında `pseudothreshold` başarısı gösterilmiş değildir.
+- Eş-bütçeli optimal Bayes hatası `0.01118`, sabit ONL üçlü politika hatası `0.04072`. Bu örnekte Bayes politikası 3.6422 kat daha düşük hata üretmektedir.
+
+## 2. 17-kübit DFS ve Omnium ortak kuplajı için yeni kesin özdeşlik
+
+Metindeki `H_int,0E=g_0E (sum_j Z_j) \otimes Omega` etkileşimi kod uzayı üzerinde:
+
+`H_int,0E (P \otimes I_bath)=3g_0E (P \otimes Omega)`.
+
+Daha güçlü biçimde `[(sum_j Z_j), P]=0` ve `(sum_j Z_j)P=3P`, dolayısıyla bu terim kendi başına mantıksal genlikleri ayırt etmez veya doğrudan mantıksal dephasing üretmez. Aynı anda başka çevre/kübit etkileşimleri ve alanın nonlineerliği mevcutsa çevre dinamiğini değiştirerek dolaylı etki üretebilir. Böyle bir dolaylı etki varsa **kuartik alanın `C_ij(t,s)` korelasyonunu nasıl değiştirdiği gerçekten çözülmeli**, doğrudan `gamma_corr` parametresi değiştirilmemelidir.
+
+## 3. Açıkça kalan ispatlar
+
+1. `g_0E, lambda_0E` değerlerinden `C_ij(t,s)` ve oradan türeyen fiziksel CPTP hata kanalına tam zincir; kuartik alan için Gaussian yaklaşımın sınırı.
+2. Aynı fiziksel kanal altında, aynı maliyet/bilgi bütçesiyle ONL koşullu geri besleme, optimal ardışık Bayes ve hata toleranslı ölçüm karşılaştırması.
+3. 17-kübit kod için fault-tolerant sendrom devresi (flag/hook, hazırlama, reset, kapı ve sızıntı hataları) ve kodsuz fiziksel referanstan daha düşük mantıksal hata oranı.
+4. Fonksiyonel \(J\)'de ağırlıkların gerçek enerji ve kriyojenik ısı harcamasıyla boyutsal kalibrasyonu.
+5. UST aç/kapa faktörünün yalnız kontrol yasasını değil, UST kaynaklı fiziksel spektrumu da açık/kapalı duruma getirdiği ve fiziksel kuplajı kontrol ettiği nedensel ablasyon.
+
+## 4. Bilimsel hüküm
+
+Bu eklemeler **fiziksel uygulanabilir QEC çözümünü bitirmiyor**. Matematiksel kod düzeltilebilirliği doğrulandı ve önceki sonuçlar ilerletildi; ama rapordaki sekizli sinerji, değişen parametre/politika tanımlarının etkileşimi olduğu için UST'ye özgü fiziksel sinerji sayılmıyor. Raporun bahsettiği `audit_p1_p2_p3.py` ve `audit_p4_p5.py` betikleri yüklenen metnin içinde yoktur; bu nedenle raporun güncel devre-Monte Carlo ve optimizasyon sonuçları dosyasız bağımsız tekrarlanamamıştır. Burada yapılan kod/KL ve aritmetik denetimler ayrıca teslim edilen Python programında yeniden üretilebilir.

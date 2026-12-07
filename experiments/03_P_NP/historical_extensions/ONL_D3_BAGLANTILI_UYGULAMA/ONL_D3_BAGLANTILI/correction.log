@@ -1,0 +1,1 @@
+First count run stopped at instance 38: inherited score used negative bit shift for clauses of length >3. Preserved prior_original.py; replaced 1<<(3-len(c)) by 2.0**(3-len(c)); same score for <=3, extension to longer clauses.

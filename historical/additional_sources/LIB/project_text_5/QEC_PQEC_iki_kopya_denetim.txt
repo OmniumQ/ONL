@@ -1,0 +1,26 @@
+{
+  "parameters": {
+    "gamma": 0.05,
+    "p_z": 0.010000000000000002
+  },
+  "rho": [
+    [
+      0.5249999999999999,
+      0.4775929228956391
+    ],
+    [
+      0.4775929228956391,
+      0.4749999999999998
+    ]
+  ],
+  "Tr_rho2": 0.9574399999999994,
+  "p_swap_plus": 0.9787199999999997,
+  "p_swap_minus": 0.0212800000000003,
+  "error_uncorrected": 0.022407077104361295,
+  "error_physical_postselected_swap_plus": 0.012022924947238334,
+  "error_physical_swap_minus": 0.49999999999999944,
+  "error_virtual_rho_squared": 0.0011771777911524506,
+  "error_unconditioned_all_outcomes": 0.022407077104361295,
+  "verification_maxnorm": 1.1102230246251565e-16,
+  "interpretation": "virtual rho^2 is not the physical conditional + branch of a single SWAP gadget"
+}

@@ -1,0 +1,101 @@
+﻿no,alan,related_QFT_records,status
+1,Aritmetik,1;118,related only; not an independent full field test
+2,Temel Cebir,9;181,related only; not an independent full field test
+3,Soyut Cebir,111;114,related only; not an independent full field test
+4,Lineer Cebir,31;121;181,related only; not an independent full field test
+5,Çoklu Lineer Cebir,38;112,related only; not an independent full field test
+6,Değişmeli Cebir,,not separately applied
+7,Değişmesiz Cebir,29;113;188,related only; not an independent full field test
+8,Homolojik Cebir,,not separately applied
+9,Grup Teorisi,87;113,related only; not an independent full field test
+10,Halka Teorisi,,not separately applied
+11,Cisim Teorisi,,not separately applied
+12,Galois Teorisi,,not separately applied
+13,Temsil Teorisi,111;112;117,related only; not an independent full field test
+14,Kafes Teorisi,,not separately applied
+15,Evrensel Cebir,,not separately applied
+16,Cebirsel Geometri,,not separately applied
+17,Aritmetik Geometri,,not separately applied
+18,Öklid Geometrisi,9,related only; not an independent full field test
+19,Öklid Dışı Geometri,141,related only; not an independent full field test
+20,Analitik Geometri,1,related only; not an independent full field test
+21,Diferansiyel Geometri,86;116,related only; not an independent full field test
+22,Riemann Geometrisi,141;144,related only; not an independent full field test
+23,Simplektik Geometri,41;45;189,related only; not an independent full field test
+24,Projektif Geometri,,not separately applied
+25,Afin Geometri,189,related only; not an independent full field test
+26,Konveks Geometri,,not separately applied
+27,Ayrık Geometri,171;172,related only; not an independent full field test
+28,Hesaplamalı Geometri,171;172,related only; not an independent full field test
+29,Fraktal Geometri,,not separately applied
+30,Trigonometri,3;11;172,related only; not an independent full field test
+31,Topoloji,161;163,related only; not an independent full field test
+32,Genel Topoloji,,not separately applied
+33,Cebirsel Topoloji,161;162,related only; not an independent full field test
+34,Diferansiyel Topoloji,,not separately applied
+35,Geometrik Topoloji,,not separately applied
+36,Düğüm Teorisi,,not separately applied
+37,Manifold Teorisi,86;141,related only; not an independent full field test
+38,Kalkülüs,7;13;22;101;193,related only; not an independent full field test
+39,Gerçel Analiz,56;196;197,related only; not an independent full field test
+40,Karmaşık Analiz,54;58;94,related only; not an independent full field test
+41,Fonksiyonel Analiz,41;50;179,related only; not an independent full field test
+42,Harmonik Analiz,171;172,related only; not an independent full field test
+43,Fourier Analizi,172,related only; not an independent full field test
+44,Vektör Analizi,81;82;83;85,related only; not an independent full field test
+45,Tensör Analizi,4;38;84;144,related only; not an independent full field test
+46,Ölçü Teorisi,77;154,related only; not an independent full field test
+47,İntegral Teorisi,51;91;92;154,related only; not an independent full field test
+48,Standart Dışı Analiz,1;97;196,related only; not an independent full field test
+49,p-adik Analiz,,not separately applied
+50,Global Analiz,161,related only; not an independent full field test
+51,Adi Diferansiyel Denklemler,11;25;183,related only; not an independent full field test
+52,Kısmi Diferansiyel Denklemler,21;82;171,related only; not an independent full field test
+53,İntegral Denklemler,51;53,related only; not an independent full field test
+54,Fark Denklemleri,171;172,related only; not an independent full field test
+55,Varyasyonlar Hesabı,22;166,related only; not an independent full field test
+56,Dinamik Sistemler,181;182;190,related only; not an independent full field test
+57,Kaos Teorisi,,not separately applied
+58,Ergodik Teori,,not separately applied
+59,Sayılar Teorisi,,not separately applied
+60,Temel Sayılar Teorisi,,not separately applied
+61,Analitik Sayılar Teorisi,192;194,related only; not an independent full field test
+62,Cebirsel Sayılar Teorisi,,not separately applied
+63,Hesaplamalı Sayılar Teorisi,,not separately applied
+64,Diofant Yaklaşımı,,not separately applied
+65,Küme Teorisi,,not separately applied
+66,Aksiyomatik Küme Teorisi,,not separately applied
+67,Matematiksel Mantık,,not separately applied
+68,Model Teorisi,,not separately applied
+69,İspat Teorisi,,not separately applied
+70,Özyineleme Teorisi,,not separately applied
+71,Kategori Teorisi,189,related only; not an independent full field test
+72,Tip Teorisi,,not separately applied
+73,Bulanık Mantık,,not separately applied
+74,Kombinatorik,62;63,related only; not an independent full field test
+75,Sayma Kombinatoriği,62;63,related only; not an independent full field test
+76,Ekstremal Kombinatorik,,not separately applied
+77,Cebirsel Kombinatorik,112,related only; not an independent full field test
+78,Çizge Teorisi,172,related only; not an independent full field test
+79,Matroid Teorisi,,not separately applied
+80,Ramsey Teorisi,,not separately applied
+81,Düzen Teorisi,,not separately applied
+82,Olasılık Teorisi,12;16;19;49,related only; not an independent full field test
+83,Stokastik Süreçler,176;177,related only; not an independent full field test
+84,İstatistik,45;46,related only; not an independent full field test
+85,Matematiksel İstatistik,,not separately applied
+86,Bayesci İstatistik,,not separately applied
+87,Sayısal Analiz,1;97;108;171;173;174,related only; not an independent full field test
+88,Optimizasyon Teorisi,179,related only; not an independent full field test
+89,Doğrusal Programlama,,not separately applied
+90,Doğrusal Olmayan Programlama,,not separately applied
+91,Kontrol Teorisi,188;189;190,related only; not an independent full field test
+92,Yöneylem Araştırması,,not separately applied
+93,Oyun Teorisi,,not separately applied
+94,Bilgi Teorisi,17;18,related only; not an independent full field test
+95,Kodlama Teorisi,175;178;179,related only; not an independent full field test
+96,Kriptografi,,not separately applied
+97,Matematiksel Fizik,1;2;3;4;5;6;7;8;9;10,related only; not an independent full field test
+98,Matematiksel Biyoloji,,not separately applied
+99,Finansal Matematik,,not separately applied
+100,Aktüerya Matematiği,,not separately applied

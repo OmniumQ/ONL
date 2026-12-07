@@ -1,0 +1,548 @@
+<PARSED TEXT FOR PAGE: 1 / 10>
+ONL ve 0.Element’in QEC, kuantum süperpozisyon, dolanık-
+lık, bilgi kuramı, doğrusal/doğrusal olmayan alanlar ve göre-
+lilikle ortak sınaması
+Bağımsız doktora düzeyinde matematiksel/hesaplamalı denetim — 5 Aralık 2026
+Kapsam: Kullanıcının açık isteği uyarınca başka bir birleşik kuramdan hiçbir denklem, 17-düğüm,
+17-mod, katsayı veya önkabul kullanılmadı. Kullanılan üç kaynak: (1) N. Öcal, How Far Can We
+Advance in Mathematics and Physics with a New Number Line and a New Element…, 2026, 12
+sayfalık ONL–Omnium önermesi; (2) N. Öcal, Omnium Sayı Doğrusu (ONL): Aksiyomatik Temeller,
+Cebirsel ve Geometrik Köprüler, Çok Boyutlu Matematik, İleri Analiz ve Kuantum Hata Düzeltme,
+2 Aralık 2026, 33 sayfa; (3) S. Rayan, A Diagrammatic Field Theory of Quantum Error Correction,
+arXiv:2607.08911v1, 69 sayfa. Güncel karşılaştırmalar: APS Open Science 2026 Soft information
+decoding with superconducting qubits, Nature Communications 2026 Demonstrating real-time
+and low-latency quantum error correction with superconducting qubits, ve arXiv:2610.02786 Qu-
+antum Error-Corrected Memories Keep Proper Time.
+
+
+1. Doğrudan sonuç ve bilimsel statüler
+  • Cebirsel olarak kanıtlandı: Beş-kübitli [[5,1,3]] kuantum kodunda 16 operatör {I, X_j,
+    Y_j, Z_j} için Knill–Laflamme kompresyon artığı en çok 5.05×10^-16, kod projektörü rankı
+    2 ve 16 farklı ideal sendrom var. Bunlar mevcut QEC matematiğinin yeniden üretimi; ONL
+    veya 0.Element’in özgün teoremi değil.
+  • Tam olasılık hesabıyla gösterildi: Ölçüm sınıflaması Y=S+σZ altında ONL üçlü etiketleri,
+    ikili okumaya göre bazen daha iyi, bazen daha kötü olabilir. σ=1.0 örneğinde tam tek-kübit
+    Pauli hata sınıflama kaybı ikili %21.0611, üçlü %19.5211, dört seviyeli %18.7736; σ=0.65 örne-
+    ğinde üçlü %13.0233, ikili %11.9833 (üçlü daha kötü!).
+  • Örnek koşullu alan–kübit modeliyle hesaplandı: Önerilen 0.Element alanının doğrusal-
+    laştırılmış ve kübik öz-etkileşimli evriminden kuantum faz gürültüsü türetildi; ONL etiketiyle
+    koşullu faz telafisi Bell dolanıklık sadakatini yükseltebildi. Bunun için kaynak makalede ve-
+    rilmemiş bir fiziksel alan–kübit kuplajı ve sensör modeli ek varsayım olarak açıkça seçildi.
+    Dolayısıyla bu hesaplar fiziksel 0.Element’in keşfi veya kanıtı değildir.
+  • Uçtan uca hesaplandı: Beş-kübitli kodda 32 olası çoklu Z hata deseni, dört gürültülü sta-
+    bilizatör okuması, alan sensörü, ONL üçlü okuma ve yeniden birleştirilmiş Bayes çözücü
+    aynı modelde kullanıldı. Doğrusal alanda ikili sensör+ikili sendrom başarısızlığı %39.3994,
+    ONL üçlü+üçlü %29.8008; analog+analog %21.3165. Bu seçilmiş sentetik parametreler
+    altındadır, gerçek çip performansı değildir.
+  • Görelilik hesabı: E=γm_0c², p=γm_0v, dτ=dt/γ ile öz-zaman altında gelişen bir gürültü kanalı
+    hesaplandı. Hız ile QEC arasındaki varsayımsal etki, sabit koordinat süresi ve sabit öz-zaman
+    gürültü oranı kabulüne bağlıdır. Fiziksel donanım için hızla evrensel hata azaltma yasası
+    çıkmamıştır.
+
+
+2. Kaynağa sadık ONL tanımı: nasıl hesaplanıyor?
+Başlangıç gözlem kümesi:
+
+
+                             𝒪 = ℝ− ∪ {−0} ∪ {Ω0 } ∪ {+0} ∪ ℝ+ .
+
+Üç merkez etiketin reel izdüşümü birdir: π(-0)=π(Ω0)=π(+0)=0. Bu, tek başına üç boyutlu bir
+fiziksel kuantum Hilbert uzayı değildir. ONL’nin kendi matematiksel köprüsü reel kapalı Puiseux
+serileri cismidir:
+
+
+    𝐾 = ⋃ ℝ((𝜀1/𝑚 )),        𝐹 = {𝑥 ∈ 𝐾 ∶ 𝜈(𝑥) ≥ 0}, 𝔪 = {𝑥 ∶ 𝜈(𝑥) > 0},          𝐹 /𝔪 ≃ ℝ.
+          𝑚≥1
+
+Sonlu bir temsilci a+δ için gözlem q(a+δ) sıfır çevresindeki δ’nın işaretine göre üç etiketten bi-
+rini döndürür. Tam kalan/standart parça st(a+δ)=a olur ve π∘q=st. Bu ayrım, hesaplamanın q
+etiketinden önce mi, sonra mı yapıldığı sorununu açıklıyor.
+
+
+
+                                                1
+<PARSED TEXT FOR PAGE: 2 / 10>
+Örneğin q(ε)=q(2ε)=+0, fakat q(ε−ε)=Ω0 ve q(2ε−ε)=+0. Dolayısıyla q gözlemi toplamsal kong-
+rüans değildir; etiketlerin üzerinde sıradan alan aritmetiği kurulması, bilgi kaybettirebilir. Kay-
+nak çalışmasında doğrudan merkezi etiket işlemlerinin birleşme/dağılma aksiyomlarını ihlal ettiği,
+Puiseux temsillerinin ise bunları sağladığı gösteriliyor. QEC olasılıklarını ONL merkezi eti-
+ketlerinin kendi cebrinde hesaplamıyoruz; normalleştirilmiş reel/kompleks olasılıklar
+üzerinde hesaplayıp etiketi ölçüm çıktısına uyguluyoruz.
+ONL’nin f_n(x)=1/(x-n) projektif kaynak dönüşümü, n’yi projektif sonsuz noktasına gönderir;
+n=∞ şeklinde aritmetik eşitlik doğurmaz. QEC hesaplarında bunun denkliği, karara esas mer-
+kez/kalibrasyon koordinatının değişmesidir. Gözlem ile eşikler aynı miktarda kaydırıldığında pos-
+terior karar değişmez; dolayısıyla yalnız koordinat kayması bir hata düzeltme avantajı değildir.
+Topolojik test: Kaynaktaki ayrık birleşim topolojisi (-∞,0]_- ⊔ {Ω0} ⊔ [0,∞)_+ için H_0≈Z³ ve
+H_k=0 (k>0). Üç ayrık bileşen, tek başına topolojik QEC koruması sağlayan nontrivial döngüler
+üretmez. Fiziksel topolojik kod için ek Hamiltonyen, büyüyen kod mesafesi ve sendrom projek-
+törleri gerekir. Projektif çember veya çok boyutlu yön genişletmeleri, tanımlanmış ek yapılardır;
+temel gözlem kümesiyle özdeş değildir.
+
+
+3. Süperpozisyon, dolanıklık ve hangi ölçümün güvenli olduğu
+Süperpozisyon: |ψ_L⟩=α|0_L⟩+β|1_L⟩, |α|²+|β|²=1. Kodun herhangi bir bilinmeyen α,β için dü-
+zeltebilmesi gerekir. Knill–Laflamme kriteri:
+
+
+                                             𝑃 𝐸𝑎† 𝐸𝑏 𝑃 = 𝑐𝑎𝑏 𝑃 .
+
+Bu şartı karşılamayan Ω0 veya yön etiketi ölçümü, bilgiyi koruduğunu iddia edemez. İdeal Bell du-
+rumu |Φ^+⟩=(|00⟩+|11⟩)/√2 üzerinde tek-kübit Z bazında ölçüm yapılırsa, sonuç okunmadığında
+son durum (|00⟩⟨00|+|11⟩⟨11|)/2: dolanıklık negatifliği sıfıra düşer. Aynı durumda Z₁Z₂ stabili-
+zatörünü ölçmek deterministik +1 verir ve Bell durumu bozulmaz. Bir sensörün üç farklı sonuç
+göstermesi, onun mantıksal bilgiyi bozmayan sendrom ölçümü olduğunu garanti etmez.
+Rayan’ın 2026 makalesindeki dört Ising anyonlu örnekte karşılıklı uyumsuz X ve Z izleri genel
+olarak güvenli sendromlar değildir; altı anyonlu örnekte ise kod dışında ek sendrom altuzayı bu-
+lunduğundan belirli hata aileleri tam düzeltilebilir. Belirleyici ilke ölçülen izlerin mantıksal bilgiyi
+açığa çıkarmamasıdır.
+
+
+4. Beş-kübitli tam tek-Pauli hata testi
+Standart mükemmel [[5,1,3]] kodunun dört stabilizatörü:
+
+
+               𝑆1 = 𝑋𝑍𝑍𝑋𝐼, 𝑆2 = 𝐼𝑋𝑍𝑍𝑋, 𝑆3 = 𝑋𝐼𝑋𝑍𝑍, 𝑆4 = 𝑍𝑋𝐼𝑋𝑍.
+Kod projektörü:
+
+                                                         4
+                                                            𝐼 + 𝑆𝑎
+                                             𝑃 =∏                  .
+                                                        𝑎=1
+                                                               2
+
+Bağımsız matris hesabı: rank(P)=2, [S_a,S_b]=0, 16 farklı {I,X_j,Y_j,Z_j} hatasının 16 ayrı
+sendromu bulunur ve
+
+
+                                             tr(𝑉   †
+                                                        𝐸𝑎† 𝐸𝑏 𝑉 )
+                     max ∥𝑉   †
+                                  𝐸𝑎† 𝐸𝑏 𝑉 −                       𝐼2 ∥ = 5.0488 × 10−16 .
+                      𝑎,𝑏                               2
+                                                                    𝐹
+
+Bu, sayısal hassasiyet içinde KL şartının sağlandığını gösterir. Entanglement fidelity için bir re-
+ferans qubit ile kodlanmış Bell durumu kurulmuştur; normalizasyon 1’dir. Başarı, seçilmiş Pauli
+sınıflamasının ne kadar doğru yapıldığına bağlıdır. Bu düzeyde ONL işlemi kuantum durumunun
+üzerinde değil, klasik analog stabilizatör okuması üzerinde çalışır.
+
+
+
+
+                                                             2
+<PARSED TEXT FOR PAGE: 3 / 10>
+5. Bilgi teorisi: mutlak sınır ve bağımsız tekrar hesabı
+Analog gözlem Y=S+σZ, S∈{-1,+1}, Z~N(0,1). ONL nicemleyicisi:
+
+
+                                                ⎧ −0 𝑌 < 𝑎,
+                                                {
+                                    𝑄𝑎,𝑏 (𝑌 ) = ⎨Ω0 𝑎 ≤ 𝑌 ≤ 𝑏,
+                                                {
+                                                ⎩+0 𝑌 > 𝑏.
+Veri işleme eşitsizliği ve Bayes optimumluğu:
+
+
+                           𝐼(𝑆; 𝑄(𝑌 )) ≤ 𝐼(𝑆; 𝑌 ),       𝑅∗ (𝑌 ) ≤ 𝑅∗ (𝑄(𝑌 )).
+P(S=+1)=0.2, σ=1.25 için kaynaktaki hesapları bağımsız Gauss CDF ve Gauss-Hermite integras-
+yonuyla yeniden ürettik:
+
+                       Gözlem                               Karşılıklı bilgi (bit)
+                       İkili eşik 0                               0.166935425
+                       ONL üçlü eşik (-0.7,0.7)                   0.204606229
+                       ONL asimetrik (-0.45,1.0)                  0.206533855
+                       Dört seviye (-1,0,1)                       0.218210543
+                       Aynı ham verinin tam analoğu               0.239884027
+
+
+ONL üçlü etiketinin maksimum Shannon entropisi log₂3≈1.5849625 bit/işaret olur; bu fiziksel
+kuantum depolama kapasitesi değildir. Optimal analog veriyi yalnız deterministik üçlü eti-
+ketleme ile aşmak matematiksel olarak mümkün değildir. Daha iyi yeni ölçüm fiziği veya
+kaynak bakımından üstün bir uygulama olmadan tam analogdan daha yüksek bilgi elde edilemez.
+
+
+6. 0.Element’in kaynağındaki fiziksel tanımı: ayrı tutulması gerekenler
+Omnium’un ontolojik başlangıç tanımı Z=0, Np=Nn=Ne=0, m0=0, q0=0 verir. Bunlar deneysel
+parçacık ölçümleri değildir. Kaynak ayrıca etkin klasik alan önerir:
+
+
+                                  𝜕𝑡2 Ω − ∇2 Ω + 𝑚2 Ω + 𝜆Ω3 = 𝐽 .
+Kritik ayrım: Etkin alan denklemindeki m kütle parametresi, başlangıç durumuna atanan m0=0
+ile aynı kabul edilmemelidir. Kaynak, alanın kubitle etkileşim kuplajını vermemiştir. Dolayısıyla
+yaptığımız fiziksel bağlama zorunlu bir ONL/Omnium türetimi değil, açıkça koşullu bir sınamadır.
+Homojen alan J=0, uygun normalleştirmeyle:
+
+
+                               𝑥̈ + 𝑥 + 𝜆𝑥3 = 0, 𝑥(0) = 𝑎, 𝑥(0)
+                                                            ̇   = 0.
+Kübit ile varsayımsal etkileşim, normalize öz-zaman s=m\tau üzerinden:
+
+                                                                      𝑠
+                                  ℏ𝑚𝑔
+                       𝐻int (𝑠) =     𝑥(𝑠)𝑍,         𝜙(𝑎, 𝑠) = 𝑔 ∫ 𝑥(𝑢; 𝑎) 𝑑𝑢.
+                                   2                              0
+
+g boyutsuz seçilmiş model kuplajıdır. Yazarın orijinal ontoloji tanımı bu denklemi ve g’nin değerini
+belirlememektedir. Hesaplar bu ek varsayımın sonuçlarını ölçer.
+
+
+
+
+                                                     3
+<PARSED TEXT FOR PAGE: 4 / 10>
+7. Doğrusal alan: dolanıklık korunumunun analitik çözümü
+λ=0 durumunda x(s)=a cos s, a~N(0,s_a²) ve φ=ga sin s. Ölçüm yoksa faz ortalamasından kalan
+koherens:
+
+
+                                 𝐶0 = ∣𝔼 𝑒𝑖𝜙 ∣ = exp[− 12 𝑔2 𝑠2𝑎 sin2 𝑠].
+
+Alan sensörü Y=a+η, η~N(0,σ_y²) kaydeder. ONL etiketi seçilmiş bir aralığı gösterir. Her aralık
+için optimal koşullu faz geri-beslemesi uygulanırsa:
+
+
+                               𝐽𝑞 = 𝔼[𝑒𝑖𝜙 1𝑄(𝑌 )=𝑞 ],     𝐶𝑄 = ∑ |𝐽𝑞 |.
+                                                                   𝑞
+
+Böylece Bell dolanıklık sadakati, negatiflik ve olası maksimum CHSH:
+
+                               1 + 𝐶𝑄      𝐶𝑄                  2.
+                        𝐹𝑒 =          , 𝒩=    , 𝑆CHSH
+                                                 max
+                                                      = 2√1 + 𝐶𝑄
+                                  2         2
+Aynı analog sensörün teorik üst sınırı, Bayes koşullu Gauss integralinden kapalı biçimde:
+
+
+                                                   𝑔2 sin2 𝑠 𝑠2𝑎 𝜎𝑦2
+                                𝐶analog = exp[−                       ].
+                                                       2    𝑠2𝑎 + 𝜎𝑦2
+
+Örnek parametreler (s=1.7,g=1.3,s_a=.9,σ_y=.6) altında:
+
+                                                                                   Üç-kübit ideal faz
+Alan gözlemi                       Koherens C             Bell sadakati F_e            kodunda p_L
+Sensör yok                           0.510131                      0.755066                15.0590%
+İkili sensör                         0.689279                      0.844639                 6.4911%
+ONL üçlü, sabit                      0.742568                      0.871284                 4.5439%
+eşik ±0.5
+ONL üçlü,                            0.745585                      0.872793                 4.4428%
+risk-uyumlu eşik
+±0.65
+Dört seviye                          0.770430                      0.885215                 3.6502%
+Tam analog                           0.812935                      0.906468                 2.4608%
+
+
+Buradaki üç-kübit faz kodu hesabı, bağımsız tek-kübit dephasing ve ideal sendrom çıkarımı
+varsayımı altında p=(1-C)/2, p_L=3p²-2p³ formülünden elde edilir. Bu, sıralanmış koşullu model
+içinde dolanıklık korunumuna ilişkin gerçek bir hesaplamadır. Aynı veride analog çözüm-
+leme en iyidir.
+
+
+8. Doğrusal olmayan alan: kübik etkileşimin etkisi
+λ=1 için aynı başlangıç dağılımından vektörleştirilmiş dördüncü mertebe Runge–Kutta ile
+x¨+x+x³=0 çözüldü. Alanın genliğe bağlı frekansı küçük genlikte ω≈1+3λa²/8 olur; farklı başlangıç
+genlikleri farklı faz hızları üretir. s=1.7 için:
+
+               Alan sensörü             Bell sadakati     Üç-kübit ideal faz kodunda p_L
+               Yok                          0.928086                          1.47712%
+               İkili                        0.953162                          0.63760%
+               ONL üçlü sabit               0.955117                          0.58626%
+               ONL risk-optimal üçlü        0.956201                          0.55870%
+               Dört seviye                  0.954730                          0.59626%
+               Tam analog                   0.961055                          0.44320%
+
+
+
+                                                    4
+<PARSED TEXT FOR PAGE: 5 / 10>
+Bunun genel bir nonlineer üstünlük olduğu iddia edilemez: s=3.1 noktasında doğrusal
+durumda gürültü etkisi yaklaşık sıfırlanırken, doğrusal olmayan durumda yeniden belirginleşiyor:
+risk-optimal ONL üçlü ideal faz kodu hatası sırasıyla yaklaşık 0.000020% ve 0.5169% mertebesinde.
+Seçilmiş parametrelerin dinamik fazı etkilediği görülüyor; fiziksel Omnium’un bu parametreleri
+taşıdığı gösterilmedi.
+
+
+
+
+    Şekil 1: 0.Element alanında doğrusal/doğrusal olmayan koherens ve ONL gözlem etkisi
+
+Sayısal güvenilirlik: Gauss-Hermite düğüm sayısı 90→170 ve integrasyon zaman adımı
+1300→3500 artırıldığında nonlinear s=1.7 ideal üç-kübit mantıksal hata sonucu yaklaşık
+5.05×10^-9 değişti. Bu test nümerik kararlılığa işaret eder; model doğruluğunun kanıtı değildir.
+
+
+9. Koherent ortak-gürültü için dekoheranssız altuzay örneği
+İki kübit aynı alan dalgalanmasına eşit şiddette maruz kalırsa:
+
+                                                  ℏ𝑚𝑔𝑥(𝑠)
+                                  𝐻collective =           (𝑍1 + 𝑍2 ).
+                                                    2
+|Ψ+⟩=(|01⟩+|10⟩)/√2 için (Z1+Z2)|Ψ+⟩=0. Dolayısıyla bu ideal ortak-mod alanda Bell durumu
+kendiliğinden korunur: F_e=1. Fakat |Φ+⟩=(|00⟩+|11⟩)/√2 aynı alan altında faz kaybına uğrar;
+örnek parametrelerde F_e≈0.533861.
+Önemli: Bu, bilinen decoherence-free subspace mekanizmasının koşullu örneğidir. ONL/0.Element
+tek başına yeni DFS oluşturmuş sayılmaz; fiziksel gürültünün gerçekten ortak-mod olduğu ve iki
+kübitin aynı kuplaja sahip olduğu ölçülmelidir.
+
+
+10. Mevcut veriler üzerinden tam 5-kübit QEC + alan + ONL birleştirme
+Her beş kübit için bağımsız alan başlangıç değişkeni a_j~N(0,.9²) alınır. Bu alanın faz etkisi ve
+sensörden geri-besleme sonrası efektif bağımsız Z hata olasılığı p=(1-C_Q)/2 olur. Bütün 2^5=32
+Z hata deseni z∈{0,1}^5 için:
+
+
+           𝑃 (𝑧) = 𝑝∑ 𝑧𝑖 (1 − 𝑝)5−∑ 𝑧𝑖 , 𝑌𝑎 = 𝑠𝑎 (𝑧) + 𝜎𝑠 𝜉𝑎 , 𝜉𝑎 ∼ 𝑁 (0, 1), 𝜎𝑠 = .9.
+Dört stabilizatör çıktısı aynı yöntemle iki/üç/dört seviyeye çevrilir. Tam sonlu toplamla mantıksal
+Bell sadakati:
+
+
+                      𝐹𝑒 (𝑄) =        ∑            max     𝑃 (𝑧) 𝑃 (𝑄(𝑌 ) = 𝑦 ∣ 𝑧).
+                                                𝑧∈{0,1}5
+                                 𝑦∈Outcomes(𝑄)4
+
+
+                                                     5
+<PARSED TEXT FOR PAGE: 6 / 10>
+16 farklı sendrom vardır ama 32 Z hata deseni bulunmaktadır. Her sendroma düşen iki desen
+tümleyendir ve farkları mantıksal ZZZZZ işlemidir; yalnız aynı sendromun bilgisi tüm mantıksal
+hataları çözemeyecektir. İdeal sendrom halinde bile geri kalan hata, w\ge3 kuyruk olasılığıdır:
+
+                                            5
+                                               5
+                                𝑃𝐿,ideal = ∑ ( )𝑝𝑤 (1 − 𝑝)5−𝑤 .
+                                           𝑤=3
+                                               𝑤
+
+Aşağıdaki tablo aynı koşullu fiziksel alan ve aynı gürültülü sendrom modeli içinde eşlenik uçtan
+uca karşılaştırmadır:
+
+                                                                       Doğrusal olmayan alan λ=1
+Sensör + QEC sendromu                Doğrusal alan λ=0 1−F_e                                   1−F_e
+Alan sensörü yok + ikili                             47.7646%                             23.3683%
+sendrom
+İkili alan sensörü + ikili                           39.3994%                             17.1502%
+sendrom
+ONL üçlü alan sensörü +                              29.8008%                            15.5221%
+ONL üçlü sendrom
+ONL üçlü risk-optimal                                29.5953%                             15.1829%
+alan + üçlü sendrom
+Dört seviyeli alan + dört                            26.3810%                             13.1039%
+seviyeli sendrom
+Tam analog alan + tam         21.3165% ± 0.1795 yüzde puan         10.8730% ± 0.1364 yüzde puan
+analog sendrom (200000                    (95% yaklaşık GA)                    (95% yaklaşık GA)
+Monte Carlo)
+
+
+
+
+           Şekil 2: ONL + 0.Element + beş-kübit QEC uçtan uca hata karşılaştırması
+
+Başlıca nicel sonuç: Doğrusal alanla ikili+ikili karşılaştırmasında ONL üçlü+üçlü 9.5985 yüzde
+puan veya %24.36 göreli mantıksal hata düşüşü veriyor. Nonlinear örnekte düşüş 1.6281 yüzde
+puan veya %9.49 göreli. Bu belirli, deneysel doğrulanmamış yeni seçilmiş alan–kübit et-
+kileşimi ve sensörün varlığına dayanır. Aynı ham bilgiye sahip optimal analog yöntemden daha
+iyi değildir. Bir gerçek deney tahmini olarak sunulmamalıdır.
+
+
+11. Bağımsız beş-kübit tam Pauli gürültü-sınıflama sınaması
+Bu deney yukarıdakinden farklıdır: E={I,X_j,Y_j,Z_j} 16 durumlu tek hata ailesi, P(I)=.76, her
+tek Pauli hatası .24/15; dört gürültülü stabilizatör okuması ve ideal veri düzeltme. Aynı 16 olasılık
+
+                                                 6
+<PARSED TEXT FOR PAGE: 7 / 10>
+tüm iki/üç/dört seviyeli yöntemler için eksiksiz sayıldı:
+
+                                                                      ONL üçlü
+                                                                  son-adım risk
+Sensör σ                  İkili kayıp      ONL üçlü sabit               adaptif            Dört seviye
+0.65                      11.9833%              13.0233%              11.9306%               9.6044%
+1.00                      21.0611%              19.5211%              19.2814%              18.7736%
+1.40                      23.7011%              23.0738%              23.0339%              22.8081%
+
+
+
+
+  Şekil 3: Beş-kübit sendrom çözümleyicisinde gürültüye bağlı ikili/üçlü/dörtlü karşılaştırması
+
+Neden üçlü bazen daha kötü? [-0.5,+0.5] merkez aralığı Y’nin pozitif/negatif işaretlerini
+birleştirir; üç etiketli nicemleyici, kesitteki ikili sign nicemleyicinin basit bir inceltmesi değildir.
+Dolayısıyla üçlü sınıflama her σ için ikiliyi zorunlu olarak aşmaz. Dört seviyeli eşikler [-1,0,1]
+ikili Y=0 sınırını koruduğundan, optimal Bayes çözümleyicisiyle ikiliden daha kötü olamaz. İlk
+beş-kübit deneyindeki bu sonuçlar QEC kod seçimini değiştirmeden yalnız klasik ölçüm
+kalitesinin etkisini gösterir.
+
+
+12. Puiseux değeri ve çok küçük hata kalibrasyonları: nerede gerçekten
+kullanılıyor?
+Ölçüm gürültüsü σ çevresinde sembolik bir ε sapması düşünelim. Tam riski hesaplamadan önce
+σ+ε tutulursa:
+
+                                                        𝑑𝑝𝐿
+                                𝑝𝐿 (𝜎 + 𝜀) = 𝑝𝐿 (𝜎) +       𝜀 + 𝑂(𝜀2 ).
+                                                        𝑑𝜎
+Ayrık beş-kübit deneyinde σ=1, adım 0.0005 ile merkezli türev tahmini:
+
+                             Okuma                p_L(1)          dp_L/dσ
+                             İkili         0.210610520      0.092849024
+                             Üçlü          0.195210565      0.162991665
+                             Dört seviye   0.187735841      0.226289706
+
+
+Erken q gözlemiyle ±ε tek merkeze sıkıştırılırsa sürüklenmenin büyüklüğü kaybolabilir; biçimsel
+seri veya kalibrasyon değeri korunursa türev hesabı mümkündür. Bu ONL’nin veri koruma
+
+
+                                                   7
+<PARSED TEXT FOR PAGE: 8 / 10>
+hedefiyle tutarlıdır, fakat Taylor/asimptotik analizin kendisi bilinen matematiksel yöntemdir. Üç
+seviyeli çözümleyici σ değişimine daha duyarlı olabilir; yalnız nominal hata oranının düşmesine
+bakmak yeterli değildir.
+
+
+13. Kaynak sayısı, çok boyutlu geometri, Fourier, topoloji ve kod mesafesi
+Orijinal 33 sayfalık ONL araştırmasının 50 numaralı bölümünün her biri ONL_Omnium_QEC_50_Bolum_Esleme.cs
+dosyasında QEC’ye doğrudan/dolaylı bağlantı ve sınıra göre incelendi. Yalnız en ilgili hesaplar
+aşağıda sınıflandırılmıştır.
+  • Cebir ve aksiyomlar (4–12): Puiseux/Kalıntı köprüsü olasılık aritmetiğinin tam tutulmasına
+    yarar; gözlem etiketleri alan veya Hilbert uzayı rolünü tek başına üstlenmez.
+  • Kaynak sayısı ve doğrusal/doğrusal olmayan operatörler (13–15): Eşik merkezi önsele
+    göre değişebilir; koşullu kontrol, fiziksel alan dinamiği ve klasik Bayes fonksiyonu doğrusal
+    olmayan olabilir. Kuantum CPTP evriminin sırf bu nedenle nonlinear yapılmasına izin veril-
+    mez.
+  • 1B–4B ve çok boyutlu etiketler (17–21): Klasik gözlem lifleri 3^n sınıfı indeksleyebilir;
+    3^n bağımsız fiziksel kuantum amplitüdü doğurmaz.
+  • Dinamik sistemler, tekillikler, Puiseux ve ağırlıklı limitler (22–30): Gürültü alanının
+    kararlılık, kalibrasyon ve sınır davranışı denetlenir. Ayrık sendrom riskinin tümü bunlardan
+    otomatik çıkmaz.
+  • Fourier, graf ve spektrum (31–33): Gerçek cihazda frekans bağımlı gürültü ve ağırlıklı
+    sendrom grafı için algoritmik imkan sunar. Yeni bir eşik veya topolojik koruma otomatik
+    değildir.
+  • Sayısal analiz ve bilgi kuramı (34–40): Bu turda en doğrudan katkı: Gauss integrali,
+    Bayes MAP, üçlü sensör ve gürültü önseli hassasiyeti.
+  • Geri kalan disiplinler, teorem listesi ve ekler (1–3,16,41–50): Yapı, motivasyon ve li-
+    teratür bağlantıları taşır; seçilmiş QEC probleminde birbirinden bağımsız elli fiziksel test
+    üretmez.
+ONL’nin referansında Hilbert’in geometri aksiyomları vardır. Bu, kuantum bilgi kuramındaki
+kompleks iç-çarpımlı Hilbert uzayıyla aynı nesne değildir. Araya açık bir temsil/instrument
+koymadan bu iki Hilbert kullanımını özdeşleştirmek kategori hatası olur.
+
+
+14. Relativistik kütle ve ışık hızına göre doğru denklem
+Modern özel görelilikte parçacığın durağan/invariant kütlesi m0 hıza göre artmaz. Enerji ve mo-
+mentum:
+
+
+      𝛾 = (1 − 𝑣2 /𝑐2 )−1/2 , 𝐸 = 𝛾𝑚0 𝑐2 , 𝑝 = 𝛾𝑚0 𝑣, 𝐸 2 = 𝑝2 𝑐2 + 𝑚20 𝑐4 , 𝑑𝜏 = 𝑑𝑡/𝛾.
+Bir kübitin çevresiyle etkileşimi sabit öz-zaman oranı Γ ile gerçekleştiği koşullu modelde labo-
+ratuvarda t koordinat süresi için:
+
+
+                         𝑝𝑋 (𝑡, 𝑣) = 21 [1 − 𝑒−2Γ𝑡/𝛾 ] , 𝑝𝐿 = 3𝑝𝑋
+                                                                2     3
+                                                                  − 2𝑝𝑋 .
+Durgun halde t=1 birim için p_X=.04 olarak ayarlanan Γ ile:
+
+                 v/c            γ         τ/t   Koşullu p_X    Üç-kübit ideal p_L
+                 0              1           1       0.040000           0.004672
+                 0.6         1.25         0.8       0.032265           0.003056
+                 0.8    1.666667          0.6       0.024399           0.001757
+                 0.99   7.088812    0.141067        0.005847           0.000102
+
+
+Bu tablo yalnız sabit laboratuvar koordinat süresi + sabit öz-zaman Markov gürültüsü
+varsayımı sonucudur. Aynı öz-zaman aralığı karşılaştırılsa olasılıklar hızdan bağımsız kalır. Hız-
+lanan/dışa taşınan fiziksel donanımda elektromanyetik, termal ve kontrol koşulları da değişir;
+evrensel deneysel avantaj anlamına gelmez. Ontolojik m0=0 olarak tanımlanan 0.Element’e, bu
+tablodaki hareketli, masif bir kübitin öz-zamanı otomatik atanamaz.
+
+
+                                                8
+<PARSED TEXT FOR PAGE: 9 / 10>
+15. İki güçlü matematiksel sınır: ONL neyi tek başına çözemiyor?
+(a) Veri işleme sınırı. Aynı analog ölçümü Y kullanan optimal çözücüden iyi bir sınıflandırıcı,
+yalnız Q(Y) gibi deterministik ONL yeniden etiketlemesiyle üretilemez. Bu, bilgi kuramının ka-
+nıtlanmış sınırıdır. İyileşme ancak kısıtlı bit bütçesi, daha hızlı karar, daha iyi kalibrasyon, yeni
+sensör veya farklı fiziksel ölçüm sayesinde ortaya çıkabilir.
+(b) Sendromda görünmeyen mantıksal hata sınırı. Üç-kübit bit-çevirme kodunda X⊗X⊗X man-
+tıksal bit çevirir ama Z1Z2,Z2Z3 sendromlarını değiştirmez. Böyle hata olasılığı q=.02 ise, başka
+bilgi yokken en iyi kararın düzeltilemeyen koşulsuz taban hata olasılığı %2’dir. Bağımsız ek taban
+hata p_L için bileşik risk q+(1-2q)p_L olur. ONL etiketi sendromda bulunmayan yeni fiziksel
+bilgiyi tek başına üretemez. Harici alan sensörünün gerçekten ilave bilgi üretmesi halinde durum
+farklıdır; bunu deneyle göstermek gerekir.
+
+
+16. Operasyonel maliyet ve gerçek donanım
+Beş-kübit kodun dört stabilizatörü için, tek turda ham sabit-uzunluklu çıktı boyutu ikili için 4 bit,
+üçlü için 8 bit (iki bit/etiket), dört seviyeli için 8 bit olur. Üçlü etiketlerin ideal eşdağılımda bilgi
+alt sınırı 4log₂3=6.33985 bittir. Üçlü okumanın azalan hata oranı karşılığında klasik veri
+yükü artabilir. Örneğin 8 bit ADC ile dört analog okuma 32 ham bit taşır; gerçek sıkıştırma ve
+elektronik maliyeti cihaz mimarisine bağlıdır.
+Gerçek donanım QEC başarımı için en az şu ölçümler gerekir: mantıksal hata p_L, veri kübitle-
+rinde T1,T2, okuma I/Q histogramları, stabilizatör gürültüsü, çalışma sırasında termal yük, kalib-
+rasyon sürüklenmesi, kontrol/feedback gecikmesi, FPGA/CPU kaynak tüketimi ve enerji. Bu turda
+cihaz veri kümesine erişilerek gerçek cihaz testi yapılmadı. Dolayısıyla sıcaklık, watt, kriyojenik
+yük, fiziksel kübit azaltımı ve patentlenebilir yeni fiziksel etki hakkında sonuç çıkarılamaz.
+2026’da gerçek süperiletken cihazlarda soft decoding kullanımı ve düşük gecikmeli FPGA çözücü-
+leri yayımlanmıştır (APS Open Science, 8 Mayıs 2026; Nature Communications, 1 Haziran 2026).
+Bu çalışma o deneylerin yerine geçmez; anlamlı karşılaştırma aynı ham I/Q kayıtlarının aynı cihaz
+koşullarında çözümlenmesidir.
+
+
+17. Açık matematiksel sonuçlar ve sonraki kanıtın tam koşulu
+  1. Doğrulanan: Kaynağın ONL gözlem/kalan ayrımı tutarlı biçimde kodlandığında olasılık nor-
+     malizasyonu korunur; üçlü gözlem belirli bir gürültü koşulunda ikiliyi geçebilir. Beş-kübitli
+     stabilizatör hesabı bağımsız olarak doğrulandı. ONL–0.Element alan senaryosu için analitik
+     ve sayısal bütünleşik olasılıklar hesaplandı.
+  2. Henüz doğrulanmayan: 0.Element alanının gerçekliği, kütle/enerji/madde ilişkisi, alan–
+     kübit kuplajı g, cihaz gürültüsünün Omnium kaynaklı olması, nonlinear dinamiğin donanımda
+     bulunması, ONL etiketlerinin analog veriden daha fazla bilgi taşıması, genel QEC eşik yük-
+     selmesi.
+  3. Gerçek dünyaya taşımak için tam matematiksel işlem: Bir deneyde fiziksel Ω gözlenebi-
+     lirini ve kuplajını bağımsız kalibre etmek; ölçümün mantıksal bilgiyi bozmadığını göstermek;
+     bunun P E_a†E_bP=c_abP ve tam CPTP/geri besleme koşullarıyla uyumunu denetlemek; aynı
+     ham veride ikili, üçlü, dört seviyeli ve analog/soft çözücüleri eş kaynak maliyetiyle karşılaş-
+     tırmak; büyüyen kod mesafelerinde hata eşiğini ölçmek.
+
+
+18. Karar
+ONL’nin matematiksel olarak işe yarayan en doğrudan işlevi, klasik ölçümün işaretini, mer-
+kez belirsizliğini ve gerekiyorsa daha yüksek mertebe bilgisini hesaplama tamamlanmadan kay-
+betmemektir. Bu işlev deneysel olarak daha iyi bir decoder tasarımında değerlendirilebilir; fakat
+üç etiket kendiliğinden yeni kuantum fiziği oluşturmaz.
+0.Element’in en önemli sınanabilir araştırma önerisi, kaynakta yazılı Ω¨−∇²Ω+m²Ω+λΩ³=J ala-
+nının kuantum sistemlerde fiziksel etkileşimini açıkça belirlemektir. Bu çalışmada g ve sensör
+modeli ayrıca seçildiğinde dolanıklık sadakati ve QEC riski hesaplanabiliyor. Bu, kuramın ta-
+mamının doğrulandığı anlamına değil, deneyle yanlışlanabilecek somut bir matematiksel
+hipotezin kurulabildiği anlamına geliyor.
+
+
+
+
+                                                   9
+<PARSED TEXT FOR PAGE: 10 / 10>
+Net sonuç: Yapılan yeni uçtan uca ONL + 0.Element sentetik hesapları olumlu örnekler içeriyor;
+aynı zamanda üçlü okumanın her zaman üstün olmadığını, analog bilginin bilgi-kuramsal sınırını,
+sendromda görünmeyen mantıksal hataları ve özgün fiziksel kuplaj eksikliğini de hesapla göste-
+riyor. Kuantum hata düzeltme darboğazının çözüldüğü kanıtlanmadı. Buna rağmen elde
+edilen hesaplar, yanlışlanabilir bir sensör+decoder araştırma hattını tanımlıyor.
+
+Kaynaklar ve tekrarlanabilirlik
+  • Öcal, 2026, ONL_Omnium_EN.pdf, 12 s., başta ONL/0.Element tanımları ve etkin skaler alan
+    denklemi.
+  • Öcal, 2 Aralık 2026, ONL_Research_TR.pdf, 33 s., özellikle bölümler 4–15, 17–40, 43–45.
+  • Rayan, 2026, A Diagrammatic Field Theory of Quantum Error Correction, arXiv:2607.08911v1,
+    özellikle Teorem 3.12, Örnek 7.2–7.3, Teorem 8.6.
+  • APS Open Science 2026, Soft information decoding with superconducting qubits: dergi bağ-
+    lantısı
+  • Nature Communications 2026, Demonstrating real-time and low-latency quantum error cor-
+    rection with superconducting qubits: dergi bağlantısı
+  • arXiv:2610.02786, Quantum Error-Corrected Memories Keep Proper Time
+  • Hesaplama kaynakları: ONL_Omnium_QEC_bagimsiz_hesap.py, ONL_Omnium_QEC_uctan_uca.py,
+    ONL_Omnium_QEC_bilgi_geometri_test.py, hesap JSON’ları, grafikler ve 50-bölüm eşleme
+    tablosu.
+
+
+
+
+                                              10

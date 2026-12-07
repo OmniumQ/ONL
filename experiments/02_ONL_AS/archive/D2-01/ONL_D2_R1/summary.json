@@ -1,0 +1,23 @@
+{
+  "tests": 114,
+  "passed": 114,
+  "failures": [],
+  "counts": {
+    "GR": {
+      "DOĞRUDAN TEMSİLİ TEST": 5,
+      "KAPSAM HARİTASI / AÇIK": 184,
+      "İLİŞKİLİ TEST / ANALOJİ": 11
+    },
+    "MAT": {
+      "DOĞRUDAN TEMSİLİ TEST": 29,
+      "KAPSAM HARİTASI / AÇIK": 50,
+      "İLİŞKİLİ TEST / ANALOJİ": 21
+    },
+    "QFT": {
+      "DOĞRUDAN TEMSİLİ TEST": 9,
+      "KAPSAM HARİTASI / AÇIK": 178,
+      "İLİŞKİLİ TEST / ANALOJİ": 13
+    }
+  },
+  "max_precision_error": 0.0
+}

@@ -1,0 +1,15 @@
+{
+  "cases": 24,
+  "passed": 24,
+  "max_ratio": 0.07601608758680858,
+  "max_reference_refinement": 4.823479979562196e-05,
+  "max_phase_error": 1.0408340855860843e-17,
+  "max_norm_error": 3.2307490016592055e-14,
+  "C0": 0.9098066255870385,
+  "M0": 0.4785677655436824,
+  "M1": 0.3392838827718412,
+  "Mcomm": 0.9003332407921455,
+  "commutator_cases": 8,
+  "commutator_pass": 8,
+  "max_commutator_identity_error": 0.0
+}

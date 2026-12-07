@@ -1,0 +1,19 @@
+import numpy as np, math, json, csv
+alpha=0.0072973525693; N=17
+b=(3-math.sqrt(3))/2-alpha/N;c=1-b;T=math.exp(-2*math.pi*b*c)
+k1=math.pi*b;k2=2*k1;phi=(1+math.sqrt(5))/2
+S=np.roll(np.eye(N),1,axis=0);L=2*np.eye(N)-S-S.T
+q=np.sqrt(2/N)*np.cos(2*math.pi*np.arange(N)/N)
+cc=np.sqrt(2/N)*np.cos(4*math.pi*np.arange(N)/N)
+o=np.ones(N)/math.sqrt(N)
+W=c*(np.outer(q,o)+np.outer(o,q))+b*(np.outer(cc,o)+np.outer(o,cc))
+res={"17":N,"Nb":b,"Ccb":c,"T_Om":T,"TOm2":T*T,"phi":phi,"kappa1":k1,"kappa2":k2,"mass_ratio_formula_MO_over_MP":math.sqrt(17/alpha)/b,"17_to_minus_100":17**(-100),"rank_L17":int(np.linalg.matrix_rank(L)),"trace_L17":float(np.trace(L)),"trace_L17sq":float(np.trace(L@L)),"null_L17":float(np.linalg.norm(L@o)),"orthonormal_oqc":np.stack([o,q,cc]).dot(np.stack([o,q,cc]).T).tolist(),"scenarios":{}}
+for name,k in [('vites1',k1),('vites2',k2)]:
+ B=b/T*L+k*W
+ M=np.eye(N)+B@B
+ res['scenarios'][name]={"trace_Bsq":float(np.trace(B@B)),"trace_Msq":float(np.trace(M)),"trace_M4":float(np.trace(M@M)),"min_mass_sq":float(np.linalg.eigvalsh(M)[0]),"a2_vac":float(np.trace(M@M)/2),"a2_R":float((8/51)*o@M@o-np.trace(M)/6),"heat_t01":float(np.sum(np.exp(-0.1*np.linalg.eigvalsh(M))))}
+res['delta_a2_R']=res['scenarios']['vites2']['a2_R']-res['scenarios']['vites1']['a2_R']
+res['delta_a2_vac']=res['scenarios']['vites2']['a2_vac']-res['scenarios']['vites1']['a2_vac']
+res['R2_a2_coefficient']=.5*((8/51-1/6)**2+16/36)
+with open('/mnt/data/UST_MASTER_SENTEZ_2026/sayisal_kontrol.json','w') as f: json.dump(res,f,ensure_ascii=False,indent=2)
+print(json.dumps(res,ensure_ascii=False,indent=2)[:3500])

@@ -1,0 +1,75 @@
+# UST–MASTER17: arXiv yöntemlerinin denklem eşleştirmesi ve hesaplama denetimi
+**Tarih:** 24 Kasım 2026  
+**Durum:** 17'li etkin modelde bağımsız yeniden hesaplama. İlk dönem UST internet yayınları ve araştırma kapsamından açıkça çıkartılmış materyaller **kullanılmadı**.
+
+## 0. Kapsam, provenans ve fiziksel sınır
+Proje içi başlangıç denklemleri: `UST_MASTER17_KUANTUM_GEOMETRI_TAM_GERI_ETKI_TEK_EYLEM_2026-11-24.md` ile önceki kullanıcı tarafından verilen 17 halka Laplasyeni, Omnium projectorü, `Nb`, `Ccb`, `T_Om`, `xi=8/51`, iki vites. Bunlar **UST varsayımlarıdır**, arXiv'den bilimsel doğrulama olarak alınmaz. `m0²=1`, `mu²=1`, örnek kozmoloji `w0=-0.9`, `wa=-0.2` değerleri **yalnız hesap karşılaştırmasıdır**. Tüm sayılar `/mnt/data/UST_arXiv/ust_arxiv_integrated_calculations.py` ile yeniden üretilebilir.
+
+Dış bilgi: [Donoghue GR EFT](https://arxiv.org/abs/gr-qc/9405057), [Hollands–Wald eğri uzay QFT](https://arxiv.org/abs/1401.2026), [Hu–Verdaguer stokastik gravitasyon](https://arxiv.org/abs/0802.0658), [Berges 2PI](https://arxiv.org/abs/hep-ph/0409233), [Vassilevich ısı çekirdeği](https://arxiv.org/abs/hep-th/0306138), [Horndeski review](https://arxiv.org/abs/1901.07183), [Planck VI](https://arxiv.org/abs/1807.06209), [Baumann enflasyon](https://arxiv.org/abs/0907.5424), [DESI DR2](https://arxiv.org/abs/2503.14738), [Engelhardt–Wall QES](https://arxiv.org/abs/1408.3203).
+
+## 1. Ana ortak kovaryant eylem ve 2PI
+`M4` Lorentzian 4B uzay-zaman, `X_A (A=0...16)` UST iç alanları, `o_A=1/sqrt(17)`, `Phi=o^T X`, `F(Phi)=Mbar_P² - (8/51) Phi²`. Aynı `Phi` için iki farklı skaler kinetik terim aynı anda eklenmemelidir; ayrı Omnium/17 QFT realizasyonunda ise bağımsızlık açıkça tanımlanmalıdır.
+
+S = ∫ √-g [F(Phi)R/2 - Mbar_P² Λ0 - (∇X)²/2 - X^T K_17 X/2 + L_SM + L_portal + L_HD].
+
+Berges yöntemine göre `Γ[g,Xbar,G] = S_cl + (i/2) Tr_C ln G^-1 + (i/2) Tr_C(D^-1 G-I) + Γ2 + Γct` (özellikler ve işaretler CTP ve seçilen konvansiyonlara göre). Eşzamanlı `δΓ/δg=δΓ/δXbar=δΓ/δG=0`. Bu araç **QFT 2-nokta kuantum geri etkisini tanımlar**, sınırsız mertebede çözülmüş değildir. Kavisli uzayda `⟨T_mu nu⟩ren` için Hadamard/yerel kovaryant karşı-terimler ve bütün stres tensörünün Bianchi özdeşliğiyle tutarlı renormalizasyonu gerekir.
+
+Einstein-Langevin için `N_mu nu rho sigma(x,y)=1/2 ⟨{t_mu nu(x),t_rho sigma(y)}⟩` (`t=T-⟨T⟩`). Gürültü korelasyonları geometrik dalgalanmalara bağlanabilir, ama tek bir sabit 17×17 alan kovaryansı tüm uzaysal momentumları kapsamaz.
+
+## 2. UST sayıları ve etkin gravitasyon
+`Nb=0.6335453401820732`, `Ccb=0.3664546598179268`, `T_Om=0.2325291346755397`, `xi=0.1568627450980392`, `Phi0/Mbar_P=sqrt(Nb)=0.79595561445`.
+
+`F0/Mbar_P²=1-xi Nb=0.9006203387949689`, `Mbar_P²/F0=1.1103457882574594`. Boyut ve temel kaynakların sabit tutulduğu **özel Friedmann limiti** `H∝1/sqrt(F)` ise `H_0,test=67.4/sqrt(F0)=71.021366` km/s/Mpc üretir. **Bu tam UST H0 tahmini değildir**, çünkü `dot F`, potansiyel, CTP kaynaklar ve gözlemsel kalibrasyon eklenmemiştir. Ayrı Kasa-4 çarpanı `F4=1+Nb Ccb²=1.0850781814` ile `67.4 F4=73.1342694`. Bu iki farklı çarpan eşit değildir: `sqrt(1/F0)=1.0537294664` ve `F4=1.0850781814`. Bunu aynı teoride türetmeden birbirinin yerine koymayın.
+
+Uzun menzilli, kütlesiz, evrensel skaler kuplaj özel limitinde Brans–Dicke parametresi `ωBD=F0/(4 ξ² Phi0²)=14.4432336310`; `γPPN=(ω+1)/(ω+2)=0.9391847113`. Cassini'nin yaklaşık `γ-1=(2.1±2.3)*10^-5` sınırı bu basit limit ile bağdaşmaz. Dolayısıyla Omnium kütleli, taranmış veya maddeye başka kuplaj rejiminde olmalıdır (kanıtlanan rejim değil **fiziksel koşul**). Güneş Sistemi ölçeğinde kaba `exp(-m r)` söndürme denemesi, hedef `|γ-1|<2.3e-5` kullanıldığında `mr ≳7.88` ve `r=1 AU` için `m ≳1.04e-17 eV` mertebesi verir; bu **tam PPN kısıt eğrisi değildir** ve kısa menzil ya da çevresel taramaya bağlıdır.
+
+## 3. 17 halka spektrumu ve matematiksel kontroller
+`L17=2I-S-S^T`; eigen `λ_n=4 sin²(πn/17)`; sıfır mode `o=1/sqrt17`. Sonuç: `Tr L=34`, `Tr L²=102`, `prod_{λ>0} λ=289`, `λpositive,min=0.13505554119`, `λmax=3.96594619937`.
+
+`heat(t)=Tr exp(-t L)`: `heat(0.01)=16.6650438256`, `heat(0.1)=14.0579553778`, `heat(1)=5.2446414834`, `heat(10)=1.5290399186`. **Sonlu iç ısı izi otomatik olarak 4D Seeley–DeWitt katsayısı değildir**; kavisli uzay operatörünün ısı izi, eğrilik katsayıları ve karşı terimler ayrıca hesaplanmalıdır.
+
+## 4. Q–Omnium–C matrisinin iki hızda çözümü
+`q_j=sqrt(2/17)cos(2πj/17)`, `c_j=sqrt(2/17)cos(4πj/17)`, `W=Ccb(qo^T+oq^T)+Nb(co^T+oc^T)`; `A_v=(Nb/T_Om)L17+v π Nb W`. Başlangıç C, boyutsuz `s=1`; `|ψ>=exp(-iA_v)|C>`.
+
+- Vites1: `P_Q=0.134191934511`, `P_O=0.606848528798`, `P_C=0.258959536691`, toplam `1`, `Tr A²=761.42700338328`.
+- Vites2: `P_Q=0.657358398324`, `P_O=0.0317525489253`, `P_C=0.310889052751`, toplam `1`, `Tr A²=774.159180782105`.
+- `Q/O/C` altuzayının değişmezliğine ilişkin `||A V - V(V^T A V)||_F` artık ~`5e-15`. Bu **yalnız seçilen graf Hamiltonyeninin** özel sonucudur, 17 boyutlu bütün dinamiğin 3 gerçek fiziksel parçacığa indirgendiğini söylemez.
+
+## 5. 17'li kuantum düzeltmesi: sayısal iz ve yöntem sınırı
+Örnek (UST postülatının zorunlu sonucu değil) `K_v=I + A_v²` ve `mu²=1` ile MS-benzeri bir-İlmek ifadesi `V1=(64π²)^-1 Tr K² [ln(K/mu²)-3/2]`. Norm ve referans ölçeği **keyfî boyutsuz benchmark** olarak belirlenmiştir.
+
+- Karışım kapalı: `V1=323.9599996499001`
+- Vites1: `V1=323.978894615214`, fark `+0.0188949653`
+- Vites2: `V1=324.345126128839`, fark `+0.3851264789`
+
+**Farklar gerçek matris işleminin hesap sonucudur; fiziksel vakum enerjisi ve Λ_obs çıkarımı değildir.** Bu ifade uzay-zaman momentumlarının renormalize edilmiş tek-ilmek potansiyeli için standart düz-uzay benzetimidir. Gerçek kavisli uzayda yerel eğrilik karşı-terimleri ve koşula bağlı skaler kütleler gerekir. Dördüncü türevli Omnium regülatörü bütün graviton ilmeklerini otomatik sonlu yapmaz.
+
+## 6. Planck/DESI üzerinden kozmo-geometrik test
+Planck 2018 ΛCDM referans değerleri: `H0=67.4 km/s/Mpc`, `Omega_m=0.315`, `sigma8=0.811`, `ns≈0.965` (**gözlem, UST tahmini değil**). `S8 = sigma8 sqrt(Omega_m/0.3) ≈ 0.8310`; bu değer yalnız verilen Planck parametrelerinden türetilir, kovaryans içermez.
+
+DESI DR2 çalışmalarında `w0>-1`, `wa<0` bölgesine eğilim literatürde vardır, veri kombinasyonuna bağlıdır; **gözlemsel veri UST parametresi haline getirilmez**. Konsept testi: `w0=-0.9, wa=-0.2` (seçilmiş benchmark) ile `w(z)=w0+wa z/(1+z)` ve `E²(z)=Om(1+z)^3 + (1-Om)(1+z)^{3(1+w0+wa)} exp[-3wa z/(1+z)]`.
+
+| z | H ΛCDM | H CPL test | ΔH/H % |
+|---|---:|---:|---:|
+| 0.5 | 89.114041 | 90.526029 | +1.58447% |
+| 1 | 120.662943 | 121.899973 | +1.02519% |
+| 2 | 204.323186 | 204.877974 | +0.27152% |
+| 5 | 558.749659 | 558.647086 | -0.01836% |
+
+`∫_0^1 dz/E(z)`: ΛCDM `0.76467941`; seçilen CPL test `0.75522439`, değişim `-1.23647%`. `w` bu örnekte `z=1` civarında `-1` sınırından geçer; **tek kanonik quintessence skalerle sorunsuz gerçekleştirilemez**. Böyle bir dinamik sonuç gerçekten UST'den türetilirse çok alan / nonkanonik rejim denetlenmelidir.
+
+## 7. Enflasyon benchmarkı
+Literatürde Starobinsky/Higgs plato yavaş yuvarlanma limitinde `ns≈1-2/Ne`, `r≈12/Ne²`; önceki UST fenomenolojik ansatzında `r=2/(Nb Ne²)` seçilmişti. `Ne=55` için plato `ns≈0.963636`, `r≈0.00396694`; UST'nin eski bağımsız ansatzı `r≈0.00104358`. **Sadece karşılaştırma**, `UST` eyleminden enflasyon pertürbasyonları yeniden hesaplanmadıkça herhangi biri nihai UST tahmini değildir.
+
+## 8. Kara delik kuantum entropisi
+Wald/QES yöntemlerinden: EH tipi `F(Phi)R/2` için sabit kondensatlı Einstein limitinde gravitasyonel ufuk entropisi `S_Wald = 2π F(Phi_h) A_h` (`ħ=1`; doğal birim). Dolayısıyla `S_Wald/S_EH = F(Phi_h)/Mbar_P²`, aynı alan ve sabit referans `Mbar_P` varsayımıyla `0.9006203388` (örnek `Phi_h=Phi0`). **Fiziksel kara delik öngörüsü değil**, çünkü gerçek ufuk profili `Phi_h`, yüksek-türevli Wald düzeltmeleri ve `S_bulk` çözülmemiştir. QES için `S_gen = S_grav + S_bulk`, `min ext` prosedürü boyut/rejim gerektirir. `K` spektrumu doğrudan Page eğrisini çözmez.
+
+## 9. UST entegrasyon kararı
+**Al:** 2PI/CTP kuantum korelasyonları, Hollands–Wald yerel kovaryant renormalizasyonu, Hu–Verdaguer stres gürültüsü, Vassilevich 4D ısı çekirdeği ve RG, Brans–Dicke PPN sınırı, CMB/DESI model karşılaştırması, Wald/QES entropi formu.
+
+**Koşullu:** Horndeski ve yüksek türevli gravite; ancak eylemle aynı anda ve yanlış serbestlik derecesi saymadan. Spin(10) fiziksel fermiyon temsili; 17 reel Fourier skalerleri ile otomatik eşitlenemez.
+
+**Eklenmedi:** Yeni kontrolsüz kozmolojik sabit formülleri, doğrudan kütle spektrumu iddiaları, otomatik 3 fermiyon nesli türetimi, literatürde gerçek hesapla desteklenmeyen mutlak UV sonluluk/üniterlik iddiaları.
+
+## 10. Sonraki gerçek çözüm için gerekecek veri
+Kuantize edilmiş 4B modların fiziksel kütle/kesme ölçekleri, Q/C/F17 katsayılarının enerji boyutu, 2PI başlangıç durumunun Hadamard koşulları, `V(Φ,H,δ,ϑ)` parametrelerinin seçimi, dinamik lapse ve Kasa4 haritasının kovaryant kuruluşu, CMB Einstein-Boltzmann transfer fonksiyonları ve veri likelihood'u. Bu bilinmeyenler **mevcut sayısal sonuçlardan türetilmiş değildir**.

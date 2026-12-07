@@ -1,0 +1,66 @@
+{
+  "total": 1294,
+  "passed": 1293,
+  "by_group": {
+    "Fock": {
+      "count": 60,
+      "sum": 60
+    },
+    "GR": {
+      "count": 59,
+      "sum": 59
+    },
+    "Lie": {
+      "count": 8,
+      "sum": 8
+    },
+    "NCG": {
+      "count": 8,
+      "sum": 8
+    },
+    "algebra": {
+      "count": 8,
+      "sum": 8
+    },
+    "category": {
+      "count": 8,
+      "sum": 8
+    },
+    "dynamics": {
+      "count": 324,
+      "sum": 324
+    },
+    "geometry": {
+      "count": 27,
+      "sum": 27
+    },
+    "jet": {
+      "count": 155,
+      "sum": 155
+    },
+    "limits": {
+      "count": 21,
+      "sum": 21
+    },
+    "operator": {
+      "count": 24,
+      "sum": 24
+    },
+    "probability": {
+      "count": 108,
+      "sum": 108
+    },
+    "spectral": {
+      "count": 468,
+      "sum": 467
+    },
+    "symplectic": {
+      "count": 8,
+      "sum": 8
+    },
+    "tensor": {
+      "count": 8,
+      "sum": 8
+    }
+  }
+}

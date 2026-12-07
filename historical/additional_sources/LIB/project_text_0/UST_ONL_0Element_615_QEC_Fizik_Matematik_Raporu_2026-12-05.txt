@@ -1,0 +1,169 @@
+# 615 QEC arXiv kaydının fizik–matematik bütünleşik değerlendirmesi
+
+**Tarih:** 5 Aralık 2026  
+**Kaynak:** Kullanıcının `/mnt/data/arxqec.txt` arXiv arama sayfaları, toplam 615 eşsiz kayıt.  
+**Kapsam:** Kaydedilen arama sayfalarındaki başlıklar, kategoriler ve kısaltılmış özetler; ayrıca aşağıda bağlantısı verilen seçilmiş çalışmaların arXiv resmi özetleri. **615 tam metin, ispat, kod ve deney paketi tek tek denetlenmiş değildir.**
+
+## A. Kapsam ve disiplin sınıflandırması
+
+- 615 ayrı arXiv ID; 552 birincil `quant-ph`, 63 diğer birincil kategori.
+- Otomatik başlık/özet bağlam kontrolünde 550 doğrudan QEC olası, 55 potansiyel dolaylı fizik/matematik, 10 QEC eşsesli veya dolaylı/alakasız. Bu rakamlar hakem onaylı bilimsel sınıflandırma değil, gözden geçirilmesi gereken sezgisel taramadır.
+- 18 öncelik A1; 27 öncelik A2; 1 öncelik A3. Diğer makaleler otomatik sınıflandırıldı; *öncelik C*, önemsiz oldukları anlamına gelmez, elle denetlenmemiştir.
+- Çoklu konu anahtarları (tek bir çalışma birden fazla sınıfta olabilir): ölçüm/soft bilgi 143; çözücü/algoritma 161; kod/matematik 327; fiziksel donanım/ısı 167; gerçek zaman/sistem 153; zamansal korelasyon/açık sistem 108; güvenlik/doğrulama 48; parçacık/alan/gauge 18.
+
+**Ayrım:** `QEC = Quarkonium Energy Correlator` veya `Quadratic Embedding Constant` örnekleri yüzey koduyla aynı değildir. Ancak alan korelasyonları, geometri ve operatör tekniği yönünden dolaylı aktarım araştırmasına açık biçimde saklandı.
+
+## B. Çok önemli fiziksel literatür ve ONL/UST/0.Element karşılıkları
+
+| arXiv | Özgün araştırma problemi | Birleşik modelin sınanacak karşılığı | Durum |
+|---|---|---|---|
+| [2611.40533](https://arxiv.org/abs/2611.40533) | Non-Markovian QEC, sendromla çok çevrimli uyarlama | ONL'nin geçmişe koşullu eşikleri; UST/0.Element alanının bellekli gürültüsü | Aynı fikir alanı; üstünlük kanıtı yok |
+| [2603.05474](https://arxiv.org/abs/2603.05474) | Kuantum comb, spatiotemporal Pauli süreçleri | Fiziksel 17-mod çevreden sendrom korelasyonuna açık köprü | Kuramsal karşılaştırma |
+| [2604.18968](https://arxiv.org/abs/2604.18968) | Sürekli kuantum bath ile yüzey kodu; kritik termodinamik eşikler | Omnium-benzeri fiziksel etkin alanın gürültü spektrumu | Alan–kübit kuplajı bilinmiyor |
+| [2606.19848](https://arxiv.org/abs/2606.19848) | Açık sistem master denklemi -> gerçekçi sendrom | UST/0.Element etkisini Pauli modeline indirgemeden hesaplama | Rakip iyi yöntem |
+| [2611.21578](https://arxiv.org/abs/2611.21578) | Willow'da zamansal korelasyonlu hata | Gerçek donanım doğrulama hedefi | Deneysel kaynak |
+| [2611.26395](https://arxiv.org/abs/2611.26395) | Nonbinary detector error model | ONL üçlü ölçüm yerine daha genel hata alfabesi | Güçlü doğrudan rakip |
+| [2611.21321](https://arxiv.org/abs/2611.21321) | GPU soft BP/OSD ve noise learning | ONL klasik önsel doğruluğu ve gecikme | Algoritmik rakip |
+| [2606.30805](https://arxiv.org/abs/2606.30805) | CryoZip veri sıkıştırma ve enerji | ONL 3-etiket bilgi/enerji maliyeti | Donanım karşılaştırması |
+| [2610.22199](https://arxiv.org/abs/2610.22199) | Spin-kübit FTQC enerji bütçesi | QEC başarımı ve toplam güç/soğutma | Fiziksel mühendislik |
+| [2611.30676](https://arxiv.org/abs/2611.30676) | İyon taşıma -> fonon ısısı -> QEC | Alan/ısıl dekoherens ve kalibrasyon | Donanım fiziği |
+| [2611.15887](https://arxiv.org/abs/2611.15887) | QFT alt sistem akışı ve Petz recovery | Geri kazanımın cebirsel ölçümleri | UST GR+QFT bağlantısına yakın |
+| [2604.11963](https://arxiv.org/abs/2604.11963) | Üçlü rejim sınıflandırma iddiası | ONL üçlü gözlem için doğrudan önceki yayın | Bağımsız tekrarı şart |
+| [2611.31445](https://arxiv.org/abs/2611.31445) | Quarkonium Energy Correlators, pp parçacık çarpışmaları | Korelasyon tekniği transferi; QEC anlamı farklı | Dolaylı, hata düzeltme kanıtı yok |
+| [2602.20661](https://arxiv.org/abs/2602.20661) | Lattice gauge teorileri ve qudit stabilizer kodları | 0.Element/UST alanlarının cebirsel kod modeli | Fizik–matematik köprüsü |
+
+## C. UST, ONL ve 0.Element için çift sayımı önleyen ortak sistem
+
+### C.1 Fiziksel çevre ve kod uzayı
+
+Fiziksel eylem:
+
+\[
+H_{\mathrm{fiz}}=H_{\mathrm{kubit}}+H_{\mathrm{bath}}
++\sum_j g_j\,Z_j\,\hat\Omega(\mathbf x_j)
++ H_{17}^{\mathrm{ayri}}.
+\]
+
+Burada `g_j` ölçülmüş bir Omnium–kübit bağıntısı değil; test parametresidir. UST'nin 17 modlu dinamiği aynı \(\Omega\) etkisini açıklıyorsa \(H_{17}^{\rm ayri}\) tekrar eklenemez. Alanların bağımsızlığı gösterilmediğinde yalnızca bir model kullanılmalıdır. Kaynak ONL/0.Element çalışmasındaki etkin alan denklemi:
+
+\[
+(\partial_t^2-\nabla^2)\Omega+m_\Omega^2\Omega+
+\lambda_\Omega\Omega^3=J.
+\]
+
+Bu PDE için gerçek bir mikroskopik kuantum çevre modelinden korelatör elde edilmeden \(p_L\) deneysel tahmin olmaz. UST 17-halka iç Laplasyeni, matematiksel olarak:
+
+\[
+\ell_n=4\sin^2(\pi n/17),\quad n=0,\ldots,16,
+\qquad \operatorname{rank}L_{17}=16.
+\]
+
+Bu, 17 fiziksel kuantum modunun veya 17 qubitin doğrulandığı anlamına gelmez. İdeal 17-halka spektrumunda sıfır özdeğer bir tanedir, iz 34'tür, \(\ell_1=0.13505554119\). Sayısal eigenspektrum kontrolü hatası \(1.33\times10^{-15}\) oldu.
+
+### C.2 Fizikten sendromlara
+
+\[
+C_{ij}(t,s)=\langle\hat B_i(t)\hat B_j(s)\rangle
+\longrightarrow \mathcal E_{1:T}
+\longrightarrow P(S_{1:T},L\mid H_{\mathrm{fiz}}).
+\]
+
+\(\mathcal E\) belleksiz tek kanal olmak zorunda değil; process tensor / quantum comb olabilir. Bu durumda gerçek ölçüm örneği \(Y\) ONL etiketlerine indirgenebilir:
+
+\[
+Q_{a_t,b_t}(Y_t)\in\{-0,\Omega_0,+0\},\quad
+(a_t,b_t)=f(Y_{<t}).
+\]
+
+Son karar, çevre kaynaklı gerçek olabilirlikleri kullanan bir düzeltme haritasına bağlanmalıdır. Temel kısıt, aynı fiziksel veriden deterministik nicemleme ile bilgi yaratılmamasıdır:
+
+\[
+I(L;Q(Y))\le I(L;Y).
+\]
+
+### C.3 Fiziksel uygunluk
+
+Çözümün geçerli olması için: (1) kodun Knill–Laflamme/approximate-QEC sınaması, (2) açık sistem haritasının CPTP olması, (3) \(C_{ij}\)'nin pozitif tanımlı spektral matris üretmesi, (4) eşik altı mantıksal hata ölçeklenmesi, (5) gecikme ve toplam enerji maliyeti; (6) aynı değişkenin iki kez sayılmaması gerekir.
+
+## D. Bağımsız fiziksel örnek 1: korelasyonlu dephasing ve Bell dolanıklığı
+
+**Kesin analitik sonuç; seçilmiş Gauss bath varsayımıdır, Omnium gözlemi değildir.**
+
+\[
+U=\exp[-i(\phi_1 Z_1+\phi_2Z_2)/2],
+\quad \operatorname{Var}(\phi_i)=\sigma^2,
+\quad\operatorname{Corr}(\phi_1,\phi_2)=\rho.
+\]
+
+Dolanık durumlar \(|\Phi^+\rangle=(|00\rangle+|11\rangle)/\sqrt2\) ve \(|\Psi^+\rangle=(|01\rangle+|10\rangle)/\sqrt2\) için:
+
+\[
+F_{\Phi^+}={1+e^{-\sigma^2(1+\rho)}\over2},\quad
+F_{\Psi^+}={1+e^{-\sigma^2(1-\rho)}\over2}.
+\]
+
+\(\sigma=0.6\) seçildiğinde:
+
+| Korelasyon | \(F_{\Phi^+}\) | \(F_{\Psi^+}\) |
+|---:|---:|---:|
+| -0.9 | 0.982320 | 0.752297 |
+| 0 | 0.848838 | 0.848838 |
+| +0.9 | 0.752297 | 0.982320 |
+| +1 | 0.743376 | 1.000000 |
+
+**Çıkarım:** Ortak faz gürültüsü bazı kod altuzaylarını korurken bazılarını daha ağır bozabilir. ONL'nin hangi ölçümü istemesi gerektiği, 0.Element/UST denklemlerinden çıkan *korelasyonun işaretine ve spektrumuna* bağlıdır. Bu, standart decoherence-free subspace matematiğiyle uyumlu koşullu bir sonuçtur, UST/ONL özgünlüğünü ispatlamaz.
+
+## E. Bağımsız fiziksel örnek 2: sendromda görünmeyen ortak hata
+
+Üç-kübit faz-çevirme tekrar kodunda bağımsız \(Z\) hatası \(p\) ise:
+
+\[
+r=3p^2-2p^3.
+\]
+
+Ek olarak sendromda görünmeyen \(Z_1Z_2Z_3\) ortak mantıksal hatası olasılığı \(q\) olsun. Bu tür hata tek başına sendromdan fark edilemediği için:
+
+\[
+P_L=q+(1-2q)r.
+\]
+
+\(p=0.02,\ q=0.01\) için:
+
+- Bağımsız hata: \(r=0.001184\) (%0.1184).
+- %1 oranlı sendrom-görünmez ortak hata dahil: \(P_L=0.01116032\) (%1.116032).
+- Bu fark yaklaşık 9.43 kat daha yüksek mantıksal hata oranıdır.
+
+İlave, bağımsız kalibre edilmiş fiziksel sensör \(Y\) varsayalım. Ortak hata \(B=0,1\) için \(Y|B=0\sim N(-1,0.6^2)\), \(Y|B=1\sim N(1,0.6^2)\) ve \(P(B=1)=0.01\). Bir ONL benzeri klasik üçlü ayrımın üst eşiği 0.5 olacak biçimde yalnız pozitif etiket olduğunda düzeltme yapıldığında:
+
+- Ortak hata tanıma duyarlılığı \(0.797672\); yalancı pozitif \(0.006210\).
+- Mantıksal hata \(0.00933550\) (%0.933550); algılayıcısız duruma göre %16.35 azalma.
+- Aynı sensörün tam analog Bayes optimal eşiği \(y_*=0.82712157\), mantıksal hata \(0.00618934\) (%0.618934), azalma %44.54.
+
+**Bilimsel hüküm:** Bir fiziki korelasyon sensörü varsa fayda elde edilebilir. Mevcut ONL etiketleri sensörü yaratmaz; daha yüksek bilgiye erişim ölçüm donanımına bağlıdır. Fiziksel önsel \(q\) ONL/UST kaynaklarından türetilmediği için bu değerler deneysel tahmin değildir. İdeal erişim için q/r ayrımına ihtiyaç vardır.
+
+## F. Isı–enerji denetimi
+
+QEC'de termal süreçler, veri taşıma ve kontrol enerjisi ayrı kalemlerdir:
+
+\[
+P_{\rm total}=P_{\rm cryo}+P_{\rm readout}+P_{\rm control}+P_{\rm decoder}+P_{\rm transfer}.
+\]
+
+Sadece bir klasik nicemleyiciye üç etiket vermek \(P_{\rm total}\)'ı düşürdüğünü kanıtlamaz. CryoZip, THeatA, Energetics ve gerçek zamanlı sistem yayınları fiziksel karşılaştırma zemini sağlar. Klasik Landauer sınırı tam cihaz enerjisi değildir.
+
+## G. Sonuç
+
+1. `615` bir arama sonucu sayısıdır; doğrudan 615 bağımsız kuantum hata kodu demek değildir. Fizik dışlama uygulanmıyor.
+2. Fiziksel gürültünün korelasyon yapısı ve bellek etkisi matematiksel kod kadar kritik. Verilen iki basit analitik hesap bunun büyüklüğünü gösteriyor.
+3. ONL'nin bilinen, gösterilmiş uygulaması koşullu ölçüm/karar ve etiket korunumudur. 0.Element'in etkili alanı ve UST'nin 17 iç modu çevre spektrumunu tanımlamak için hipotez sağlayabilir; fiziksel kuplaj sabiti ve deneysel spektrum verilmeden yeni fiziksel kanal öngörüsü üretilemez.
+4. QEC tam çözülmüş değildir; hesaplar bir araştırma alt problemini somutlaştırır: **ölçülebilir korelasyonlu fiziksel gürültüye uyarlanmış, düşük enerji ve düşük gecikmeli decoder**.
+5. Sonuçları donanımda sınamak için gerçek sendrom akışı, sensör ölçümü ve qubit–bath korelatörü gerekir. Başarılı kanıt standardı, aynı cihaz üzerinde kalibre edilmiş en iyi analog/soft decoder ile aynı kaynak bütçesinde karşılaştırma olmalıdır.
+
+## Dosyalar
+
+- `ONL_UST_QEC_615_fizik_matematik_butun_kayitlar.csv`: 615 kaydın tümü; makale linki, kategori, çoklu etiket ve öncelik.
+- `ONL_UST_QEC_615_fizik_matematik_ozet.json`: tekrar denetlenebilir sayımlar.
+- `ONL_UST_QEC_615_fizik_matematik_yeniden_tara.py`: envanter ayrıştırma algoritması.
+- `ONL_UST_QEC_fiziksel_korelasyon_modeli.py`: analitik ve özdeğer sayısal testi.
+- `ONL_UST_QEC_fiziksel_korelasyon_sonuclari.json`: hesap sonuçları.
+- `ONL_UST_QEC_fiziksel_dolaniklik_korelasyon.csv`: Bell korelasyon tablosu.

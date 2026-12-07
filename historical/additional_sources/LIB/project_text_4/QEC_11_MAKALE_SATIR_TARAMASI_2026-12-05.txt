@@ -1,0 +1,1000 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: QEC_11_MAKALE_SATIR_TARAMASI_2026-12-05.csv>
+index,kaynak_no,kaynak_dosya,PDF_sayfa,sayfa_satira_no,metin,kavramlar,denklem_adayi
+0,1,A diagrammatic field theory of quantum error correction(1).pdf,1,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR,Topoloji / alan,0
+1,1,A diagrammatic field theory of quantum error correction(1).pdf,1,2,CORRECTION,,0
+2,1,A diagrammatic field theory of quantum error correction(1).pdf,1,3,STEVEN RAYAN,,0
+3,1,A diagrammatic field theory of quantum error correction(1).pdf,1,4,Abstract. We develop a field-theoretic framework for quantum error correction centred,QEC koşulu,0
+4,1,A diagrammatic field theory of quantum error correction(1).pdf,1,5,on fusion-space codes in unitary fusion categories. An admissible cluster of tensor factors,Hamiltonyen / ünite; Topoloji / alan,0
+5,1,A diagrammatic field theory of quantum error correction(1).pdf,1,6,"determines total-charge sectors and orthogonal footprint projectors, which record locally visible",,0
+6,1,A diagrammatic field theory of quantum error correction(1).pdf,1,7,field-theoretic data left by an error history. The central distinction is between diagnostic,,0
+7,1,A diagrammatic field theory of quantum error correction(1).pdf,1,8,footprint algebras and syndrome-admissible commuting algebras: the latter may be measured,Bilgi / POVM,0
+8,1,A diagrammatic field theory of quantum error correction(1).pdf,1,9,without revealing logical information and resolve the chosen error representatives into measured,Bilgi / POVM,0
+9,1,A diagrammatic field theory of quantum error correction(1).pdf,1,10,"sectors. For such algebras, exact correctability is equivalent to a fibrewise Knill–Laflamme",QEC koşulu,0
+10,1,A diagrammatic field theory of quantum error correction(1).pdf,1,11,"condition. Under a contractible-vacuum locality hypothesis, closed neutral composites give a",,0
+11,1,A diagrammatic field theory of quantum error correction(1).pdf,1,12,categorical sufficient criterion for scalar action on the code.,,0
+12,1,A diagrammatic field theory of quantum error correction(1).pdf,1,13,"The Ising theory supplies complementary finite examples. For four σ-punctures, pair-charge",Topoloji / alan,0
+13,1,A diagrammatic field theory of quantum error correction(1).pdf,1,14,"footprints become Pauli Z- and X-type diagnostics after recoupling, and the F- and braid data",Topoloji / alan,0
+14,1,A diagrammatic field theory of quantum error correction(1).pdf,1,15,"give an exact one-qubit Clifford shadow. For six σ-punctures, a proper two-dimensional code2026 admits a syndrome-admissible pair-charge measurement and exact recovery from an explicit",QEC koşulu; Bilgi / POVM,0
+15,1,A diagrammatic field theory of quantum error correction(1).pdf,1,16,Majorana bilinear error. A second bilinear has the same measured footprint but differs by a,Topoloji / alan,0
+16,1,A diagrammatic field theory of quantum error correction(1).pdf,1,17,"logical bit flip, giving a concrete nontrivial footprint fibre and an actual decoding ambiguity.Jul We also formulate conformal-block likelihood data and compute geometry-dependent Ising",Topoloji / alan; Bilgi / POVM,0
+17,1,A diagrammatic field theory of quantum error correction(1).pdf,1,18,9 four-point weights.,,0
+18,1,A diagrammatic field theory of quantum error correction(1).pdf,1,19,"For growing families, we prove a conditional Peierls-type threshold theorem. Bounded",Hata eşiği / ölçek; Eşitsizlik / sınır,0
+19,1,A diagrammatic field theory of quantum error correction(1).pdf,1,20,"connected-region growth, local stochastic noise, local neutralizability of small residual com-",Gürültü / kübit,0
+20,1,A diagrammatic field theory of quantum error correction(1).pdf,1,21,"ponents, and component-wise decoder balance imply PrL(fail) ≤C|ΩL|e−cL below a nonzero",,1
+21,1,A diagrammatic field theory of quantum error correction(1).pdf,1,22,constant error rate. Its conclusion is conditional on these hypotheses and does not extend,,0
+22,1,A diagrammatic field theory of quantum error correction(1).pdf,1,23,automatically to arbitrary TQFT/CFT codes. We conclude with representation-theoretic and,,0
+23,1,A diagrammatic field theory of quantum error correction(1).pdf,1,24,"algebro-geometric directions involving tube and Hopf algebras, Yangian-type structures, Higgs",,0
+24,1,A diagrammatic field theory of quantum error correction(1).pdf,1,25,"bundles, spectral curves, Jacobians, and abelian varieties.[quant-ph]",Gürültü / kübit,0
+25,1,A diagrammatic field theory of quantum error correction(1).pdf,1,26,Contents,,0
+26,1,A diagrammatic field theory of quantum error correction(1).pdf,1,27,1. Introduction 2,,0
+27,1,A diagrammatic field theory of quantum error correction(1).pdf,1,28,1.1. Contributions and structure of the article 3,,0
+28,1,A diagrammatic field theory of quantum error correction(1).pdf,1,29,2. Classical quantum error correction and its topological enlargement 5,QEC koşulu,0
+29,1,A diagrammatic field theory of quantum error correction(1).pdf,1,30,3. Field-theoretic code data 7,,0
+30,1,A diagrammatic field theory of quantum error correction(1).pdf,1,31,3.1. Categorical footprint sectors and projector algebras 9,,0
+31,1,A diagrammatic field theory of quantum error correction(1).pdf,1,32,4. Errors as defect networks and syndromes as fusion data 19,Topoloji / alan; Bilgi / POVM,0
+32,1,A diagrammatic field theory of quantum error correction(1).pdf,1,33,5. ZX-calculus as the stabilizer shadow 23,,0
+33,1,A diagrammatic field theory of quantum error correction(1).pdf,1,34,6. Conformal enhancement and field-theoretic decoder weights 26,Topoloji / alan,0
+34,1,A diagrammatic field theory of quantum error correction(1).pdf,1,35,"7. Worked example: the Ising conformal-block qubit 31arXiv:2607.08911v1 Date: July 13, 2026.",Topoloji / alan,0
+35,1,A diagrammatic field theory of quantum error correction(1).pdf,1,36,"2020 Mathematics Subject Classification. 81P73 (Primary), 18M20, 57K16, 81T45, 81T40, 18M30, 81P70.",,0
+36,1,A diagrammatic field theory of quantum error correction(1).pdf,1,37,"Key words and phrases. Quantum error correction, fusion-space code, unitary fusion category, modular tensor",QEC koşulu; Hamiltonyen / ünite; Topoloji / alan,0
+37,1,A diagrammatic field theory of quantum error correction(1).pdf,1,38,"category, footprint projector, syndrome algebra, Knill–Laflamme condition, topological quantum field theory,",QEC koşulu; Topoloji / alan; Bilgi / POVM,0
+38,1,A diagrammatic field theory of quantum error correction(1).pdf,1,39,"conformal field theory, conformal blocks, Ising modular category, ZX-calculus, defect network, field-theoretic",Topoloji / alan,0
+39,1,A diagrammatic field theory of quantum error correction(1).pdf,1,40,"decoder, Peierls threshold theorem, Hopf algebra, tube algebra, Yangian, Higgs bundle, spectral curve, Jacobian,",Gürültü / kübit; Hata eşiği / ölçek,0
+40,1,A diagrammatic field theory of quantum error correction(1).pdf,1,41,abelian variety.,,0
+41,1,A diagrammatic field theory of quantum error correction(1).pdf,1,42,1,,0
+42,1,A diagrammatic field theory of quantum error correction(1).pdf,2,1,2 STEVEN RAYAN,,0
+43,1,A diagrammatic field theory of quantum error correction(1).pdf,2,2,7.1. Diagnostic pair-charge footprints in the four-σ qubit 34,,0
+44,1,A diagrammatic field theory of quantum error correction(1).pdf,2,3,7.2. A syndrome-admissible six-σ code with exact recovery 36,QEC koşulu; Bilgi / POVM,0
+45,1,A diagrammatic field theory of quantum error correction(1).pdf,2,4,7.3. Conformal blocks and a geometry-sensitive likelihood model 40,Topoloji / alan; Bilgi / POVM,0
+46,1,A diagrammatic field theory of quantum error correction(1).pdf,2,5,7.4. Relation to the Knill–Laflamme condition 42,QEC koşulu,0
+47,1,A diagrammatic field theory of quantum error correction(1).pdf,2,6,8. Extensions and routes toward scalable architectures 42,Hata eşiği / ölçek,0
+48,1,A diagrammatic field theory of quantum error correction(1).pdf,2,7,8.1. What must scale? 43,,0
+49,1,A diagrammatic field theory of quantum error correction(1).pdf,2,8,8.2. Local stochastic noise and residual histories 44,Gürültü / kübit,0
+50,1,A diagrammatic field theory of quantum error correction(1).pdf,2,9,8.3. Many-punctured conformal-block codes 48,Topoloji / alan,0
+51,1,A diagrammatic field theory of quantum error correction(1).pdf,2,10,8.4. A toy Ising-chain schedule 50,Topoloji / alan,0
+52,1,A diagrammatic field theory of quantum error correction(1).pdf,2,11,8.5. Repeated measurement and spacetime defects 50,Topoloji / alan; Bilgi / POVM,0
+53,1,A diagrammatic field theory of quantum error correction(1).pdf,2,12,"8.6. Decoder graphs, hypergraphs, and nonabelian fibres 51",,0
+54,1,A diagrammatic field theory of quantum error correction(1).pdf,2,13,8.7. String-net and Turaev–Viro realizations 52,,0
+55,1,A diagrammatic field theory of quantum error correction(1).pdf,2,14,"8.8. Condensation, domain walls, and code deformation 53",,0
+56,1,A diagrammatic field theory of quantum error correction(1).pdf,2,15,8.9. Tensor-network and holographic realizations 53,,0
+57,1,A diagrammatic field theory of quantum error correction(1).pdf,2,16,8.10. Measurement-based and hyperbolic routes 54,Bilgi / POVM,0
+58,1,A diagrammatic field theory of quantum error correction(1).pdf,2,17,8.11. Logical operations as controlled motion in footprint space 55,,0
+59,1,A diagrammatic field theory of quantum error correction(1).pdf,2,18,8.12. From local tests to architecture principles 55,,0
+60,1,A diagrammatic field theory of quantum error correction(1).pdf,2,19,9. Representation-theoretic enlargements 56,,0
+61,1,A diagrammatic field theory of quantum error correction(1).pdf,2,20,9.1. Hopf-algebraic realizations of sector projectors 56,,0
+62,1,A diagrammatic field theory of quantum error correction(1).pdf,2,21,9.2. Tube algebras and annular footprints 57,,0
+63,1,A diagrammatic field theory of quantum error correction(1).pdf,2,22,"9.3. Yangians, affine Yangians, and commuting transfer data 57",,0
+64,1,A diagrammatic field theory of quantum error correction(1).pdf,2,23,9.4. Nonsemisimple and modified-trace questions 58,,0
+65,1,A diagrammatic field theory of quantum error correction(1).pdf,2,24,10. Algebro-geometric and analytic directions 58,,0
+66,1,A diagrammatic field theory of quantum error correction(1).pdf,2,25,10.1. Conformal blocks over moduli and sewing likelihoods 58,Topoloji / alan; Bilgi / POVM,0
+67,1,A diagrammatic field theory of quantum error correction(1).pdf,2,26,10.2. Higgs bundles and spectral curves 59,Gürültü / kübit,0
+68,1,A diagrammatic field theory of quantum error correction(1).pdf,2,27,10.3. Rank-2 test cases on P1 59,,0
+69,1,A diagrammatic field theory of quantum error correction(1).pdf,2,28,10.4. Matrix-valued polynomial models 60,,0
+70,1,A diagrammatic field theory of quantum error correction(1).pdf,2,29,"10.5. Jacobians, abelian varieties, and GKP analogies 61",,0
+71,1,A diagrammatic field theory of quantum error correction(1).pdf,2,30,10.6. Continuous-variable footprints 61,,0
+72,1,A diagrammatic field theory of quantum error correction(1).pdf,2,31,10.7. Singular spectral curves and compactified fibres 62,Gürültü / kübit,0
+73,1,A diagrammatic field theory of quantum error correction(1).pdf,2,32,"10.8. Meromorphic connections, Stokes data, and irregular footprints 62",,0
+74,1,A diagrammatic field theory of quantum error correction(1).pdf,2,33,10.9. Geometric likelihoods and optimization over moduli 63,Bilgi / POVM,0
+75,1,A diagrammatic field theory of quantum error correction(1).pdf,2,34,10.10. A consolidated geometric dictionary 63,,0
+76,1,A diagrammatic field theory of quantum error correction(1).pdf,2,35,11. Outlook and problems 64,,0
+77,1,A diagrammatic field theory of quantum error correction(1).pdf,2,36,References 66,,0
+78,1,A diagrammatic field theory of quantum error correction(1).pdf,2,37,1. Introduction,,0
+79,1,A diagrammatic field theory of quantum error correction(1).pdf,2,38,"Quantum error correction (QEC) is usually introduced through subspaces, stabilizers, parity",QEC koşulu,0
+80,1,A diagrammatic field theory of quantum error correction(1).pdf,2,39,"checks, and recovery maps. This language is indispensable. It underlies the Knill–Laflamme",QEC koşulu,0
+81,1,A diagrammatic field theory of quantum error correction(1).pdf,2,40,"conditions [1], the stabilizer formalism [2], CSS codes [3, 4], threshold theorems, and the",Hata eşiği / ölçek,0
+82,1,A diagrammatic field theory of quantum error correction(1).pdf,2,41,"engineering of scalable fault tolerance. Many geometrically defined codes, however, also carry",Hata eşiği / ölçek,0
+83,1,A diagrammatic field theory of quantum error correction(1).pdf,2,42,"field-theoretic structure. Toric and surface codes reflect topological gauge theory, while string-net",,0
+84,1,A diagrammatic field theory of quantum error correction(1).pdf,2,43,"codes are lattice fixed points built from fusion-category data. Anyonic computation, Turaev–Viro",Topoloji / alan,0
+85,1,A diagrammatic field theory of quantum error correction(1).pdf,2,44,"codes, condensation constructions, and holographic tensor networks provide further instances in",,0
+86,1,A diagrammatic field theory of quantum error correction(1).pdf,2,45,which field theory enters directly into the organization of the code.,Topoloji / alan,0
+87,1,A diagrammatic field theory of quantum error correction(1).pdf,3,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 3,QEC koşulu; Topoloji / alan,0
+88,1,A diagrammatic field theory of quantum error correction(1).pdf,3,2,We make one part of this programme precise by treating a quantum code as a state space,,0
+89,1,A diagrammatic field theory of quantum error correction(1).pdf,3,3,"assigned by an extended topological or conformal field theory, or by a categorical model of",Topoloji / alan,0
+90,1,A diagrammatic field theory of quantum error correction(1).pdf,3,4,"one, to a spatial datum with boundaries, punctures, defects, and a chosen realization. The",Topoloji / alan; Eşitsizlik / sınır,0
+91,1,A diagrammatic field theory of quantum error correction(1).pdf,3,5,"field theory does not by itself implement a device. It supplies ideal state spaces, sectors, local",Topoloji / alan,0
+92,1,A diagrammatic field theory of quantum error correction(1).pdf,3,6,"boundary data, defect moves, and amplitude weights. A physical realization Γ, a measurement",Topoloji / alan; Bilgi / POVM; Eşitsizlik / sınır,0
+93,1,A diagrammatic field theory of quantum error correction(1).pdf,3,7,"model, and a recovery protocol remain separate operational data.",QEC koşulu,0
+94,1,A diagrammatic field theory of quantum error correction(1).pdf,3,8,We call the locally visible boundary datum left by an error history its footprint. The history,Eşitsizlik / sınır,0
+95,1,A diagrammatic field theory of quantum error correction(1).pdf,3,9,"may be a local operator, a field insertion, a defect segment, a braid, or a string-net process.",Topoloji / alan,0
+96,1,A diagrammatic field theory of quantum error correction(1).pdf,3,10,"Relative to a specified measurement model, a syndrome is a measured footprint. A measured",Bilgi / POVM,0
+97,1,A diagrammatic field theory of quantum error correction(1).pdf,3,11,syndrome therefore records local field-theoretic data induced by the error. We use “footprint”,Bilgi / POVM,0
+98,1,A diagrammatic field theory of quantum error correction(1).pdf,3,12,"for the underlying boundary datum whose measurement, when syndrome-admissible, becomes",Bilgi / POVM; Eşitsizlik / sınır,0
+99,1,A diagrammatic field theory of quantum error correction(1).pdf,3,13,"QEC syndrome data; established syndrome terminology in stabilizer, homological, and anyonic",Topoloji / alan; Bilgi / POVM,0
+100,1,A diagrammatic field theory of quantum error correction(1).pdf,3,14,codes remains unchanged. This use is also unrelated to the common engineering use of footprint,,0
+101,1,A diagrammatic field theory of quantum error correction(1).pdf,3,15,"for qubit, area, space, or hardware overhead.",Hata eşiği / ölçek,0
+102,1,A diagrammatic field theory of quantum error correction(1).pdf,3,16,The usual stabilizer question is,,0
+103,1,A diagrammatic field theory of quantum error correction(1).pdf,3,17,Which Pauli error is compatible with the measured stabilizer syndrome?,Bilgi / POVM,0
+104,1,A diagrammatic field theory of quantum error correction(1).pdf,3,18,The field-theoretic version asks instead,,0
+105,1,A diagrammatic field theory of quantum error correction(1).pdf,3,19,"Among all defect histories compatible with an observed footprint, which histories",Topoloji / alan,0
+106,1,A diagrammatic field theory of quantum error correction(1).pdf,3,20,dominate the relevant field-theoretic weight?,,0
+107,1,A diagrammatic field theory of quantum error correction(1).pdf,3,21,"Here “dominate” depends on the model: it may refer to posterior probability, amplitude norm,",,0
+108,1,A diagrammatic field theory of quantum error correction(1).pdf,3,22,"effective action, state-sum weight, or likelihood under a physical noise model supplemented by",Gürültü / kübit; Bilgi / POVM,0
+109,1,A diagrammatic field theory of quantum error correction(1).pdf,3,23,field-theoretic data. In a topological theory the weight may depend only on the topological,,0
+110,1,A diagrammatic field theory of quantum error correction(1).pdf,3,24,"class of a defect network. In a conformal theory it may also depend on cross-ratios, scaling",Topoloji / alan,0
+111,1,A diagrammatic field theory of quantum error correction(1).pdf,3,25,"dimensions, modular parameters, and conformal blocks.",Topoloji / alan,0
+112,1,A diagrammatic field theory of quantum error correction(1).pdf,3,26,"The mathematical core is finite and semisimple. In a unitary fusion category, an admissible",Hamiltonyen / ünite; Topoloji / alan,0
+113,1,A diagrammatic field theory of quantum error correction(1).pdf,3,27,"cluster of tensor factors determines a total-charge decomposition of a fusion space, and the",Topoloji / alan,0
+114,1,A diagrammatic field theory of quantum error correction(1).pdf,3,28,associated orthogonal projectors are the footprint projectors. Compatible projectors generate,,0
+115,1,A diagrammatic field theory of quantum error correction(1).pdf,3,29,"commutative measurement algebras, whereas overlapping clusters may generate noncommuting",Bilgi / POVM,0
+116,1,A diagrammatic field theory of quantum error correction(1).pdf,3,30,diagnostic algebras. A QEC syndrome algebra is more restrictive: it must be syndrome-,Bilgi / POVM,0
+117,1,A diagrammatic field theory of quantum error correction(1).pdf,3,31,"admissible, so that the no-error measurement reveals no logical information and the chosen error",Bilgi / POVM,0
+118,1,A diagrammatic field theory of quantum error correction(1).pdf,3,32,"representatives are resolved by measured sectors. Under this hypothesis, exact correctability",QEC koşulu,0
+119,1,A diagrammatic field theory of quantum error correction(1).pdf,3,33,is equivalent to a fibrewise Knill–Laflamme condition. The phrase “locally visible boundary,QEC koşulu; Eşitsizlik / sınır,0
+120,1,A diagrammatic field theory of quantum error correction(1).pdf,3,34,datum” expresses the broad field-theoretic intuition. The theorem-level definition used below,,0
+121,1,A diagrammatic field theory of quantum error correction(1).pdf,3,35,is the finite semisimple categorical one in terms of total-charge sectors and their orthogonal,,0
+122,1,A diagrammatic field theory of quantum error correction(1).pdf,3,36,projectors.,,0
+123,1,A diagrammatic field theory of quantum error correction(1).pdf,3,37,1.1. Contributions and structure of the article. The scope should be set against several,,0
+124,1,A diagrammatic field theory of quantum error correction(1).pdf,3,38,established strands of categorical and field-theoretic QEC. Surface codes already show how,,0
+125,1,A diagrammatic field theory of quantum error correction(1).pdf,3,39,"topology can protect logical information: local errors create local excitations, whereas noncon-",Bilgi / POVM,0
+126,1,A diagrammatic field theory of quantum error correction(1).pdf,3,40,tractible strings can act logically. Kitaev’s anyonic models provide a field-theoretic setting for,Topoloji / alan,0
+127,1,A diagrammatic field theory of quantum error correction(1).pdf,3,41,"this picture [25, 26], and Dennis–Kitaev–Landahl–Preskill relate topological memory to the",,0
+128,1,A diagrammatic field theory of quantum error correction(1).pdf,3,42,statistical mechanics of error chains [27]. Levin–Wen models and Turaev–Viro codes replace the,,0
+129,1,A diagrammatic field theory of quantum error correction(1).pdf,3,43,"abelian toric-code input by general fusion-category data [30, 31, 32]. Nonabelian error correction",QEC koşulu; Topoloji / alan,0
+130,1,A diagrammatic field theory of quantum error correction(1).pdf,3,44,"has also been studied directly through decoding and simulation of anyonic histories, including",Topoloji / alan,0
+131,1,A diagrammatic field theory of quantum error correction(1).pdf,3,45,"Fibonacci, Ising, and broader nonabelian settings [21, 22, 23]. In a different operational role,",Topoloji / alan,0
+132,1,A diagrammatic field theory of quantum error correction(1).pdf,3,46,measurement-only topological quantum computation uses topological-charge measurements,Bilgi / POVM,0
+133,1,A diagrammatic field theory of quantum error correction(1).pdf,3,47,deliberately as computational primitives [19]; this is a particularly clear precedent for the,,0
+134,1,A diagrammatic field theory of quantum error correction(1).pdf,4,1,4 STEVEN RAYAN,,0
+135,1,A diagrammatic field theory of quantum error correction(1).pdf,4,2,diagnostic/syndrome distinction made below. The distinction also has close relatives in operator,Bilgi / POVM,0
+136,1,A diagrammatic field theory of quantum error correction(1).pdf,4,3,"and subsystem QEC, where one separates preserved logical information from gauge or otherwise",Bilgi / POVM; Eşitsizlik / sınır,0
+137,1,A diagrammatic field theory of quantum error correction(1).pdf,4,4,"operationally irrelevant degrees of freedom [5, 6]. Our use of categorical multiplicity spaces",,0
+138,1,A diagrammatic field theory of quantum error correction(1).pdf,4,5,should be read against that background. Recent work has further established fault-tolerant,,0
+139,1,A diagrammatic field theory of quantum error correction(1).pdf,4,6,anyonic computation under explicit active-correction schemes [24]. Anyon condensation and,Topoloji / alan,0
+140,1,A diagrammatic field theory of quantum error correction(1).pdf,4,7,spacetime domain walls have been used to describe fault-tolerant gates and dynamically driven,Hamiltonyen / ünite,0
+141,1,A diagrammatic field theory of quantum error correction(1).pdf,4,8,"codes [33], while holographic codes interpret tensor-network encoders through bulk/boundary",Eşitsizlik / sınır,0
+142,1,A diagrammatic field theory of quantum error correction(1).pdf,4,9,reconstruction [34]. Here we isolate a common local datum that appears across these settings.,,0
+143,1,A diagrammatic field theory of quantum error correction(1).pdf,4,10,The main contribution is organizational. Total-charge decompositions and Knill–Laflamme,QEC koşulu,0
+144,1,A diagrammatic field theory of quantum error correction(1).pdf,4,11,equations conditioned on measured syndromes are established ingredients. We organize the,Bilgi / POVM,0
+145,1,A diagrammatic field theory of quantum error correction(1).pdf,4,12,code around one field-theoretic datum: the footprint of an error. This separates a latent error,,0
+146,1,A diagrammatic field theory of quantum error correction(1).pdf,4,13,"history from the local trace available to measurement. Stabilizer syndromes, boundaries of",Bilgi / POVM; Eşitsizlik / sınır,0
+147,1,A diagrammatic field theory of quantum error correction(1).pdf,4,14,"error chains, and total-charge or fusion-channel measurements are established constructions;",Topoloji / alan; Bilgi / POVM,0
+148,1,A diagrammatic field theory of quantum error correction(1).pdf,4,15,"what is new here is their treatment as instances of a common intermediate datum, together",,0
+149,1,A diagrammatic field theory of quantum error correction(1).pdf,4,16,with an explicit criterion distinguishing diagnostic measurements from syndrome-admissible,Bilgi / POVM,0
+150,1,A diagrammatic field theory of quantum error correction(1).pdf,4,17,"ones. The later Peierls hypotheses are intended as a portable checklist for labelled, non-chain",Hata eşiği / ölçek,0
+151,1,A diagrammatic field theory of quantum error correction(1).pdf,4,18,models; the counting mechanism itself is familiar from surface-code arguments. We then,,0
+152,1,A diagrammatic field theory of quantum error correction(1).pdf,4,19,ask how exact recovery depends on the measured footprint sectors. The main object is the,QEC koşulu,0
+153,1,A diagrammatic field theory of quantum error correction(1).pdf,4,20,"syndrome-admissible footprint algebra. For fusion-space codes in a unitary fusion category,",Hamiltonyen / ünite; Topoloji / alan; Bilgi / POVM,0
+154,1,A diagrammatic field theory of quantum error correction(1).pdf,4,21,"we construct total-charge footprint projectors, distinguish diagnostic algebras from syndrome",Bilgi / POVM,0
+155,1,A diagrammatic field theory of quantum error correction(1).pdf,4,22,"algebras, and prove a fibrewise Knill–Laflamme theorem. In the contractible vacuum sector, the",QEC koşulu,0
+156,1,A diagrammatic field theory of quantum error correction(1).pdf,4,23,same condition is expressed by scalarity of closed neutral composites in EndC(1) ∼= C.,,1
+157,1,A diagrammatic field theory of quantum error correction(1).pdf,4,24,The same construction has diagrammatic and analytic forms. We treat the ZX-calculus as,,0
+158,1,A diagrammatic field theory of quantum error correction(1).pdf,4,25,"the stabilizer shadow of a selected defect calculus, and conformal blocks as sources of geometry-",Topoloji / alan,0
+159,1,A diagrammatic field theory of quantum error correction(1).pdf,4,26,dependent likelihood factors once a Hermitian conformal-block datum has been fixed. The,Topoloji / alan; Bilgi / POVM,0
+160,1,A diagrammatic field theory of quantum error correction(1).pdf,4,27,Ising calculations separate two roles that are easy to conflate. The four-puncture qubit makes,Topoloji / alan,0
+161,1,A diagrammatic field theory of quantum error correction(1).pdf,4,28,"the diagnostic role explicit: its fusion-space encoding, recoupling matrices, braid matrices,",Topoloji / alan,0
+162,1,A diagrammatic field theory of quantum error correction(1).pdf,4,29,"complementary footprint observables, circuit shadow, and conformal-block likelihood weights",Topoloji / alan; Bilgi / POVM,0
+163,1,A diagrammatic field theory of quantum error correction(1).pdf,4,30,are all computable. A six-puncture subspace then supplies a genuine syndrome-admissible,Bilgi / POVM,0
+164,1,A diagrammatic field theory of quantum error correction(1).pdf,4,31,example in which a pair-charge measurement detects a specified error and a conditional recovery,QEC koşulu; Bilgi / POVM,0
+165,1,A diagrammatic field theory of quantum error correction(1).pdf,4,32,restores an arbitrary logical state; enlarging the error family produces two same-footprint,,0
+166,1,A diagrammatic field theory of quantum error correction(1).pdf,4,33,representatives whose residual difference is logical. Here “diagrammatic” has three related,,0
+167,1,A diagrammatic field theory of quantum error correction(1).pdf,4,34,"meanings. At the stabilizer level, the ZX-calculus furnishes a graphical language for qubit",,0
+168,1,A diagrammatic field theory of quantum error correction(1).pdf,4,35,"processes, complementary observables, and surface-code lattice surgery [36, 37, 38, 39]. At the",,0
+169,1,A diagrammatic field theory of quantum error correction(1).pdf,4,36,"topological level, string-net, Wilson-line, and defect-network diagrams encode the local and",Topoloji / alan,0
+170,1,A diagrammatic field theory of quantum error correction(1).pdf,4,37,"global structure of topological codes. Finally, at the conformal level, the same diagrams acquire",Topoloji / alan,0
+171,1,A diagrammatic field theory of quantum error correction(1).pdf,4,38,analytic weights through conformal blocks and correlation functions. Writing TQFT and CFT,Gürültü / kübit; Topoloji / alan,0
+172,1,A diagrammatic field theory of quantum error correction(1).pdf,4,39,"for topological and conformal field theory, respectively, the schematic progression is",Topoloji / alan,0
+173,1,A diagrammatic field theory of quantum error correction(1).pdf,4,40,(1) ZX diagrams ⇝defect/string-net diagrams ⇝extended TQFT/CFT amplitudes.,Topoloji / alan,0
+174,1,A diagrammatic field theory of quantum error correction(1).pdf,4,41,"Equivalently, ZX-calculus is the stabilizer or Pauli shadow of the more general field-theoretic",,0
+175,1,A diagrammatic field theory of quantum error correction(1).pdf,4,42,diagrammatics in those models where an appropriate qubit stabilizer sector has been selected.,,0
+176,1,A diagrammatic field theory of quantum error correction(1).pdf,4,43,"(For some prior work on the interface between TQFTs and quantum computing, at the foun-",,0
+177,1,A diagrammatic field theory of quantum error correction(1).pdf,4,44,dational level of gate synthesis rather than error correction but also with a view to lifting the,QEC koşulu,0
+178,1,A diagrammatic field theory of quantum error correction(1).pdf,4,45,"ZX-calculus, we point the reader to [69].)",,0
+179,1,A diagrammatic field theory of quantum error correction(1).pdf,4,46,"Beyond these finite-dimensional statements, we prove a conditional threshold theorem for",Hata eşiği / ölçek,0
+180,1,A diagrammatic field theory of quantum error correction(1).pdf,4,47,families of footprint codes satisfying explicit local hypotheses. The theorem has a conditional,,0
+181,1,A diagrammatic field theory of quantum error correction(1).pdf,4,48,"scope: if a growing family has bounded local geometry, local stochastic noise, neutralizability",Gürültü / kübit; Eşitsizlik / sınır,0
+182,1,A diagrammatic field theory of quantum error correction(1).pdf,5,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 5,QEC koşulu; Topoloji / alan,0
+183,1,A diagrammatic field theory of quantum error correction(1).pdf,5,2,"of small closed residual histories, and a decoder whose residual components contain a definite",,0
+184,1,A diagrammatic field theory of quantum error correction(1).pdf,5,3,"fraction of actual faults, then logical failure is exponentially suppressed below a nonzero noise",Gürültü / kübit,0
+185,1,A diagrammatic field theory of quantum error correction(1).pdf,5,4,strength. This connects the categorical formalism to the architecture-level question of threshold,Hata eşiği / ölçek,0
+186,1,A diagrammatic field theory of quantum error correction(1).pdf,5,5,behaviour. We then work out two Ising models. Four Ising σ-insertions with total vacuum,Topoloji / alan,0
+187,1,A diagrammatic field theory of quantum error correction(1).pdf,5,6,charge define a two-dimensional logical space,,0
+188,1,A diagrammatic field theory of quantum error correction(1).pdf,5,7,"HL = Hom(1, σ⊗4) ∼= C2.",,1
+189,1,A diagrammatic field theory of quantum error correction(1).pdf,5,8,"The nontrivial F-move is the Hadamard matrix, the pair-charge observables become comple-",,0
+190,1,A diagrammatic field theory of quantum error correction(1).pdf,5,9,"mentary diagnostics, and the two four-point conformal blocks determine geometry-dependent",Topoloji / alan,0
+191,1,A diagrammatic field theory of quantum error correction(1).pdf,5,10,"relative weights for the competing fusion channels. For six σ-insertions, the vacuum fusion space",Topoloji / alan,0
+192,1,A diagrammatic field theory of quantum error correction(1).pdf,5,11,is four-dimensional. Choosing a two-dimensional fixed-pair-charge subspace gives redundancy:,,0
+193,1,A diagrammatic field theory of quantum error correction(1).pdf,5,12,"the (5, 6)-charge is constant on the code and can therefore serve as a syndrome. An explicit",Bilgi / POVM,0
+194,1,A diagrammatic field theory of quantum error correction(1).pdf,5,13,"parity-transfer error moves the code isometrically into the orthogonal measured sector, so the",,0
+195,1,A diagrammatic field theory of quantum error correction(1).pdf,5,14,footprint measurement and conditional recovery can be verified exactly.,QEC koşulu; Bilgi / POVM,0
+196,1,A diagrammatic field theory of quantum error correction(1).pdf,5,15,The later sections turn to larger architectures and to representation-theoretic and geometric,,0
+197,1,A diagrammatic field theory of quantum error correction(1).pdf,5,16,structures that may refine decoding. A first geometric layer already appears on the Riemann,,0
+198,1,A diagrammatic field theory of quantum error correction(1).pdf,5,17,"sphere P1: the conformal-block example varies over the moduli space of marked spheres, with the",Topoloji / alan,0
+199,1,A diagrammatic field theory of quantum error correction(1).pdf,5,18,planar anyon configuration appearing as one fibrewise picture. Parallel transport is controlled,Topoloji / alan,0
+200,1,A diagrammatic field theory of quantum error correction(1).pdf,5,19,"by flat, generally meromorphic connections, notably the Knizhnik–Zamolodchikov connection,",,0
+201,1,A diagrammatic field theory of quantum error correction(1).pdf,5,20,"whose monodromy encodes braid and fusion data. In semiclassical or algebro-geometric regimes,",Topoloji / alan,0
+202,1,A diagrammatic field theory of quantum error correction(1).pdf,5,21,related structures are described by Higgs fields and spectral curves over P1. This leads to a,Gürültü / kübit,0
+203,1,A diagrammatic field theory of quantum error correction(1).pdf,5,22,"concrete question for decoding: how should insertion positions, collision divisors, monodromy,",,0
+204,1,A diagrammatic field theory of quantum error correction(1).pdf,5,23,and spectral data enter the relative weights of compatible error histories?,Gürültü / kübit,0
+205,1,A diagrammatic field theory of quantum error correction(1).pdf,5,24,The paper is organized as follows. Section 2 recalls ordinary QEC and the homological,,0
+206,1,A diagrammatic field theory of quantum error correction(1).pdf,5,25,"prototype of footprint decoding. Section 3 gives the categorical core: field-theoretic code data,",,0
+207,1,A diagrammatic field theory of quantum error correction(1).pdf,5,26,"categorical footprint projectors, the footprint projector algebra, and the fibrewise Knill–Laflamme",QEC koşulu,0
+208,1,A diagrammatic field theory of quantum error correction(1).pdf,5,27,"theorem. Sections 4–6 treat defect-network errors, the ZX shadow, and conformal-block likelihood",Topoloji / alan; Bilgi / POVM,0
+209,1,A diagrammatic field theory of quantum error correction(1).pdf,5,28,weights. Section 7 works through the four-puncture Ising diagnostic example and a six-puncture,Topoloji / alan,0
+210,1,A diagrammatic field theory of quantum error correction(1).pdf,5,29,syndrome-admissible code with exact recovery. Section 8 turns to scalable architectures and,QEC koşulu; Hata eşiği / ölçek; Bilgi / POVM,0
+211,1,A diagrammatic field theory of quantum error correction(1).pdf,5,30,proves the Peierls-type threshold theorem. Sections 9 and 10 develop representation-theoretic and,Hata eşiği / ölçek,0
+212,1,A diagrammatic field theory of quantum error correction(1).pdf,5,31,"algebro-geometric directions, and Section 11 collects concrete open problems. Readers primarily",,0
+213,1,A diagrammatic field theory of quantum error correction(1).pdf,5,32,interested in the formal QEC results may pass from the categorical setup and Theorem 3.12 in,,0
+214,1,A diagrammatic field theory of quantum error correction(1).pdf,5,33,Section 3 directly to the Ising examples in Section 7 and the threshold criterion in Section 8.,Topoloji / alan; Hata eşiği / ölçek,0
+215,1,A diagrammatic field theory of quantum error correction(1).pdf,5,34,2. Classical quantum error correction and its topological enlargement,QEC koşulu,0
+216,1,A diagrammatic field theory of quantum error correction(1).pdf,5,35,We begin by recalling the elementary algebraic skeleton of quantum error correction. A,QEC koşulu,0
+217,1,A diagrammatic field theory of quantum error correction(1).pdf,5,36,quantum code is a subspace HL ⊂HP of a physical Hilbert space. Let P denote the orthogonal,,0
+218,1,A diagrammatic field theory of quantum error correction(1).pdf,5,37,projection onto HL. A finite set of errors E = {Ea} ⊂End(HP ) is correctable precisely when,QEC koşulu,1
+219,1,A diagrammatic field theory of quantum error correction(1).pdf,5,38,the Knill–Laflamme condition holds:,QEC koşulu,0
+220,1,A diagrammatic field theory of quantum error correction(1).pdf,5,39,(2) PE†aEbP = λabP,,1
+221,1,A diagrammatic field theory of quantum error correction(1).pdf,5,40,"for some Hermitian matrix (λab). In words, the code corrects a family of errors if the code",,0
+222,1,A diagrammatic field theory of quantum error correction(1).pdf,5,41,cannot internally distinguish the composite error E†aEb except through a scalar. This condition,,0
+223,1,A diagrammatic field theory of quantum error correction(1).pdf,5,42,is the algebraic heart of exact quantum error correction. More general subsystem and operator-,QEC koşulu; Eşitsizlik / sınır,0
+224,1,A diagrammatic field theory of quantum error correction(1).pdf,5,43,algebraic formulations place the same issue in a broader information-preserving framework [5];,Bilgi / POVM,0
+225,1,A diagrammatic field theory of quantum error correction(1).pdf,5,44,the present paper remains in the subspace setting except where gauge or multiplicity degrees of,,0
+226,1,A diagrammatic field theory of quantum error correction(1).pdf,5,45,freedom are explicitly noted.,,0
+227,1,A diagrammatic field theory of quantum error correction(1).pdf,6,1,6 STEVEN RAYAN,,0
+228,1,A diagrammatic field theory of quantum error correction(1).pdf,6,2,The topological version of (2) replaces the phrase “acts as a scalar on the code space” by a,,0
+229,1,A diagrammatic field theory of quantum error correction(1).pdf,6,3,"geometric mechanism. Local operators supported in a contractible region act trivially, or create",,0
+230,1,A diagrammatic field theory of quantum error correction(1).pdf,6,4,locally detectable excitations. Logical operators are represented by operators with nontrivial,,0
+231,1,A diagrammatic field theory of quantum error correction(1).pdf,6,5,"topology: loops around handles, strings connecting suitable boundaries, or defect networks",Topoloji / alan; Eşitsizlik / sınır,0
+232,1,A diagrammatic field theory of quantum error correction(1).pdf,6,6,whose endpoints cannot be locally neutralized. The toric code is the archetype. On a closed,,0
+233,1,A diagrammatic field theory of quantum error correction(1).pdf,6,7,"surface Σ, its logical operators are governed by the homology of Σ, and local error strings are",,0
+234,1,A diagrammatic field theory of quantum error correction(1).pdf,6,8,"detected by their endpoints. The stabilizer syndrome records the boundary of an error chain,",Bilgi / POVM; Eşitsizlik / sınır,0
+235,1,A diagrammatic field theory of quantum error correction(1).pdf,6,9,while a logical error corresponds to a cycle with nontrivial homology class.,,0
+236,1,A diagrammatic field theory of quantum error correction(1).pdf,6,10,This picture can be expressed schematically as,,0
+237,1,A diagrammatic field theory of quantum error correction(1).pdf,6,11,physical qubits ⇝ edges or cells of a lattice,,0
+238,1,A diagrammatic field theory of quantum error correction(1).pdf,6,12,stabilizer checks ⇝ local flatness or charge constraints,,0
+239,1,A diagrammatic field theory of quantum error correction(1).pdf,6,13,syndrome ⇝ boundary of an error chain,Bilgi / POVM; Eşitsizlik / sınır,0
+240,1,A diagrammatic field theory of quantum error correction(1).pdf,6,14,logical operator ⇝ nontrivial cycle or Wilson line,,0
+241,1,A diagrammatic field theory of quantum error correction(1).pdf,6,15,The topological memory of Dennis–Kitaev–Landahl–Preskill can be read in precisely this way:,,0
+242,1,A diagrammatic field theory of quantum error correction(1).pdf,6,16,"error correction is an inference problem over chains with fixed boundary, modulo the homological",QEC koşulu; Eşitsizlik / sınır,0
+243,1,A diagrammatic field theory of quantum error correction(1).pdf,6,17,distinction between correctable and logical chains [27].,QEC koşulu,0
+244,1,A diagrammatic field theory of quantum error correction(1).pdf,6,18,Three layers will be kept separate throughout. The algebraic layer consists of the projection,,0
+245,1,A diagrammatic field theory of quantum error correction(1).pdf,6,19,"P, the error operators Ea, and the condition PE†aEbP = λabP. The measurement layer extracts",Bilgi / POVM,1
+246,1,A diagrammatic field theory of quantum error correction(1).pdf,6,20,classical information that distinguishes some error classes without revealing the encoded state.,Bilgi / POVM,0
+247,1,A diagrammatic field theory of quantum error correction(1).pdf,6,21,The inference layer chooses a recovery representative among errors compatible with the measured,QEC koşulu,0
+248,1,A diagrammatic field theory of quantum error correction(1).pdf,6,22,"data. In a stabilizer code these are the code projector, the syndrome map, and the decoder. In",Bilgi / POVM,0
+249,1,A diagrammatic field theory of quantum error correction(1).pdf,6,23,"a topological code they are the ground-state projector, the boundary or endpoint data of an",Eşitsizlik / sınır,0
+250,1,A diagrammatic field theory of quantum error correction(1).pdf,6,24,"error chain, and the choice of a compatible homology class.",,0
+251,1,A diagrammatic field theory of quantum error correction(1).pdf,6,25,A syndrome is a deliberately coarse local witness rather than a complete microscopic record,Bilgi / POVM,0
+252,1,A diagrammatic field theory of quantum error correction(1).pdf,6,26,of the error. A more detailed record would usually carry unnecessary information and could,Bilgi / POVM,0
+253,1,A diagrammatic field theory of quantum error correction(1).pdf,6,27,"disturb the encoded data. In a surface code, an error chain c and another error chain c + c0,",,0
+254,1,A diagrammatic field theory of quantum error correction(1).pdf,6,28,"where c0 is a cycle, have the same boundary. They therefore have the same local syndrome, but",Bilgi / POVM; Eşitsizlik / sınır,0
+255,1,A diagrammatic field theory of quantum error correction(1).pdf,6,29,they may differ by a logical operator if c0 is homologically nontrivial. The decoder consequently,,0
+256,1,A diagrammatic field theory of quantum error correction(1).pdf,6,30,solves an equivalence problem: it selects a representative in a class of chains with a fixed local,,0
+257,1,A diagrammatic field theory of quantum error correction(1).pdf,6,31,boundary. The proposed footprint terminology is designed to preserve exactly this distinction,Eşitsizlik / sınır,0
+258,1,A diagrammatic field theory of quantum error correction(1).pdf,6,32,in the field-theoretic setting. A footprint records the local boundary datum left by an error,Eşitsizlik / sınır,0
+259,1,A diagrammatic field theory of quantum error correction(1).pdf,6,33,history.,,0
+260,1,A diagrammatic field theory of quantum error correction(1).pdf,6,34,"One may write the surface-code situation, at the coarsest level, as",,0
+261,1,A diagrammatic field theory of quantum error correction(1).pdf,6,35,"fp(c) = ∂c, c ∼c′ ⇐⇒ ∂c = ∂c′.",,1
+262,1,A diagrammatic field theory of quantum error correction(1).pdf,6,36,The logical ambiguity is then measured not by the footprint but by the class of c −c′ in,,0
+263,1,A diagrammatic field theory of quantum error correction(1).pdf,6,37,homology. This elementary formula is the prototype for the more general constructions below.,,0
+264,1,A diagrammatic field theory of quantum error correction(1).pdf,6,38,"The boundary operator ∂will be replaced by a local field-theoretic boundary map, homology",Eşitsizlik / sınır,1
+265,1,A diagrammatic field theory of quantum error correction(1).pdf,6,39,"classes will be replaced by topological or categorical classes of defect networks, and stochastic",Topoloji / alan,0
+266,1,A diagrammatic field theory of quantum error correction(1).pdf,6,40,"chain weights will be replaced, or supplemented, by topological and conformal amplitudes.",Topoloji / alan,0
+267,1,A diagrammatic field theory of quantum error correction(1).pdf,6,41,Proposition 2.1 (Homological prototype of footprint decoding). Consider a CSS surface-code,,0
+268,1,A diagrammatic field theory of quantum error correction(1).pdf,6,42,"model in which a family of Pauli X-type errors is represented by 1-chains c ∈C1(Γ; Z2), and",,0
+269,1,A diagrammatic field theory of quantum error correction(1).pdf,6,43,in which the measured Z-type syndrome is the boundary ∂c ∈C0(Γ; Z2). Let P be the code,Bilgi / POVM; Eşitsizlik / sınır,1
+270,1,A diagrammatic field theory of quantum error correction(1).pdf,6,44,"projector. If two chains c, c′ have different boundaries, then they lie in different ideal syndrome",Bilgi / POVM; Eşitsizlik / sınır,0
+271,1,A diagrammatic field theory of quantum error correction(1).pdf,6,45,"sectors. If they have the same boundary, then c + c′ is a cycle. The composite Pauli error",Eşitsizlik / sınır,0
+272,1,A diagrammatic field theory of quantum error correction(1).pdf,6,46,X(c)X(c′) = X(c + c′) is correctable on the code precisely when the homology class of c + c′ acts,QEC koşulu,1
+273,1,A diagrammatic field theory of quantum error correction(1).pdf,7,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 7,QEC koşulu; Topoloji / alan,0
+274,1,A diagrammatic field theory of quantum error correction(1).pdf,7,2,"trivially on the encoded space, equivalently when the cycle is a stabilizer boundary in the chosen",Eşitsizlik / sınır,0
+275,1,A diagrammatic field theory of quantum error correction(1).pdf,7,3,surface-code realization.,,0
+276,1,A diagrammatic field theory of quantum error correction(1).pdf,7,4,Proof. Let us write the CSS syndrome calculation explicitly. The chain c = Pe cee specifies the,Bilgi / POVM,1
+277,1,A diagrammatic field theory of quantum error correction(1).pdf,7,5,Pauli operator X(c) = Q e Xcee . A vertex Z-check anticommutes with precisely those incident,,1
+278,1,A diagrammatic field theory of quantum error correction(1).pdf,7,6,Xe’s which occur in the support of c. Hence the measured sign at a vertex is the parity of the,,0
+279,1,A diagrammatic field theory of quantum error correction(1).pdf,7,7,"incident coefficients of c, which is exactly the coefficient of ∂c at that vertex. Thus the ideal",,1
+280,1,A diagrammatic field theory of quantum error correction(1).pdf,7,8,"syndrome of X(c) is ∂c. If ∂c ̸= ∂c′, the corresponding error spaces are separated by orthogonal",Bilgi / POVM,1
+281,1,A diagrammatic field theory of quantum error correction(1).pdf,7,9,"eigenspaces of the commuting check algebra, so they are different ideal syndrome sectors.",Bilgi / POVM,0
+282,1,A diagrammatic field theory of quantum error correction(1).pdf,7,10,"If ∂c = ∂c′, then ∂(c + c′) = 0, since the chains are over Z2. The two errors therefore differ",,1
+283,1,A diagrammatic field theory of quantum error correction(1).pdf,7,11,by a cycle. The Knill–Laflamme composite is,QEC koşulu,0
+284,1,A diagrammatic field theory of quantum error correction(1).pdf,7,12,"PX(c)†X(c′)P = PX(c + c′)P,",,1
+285,1,A diagrammatic field theory of quantum error correction(1).pdf,7,13,because Pauli X-operators are self-adjoint and the product is addition of chains mod 2. A closed,,0
+286,1,A diagrammatic field theory of quantum error correction(1).pdf,7,14,chain which is a stabilizer boundary acts trivially on the code space; in the usual surface-code,Eşitsizlik / sınır,0
+287,1,A diagrammatic field theory of quantum error correction(1).pdf,7,15,realization it is a product of plaquette-type stabilizers. A closed chain representing a nontrivial,,0
+288,1,A diagrammatic field theory of quantum error correction(1).pdf,7,16,homology class acts instead as a logical operator. Consequently the boundary ∂c is the local,Eşitsizlik / sınır,1
+289,1,A diagrammatic field theory of quantum error correction(1).pdf,7,17,"footprint, and the only residual ambiguity inside a footprint fibre is the homology class of the",,0
+290,1,A diagrammatic field theory of quantum error correction(1).pdf,7,18,difference cycle. □,,0
+291,1,A diagrammatic field theory of quantum error correction(1).pdf,7,19,The same pattern persists beyond the abelian toric code. In a Levin–Wen string-net model,,0
+292,1,A diagrammatic field theory of quantum error correction(1).pdf,7,20,"associated to a unitary fusion category C, the local Hilbert space is spanned by labels on edges,",Hamiltonyen / ünite; Topoloji / alan,0
+293,1,A diagrammatic field theory of quantum error correction(1).pdf,7,21,"vertex constraints enforce admissible fusion, and plaquette terms impose a topological vacuum",Topoloji / alan,0
+294,1,A diagrammatic field theory of quantum error correction(1).pdf,7,22,constraint. Excitations are no longer merely e- and m-type defects. They are described by the,Topoloji / alan,0
+295,1,A diagrammatic field theory of quantum error correction(1).pdf,7,23,"Drinfeld center Z(C), and errors are better understood as string operators or local violations",,0
+296,1,A diagrammatic field theory of quantum error correction(1).pdf,7,24,carrying nontrivial anyon charge. The passage from the toric code to a general string-net code,Topoloji / alan,0
+297,1,A diagrammatic field theory of quantum error correction(1).pdf,7,25,is therefore already a passage from binary stabilizer syndrome to categorical fusion syndrome.,Topoloji / alan; Bilgi / POVM,0
+298,1,A diagrammatic field theory of quantum error correction(1).pdf,7,26,The resulting relation will recur throughout the paper:,,0
+299,1,A diagrammatic field theory of quantum error correction(1).pdf,7,27,"For topological stabilizer codes admitting an anyonic description, stabilizer",Topoloji / alan,0
+300,1,A diagrammatic field theory of quantum error correction(1).pdf,7,28,syndromes form an abelian shadow of fusion-sector data.,Topoloji / alan; Bilgi / POVM,0
+301,1,A diagrammatic field theory of quantum error correction(1).pdf,7,29,"In the abelian topological case, the fusion data are often governed by a finite abelian group and",Topoloji / alan,0
+302,1,A diagrammatic field theory of quantum error correction(1).pdf,7,30,"the syndrome is a list of violated checks. In the nonabelian case, the syndrome can include",Bilgi / POVM,0
+303,1,A diagrammatic field theory of quantum error correction(1).pdf,7,31,topological charge labels and fusion-channel data. This statement is deliberately scoped to,Topoloji / alan,0
+304,1,A diagrammatic field theory of quantum error correction(1).pdf,7,32,topological code families: a general stabilizer code need not possess a natural fusion interpretation.,Topoloji / alan,0
+305,1,A diagrammatic field theory of quantum error correction(1).pdf,7,33,The close relation between Abelian anyon theories and Pauli topological subsystem codes has,Topoloji / alan; Eşitsizlik / sınır,0
+306,1,A diagrammatic field theory of quantum error correction(1).pdf,7,34,"been made precise in complementary directions [14]. In a conformal enhancement, the same",Topoloji / alan,0
+307,1,A diagrammatic field theory of quantum error correction(1).pdf,7,35,fusion-channel alternatives may carry geometry-dependent weights.,Topoloji / alan,0
+308,1,A diagrammatic field theory of quantum error correction(1).pdf,7,36,3. Field-theoretic code data,,0
+309,1,A diagrammatic field theory of quantum error correction(1).pdf,7,37,"We begin with a broad code datum that can specialize to surface codes, string-net codes,",,0
+310,1,A diagrammatic field theory of quantum error correction(1).pdf,7,38,"conformal-block encodings, and defect-network models, including realizations obtained by",Topoloji / alan,0
+311,1,A diagrammatic field theory of quantum error correction(1).pdf,7,39,discretizing a continuum field theory or by choosing a tensor network. The background,Topoloji / alan,0
+312,1,A diagrammatic field theory of quantum error correction(1).pdf,7,40,"formalism is the standard theory of quantum groups, modular categories, and three-dimensional",,0
+313,1,A diagrammatic field theory of quantum error correction(1).pdf,7,41,"state-sum or surgery TQFTs; see, for example, [49, 50, 51, 60, 48].",,0
+314,1,A diagrammatic field theory of quantum error correction(1).pdf,7,42,Definition 3.1 (Field-theoretic quantum code datum). A field-theoretic quantum code datum,,0
+315,1,A diagrammatic field theory of quantum error correction(1).pdf,7,43,is a tuple,,0
+316,1,A diagrammatic field theory of quantum error correction(1).pdf,7,44,"(3) Q = (F, Σ, D, Γ, E, µ)",,1
+317,1,A diagrammatic field theory of quantum error correction(1).pdf,8,1,8 STEVEN RAYAN,,0
+318,1,A diagrammatic field theory of quantum error correction(1).pdf,8,2,with the following constituents:,,0
+319,1,A diagrammatic field theory of quantum error correction(1).pdf,8,3,"(i) F is a field theory input. Depending on context, this may be an extended topological",Topoloji / alan,0
+320,1,A diagrammatic field theory of quantum error correction(1).pdf,8,4,"quantum field theory, a rational conformal field theory, a modular functor, a unitary",Hamiltonyen / ünite; Topoloji / alan,0
+321,1,A diagrammatic field theory of quantum error correction(1).pdf,8,5,"modular tensor category, a unitary fusion category together with its string-net/Turaev–",Hamiltonyen / ünite; Topoloji / alan,0
+322,1,A diagrammatic field theory of quantum error correction(1).pdf,8,6,"Viro theory, or a defect field theory.",Topoloji / alan,0
+323,1,A diagrammatic field theory of quantum error correction(1).pdf,8,7,"(ii) Σ is the spatial datum. It may be a compact oriented surface, punctured surface, manifold,",,0
+324,1,A diagrammatic field theory of quantum error correction(1).pdf,8,8,"stratified space, or boundary component to which F assigns a state space.",Eşitsizlik / sınır,0
+325,1,A diagrammatic field theory of quantum error correction(1).pdf,8,9,"(iii) D is the decoration datum. It records labels of punctures, boundary conditions, con-",Eşitsizlik / sınır,0
+326,1,A diagrammatic field theory of quantum error correction(1).pdf,8,10,"densable algebras, domain walls, defect lines, marked sectors, or prescribed total charge",Topoloji / alan,0
+327,1,A diagrammatic field theory of quantum error correction(1).pdf,8,11,constraints.,,0
+328,1,A diagrammatic field theory of quantum error correction(1).pdf,8,12,"(iv) Γ is a physical realization datum. It may be a lattice, cellulation, spine, tensor network,",,0
+329,1,A diagrammatic field theory of quantum error correction(1).pdf,8,13,"hardware graph, or other discretization through which the continuum or categorical state",,0
+330,1,A diagrammatic field theory of quantum error correction(1).pdf,8,14,space is represented in a physical Hilbert space.,,0
+331,1,A diagrammatic field theory of quantum error correction(1).pdf,8,15,"(v) E is an error model. It is a specified class of local field insertions, local operators, defect",Topoloji / alan,0
+332,1,A diagrammatic field theory of quantum error correction(1).pdf,8,16,"segments, Pauli errors, anyon pair-creation events, or spacetime defect networks.",Topoloji / alan,0
+333,1,A diagrammatic field theory of quantum error correction(1).pdf,8,17,"(vi) µ is a weighting or inference structure on errors. In a stochastic Pauli model, µ is",,0
+334,1,A diagrammatic field theory of quantum error correction(1).pdf,8,18,"a probability distribution. In a topological model, µ may be a topological path-integral",,0
+335,1,A diagrammatic field theory of quantum error correction(1).pdf,8,19,"weight. In a conformal model, µ may be built from conformal-block norms, correlation",Gürültü / kübit; Topoloji / alan,0
+336,1,A diagrammatic field theory of quantum error correction(1).pdf,8,20,"functions, scaling dimensions, or modular data.",,0
+337,1,A diagrammatic field theory of quantum error correction(1).pdf,8,21,The associated logical Hilbert space is the field-theoretic state space,,0
+338,1,A diagrammatic field theory of quantum error correction(1).pdf,8,22,"(4) HL(Q) = ZF(Σ, D),",,1
+339,1,A diagrammatic field theory of quantum error correction(1).pdf,8,23,while the associated physical Hilbert space is a realization,,0
+340,1,A diagrammatic field theory of quantum error correction(1).pdf,8,24,(5) HP (Q) = HP (Γ).,,1
+341,1,A diagrammatic field theory of quantum error correction(1).pdf,8,25,A choice of discretized realization supplies an encoding map,,0
+342,1,A diagrammatic field theory of quantum error correction(1).pdf,8,26,"(6) VΓ : ZF(Σ, D) −→HP (Γ),",,0
+343,1,A diagrammatic field theory of quantum error correction(1).pdf,8,27,usually required to be an isometry or an approximate isometry onto a protected subspace.,Eşitsizlik / sınır,0
+344,1,A diagrammatic field theory of quantum error correction(1).pdf,8,28,Definition 3.1 separates the abstract code space from its physical implementation. A topolog-,,0
+345,1,A diagrammatic field theory of quantum error correction(1).pdf,8,29,ical field theory may assign a finite-dimensional Hilbert space to a decorated surface without,Topoloji / alan,0
+346,1,A diagrammatic field theory of quantum error correction(1).pdf,8,30,"specifying a microscopic qubit Hamiltonian; a lattice realization, tensor network, or hardware",Hamiltonyen / ünite,0
+347,1,A diagrammatic field theory of quantum error correction(1).pdf,8,31,"graph then supplies the physical degrees of freedom. Conversely, different physical realiza-",,0
+348,1,A diagrammatic field theory of quantum error correction(1).pdf,8,32,"tions may represent the same field-theoretic code space, just as different surface-code lattices,",,0
+349,1,A diagrammatic field theory of quantum error correction(1).pdf,8,33,"boundaries, and surgery protocols can realize the same homological logic.",Eşitsizlik / sınır,0
+350,1,A diagrammatic field theory of quantum error correction(1).pdf,8,34,"There are two conventions implicit in Definition 3.1. First, the object ZF(Σ, D) is meant to",,0
+351,1,A diagrammatic field theory of quantum error correction(1).pdf,8,35,be the ideal logical space. It is the state space seen by the continuum or categorical theory,,0
+352,1,A diagrammatic field theory of quantum error correction(1).pdf,8,36,"after imposing the topological, conformal, or defect constraints. The physical Hilbert space",Topoloji / alan,0
+353,1,A diagrammatic field theory of quantum error correction(1).pdf,8,37,"HP (Γ) is usually much larger. It contains microscopic degrees of freedom, ultraviolet choices,",,0
+354,1,A diagrammatic field theory of quantum error correction(1).pdf,8,38,"leakage sectors, and excited sectors that are not part of the protected logical space. Thus the",,0
+355,1,A diagrammatic field theory of quantum error correction(1).pdf,8,39,encoding map VΓ should be included explicitly among the data. In an exactly solvable lattice,,0
+356,1,A diagrammatic field theory of quantum error correction(1).pdf,8,40,model it may be the inclusion of the ground-state sector into the full lattice Hilbert space. In,,0
+357,1,A diagrammatic field theory of quantum error correction(1).pdf,8,41,a tensor-network realization it may be the isometry defined by contracting the network with,,0
+358,1,A diagrammatic field theory of quantum error correction(1).pdf,8,42,open physical legs. In a conformal-block realization it may be an experimentally engineered,Topoloji / alan,0
+359,1,A diagrammatic field theory of quantum error correction(1).pdf,8,43,embedding of a fusion or block space into a device-level Hilbert space.,Topoloji / alan,0
+360,1,A diagrammatic field theory of quantum error correction(1).pdf,8,44,"Second, the field-theoretic datum is allowed to be exact or approximate. A topological",Eşitsizlik / sınır,0
+361,1,A diagrammatic field theory of quantum error correction(1).pdf,8,45,"fixed-point model may supply an exact commuting-projector code, whereas a physical platform",,0
+362,1,A diagrammatic field theory of quantum error correction(1).pdf,8,46,"may only approximate the ideal state space up to finite correlation length, finite temperature,",Gürültü / kübit; Eşitsizlik / sınır,0
+363,1,A diagrammatic field theory of quantum error correction(1).pdf,9,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 9,QEC koşulu; Topoloji / alan,0
+364,1,A diagrammatic field theory of quantum error correction(1).pdf,9,2,"device noise, or truncation of a continuum theory. In the exact case, one can ask for strict",Gürültü / kübit,0
+365,1,A diagrammatic field theory of quantum error correction(1).pdf,9,3,"Knill–Laflamme conditions on a prescribed family of errors. In the approximate case, the",QEC koşulu; Eşitsizlik / sınır,0
+366,1,A diagrammatic field theory of quantum error correction(1).pdf,9,4,same formalism should be read as a blueprint for approximate quantum error correction: local,QEC koşulu; Eşitsizlik / sınır,0
+367,1,A diagrammatic field theory of quantum error correction(1).pdf,9,5,"neutral insertions act nearly as scalars on the low-energy or protected sector, and nonlocal",,0
+368,1,A diagrammatic field theory of quantum error correction(1).pdf,9,6,defect histories account for logical failure modes.,Topoloji / alan,0
+369,1,A diagrammatic field theory of quantum error correction(1).pdf,9,7,The decoration datum D is broad because it changes the local operator theory. In a modular,,0
+370,1,A diagrammatic field theory of quantum error correction(1).pdf,9,8,"functor it records labelled punctures and total-charge constraints; in a boundary TQFT, boundary",Eşitsizlik / sınır,0
+371,1,A diagrammatic field theory of quantum error correction(1).pdf,9,9,"conditions such as condensable-algebra data; and in a defect field theory, domain walls and",Topoloji / alan,0
+372,1,A diagrammatic field theory of quantum error correction(1).pdf,9,10,"junctions. These labels determine which charges may end on a boundary, which measurements",Bilgi / POVM; Eşitsizlik / sınır,0
+373,1,A diagrammatic field theory of quantum error correction(1).pdf,9,11,"are available, and which defect moves are treated as gauge equivalences. The logical Hilbert",Topoloji / alan,0
+374,1,A diagrammatic field theory of quantum error correction(1).pdf,9,12,"space is therefore attached to the decorated pair (Σ, D), not to Σ alone.",,0
+375,1,A diagrammatic field theory of quantum error correction(1).pdf,9,13,The inference structure µ is part of the code specification. A code and a syndrome map,Bilgi / POVM,0
+376,1,A diagrammatic field theory of quantum error correction(1).pdf,9,14,do not determine how one should choose among distinct errors with the same syndrome; a,Bilgi / POVM,0
+377,1,A diagrammatic field theory of quantum error correction(1).pdf,9,15,noise or likelihood model is still needed. Here a topological theory may identify representatives,Gürültü / kübit; Bilgi / POVM,0
+378,1,A diagrammatic field theory of quantum error correction(1).pdf,9,16,"of a topological class, whereas a conformal or geometric refinement may distinguish them by",Topoloji / alan,0
+379,1,A diagrammatic field theory of quantum error correction(1).pdf,9,17,"distances, cross-ratios, scaling behaviour, or moduli. The tuple Q records both the protected",Hata eşiği / ölçek,0
+380,1,A diagrammatic field theory of quantum error correction(1).pdf,9,18,state space and the additional structure used for decoding.,,0
+381,1,A diagrammatic field theory of quantum error correction(1).pdf,9,19,Definition 3.1 is broader than the hypotheses of the main theorems. Three specializations,,0
+382,1,A diagrammatic field theory of quantum error correction(1).pdf,9,20,"will be used repeatedly. In the semisimple categorical regime, F is represented by a semisimple",,0
+383,1,A diagrammatic field theory of quantum error correction(1).pdf,9,21,"unitary fusion category, often a unitary modular tensor category or its modular functor; the",Hamiltonyen / ünite; Topoloji / alan,0
+384,1,A diagrammatic field theory of quantum error correction(1).pdf,9,22,logical spaces are fusion spaces; and footprints are local total-charge or fusion-channel sectors.,Topoloji / alan,0
+385,1,A diagrammatic field theory of quantum error correction(1).pdf,9,23,"In the conformal-block regime, these spaces vary in a bundle over a configuration or moduli",Topoloji / alan,0
+386,1,A diagrammatic field theory of quantum error correction(1).pdf,9,24,"space of marked curves. In the state-sum regime, the physical realization is a string-net or",,0
+387,1,A diagrammatic field theory of quantum error correction(1).pdf,9,25,Turaev–Viro lattice model. The categorical and conformal-block results below are always subject,Topoloji / alan,0
+388,1,A diagrammatic field theory of quantum error correction(1).pdf,9,26,to the corresponding semisimplicity and unitarity assumptions.,Hamiltonyen / ünite,0
+389,1,A diagrammatic field theory of quantum error correction(1).pdf,9,27,3.1. Categorical footprint sectors and projector algebras. The theorem-level statements,,0
+390,1,A diagrammatic field theory of quantum error correction(1).pdf,9,28,"in this part of the paper are made in a finite semisimple unitary setting. Thus, throughout",Hamiltonyen / ünite,0
+391,1,A diagrammatic field theory of quantum error correction(1).pdf,9,29,"this subsection, C is a unitary fusion category: a finite semisimple rigid C∗-tensor category",Hamiltonyen / ünite; Topoloji / alan,0
+392,1,A diagrammatic field theory of quantum error correction(1).pdf,9,30,"with simple tensor unit, finitely many isomorphism classes of simple objects, and unitary",Hamiltonyen / ünite,0
+393,1,A diagrammatic field theory of quantum error correction(1).pdf,9,31,associativity constraints. Braiding or modularity is imposed only when explicitly needed later.,Topoloji / alan,0
+394,1,A diagrammatic field theory of quantum error correction(1).pdf,9,32,This convention makes the footprint construction a finite-dimensional Hilbert-space construction,,0
+395,1,A diagrammatic field theory of quantum error correction(1).pdf,9,33,rather than a purely formal graphical idea.,,0
+396,1,A diagrammatic field theory of quantum error correction(1).pdf,9,34,"Definition 3.2 (Admissible cluster). Let X1, . . . , Xn ∈C and fix a parenthesized tensor product,",,0
+397,1,A diagrammatic field theory of quantum error correction(1).pdf,9,35,equivalently a planar fusion tree. An admissible cluster is a subexpression represented by an,Topoloji / alan,0
+398,1,A diagrammatic field theory of quantum error correction(1).pdf,9,36,"internal edge of this fusion tree. Equivalently, it is a collection of tensor factors that has been",Topoloji / alan,0
+399,1,A diagrammatic field theory of quantum error correction(1).pdf,9,37,"grouped by specified associators. If C is braided, more general ordered subsets may be treated",Topoloji / alan,0
+400,1,A diagrammatic field theory of quantum error correction(1).pdf,9,38,as admissible after specifying the braiding and recoupling convention used to bring the chosen,Topoloji / alan,0
+401,1,A diagrammatic field theory of quantum error correction(1).pdf,9,39,factors into a single tensor factor.,,0
+402,1,A diagrammatic field theory of quantum error correction(1).pdf,9,40,The phrase “cluster” will always mean admissible cluster in the categorical theorem-level,,0
+403,1,A diagrammatic field theory of quantum error correction(1).pdf,9,41,"statements below. This convention is important in a non-braided fusion category, where arbitrary",Topoloji / alan,0
+404,1,A diagrammatic field theory of quantum error correction(1).pdf,9,42,non-contiguous subsets cannot be regrouped without extra planar or braiding data.,Topoloji / alan,0
+405,1,A diagrammatic field theory of quantum error correction(1).pdf,9,43,"Definition 3.3 (Categorical footprint sectors). Let X1, . . . , Xn be objects of a unitary fusion",Hamiltonyen / ünite; Topoloji / alan,0
+406,1,A diagrammatic field theory of quantum error correction(1).pdf,9,44,category C. Set,,0
+407,1,A diagrammatic field theory of quantum error correction(1).pdf,9,45,"H(⃗X) = HomC(1, X1 ⊗· · · ⊗Xn),",,1
+408,1,A diagrammatic field theory of quantum error correction(1).pdf,9,46,with the inner product determined by the unitary categorical structure. For an admissible cluster,Hamiltonyen / ünite,0
+409,1,A diagrammatic field theory of quantum error correction(1).pdf,9,47,"I, write XI for the corresponding subexpression and XIc for the complementary tensor factor",,0
+410,1,A diagrammatic field theory of quantum error correction(1).pdf,10,1,10 STEVEN RAYAN,,0
+411,1,A diagrammatic field theory of quantum error correction(1).pdf,10,2,determined by the chosen cut or recoupling convention. The coarse categorical footprint of the,,0
+412,1,A diagrammatic field theory of quantum error correction(1).pdf,10,3,cluster I is its total simple charge a ∈Irr(C). A refined footprint may additionally include a,,0
+413,1,A diagrammatic field theory of quantum error correction(1).pdf,10,4,"measured multiplicity label, or more generally a projection in the multiplicity space HomC(a, XI),",,0
+414,1,A diagrammatic field theory of quantum error correction(1).pdf,10,5,whenever that space has dimension greater than one.,,0
+415,1,A diagrammatic field theory of quantum error correction(1).pdf,10,6,Theorem 3.4 (Categorical footprint decomposition). Let C be a unitary fusion category. For,Hamiltonyen / ünite; Topoloji / alan,0
+416,1,A diagrammatic field theory of quantum error correction(1).pdf,10,7,"every admissible bipartition I|Ic of the labelled tensor product X1 ⊗· · · ⊗Xn, there is a natural",,0
+417,1,A diagrammatic field theory of quantum error correction(1).pdf,10,8,total-charge decomposition,,0
+418,1,A diagrammatic field theory of quantum error correction(1).pdf,10,9,"(7) HomC(1, X1 ⊗· · · ⊗Xn) ∼= M HomC(a, XI) ⊗HomC(a∗, XIc).",,1
+419,1,A diagrammatic field theory of quantum error correction(1).pdf,10,10,a∈Irr(C),,0
+420,1,A diagrammatic field theory of quantum error correction(1).pdf,10,11,The decomposition is canonical at the level of total-charge isotypic summands. The displayed,,0
+421,1,A diagrammatic field theory of quantum error correction(1).pdf,10,12,tensor-factor identification is unique only up to the unitary recouplings determined by the,Hamiltonyen / ünite,0
+422,1,A diagrammatic field theory of quantum error correction(1).pdf,10,13,"associator, together with basis choices inside multiplicity spaces. The orthogonal projector onto",,0
+423,1,A diagrammatic field theory of quantum error correction(1).pdf,10,14,"the summand indexed by a is the coarse footprint projector PI,a. It measures the total charge",,0
+424,1,A diagrammatic field theory of quantum error correction(1).pdf,10,15,"a of the admissible cluster I, while forgetting multiplicity data inside HomC(a, XI) unless the",,0
+425,1,A diagrammatic field theory of quantum error correction(1).pdf,10,16,measurement is refined.,Bilgi / POVM,0
+426,1,A diagrammatic field theory of quantum error correction(1).pdf,10,17,Proof. The decomposition follows from semisimple resolution of the intermediate tensor factor.,,0
+427,1,A diagrammatic field theory of quantum error correction(1).pdf,10,18,"Since C is finite semisimple, the object XI admits a decomposition",,0
+428,1,A diagrammatic field theory of quantum error correction(1).pdf,10,19,"XI ∼= M HomC(a, XI) ⊗a,",,1
+429,1,A diagrammatic field theory of quantum error correction(1).pdf,10,20,a∈Irr(C),,0
+430,1,A diagrammatic field theory of quantum error correction(1).pdf,10,21,"where the vector space HomC(a, XI) records multiplicity. Substituting this into HomC(1, XI ⊗",,0
+431,1,A diagrammatic field theory of quantum error correction(1).pdf,10,22,XIc) gives,,0
+432,1,A diagrammatic field theory of quantum error correction(1).pdf,10,23,"HomC(1, XI ⊗XIc) ∼= M HomC(a, XI) ⊗HomC(1, a ⊗XIc).",,1
+433,1,A diagrammatic field theory of quantum error correction(1).pdf,10,24,a,,0
+434,1,A diagrammatic field theory of quantum error correction(1).pdf,10,25,"Rigid duality identifies the second factor with HomC(a∗, XIc). Concretely, a vector in the",,0
+435,1,A diagrammatic field theory of quantum error correction(1).pdf,10,26,"summand labelled by a is obtained by choosing morphisms f : a →XI and g : a∗→XIc, and",,0
+436,1,A diagrammatic field theory of quantum error correction(1).pdf,10,27,composing,,0
+437,1,A diagrammatic field theory of quantum error correction(1).pdf,10,28,coeva 1 −−−→a ⊗a∗f⊗g−−→XI ⊗XIc.,,0
+438,1,A diagrammatic field theory of quantum error correction(1).pdf,10,29,Every vacuum vector is a finite sum of such composites.,,0
+439,1,A diagrammatic field theory of quantum error correction(1).pdf,10,30,The unitary structure supplies the graphical inner product. Distinct simple labels give,Hamiltonyen / ünite,0
+440,1,A diagrammatic field theory of quantum error correction(1).pdf,10,31,orthogonal isotypic summands because morphisms between nonisomorphic simple objects vanish,,0
+441,1,A diagrammatic field theory of quantum error correction(1).pdf,10,32,and the category is C∗-semisimple. The orthogonal projection onto the a-summand is therefore,,0
+442,1,A diagrammatic field theory of quantum error correction(1).pdf,10,33,well defined. Changing the fusion tree only changes the displayed tensor-factor coordinates by,Topoloji / alan,0
+443,1,A diagrammatic field theory of quantum error correction(1).pdf,10,34,"the unitary associator, i.e. by F-moves, and changing bases in the multiplicity spaces conjugates",Hamiltonyen / ünite,0
+444,1,A diagrammatic field theory of quantum error correction(1).pdf,10,35,"within the same summand. Thus the coarse total-charge sector, and hence the projector PI,a, is",,0
+445,1,A diagrammatic field theory of quantum error correction(1).pdf,10,36,intrinsic after the admissible cluster and its planar recoupling convention have been fixed. □,,0
+446,1,A diagrammatic field theory of quantum error correction(1).pdf,10,37,This theorem is the categorical prototype for the paper’s use of the word footprint. A local,,0
+447,1,A diagrammatic field theory of quantum error correction(1).pdf,10,38,cluster measurement selects a total-charge summand already present in the fusion space. The,Topoloji / alan; Bilgi / POVM,0
+448,1,A diagrammatic field theory of quantum error correction(1).pdf,10,39,terminology emphasizes that this measured charge is local boundary data associated with a,Eşitsizlik / sınır,0
+449,1,A diagrammatic field theory of quantum error correction(1).pdf,10,40,latent defect history.,Topoloji / alan,0
+450,1,A diagrammatic field theory of quantum error correction(1).pdf,10,41,"Definition 3.5 (Diagnostic and syndrome footprint algebras). For a fixed admissible cluster I,",Bilgi / POVM,0
+451,1,A diagrammatic field theory of quantum error correction(1).pdf,10,42,define,,0
+452,1,A diagrammatic field theory of quantum error correction(1).pdf,10,43,"AI = spanC{PI,a : a ∈Irr(C)} ⊆End(H(⃗X)).",,1
+453,1,A diagrammatic field theory of quantum error correction(1).pdf,11,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 11,QEC koşulu; Topoloji / alan,0
+454,1,A diagrammatic field theory of quantum error correction(1).pdf,11,2,This is a finite-dimensional commutative ∗-algebra with,,0
+455,1,A diagrammatic field theory of quantum error correction(1).pdf,11,3,"PI,aPI,b = δabPI,a, X PI,a = idH( ⃗X) .",,1
+456,1,A diagrammatic field theory of quantum error correction(1).pdf,11,4,a∈Irr(C),,0
+457,1,A diagrammatic field theory of quantum error correction(1).pdf,11,5,"The generally noncommutative ∗-algebra generated by footprint projectors for several, possibly",,0
+458,1,A diagrammatic field theory of quantum error correction(1).pdf,11,6,"overlapping, clusters will be called the diagnostic footprint algebra and denoted Adiag. It records",,0
+459,1,A diagrammatic field theory of quantum error correction(1).pdf,11,7,"all selected footprint measurements as quantum observables, whether or not they can be measured",Bilgi / POVM,0
+460,1,A diagrammatic field theory of quantum error correction(1).pdf,11,8,simultaneously.,,0
+461,1,A diagrammatic field theory of quantum error correction(1).pdf,11,9,"A footprint measurement algebra, in the sense used for syndrome extraction, is a finite-",Bilgi / POVM,0
+462,1,A diagrammatic field theory of quantum error correction(1).pdf,11,10,dimensional commutative ∗-subalgebra,,0
+463,1,A diagrammatic field theory of quantum error correction(1).pdf,11,11,Afp = spanC{Πs : s ∈S} ⊆End(H(⃗X)),,1
+464,1,A diagrammatic field theory of quantum error correction(1).pdf,11,12,"generated by a compatible family of footprint projectors, or by chosen coarse-grainings of",,0
+465,1,A diagrammatic field theory of quantum error correction(1).pdf,11,13,them. The projectors Πs are orthogonal and sum to the identity on the measured Hilbert space.,,0
+466,1,A diagrammatic field theory of quantum error correction(1).pdf,11,14,"Noncommuting footprint projectors may be diagnostically meaningful, but they do not jointly",,0
+467,1,A diagrammatic field theory of quantum error correction(1).pdf,11,15,define a classical syndrome algebra without specifying an ordered or adaptive measurement,Bilgi / POVM,0
+468,1,A diagrammatic field theory of quantum error correction(1).pdf,11,16,instrument.,,0
+469,1,A diagrammatic field theory of quantum error correction(1).pdf,11,17,Definition 3.6 (Syndrome-admissible footprint algebra). Let P be the projection onto a code,Bilgi / POVM,0
+470,1,A diagrammatic field theory of quantum error correction(1).pdf,11,18,"subspace HL ⊆H(⃗X), let E = {Eα} be an error family, and let",,1
+471,1,A diagrammatic field theory of quantum error correction(1).pdf,11,19,Afp = span{Πs : s ∈S},,1
+472,1,A diagrammatic field theory of quantum error correction(1).pdf,11,20,be a commuting footprint measurement algebra. We say that Afp is syndrome-admissible for,Bilgi / POVM,0
+473,1,A diagrammatic field theory of quantum error correction(1).pdf,11,21,"(P, E) if the following two conditions hold.",,0
+474,1,A diagrammatic field theory of quantum error correction(1).pdf,11,22,"(i) The no-error measurement does not reveal logical information. In the sharpest case, there",Bilgi / POVM,0
+475,1,A diagrammatic field theory of quantum error correction(1).pdf,11,23,is a distinguished sector s0 ∈S such that,,0
+476,1,A diagrammatic field theory of quantum error correction(1).pdf,11,24,"Πs0P = P, ΠsP = 0 (s ̸= s0).",,1
+477,1,A diagrammatic field theory of quantum error correction(1).pdf,11,25,"More generally, the no-error outcome distribution of the measurement instrument should",Bilgi / POVM,0
+478,1,A diagrammatic field theory of quantum error correction(1).pdf,11,26,be independent of the encoded state.,,0
+479,1,A diagrammatic field theory of quantum error correction(1).pdf,11,27,"(ii) The chosen error representatives are footprint-resolved: for each Eα ∈E, there is a",,0
+480,1,A diagrammatic field theory of quantum error correction(1).pdf,11,28,sector s(α) ∈S such that,,0
+481,1,A diagrammatic field theory of quantum error correction(1).pdf,11,29,"ΠtEαP = δt,s(α)EαP.",,1
+482,1,A diagrammatic field theory of quantum error correction(1).pdf,11,30,Remark 3.7 (Resolving general errors into measured sectors). Condition (ii) is a condition on,,0
+483,1,A diagrammatic field theory of quantum error correction(1).pdf,11,31,"the chosen representatives, not a claim that every physical error is sector-homogeneous. For an",,0
+484,1,A diagrammatic field theory of quantum error correction(1).pdf,11,32,"arbitrary operator E,",,0
+485,1,A diagrammatic field theory of quantum error correction(1).pdf,11,33,EP = X ΠsEP.,,1
+486,1,A diagrammatic field theory of quantum error correction(1).pdf,11,34,s∈S,,0
+487,1,A diagrammatic field theory of quantum error correction(1).pdf,11,35,"Thus one may replace a general error family by its resolved family {ΠsEα : s ∈S, α}. Exact",,0
+488,1,A diagrammatic field theory of quantum error correction(1).pdf,11,36,correctability of the resolved family implies exact correctability of its linear span by the linearity,QEC koşulu,0
+489,1,A diagrammatic field theory of quantum error correction(1).pdf,11,37,of the Knill–Laflamme conditions. This is the operator-level reason that sector-homogeneous,QEC koşulu,0
+490,1,A diagrammatic field theory of quantum error correction(1).pdf,11,38,representatives can be used without excluding coherent superpositions of measured footprints.,,0
+491,1,A diagrammatic field theory of quantum error correction(1).pdf,11,39,"Three pieces of data are sometimes conflated in stabilizer notation. First, there is a sector",,0
+492,1,A diagrammatic field theory of quantum error correction(1).pdf,11,40,"decomposition, encoded here by the projectors Πs. Second, there is an instrument, meaning a",,0
+493,1,A diagrammatic field theory of quantum error correction(1).pdf,11,41,"physical procedure whose Kraus operators realize or approximate this measurement. Third,",Bilgi / POVM; Eşitsizlik / sınır,1
+494,1,A diagrammatic field theory of quantum error correction(1).pdf,11,42,there is an interpretation of the outcome as a footprint of some error history. Definition 3.6,,0
+495,1,A diagrammatic field theory of quantum error correction(1).pdf,11,43,is stated at the level of the first and third pieces: it specifies which sector information is,Bilgi / POVM,0
+496,1,A diagrammatic field theory of quantum error correction(1).pdf,12,1,12 STEVEN RAYAN,,0
+497,1,A diagrammatic field theory of quantum error correction(1).pdf,12,2,allowed to become classical syndrome data. A device-level construction must still implement,Bilgi / POVM,0
+498,1,A diagrammatic field theory of quantum error correction(1).pdf,12,3,the corresponding instrument without coupling to the encoded state in an uncontrolled way.,,0
+499,1,A diagrammatic field theory of quantum error correction(1).pdf,12,4,The sharp projective condition in (i) is stronger than mere independence of the outcome,,0
+500,1,A diagrammatic field theory of quantum error correction(1).pdf,12,5,probabilities from the logical state. It says that the code subspace is contained in one sector,,0
+501,1,A diagrammatic field theory of quantum error correction(1).pdf,12,6,before any error occurs. This is the direct analogue of the stabilizer convention that the,,0
+502,1,A diagrammatic field theory of quantum error correction(1).pdf,12,7,codespace is the simultaneous +1-eigenspace of the check operators. The more general instrument,,0
+503,1,A diagrammatic field theory of quantum error correction(1).pdf,12,8,language is included because topological and conformal realizations may produce noisy or coarse,Topoloji / alan,0
+504,1,A diagrammatic field theory of quantum error correction(1).pdf,12,9,measurements whose outcomes have state-independent probabilities but whose post-measurement,Bilgi / POVM,0
+505,1,A diagrammatic field theory of quantum error correction(1).pdf,12,10,"states depend on the details of the detector. Such measurements can still be useful, but then",Bilgi / POVM,0
+506,1,A diagrammatic field theory of quantum error correction(1).pdf,12,11,the detector itself becomes part of the error model.,,0
+507,1,A diagrammatic field theory of quantum error correction(1).pdf,12,12,A commuting footprint algebra can fail to be syndrome-admissible. It may instead serve as a,Bilgi / POVM,0
+508,1,A diagrammatic field theory of quantum error correction(1).pdf,12,13,"diagnostic, tomography, or gate-measurement algebra. This distinction is essential in nonabelian",Bilgi / POVM,0
+509,1,A diagrammatic field theory of quantum error correction(1).pdf,12,14,"fusion settings, where even natural local charge measurements may reveal logical information.",Topoloji / alan; Bilgi / POVM,0
+510,1,A diagrammatic field theory of quantum error correction(1).pdf,12,15,"For a projective measurement Πs, we say that it is selectively nondisturbing on the code if, for",Bilgi / POVM,0
+511,1,A diagrammatic field theory of quantum error correction(1).pdf,12,16,"every code state ψ and every outcome s of nonzero probability, the normalized post-measurement",Bilgi / POVM,0
+512,1,A diagrammatic field theory of quantum error correction(1).pdf,12,17,state represents the same ray as ψ.,,0
+513,1,A diagrammatic field theory of quantum error correction(1).pdf,12,18,Lemma 3.8 (No-error safety for projective footprint measurements). Let Afp = span{Πs : s ∈,Bilgi / POVM,1
+514,1,A diagrammatic field theory of quantum error correction(1).pdf,12,19,S} be a projective footprint measurement algebra and let P be the code projection. In the sharp,Bilgi / POVM,0
+515,1,A diagrammatic field theory of quantum error correction(1).pdf,12,20,"projective case, the no-error measurement is selectively nondisturbing and reveals no logical",Bilgi / POVM,0
+516,1,A diagrammatic field theory of quantum error correction(1).pdf,12,21,"information precisely when the code lies in a single measured sector, i.e. there is an s0 such that",Bilgi / POVM,0
+517,1,A diagrammatic field theory of quantum error correction(1).pdf,12,22,"Πs0P = P, ΠsP = 0 (s ̸= s0).",,1
+518,1,A diagrammatic field theory of quantum error correction(1).pdf,12,23,"More generally, if a measurement instrument has several possible no-error outcomes with",Bilgi / POVM,0
+519,1,A diagrammatic field theory of quantum error correction(1).pdf,12,24,"probabilities independent of the encoded state, the instrument is additional operational data; the",,0
+520,1,A diagrammatic field theory of quantum error correction(1).pdf,12,25,bare projectors do not specify it. Anyonic interferometry provides a canonical physical setting in,Topoloji / alan,0
+521,1,A diagrammatic field theory of quantum error correction(1).pdf,12,26,which topological-charge measurements are implemented by a specified instrument rather than by,Bilgi / POVM,0
+522,1,A diagrammatic field theory of quantum error correction(1).pdf,12,27,an abstract projector alone [15].,,0
+523,1,A diagrammatic field theory of quantum error correction(1).pdf,12,28,"Proof. If the displayed condition holds, then for any code vector ψ ∈PH the Born probabilities",,0
+524,1,A diagrammatic field theory of quantum error correction(1).pdf,12,29,of the sharp measurement are,Bilgi / POVM,0
+525,1,A diagrammatic field theory of quantum error correction(1).pdf,12,30,"(∥ψ∥2, s = s0,",,1
+526,1,A diagrammatic field theory of quantum error correction(1).pdf,12,31,∥Πsψ∥2 =,,1
+527,1,A diagrammatic field theory of quantum error correction(1).pdf,12,32,"0, s ̸= s0.",,1
+528,1,A diagrammatic field theory of quantum error correction(1).pdf,12,33,The outcome is deterministic and the selective post-measurement state is again ψ. Hence the,Bilgi / POVM,0
+529,1,A diagrammatic field theory of quantum error correction(1).pdf,12,34,measurement is nondisturbing on the code and reveals no logical information.,Bilgi / POVM,0
+530,1,A diagrammatic field theory of quantum error correction(1).pdf,12,35,"Conversely, assume that the projective measurement is selectively nondisturbing on the code",Bilgi / POVM,0
+531,1,A diagrammatic field theory of quantum error correction(1).pdf,12,36,and that its outcome distribution is independent of the encoded state. The restriction PΠsP is,,0
+532,1,A diagrammatic field theory of quantum error correction(1).pdf,12,37,"a positive operator on the code space. State-independence says that the quadratic form ⟨ψ, Πsψ⟩",,0
+533,1,A diagrammatic field theory of quantum error correction(1).pdf,12,38,has the same value ps on every unit vector in PH. By the polarization identity this forces,,0
+534,1,A diagrammatic field theory of quantum error correction(1).pdf,12,39,PΠsP = psP.,,1
+535,1,A diagrammatic field theory of quantum error correction(1).pdf,12,40,Selective nondisturbance now adds more than state-independent probabilities: whenever outcome,,0
+536,1,A diagrammatic field theory of quantum error correction(1).pdf,12,41,"s occurs, every code vector must be preserved up to normalization. Hence every code vector",,0
+537,1,A diagrammatic field theory of quantum error correction(1).pdf,12,42,"lies in an eigenspace of the projector Πs. A projector has only the eigenvalues 0 and 1, so",,0
+538,1,A diagrammatic field theory of quantum error correction(1).pdf,12,43,"ps ∈{0, 1}. Orthogonality and Ps Πs = 1 imply that exactly one scalar is equal to 1. Thus the",,1
+539,1,A diagrammatic field theory of quantum error correction(1).pdf,12,44,code lies in a single measured sector. The last assertion is a warning about general instruments:,,0
+540,1,A diagrammatic field theory of quantum error correction(1).pdf,12,45,a non-projective or noisy detector may have state-independent outcome probabilities without,,0
+541,1,A diagrammatic field theory of quantum error correction(1).pdf,12,46,"being encoded by one sharp sector projector, and its Kraus operators must then be included as",,1
+542,1,A diagrammatic field theory of quantum error correction(1).pdf,12,47,part of the operational model. □,,0
+543,1,A diagrammatic field theory of quantum error correction(1).pdf,13,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 13,QEC koşulu; Topoloji / alan,0
+544,1,A diagrammatic field theory of quantum error correction(1).pdf,13,2,Proposition 3.9 (Relations among footprint projectors). Let C be a unitary fusion category,Hamiltonyen / ünite; Topoloji / alan,0
+545,1,A diagrammatic field theory of quantum error correction(1).pdf,13,3,and let H(⃗X) be a fusion space.,Topoloji / alan,0
+546,1,A diagrammatic field theory of quantum error correction(1).pdf,13,4,"(i) For a fixed admissible cluster I, the projectors PI,a are pairwise orthogonal and sum to",,0
+547,1,A diagrammatic field theory of quantum error correction(1).pdf,13,5,the identity.,,0
+548,1,A diagrammatic field theory of quantum error correction(1).pdf,13,6,"(ii) If clusters I and J are represented by disjoint vertices of a common fusion tree, the",Topoloji / alan,0
+549,1,A diagrammatic field theory of quantum error correction(1).pdf,13,7,corresponding footprint algebras commute in that tree basis. Their joint eigenspaces are,,0
+550,1,A diagrammatic field theory of quantum error correction(1).pdf,13,8,the fusion paths with the specified intermediate charges.,Topoloji / alan,0
+551,1,A diagrammatic field theory of quantum error correction(1).pdf,13,9,"(iii) If I ⊂J and both clusters occur as vertices of a common fusion tree, then the projectors",Topoloji / alan,0
+552,1,A diagrammatic field theory of quantum error correction(1).pdf,13,10,"for I and J commute, and their products refine the total-charge decomposition according",,0
+553,1,A diagrammatic field theory of quantum error correction(1).pdf,13,11,to the relevant fusion multiplicities.,Topoloji / alan,0
+554,1,A diagrammatic field theory of quantum error correction(1).pdf,13,12,(iv) For overlapping clusters which are not simultaneously represented in a common fusion,Topoloji / alan,0
+555,1,A diagrammatic field theory of quantum error correction(1).pdf,13,13,"tree, the corresponding footprint projectors need not commute. They generate a noncom-",,0
+556,1,A diagrammatic field theory of quantum error correction(1).pdf,13,14,mutative diagnostic footprint algebra; a classical syndrome algebra requires a compatible,Bilgi / POVM,0
+557,1,A diagrammatic field theory of quantum error correction(1).pdf,13,15,commuting family.,,0
+558,1,A diagrammatic field theory of quantum error correction(1).pdf,13,16,"Proof. For (i), Theorem 3.4 writes the fusion space as an orthogonal direct sum over the possible",Topoloji / alan,0
+559,1,A diagrammatic field theory of quantum error correction(1).pdf,13,17,total charges of the fixed admissible cluster. The projectors onto distinct summands are therefore,,0
+560,1,A diagrammatic field theory of quantum error correction(1).pdf,13,18,"orthogonal idempotents, and their sum is the identity on the whole fusion space.",Topoloji / alan,0
+561,1,A diagrammatic field theory of quantum error correction(1).pdf,13,19,"For (ii) and (iii), choose the common planar fusion tree. A basis vector, or more invariantly a",Topoloji / alan,0
+562,1,A diagrammatic field theory of quantum error correction(1).pdf,13,20,"joint summand, is specified by simple labels on compatible internal edges together with possible",,0
+563,1,A diagrammatic field theory of quantum error correction(1).pdf,13,21,multiplicity data at vertices. Projectors associated to those internal edges act by asking whether,,0
+564,1,A diagrammatic field theory of quantum error correction(1).pdf,13,22,"the corresponding edge label has a prescribed value. Such diagonal operators commute. If I ⊂J,",,0
+565,1,A diagrammatic field theory of quantum error correction(1).pdf,13,23,then the label of I and the label of J are two labels in the same nested fusion path; imposing,Topoloji / alan,0
+566,1,A diagrammatic field theory of quantum error correction(1).pdf,13,24,both conditions simply refines the summand according to the allowed fusion multiplicities,Topoloji / alan,0
+567,1,A diagrammatic field theory of quantum error correction(1).pdf,13,25,between them.,,0
+568,1,A diagrammatic field theory of quantum error correction(1).pdf,13,26,"For (iv), no common diagonalization is available in general. Passing from one overlapping",,0
+569,1,A diagrammatic field theory of quantum error correction(1).pdf,13,27,"cluster to another requires an associator move, or a product of such moves, and the relevant",,0
+570,1,A diagrammatic field theory of quantum error correction(1).pdf,13,28,projectors are related by conjugation by the corresponding F-matrix. A diagonal projector and,,0
+571,1,A diagrammatic field theory of quantum error correction(1).pdf,13,29,its conjugate by a nontrivial F-matrix need not commute. The four-puncture Ising calculation,Topoloji / alan,0
+572,1,A diagrammatic field theory of quantum error correction(1).pdf,13,30,below is the smallest visible instance: in the (12)3 channel the (12)-footprint is represented by,,0
+573,1,A diagrammatic field theory of quantum error correction(1).pdf,13,31,"Z, while the (23)-footprint is represented after recoupling by X. □",,0
+574,1,A diagrammatic field theory of quantum error correction(1).pdf,13,32,Proposition 3.10 (Fusion-tree footprint algebra). Fix a planar fusion tree T for X1 ⊗· · ·⊗Xn.,Topoloji / alan,0
+575,1,A diagrammatic field theory of quantum error correction(1).pdf,13,33,"Let E(T) denote its internal edges, and let Pe,a be the total-charge footprint projector associated",,0
+576,1,A diagrammatic field theory of quantum error correction(1).pdf,13,34,to the admissible cluster cut by the edge e. The algebra,,0
+577,1,A diagrammatic field theory of quantum error correction(1).pdf,13,35,"AT := alg{Pe,a : e ∈E(T), a ∈Irr(C)}",,1
+578,1,A diagrammatic field theory of quantum error correction(1).pdf,13,36,generated by these projectors is a finite-dimensional commutative ∗-algebra. Its joint spectral,Gürültü / kübit,0
+579,1,A diagrammatic field theory of quantum error correction(1).pdf,13,37,projectors are indexed by admissible labellings γ : E(T) →Irr(C) satisfying the fusion rules at,Topoloji / alan,0
+580,1,A diagrammatic field theory of quantum error correction(1).pdf,13,38,"every vertex. Equivalently,",,0
+581,1,A diagrammatic field theory of quantum error correction(1).pdf,13,39,"H(⃗X) = M Hγ,",,1
+582,1,A diagrammatic field theory of quantum error correction(1).pdf,13,40,γ∈Path(T; ⃗X),,0
+583,1,A diagrammatic field theory of quantum error correction(1).pdf,13,41,where Path(T; ⃗X) is the Bratteli set of fusion paths compatible with the external labels. The,Topoloji / alan,0
+584,1,A diagrammatic field theory of quantum error correction(1).pdf,13,42,minimal central projectors of AT are the projections onto these joint path sectors. If the relevant,,0
+585,1,A diagrammatic field theory of quantum error correction(1).pdf,13,43,"fusion multiplicities are all zero or one, then the summands Hγ are one-dimensional and AT is",Topoloji / alan,0
+586,1,A diagrammatic field theory of quantum error correction(1).pdf,13,44,a maximal diagonal algebra in this fusion-tree basis.,Topoloji / alan,0
+587,1,A diagrammatic field theory of quantum error correction(1).pdf,13,45,Proof. A fixed planar fusion tree is precisely a compatible collection of cuts. Label its internal,Topoloji / alan,0
+588,1,A diagrammatic field theory of quantum error correction(1).pdf,13,46,"edges by simple objects. For each edge e, the projectors Pe,a ask for the value of one of these",,0
+589,1,A diagrammatic field theory of quantum error correction(1).pdf,13,47,"labels, so they are all diagonal in the same fusion-tree decomposition and commute.",Topoloji / alan,0
+590,1,A diagrammatic field theory of quantum error correction(1).pdf,14,1,14 STEVEN RAYAN,,0
+591,1,A diagrammatic field theory of quantum error correction(1).pdf,14,2,"Given a function γ : E(T) →Irr(C), form the product",,0
+592,1,A diagrammatic field theory of quantum error correction(1).pdf,14,3,"Qγ = Y Pe,γ(e).",,1
+593,1,A diagrammatic field theory of quantum error correction(1).pdf,14,4,e∈E(T),,0
+594,1,A diagrammatic field theory of quantum error correction(1).pdf,14,5,"Because the factors commute, Qγ is again a projection. It is zero exactly when the labels",,0
+595,1,A diagrammatic field theory of quantum error correction(1).pdf,14,6,assigned by γ violate a fusion rule at some vertex of the tree. If all vertex constraints are,Topoloji / alan,0
+596,1,A diagrammatic field theory of quantum error correction(1).pdf,14,7,"satisfied, Qγ projects onto the tensor product of the corresponding vertex multiplicity spaces.",,0
+597,1,A diagrammatic field theory of quantum error correction(1).pdf,14,8,"The nonzero Qγ’s are pairwise orthogonal and sum to the identity, giving the Bratteli, or",,0
+598,1,A diagrammatic field theory of quantum error correction(1).pdf,14,9,"fusion-path, decomposition",Topoloji / alan,0
+599,1,A diagrammatic field theory of quantum error correction(1).pdf,14,10,H(⃗X) = M Hγ.,,1
+600,1,A diagrammatic field theory of quantum error correction(1).pdf,14,11,γ∈Path(T; ⃗X),,0
+601,1,A diagrammatic field theory of quantum error correction(1).pdf,14,12,The algebra generated by the edge projectors is therefore the algebra of functions on this,,0
+602,1,A diagrammatic field theory of quantum error correction(1).pdf,14,13,"finite set of joint sectors, with values constant on unresolved multiplicity spaces. When all",,0
+603,1,A diagrammatic field theory of quantum error correction(1).pdf,14,14,"fusion multiplicities are zero or one, those unresolved factors are one-dimensional, so the joint",Topoloji / alan,0
+604,1,A diagrammatic field theory of quantum error correction(1).pdf,14,15,projectors are rank one in the chosen fusion-tree basis and the algebra is maximal diagonal,Topoloji / alan,0
+605,1,A diagrammatic field theory of quantum error correction(1).pdf,14,16,there. □,,0
+606,1,A diagrammatic field theory of quantum error correction(1).pdf,14,17,This proposition clarifies the relation with stabilizer syndrome algebras. In an abelian,Bilgi / POVM,0
+607,1,A diagrammatic field theory of quantum error correction(1).pdf,14,18,"stabilizer-type situation, the measured check algebra is commuting from the outset. In a",,0
+608,1,A diagrammatic field theory of quantum error correction(1).pdf,14,19,"nonabelian fusion setting, a chosen fusion tree supplies a commuting classical footprint algebra,",Topoloji / alan,0
+609,1,A diagrammatic field theory of quantum error correction(1).pdf,14,20,while changing to an overlapping cluster generally conjugates this algebra by nontrivial recoupling,,0
+610,1,A diagrammatic field theory of quantum error correction(1).pdf,14,21,matrices and produces noncommuting diagnostics.,,0
+611,1,A diagrammatic field theory of quantum error correction(1).pdf,14,22,Remark 3.11 (Syndromes versus diagnostics). Unlike stabilizer checks in an ordinary stabilizer,Bilgi / POVM,0
+612,1,A diagrammatic field theory of quantum error correction(1).pdf,14,23,"code, arbitrary categorical footprint projectors do not form a commuting syndrome algebra.",Bilgi / POVM,0
+613,1,A diagrammatic field theory of quantum error correction(1).pdf,14,24,"A QEC syndrome-extraction protocol must specify a commuting, syndrome-admissible foot-",Bilgi / POVM,0
+614,1,A diagrammatic field theory of quantum error correction(1).pdf,14,25,"print measurement algebra Afp, or else an ordered/adaptive measurement instrument whose",Bilgi / POVM,0
+615,1,A diagrammatic field theory of quantum error correction(1).pdf,14,26,disturbance is part of the protocol. Noncommuting footprint measurements are still meaningful:,Bilgi / POVM,0
+616,1,A diagrammatic field theory of quantum error correction(1).pdf,14,27,"they may be alternative diagnostics, tomography measurements, logical operations, or gate",Bilgi / POVM,0
+617,1,A diagrammatic field theory of quantum error correction(1).pdf,14,28,primitives. A measured syndrome therefore records a chosen compatible measurement protocol;,Bilgi / POVM,0
+618,1,A diagrammatic field theory of quantum error correction(1).pdf,14,29,incompatible local footprint projectors do not possess simultaneous measured values.,,0
+619,1,A diagrammatic field theory of quantum error correction(1).pdf,14,30,Theorem 3.12 (Footprint-algebra Knill–Laflamme theorem). Let P be the projection onto,QEC koşulu,0
+620,1,A diagrammatic field theory of quantum error correction(1).pdf,14,31,"a finite-dimensional code subspace HL ⊆H(⃗X), and let Afp ⊆End(H(⃗X)) be a syndrome-",Bilgi / POVM,0
+621,1,A diagrammatic field theory of quantum error correction(1).pdf,14,32,"admissible footprint algebra for a finite error family E = {Eα}, with orthogonal sector projectors",,1
+622,1,A diagrammatic field theory of quantum error correction(1).pdf,14,33,"{Πs}s∈S. Then exact recovery conditioned on the measurement of Afp exists if and only if, for",QEC koşulu; Bilgi / POVM,0
+623,1,A diagrammatic field theory of quantum error correction(1).pdf,14,34,"every measured sector s and all Eα, Eβ with s(α) = s(β) = s, there are scalars λ(s)αβ such that",,1
+624,1,A diagrammatic field theory of quantum error correction(1).pdf,14,35,(8) PE†αEβP = λ(s)αβP.,,1
+625,1,A diagrammatic field theory of quantum error correction(1).pdf,14,36,"Equivalently, after conditioning on the measured footprint sector, every indistinguishable neutral",,0
+626,1,A diagrammatic field theory of quantum error correction(1).pdf,14,37,composite ambiguity must act as a scalar on the code.,,0
+627,1,A diagrammatic field theory of quantum error correction(1).pdf,14,38,Proof. Let Πs be the orthogonal sector projectors of the syndrome-admissible footprint algebra.,Bilgi / POVM,0
+628,1,A diagrammatic field theory of quantum error correction(1).pdf,14,39,"By definition, the no-error sector carries no logical information, and each chosen representative",Bilgi / POVM,0
+629,1,A diagrammatic field theory of quantum error correction(1).pdf,14,40,has a definite measured footprint:,,0
+630,1,A diagrammatic field theory of quantum error correction(1).pdf,14,41,"ΠtEαP = δt,s(α)EαP.",,1
+631,1,A diagrammatic field theory of quantum error correction(1).pdf,14,42,"If s(α) ̸= s(β), then orthogonality of the measured sectors gives",,1
+632,1,A diagrammatic field theory of quantum error correction(1).pdf,14,43,PE†αEβP = PE†αΠs(α)Πs(β)EβP = 0.,,1
+633,1,A diagrammatic field theory of quantum error correction(1).pdf,15,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 15,QEC koşulu; Topoloji / alan,0
+634,1,A diagrammatic field theory of quantum error correction(1).pdf,15,2,Thus cross-sector ambiguities have already been converted into classical syndrome information;,Bilgi / POVM,0
+635,1,A diagrammatic field theory of quantum error correction(1).pdf,15,3,a recovery need not preserve coherence between distinct measured outcomes.,QEC koşulu,0
+636,1,A diagrammatic field theory of quantum error correction(1).pdf,15,4,"Fix a sector s. On the subfamily {Eα : s(α) = s}, the problem is exactly the usual finite-",,1
+637,1,A diagrammatic field theory of quantum error correction(1).pdf,15,5,"dimensional error-correction problem, but conditioned on the observed sector. The ordinary",,0
+638,1,A diagrammatic field theory of quantum error correction(1).pdf,15,6,Knill–Laflamme theorem says that a recovery acting after this conditioning exists precisely when,QEC koşulu,0
+639,1,A diagrammatic field theory of quantum error correction(1).pdf,15,7,PE†αEβP = λ(s)αβP,,1
+640,1,A diagrammatic field theory of quantum error correction(1).pdf,15,8,"for all representatives in that sector. If the equations hold in every sector, the corresponding",,0
+641,1,A diagrammatic field theory of quantum error correction(1).pdf,15,9,conditional recovery maps assemble over the mutually orthogonal syndrome sectors to give a,QEC koşulu; Bilgi / POVM,0
+642,1,A diagrammatic field theory of quantum error correction(1).pdf,15,10,"recovery for the whole syndrome-resolved family. Conversely, any recovery conditioned on the",QEC koşulu; Bilgi / POVM,0
+643,1,A diagrammatic field theory of quantum error correction(1).pdf,15,11,"footprint measurement restricts to an exact recovery for each fixed sector, so the same scalar",QEC koşulu; Bilgi / POVM,0
+644,1,A diagrammatic field theory of quantum error correction(1).pdf,15,12,equations are necessary in every fibre. □,,0
+645,1,A diagrammatic field theory of quantum error correction(1).pdf,15,13,Remark 3.13 (Equivalence with ordinary Knill–Laflamme after sector resolution). Under,QEC koşulu,0
+646,1,A diagrammatic field theory of quantum error correction(1).pdf,15,14,"syndrome-admissibility, Theorem 3.12 is equivalent to the ordinary Knill–Laflamme crite-",QEC koşulu; Bilgi / POVM,0
+647,1,A diagrammatic field theory of quantum error correction(1).pdf,15,15,"rion applied to the sector-resolved error family. Indeed, if s(α) ̸= s(β), then the cross-sector",,1
+648,1,A diagrammatic field theory of quantum error correction(1).pdf,15,16,"compression vanishes automatically, so the corresponding Knill–Laflamme scalar is zero; within",QEC koşulu,0
+649,1,A diagrammatic field theory of quantum error correction(1).pdf,15,17,"a fixed sector, the equations are exactly the usual scalar equations. No stronger exact-correction",,0
+650,1,A diagrammatic field theory of quantum error correction(1).pdf,15,18,criterion is claimed. The additional structure is the measure-then-recover factorization: cross-,,0
+651,1,A diagrammatic field theory of quantum error correction(1).pdf,15,19,"sector coherence has become classical outcome data, while the remaining quantum ambiguity is",,0
+652,1,A diagrammatic field theory of quantum error correction(1).pdf,15,20,isolated inside each measured fibre.,,0
+653,1,A diagrammatic field theory of quantum error correction(1).pdf,15,21,The preceding proof is compressed to emphasize its relation with the ordinary Knill–Laflamme,QEC koşulu,0
+654,1,A diagrammatic field theory of quantum error correction(1).pdf,15,22,"theorem. We record the corresponding recovery picture explicitly, since it is the bridge between",QEC koşulu,0
+655,1,A diagrammatic field theory of quantum error correction(1).pdf,15,23,the algebraic theorem and the field-theoretic language of neutral composites.,,0
+656,1,A diagrammatic field theory of quantum error correction(1).pdf,15,24,Proposition 3.14 (Conditional recovery inside a footprint fibre). Fix a measured sector s and,QEC koşulu,0
+657,1,A diagrammatic field theory of quantum error correction(1).pdf,15,25,write Es = {Eα : s(α) = s}. Suppose the fibrewise scalar equations,,1
+658,1,A diagrammatic field theory of quantum error correction(1).pdf,15,26,"PE†αEβP = λ(s)αβP (Eα, Eβ ∈Es)",,1
+659,1,A diagrammatic field theory of quantum error correction(1).pdf,15,27,"hold. Then, after the outcome s has been observed, the restricted noise channel on the code is",Gürültü / kübit,0
+660,1,A diagrammatic field theory of quantum error correction(1).pdf,15,28,"correctable by a recovery depending only on s. More precisely, after diagonalizing the positive",QEC koşulu,0
+661,1,A diagrammatic field theory of quantum error correction(1).pdf,15,29,"matrix Λ(s) = (λ(s)αβ), the corresponding linear combinations of error operators have mutually",,1
+662,1,A diagrammatic field theory of quantum error correction(1).pdf,15,30,orthogonal images of the code and are corrected by partial isometries back to HL.,,0
+663,1,A diagrammatic field theory of quantum error correction(1).pdf,15,31,Proof. The matrix Λ(s) is positive semidefinite because for any coefficients cα one has,,0
+664,1,A diagrammatic field theory of quantum error correction(1).pdf,15,32,†,,0
+665,1,A diagrammatic field theory of quantum error correction(1).pdf,15,33,"P X cαEα X cβEβ P = X cαcβλ(s)αβ P,",,1
+666,1,A diagrammatic field theory of quantum error correction(1).pdf,15,34,"α β α,β",,0
+667,1,A diagrammatic field theory of quantum error correction(1).pdf,15,35,and the scalar multiplying P is nonnegative by positivity of the Hilbert-space inner product.,,0
+668,1,A diagrammatic field theory of quantum error correction(1).pdf,15,36,"Choose a unitary matrix U diagonalizing Λ(s), with eigenvalues dj ≥0, and set",Hamiltonyen / ünite,1
+669,1,A diagrammatic field theory of quantum error correction(1).pdf,15,37,Fj = X UjαEα.,,1
+670,1,A diagrammatic field theory of quantum error correction(1).pdf,15,38,α,,0
+671,1,A diagrammatic field theory of quantum error correction(1).pdf,15,39,Then,,0
+672,1,A diagrammatic field theory of quantum error correction(1).pdf,15,40,†,,0
+673,1,A diagrammatic field theory of quantum error correction(1).pdf,15,41,PFi FjP = djδijP.,,1
+674,1,A diagrammatic field theory of quantum error correction(1).pdf,15,42,"For dj > 0, the operator d−1/2j FjP is an isometry from HL onto its image. These images are",,0
+675,1,A diagrammatic field theory of quantum error correction(1).pdf,15,43,mutually orthogonal. A recovery for the sector s first projects onto the orthogonal sum of these,QEC koşulu,0
+676,1,A diagrammatic field theory of quantum error correction(1).pdf,15,44,images and then applies the adjoint partial isometry on each summand. Operators with dj = 0,,1
+677,1,A diagrammatic field theory of quantum error correction(1).pdf,15,45,vanish on the code and do not require correction. This is the standard constructive proof of,,0
+678,1,A diagrammatic field theory of quantum error correction(1).pdf,15,46,"Knill–Laflamme, applied after the classical footprint sector has already been measured. □",QEC koşulu,0
+679,1,A diagrammatic field theory of quantum error correction(1).pdf,16,1,16 STEVEN RAYAN,,0
+680,1,A diagrammatic field theory of quantum error correction(1).pdf,16,2,The phrase “inside a footprint fibre” has a literal operator meaning. The footprint measurement,Bilgi / POVM,0
+681,1,A diagrammatic field theory of quantum error correction(1).pdf,16,3,"converts the cross-sector part of the error-correction problem into classical information, leaving",Bilgi / POVM,0
+682,1,A diagrammatic field theory of quantum error correction(1).pdf,16,4,"a family of indistinguishable representatives within one sector. Categorically, the matrix Λ(s)",,0
+683,1,A diagrammatic field theory of quantum error correction(1).pdf,16,5,is the Gram matrix obtained by closing pairs of compatible histories against the code. In the,,0
+684,1,A diagrammatic field theory of quantum error correction(1).pdf,16,6,"contractible vacuum case, these closures are neutral diagrams and the matrix entries are their",,0
+685,1,A diagrammatic field theory of quantum error correction(1).pdf,16,7,scalar evaluations.,,0
+686,1,A diagrammatic field theory of quantum error correction(1).pdf,16,8,The next proposition uses Proposition 4.1; its proof is independent of the results of the,,0
+687,1,A diagrammatic field theory of quantum error correction(1).pdf,16,9,present section.,,0
+688,1,A diagrammatic field theory of quantum error correction(1).pdf,16,10,"Proposition 3.15 (Contractible-vacuum sufficient criterion). In the setting of Theorem 3.12,",,0
+689,1,A diagrammatic field theory of quantum error correction(1).pdf,16,11,"suppose that for every measured footprint sector s and every pair Eα, Eβ in that sector, the",,0
+690,1,A diagrammatic field theory of quantum error correction(1).pdf,16,12,compressed composite PE†αEβP is represented on the code by insertion of a defect-network,Topoloji / alan,1
+691,1,A diagrammatic field theory of quantum error correction(1).pdf,16,13,"composite contained in a contractible disk D, disjoint from labelled punctures and unresolved",,0
+692,1,A diagrammatic field theory of quantum error correction(1).pdf,16,14,"multiplicity spaces, whose boundary carries total charge 1. Then",Eşitsizlik / sınır,0
+693,1,A diagrammatic field theory of quantum error correction(1).pdf,16,15,PE†αEβP = λ(s)αβP,,1
+694,1,A diagrammatic field theory of quantum error correction(1).pdf,16,16,for some scalar λ(s)αβ ∈C. Hence the error family satisfies the fibrewise Knill–Laflamme condition,QEC koşulu,0
+695,1,A diagrammatic field theory of quantum error correction(1).pdf,16,17,and is exactly correctable by a recovery conditioned on the measured footprint.,QEC koşulu,0
+696,1,A diagrammatic field theory of quantum error correction(1).pdf,16,18,"Proof. Fix s and a pair Eα, Eβ in the corresponding footprint fibre. By hypothesis, their residual",,0
+697,1,A diagrammatic field theory of quantum error correction(1).pdf,16,19,composite is represented on the code by a network contained in a contractible disk D with,,0
+698,1,A diagrammatic field theory of quantum error correction(1).pdf,16,20,"vacuum total charge on ∂D, and D is disjoint from punctures and unresolved multiplicity data.",,1
+699,1,A diagrammatic field theory of quantum error correction(1).pdf,16,21,Proposition 4.1 applies to this local insertion. Its evaluation lies in,,0
+700,1,A diagrammatic field theory of quantum error correction(1).pdf,16,22,"EndC(1) ∼= C,",,1
+701,1,A diagrammatic field theory of quantum error correction(1).pdf,16,23,so gluing the disk back into the ambient surface multiplies every code vector by a scalar λ(s)αβ.,,0
+702,1,A diagrammatic field theory of quantum error correction(1).pdf,16,24,Therefore,,0
+703,1,A diagrammatic field theory of quantum error correction(1).pdf,16,25,PE†αEβP = λ(s)αβP.,,1
+704,1,A diagrammatic field theory of quantum error correction(1).pdf,16,26,Theorem 3.12 then gives exact recovery conditioned on the measured sector. □,QEC koşulu,0
+705,1,A diagrammatic field theory of quantum error correction(1).pdf,16,27,Remark 3.16 (Why no unconditional converse is claimed). The converse to Proposition 3.15 is,,0
+706,1,A diagrammatic field theory of quantum error correction(1).pdf,16,28,false without an additional faithfulness hypothesis. A residual operator may be non-scalar in,,0
+707,1,A diagrammatic field theory of quantum error correction(1).pdf,16,29,the ambient field-theoretic or physical operator algebra and nevertheless compress to a scalar,,0
+708,1,A diagrammatic field theory of quantum error correction(1).pdf,16,30,on the chosen code:,,0
+709,1,A diagrammatic field theory of quantum error correction(1).pdf,16,31,X /∈CI but PXP = λP.,,1
+710,1,A diagrammatic field theory of quantum error correction(1).pdf,16,32,"Thus failure to reduce categorically to an element of EndC(1) is a warning that extra boundary,",Eşitsizlik / sınır,0
+711,1,A diagrammatic field theory of quantum error correction(1).pdf,16,33,"multiplicity, or topological data remain; it is not by itself a proof of QEC failure. A converse",,0
+712,1,A diagrammatic field theory of quantum error correction(1).pdf,16,34,"becomes available only after one assumes, for example, that the relevant residual operator",,0
+713,1,A diagrammatic field theory of quantum error correction(1).pdf,16,35,algebra preserves the code and acts faithfully modulo scalars on the protected subspace. Under,,0
+714,1,A diagrammatic field theory of quantum error correction(1).pdf,16,36,such an assumption a non-scalar residual class cannot disappear under compression.,,0
+715,1,A diagrammatic field theory of quantum error correction(1).pdf,16,37,The contractible-vacuum hypothesis in Proposition 3.15 is essential for that sufficient argument.,,0
+716,1,A diagrammatic field theory of quantum error correction(1).pdf,16,38,"If the composite acts near labelled punctures, nontrivial boundary sectors, or unresolved",Eşitsizlik / sınır,0
+717,1,A diagrammatic field theory of quantum error correction(1).pdf,16,39,"multiplicity spaces, the relevant endomorphism algebra may be larger than EndC(1). One may",,0
+718,1,A diagrammatic field theory of quantum error correction(1).pdf,16,40,"then refine the footprint algebra to measure the additional sector, treat it as gauge or leakage",,0
+719,1,A diagrammatic field theory of quantum error correction(1).pdf,16,41,"data, include it deliberately in the protected logical subsystem, or verify the compressed Knill–",QEC koşulu; Eşitsizlik / sınır,0
+720,1,A diagrammatic field theory of quantum error correction(1).pdf,16,42,Laflamme equations directly. Remark 3.16 explains why a non-scalar ambient representative is,QEC koşulu,0
+721,1,A diagrammatic field theory of quantum error correction(1).pdf,16,43,not automatically an obstruction.,,0
+722,1,A diagrammatic field theory of quantum error correction(1).pdf,17,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 17,QEC koşulu; Topoloji / alan,0
+723,1,A diagrammatic field theory of quantum error correction(1).pdf,17,2,Corollary 3.17 (Contractible-vacuum categorical footprint correctability). Let Afp be a,QEC koşulu,0
+724,1,A diagrammatic field theory of quantum error correction(1).pdf,17,3,syndrome-admissible footprint algebra for a fusion-space code and an error family represented,Topoloji / alan; Bilgi / POVM,0
+725,1,A diagrammatic field theory of quantum error correction(1).pdf,17,4,"by contractible local defect networks. Suppose that, inside each measured footprint fibre, every",Topoloji / alan,0
+726,1,A diagrammatic field theory of quantum error correction(1).pdf,17,5,indistinguishable composite closes to a contractible neutral vacuum diagram. Then the error,,0
+727,1,A diagrammatic field theory of quantum error correction(1).pdf,17,6,"family is exactly correctable by a recovery conditioned on Afp. Within the stated hypotheses, the",QEC koşulu,0
+728,1,A diagrammatic field theory of quantum error correction(1).pdf,17,7,"contractible-vacuum evaluation supplies the required scalar equations. Outside those hypotheses,",,0
+729,1,A diagrammatic field theory of quantum error correction(1).pdf,17,8,noncontractible Wilson lines and unresolved boundary or multiplicity operators are possible,Eşitsizlik / sınır,0
+730,1,A diagrammatic field theory of quantum error correction(1).pdf,17,9,sources of non-scalar compressed action and must be checked separately.,,0
+731,1,A diagrammatic field theory of quantum error correction(1).pdf,17,10,"Proof. By hypothesis, every indistinguishable composite inside a measured footprint fibre is",,0
+732,1,A diagrammatic field theory of quantum error correction(1).pdf,17,11,represented by a contractible neutral vacuum diagram. Proposition 3.15 evaluates each such,,0
+733,1,A diagrammatic field theory of quantum error correction(1).pdf,17,12,"diagram as a scalar element of EndC(1). Hence, for every pair of error representatives in the",,0
+734,1,A diagrammatic field theory of quantum error correction(1).pdf,17,13,"same measured fibre, the composite satisfies",,0
+735,1,A diagrammatic field theory of quantum error correction(1).pdf,17,14,PE†αEβP = λ(s)αβP.,,1
+736,1,A diagrammatic field theory of quantum error correction(1).pdf,17,15,"The fibrewise Knill–Laflamme equations of Theorem 3.12 are therefore satisfied, and an exact",QEC koşulu,0
+737,1,A diagrammatic field theory of quantum error correction(1).pdf,17,16,recovery conditioned on the footprint measurement exists.,QEC koşulu; Bilgi / POVM,0
+738,1,A diagrammatic field theory of quantum error correction(1).pdf,17,17,"If a composite in a measured fibre is instead a noncontractible Wilson line, an operator on",,0
+739,1,A diagrammatic field theory of quantum error correction(1).pdf,17,18,"an unresolved multiplicity space, or a boundary-sector operator, then it is not forced by the",Eşitsizlik / sınır,0
+740,1,A diagrammatic field theory of quantum error correction(1).pdf,17,19,vacuum evaluation to be scalar. In that case the contractible-vacuum proof no longer applies.,,0
+741,1,A diagrammatic field theory of quantum error correction(1).pdf,17,20,"Exact correction may still be possible after refining the syndrome algebra, changing the code",Bilgi / POVM,0
+742,1,A diagrammatic field theory of quantum error correction(1).pdf,17,21,"subsystem, or treating the extra sector as gauge or leakage data, but it is not a consequence of",Eşitsizlik / sınır,0
+743,1,A diagrammatic field theory of quantum error correction(1).pdf,17,22,contractible-vacuum scalarity alone. □,,0
+744,1,A diagrammatic field theory of quantum error correction(1).pdf,17,23,"Definition 3.18 (Footprint, field-theoretic syndrome, and decoder). Let E be the allowed class",Bilgi / POVM,0
+745,1,A diagrammatic field theory of quantum error correction(1).pdf,17,24,of error insertions or defect histories. A footprint map is a map,Topoloji / alan,0
+746,1,A diagrammatic field theory of quantum error correction(1).pdf,17,25,(9) fp : E −→S,,0
+747,1,A diagrammatic field theory of quantum error correction(1).pdf,17,26,from errors to a space S of locally visible field-theoretic boundary data. The footprint space may,Eşitsizlik / sınır,0
+748,1,A diagrammatic field theory of quantum error correction(1).pdf,17,27,"consist of stabilizer eigenvalue data, boundary data of chains, topological charge assignments,",Eşitsizlik / sınır,0
+749,1,A diagrammatic field theory of quantum error correction(1).pdf,17,28,"fusion-channel labels, defect endpoints, boundary-sector changes, or conformal-sector labels. In",Topoloji / alan; Eşitsizlik / sınır,0
+750,1,A diagrammatic field theory of quantum error correction(1).pdf,17,29,"an idealized measurement model, the syndrome map is the measurement of the footprint. At that",Bilgi / POVM,0
+751,1,A diagrammatic field theory of quantum error correction(1).pdf,17,30,"level one may write Synd = fp as maps, while keeping their roles distinct: the footprint is the",,1
+752,1,A diagrammatic field theory of quantum error correction(1).pdf,17,31,"local field-theoretic datum induced by the error history, whereas the syndrome is the classical",Bilgi / POVM,0
+753,1,A diagrammatic field theory of quantum error correction(1).pdf,17,32,value exposed by the chosen measurement model. Outside the idealized model the detector and,Bilgi / POVM,0
+754,1,A diagrammatic field theory of quantum error correction(1).pdf,17,33,"its coarse-graining are additional data, so the two maps need not literally coincide.",,0
+755,1,A diagrammatic field theory of quantum error correction(1).pdf,17,34,"Given an observed footprint, or syndrome, s ∈S, a field-theoretic decoder is a rule assigning",Bilgi / POVM,0
+756,1,A diagrammatic field theory of quantum error correction(1).pdf,17,35,"to s a recovery class bE(s), usually modulo locally neutral networks and stabilizer-like equivalences,",QEC koşulu,0
+757,1,A diagrammatic field theory of quantum error correction(1).pdf,17,36,obtained from an optimization or inference problem of the form,,0
+758,1,A diagrammatic field theory of quantum error correction(1).pdf,17,37,"(10) bE(s) ∈ arg max µ(E | s),",,0
+759,1,A diagrammatic field theory of quantum error correction(1).pdf,17,38,E∈E: fp(E)=s,,1
+760,1,A diagrammatic field theory of quantum error correction(1).pdf,17,39,"where µ(E | s) is the field-theoretic weight, probability, amplitude norm, or posterior assigned",,0
+761,1,A diagrammatic field theory of quantum error correction(1).pdf,17,40,to the compatible error history E. In a microscopic implementation this recovery class must,QEC koşulu,0
+762,1,A diagrammatic field theory of quantum error correction(1).pdf,17,41,"be represented by an actual physical recovery operation, for instance a Pauli-frame update, a",QEC koşulu,0
+763,1,A diagrammatic field theory of quantum error correction(1).pdf,17,42,"code-deformation step, or a completely positive trace-preserving map.",,0
+764,1,A diagrammatic field theory of quantum error correction(1).pdf,17,43,Remark 3.19 (Representative MAP versus class maximum likelihood). Equation (10) is a most-,Bilgi / POVM,0
+765,1,A diagrammatic field theory of quantum error correction(1).pdf,17,44,likely-representative rule. If the physical recovery depends only on an equivalence class [E] of,QEC koşulu,0
+766,1,A diagrammatic field theory of quantum error correction(1).pdf,18,1,18 STEVEN RAYAN,,0
+767,1,A diagrammatic field theory of quantum error correction(1).pdf,18,2,"compatible histories and µ is a posterior probability, class-level maximum-likelihood decoding",Bilgi / POVM,0
+768,1,A diagrammatic field theory of quantum error correction(1).pdf,18,3,instead uses,,0
+769,1,A diagrammatic field theory of quantum error correction(1).pdf,18,4,[E](s) ∈arg max X µ(E′ | s). c,,0
+770,1,A diagrammatic field theory of quantum error correction(1).pdf,18,5,[E]⊆fp−1(s) E′∈[E],,0
+771,1,A diagrammatic field theory of quantum error correction(1).pdf,18,6,"The distinction is consequential in degenerate codes, where a class of individually less likely",,0
+772,1,A diagrammatic field theory of quantum error correction(1).pdf,18,7,"representatives may carry more total posterior mass. For amplitude-valued weights, aggregation",,0
+773,1,A diagrammatic field theory of quantum error correction(1).pdf,18,8,over a class requires a specified physical inner product and interference or measurement rule; a,Bilgi / POVM,0
+774,1,A diagrammatic field theory of quantum error correction(1).pdf,18,9,probability sum should not be inserted by convention.,,0
+775,1,A diagrammatic field theory of quantum error correction(1).pdf,18,10,"In ordinary surface-code decoding, E is an error chain, its footprint is fp(E) = ∂E, and",,1
+776,1,A diagrammatic field theory of quantum error correction(1).pdf,18,11,µ(E | s) is determined by the stochastic error model once the boundary syndrome s is observed.,Bilgi / POVM; Eşitsizlik / sınır,0
+777,1,A diagrammatic field theory of quantum error correction(1).pdf,18,12,"In a TQFT decoder, E is a defect network in spacetime, and µ depends on the topological",Topoloji / alan,0
+778,1,A diagrammatic field theory of quantum error correction(1).pdf,18,13,"amplitude of the corresponding decorated bordism. In a conformal-block likelihood model, E is",Topoloji / alan; Bilgi / POVM,0
+779,1,A diagrammatic field theory of quantum error correction(1).pdf,18,14,"a family of insertions, the footprint records the compatible local channels or sectors, and µ is",,0
+780,1,A diagrammatic field theory of quantum error correction(1).pdf,18,15,built from the squared norm of conformal blocks or from a full correlation function.,Gürültü / kübit; Topoloji / alan,0
+781,1,A diagrammatic field theory of quantum error correction(1).pdf,18,16,"Principle 3.20 (Field-theoretic organization of operations). In a field-theoretic code, the field",,0
+782,1,A diagrammatic field theory of quantum error correction(1).pdf,18,17,theory organizes the ideal structures underlying four operations:,,0
+783,1,A diagrammatic field theory of quantum error correction(1).pdf,18,18,encoding : state spaces assigned to decorated spatial data,,0
+784,1,A diagrammatic field theory of quantum error correction(1).pdf,18,19,"measurements of error footprints: charges, channels, or",Bilgi / POVM,0
+785,1,A diagrammatic field theory of quantum error correction(1).pdf,18,20,extraction :,,0
+786,1,A diagrammatic field theory of quantum error correction(1).pdf,18,21,boundary sectors,Eşitsizlik / sınır,0
+787,1,A diagrammatic field theory of quantum error correction(1).pdf,18,22,detection : local identification of nontrivial defect endpoints or violations,Topoloji / alan,0
+788,1,A diagrammatic field theory of quantum error correction(1).pdf,18,23,inference over compatible defect histories weighted by field-,Topoloji / alan,0
+789,1,A diagrammatic field theory of quantum error correction(1).pdf,18,24,correction :,,0
+790,1,A diagrammatic field theory of quantum error correction(1).pdf,18,25,theoretic amplitudes,,0
+791,1,A diagrammatic field theory of quantum error correction(1).pdf,18,26,Principle 3.20 treats the field theory as organizing ideal state spaces and sector data rather,Topoloji / alan,0
+792,1,A diagrammatic field theory of quantum error correction(1).pdf,18,27,"than as implementing a device by itself. The physical realization, measurement model, and",Bilgi / POVM,0
+793,1,A diagrammatic field theory of quantum error correction(1).pdf,18,28,recovery map remain part of the code datum. In this formulation the protected space is attached,QEC koşulu,0
+794,1,A diagrammatic field theory of quantum error correction(1).pdf,18,29,"to decorated spatial data, syndrome extraction exposes selected local sector information, and",Bilgi / POVM,0
+795,1,A diagrammatic field theory of quantum error correction(1).pdf,18,30,decoding compares compatible field histories.,,0
+796,1,A diagrammatic field theory of quantum error correction(1).pdf,18,31,Footprint fibres and exact correctability. It is worth making explicit how Definition 3.18,QEC koşulu,0
+797,1,A diagrammatic field theory of quantum error correction(1).pdf,18,32,reduces to the usual exact algebraic conditions when the field-theoretic model is realized by,,0
+798,1,A diagrammatic field theory of quantum error correction(1).pdf,18,33,"honest operators on a physical Hilbert space. For each footprint value s ∈S, write",,0
+799,1,A diagrammatic field theory of quantum error correction(1).pdf,18,34,Es = fp−1(s),,1
+800,1,A diagrammatic field theory of quantum error correction(1).pdf,18,35,for the fibre of allowed errors with that footprint. We impose the following explicit ideal,,0
+801,1,A diagrammatic field theory of quantum error correction(1).pdf,18,36,footprint measurement hypothesis. Assume that the measurement protocol determines orthog-,Bilgi / POVM,0
+802,1,A diagrammatic field theory of quantum error correction(1).pdf,18,37,"onal syndrome subspaces with projectors Πs, and that the chosen, syndrome-resolved error",Bilgi / POVM,0
+803,1,A diagrammatic field theory of quantum error correction(1).pdf,18,38,representatives satisfy,,0
+804,1,A diagrammatic field theory of quantum error correction(1).pdf,18,39,"ΠtEaP = δt,fp(Ea)EaP.",,1
+805,1,A diagrammatic field theory of quantum error correction(1).pdf,18,40,"Thus distinct footprint sectors are orthogonally distinguishable, while the logical state is",,0
+806,1,A diagrammatic field theory of quantum error correction(1).pdf,18,41,protected from the information revealed by the measurement. This is a hypothesis on the,Bilgi / POVM,0
+807,1,A diagrammatic field theory of quantum error correction(1).pdf,18,42,measurement model and on the chosen error representatives. It is not automatic for an arbitrary,Bilgi / POVM,0
+808,1,A diagrammatic field theory of quantum error correction(1).pdf,18,43,named error set before one has resolved the syndrome sectors or diagonalized the corresponding,Bilgi / POVM,0
+809,1,A diagrammatic field theory of quantum error correction(1).pdf,18,44,Knill–Laflamme matrix. Under this hypothesis one obtains the two requirements,QEC koşulu,0
+810,1,A diagrammatic field theory of quantum error correction(1).pdf,18,45,"(11) PE†aEbP = 0, fp(Ea) ̸= fp(Eb),",,1
+811,1,A diagrammatic field theory of quantum error correction(1).pdf,18,46,"(12) PE†aEbP = λ(s)ab P, Ea, Eb ∈Es and E−1a Eb locally neutral.",,1
+812,1,A diagrammatic field theory of quantum error correction(1).pdf,19,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 19,QEC koşulu; Topoloji / alan,0
+813,1,A diagrammatic field theory of quantum error correction(1).pdf,19,2,with the obvious modification when the errors are not invertible and one replaces E−1a Eb by the,,0
+814,1,A diagrammatic field theory of quantum error correction(1).pdf,19,3,composite E†aEb. Equation (11) says that different footprints are detectable without measuring,,0
+815,1,A diagrammatic field theory of quantum error correction(1).pdf,19,4,the encoded state. Equation (12) says that the residual ambiguity inside a fixed footprint fibre,,0
+816,1,A diagrammatic field theory of quantum error correction(1).pdf,19,5,is harmless exactly when the composite ambiguity acts as a scalar on the code. Together these,,0
+817,1,A diagrammatic field theory of quantum error correction(1).pdf,19,6,two formulas are the Knill–Laflamme condition reorganized after decomposing the error set by,QEC koşulu,0
+818,1,A diagrammatic field theory of quantum error correction(1).pdf,19,7,locally visible field-theoretic data.,,0
+819,1,A diagrammatic field theory of quantum error correction(1).pdf,19,8,"In the surface-code case, Es is the set of chains with boundary s. If c, c′ ∈Es, then c −c′",Eşitsizlik / sınır,0
+820,1,A diagrammatic field theory of quantum error correction(1).pdf,19,9,"is a cycle. The cycle is harmless if it is a stabilizer boundary, and harmful if it represents a",Eşitsizlik / sınır,0
+821,1,A diagrammatic field theory of quantum error correction(1).pdf,19,10,"nontrivial homology class. In a modular-category code, the same sentence becomes: two defect",Topoloji / alan,0
+822,1,A diagrammatic field theory of quantum error correction(1).pdf,19,11,"histories with the same footprint differ by a closed or globally neutral defect network, which is",Topoloji / alan,0
+823,1,A diagrammatic field theory of quantum error correction(1).pdf,19,12,harmless precisely when it evaluates locally to a scalar and harmful when it acts as a nontrivial,,0
+824,1,A diagrammatic field theory of quantum error correction(1).pdf,19,13,Wilson or fusion-channel operator. This is the local-to-global ambiguity that the proposed,Topoloji / alan,0
+825,1,A diagrammatic field theory of quantum error correction(1).pdf,19,14,decoder is designed to resolve.,,0
+826,1,A diagrammatic field theory of quantum error correction(1).pdf,19,15,A physical recovery map adds one further layer. The field-theoretic decoder may output a,QEC koşulu,0
+827,1,A diagrammatic field theory of quantum error correction(1).pdf,19,16,class [ bE(s)] of compatible histories rather than a unique microscopic operator. A device-level,,0
+828,1,A diagrammatic field theory of quantum error correction(1).pdf,19,17,recovery must then choose a representative physical operation Rs. Exact correction in the,QEC koşulu,0
+829,1,A diagrammatic field theory of quantum error correction(1).pdf,19,18,ordinary sense asks that,,0
+830,1,A diagrammatic field theory of quantum error correction(1).pdf,19,19,"RsEaP = ua,sP (Ea ∈Es)",,1
+831,1,A diagrammatic field theory of quantum error correction(1).pdf,19,20,up to harmless scalars or unitary transformations on an auxiliary syndrome register. The,Hamiltonyen / ünite; Bilgi / POVM,0
+832,1,A diagrammatic field theory of quantum error correction(1).pdf,19,21,field-theoretic formalism therefore does not replace the operational recovery map. It organizes,QEC koşulu,0
+833,1,A diagrammatic field theory of quantum error correction(1).pdf,19,22,the hypothesis space on which the recovery map is based.,QEC koşulu,0
+834,1,A diagrammatic field theory of quantum error correction(1).pdf,19,23,Remark 3.21 (Operator interpretation of the fibrewise theorem). The ideal footprint-measurement,Bilgi / POVM,0
+835,1,A diagrammatic field theory of quantum error correction(1).pdf,19,24,hypothesis above is exactly the operator-level situation already covered by Theorem 3.12. If,,0
+836,1,A diagrammatic field theory of quantum error correction(1).pdf,19,25,E = F s Es and,,1
+837,1,A diagrammatic field theory of quantum error correction(1).pdf,19,26,"ΠtEaP = δt,fp(Ea)EaP,",,1
+838,1,A diagrammatic field theory of quantum error correction(1).pdf,19,27,"then orthogonality gives PE†aEbP = 0 for distinct measured fibres, while exact correction within",,1
+839,1,A diagrammatic field theory of quantum error correction(1).pdf,19,28,a fixed fibre is equivalent to,,0
+840,1,A diagrammatic field theory of quantum error correction(1).pdf,19,29,PE†aEbP = λ(s)ab P.,,1
+841,1,A diagrammatic field theory of quantum error correction(1).pdf,19,30,"The constructive recovery is Proposition 3.14: diagonalize the positive Gram matrix Λ(s), obtain",QEC koşulu,0
+842,1,A diagrammatic field theory of quantum error correction(1).pdf,19,31,"mutually orthogonal error images, and apply the inverse partial isometries after observing s.",,0
+843,1,A diagrammatic field theory of quantum error correction(1).pdf,19,32,We do not repeat the theorem and proof in operator notation. The operator formulation is the,,0
+844,1,A diagrammatic field theory of quantum error correction(1).pdf,19,33,"Hilbert-space shadow of the categorical statement, and the mathematical gain of the footprint",,0
+845,1,A diagrammatic field theory of quantum error correction(1).pdf,19,34,language is the prior organization of the error family by measured field-theoretic sectors.,,0
+846,1,A diagrammatic field theory of quantum error correction(1).pdf,19,35,4. Errors as defect networks and syndromes as fusion data,Topoloji / alan; Bilgi / POVM,0
+847,1,A diagrammatic field theory of quantum error correction(1).pdf,19,36,We next describe errors and syndromes in the field-theoretic picture. Let C be a unitary,Hamiltonyen / ünite; Bilgi / POVM,0
+848,1,A diagrammatic field theory of quantum error correction(1).pdf,19,37,"modular tensor category with simple objects a, b, c, . . ., tensor unit 1, fusion coefficients Ncab,",Topoloji / alan,0
+849,1,A diagrammatic field theory of quantum error correction(1).pdf,19,38,"quantum dimensions da, and duals a∗. The discussion below has analogues for fusion categories,",Topoloji / alan,0
+850,1,A diagrammatic field theory of quantum error correction(1).pdf,19,39,"rational conformal field theories, and extended TQFTs with defects.",Topoloji / alan,0
+851,1,A diagrammatic field theory of quantum error correction(1).pdf,19,40,"A local error insertion may be represented by an object label a, or by a small segment of",,0
+852,1,A diagrammatic field theory of quantum error correction(1).pdf,19,41,"defect line carrying label a. In a disk, topological charge conservation requires that a collection",Topoloji / alan,0
+853,1,A diagrammatic field theory of quantum error correction(1).pdf,19,42,"of labels a1, . . . , an have a possible total charge c, encoded by",,0
+854,1,A diagrammatic field theory of quantum error correction(1).pdf,19,43,"(13) V a1···anc = Hom(c, a1 ⊗· · · ⊗an).",,1
+855,1,A diagrammatic field theory of quantum error correction(1).pdf,19,44,"A syndrome measurement in this setting asks for the total charge c, or more finely for an",Bilgi / POVM,0
+856,1,A diagrammatic field theory of quantum error correction(1).pdf,19,45,intermediate fusion channel in a chosen fusion tree.,Topoloji / alan,0
+857,1,A diagrammatic field theory of quantum error correction(1).pdf,20,1,20 STEVEN RAYAN,,0
+858,1,A diagrammatic field theory of quantum error correction(1).pdf,20,2,"In footprint language, if E is an error insertion or defect network, then fp(E) is the local",Topoloji / alan,0
+859,1,A diagrammatic field theory of quantum error correction(1).pdf,20,3,"charge, endpoint, boundary-sector, or fusion-channel datum induced on the boundary of a small",Topoloji / alan; Eşitsizlik / sınır,0
+860,1,A diagrammatic field theory of quantum error correction(1).pdf,20,4,neighbourhood of the support of E. The footprint is boundary-like without necessarily being a,Eşitsizlik / sınır,0
+861,1,A diagrammatic field theory of quantum error correction(1).pdf,20,5,literal boundary component of spacetime; it is the local datum through which the ambient field,Eşitsizlik / sınır,0
+862,1,A diagrammatic field theory of quantum error correction(1).pdf,20,6,theory detects the insertion.,,0
+863,1,A diagrammatic field theory of quantum error correction(1).pdf,20,7,"For a stabilizer code, the syndrome is a vector of signs. For a modular category, the footprint",Bilgi / POVM,0
+864,1,A diagrammatic field theory of quantum error correction(1).pdf,20,8,is categorical and the syndrome is its measured value. Pair creation of a and a∗in a contractible,Bilgi / POVM,0
+865,1,A diagrammatic field theory of quantum error correction(1).pdf,20,9,disk has total vacuum charge and may be locally invisible unless the pair is separated. A single,,0
+866,1,A diagrammatic field theory of quantum error correction(1).pdf,20,10,"nontrivial charge cannot appear in isolation on a closed surface, but endpoints of an open error",,0
+867,1,A diagrammatic field theory of quantum error correction(1).pdf,20,11,string can carry detectable charge. Thus the categorical replacement for “boundary of an error,Eşitsizlik / sınır,0
+868,1,A diagrammatic field theory of quantum error correction(1).pdf,20,12,chain” is “the collection of nontrivial charges or defect endpoints left after local fusion.”,Topoloji / alan,0
+869,1,A diagrammatic field theory of quantum error correction(1).pdf,20,13,Choose a small regular neighborhood U of the support of an error network E. The complement,,0
+870,1,A diagrammatic field theory of quantum error correction(1).pdf,20,14,"sees the network through labelled data induced on ∂U: total charge, endpoints of open strings,",,1
+871,1,A diagrammatic field theory of quantum error correction(1).pdf,20,15,"defect-junction labels, or boundary-condition changes. In a fully extended theory, excision",Topoloji / alan; Eşitsizlik / sınır,0
+872,1,A diagrammatic field theory of quantum error correction(1).pdf,20,16,"makes this picture literal: the error neighborhood and its complement are glued along ∂U, and",,1
+873,1,A diagrammatic field theory of quantum error correction(1).pdf,20,17,the measurement protocol accesses selected data in the boundary state assigned there.,Bilgi / POVM; Eşitsizlik / sınır,0
+874,1,A diagrammatic field theory of quantum error correction(1).pdf,20,18,This local record need not be complete. Two networks inducing the same measured boundary,Eşitsizlik / sınır,0
+875,1,A diagrammatic field theory of quantum error correction(1).pdf,20,19,"sector may still differ by internal fusion multiplicity, braiding inside U, or a global route taken",Topoloji / alan,0
+876,1,A diagrammatic field theory of quantum error correction(1).pdf,20,20,before entering U. These are latent variables for the decoder. In a semisimple theory the,,0
+877,1,A diagrammatic field theory of quantum error correction(1).pdf,20,21,"boundary state decomposes into simple sectors; with fusion multiplicities, one must decide",Topoloji / alan; Eşitsizlik / sınır,0
+878,1,A diagrammatic field theory of quantum error correction(1).pdf,20,22,"whether multiplicity labels are measured syndrome data, unobserved environment data, leakage,",Bilgi / POVM,0
+879,1,A diagrammatic field theory of quantum error correction(1).pdf,20,23,or protected logical information.,Bilgi / POVM,0
+880,1,A diagrammatic field theory of quantum error correction(1).pdf,20,24,There is a corresponding gluing picture. If E1 and E2 are two error histories whose neighbor-,,0
+881,1,A diagrammatic field theory of quantum error correction(1).pdf,20,25,"hoods have compatible boundary labels, then composing the histories corresponds to gluing their",Eşitsizlik / sınır,0
+882,1,A diagrammatic field theory of quantum error correction(1).pdf,20,26,footprint boundaries and summing over intermediate sectors. The same gluing operation appears,Eşitsizlik / sınır,0
+883,1,A diagrammatic field theory of quantum error correction(1).pdf,20,27,in TQFT state sums and in conformal-block factorization. Footprint formation is therefore not,Topoloji / alan,0
+884,1,A diagrammatic field theory of quantum error correction(1).pdf,20,28,"an auxiliary operation imposed on the code, but a local boundary operation already present in",Eşitsizlik / sınır,0
+885,1,A diagrammatic field theory of quantum error correction(1).pdf,20,29,the field theory.,Topoloji / alan,0
+886,1,A diagrammatic field theory of quantum error correction(1).pdf,20,30,The central protection mechanism is the following standard field-theoretic principle:,,0
+887,1,A diagrammatic field theory of quantum error correction(1).pdf,20,31,Proposition 4.1 (Local neutrality acts scalarly). Let Z be a semisimple unitary topological,Hamiltonyen / ünite,0
+888,1,A diagrammatic field theory of quantum error correction(1).pdf,20,32,field theory associated to a modular tensor category C. Let Σ be a decorated surface and let,Topoloji / alan,0
+889,1,A diagrammatic field theory of quantum error correction(1).pdf,20,33,D ⊂Σ be a contractible disk disjoint from the marked boundary data. Suppose a defect network,Topoloji / alan; Eşitsizlik / sınır,0
+890,1,A diagrammatic field theory of quantum error correction(1).pdf,20,34,N ⊂D has total vacuum charge at ∂D. Then the local evaluation of N is an endomorphism of,,1
+891,1,A diagrammatic field theory of quantum error correction(1).pdf,20,35,"the tensor unit,",,0
+892,1,A diagrammatic field theory of quantum error correction(1).pdf,20,36,"ev(N) ∈EndC(1) ∼= C,",,1
+893,1,A diagrammatic field theory of quantum error correction(1).pdf,20,37,"and the operator induced by inserting N acts on the topological state space Z(Σ, D) by this",,0
+894,1,A diagrammatic field theory of quantum error correction(1).pdf,20,38,scalar.,,0
+895,1,A diagrammatic field theory of quantum error correction(1).pdf,20,39,"Proof. Choose a small circle ∂D enclosing the network N. Locality, or equivalently the gluing",,1
+896,1,A diagrammatic field theory of quantum error correction(1).pdf,20,40,"axiom of the field theory, says that insertion of N factors through the state space assigned to",Topoloji / alan,0
+897,1,A diagrammatic field theory of quantum error correction(1).pdf,20,41,this artificial boundary. The hypothesis that the total boundary charge is vacuum means that,Eşitsizlik / sınır,0
+898,1,A diagrammatic field theory of quantum error correction(1).pdf,20,42,the local contribution of N is a morphism from the tensor unit to itself. In the categorical,,0
+899,1,A diagrammatic field theory of quantum error correction(1).pdf,20,43,notation this is,,0
+900,1,A diagrammatic field theory of quantum error correction(1).pdf,20,44,ev(N) ∈EndC(1).,,0
+901,1,A diagrammatic field theory of quantum error correction(1).pdf,20,45,"Since C is a unitary fusion category with simple tensor unit, EndC(1) ∼= C. Thus the disk",Hamiltonyen / ünite; Topoloji / alan,1
+902,1,A diagrammatic field theory of quantum error correction(1).pdf,20,46,containing N contributes only a complex scalar.,,0
+903,1,A diagrammatic field theory of quantum error correction(1).pdf,20,47,Gluing the disk back into Σ pairs this scalar local morphism with the complementary surface.,,0
+904,1,A diagrammatic field theory of quantum error correction(1).pdf,20,48,There is no remaining boundary label or multiplicity index through which the local insertion,Eşitsizlik / sınır,0
+905,1,A diagrammatic field theory of quantum error correction(1).pdf,21,1,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION 21,QEC koşulu; Topoloji / alan,0
+906,1,A diagrammatic field theory of quantum error correction(1).pdf,21,2,"could act nontrivially on the external state space. Hence the induced operator on Z(Σ, D)",,0
+907,1,A diagrammatic field theory of quantum error correction(1).pdf,21,3,"is multiplication by that scalar. In ribbon-graph language, this is the usual evaluation of a",,0
+908,1,A diagrammatic field theory of quantum error correction(1).pdf,21,4,closed neutral diagram inside a ball or disk before the diagram is removed from the ambient,,0
+909,1,A diagrammatic field theory of quantum error correction(1).pdf,21,5,surface. □,,0
+910,1,A diagrammatic field theory of quantum error correction(1).pdf,21,6,The scalar mechanism can be seen concretely in the fusion-space notation. Suppose that the,Topoloji / alan,0
+911,1,A diagrammatic field theory of quantum error correction(1).pdf,21,7,boundary of a small disk carries total charge c. The local state space is a direct sum of spaces,Eşitsizlik / sınır,0
+912,1,A diagrammatic field theory of quantum error correction(1).pdf,21,8,of the form,,0
+913,1,A diagrammatic field theory of quantum error correction(1).pdf,21,9,"V a1···anc = Hom(c, a1 ⊗· · · ⊗an).",,1
+914,1,A diagrammatic field theory of quantum error correction(1).pdf,21,10,"If c = 1 and the disk is otherwise isolated from marked data, a closed neutral network defines",,1
+915,1,A diagrammatic field theory of quantum error correction(1).pdf,21,11,an element of,,0
+916,1,A diagrammatic field theory of quantum error correction(1).pdf,21,12,End(1) ∼= C,,1
+917,1,A diagrammatic field theory of quantum error correction(1).pdf,21,13,"in a simple semisimple category. Hence it is a scalar. If instead c ̸= 1, the same disk has a",,1
+918,1,A diagrammatic field theory of quantum error correction(1).pdf,21,14,nontrivial footprint: the complement sees charge c on the artificial boundary. If the channel c is,Eşitsizlik / sınır,0
+919,1,A diagrammatic field theory of quantum error correction(1).pdf,21,15,"vacuum but a multiplicity space occurs, say",,0
+920,1,A diagrammatic field theory of quantum error correction(1).pdf,21,16,"dim Va1···an1 = m > 1,",,1
+921,1,A diagrammatic field theory of quantum error correction(1).pdf,21,17,then a local insertion may act by an m × m matrix on this multiplicity space. An operational,,0
+922,1,A diagrammatic field theory of quantum error correction(1).pdf,21,18,code must then make a decision. It may measure the multiplicity label and include it in the,,0
+923,1,A diagrammatic field theory of quantum error correction(1).pdf,21,19,footprint; it may treat the multiplicity space as leakage; or it may encode in it deliberately.,,0
+924,1,A diagrammatic field theory of quantum error correction(1).pdf,21,20,"The scalar conclusion of Proposition 4.1 therefore applies when multiplicity data are absent,",,0
+925,1,A diagrammatic field theory of quantum error correction(1).pdf,21,21,"resolved by the footprint, or excluded from the encoded subsystem. It does not remove the need",Eşitsizlik / sınır,0
+926,1,A diagrammatic field theory of quantum error correction(1).pdf,21,22,to specify how unresolved multiplicities are treated.,,0
+927,1,A diagrammatic field theory of quantum error correction(1).pdf,21,23,This distinction is often invisible in abelian stabilizer examples because the relevant local,,0
+928,1,A diagrammatic field theory of quantum error correction(1).pdf,21,24,sectors are one-dimensional. In a nonabelian theory it becomes important. A coarse footprint,,0
+929,1,A diagrammatic field theory of quantum error correction(1).pdf,21,25,"might record only the total charge c, while a refined footprint records (c, α), where α is an",,0
+930,1,A diagrammatic field theory of quantum error correction(1).pdf,21,26,"intermediate channel or multiplicity label. If the measurement is coarse, correctability requires",QEC koşulu; Bilgi / POVM,0
+931,1,A diagrammatic field theory of quantum error correction(1).pdf,21,27,that all unmeasured α-ambiguities satisfy a Knill–Laflamme scalar condition. If the measurement,QEC koşulu; Bilgi / POVM,0
+932,1,A diagrammatic field theory of quantum error correction(1).pdf,21,28,"is refined, the decoder may condition separately on each (c, α). Thus the footprint is not a",,0
+933,1,A diagrammatic field theory of quantum error correction(1).pdf,21,29,purely mathematical label; it is a specification of which part of the local field-theoretic boundary,Eşitsizlik / sınır,0
+934,1,A diagrammatic field theory of quantum error correction(1).pdf,21,30,data is actually observed.,,0
+935,1,A diagrammatic field theory of quantum error correction(1).pdf,21,31,Semisimplicity enters through the one-dimensional vacuum boundary sector. If a theory,Eşitsizlik / sınır,0
+936,1,A diagrammatic field theory of quantum error correction(1).pdf,21,32,"assigns a higher-dimensional local state space to the same apparent boundary label, a locally",Eşitsizlik / sınır,0
+937,1,A diagrammatic field theory of quantum error correction(1).pdf,21,33,"neutral insertion may act nontrivially there. QEC can still accommodate this possibility, but",,0
+938,1,A diagrammatic field theory of quantum error correction(1).pdf,21,34,"only after the additional sector is measured, energetically suppressed, treated as leakage, or",,0
+939,1,A diagrammatic field theory of quantum error correction(1).pdf,21,35,included in the physical noise model. Scalarity is therefore a statement about the chosen,Gürültü / kübit,0
+940,1,A diagrammatic field theory of quantum error correction(1).pdf,21,36,"protected sector and allowed local errors, not a property of arbitrary field theories.",Topoloji / alan,0
+941,1,A diagrammatic field theory of quantum error correction(1).pdf,21,37,The same proof may be read as a local-to-global argument. A contractible neutral network,,0
+942,1,A diagrammatic field theory of quantum error correction(1).pdf,21,38,"can be enclosed by a small circle, evaluated there, and then forgotten by the rest of the surface.",,0
+943,1,A diagrammatic field theory of quantum error correction(1).pdf,21,39,A noncontractible neutral network cannot be enclosed in this way without cutting through,,0
+944,1,A diagrammatic field theory of quantum error correction(1).pdf,21,40,nontrivial topology or through marked sectors. This is exactly the difference between a stabilizer-,,0
+945,1,A diagrammatic field theory of quantum error correction(1).pdf,21,41,like operation and a logical Wilson line. The field-theoretic version of distance should therefore,Hata eşiği / ölçek,0
+946,1,A diagrammatic field theory of quantum error correction(1).pdf,21,42,measure how difficult it is for an allowed error network to evade all such local enclosures and,,0
+947,1,A diagrammatic field theory of quantum error correction(1).pdf,21,43,nevertheless return a neutral footprint.,,0
+948,1,A diagrammatic field theory of quantum error correction(1).pdf,21,44,Proposition 4.1 is the field-theoretic analogue of the Knill–Laflamme scalar condition. In,QEC koşulu,0
+949,1,A diagrammatic field theory of quantum error correction(1).pdf,21,45,"the algebraic theory, correctable composites satisfy PE†aEbP = λabP. In the topological theory,",QEC koşulu,1
+950,1,A diagrammatic field theory of quantum error correction(1).pdf,21,46,locally neutral networks in contractible regions evaluate to scalars. Logical operators must,,0
+951,1,A diagrammatic field theory of quantum error correction(1).pdf,21,47,therefore arise from networks that cannot be reduced to local neutral evaluations: noncontractible,,0
+952,1,A diagrammatic field theory of quantum error correction(1).pdf,22,1,22 STEVEN RAYAN,,0
+953,1,A diagrammatic field theory of quantum error correction(1).pdf,22,2,"loops, strings connecting appropriate boundaries, nontrivial domain walls, or changes of global",Eşitsizlik / sınır,0
+954,1,A diagrammatic field theory of quantum error correction(1).pdf,22,3,fusion channel.,Topoloji / alan,0
+955,1,A diagrammatic field theory of quantum error correction(1).pdf,22,4,Remark 4.2. The proposition is stated in a semisimple modular setting. If multiplicity spaces,,0
+956,1,A diagrammatic field theory of quantum error correction(1).pdf,22,5,"occur, then a locally neutral disk insertion is scalar only after fixing the appropriate simple",,0
+957,1,A diagrammatic field theory of quantum error correction(1).pdf,22,6,vacuum sector; more generally it may act on a local multiplicity space. The point is structural: a,,0
+958,1,A diagrammatic field theory of quantum error correction(1).pdf,22,7,"field-theoretic code must specify which local sectors are treated as gauge, syndrome, leakage, or",Bilgi / POVM,0
+959,1,A diagrammatic field theory of quantum error correction(1).pdf,22,8,"logical degrees of freedom. Nonsemisimple TQFTs, logarithmic CFTs, higher-categorical defect",Topoloji / alan,0
+960,1,A diagrammatic field theory of quantum error correction(1).pdf,22,9,"theories, and nonunitary theories may also exhibit nilpotent or nonsemisimple local sectors.",Hamiltonyen / ünite,0
+961,1,A diagrammatic field theory of quantum error correction(1).pdf,22,10,"Those cases are mathematically rich, but for quantum error correction the unitary semisimple",QEC koşulu; Hamiltonyen / ünite,0
+962,1,A diagrammatic field theory of quantum error correction(1).pdf,22,11,setting is the most immediate starting point.,,0
+963,1,A diagrammatic field theory of quantum error correction(1).pdf,22,12,Proposition 4.3 (Multiplicity-resolved footprint sectors). Let C be a semisimple unitary,Hamiltonyen / ünite,0
+964,1,A diagrammatic field theory of quantum error correction(1).pdf,22,13,"fusion category, and fix labels a1, . . . , an on a contractible cluster. Suppose the local state space",Topoloji / alan,0
+965,1,A diagrammatic field theory of quantum error correction(1).pdf,22,14,decomposes as,,0
+966,1,A diagrammatic field theory of quantum error correction(1).pdf,22,15,a1 ⊗· · · ⊗an ∼= M V a1···anc ⊗c.,,1
+967,1,A diagrammatic field theory of quantum error correction(1).pdf,22,16,c∈Irr(C),,0
+968,1,A diagrammatic field theory of quantum error correction(1).pdf,22,17,A footprint measurement which records only the total charge c has projectors onto the summands,Bilgi / POVM,0
+969,1,A diagrammatic field theory of quantum error correction(1).pdf,22,18,indexed by c. It is an exact local syndrome measurement for a code only if every unobserved,Bilgi / POVM,0
+970,1,A diagrammatic field theory of quantum error correction(1).pdf,22,19,operator acting inside the multiplicity space V a1···anc is either scalar on the protected sector,,0
+971,1,A diagrammatic field theory of quantum error correction(1).pdf,22,20,or else is included in the error model and corrected by a fibrewise Knill–Laflamme condition.,QEC koşulu,0
+972,1,A diagrammatic field theory of quantum error correction(1).pdf,22,21,"Equivalently, if multiplicity labels are not measured, they remain latent variables inside the",,0
+973,1,A diagrammatic field theory of quantum error correction(1).pdf,22,22,footprint fibre.,,0
+974,1,A diagrammatic field theory of quantum error correction(1).pdf,22,23,Proof. The displayed decomposition is the semisimple decomposition of the tensor product into,,0
+975,1,A diagrammatic field theory of quantum error correction(1).pdf,22,24,simple total-charge summands and multiplicity spaces. A coarse charge measurement applies,Bilgi / POVM,0
+976,1,A diagrammatic field theory of quantum error correction(1).pdf,22,25,the projector onto the full isotypic summand with fixed label c. It therefore sees the simple,,0
+977,1,A diagrammatic field theory of quantum error correction(1).pdf,22,26,"object c, but it does not distinguish vectors or operators inside the factor V a1···an.c",,0
+978,1,A diagrammatic field theory of quantum error correction(1).pdf,22,27,"Consequently, two local histories which differ only by an endomorphism of this multiplicity",,0
+979,1,A diagrammatic field theory of quantum error correction(1).pdf,22,28,space have the same coarse footprint. From the point of view of the decoder they lie in the,,0
+980,1,A diagrammatic field theory of quantum error correction(1).pdf,22,29,same footprint fibre. They are harmless exactly when the corresponding compressed composites,,0
+981,1,A diagrammatic field theory of quantum error correction(1).pdf,22,30,"act as scalars on the protected sector, i.e. when the fibrewise Knill–Laflamme equations hold",QEC koşulu,0
+982,1,A diagrammatic field theory of quantum error correction(1).pdf,22,31,"after projection to the code. If the equations fail, the unmeasured multiplicity variable carries",,0
+983,1,A diagrammatic field theory of quantum error correction(1).pdf,22,32,information that is not being recorded by the syndrome. The available remedies are precisely the,Bilgi / POVM,0
+984,1,A diagrammatic field theory of quantum error correction(1).pdf,22,33,"alternatives stated in the proposition: refine the footprint measurement, suppress the multiplicity",Bilgi / POVM,0
+985,1,A diagrammatic field theory of quantum error correction(1).pdf,22,34,"dynamically, treat it as leakage, or incorporate it deliberately as logical or gauge data. □",Hamiltonyen / ünite,0
+986,1,A diagrammatic field theory of quantum error correction(1).pdf,22,35,Corollary 4.4 (Coarse-graining criterion). Let a fine footprint algebra have pairwise orthogonal,,0
+987,1,A diagrammatic field theory of quantum error correction(1).pdf,22,36,"projectors Qr, and let a coarse measured algebra be obtained by grouping them as",,0
+988,1,A diagrammatic field theory of quantum error correction(1).pdf,22,37,Πs = X Qr.,,1
+989,1,A diagrammatic field theory of quantum error correction(1).pdf,22,38,r∈Rs,,0
+990,1,A diagrammatic field theory of quantum error correction(1).pdf,22,39,A coarse sector s is harmless for a code and error family exactly when all error representatives,,0
+991,1,A diagrammatic field theory of quantum error correction(1).pdf,22,40,whose fine footprints lie in the same block Rs satisfy the Knill–Laflamme scalar equations after,QEC koşulu,0
+992,1,A diagrammatic field theory of quantum error correction(1).pdf,22,41,compression to the code. Thus coarse-graining is allowed precisely when the fine information that,Bilgi / POVM,0
+993,1,A diagrammatic field theory of quantum error correction(1).pdf,22,42,has been forgotten is not logical information and does not distinguish uncorrectable representatives.,QEC koşulu; Bilgi / POVM,0
+994,1,A diagrammatic field theory of quantum error correction(1).pdf,22,43,Proof. The coarse measurement identifies all fine sectors inside the same block Rs. Hence,Bilgi / POVM,0
+995,1,A diagrammatic field theory of quantum error correction(1).pdf,22,44,"representatives with fine labels r, r′ ∈Rs are indistinguishable to the measured syndrome. They",Bilgi / POVM,0
+996,1,A diagrammatic field theory of quantum error correction(1).pdf,22,45,must therefore be treated as lying in one footprint fibre. Applying Theorem 3.12 to the coarse,,0

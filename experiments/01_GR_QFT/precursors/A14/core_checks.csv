@@ -1,0 +1,41 @@
+﻿domain,topic,formula,result,scope
+GR,Schwarzschild vakum Einstein denklemi,R_mu nu,"Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])",Exterior chart
+GR,Kretschmann,"f""²+4(f'/r)²+4((1-f)/r²)²",12/r**6,
+GR,Olay ufku limitleri,r=1±eps; K,"[12, 12]",
+GR,Merkez tekilliği,r=eps; valuation,12/epsilon**6,
+GR,Eddington-Finkelstein,"det [[-f,1],[1,0]]",-1,
+GR,Foton küresi,d(f/r²)/dr=0,[3/2],
+GR,ISCO,d L²/dr=0,"[0, 3]",physical r>1.5 gives r=3
+GR,Kerr horizons a/M=0,r±/M=1±sqrt(1-a²),"[np.float64(0.0), np.float64(2.0)]",
+GR,Kerr horizons a/M=0.5,r±/M=1±sqrt(1-a²),"[np.float64(0.1339745962155614), np.float64(1.8660254037844386)]",
+GR,Kerr horizons a/M=0.9,r±/M=1±sqrt(1-a²),"[np.float64(0.5641101056459328), np.float64(1.4358898943540672)]",
+GR,Kerr horizons a/M=0.999,r±/M=1±sqrt(1-a²),"[np.float64(0.955289822187784), np.float64(1.044710177812216)]",
+GR,Kerr critical horizon,a/M=1-eps; difference,2*sqrt(2)*sqrt(epsilon) - sqrt(2)*epsilon**(3/2)/2 - sqrt(2)*epsilon**(5/2)/16 + O(epsilon**3),
+GR,Hawking temperature scaling,"T_H(M)/T_H(1)=1/M at M=2,10","[0.5, 0.1]","Semiclassical Schwarzschild formula, no new physics"
+GR,Area entropy scaling,S_BH(M)/S_BH(1)=M²,"[4, 100]",
+GR,ADM Hamiltonian constraint de Sitter,"Kij=-H hij, R3=0, K²-KijKij=6H²",6,"H=1, Lambda=3"
+GR,FLRW radiation,rho(a=2)/rho(a=1)=2^-4,0.0625,
+GR,FLRW dust,rho(a=2)/rho(a=1)=2^-3,0.125,
+GR,Newtonian limit,"Phi=-M/r, radial laplacian",0,r>0
+GR,Linearized TT wave,"hxx=-hyy=A cos(t-z), box h",0,
+GR,Coupled scalars equal initial rho,Friedmann + two KG fields,"[{'kappa': 0, 'lambda4': 0, 'phi0': np.float64(0.15), 'initial_rho': 0.01125, 'a_final': np.float64(1.5475510730596482), 'rho_ratio': np.float64(0.28350860451247234), 'source_free_energy_fraction': np.float64(0.0), 'constraint': 1.98916109545946e-10}, {'kappa': 0, 'lambda4': 1, 'phi0': np.float64(0.14917243382422785), 'initial_rho': 0.01125, 'a_final': np.float64(1.5470199946930348), 'rho_ratio': np.float64(0.2834709687721835), 'source_free_energy_fraction': np.float64(0.00019826079473708556), 'constraint': 1.5798480612586078e-10}, {'kappa': 0.2, 'lambda4': 0, 'phi0': np.float64(0.13693063937629152), 'initial_rho': 0.01125, 'a_final': np.float64(1.5476396312053238), 'rho_ratio': np.float64(0.2779922744223945), 'source_free_energy_fraction': np.float64(0.04208238852842322), 'constraint': 8.557306010831377e-11}, {'kappa': 0.2, 'lambda4': 1, 'phi0': np.float64(0.13640293506883952), 'initial_rho': 0.01125, 'a_final': np.float64(1.5473538076968552), 'rho_ratio': np.float64(0.27739440573346724), 'source_free_energy_fraction': np.float64(0.043017459181292204), 'constraint': 8.638646871441685e-11}, {'kappa': 1, 'lambda4': 0, 'phi0': np.float64(0.10606601717798213), 'initial_rho': 0.01125, 'a_final': np.float64(1.545826660964215), 'rho_ratio': np.float64(0.26922307798409023), 'source_free_energy_fraction': np.float64(0.2979632447939209), 'constraint': 2.3920693947199806e-10}, {'kappa': 1, 'lambda4': 1, 'phi0': np.float64(0.10591759113516805), 'initial_rho': 0.01125, 'a_final': np.float64(1.5457547024131846), 'rho_ratio': np.float64(0.26922591006164626), 'source_free_energy_fraction': np.float64(0.30543447710173377), 'constraint': 2.398489530587769e-10}, {'kappa': 4, 'lambda4': 0, 'phi0': np.float64(0.0670820393249937), 'initial_rho': 0.01125, 'a_final': np.float64(1.5446659806627665), 'rho_ratio': np.float64(0.26942552902999317), 'source_free_energy_fraction': np.float64(0.04482280540540987), 'constraint': 5.349948020542363e-10}, {'kappa': 4, 'lambda4': 1, 'phi0': np.float64(0.067066957739652), 'initial_rho': 0.01125, 'a_final': np.float64(1.544650382353731), 'rho_ratio': np.float64(0.26943525438650506), 'source_free_energy_fraction': np.float64(0.043506167913340076), 'constraint': 5.347945015416507e-10}]","Physical test fields, not implied by ONL"
+QFT,Dirac Clifford algebra,16 anticommutators max residual,0.0,Mostly minus signature here
+QFT,Dirac propagator numerator,(slash p-m)(slash p+m)-(p²-m²)I,0.0,
+QFT,CCR finite Fock truncation,"[a,a†] on first N-1 states; last boundary","(np.float64(1.484879197137844e-14), np.float64(-28.999999999999996))",Finite truncation not exact full algebra
+QFT,Wick theorem Gaussian,<x⁴> / variance²,3.0000000000000053,
+QFT,Gaussian generating functional,log Z[J]-log Z[0]=J²/(2m²),0.2222222222222222,"Euclidean zero-dimensional Gaussian, m=3,J=2"
+QFT,U(1) gauge invariance,F=d(dchi),"Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])",
+QFT,Ward tree identity,q_mu gamma^mu=[S^-1(p+q)-S^-1(p)],4.1910000110727263e-16,
+QFT,Kallen-Lehmann positive measure,"p² sum wi/(p²+mi²), w=.7,.3; m²=1,4","[(1, 0.41), (10, 0.9815308453922315), (100, 0.9998100549801077), (1000, 0.9999981000054998)]",
+QFT,Higher derivatives,"1/[p²(1+p²/M²)] partial fractions, z=p²",-1/(x + 4) + 1/x,"Negative residue, not a UV solution"
+QFT,Renormalization group phi4 1-loop,lambda(mu)=lambda0/(1-3 lambda0 log(mu)/(16pi²)),"[(1, np.float64(0.1)), (10, np.float64(0.10043936064679611)), (1000, np.float64(0.1013297668851634))]",Perturbative 4D real scalar convention lambda/4!
+QFT,Optical theorem finite S matrix,S=exp(i X theta); T=(S-I)/i; i(T†-T)=T†T,1.8020198483667888e-16,
+QFT,Field shift Taylor exact,V(n+u),x**4/4 + sqrt(2)*x**3 + 7*x**2/2 + 3*sqrt(2)*x + 2,
+QFT,Noether U(1) continuity,partial_t j0+partial_x jx,0,
+QFT,Floquet parametric amplification,monodromy per period,"[{'omega': 1, 'base': 0.8, 'mu': np.float64(0.04994157019743791), 'symplectic_residual': np.float64(6.195821633525611e-12)}, {'omega': 1, 'base': 3.8, 'mu': np.float64(0.00046583612872346707), 'symplectic_residual': np.float64(1.502320490232023e-11)}, {'omega': 1, 'base': 4.0, 'mu': 0.0, 'symplectic_residual': np.float64(1.509503633201348e-11)}, {'omega': 2, 'base': 0.8, 'mu': 0.0, 'symplectic_residual': np.float64(1.819766559663094e-12)}, {'omega': 2, 'base': 3.8, 'mu': np.float64(0.024998169264329313), 'symplectic_residual': np.float64(7.383205158362216e-12)}, {'omega': 2, 'base': 4.0, 'mu': 0.0, 'symplectic_residual': np.float64(7.423062164946259e-12)}, {'omega': 10, 'base': 0.8, 'mu': 0.0, 'symplectic_residual': np.float64(3.774758283725532e-15)}, {'omega': 10, 'base': 3.8, 'mu': 0.0, 'symplectic_residual': np.float64(3.071987109137808e-13)}, {'omega': 10, 'base': 4.0, 'mu': 0.0, 'symplectic_residual': np.float64(3.632649736573512e-13)}]",
+QFT,Bogoliubov transformation r=0.1,|alpha|²-|beta|²; <N>,"(np.float64(0.9999999999999999), np.float64(0.010033377809537924))",
+QFT,Bogoliubov transformation r=0.5,|alpha|²-|beta|²; <N>,"(np.float64(0.9999999999999998), np.float64(0.2715403174076219))",
+QFT,Bogoliubov transformation r=1,|alpha|²-|beta|²; <N>,"(np.float64(1.0000000000000002), np.float64(1.3810978455418155))",
+QFT,Microcausality example massless 3+1,"Pauli-Jordan support t²-r²=0; spacelike separation t=1,r=2",0,Analytic known support; not proof for interacting QFT
+QFT,Unruh effect,"T=a/(2pi), a=1,2","[0.15915494309189535, 0.3183098861837907]","Standard formula, physical accelerated detector, not coordinate relabeling"
+QFT,EFT operator power counting,"d=6, E/Lambda=.1: suppression",0.010000000000000002,

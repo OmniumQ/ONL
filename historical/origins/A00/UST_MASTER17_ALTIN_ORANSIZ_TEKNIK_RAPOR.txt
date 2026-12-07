@@ -1,0 +1,108 @@
+# UST–MASTER17 | Altın oran çıkarılmış karşılaştırmalı hesap raporu
+**Tarih:** 30 Kasım 2026  
+**Kimlik:** `UST-MASTER17-NOGOLDEN-2026-11-30-v1`  
+**Araştırma düzeyi:** 11/17 (GR+QFT), mevcut yapı EFT; bu rapor sonlu iç dinamik ve koşullu gözlem haritalarını yeniden hesaplar.
+
+## 1. Kaynak denetimi ve sınırı
+İncelenen: `UST_ANA_KURULUS_VE_TUM_METIN_EKLERI.pdf` (1640 sayfalık ana külliyat, özellikle ana sentez 1–4. sayfalar); `UST_MASTER17_REFERANS_2026_11_27/REFERENCE.md`; `UST17_ESZAMANLI_4MEKANIZMA_2026/TEKNIK_RAPOR.md`; `UST_MASTER17_TEK_CEKIRDEK_2026/ANA_RAPOR.md`; `UST_P0_P1_DOKTORA_DUZEYI_BAGIMSIZ_DENETIM_2026-11-24.md`; `Yapıştırılan metin(20261127-101416).txt`; `UST_ERKEN_DONEM_32_SAYFA_TAM_METIN.txt` ve önceki `master17.py` hesap fonksiyonları. 1640 sayfanın tamamı ve bütün arşiv dosyaları satır satır denetlenmedi. Kaynak ZIP/PDF baytları bu yürütmede yerel ortama aktarılamadığından bu dosyadaki Python, okunmuş formüllerden bağımsız yeniden yazılmıştır.
+
+**Sürüm ilkesi:** Dondurulmuş `MASTER17-REF` bozulmadı; altın oran sayısı kullanan her etkin hesap yeni sürümden çıkarıldı. Eski arşivlerde sayı tarihsel olarak mevcut kalabilir. `Phi_Omega` adıyla yazılmış Omnium fiziksel skaler alanını altın oranla karıştırmamak için yeni belgede `\mathcal O_\Omega=o^TX` kullanılıyor. Omnium alanı kaldırılmadı.
+
+## 2. Matematiksel çekirdek
+\[L_{17}=2I-S-S^T,\quad o=17^{-1/2}(1,\ldots,1)^T,\quad \lambda_k=4\sin^2(\pi k/17).\]
+\[N_b=\frac{3-\sqrt 3}{2}-\frac{\alpha}{17},\qquad C_{cb}=1-N_b,\qquad T_{Om}=e^{-2\pi N_bC_{cb}}.\]
+\[B_{17}(\chi,\delta)=\frac{N_b}{T_{Om}}L_{17}+\kappa(\chi)W(\delta),\quad \kappa(\chi)=\pi N_b(1+\chi).\]
+\[W(\delta)=C_{cb}(|q_\delta\rangle\langle o|+\mathrm{h.c.})+N_b(|c_\delta\rangle\langle o|+\mathrm{h.c.}).\]
+\[q_\delta(j)=\sqrt{2/17}\cos(2\pi j/17-\delta),\qquad c_\delta(j)=\sqrt{2/17}\cos(4\pi j/17-2\delta).\]
+Birimler: bu iç Hamiltonyen sayısal karşılaştırmada boyutsuzdur. Şayet fiziksel zaman istenirse ayrıca bir frekans ölçeği veya uygun birim dönüşümü verilmelidir.
+
+## 3. Altın oransız sabitler
+- `postulat_17` = 17
+- `alpha` = 0.0072973525693
+- `Nb` = 0.6335453401820732
+- `Ccb` = 0.3664546598179268
+- `TOm` = 0.2325291346755397
+- `xi` = 0.1568627450980392
+- `kappa1` = 1.9903413864320476
+- `kappa2` = 3.980682772864095
+- `F4_olcek_katsayisi` = 1.0850781814029027
+- `kasa2_ornek_tick_s` = 0.6
+- `kasa2_sezyum_periyot_sayisi` = 5515579062.0
+- `N_b/C_cb` = 1.728850550016; bu, `sqrt(3)` ile tam eşit değildir (önceki bazı belgelerde eşit diye yazılmıştır).
+- `T_Om^2` = 0.054069798473; `T_Om` genlik kabul edildiğinde geçiş olasılığı bu kare değeridir, 17-mod iki-kanal geçişlerinin kendisi değildir.
+
+## 4. Kanal yönleri, iki vites, tam sayı harmonikleri
+\[\delta_v(t)=0\quad\text{veya}\quad0.6\sin(\kappa_vt)+0.25\sin(m\kappa_vt),\qquad m\in\{2,3,4,17\}.\]
+`t=1` boyutsuz örnek anı, `Q` başlangıcı `q_0`; `C` başlangıcı `c_0`. Son olasılıklar frekans-1 sin+cos ve frekans-2 sin+cos altuzayları üzerinden hesaplanmıştır; bu iki temsilci altuzayı, tüm fiziksel Q16/C sektörü demek değildir. `yön farkı = P(Q→C)-P(C→Q)`; yüzde değil 0–1 olasılık ölçeği.
+
+| Vites | Sürüş | Q→C | C→Q | Fark | Q→O | C→O | Norm hata üst sınırı |
+|---:|:---:|---:|---:|---:|---:|---:|---:|
+| 1 | sabit | 0.134191935 | 0.134191935 | -0.000000000 | 0.256514098 | 0.606848529 | 4.44e-16 |
+| 1 | 1:2 | 0.093515951 | 0.032299853 | +0.061216098 | 0.184238346 | 0.081888953 | 1.70e-13 |
+| 1 | 1:3 | 0.106160284 | 0.051342995 | +0.054817290 | 0.211795523 | 0.232419022 | 1.71e-13 |
+| 1 | 1:4 | 0.100913584 | 0.062018638 | +0.038894946 | 0.205662848 | 0.182498209 | 4.35e-14 |
+| 1 | 1:17 | 0.097826865 | 0.062561823 | +0.035265042 | 0.209400287 | 0.168237865 | 2.76e-13 |
+| 2 | sabit | 0.657358398 | 0.657358398 | +0.000000000 | 0.071753933 | 0.031752549 | 5.55e-16 |
+| 2 | 1:2 | 0.542934771 | 0.311505016 | +0.231429754 | 0.164721978 | 0.489834270 | 4.20e-14 |
+| 2 | 1:3 | 0.382990319 | 0.271729824 | +0.111260495 | 0.300292817 | 0.365859185 | 2.28e-13 |
+| 2 | 1:4 | 0.503813240 | 0.312574368 | +0.191238872 | 0.200249853 | 0.365699281 | 5.13e-13 |
+| 2 | 1:17 | 0.458410404 | 0.304094650 | +0.154315754 | 0.247085331 | 0.369257245 | 5.94e-13 |
+
+**Karşılıklılık statüsü:** Sabit, gerçek ve simetrik Hamiltonyende aynı zaman için seçilen Q↔C geçişleri eşittir. Zamana bağlı sürüşte zaman sıralaması ve hazırlanmış başlangıç durumları eşitliği zorunlu kılmaz. Bu, mikroskobik zaman tersinimi ihlalinin veya deneysel tek yönlü bilgi iletiminin kanıtı değildir.
+
+### Referansın tek-kosinüs ölçümünün düzeltilmesi
+Eski `evolving()` fonksiyonu yalnızca son durumun `c_0` kosinüs bileşenini sayıyordu. Faz sürüşü ayrıca `sin(4πj/17)` C kanalına ve `sin(2πj/17)` Q kanalına geçiş doğurur. Bu yüzden gerçek C Fourier çiftine projeksiyon `|<c0|ψ>|²+|<s_c0|ψ>|²` olmalıdır. Eski referanstaki `P_other` bu 5-altuzayda fiziksel kayıp değil, büyük ölçüde hesaba katılmamış sinüs bileşenleridir.
+
+## 5. Yeni analitik örüntüler
+**(i) 5-modluk tam dinamik kapanış:**
+\[\mathcal K_5=\mathrm{span}\{q_0,s_{q,0},o,c_0,s_{c,0}\}.\]
+17-düğüm Laplasyeni frekans-1 ve frekans-2 sin/kosinüs çiftlerinde özdeğerdir. Seçilen W yalnızca bu çiftler ile düzgün Omnium modunu bağlar. Dolayısıyla B(t), K5 uzayını kesin olarak invariant bırakır. Başlangıç q0/c0 için öteki 12 iç modun olasılığı nümerik ~0 çıkmıştır. Bu sonuç yalnız B ile üretilen doğrusal sonlu altmodelde geçerlidir; dört-kuvvetli alan etkileşimlerinde 5-mod kapalı olmak zorunda değildir.
+**(ii) 2 ayrı kanaldan doğrudan kuplaj yok; Omnium aracılı geçiş var:**
+\[\langle c|B|q\rangle=0,\quad\langle c|B^2|q\rangle=\kappa_v^2N_bC_{cb}.\]
+\[\mathcal A_{Q\to C}(t)=-\tfrac12\kappa_v^2N_bC_{cb}\,t^2+O(t^3),\quad P_{Q\to C}(t)=\tfrac14\kappa_v^4N_b^2C_{cb}^2t^4+O(t^5).\]
+Kısa zamanlı olasılık katsayısı: vites 1 = 0.211468752; vites 2 = 3.383500032. Katsayı oranı 16, fakat t=1 geçiş olasılığı oranı 16 olmak zorunda değildir.
+**(iii) 17-düğümün k=1 ve k=2 spektral detuningi:**
+`lambda_1`=0.135055541191, `lambda_2`=0.521982165559, `lambda_2/lambda_1`=3.864944458809, B ölçeğinde fark=1.054214389962. Bunlar saf halka geometrisidir; yeni altın oran eşdeğeri kabul edilmez.
+**(iv) İki vitesin kuplaj ölçeği:**
+- Vites 1: `Q-O`=0.729369876, `C-O`=1.260971511, `Q-C doğrudan`≈0; Omnium eliminasyonu için ara enerjiye bağlı off-diagonal Schur payı 0.919714634/z (z≠0).
+- Vites 2: `Q-O`=1.458739751, `C-O`=2.521943021, `Q-C doğrudan`≈0; Omnium eliminasyonu için ara enerjiye bağlı off-diagonal Schur payı 3.678858536/z (z≠0).
+
+**(v) Sabit fazda 3-mod / zamana bağlı fazda 5-mod:** Sabit δ için qδ,o,cδ doğrudan bağlı 3×3 kapalı altbloktur. δ(t) değişirse qδ vektörü aynı k=1 sin/kosinüs çiftinde, cδ ise k=2 çiftinde dönmektedir; bu yüzden dinamik kapanış beş boyutludur.
+
+## 6. 90°/360° ve faz kilidi
+\[V_{lock}=\Lambda_{lock}^4[1-\cos(17\delta-4\theta)],\quad\Lambda_{lock}^4=0.005.\]
+\[\nabla^2V_{lock}\big|_{0}=0.005\begin{pmatrix}289&-68\\-68&16\end{pmatrix},\quad\mathrm{eig}=(0,1.525).\]
+`17` ve `4` aralarında asaldır, `lcm(17,4)`=68; bir 17-düğüm adımı 21.176470588°. 90° tam 4.25 düğüm eder; düğümün kendisine denk gelmez. Faz sabit 0, π/2, π, 3π/2 iken B spektrumu makine hassasiyetinde aynıdır (en büyük özdeğer farkı 1.42e-14). Bu aritmetik/fourier simetri sonucu, 68 zaman çevriminde fiziksel rezonans ispatı değildir.
+Faz/vites duyarlılık Gram: vites 1 Gδδ=13.784354038; vites 2 Gδδ=55.137416154 (4 kat), her iki viteste Gχχ=4.244059133, Gδχ=0 (seçilmiş Frobenius iç çarpımı).
+
+## 7. Dört Kasa (aynı sistemin dört rapor haritası)
+| Kasa | Altın oran olmadan tanım | Sayısal durum | Bilimsel sınır |
+|---|---|---|---|
+| K1 mikro | B17 ve faz geçişleri; t boyutsuz | t=1 örnek noktasında yukarıdaki olasılıklar | SI süresine dönüşüm kurulmadı |
+| K2 laboratuvar | Cs-133 atomik referansına bağlanan gözlem zamanı | 0.6 s örneği = 5,515,579,062 Cs geçiş periyodu | 0.6 s bir Cs atomik periyodu değildir |
+| K3 kozmik | Düz FLRW iki-türevli referans ρ=0.001 ve F=1 | H=0.018257418584 boyutsuz | tam dinamik H(z) ve SM geri-etkisi çözülmedi |
+| K4 toplam rapor | F4=1+Nb Ccb² | F4=1.085078181403; koşullu 0.6×F4=0.651046909 s | fiziksel saat dönüşümü veya H0 tahmini eylemden türetilmedi |
+Dört Kasa yeni dört zaman koordinatı veya bağımsız fiziksel boyut eklememektedir. UST içindeki eşzamanlı durum farklı ölçüm/rapor düzeylerinde ifade edilir.
+
+## 8. Dışarıdan sürülen fazdan bağımsız eşzamanlı klasik denetim
+Aynı referans potansiyelinden 17 X + 4 reel Higgs + 3 faz/vites alanının 24 hızıyla beraber 48-bileşenli homojen Minkowski sistemini tekrar çözdüm. Altın oran burada da yoktur; bu fiziksel kütleçekimli tam geri-etki hesabı değildir.
+- `t_final` = 0.25
+- `E_initial` = 0.021344323405224953
+- `E_final` = 0.021344323405220172
+- `max_rel_drift` = 1.648693791828321e-11
+- `delta_final` = 0.1274062916396584
+- `theta_final` = 0.07560812184705445
+- `chi_final` = 0.20742944581109768
+- `lock_combination_final` = 1.8634744704859747
+- `Omnium_scalar_final` = -0.0008349984790775498
+
+## 9. Artık kullanılamayacak eski sonuçlar
+1. Altın oranlı sürüş frekansı ve bunlara bağlı regresyon sayıları: yeni sürümde kullanılmaz; yerlerine tam-sayı frekans oranları kondu. Bu, yeni sürüş seçiminin fiziksel bir doğa yasası olduğu iddiasını içermez.
+2. Erken dönem `Omega_Lambda = N_b + Omega_DM/(pi*golden_number)` ve logaritmik spiral sayısal eşlemesi: bağıntı UST etkin modelinden çıkarılır. Sayıyı 1 ile değiştirmek veya keyfî yeni payda kullanmak doğru değildir; Omega_Lambda için bağımsız EFT/FLRW türetimi gerekir.
+3. Altın açıdan türetilmiş 360° bölme ve 25/altın-oran etiketli tarihsel bağlantılar aktif modele alınmaz.
+4. `phi` adıyla karışan Omnium skaler alanı **silinmez**, yalnız sembolü `O_Omega` olarak değiştirilir. Sonlu 17 halkanın k=1,2,4,17 harmonik yapısı ve 17 postülat korunur.
+
+## 10. Doğrulama ve sınır
+Sayısal yeniden üretim testleri: statik iki vites regresyonları, orijinal 1:2 referans kosinüs bileşeni regresyonları, L17 rank=16, bütün norm sapmaları <3e-9, referans 48-bileşenli sistem enerji kayması ~1.65e-11, statik 90° eigen spektrumu eşitliği. Sonuçlar seçilmiş boyutsuz test koşullarına özgüdür. Çift kanal aktarımı, karanlık madde kimliği, kuantum bilgisayar dekoherensi veya 4D GR+QFT UV tamlığı için fiziksel gözlemsel kanıt sayılamaz.
+
+**Dosyalar:** `ust17_altin_oransiz.py` kodu, `sonuclar_altin_oransiz.json` tüm sonuç verisi ve `kanal_iki_yon_iki_vites_harmonik.csv` tablo.

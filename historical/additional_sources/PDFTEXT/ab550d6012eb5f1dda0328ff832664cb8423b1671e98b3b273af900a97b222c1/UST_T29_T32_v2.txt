@@ -1,0 +1,70 @@
+          UST v5  New Theorems T29T32
+                   Compact Ob ject Spectrum, Solar Fusion,
+
+                   Universal Time Unit, and Open Questions
+
+
+
+                                      Niyazi ÖCAL
+
+                        Independent Researcher, Ankara, Turkey
+
+            Patent: TR 2026/003258     Zenodo: DOI 10.5281/zenodo.19062149
+
+
+
+                                       April 2026
+
+
+
+
+T29  Compact Object Spectrum
+                       wh
+                      rOm   Nb               √
+                       bh
+                          =     = 1.728845 ≈  3 ∆% = 0.185                     (1)
+                      rOm   Ccb
+
+T30  Solar Fusion Tunnelling
+            η = 6π · Nb · Ccb = 4.376223 observed: 4.383722 ∆% = 0.171         (2)
+
+
+T32  Universal Time Unit
+                   1 UST-s = Nb × 1 SI-s       κ · dtUST = π (exact)           (3)
+
+           tH × Nb = 9.191984 Gyr ≈ νCs-133 = 9.192632 GHz ∆% = 0.007          (4)
+
+
+Open Question  A and RA       s
+                                               2
+
+An observed numerical relationship:
+
+                 As ≈ 24 × RA2 = 24 × (Nb − Nm )2 = 2.1116 × 10−9              (5)
+
+Planck 2018: As = 2.099 × 10−9 , ∆% = 0.60.
+   The factor 24 lacks a rst-principles derivation. This remains an open question
+pending CMB-S4 data (2028).
+
+
+Summary
+
+                                           1
+                          UST v5 | Niyazi ÖCAL | Patent: TR 2026/003258
+
+
+
+
+Theorem Content                Predicted      Observed       ∆%
+                           √
+T29     Compact spectrum ≈ 3    1.728845        1.732051     0.185
+T30     Solar η = 6πNb Ccb      4.376223        4.383722     0.171
+T32a    κ · dt = π                exact           exact      0.000
+T32b    tH × Nb ≈ νCs          9.1920 Gyr     9.1926 GHz     0.007
+As ?    24 × RA2 (open)        2.112 × 10−9   2.099 × 10−9   0.60
+
+
+
+
+                                                                     2
+

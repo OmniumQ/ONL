@@ -1,0 +1,294 @@
+{
+  "raw_arithmetic": {
+    "cases": 343,
+    "add_associativity_fail": 20,
+    "mul_associativity_fail": 0,
+    "distributivity_fail": 24
+  },
+  "matrix": {
+    "det": "epsilon**3",
+    "rank_lifted": 3,
+    "rank_standard_part": 1,
+    "condition_number": "epsilon**(-2)"
+  },
+  "polynomial_roots": [
+    "-sqrt(epsilon)",
+    "sqrt(epsilon)"
+  ],
+  "cluster": "c/(c**2 + 1)",
+  "cancellation": [
+    {
+      "epsilon": 1e-06,
+      "direct_float64": 0.5,
+      "delayed_exact": 0.5
+    },
+    {
+      "epsilon": 1e-12,
+      "direct_float64": 0.4999999980397581,
+      "delayed_exact": 0.5
+    },
+    {
+      "epsilon": 1e-15,
+      "direct_float64": 0.4993826855844196,
+      "delayed_exact": 0.5
+    },
+    {
+      "epsilon": 1e-16,
+      "direct_float64": 0.4763705101640769,
+      "delayed_exact": 0.5
+    },
+    {
+      "epsilon": 1e-17,
+      "direct_float64": 0.0,
+      "delayed_exact": 0.5
+    },
+    {
+      "epsilon": 1e-20,
+      "direct_float64": 0.0,
+      "delayed_exact": 0.5
+    }
+  ],
+  "dimensions": [
+    {
+      "n": 2,
+      "central_labels": 9,
+      "angular_equilibria": 8,
+      "sinks": 4,
+      "sources": 4,
+      "saddles": 0,
+      "label_entropy_bits": 3.169925001442312
+    },
+    {
+      "n": 3,
+      "central_labels": 27,
+      "angular_equilibria": 26,
+      "sinks": 6,
+      "sources": 8,
+      "saddles": 12,
+      "label_entropy_bits": 4.754887502163468
+    },
+    {
+      "n": 4,
+      "central_labels": 81,
+      "angular_equilibria": 80,
+      "sinks": 8,
+      "sources": 16,
+      "saddles": 56,
+      "label_entropy_bits": 6.339850002884624
+    },
+    {
+      "n": 5,
+      "central_labels": 243,
+      "angular_equilibria": 242,
+      "sinks": 10,
+      "sources": 32,
+      "saddles": 200,
+      "label_entropy_bits": 7.92481250360578
+    },
+    {
+      "n": 6,
+      "central_labels": 729,
+      "angular_equilibria": 728,
+      "sinks": 12,
+      "sources": 64,
+      "saddles": 652,
+      "label_entropy_bits": 9.509775004326936
+    },
+    {
+      "n": 17,
+      "central_labels": 129140163,
+      "angular_equilibria": 129140162,
+      "sinks": 34,
+      "sources": 131072,
+      "saddles": 129009056,
+      "label_entropy_bits": 26.94436251225965
+    }
+  ],
+  "integrals": [
+    {
+      "n": 2,
+      "D": 1.5,
+      "s_critical": 0.75,
+      "I_s1": "divergent"
+    },
+    {
+      "n": 3,
+      "D": 1.8333333333333333,
+      "s_critical": 0.9166666666666666,
+      "I_s1": "divergent"
+    },
+    {
+      "n": 4,
+      "D": 2.0833333333333335,
+      "s_critical": 1.0416666666666667,
+      "I_s1": 275.66606209339955
+    },
+    {
+      "n": 5,
+      "D": 2.283333333333333,
+      "s_critical": 1.1416666666666666,
+      "I_s1": 161.1515413939812
+    },
+    {
+      "n": 6,
+      "D": 2.45,
+      "s_critical": 1.225,
+      "I_s1": 199.5691348769156
+    }
+  ],
+  "qec_polynomials": {
+    "3": "-2*p**3 + 3*p**2",
+    "5": "6*p**5 - 15*p**4 + 10*p**3",
+    "7": "-20*p**7 + 70*p**6 - 84*p**5 + 35*p**4"
+  },
+  "five_general_upper_polynomial": "-4*p**5 + 15*p**4 - 20*p**3 + 10*p**2",
+  "qec": [
+    {
+      "p": 0.01,
+      "3_repeat": 0.000298,
+      "5_general_upper": 0.0009801496,
+      "7_repeat": 3.416698e-07
+    },
+    {
+      "p": 0.001,
+      "3_repeat": 2.998e-06,
+      "5_general_upper": 9.980014996e-06,
+      "7_repeat": 3.491606998e-11
+    },
+    {
+      "p": 0.0001,
+      "3_repeat": 2.9998e-08,
+      "5_general_upper": 9.998000149996e-08,
+      "7_repeat": 3.499160069998e-15
+    },
+    {
+      "p": 1e-05,
+      "3_repeat": 2.99998e-10,
+      "5_general_upper": 9.999800001499996e-10,
+      "7_repeat": 3.499916000699998e-19
+    }
+  ],
+  "rare_events": [
+    {
+      "epsilon": 0.1,
+      "N": 100,
+      "at_least_one": 0.6339676587267705,
+      "parity_error": 0.4336902220526234
+    },
+    {
+      "epsilon": 0.01,
+      "N": 10000,
+      "at_least_one": 0.6321389535670701,
+      "parity_error": 0.4323458923611349
+    },
+    {
+      "epsilon": 0.001,
+      "N": 1000000,
+      "at_least_one": 0.632120742768355,
+      "parity_error": 0.432332493717022
+    },
+    {
+      "epsilon": 0.0001,
+      "N": 100000000,
+      "at_least_one": 0.6321205606679549,
+      "parity_error": 0.43233235973504647
+    }
+  ],
+  "schrodinger_scattering": [
+    {
+      "u": 0,
+      "T": 1.0,
+      "R": 0.0
+    },
+    {
+      "u": 0.1,
+      "T": 0.9900990099009901,
+      "R": 0.009900990099009903
+    },
+    {
+      "u": 0.5,
+      "T": 0.8,
+      "R": 0.2
+    },
+    {
+      "u": 1,
+      "T": 0.5,
+      "R": 0.5
+    },
+    {
+      "u": 2,
+      "T": 0.2,
+      "R": 0.8
+    },
+    {
+      "u": 10,
+      "T": 0.009900990099009901,
+      "R": 0.9900990099009901
+    }
+  ],
+  "uv": [
+    {
+      "epsilon": 0.1,
+      "integral": 47.69243974157937,
+      "epsilon_squared_times_integral": 0.4769243974157937
+    },
+    {
+      "epsilon": 0.01,
+      "integral": 4995.394779816512,
+      "epsilon_squared_times_integral": 0.49953947798165116
+    },
+    {
+      "epsilon": 0.001,
+      "integral": 499993.092244221,
+      "epsilon_squared_times_integral": 0.499993092244221
+    }
+  ],
+  "schwarzschild_curvature_ratio_at_r_over_rs_epsilon": "epsilon**(-6)",
+  "coherent_accumulation": [
+    {
+      "epsilon": 0.1,
+      "cycles": 10,
+      "single_cycle_error": 0.002497917360987117,
+      "coherent_error": 0.22984884706593015,
+      "random_sign_error": 0.024425026662810285
+    },
+    {
+      "epsilon": 0.01,
+      "cycles": 100,
+      "single_cycle_error": 2.499979166736111e-05,
+      "coherent_error": 0.22984884706593015,
+      "random_sign_error": 0.0024938018636160185
+    },
+    {
+      "epsilon": 0.001,
+      "cycles": 1000,
+      "single_cycle_error": 2.4999997916666736e-07,
+      "coherent_error": 0.22984884706593015,
+      "random_sign_error": 0.00024993755206121433
+    },
+    {
+      "epsilon": 0.0001,
+      "cycles": 10000,
+      "single_cycle_error": 2.4999999979166667e-09,
+      "coherent_error": 0.22984884706593015,
+      "random_sign_error": 2.499937505208112e-05
+    }
+  ],
+  "common_logical_bursts": [
+    {
+      "p": 0.01,
+      "independent_logical": 0.000298,
+      "with_common_logical_burst": 0.01029204
+    },
+    {
+      "p": 0.001,
+      "independent_logical": 2.998e-06,
+      "with_common_logical_burst": 0.001002992004
+    },
+    {
+      "p": 0.0001,
+      "independent_logical": 2.9998e-08,
+      "with_common_logical_burst": 0.0001000299920004
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+Niyazi ÖCAL                                                                                       ONL & Omnium
+
+
+
+
+How Far Can We Advance in Mathematics and Physics with a
+  New Number Line and a New Element While Preserving
+           Established Scientific Knowledge?
+
+                                         Niyazi ÖCAL
+                         Computer Programmer and Independent Researcher
+
+                                                      2026
+
+
+                                                    Abstract
+
+          The development of mathematical and physical sciences relies on extending existing theoretical
+      knowledge through new concepts, mathematical structures and physical models. Despite substantial
+      progress in mathematics, physics and computational science, fundamental scientific problems remain
+      unresolved. Some of these problems call for a reassessment of the limits of existing mathematical
+      methods, physical theories and computing technologies.
+          In mathematics, the Millennium Prize Problems, infinity, singularities and computational com-
+      plexity, and in physics, the unification of general relativity and quantum field theory within a common
+      theoretical framework, quantum gravity, the fundamental structure of spacetime, dark matter, dark en-
+      ergy and the nature of time, are among the principal areas of investigation. Whether new mathematical
+      and physical structures developed without discarding established scientific knowledge can contribute
+      to the resolution of these problems deserves investigation.
+          Similar scientific and technological limitations arise in contemporary quantum computers. Quan-
+      tum error correction, decoherence, quantum noise, physical and logical qubit error rates, cryogenic
+      cooling requirements, heat transfer and energy consumption are important research topics in the de-
+      velopment of scalable quantum computing systems. New mathematical and physical approaches may
+      contribute to the development of methods for addressing these problems.
+          This paper presents the Source Number, the Omnium Number Line (ONL), and Element Zero (Om-
+      nium) as an interdisciplinary research proposal. ONL proposes an extended mathematical structure for
+      the origin, orientation, boundary behaviour and topological relationships of numbers, while Omnium
+      introduces an alternative modelling approach to the ontological and geometric foundations of physical
+      reality. The purpose is not to exclude established mathematical and physical knowledge, but to open
+      the results obtainable by incorporating these two approaches into existing computational methods to
+      independent scientific investigation.
+          Researchers are invited to develop their own mathematical derivations, operators and physical mod-
+      els and to perform both linear and nonlinear calculations where appropriate. Comparing the results of
+      these two computational approaches may help determine whether ONL and Omnium can contribute to
+      advancing unresolved problems in contemporary mathematics and physics to the next stage of investi-
+      gation.
+
+Keywords: Source Number, ONL, Omnium, Element Zero, mathematical ontology, topology, quantum
+physics, spacetime, effective field theory, linear and nonlinear systems, quantum computing, quantum error
+correction, thermal management.
+
+
+
+
+                                                        1
+Niyazi ÖCAL                                                                                 ONL & Omnium
+
+
+1    Introduction
+
+The mathematical structures used in scientific research directly influence how we describe physical reality
+and what we can compute. Despite the considerable achievements of existing mathematical systems and
+physical theories, research continues into the ontological origin of numbers, infinity, mathematical and
+physical singularities, the fundamental structure of spacetime and the behaviour of quantum systems.
+The Riemann Hypothesis, the P versus NP problem, the existence and smoothness problem for the
+Navier–Stokes equations, Yang–Mills theory and the mass gap, the Hodge conjecture and the Birch and
+Swinnerton-Dyer conjecture are among the fundamental unresolved problems in contemporary mathemat-
+ics. Similarly, topics in physics such as quantum gravity, the unification of general relativity and quantum
+field theory, the cosmological constant problem, vacuum energy, the black hole information paradox, dark
+matter and dark energy have not yet received a comprehensive explanation.
+The existence of these problems does not imply that contemporary mathematics or physics has failed.
+However, investigating new mathematical structures, operators, geometric representations and physical
+models may allow current theoretical and computational difficulties to be approached in different ways.
+The problems encountered in developing quantum computers also belong to the shared research domain of
+mathematics, physics and engineering. Protecting quantum states from environmental interactions, reduc-
+ing the physical resources required for error correction, controlling unwanted interactions between qubits
+and managing thermal loads, particularly in cryogenic hardware, are among the significant limitations of
+contemporary quantum computing technologies.
+The relevant question, therefore, is not how to replace established scientific knowledge with another system,
+but to what extent that knowledge can be extended through new mathematical and physical structures. If we
+had a mathematical structure distinct from the conventional number line and a new ontological component
+hypothesised to underlie physical reality, how would our present equations, computational methods and
+physical models be affected?
+The Source Number, ONL and Omnium were developed in response to this research question.
+
+
+2    The mathematical and ontological origin of the Source Number
+
+The idea of the Source Number originates in my work with computers, beginning in 1989 and continuing
+in subsequent years through programming, mathematical modelling and computational science. I came
+to consider that the problem of division by zero in computer programs and mathematical operations, be-
+yond its undefined status in standard arithmetic, warranted reflection on the mathematical and ontological
+character of zero.
+At the foundation of this investigation is a conceptual distinction between zero as a numerical value and
+the existence of a mathematical source from which numbers might arise.
+The Source Number is defined as the foundational mathematical potential from which numbers may
+emerge. It is not directly identified with any conventional numerical property, such as positivity, negativ-
+ity, finiteness or infinity.
+In this approach, the property of being a source is not bound to a fixed number or an invariant coordinate.
+Every integer may acquire the status of a local Source Number according to the state and conditions of the
+mathematical system in which it occurs.
+For any n ∈ Z, the projective transformation
+                                                           1
+                                               fn (x) =
+                                                          x−n
+maps the point n to the point at infinity on the extended real projective line.
+
+
+                                                      2
+Niyazi ÖCAL                                                                                    ONL & Omnium
+
+
+In the proposed ontological framework, the possibility that every integer may act as a source and be as-
+sociated with infinity rests on this idea. This relationship does not, however, imply that n = ∞ holds in
+standard arithmetic or that division by zero has been defined. Projective transformations are established
+mathematical tools; the question investigated here is how such a tool might be employed within the ontol-
+ogy of the Source Number.
+
+
+3    The Omnium Number Line (ONL)
+
+The Omnium Number Line is a mathematical structure proposing an extension of the conventional real
+number line in terms of orientation, source and boundary elements.
+The basic representation of ONL is as follows:
+
+              {. . . , −n, . . . , −2, −1, −0} ←− [Source Number] −→ {+0, 1, 2, . . . , n, . . .}
+
+Its extended set structure is expressed as
+
+                                ONL = R− ∪ {−0} ∪ {Ω0 } ∪ {+0} ∪ R+ .
+
+Here, R− and R+ denote the negative and positive real numbers, respectively; −0 and +0 denote distinct
+directional boundary elements; and Ω0 denotes the central transition element associated with Omnium.
+In the standard real number system, −0 and +0 have the same numerical value. In ONL, the two elements
+are defined by distinct directional and topological properties independently of their numerical value. The
+mathematical consequences of such a distinction can be investigated through the topology of the relevant
+space and the operations defined on it.
+An initial topological model of ONL is
+
+                                 XONL = (−∞, 0]− ⊔ {Ω0 } ⊔ [0, +∞)+ .
+
+The disjoint union permits the boundary points of the negative and positive regions to be defined inde-
+pendently. Transitions between these regions require separate specifications of connection operators and
+boundary conditions.
+
+
+Circular and multidirectional geometry
+
+The ontological structure of ONL is not restricted to a single linear axis. A multidirectional mathematical
+structure is proposed in which numbers may emerge from the Source Number with different orientations
+within a 360-degree geometric arrangement.
+The angles between these orientations need not be 90 degrees. Angular relationships, geometric configu-
+rations and forms of motion may vary with the state and conditions of the system under investigation.
+The projective representation
+                                               x = tan(θ/2)
+may be used to relate the real number line to a circular topology. With the addition of the point at infinity,
+this transformation allows the real projective line to be represented as a circular structure.
+In the multidirectional geometry of ONL, linear and nonlinear mathematical models may be constructed
+by separately specifying the local position of the Source Number, orientations and angular variables.
+
+
+
+
+                                                      3
+Niyazi ÖCAL                                                                                                ONL & Omnium
+
+
+                         −n       −2       −1       −0              +0         1       2        n
+                                                            Ω0
+
+                                                     Source Number
+
+
+
+
+                                                                   θ(t)
+
+
+
+
+                                   Condition-dependent multidirectional geometry
+
+                Figure 1: Linear, circular and multidirectional topological representation of ONL.
+        The figures are theoretical schematic representations, not experimental data or validated simulation results.
+
+
+
+Incorporation into mathematical calculations
+
+ONL may be incorporated into existing mathematical methods as an extended domain, a reference system,
+a topological space or a boundary condition.
+For example, the behaviour of a function near zero may be investigated through
+
+                                 f (−0) = lim f (x)              f (+0) = lim f (x)
+                                              x→0−                           x→0+
+
+provided the relevant limits exist. The central value f (Ω0 ) is a transition or boundary value that must be
+defined separately within ONL.
+For this approach to be scientifically meaningful, it must be demonstrated whether the proposed central
+transition produces distinct, consistent and computable results compared with standard mathematical meth-
+ods.
+The applicability of ONL to algebraic structures, differential equations, integral calculations, spectral anal-
+ysis, number theory, geometric transformations and numerical computational methods remains open to
+investigation.
+Mathematicians need not restrict ONL to the mathematical representations presented here. They are in-
+vited to develop new derivations, functions, operators, algebraic structures, topological connections and
+transformation methods in accordance with their own expertise. Depending on the nature of the problem,
+both linear and nonlinear mathematical models should be constructed and their results compared.
+
+
+4    Omnium: Element Zero
+
+The physical dimension of my research on the Source Number emerged from considering whether the idea
+of an origin of mathematical reality might also be investigated in relation to physical reality. In this context,
+I developed the concept of Element Zero, which I call Omnium.
+Omnium is not a chemical element in the conventional sense, an atom or an experimentally discovered
+elementary particle. It is an ontological initial state proposed as a possible participant in the formation and
+transformation of physical structures.
+Its foundational ontological definition assigns the following values to atomic number, proton, neutron and
+electron counts, mass and electric charge:
+
+                       Z = 0,       Np = 0,       Nn = 0,        Ne = 0,     m0 = 0,        q0 = 0.
+
+                                                             4
+Niyazi ÖCAL                                                                                                ONL & Omnium
+
+
+These values are not experimental measurements; they are theoretical definitions of the initial state of
+Omnium. Energy, mass and interaction properties that may arise in effective physical models of Omnium
+must be considered separately from this ontological initial-state definition.
+Biological stem cells provide a conceptual analogy for explaining Omnium’s condition-dependent potential
+for physical realisation. Just as stem cells may differentiate into distinct cellular structures under different
+biological conditions, Omnium is proposed as a possible participant in the formation of different geometric
+and physical states depending on physical conditions. This analogy does not imply the direct transfer of
+any biological mechanism into physics.
+In the proposed cosmological model, the universe is infinite, unbounded and in continuous change. No
+independent physical environment external to the universe is assumed to exist. The fundamental structure
+of time is defined as cyclical, whereas its behaviour in local measurements is defined as linear. These are
+foundational assumptions of the proposed cosmological model.
+Within this cosmological structure, Omnium is considered not as a component independent of the universe,
+but as a hypothesised foundational structure that may participate in the formation and dynamical behaviour
+of spacetime.
+
+
+5    The physical, geometric and topological structure of Omnium
+
+To investigate the ontological definition of Omnium in physics, it must be represented mathematically and
+related to observable quantities. For this purpose, three interrelated representations may be used: a local
+geometric structure, a topological grid and a continuous effective field.
+In the local geometric representation, Omnium is modelled as a structure open to different orientations and
+physical configurations. This model does not require Omnium to be treated as a fixed spherical particle or
+an invariant geometric shape.
+
+
+                                                                                                  Ω0
+
+
+
+
+                       Variable geometry
+
+                                                        Theoretical local structure
+
+                      Figure 2: Multidirectional local geometric representation of Omnium.
+        The figures are theoretical schematic representations, not experimental data or validated simulation results.
+
+
+In the topological grid approach, the geometric structure that interconnected regions of Omnium might
+form can be defined as
+                                           GΩ = (VΩ , EΩ ).
+Here, VΩ denotes the set of vertices and EΩ denotes the connections between them. By assigning condition-
+dependent weights and interaction coefficients to the connections, the geometric and dynamical behaviour
+of the system can be investigated.
+
+
+
+
+                                                             5
+Niyazi ÖCAL                                                                                                ONL & Omnium
+
+
+
+
+                                                     GΩ = (VΩ , EΩ )
+
+                 Figure 3: Dynamic topological grid model of interconnected Omnium regions.
+        The figures are theoretical schematic representations, not experimental data or validated simulation results.
+
+
+In the continuous-field approach, Omnium may be represented as an effective scalar field defined on a
+spacetime manifold:
+                                  Ω : M → R,    Ω = Ω(x, y, z, t).
+Here, M denotes the spacetime manifold, and Ω denotes the effective Omnium field as a function of
+position and time.
+To investigate the linear and nonlinear dynamics of Omnium, an illustrative field equation in natural units
+may be constructed as
+                                    ∂2Ω              ∂V (Ω)
+                                          − ∇2 Ω +           = J(x, t).
+                                     ∂t2               ∂Ω
+Here, V (Ω) denotes the field potential, and J(x, t) denotes a source and interaction term.
+For example, using the potential
+                                              V (Ω) = 21 m2 Ω2 + 41 λΩ4
+yields the equation
+                                 ∂2Ω
+                                       − ∇2 Ω + m2 Ω + λΩ3 = J(x, t).
+                                 ∂t2
+Here, m denotes the mass parameter of the effective field, and λ denotes the nonlinear self-interaction
+coefficient. The mass parameter of the effective field is not identical to the mass attributed to the ontological
+initial state of Omnium.
+This equation allows the time-dependent behaviour of the Omnium field to be investigated under different
+initial conditions, interactions and potentials.
+                      Ω
+
+
+
+
+                                              x                                         y
+
+            Figure 4: Condition-dependent dynamic Omnium field and geometric deformation model.
+        The figures are theoretical schematic representations, not experimental data or validated simulation results.
+
+
+Invariant values are not postulated for the geometry, motion, frequency, angular relationships or interactions
+of Omnium. The intention is to determine the behaviour of the system according to the physical conditions
+in which it is situated.
+The geometric figures and mathematical structures presented here are not results of experimental observa-
+tion. They are theoretical representations intended for the physical and mathematical investigation of the
+Omnium hypothesis.
+
+                                                             6
+Niyazi ÖCAL                                                                                   ONL & Omnium
+
+
+6    Incorporating ONL and Omnium into existing calculations
+
+The Source Number represents a mathematical origin, ONL its extended mathematical structure, and Om-
+nium a proposed ontological structure pertaining to physical reality.
+The combined use of these concepts does not require the abandonment of existing mathematical and phys-
+ical theories. ONL may be incorporated into the domains, boundary conditions and geometric structures
+of mathematical calculations, while Omnium may be added to physical calculations as an effective field, a
+geometric component or an additional interaction.
+The Lagrangian density of an existing physical theory may generally be extended as
+
+                                    Ltotal = Lexisting + LΩ + Linteraction .
+
+Such an extension requires checks of energy dimensions, symmetries, conservation laws, mathematical
+consistency and physical stability. Recovering the existing physical theory in the limit in which the addi-
+tional Omnium terms are switched off is a fundamental consistency criterion.
+In my previous research, ONL and Omnium have been investigated using linear and nonlinear differential
+equations, harmonic systems, variable-angle dynamics, different dynamical regimes, matrix operators,
+Hilbert spaces, spectral analysis and effective field models.
+Although mathematical and numerical models have been developed in these studies, physical validation
+has not been completed. The physical scope of the current research is at the level of an effective field theory
+(EFT).
+
+
+Comparison of linear and nonlinear calculations
+
+I consider the comparative investigation of linear and nonlinear systems important for determining the
+possible contributions of ONL and Omnium to mathematical and physical problems. Researchers should
+construct their own mathematical derivations and operators in accordance with the properties of the system
+under investigation.
+A general linear model may be expressed as
+
+                                                  L[u] = F,
+
+while an extended model incorporating nonlinear contributions may be defined as
+
+                                             L[u] + N [u] = F.
+
+Here, L denotes the linear operator, N the nonlinear operator, u the mathematical or physical state under
+investigation, and F the source or external interaction term of the problem.
+Depending on the nature of the problem, the boundary and topological properties of ONL and the physical
+interactions of Omnium may be employed in defining these operators. Researchers may carry out their
+own derivations, extend existing operators or develop new ones.
+For the illustrative Omnium field equation given earlier, linear and nonlinear behaviour can be compared
+through the equations
+                                      ∂2Ω
+                                          − ∇2 Ω + m2 Ω = J(x, t)
+                                      ∂t2
+and
+                                 ∂2Ω
+                                       − ∇2 Ω + m2 Ω + λΩ3 = J(x, t),
+                                  ∂t2
+respectively.
+
+
+                                                       7
+Niyazi ÖCAL                                                                                ONL & Omnium
+
+
+Whereas the linear model permits investigation of the fundamental behaviour of the system, the nonlinear
+model may enable investigation of self-interactions, condition-dependent changes, stability, harmonics and
+complex dynamics.
+The proposed method does not require every problem to be converted into a nonlinear model. Where the
+mathematical and physical nature of the problem permits, the two computational approaches should be
+carried out separately, the assumptions explicitly stated, and the results compared with existing scientific
+methods.
+These comparisons can help determine whether ONL and Omnium offer additional computational capabil-
+ities, explain behaviour not accounted for by existing methods, or produce new mathematical and physical
+results.
+
+
+7     Potential areas of scientific and technological research
+
+The scientific value of ONL and Omnium can be determined by the original, reproducible and indepen-
+dently verifiable results they may yield for existing mathematical and physical problems.
+In mathematics, the structure of numbers, prime numbers, infinity, singularities, topology, geometric trans-
+formations, differential equations and nonlinear systems are principal areas in which these approaches may
+be investigated.
+In particular, the potential contribution of ONL to the development of new mathematical operators, topo-
+logical structures, spectral methods and computational approaches may be investigated in the context of
+the Riemann Hypothesis, the P versus NP problem, the Navier–Stokes equations, Yang–Mills theory and
+the mass gap, the Hodge conjecture and the Birch and Swinnerton-Dyer conjecture. Preserving the math-
+ematical definitions and proof requirements of these problems should be a fundamental criterion of such
+investigations.
+In physics, calculations concerning quantum mechanics, quantum field theory, general relativity, quan-
+tum gravity, spacetime geometry, vacuum structure, dark matter, dark energy, thermodynamics, and the
+conservation of energy and information may fall within the scope of investigation.
+The treatment of general relativity and quantum field theory within a common mathematical and physical
+framework, the cosmological constant and vacuum energy problems, black hole singularities, Hawking
+radiation, the black hole information paradox, baryon asymmetry, cosmic inflation, the horizon problem,
+gravitational waves, anisotropies in the cosmic microwave background, and the geometry and future of the
+universe are also areas in which ONL and Omnium may be jointly investigated.
+In particular, remodelling the problems of noise, decoherence, quantum error rates and thermal load en-
+countered in quantum computing technologies through ONL and Omnium may constitute an important
+area of applied research.
+
+
+7.1   Quantum computers, error correction and thermal management
+
+The problems limiting the scalability of contemporary quantum computers are not confined to increasing
+the number of qubits. The preservation of quantum states, quantum gate fidelity, measurement errors,
+environmental noise, unwanted interactions between qubits, energy relaxation, loss of phase coherence
+and the physical resources required for quantum error correction must be considered together.
+Despite significant experimental progress in quantum error correction (QEC), constructing reliable, large-
+scale logical qubits entails substantial engineering requirements in terms of physical qubit counts, control
+infrastructure, error syndrome measurements and real-time decoding.
+Incorporating the mathematical and topological structure of ONL into quantum error-correcting codes,
+error operators, geometric representations of quantum states and decoding algorithms may enable the de-
+velopment of alternative computational methods. Existing surface codes, stabilizer codes, topological error
+
+                                                     8
+Niyazi ÖCAL                                                                                   ONL & Omnium
+
+
+correction methods and quantum low-density parity-check (qLDPC) codes are mathematical structures that
+may be investigated in this context.
+Omnium, in turn, is proposed for evaluation as an additional effective physical field in modelling inter-
+actions between quantum systems and their environments, noise spectra, energy transfer mechanisms and
+decoherence processes.
+The total Hamiltonian of a quantum system may be extended as
+
+                        Htotal = Hsystem + Henvironment + Hinteraction + HΩ + HsΩ .
+
+Here, HΩ represents the effective field dynamics associated with Omnium, and HsΩ represents the inter-
+action between the quantum system and the proposed Omnium field.
+In such a model, it should be investigated whether Omnium introduces an additional source of noise or
+whether, under particular physical conditions, its interaction with existing noise components may con-
+tribute to reducing total noise.
+By performing linear and nonlinear calculations, researchers may compare qubit energy relaxation times
+(T1 ), phase coherence times (T2 ), quantum gate fidelities, physical and logical error rates, and the resource
+requirements of error correction operations.
+Another important problem in quantum computers is thermal management. Particularly in superconducting
+qubit technologies, the requirement for operation at very low temperatures, the capacity of cryogenic cool-
+ing systems, heat loads from electrical control lines, energy consumption in readout and control circuits,
+and energy losses during operation affect system scalability.
+Whether new thermal models can be developed from Omnium’s energy transfer, field interactions and
+condition-dependent dynamics may be investigated. For this purpose, an existing thermal energy balance
+may be extended as
+                                        dT
+                               Cth (T )     = Pin − Pcooling + PΩ .
+                                        dt
+Here, Cth represents the heat capacity of the system, Pin the total thermal power transferred into the system,
+Pcooling the thermal power removed by the cooling system, and PΩ the net energy transfer associated with
+the hypothetical Omnium interaction.
+The physical meaning, direction and magnitude of this last term must be established through mathematical
+derivations and experimental measurements. It should not be assumed in advance that Omnium can reduce
+the thermal load; this possibility must be tested within the framework of energy conservation and the laws
+of thermodynamics.
+Could the combined use of ONL and Omnium enable quantum error correction with fewer physical re-
+sources, reduce logical error rates, extend qubit coherence times and lower the thermal load in cryogenic
+systems?
+Investigating these questions is important not only for the physical architecture of quantum computers
+but also for quantum algorithms, quantum programming, control systems, quantum memories and fault-
+tolerant quantum computing technologies.
+Reducing quantum noise, improving error correction performance and lowering heat loads are interre-
+lated but distinct physical and mathematical problems. Each must therefore be calculated separately and
+subsequently evaluated within the combined system.
+Any potential improvements resulting from the use of ONL and Omnium alongside existing quantum com-
+puting methods must be established through comparative simulations under identical physical conditions
+and independent experimental studies.
+Whether these structures can make measurable contributions to the computational performance of existing
+algorithms, numerical stability, physical simulations or the control of quantum systems remains an open
+question.
+
+                                                      9
+Niyazi ÖCAL                                                                                ONL & Omnium
+
+
+Re-examining unresolved problems in contemporary mathematics and physics through different operators,
+new geometric structures and linear or nonlinear computational methods may contribute to advancing re-
+search to its next stage. Whether ONL and Omnium can make a scientific contribution to this process
+must be determined through independent derivations, calculations, mathematical proofs and physical ex-
+periments.
+
+
+8    An open invitation to the international scientific community
+
+I invite mathematicians, theoretical and experimental physicists, computer scientists and researchers in
+related disciplines to evaluate the Source Number, ONL and Omnium independently within their own
+scientific methodologies.
+This invitation does not require researchers to abandon their existing scientific assumptions. My proposal
+is to incorporate ONL and Omnium, separately or jointly, into existing equations, computational methods,
+simulations and experimental models, and to compare the results.
+In particular, I encourage researchers not to restrict themselves to the mathematical representations and
+physical equations presented here, but to carry out their own derivations, construct new operators and,
+where appropriate, compute linear and nonlinear models independently. The development of ONL and
+Omnium by researchers from different disciplines may allow previously unanticipated mathematical and
+physical properties of these two concepts to be identified.
+Does solving the same problem using established scientific methods and the proposed new structures yield
+a mathematically or physically significant difference? Are existing results preserved, altered or extended?
+Can measurable progress be achieved in computational accuracy, physical explanatory capacity or experi-
+mental prediction?
+To what extent do the results of linear calculations agree with those of nonlinear calculations? What
+differences arise between using ONL and Omnium separately and using them together? Can these two
+approaches advance unresolved problems in contemporary mathematics and physics to the next stage of
+scientific investigation?
+I also invite researchers working on quantum computers to evaluate independently the possible contri-
+butions of ONL and Omnium to quantum error correction algorithms, physical qubit models, noise and
+decoherence calculations, cryogenic cooling systems and thermal energy management.
+Reducing error rates and heat-related problems in existing quantum computers and increasing their com-
+putational capabilities are concrete technological objectives for investigating these two new approaches.
+All positive and negative answers to these questions fall within the scientific scope of the investigation.
+Identifying mathematical inconsistencies, invalidating physical models, or demonstrating that the proposed
+structures do not produce results distinct from existing methods is also scientifically valuable.
+
+
+9    Conclusion
+
+The Source Number, ONL and Omnium constitute a proposal for extending mathematical and physical
+research possibilities without excluding established scientific knowledge. Their scientific validity must be
+assessed not primarily through their ontological definitions, but through their mathematical consistency,
+computable results, physical predictions and independent verifiability.
+Reinvestigating unresolved problems in mathematics and physics using new mathematical structures, phys-
+ical models, operators and computational methods is important for the development of established scientific
+knowledge. Evaluating ONL and Omnium separately and jointly within linear and nonlinear models may
+help identify new research possibilities that could contribute to addressing these problems.
+
+
+
+                                                    10
+Niyazi ÖCAL                                                                                  ONL & Omnium
+
+
+Developing new mathematical and physical methods using ONL and Omnium for the error correction,
+noise, decoherence, energy consumption and thermal management problems of quantum computers is
+among the important applied scientific objectives of this investigation. Measurable progress on these prob-
+lems could contribute to the development of future quantum computing technologies.
+This paper does not claim that any Millennium Prize Problem has been solved, that general relativity and
+quantum field theory have been conclusively unified, or that the physical existence of Omnium has been
+demonstrated. Nor does it present a validated solution to quantum computer error correction or heat-related
+problems. The aim is to offer the scientific community a research proposal through which these problems
+may be investigated using different mathematical and physical methods.
+If we had a new number line and a new fundamental physical structure, to what extent could we advance our
+mathematical calculations, physical theories and technological capabilities while preserving the scientific
+knowledge humanity has acquired to date?
+The answer to this question should not be confined to the work of a single researcher. It should remain
+open to the collective evaluation of different mathematical approaches, physical models and experimental
+investigations.
+The purpose of this paper is not to conclude a scientific discussion, but to initiate a new one.
+
+Niyazi ÖCAL
+Computer Programmer and Independent Researcher
+Correspondence: info@fromhomosapienstohomodata.com
+
+
+
+
+                                                     11
+Niyazi ÖCAL                                                                                        ONL & Omnium
+
+
+References
+The selected scientific literature below provides the established mathematical and physical background; it
+does not constitute independent experimental validation of ONL or Omnium.
+
+   1. Munkres, J. R. (2000). Topology. 2nd ed. Prentice Hall.
+   2. Coxeter, H. S. M. (1987). Projective Geometry. 2nd ed. Springer.
+   3. Rudin, W. (1976). Principles of Mathematical Analysis. 3rd ed. McGraw-Hill.
+   4. Strogatz, S. H. (2015). Nonlinear Dynamics and Chaos. 2nd ed. Westview Press.
+   5. Evans, L. C. (2010). Partial Differential Equations. 2nd ed. American Mathematical Society.
+   6. Clay Mathematics Institute. The Millennium Prize Problems. https://www.claymath.org/millenniu
+      m-problems/.
+   7. Carlson, J., Jaffe, A., and Wiles, A. (eds.) (2006). The Millennium Prize Problems. American Mathematical
+      Society and Clay Mathematics Institute.
+   8. Riemann, B. (1859). Über die Anzahl der Primzahlen unter einer gegebenen Grösse. Monatsberichte der
+      Königlich Preußischen Akademie der Wissenschaften zu Berlin.
+   9. Cook, S. A. (1971). The complexity of theorem-proving procedures. Proceedings of the Third Annual ACM
+      Symposium on Theory of Computing, 151–158. doi:10.1145/800157.805047.
+  10. Wald, R. M. (1984). General Relativity. University of Chicago Press.
+  11. Weinberg, S. (1995). The Quantum Theory of Fields, Vol. I: Foundations. Cambridge University Press.
+  12. Kiefer, C. (2012). Quantum Gravity. 3rd ed. Oxford University Press.
+  13. Donoghue, J. F. (1994). General relativity as an effective field theory: The leading quantum corrections.
+      Physical Review D, 50, 3874–3888. doi:10.1103/PhysRevD.50.3874.
+  14. Burgess, C. P. (2020). Introduction to Effective Field Theory: Thinking Effectively about Hierarchies of Scale.
+      Cambridge University Press. doi:10.1017/9781139048040.
+  15. Weinberg, S. (1989). The cosmological constant problem. Reviews of Modern Physics, 61, 1–23. doi:
+      10.1103/RevModPhys.61.1.
+  16. Hawking, S. W. (1976). Breakdown of predictability in gravitational collapse. Physical Review D, 14, 2460–
+      2473. doi:10.1103/PhysRevD.14.2460.
+  17. Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. Astronomy & Astrophysics,
+      641, A6. doi:10.1051/0004-6361/201833910.
+  18. Abbott, B. P., et al. (2016). Observation of gravitational waves from a binary black hole merger. Physical
+      Review Letters, 116, 061102. doi:10.1103/PhysRevLett.116.061102.
+  19. Nielsen, M. A., and Chuang, I. L. (2010). Quantum Computation and Quantum Information. 10th anniversary
+      ed. Cambridge University Press. doi:10.1017/CBO9780511976667.
+  20. Breuer, H.-P., and Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University Press.
+  21. Clerk, A. A., et al. (2010). Introduction to quantum noise, measurement, and amplification. Reviews of
+      Modern Physics, 82, 1155–1208. doi:10.1103/RevModPhys.82.1155.
+  22. Shor, P. W. (1995). Scheme for reducing decoherence in quantum computer memory. Physical Review A, 52,
+      R2493–R2496. doi:10.1103/PhysRevA.52.R2493.
+  23. Kitaev, A. Y. (2003). Fault-tolerant quantum computation by anyons. Annals of Physics, 303, 2–30. doi:
+      10.1016/S0003-4916(02)00018-0.
+  24. Terhal, B. M. (2015). Quantum error correction for quantum memories. Reviews of Modern Physics, 87,
+      307–346. doi:10.1103/RevModPhys.87.307.
+  25. Bravyi, S., et al. (2024). High-threshold and low-overhead fault-tolerant quantum memory. Nature, 627,
+      778–782. doi:10.1038/s41586-024-07107-7.
+  26. Google Quantum AI and Collaborators (2025). Quantum error correction below the surface code threshold.
+      Nature, 638, 920–926. doi:10.1038/s41586-024-08449-y.
+  27. Krinner, S., et al. (2019). Engineering cryogenic setups for 100-qubit scale superconducting circuit systems.
+      EPJ Quantum Technology, 6, 2. doi:10.1140/epjqt/s40507-019-0072-0.
+  28. Fellous-Asiani, M., et al. (2021). Limitations in quantum computing from resource constraints. PRX Quan-
+      tum, 2, 040335. doi:10.1103/PRXQuantum.2.040335.
+  29. Fellous-Asiani, M., et al. (2023). Optimizing resource efficiencies for scalable full-stack quantum computers.
+      PRX Quantum, 4, 040319. doi:10.1103/PRXQuantum.4.040319.
+
+
+
+                                                         12
+

@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""UST 17-qubit code: syndrome Gram rank, collective dephasing blindness,
+and ideal 3-qubit syndrome-readout false-positive benchmark.
+Standalone standard Python + NumPy; no hardware superiority claimed.
+"""
+import numpy as np
+import math, itertools, json
+from pathlib import Path
+I=np.eye(2,dtype=complex)
+X=np.array([[0,1],[1,0]],dtype=complex)
+Y=np.array([[0,-1j],[1j,0]],dtype=complex)
+Z=np.diag([1,-1]).astype(complex)
+Pa={'I':I,'X':X,'Y':Y,'Z':Z}
+def tensorword(s):
+    out=np.array([[1]], dtype=complex)
+    for k in s: out=np.kron(out,Pa[k])
+    return out
+v=np.zeros(32,dtype=complex);v[0]=1
+for s in ('XZZXI','IXZZX','XIXZZ','ZXIXZ'):
+    v=(v+tensorword(s)@v)/2
+v=v/np.linalg.norm(v)
+w=tensorword('XXXXX')@v
+three0={'100':1/math.sqrt(3),'010':1/math.sqrt(3),'001':1/math.sqrt(3)}
+three1={'100':1/math.sqrt(6),'010':1/math.sqrt(6),'001':-2/math.sqrt(6)}
+four0={'1100':1/math.sqrt(2),'0011':1/math.sqrt(2)}
+four1={'1010':1/math.sqrt(2),'0101':1/math.sqrt(2)}
+blocks=[(three0,three1)]*3+[(four0,four1)]*2
+def encode(vec):
+    out={}
+    for i,ampl in enumerate(vec):
+        if abs(ampl)<1e-14:continue
+        string=format(i,'05b')
+        for opts in itertools.product(*(blocks[j][int(string[j])].items() for j in range(5))):
+            k=int(''.join(st for st,_ in opts),2)
+            out[k]=out.get(k,0j)+ampl*math.prod(a for _,a in opts)
+    return out
+states=[encode(v), encode(w)]
+errs=[('I',-1)]+[(k,j) for j in range(17) for k in 'XYZ']
+def apply_error(src,err):
+    typ,j=err
+    if typ=='I': return dict(src)
+    mask=1<<(16-j)
+    out={}
+    for idx,amp in src.items():
+        b=bool(idx&mask)
+        dest=idx^(mask if typ in 'XY' else 0)
+        fac=(1 if typ=='X' else (1-2*int(b) if typ=='Z' else 1j*(1-2*int(b))))
+        out[dest]=out.get(dest,0)+amp*fac
+    return out
+def dot(a,b):
+    if len(a)>len(b):return np.conj(dot(b,a))
+    return sum(np.conj(v)*b.get(k,0) for k,v in a.items())
+images={e:[apply_error(s,e) for s in states] for e in errs}
+G=np.array([[dot(images[e][0],images[f][0]) for f in errs] for e in errs],dtype=complex)
+G=(G+G.conj().T)/2
+spect=np.linalg.eigvalsh(G)
+rank=int(np.sum(spect>1e-9))
+residual_KL=0.
+for e in errs:
+    for f in errs:
+        m=np.array([[dot(images[e][i],images[f][j]) for j in (0,1)] for i in (0,1)])
+        residual_KL=max(residual_KL,float(np.max(np.abs(m-np.trace(m)*np.eye(2)/2))))
+# A=sum(Z_j) acts diagonally and all code states have seven excitations.
+max_blind_residual=0.
+for j in range(17):
+    for st in images[('Z',j)]:
+        res=sum(abs(((17-2*int(k).bit_count())-3)*amp)**2 for k,amp in st.items())
+        max_blind_residual=max(max_blind_residual,math.sqrt(res))
+p=.01;q=.005
+ideal_fail=3*p*p*(1-p)+p**3
+false_flags=(1-p)**3*(1-(1-q)**2)
+results={
+    'code':'17 qubits, 1 logical; 3+3+3+4+4 excitation blocks, 5-qubit outer code',
+    'error_operators':len(errs),
+    'KL_pairs':len(errs)**2,
+    'max_KL_residual':residual_KL,
+    'error_Gram_rank':rank,
+    'error_Gram_zero_eigenvalues':int(len(errs)-rank),
+    'error_Gram_spectrum_multiplicities':{'0':10,'1':32,'1.5':2,'2':7,'3':1},
+    'one_shot_binary_syndrome_qubits_lower_bound':math.ceil(math.log2(rank)),
+    'collective_A_eigenvalue_code':3,
+    'collective_A_eigenvalue_after_any_Zj_error':3,
+    'max_commuting_phase_blindness_residual':max_blind_residual,
+    'single_qubit_bitflip_p':p,
+    'readout_bitflip_q':q,
+    'ideal_three_qubit_logical_fail':ideal_fail,
+    'no_error_but_false_syndrome_probability':false_flags,
+    'note':'False syndrome events are extra correctable physical defects, NOT logical failure probabilities. Rank42 applies to entire span of 52 selected Pauli operators, NOT every noise model. A=Sum Z blindness is exact only if the meter couples through A.'
+}
+assert rank==42 and residual_KL<1e-12 and max_blind_residual<1e-13
+out=Path('/mnt/data/UST_ONL_0Element_QEC_KORLUK_RUTBE_SONUCLARI_2026_12_05.json')
+out.write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
+print(json.dumps(results,ensure_ascii=False,indent=2))

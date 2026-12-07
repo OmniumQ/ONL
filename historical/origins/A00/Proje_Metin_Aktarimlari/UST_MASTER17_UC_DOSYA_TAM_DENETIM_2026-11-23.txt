@@ -1,0 +1,161 @@
+# UST-MASTER-17 — Üç Kaynağın Tam Denetimi ve Koşullu UV Çözümünün Yeniden Sınıflandırılması
+
+**Tarih:** 23 Kasım 2026. **Kapsam:** Son karşı-YZ kaynağı 120 satır, önceki iki karşı-YZ kaynağı 224 ve 185 satır; **toplam 529 fiziksel kaynak satırı**, kayıpsız biçimde `UST_2026_529_SATIR_TAM_KAYNAK_DENETIMI.csv` dosyasına aktarıldı. Sayısal sonuçlar `UST_2026_529_SATIR_SAYISAL_DOGRULAMA.json`, bağımsız hesap kodu `ust_20261123_eksiksiz_denetime.py` dosyasındadır.
+
+## Yönetici karar
+
+**Önceki denetimde gözden kaçan gerçek ilerleme:** Son dosyanın 15–28. satırları artık *yalnızca 17 iç modun* değil **dört dış uzay-zaman koordinatının da** Omnium kafesiyle ayrık olduğunu varsayıyor. Sabit kafes aralıklı **4 boyutlu Öklidyen lattice düzenlemesi**, UV döngü momentumlarını kompakt ilk Brillouin bölgesine sınırlar. Pozitif kütleli serbest örnekler ve uygun düzenlenmiş sabit-aralıklı ilmekler sonlu hesaplanabilir. Bu, UST'de **koşullu UV düzenleme alt probleminin çözümüdür**. Sonlu-kesme sonucu, bütün fiziksel üniterlik, mikronedensellik ve GR+QFT UV tamamlanmasını tek başına kanıtlamaz.
+
+Sabit lattice aralığı ve sonsuz toplam hacim birbiriyle çelişmez; sonsuz sayıda uzay düğümü bulunabilir, fakat tekil dalga sayıları Brillouin bölgesinde olur. Ayrıca Brillouin torusu **momentum uzayında** bulunur; bu seçim fiziksel evreni dışarıdan saran bir torus değildir. `ONL`'nin yönlü -0/+0 ve Ω0 etiketleri de doğrudan `P1(R)` ile özdeş sayılmamalıdır.
+
+## Kaynak bazında birebir değerlendirme
+
+### Yeni dosya: 120 satır
+
+| Orijinal satırlar | Kaynak iddiası | Kesin değerlendirme |
+|---|---|---|
+| 1–8 | Önceki eleştirileri kabul ve çözme amacı | Karşı-örneklerin doğru ifade edildiği başlangıç |
+| 9–13 | 17 iç mod tek başına 4B UV'yi kesmez | **Doğru** |
+| 15–20 | Dış 4B Omnium kafesi, `a=ellP/Nb` | **Kurucu fiziksel varsayım**; yararlı, ONL'den henüz türemiyor |
+| 21–28 | 4B Brillouin sınırı ve sonlu integral | **Sabit-a UV düzenleme geçerli**; verilen log formülü 17 modun tam toplamı değil, cutoff enerjisi sayısı hatalı |
+| 32–47 | Lee–Wick ileri/geri nedensellik kuyruğu Kanal C'de bastırılıyor | Metin katı mikronedenselliğin **bozulduğunu zaten kabul ediyor**; bastırma işlevi için eşzamanlı aktarım/komütatör hesabı yok |
+| 51–65 | Kasa 4, F4–A farkı «Hubble» ikinci mertebe terimi | Tam fark hesaplanır; **Hubble düzeltmesi eylem/FLRW denklemlerinden türetilmemiş** |
+| 69–85 | `OmegaDM=Delta/(1+alpha)` ve «QED dressed» yorumu | Özdeşlik **fenomenolojik tanımla doğru**; mikroskobik QED diyagramı veya RG hesabı mevcut değil |
+| 89–108 | cQED, CMB, GRB sınamaları | **Ölçülebilir test hedefleri doğru çerçeve**; tekil GR+QFT kanıtı olamaz |
+| 112–120 | Son kararlar | UV kısmi kabul; LW, Kasa4 fiziksel gerilim ve tam GR+QFT açık |
+
+### Önceki kaynaklar: 224 ve 185 satır
+
+- 224 satırlık kaynağın 5–58. satırları GÖK matrisi ve duruma özel Nİ geri dönüşü kuruyor. **Bu üniter kontrol alt problemi matematiksel olarak çözülmüştür.** Geri dönüş tüm keyfi başlangıç durumları için otomatik değildir. 81–103. satırlarda eski geometrik faz hesap hatası vardır.
+- 224 satırlık kaynağın 108–137. satırları **17 iç nodlu** Laplacian'ı kuruyor, fakat 17 iç mod tek başına dış 4B kesmesi sağlamaz. Yeni 120 satırlık dosya **bunu dış 4B ayrık aksiyomunu ekleyerek gideriyor**.
+- 224 satırlık kaynağın 141–175. satırları Lee–Wick CLOP reçetesini fiziksel örnek olarak alıyor; özgün UST'nin iki ilmek S-matrisini hesaplamıyor.
+- 185 satırlık kaynağın 97–115. satırlarında 1/k^4 yayıcının logaritmik ıraksaması bizzat kabul ediliyor; bunu ortadan kaldıran yeni mekanizma **sabit dış kafes kesmesi**dir, yalnızca yüksek türev terimi değil.
+- 185 ve 224 satırlık kaynaklardaki Kasa 4 metrik katsayısı yaklaşık olarak F4 verir; tam geometrik karekök A'dır.
+
+## I. Dış uzay-zamanda UV integralinin gerçekten sonlu olması
+
+Parametreler:
+
+\[
+N_b=0.6335453401820741,\qquad a=\ell_P/N_b=2.551127594965036\times10^{-35}\ {\rm m}.
+\]
+
+Dış 4 boyutu Öklidyen lattice olarak ayrıca varsayalım; 17 iç çember düğümü seçelim. Boyutsuz `q_mu=a k_mu`, `mu=a m` için örnek **tam kafes yayıcısı**:
+
+\[
+D_E(q,n)=\left[4\sum_{\nu=1}^4\sin^2\frac{q_\nu}{2}+\mu^2+4\sin^2\frac{\pi n}{17}\right]^{-1},\quad q_\nu\in[-\pi,\pi],\ n\in\{0,\dots,16\}.
+\]
+
+Bu, 4B ayrık eylemde komşu fark operatörünün özdeğeridir; negatif kalıntılı Lee–Wick farkına ihtiyaç duymaz. Örnek skaler **iki-yayıcı ilmek**:
+
+\[
+I^{\rm latt}_{17}(\mu)=\frac1{17}\sum_{n=0}^{16}\int_{[-\pi,\pi]^4}\!\frac{d^4q}{(2\pi)^4}D_E(q,n)^2.
+\]
+
+Schwinger temsiliyle **tam, bir-boyutlu integral**:
+
+\[
+I^{\rm latt}_{17}(\mu)=\int_0^\infty dt\,t e^{-\mu^2t}\,[e^{-2t}I_0(2t)]^4
+\cdot\frac1{17}\sum_{n=0}^{16}e^{-4t\sin^2(\pi n/17)}.
+\]
+
+Çıkarım: Her boyutta `exp(-2t) I0(2t)` dış kafesin momentum integralinden gelir. Pozitif μ durumunda integral UV'de `t→0` iken `t` davranışıyla sonlu, IR'de `t→∞` iken üstel sönmeyle sonludur. 
+
+| `mu=m a` | Tam 4B kafes integrali |
+|---:|---:|
+| 0.1 | 0.0188445855085 |
+| 0.5 | 0.0157561608308 |
+| 1.0 | 0.0119646580704 |
+
+**İnce ayrım:** μ=0 ve n=0 modunda sonsuz hacimde `t→∞` limitinde logaritmik **IR** ıraksaması olabilir. Bu, çözülmüş UV problemine karşı-örnek değildir.
+
+**Kaynağın üst sınırı enerji cinsinden:**
+
+\[
+\frac{\hbar c\pi/a}{E_P}=\pi N_b=1.990341386,\quad
+E_{\rm cut}\simeq2.429988\times10^{19}\ {\rm GeV}.
+\]
+
+Kaynak satır 23'te yazan `1.23×10^19 GeV` bu tanımdaki `π` çarpanını düşürmüştür. Tek bir momentum bileşeninin maksimum enerjisi buradaki değerdir; dört momentum bileşeninin toplam normu ve Euclidean/Lorentzian dönüşümü ayrıca tanımlanır.
+
+**Kaynağın integral formülü satır 26:** 17 farklı kütlenin tam ortalaması için tek log yerine
+
+\[
+\frac1{17}\sum_{n=0}^{16}\frac1{16\pi^2}\left[\log\left(1+\frac{\Lambda^2}{m_n^2}\right)
++\frac{m_n^2}{\Lambda^2+m_n^2}-1\right]
+\]
+
+elde edilir (küresel kesme seçilirse). Bu, hiperkübik Brillouin integraliyle **aynı şekil** değildir. Örnek `m_0a=0.1` ve `\Lambda a=\pi` için küresel kesmeyle `0.009806755948`, tam 4B lattice integrali `0.0188445855085`; kaynak satır 26'daki sade log formülüne `M_Oa=√17` uygulanırsa `0.002898940634` çıkar. Üçü aynı fiziksel kesme tanımı değildir.
+
+**Eksik fiziksel katman:** Öklidyen 4B lattice'in pozitif normlu Lorentzian Hilbert uzayını ve yerel GR metriğini üretmesi için yansıma pozitifliği, Hamiltonyen yeniden kuruluşu, uygun gauge/fermiyon dinamiği ve uygun düşük enerji Lorentz limiti test edilmeli. Bu, düzenlemenin doğruluğunu değil, **tamamlanmış fizik teorisi olduğu sonucunu** sınırlar.
+
+## II. Lee–Wick ile sabit lattice ölçeği arasındaki yeni tutarlılık sorusu
+
+224 satırlık kaynakta önerilen ağır kutup ölçeği (doğal birimler):
+
+\[
+M_{\rm LW}=\sqrt{17/\alpha}\,N_b E_P\approx30.578734\,E_P.
+\]
+
+Yeni 4B lattice kesmesi ise `1.990341 E_P`. Yani:
+
+\[
+\boxed{M_{\rm LW}/E_{\rm cut}=15.363562.}
+\]
+
+Bu ağır kutup, verilen kafesin temel Brillouin enerji aralığı dışındadır. Doğrudan bağımsız propagasyon kutbu olarak kullanmak istiyorsak **UV düzenleme ile Lee–Wick UV tamamlama tanımlarını tutarlı eşlemeliyiz**. En temiz koşullu aday: sabit kafes modelinde fiziksel modlar için yalnızca pozitif örgü Laplace kinetik operatörünü kullanmak, `1/k^4` Lee–Wick hayalet terimini zorunlu varsaymamak. Bunun Standard Model, kütleçekim ve tüm etkileşimler için geçerliliği ayrıca kurulmalı.
+
+Yeni kaynağın 40–47. satırlarında önerilen `exp(-M_O r)` kuyruk sıfır değildir: `exp(-M_O r)>0` bütün sonlu `r` için. Üstel karakteristik uzunluk `\ell_P/(√(17/α)N_b)=5.28555×10^-37 m` olabilir; fakat bu değer **katı mikro-nedensellik veya bütün deneyler için sıfır etki** ispatı değildir. Kaynak da katı mikronedenselliğin kırıldığını açıkça kabul etmektedir. `T_Om` ile çarpma, `T_Om ≠0` olduğu için komütatörü sıfıra götürmez.
+
+Kaynak yalnızca CLOP reçetesine atıfta bulunduğundan UST'nin kendi `S`-matrisi için iki-ilmek kesme eşitlikleri verilmemiştir. «İki-ilmekte ispatlandı» dosyanın içinde tamamlanmış bir hesap değildir; bilinen Lee–Wick teorilerinin özel koşullarına dayalı **aktarılmış bir iddiadır**.
+
+## III. Kasa 4 / Hubble düzeltmesinin doğruluk ayrımı
+
+\[
+x=N_b C_{cb}^2=0.08507818140290235,\quad
+A=\sqrt{1+2x}=1.0817376589570156,\quad
+F_4=1+x=1.0850781814029022.
+\]
+
+Tam fark:
+
+\[
+\boxed{\delta_{\rm Hubble}^{\rm gerekli}=F_4-A=0.00334052244588667.}
+\]
+
+Kaynak 60. satırın önde gelen önerisi `x²/2` ise `0.00361914847541258`; fark `-0.000278626029525907`. Tam seri
+
+\[
+F_4-\sqrt{1+2x}=\frac{x^2}{2}-\frac{x^3}{2}+\frac{5x^4}{8}-\cdots
+\]
+
+olup matematiksel olarak doğrudur. Fakat **bu sayısal farkı «Hubble gerilimi» diye adlandırmak, FLRW veya skaler-tensör eyleminden yeni bir Hubble akı terimi türetmez.**
+
+Örnek `H0=2.184285241×10^-18 s^-1` ile 0.6s'lik aralıkta `H0×0.6=1.310571145×10^-18`. Gerekli katsayı farkı bunun `2.55×10^15` katıdır. Bu, önerilen ek terim **sadece 0.6 saniyede yerel Hubble genişlemesinin etkisi** olarak yorumlanırsa onunla uyuşmaz; eğer geçmiş kozmolojik birikimli etkisi olarak düşünülürse integral ve sınır koşulları yazılmalıdır.
+
+0.6 SI saniyesi, 5,515,579,062 Cs-133 geçiş periyoduyla UST referansı olmaya devam eder. `A×0.6 = 0.649042595 s` ya da `F4×0.6=0.651046909 s`, **0.6 s bir koordinat aralığı seçilirse** örnek öz-zaman sonuçlarıdır; yerel öz-zaman referansı 0.6s alındığında koordinat zamanı onun yerine `0.6/A` olur. Tek bir sabit konformal faktör ayrıca deneysel iki-saat etkisi üretmez; karşılaştırılan saat ve fiziksel kuplajların yazılması gerekir.
+
+## IV. İki vites, \alpha ve karanlık madde
+
+\[
+\Delta=2N_b-1=0.2670906803641482,\quad
+\Omega_{DM}^{\rm ansatz}=\frac{\Delta}{1+\alpha}=0.26515574540416276.
+\]
+
+Bu eşitlik **matematiksel olarak doğru ve UST'de tutulmalıdır**. Yeni kaynak, `1/(1+alpha)` oranını QED ışınım düzeltmesi olarak fiziksel yorumlamaktadır; ancak dosyada bir Feynman diyagramı, karanlık sektörün QED/Omnium kuplajı, öz-enerji varyasyonu veya kozmolojik `T_{\mu\nu}` hesabı yok. Dolayısıyla «giydirilmiş» terimi, türetilmiş bir bir-ilmek katsayısı değil **fenomenolojik eşleme** durumundadır. Hedef matematiksel bağıntı korunur.
+
+Vitesleri `\kappa_1=\pi N_b` ve `\kappa_2=2\pi N_b` olarak tutmak mümkündür; bunlar UST'nin kabul ettiği oranlardır, fakat fiziksel iki ayrı rejim denklemlerini tek başına çıkarmaz.
+
+## V. Deneylerin sınırı ve mevcut teorik ilerleme
+
+- cQED'de 50ns dört fazlı kontrol: UST işlem protokolüne **analog bir kuantum devre testi** sağlayabilir; başarı tek başına evrensel Kanal C'nin veya `GR+QFT`'nin varlığını kanıtlamaz.
+- GRB gecikmeleri ve CMB B modları: Omnium dispersiyonu veya enflasyon ansatzlarının yanlışlanabilir testleri olabilir. Pozitif sinyal, tek başına benzersiz 17/Omnium/UV birleşme kanıtı değildir.
+- UST eyleminden `M17→g_{μν}`, doğru düşük-enerji ayar/fermiyon sektörü, Lorentz simetrisi, gerçek Lee–Wick `S`-matrisi, sınırsız toplam kaynağın yerel enerji-momentum denklemi ve kozmik çevrim hâlâ bağımsız türetim gerektirir.
+
+### Son sınıflandırma
+
+1. **Çözüldü (koşullu matematiksel):** 4B ayrık dış momentumun UV kesmesi; 17 iç halka spektrumu; belirlenmiş üniter NEFİ–RA–GÖK–Nİ durum-geri dönüşü; `V_b`, `F4`, `Delta` cebirsel hesapları.
+2. **Yalnızca modeli genişletildi:** Holografik 0. Element→4B uzay-zaman eşlemesi; Kasa 4 ek Hubble akısı; `alpha` ile karanlık madde ışınım düzeltmesi; iki vitesin fiziksel geçişleri.
+3. **Henüz kapalı değil:** Kafesten Lorentzian kovaryant GR, 4B lattice ve Lee–Wick ağır kutbunun aynı kuramda tutarlı kullanımı, tam üniter/pozitif normlu etkileşimli QFT, katı nedensellik veya belirtilmiş kontrol edilebilir sınırlı ihlal, tam GR+QFT UV birleşimi.
+
+**Kaynak kullanımı:** Yeni dosyanın tüm satırları ve iki önceki karşı-YZ dosyası orijinal satır numaraları ve eksiksiz içeriğiyle CSV denetim indeksindedir. Metindeki `[cite:147]` gibi işaretler kaynak içi bibliyografik etiketlerdir; otomatik olarak doğrulanmış bağımsız dış kanıt kabul edilmemiştir.

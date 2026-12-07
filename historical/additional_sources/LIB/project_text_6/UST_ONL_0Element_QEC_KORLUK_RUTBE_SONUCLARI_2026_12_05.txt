@@ -1,0 +1,24 @@
+{
+  "code": "17 qubits, 1 logical; 3+3+3+4+4 excitation blocks, 5-qubit outer code",
+  "error_operators": 52,
+  "KL_pairs": 2704,
+  "max_KL_residual": 1.9984014443252818e-15,
+  "error_Gram_rank": 42,
+  "error_Gram_zero_eigenvalues": 10,
+  "error_Gram_spectrum_multiplicities": {
+    "0": 10,
+    "1": 32,
+    "1.5": 2,
+    "2": 7,
+    "3": 1
+  },
+  "one_shot_binary_syndrome_qubits_lower_bound": 6,
+  "collective_A_eigenvalue_code": 3,
+  "collective_A_eigenvalue_after_any_Zj_error": 3,
+  "max_commuting_phase_blindness_residual": 0.0,
+  "single_qubit_bitflip_p": 0.01,
+  "readout_bitflip_q": 0.005,
+  "ideal_three_qubit_logical_fail": 0.000298,
+  "no_error_but_false_syndrome_probability": 0.009678732524999957,
+  "note": "False syndrome events are extra correctable physical defects, NOT logical failure probabilities. Rank42 applies to entire span of 52 selected Pauli operators, NOT every noise model. A=Sum Z blindness is exact only if the meter couples through A."
+}

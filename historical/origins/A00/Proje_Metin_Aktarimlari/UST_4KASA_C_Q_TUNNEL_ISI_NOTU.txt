@@ -1,0 +1,74 @@
+# UST MASTER17 — Dört Kasa, C/Q, iki vites, faz, tünelleme ve ısı denetimi
+
+**Tarih:** 24 Kasım 2026. **Durum:** İç yapıya bağlı, indirgenmiş ve koşullu hesap; fiziksel UST öngörüsü değildir.
+
+## Kaynak ayrımı
+
+- UST kaynaklarından: N_b=(3-√3)/2−α/17, C_cb=1−N_b, Q↔O↔C, iki vites, 17'li iç uzay, dört Kasa, Omnium–GR kuplajı.
+- Hesap için ek varsayım: 17 durumun yalnız üçü (Q,O,C) ve bir çevresel temel durum G aktif. Kalan 14 mod bu testte etkileşimsiz; bu, genel 17'li zaman-bağımlı geri etkili UST çözümü değildir.
+- 'NEFİ RA GÖK Nİ' adlandırmasının kaynak-temelli matematiksel tanımı doğrulanamadı. Bir sabit/operatör ya da kanıtlanmış faz olarak kullanılmadı. θ_*(t,x) bilinmeyen bağımsız fonksiyon olarak yer tutucu olabilir.
+
+## Deney Hamiltonyeni
+
+Birimler ℏ=1; zaman boyutsuz. Q,O,C,G sırasıyla:
+
+H(t)=ε_O|O><O|+g_Q(|Q><O|+h.c.)+g_C(e^{iφ(t)}|O><C|+h.c.)+J(e^{iφ(t)/2}|Q><C|+h.c.).
+
+g_Q=vπN_b², g_C=vπN_b C_cb, v∈{1,2}, ε_O=0.5, J=0 veya 0.18. φ(t)=0 ya da 0.6sin(vπN_b t)+0.25sin(2vπN_b t).
+
+Markov Lindblad: dρ/dt=−i[H,ρ]+Σ_j γ_j D[|j><j|]ρ+κD[|G><C|]ρ; γ_Q=0.04,γ_O=0.02,γ_C=0.04; κ=0 veya 0.18. Başlangıç ρ(0)=|Q><Q|. Hesap aralığı t∈[0,8]; SciPy solve_ivp toleransları rtol=1e−9,atol=1e−10. Burada C→G enerji kaybı fiziksel bir rezervuara boşaltımı temsil eder, gürültünün yok olmasını değil.
+
+İz denetimi Trρ=1; eğilim P_G(t)=κ∫P_C(s)ds. İki qubitin tek-uyarılma indirgenmiş durumundaki concurrence C_QC=2|ρ_QC|. Daha büyük sektörlerde bu formül kullanılmaz.
+
+## Önemli limitler ve analitik türetim
+
+3-durum ve J=ε_O=0 durumunda |D>=[g_C e^(−iθ_Q)|Q>−g_Q e^(−iθ_C)|C>]/√(g_Q²+g_C²), H|D>=0. N_b,C_cb değerleri ile |<Q|D>|²=0.2506941581 ve |<C|D>|²=0.7493058419. Bu **Hamiltonyen karanlık durumu** C drenajına karşı karanlık değildir: L_drain|D> ≠ 0. Γ kolektif gürültüye göre koruma ancak L|D>=0 ve [H,P_D]=0 birlikteyse mümkündür.
+
+Drenaj için dP_G/dt=κP_C≥0. Isı-bütçe yorumu ancak gerçek sistem enerjileri, rezervuar Hamiltonyeni, kontrol işinin ve ayrıntılı dengenin tanımlanmasıyla yapılır. E=ℏω kabul edilirse Q_bath/E=P_G; bu doğrudan 'ısınma azaldı' anlamına gelmez.
+
+## Dört Kasa: tek sistemin dört haritası
+
+- Kasa1: kuantum mikro zaman/yerel korelasyonlar.
+- Kasa2: sezyum/metrologik gözlem: dedektör filtresi, ölçüm aralığı ve kontrol dizisi.
+- Kasa3: FLRW kozmik zaman ve konveksiyon/expansion.
+- Kasa4: öz-zaman/senkronizasyon haritası.
+
+Her sektör s∈{Q,C,Omnium,SM,DM,DE,metric,heat} için gözlem O_s^(a)=M_a[O_s;g,u_a,calibration_a]. Kasa gözlem haritaları aynı enerjiyi çoğaltmaz. Dört bağımsız sıvı veya uzay-zaman boyutu yaratılmaz. Dönüşüm d/dτ_a=(dt/dτ_a)d/dt geçerlidir, fakat gürültü/kozmoloji için yanıt fonksiyonları ve fiziksel göreli hareket de gerekir.
+
+Tam tutarlılıkta toplam stres korunumu ∇μT_tot^{μν}=0, sektör içi aktarım ∇μT_s^{μν}=J_s^ν ve Σ_s J_s^ν=0. Omnium F(Φ)R terimi geometrinin sol yanında yazılıyorsa tanımlanan etkin stres kaynağı ile kovaryant korunum yeniden ifade edilmelidir. DR/DE/ısı gözlem haritaları aynı çekirdek fiziksel alan çözümünden hesaplanmalıdır.
+
+## Matematiksel sorunlar
+
+1. Farklı fazların etkisi sadece gauge-değişmez çevrim fazları, faz türevleri ve sınır koşulları üzerinden fiziksel olabilir. Sabit Q–O–C açık zincirde tek bağ fazı baz dönüşümüyle kaldırılabilir. Q–C tüneli üçlü kapalı çevrim oluşturunca gauge-değişmez akı oluşur.
+2. Tek uyarılma transferi kuantum hata düzeltmesi değildir. Gerçek logical qubit için |0> ve |1> genlikleri, fazları, entanglement fidelity ve bath backaction hesaplanmalıdır.
+3. C 'topraklama' bir enerji drenajı olarak ele alınırsa bilgi ve entropi korunumu ayrı test edilmeli, atılan ısı fiziksel sistem dışına taşınmalı.
+4. Buradaki oranlar gerçek T1, T2, sıcaklık veya fiziksel güç değildir. Isının termodinamik sayısal hesabı için enerji düzeyi ve rezervuar sıcaklığı gereklidir.
+
+## Sayısal çıktılar
+
+Aşağıdaki tablo deney_sonuclari.csv dosyasından alınmıştır; yuvarlatmalar görünen değerlerdir.
+
+|   vites | harmonik_phi   | tunelleme   | C_drenaj   |       PQ |       PO |       PC |   P_sink |    C_max |   C_final |   t_at_C_max |   trace_error |
+|--------:|:---------------|:------------|:-----------|---------:|---------:|---------:|---------:|---------:|----------:|-------------:|--------------:|
+|       1 | False          | False       | False      | 0.246595 | 0.335812 | 0.417593 | 0        | 0.876644 |  0.501886 |         2.12 |             0 |
+|       1 | False          | False       | True       | 0.194751 | 0.292208 | 0.223954 | 0.289087 | 0.82947  |  0.34612  |         2.12 |             0 |
+|       1 | False          | True        | False      | 0.221703 | 0.37055  | 0.407746 | 0        | 0.949183 |  0.474705 |         2.12 |             0 |
+|       1 | False          | True        | True       | 0.197589 | 0.334156 | 0.218029 | 0.250226 | 0.879467 |  0.353203 |         2.1  |             0 |
+|       1 | True           | False       | False      | 0.103247 | 0.302556 | 0.594197 | 0        | 0.85468  |  0.294552 |         2.12 |             0 |
+|       1 | True           | False       | True       | 0.085591 | 0.258274 | 0.337708 | 0.318427 | 0.810561 |  0.23446  |         2.12 |             0 |
+|       1 | True           | True        | False      | 0.169996 | 0.193952 | 0.636052 | 0        | 0.90475  |  0.506973 |         2.1  |             0 |
+|       1 | True           | True        | True       | 0.137221 | 0.218529 | 0.382623 | 0.261627 | 0.84878  |  0.375141 |         2.1  |             0 |
+|       2 | False          | False       | False      | 0.114276 | 0.667403 | 0.218321 | 0        | 0.895184 |  0.211751 |         3.22 |             0 |
+|       2 | False          | False       | True       | 0.066827 | 0.553495 | 0.087848 | 0.29183  | 0.838761 |  0.083891 |         1.08 |             0 |
+|       2 | False          | True        | False      | 0.186175 | 0.651705 | 0.162119 | 0        | 0.90366  |  0.250082 |         1.08 |             0 |
+|       2 | False          | True        | True       | 0.10855  | 0.547967 | 0.060353 | 0.28313  | 0.876355 |  0.088819 |         1.08 |             0 |
+|       2 | True           | False       | False      | 0.26471  | 0.376639 | 0.35865  | 0        | 0.860918 |  0.49105  |         1.08 |             0 |
+|       2 | True           | False       | True       | 0.254427 | 0.259753 | 0.196123 | 0.289698 | 0.837915 |  0.378246 |         1.08 |             0 |
+|       2 | True           | True        | False      | 0.589552 | 0.26789  | 0.142558 | 0        | 0.862221 |  0.394251 |         1.08 |             0 |
+|       2 | True           | True        | True       | 0.433301 | 0.184949 | 0.085935 | 0.295815 | 0.839783 |  0.276422 |         1.08 |             0 |
+
+## Literatür
+- https://arxiv.org/abs/2103.05007 — autonomous QEC
+- https://arxiv.org/abs/2308.16233 — autonomous QEC limits
+- https://arxiv.org/abs/2207.05719 — thermodynamic consistency of QME
+- https://arxiv.org/abs/1106.3463 — dynamical decoupling noise spectroscopy

@@ -1,0 +1,14 @@
+{
+  "Ricci": "Matrix([[-3*Derivative(a(t), (t, 2))/a(t), 0, 0, 0], [0, a(t)*Derivative(a(t), (t, 2)) + 2*Derivative(a(t), t)**2, 0, 0], [0, 0, a(t)*Derivative(a(t), (t, 2)) + 2*Derivative(a(t), t)**2, 0], [0, 0, 0, a(t)*Derivative(a(t), (t, 2)) + 2*Derivative(a(t), t)**2]])",
+  "Ricci_scalar": "6*(a(t)*Derivative(a(t), (t, 2)) + Derivative(a(t), t)**2)/a(t)**2",
+  "Einstein_tensor": "Matrix([[3*Derivative(a(t), t)**2/a(t)**2, 0, 0, 0], [0, -2*a(t)*Derivative(a(t), (t, 2)) - Derivative(a(t), t)**2, 0, 0], [0, 0, -2*a(t)*Derivative(a(t), (t, 2)) - Derivative(a(t), t)**2, 0], [0, 0, 0, -2*a(t)*Derivative(a(t), (t, 2)) - Derivative(a(t), t)**2]])",
+  "Bianchi_divergence": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "lapse_variation_residual": "0",
+  "scale_variation_residual": "0",
+  "continuity_residual": "0"
+}

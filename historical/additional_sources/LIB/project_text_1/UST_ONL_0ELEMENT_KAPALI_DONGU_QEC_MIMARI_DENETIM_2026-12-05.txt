@@ -1,0 +1,138 @@
+# UST–ONL–0.Element: üç mimari köprünün bağımsız matematiksel denetimi
+
+**Tarih:** 5 Aralık 2026. **Statü:** Çalıştırılmış, koşullu ve yeniden üretilebilir QEC model denetimi; donanım ispatı veya evrensel QEC çözümü değil. Kullanıcının sunduğu 'kategori hataları ve çözüm mimarisi' metnindeki üç köprüyü sınar.
+
+## 0. Temel ayrımlar
+
+1. ONL `-0, Ω₀, +0` aşağıdaki testte **klasik sendrom-güven etiketleridir**. 0.Element'in fiziksel üç-seviyeli yardımcısıyla özdeş kabul edilmemiştir.
+2. UST iç `R^17` modları ile fiziksel 17-kübit Hilbert uzayı aynı değildir. Önceki 17-kübit kodun yalnız blok-kolektif faz için DFS ispatı geçerlidir. UST alanından donanım kuplajı türetilmemiştir.
+3. Önerilen `Ω` yardımcısı, kod taşıyıcısı değil **sendrom-seçici hazırla/düzelt/sıfırla aygıtı için test Hamiltonyenidir**. Şu anda böyle bir 0.Element donanımı kanıtlanmamıştır.
+4. Δ_sin = pozitif olacak şekilde tanımlanırsa dikkat: daha önceki `J_full - J_ONL - J_UST + J_base` bir **maliyet etkileşimidir** ve **negatif** olması kazanım demektir. İşaret tersine çevrilmedikçe 'pozitif Δ' iddiası yanlış olabilir.
+
+## 1. ONL → koşullu ölçüm → fiziksel QEC kapısı: tam 8 durum hesabı
+
+3-kübit faz kodu: `|0L>=|+++>`, `|1L>=|--->`; ölçülen sabitleyiciler `S1=X1X2`, `S2=X2X3`. Fiziksel Pauli-Z hata deseni `x in {0,...,7}`. İdeal sendromu `s(x) = ((x1 XOR x2),(x2 XOR x3))`. Ölçülen 2-bit sendrom `ŝ` için düzeltici `Z_{j(ŝ)}`, boş sendromda `I`. Burada 2-bit sendrom 3-bit hatanın tüm ağırlık 1 ve ağırlık 2 konumlarını ayıramaz: ağırlık 2 hatalar ağırlık 1 temsilcisiyle aynı sendromda olup üçlü mantıksal hataya dönüşebilir.
+
+Her çevrimde üç fiziksel kübit birbirinden bağımsız olarak `p=0.017` olasılıkla Z çevirir; **bu gürültü UST'den henüz türetilmemiştir.** Olasılık geçiş matrisi:
+
+`N_xy=p^{wt(x xor y)}(1-p)^{3-wt(x xor y)}`.
+
+İki sendrom biti için analog veri `Y_j | s_j ~ N((2s_j-1) μ,1)`; `μ=2`. İkili tek ölçümde yanlış bit oranı `e_B=Φ(-μ)`. ONL üçlü karar eşikleri `(-τ,+τ)`:
+
+- `Y<-τ`: güvenilir '0' etiketi.
+- `|Y|≤τ`: belirsiz, **bağımsız ikinci analog ölçüm** `Y'` al, `sign(Y+Y')` ile bit kararını ver.
+- `Y>+τ`: güvenilir '1' etiketi.
+
+Analitik hata ve yeniden ölçüm olasılıkları:
+
+`e_T(τ) = Φ(-τ-μ) + ∫_{-τ}^{τ} φ(y-μ) Φ(-μ-y)dy`
+
+`r_T(τ) = Φ(τ-μ)-Φ(-τ-μ)`.
+
+Karar matrisi: `R_xy(e) = Σ_{ŝ=0}^3 e^{d_H(s(x),ŝ)}(1-e)^{2-d_H(s(x),ŝ)} 1[y=x xor correction(ŝ)]`.
+
+**Tam olasılık hesabı:** başlangıç `v0=(1,0,...,0)`, `v25=v0 [N R(e)]^25`. İdeal son kod çözücüde `P_L=Σ_{wt(x)≥2}v25[x]`.
+
+| Kontrol | P_L | Beklenen 25 çevrimlik okuma | Beklenen Pauli düzeltme |
+|---|---:|---:|---:|
+| Kontrol yok | 0.202817234 | 0 | 0 |
+| İkili 1 ölçüm | 0.097651220 | 50 | 3.242680 |
+| ONL üç etiket, τ=0.7 | **0.036169701** | **54.666676** | **1.703409** |
+| Aynı ölçüm bütçesinde rastgele ikinci okuma | 0.090663751 | 54.666676 | 3.082942 |
+| Her iki sendrom biti her çevrimde tekrar okunursa | 0.027998611 | 100 | 1.466230 |
+
+**Eşit ölçüm ve düzeltme sayısı kontrolü:** Rastgele tekrarlı ikili yöntemin düzeltme uygulaması bağımsız Bernoulli inceltmeyle `η=0.3885397559066` yapıldığında, beklenen toplam düzeltme sayısı **tam aynı** `1.703409120` olur. Bu eşit kaynak proxy altında `P_L=0.108481593` çıkar; üçlü koşullu ölçümün `0.036169701` sonucundan daha kötüdür. Rastgele inceltme **optimal zamanlama değildir**; karşılaştırma sadece açıkça belirtilen politikalara ilişkindir.
+
+**Kapalı-döngü etkileşimi:** `ONL` ölçümü yokken/tetikleme yokken gürültü değişmez. `ONL + tetiklenen fiziksel Pauli kapısı` ile mantıksal hata 0.097651220'den 0.036169701'e düşer. Maliyet pozitif yönlü etkileşim kazanımı `S=J_10+J_01-J_11-J_00 = 0.061481519` (6.148 yüzde puan), mantıksal hata riskini `J=P_L` seçtiğimizde; bu **klasik karar ile kuantum aktüatörü arasındaki etkileşimdir**, ONL'nin eşdeğer Bayes kararından üstünlüğü veya UST'ye özgü katkı değildir.
+
+**Karşı örnek:** `μ=0` (sendrom ölçümü bilgilendirici değil) iken ikili, üçlü ve iki kez ölçümlü yöntemlerin her biri 25 tur sonunda `P_L ≈ 0.5` çıkar; kontrolsüz `P_L=0.202817234` daha iyidir. **Kapalı döngü kendi başına pozitif sinerji garantilemez.**
+
+**Örnek maliyet optimizasyonu:** `J=P_L+0.0005 E[N_meas]+0.001 E[N_act]` (tamamı **keyfi, boyutsuz proxy**, joule veya ısı değildir). `τ_opt=1.128091802`, `J_ONL=0.060983520`, `P_L=0.029698287`, `N_meas=59.537475`, `N_act=1.516495`. Aynı modelde `J_binary=0.125893900`, `J_2read_everywhere=0.079464841`. Bu değerler yalnız verilen ağırlıklarda geçerlidir.
+
+## 2. Dinamik dekuplaj + DFS: Magnus ve örnek hesap
+
+Bir iç blokta kuplajlar `g=(1-d,1,1+d)`, çevre faz alanı `A(t)` olsun: `H_int(t)=A(t) Σ_j g_j Z_j`. Döngüsel permütasyon `U_m` ile etkileşim resminde: `H_m(t)=A(t) Σ_j g_{π_m(j)}Z_j`.
+
+Sıfırıncı Magnus mertebesinde, sabit bir çevre alanı ve eşit süreli üç adım için
+
+`H_eff^(0)= (1/3) Σ_m U_m† H_int U_m = (Σ_j g_j/3) (Z1+Z2+Z3) A`.
+
+Bu, **blok içi sabit toplam-uayrılma sektöründe** skaler etki eder. Gerçek zaman bağımlı alan, darbe hatası ve daha yüksek Magnus mertebeleri bunu bozabilir:
+
+`Ω_2=-(1/2)∫dt1∫_0^t1dt2 [H(t1),H(t2)]` (anti-Hermityen evrim Magnus terimi; genel açık-sistem durumuna özel işlem gerekir).
+
+Test: aynı blokta `|ψ>=(|100>+|001>)/√2`, `d=.2`, toplam entegre Gauss faz varyansı `v=.8`. Faz katsayı farkları döngü öncesi `Δ=4d=.8`; üç permütasyonda `(.8,-.4,-.4)`. `F=(1+exp(-Var(δφ)/2))/2`:
+
+| Durum | Durum sadakati |
+|---|---:|
+| DD yok | **0.8870709844** |
+| İdeal üç adımlı DD, sabit/quasistatik alan | **1.0000000000** |
+| Üç bağımsız hızlı değişen alan dilimi | **0.9399266896** |
+
+**Kod altuzayının zaman bağımlılığı:** Daha önceki 17-kübit kodunun iç 3-kübit bazında `|0>=(|100>+|010>+|001>)/√3`, `|1>=(|100>+|010>-2|001>)/√6`. Bir döngüsel SWAP sonrasında `||P_in U_cyc|1>||²=1/4`, yani ara adımda %75 ağırlık sabit seçilmiş kod uzayı dışına geçer; tüm permütasyon çevrimi ideal olarak geri döndürebilir. Aradaki QEC ölçümlerinde `P(t)=U_DD(t)P_0 U_DD(t)†` kullanılmalıdır. 17 fiziksel kübit için DD altında tam KL matris denetimi henüz yapılmamıştır. Bu üç-kübit altuzay testi, önceden raporlanan **13.72** korelasyon katsayısını sıfırladığımızı kanıtlamaz.
+
+## 3. 0.Element yardımcısı + sendrom seçici geri kazanım: 24-bazlı açık sistem hesabı
+
+Fiziksel veri: üç-kübit faz kodu Hilbert uzayı `C^8`. Yardımcı: `C^3` baz `(C,Ω,Q)`. Toplam Hilbert uzayı `C^3⊗C^8`, boyut **24**; yoğunluk matrisi `24×24`, Liouvillian **576×576**. İdeal sabitleyicilerle projektörler `P_s=(I+(-1)^s1 S1)(I+(-1)^s2 S2)/4`.
+
+**Yeni koşullu mühendislik Hamiltonyeni** (orijinal koşulsuz `H_Ω` ile aynı değildir):
+
+`H_cond/ℏ = g (|Ω><Q|+|Q><Ω|) ⊗ (I-P_0)`.
+
+Yalnız hatalı sendrom görüldüğünde yardımcı durum Q–Ω arasında karışır. Üç sendrom için:
+
+`L_s=sqrt(Γ)|C><Ω|⊗ Z_{j(s)} P_s`, `s=1,2,3`, 
+
+`L_reset=sqrt(k_reset)|Q><C|⊗P_0`.
+
+Master denklem `ρdot = -(i/ℏ)[H_cond,ρ] + Σ_s D[L_s]ρ + D[L_reset]ρ`. Tüm terimler GKSL biçiminde, iz koruma ve pozitiflik sayısal kontrolünden geçti.
+
+Tek fiziksel `Z1` hatasıyla kodlanmış **keyfî mantıksal durumdan** başlayıp `g=1,Γ=2,k_reset=2` aldım. Aşağıdaki sonuç `F_Q(t)=⟨Q,ψL|ρ(t)|Q,ψL⟩` olup 24×24 yoğunluk matrisinden elde edildi:
+
+| t | F_Q(t) |
+|---|---:|
+| 0 | 0 |
+| 1 | 0.114946474 |
+| 2 | 0.571849665 |
+| 4 | 0.961250976 |
+| 8 | 0.999167514 |
+| 12 | 0.999982156 |
+
+`|0L>`, `|1L>` ve `(|0L>+i|1L>)/√2` için `t=8` sonuçları aynı `F≈0.9991675136`. Başlangıçta hata yoksa `F(t)=1`. `Trρ` korunumu `~1e-14`; yoğunluk negatif özdeğerleri yalnız `~1e-15` sayısal yuvarlama düzeyinde. Eşzamanlı 5 değişkenli analitik ODE indirgemesiyle 24D GKSL sonucu uyuştu.
+
+Bu sonuç **tek fiziksel faz hatası, ideal ölçümsüz sendrom-kapılı etkileşim, ideal geri kazanım ve sıfır ek fiziksel hata** için geçerlidir. Sonlu `t` için %100 değildir. Yardımcı ve düzeltici kuplajlar henüz ONL/0.Element/UST aksiyomlarından türetilmiş veya kuantum donanımında doğrulanmış değildir. Bu, bilinen otonom QEC prensiplerinin **önerilmiş ONL terminolojisiyle test gerçekleştirimidir**.
+
+## 4. Eksik fiziksel köprülerin tam tanımları
+
+1. **UST→donanım kuplajı:** `H_int = Σ_{j,a} Z_j ⊗ g_{ja} X_a` veya fiziksel platforma uygun daha genel `Σ_jσ_j⊗B_j`, `g_ja` değerleri ve ölçüm protokolü. `Ω=o^TX` kullanılırsa aynı alan iki kez sayılmamalı. Gerçek QEC çevre korelasyonu `C_ij(t,s)=⟨ΔB_i(t)ΔB_j(s)⟩` ve bu kanalın CPTP gerçekleştirilmesi. Kuplaj ölçülmeden UST avantajı ileri sürülemez.
+2. **ONL→geçerli ölçüm aleti:** Her analog sendrom için POVM `M_y`, ölçüm güncellemesi `ρ↦M_yρ M_y†/p_y`; seçici klasik kontrol `π(u_t|Y_≤t)`; ölçüm mantıksal bilgiyi sızdırmamalı. Eski 17-kübit kodun DD altında zamanla hareket eden sendromlarının komütatif olup olmadığı kontrol edilmelidir.
+3. **Tam otonom yardımcı gerçekleştirimi:** `H_cond`, `L_s`, `L_reset` mikroskopik sürüşler, rezonatör, malzeme ve kontrol Hamiltonyeninden üretilebilir mi? `Γ,g,k_reset` boyutlu değerleri, `T1,T2`, QND ölçüm, gate bozulması, sızıntı, spin/çapraz konuşma ve yardımcı reset entropisiyle test edilmelidir.
+4. **DD ve hata kontrolü eşzamanlılığı:** `P(t)=U_DD(t)P_0U_DD†(t)` ile taşınan koda uygun `R_s(t)`; faz darbeleri ve yardımcı pompalamanın komütatörleri; Magnus ikinci mertebe hataları; gerçek darbe enerjisi.
+5. **Bütünleşik kapalı-döngü testi:** Aynı gerçekçi `H_bath+H_int+H_control` altında `P_L`, `F_e`, `T1/T2`, mantıksal bilgi kaybı, kontrol gecikmesi ve hata maliyeti birlikte raporlanmalı; ONL etiketleri tamamen aynı sensör verisini kullanan optimal Bayes ve neural/analog çözücülerle aynı kaynak bütçesinde karşılaştırılmalı.
+6. **Termodinamik:** `∫κ(t)dt` bir **boyutsuz pompalama etkisi/hazard bütçesidir**, gerçek enerji değildir. Gerçek enerji `E_ctrl=∫P_ctrl(t)dt`, rezervuara geçen ısı ise `Q_bath=-∫Tr[H_sys L_bath(ρ)]dt` (işaret tanımına dikkat), tekrarlayan silme/yeniden hazırlama için Landauer ve çevre entropisi kullanılarak hesaplanmalı.
+
+## 5. Sonuç
+
+- **Matematiksel olarak başarılmış:** 8 durumlu tam Markov QEC denetiminde belirsizlik tetiklemeli ek sendrom ölçümü; quasistatik gürültüde ideal permütasyon simetrizasyonu; 24D GKSL altında ideal sendrom-seçici otonom tek-hata geri kazanımı ve mantıksal süperpozisyonu koruma.
+- **İddia olarak başarılmamış:** Gerçek UST 17-modlu kuantum çevrenin ürettiği mikroskopik hatalarla, 17-kübit DD kodunu, 0.Element alanını ve ONL kararını **aynı deneysel/dijital ikizde tek seferde birleştiren** doğrulama; özgün teori üstünlüğü; genel QEC çözümü; gerçek ölçülmüş enerji üstünlüğü.
+- **En önemli yeni mimari risk:** Döngüsel DD permütasyonunun eski 3-kübit iç kod uzayından tek adımda %75 ağırlık taşıması; hareketli kod ve sendromlar olmadan 'DFS tamamen geri geldi' iddiası eksiktir.
+
+## Kaynak bağlamı
+
+- User-provided UST + ONL + 0.Element prior code/report, 5 December 2026.
+- Paz & Zurek, *Continuous Error Correction*, arXiv:quant-ph/9707049.
+- Kribs et al., *Operator quantum error correction*, arXiv:quant-ph/0504189.
+- Terhal, *Quantum Error Correction for Quantum Memories*, arXiv:1302.3428.
+- Rayan, *A Diagrammatic Field Theory of Quantum Error Correction*, arXiv:2607.08911.
+- Full-permutation DD on triple quantum dots, PRX Quantum (2024), https://doi.org/10.1103/PRXQuantum.5.020356.
+- Continuous quantum QEC by feedback, https://doi.org/10.1103/PhysRevA.65.042301.
+
+## Yeniden üretim
+
+`python UST_ONL_OElement_QEC_3_KOPRU_BAGIMSIZ_HESAP.py`
+
+`python UST_ONL_OElement_QEC_ESIT_KAYNAK_OPTIMIZASYON.py`
+
+`python UST_ONL_OElement_QEC_3KUBIT_TAM_LINDBLAD.py`
+
+Bu betikler, `scipy`, `numpy` ile çalışır; çıktı JSON'ları tüm değerleri içerir.

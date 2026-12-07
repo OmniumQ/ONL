@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Independent, explicit arithmetical and encoded-sector check for the user's latest report.
+Uses no internet or imported code from previous chat. Not a hardware simulation.
+"""
+import math, json, itertools
+import numpy as np
+I=np.eye(2, dtype=complex)
+X=np.array([[0,1],[1,0]], complex)
+Y=np.array([[0,-1j],[1j,0]], complex)
+Z=np.diag([1,-1]).astype(complex)
+pa={'I':I,'X':X,'Y':Y,'Z':Z}
+def word_matrix(s):
+    out=np.array([[1]],complex)
+    for x in s:out=np.kron(out,pa[x])
+    return out
+v=np.zeros(32,complex);v[0]=1
+for s in ('XZZXI','IXZZX','XIXZZ','ZXIXZ'):
+    v=(v+word_matrix(s)@v)*0.5
+v/=np.linalg.norm(v)
+w=word_matrix('XXXXX')@v
+three0={'100':1/math.sqrt(3),'010':1/math.sqrt(3),'001':1/math.sqrt(3)}
+three1={'100':1/math.sqrt(6),'010':1/math.sqrt(6),'001':-2/math.sqrt(6)}
+four0={'1100':1/math.sqrt(2),'0011':1/math.sqrt(2)}
+four1={'1010':1/math.sqrt(2),'0101':1/math.sqrt(2)}
+blocks=[(three0,three1)]*3+[(four0,four1)]*2
+
+def encode(vec):
+    dst={}
+    for i,amp in enumerate(vec):
+        if abs(amp)<1e-14:continue
+        ss=format(i,'05b')
+        for choices in itertools.product(*(blocks[j][int(ss[j])].items() for j in range(5))):
+            bs=''.join(k for k,_ in choices)
+            coeff=amp*math.prod(a for _,a in choices)
+            idx=int(bs,2)
+            dst[idx]=dst.get(idx,0j)+coeff
+    return dst
+psi=[encode(v), encode(w)]
+block_boundaries=[(0,3),(3,6),(6,9),(9,13),(13,17)]
+A_targets=[1,1,1,0,0]
+block_errors=[]
+for vec in psi:
+    assert abs(sum(abs(a)**2 for a in vec.values())-1)<1e-10
+    for idx,amp in vec.items():
+        if abs(amp)<1e-13:continue
+        bs=format(idx,'017b')
+        eig=[sum(1-2*int(bit) for bit in bs[x:y]) for x,y in block_boundaries]
+        block_errors.append(max(abs(e-q) for e,q in zip(eig,A_targets)))
+assert max(block_errors)==0
+assert all(all(int(idx).bit_count()==7 for idx in vec) for vec in psi)
+
+# Explicit independent check of all 52x52 Knill-Laflamme pairs.
+errors=[('I',-1)]+[(p,j) for j in range(17) for p in 'XYZ']
+def act_error(src,err):
+    kind, site=err
+    if kind=='I':return dict(src)
+    mask=1<<(16-site)
+    out={}
+    for idx,amp in src.items():
+        b=1 if idx&mask else 0
+        new_idx=idx^(mask if kind in 'XY' else 0)
+        phase=1 if kind=='X' else (1-2*b if kind=='Z' else 1j*(1-2*b))
+        out[new_idx]=out.get(new_idx,0)+phase*amp
+    return out
+def dot(a,b):
+    if len(a)>len(b):return np.conj(dot(b,a))
+    return sum(np.conj(q)*b.get(k,0) for k,q in a.items())
+images={e:[act_error(st,e) for st in psi] for e in errors}
+max_KL=0.
+for e in errors:
+    for f in errors:
+        mat=np.array([[dot(images[e][i],images[f][j]) for j in range(2)] for i in range(2)])
+        residual=np.max(np.abs(mat-0.5*np.trace(mat)*np.eye(2)))
+        max_KL=max(max_KL,float(residual))
+assert max_KL<1e-12
+
+J={'000':.080045,'001':.077512,'010':.029132,'011':.026458,'100':.080045,'101':.077512,'110':.023024,'111':.021461}
+def interaction(z):
+    return J['11'+z]-J['10'+z]-J['01'+z]+J['00'+z]
+res={
+ '17_qubit_code': {'supports':[len(x) for x in psi], 'fixed_number_excitation':7, 'block_eigenvalues':A_targets, 'global_A_eigenvalue':3, 'max_block_eigenvalue_residual':max(block_errors), 'KL_operator_count':len(errors),'KL_pairs':len(errors)**2, 'KL_max_residual':max_KL,
+  'implication':'On code space (sum_j Z_j) P=3P exactly. g_0E*(sum Z_j)*Omega acts as 3g_0E*I_L tensor Omega, which alone does not dephase logical information; it can reshape bath dynamics indirectly if other couplings exist.'},
+ 'factorial_8_values':J,
+ 'factorial_interactions': {'UST_ONL_given_0E_0':interaction('0'),'UST_ONL_given_0E_1':interaction('1'), 'three_way':interaction('1')-interaction('0'),'relative_reduction_baseline_to_full_percent':100*(J['000']-J['111'])/J['000'], '0E_gamma_corr_reduction_assumed_percent':100*(.002-.00042)/.002},
+ 'circuit_benchmarks':[{'p_physical':p, 'coded_ONL_error':pl,'ratio_to_unencoded':pl/p} for p,pl in ((.001,.01304),(.005,.06508),(.01,.12678),(.02,.25258))],
+ 'readout_bayes_advantage':0.04072/0.01118,
+ 'limit':'The provided text contains no executable audit_p1_p2_p3.py or audit_p4_p5.py. Its circuit-level and optimization claims cannot be independently reproduced from the text alone.'
+}
+out='/mnt/data/UST_ONL_QEC_2026_12_05_EKLEMELER_BAGIMSIZ_DENETIM.json'
+with open(out,'w',encoding='utf-8') as f:json.dump(res,f,ensure_ascii=False,indent=2)
+print(json.dumps(res,ensure_ascii=False,indent=2))

@@ -1,0 +1,162 @@
+# UST–ONL QEC: 5 Aralık 2026 Bilimsel, Teknolojik, Ekonomik ve Patent Ön-Denetimi
+
+**Statü:** Bağımsız araştırma notu; resmi patentlenebilirlik görüşü, özgür faaliyet (freedom-to-operate, FTO) analizi veya gerçek donanım deneyi değildir.
+
+## A. İncelenen birincil yerel materyal
+
+- Steven Rayan, *A Diagrammatic Field Theory of Quantum Error Correction*, 69 sayfa, arXiv:2607.08911v1 (Temmuz 2026), kullanıcı tarafından sağlanan tam PDF.
+- UST–MASTER17 27–30 Kasım 2026 referansları ve 17-halka, Q–Omnium–C matematiksel kod tasarımı.
+- Niyazi Öcal, *ONL_Research_TR.pdf*, 2 Aralık 2026, bölüm 36–40, sentetik Bayes/QEC hesapları.
+- Önceki çalışma dosyaları: `QEC_UST_ONL_reproducible.py`, `QEC_UST_ONL_calculations.json`, `QEC_UST_ONL_joint_temporal_fast.py`, `QEC_UST_ONL_joint_temporal_fast.json`, `QEC_UST_ONL_joint_temporal_uniform_control.json`.
+- Bu denetimin ek koşusu: `UST_ONL_QEC_2026_12_05_ek_denetim.py` ve eş adlı JSON.
+
+## B. Güncel uluslararası araştırma karşılaştırması (yayın ile bulgu tarihlerini ayırarak)
+
+| Kaynak | Tarih | Sınıf | Desteklediği sonuç |
+|---|---|---|---|
+| Google Willow, *Quantum error correction below the surface code threshold*, Nature 638 | Çevrimiçi 9 Aralık 2024, cilt 2025 | Gerçek donanım | Mesafe-7 yüzey kodu 0,143%±0,003% hata/çevrim; gerçek zamanlı ölçüm ve çözümleme |
+| IBM bağlantılı Hanisch–Hetényi–Wootton, *Soft information decoding with superconducting qubits*, APS Open Sci. | 8 Mayıs 2026 | Gerçek donanım | Mesafe 51'e kadar tekrar kodlarında soft decoding; üç seviyeli/analog bilgi kullanımı genel olarak yeni fikir değil |
+| Google et al., *Reinforcement learning control of quantum error correction*, Nature | Temmuz 2026 | Gerçek donanım | Enjekte edilen sürüklenmeye karşı 3,5 kat kararlılık; yüzey kodunda 7,72×10^-4 hata/çevrim |
+| *An almost-linear time decoding algorithm for quantum LDPC codes under circuit-level noise* | 2026 | Çevrim modeli ve simülasyon | BP+BP+OTF; belirli rejimlerde BP+OSD ile karşılaştırılabilir performans ve 10× hız |
+| Steven Rayan, *A Diagrammatic Field Theory of Quantum Error Correction* | 9 Temmuz 2026 v1 | Matematiksel teoremler/ideal kod örnekleri | Sendrom-uygun (syndrome-admissible) projektörler, fiberwise KL, altı-anyon örneği, koşullu Peierls eşiği |
+| Rayan ve Sundbo, *Quantum error correcting codes from quiver moduli...* | 3 Kasım 2026 | Matematiksel kod araştırması | Döngüsel monodromi / noiseless subsystem; ONL/UST döngüsel fikrinden bağımsız literatür |
+| *Scaling Laws for Neural Quantum Error Decoding*, arXiv:2612.02250 | 1 Aralık 2026 | Teorik/nümerik çalışma | Sendrom ve mantıksal dağılımlar için düşük-gürültü bilgi ölçekleri, sinirsel çözücü seçimi |
+
+**Karşılaştırılabilirlik:** Gerçek donanımda ölçülen bir çevrimlik logical error rate, UST–ONL'nin 17-bit tekrar kodunun üç çevrimli sentetik son-okuma hata oranıyla doğrudan oranlanamaz.
+
+## C. UST–ONL hesaplarının bağımsız yeniden sınaması
+
+### C1. Tam sayım
+
+17-konumlu bit-çevirme tekrar kodunda 2^17 = 131.072 konfigürasyon tam sayılmıştır. `p0=.12, eta=1.5` seçilmiş lojistik Fourier önselinde:
+
+- Eşit ağırlıklı çoğunluk kararı: `9.379241836855758e-5`.
+- Doğru bilinen harmonik önselli MAP: `2.94838683734488e-5`.
+- Göreli fark: `%68,565`.
+- Yanlış fazlı önsel: `9.525249287862102e-4`.
+
+**Önemli şart:** Fourier gürültü modeli gerçek cihazdan öğrenilmemiş; veri üretiminde ve doğru MAP çözücüsünde aynı biçim kullanılmıştır. Kazanımın kaynağı doğru önsel ve Bayes kararıdır. 17 postülatının fiziksel gürültü yasası olduğu ispatlanmamıştır.
+
+### C2. Eşleştirilmiş Monte Carlo, 100.000 geçmiş
+
+| Çözüm | Orijinal tohum 20261205 | Bağımsız ek tohum 1980 |
+|---|---:|---:|
+| İkili | 4,399% | 4,423% |
+| ONL etiketli üç seviyeli nicemleme | 4,016% | 4,065% |
+| Dört seviye | 3,996% | 4,040% |
+| Tam analog veri | 3,628% | 3,633% |
+
+Orijinal eşli mutlak fark `0,383 yüzde puan`; eşli normal yaklaşımlı %95 güven aralığı `[0,2961, 0,4699] yüzde puan`. Aynı orijinal deneyde üçlü hata, bilinen harmonik önseli yanlış bir homojen önsele çevrilince `%5,738` olur: `+1,722 yüzde puan`, üçlü hata içinde yaklaşık `%42,88` göreli bozulma.
+
+**Sert sınırlamalar:** Bu oyuncak modelde `p0=.18`, yerel bit-çevirme olasılığı `%10,93` ile `%42,16` arasında ve son sendrom turu mükemmel. Gerçek süperiletken kuantum bilgisayar kapı hata oranları çoğu durumda bu modelden mertebe olarak daha düşüktür. Kod sadece X/bit-flip hatalarını hedefler; tam X/Z/Y, sızıntı, ölçüm-kontrol, korelasyonlu ve sıcaklık tabanlı devre gürültüsünü kapsamaz. N=17 fiziksel bit burada UST'nin 17 iç skaler moduyla özdeşleştirilmez.
+
+### C3. 17-mod Hilbert cebiri ve makalenin Knill–Laflamme testi
+
+Kod altuzayı `span{cos k1, cos k2}`; sendrom altuzayı `span{sin k1, sin k2}` olarak seçilmiştir. Her iki mantıksal baz vektörünü eşlenik sendrom vektörüne taşıyan E üniteri için `PEP≈0, PE†EP=P` (≈10^-15 kayan nokta artığı) çıkar. Ancak `E'=E X_L` eklenince `PE†E'P=X_L`, skaler değil; ortak ölçüm sendromu bütün hata ailesini düzeltemez. Bu bulgu Rayan'ın 6-σ örneğiyle aynı QEC engelini farklı seçilmiş sonlu Hilbert uzayında yeniden gösterir. Kendi başına yeni kod uzaklığı, eşik veya fiziksel aygıt performansı sağlamaz.
+
+
+### C3-b. Ek bağımsız spektral test: doğal UST dinamiğinde 2B karanlık altuzay
+
+Mevcut MASTER17 kuadratik Hamiltonyeni `B=(Nb/TOm)L17+κW(δ)` sadece düzgün Omnium modu ile `k=1,2` harmoniklerine doğrudan bağlanır. Bu nedenle `k=3,...,8` harmoniklerinin sinüs/kosinüs çiftleri sabit arka planda ayrı ikili özaltuzaylar oluşturur. `k=3` için kod projektörü `P3=|cos3><cos3|+|sin3><sin3|` ve aynı türden sendrom projektörü `P4` seçilmiştir. Doğrudan hesap:
+
+`[B(χ,δ),P3]≈0` ve `P3 B P3 = (Nb/TOm) * 4 sin²(3π/17) * P3`.
+
+- Üçüncü halka özdeğeri `λ3 = 1.1085232884469232`.
+- Etkin boyutsuz enerji `b3 = 3.0202656749177375`.
+- `δ ∈ {0,.34,π/2,π}` ve `χ∈{0,1}` için en büyük komütatör normu `6.11e-15`.
+- Karanlık kodun `u=0.1,0.5,1.0` evrimlerinde koddan dışarı sızma ≤ `6.67e-16`.
+- Eski `span(cos1,cos2)` kodunun aynı `B` altında u=1'de iki baz durumu ortalama **%43,1681 sızma** gösteriyor; bu sebeple eski matematiksel KL testi o altuzayın kendi Hamiltonyeniyle korunmasını kanıtlamıyordu.
+- Kod-sendom takası yapan örnek üniter `E3↔4` için `P3 E P3 ≈ 0`, `P3 E†E P3 ≈ P3` (≈1e-15).
+
+**Yorum:** Yeni seçim, seçilen sonlu üniter Hamiltonyen altında doğal olarak değişmez iki boyutlu bir **kod adayı** veriyor. Ancak standart anlamda decoherence-free subspace (DFS) olması için **bütün sistem-çevre Lindblad gürültü operatörlerinin de** kodda skaler işlemesi gerekir. Bunun gösterimi yok; kuadratik olmayan alan etkileşimleri, kontrol darbeleri, SM portalları ve yerel hata operatörleri altuzayı karıştırabilir. Düzgün Fourier ölçümü ayrıca fiziksel olarak global/nonlocal olabilir. Bu sonuç özgün bir fizik yasası veya patente yeterli teknik etki değil, daha doğru bir kod altuzayı seçimidir. Kod ve sonuçlar `UST_ONL_QEC_17_Karanlik_Altuzay_Kontrol.py`, `UST_ONL_QEC_17_Karanlik_Altuzay_Sonuc.json`.
+
+### C4. ONL bilgi teorisi sınırı
+
+`-0, Ω0, +0` üç etiketli gözlem, klasik sendrom okumalarında üç hücreli nicemleyici olarak kullanılmıştır; üç fiziksel kuantum seviyesi değildir. Veri işleme eşitsizliği:
+
+`I(S;Q_3(Y)) <= I(S;Y)`.
+
+Optimal Bayes riskinde aynı ham gözlemle analog çözümleyici üç seviyeden daha kötü olamaz. Üçlü kodlama ikili nicemlemeden iyi olabilir, ama donanımda da belirli kalite/maliyet koşulunu kanıtlamadan patent yeniliği/üstünlüğü çıkarılamaz.
+
+## D. Ürün ve mühendislik değerini kanıtlayacak test planı
+
+**Gerçek veri kaynakları:**
+
+1. Google Quantum AI Willow ham sendrom verisi: https://zenodo.org/records/13273331 .
+2. Google RL-QEC verileri: https://zenodo.org/records/18896801 ; veri boyutlarını ve lisans şartlarını kontrol edin.
+3. 2026 IBM tekrar kodu ham veri kümesi: https://zenodo.org/records/20768087 .
+4. Stim (hata devre simülasyonu) ve PyMatching: https://github.com/quantumlib/Stim ; https://pymatching.readthedocs.io/en/stable/ .
+
+Aynı ham veri/aynı eğitim bölmesi/aynı değerlendirme bölmesi üzerinde hard MWPM, calibrated soft MWPM, üç seviyeli ONL-MAP, 4-seviyeli, analog ML, 2026 BP+BP+OTF kıyaslanmalı. Çıktı: logical error per round, güven aralığı ve istatistiksel eş test; wall-clock/FPGA/ASIC gecikmesi (µs), throughput, fiziksel/lojik kübit/bit enerji ve RAM; drift'e ve kod mesafesine duyarlılık; X/Z/Y/sızıntı; dağıtım kaynakları.
+
+**Karar için şart:** ONL–UST çözümünün en güçlü eş kaynaklı, kalibre edilmiş soft/analog çözücüden veya belirlenmiş enerji-latans-paritesi noktasından istatistiksel olarak üstün olması. Şu anda gösterilen üstünlük yalnız sert ikili tabana göredir.
+
+## E. Patent benzerlik taraması (nihai hukuki FTO değildir)
+
+| Mevcut patent/belge | Tarih | Genel kapsam | UST–ONL bakımından risk |
+|---|---|---|---|
+| EP4295281B1, *Quantum error correction with realistic measurement data* | Yayım 19 Ağustos 2026 | Tekrarlı sendrom ve gerçek-değerli/gauss gürültülü soft ölçümler | Yüksek örtüşme — soft input, gürültü çıkarımı ve decoder konusu |
+| EP4713851A1, Google, *Enhanced decoding ... in-phase and quadrature information* | Yayım 25 Mart 2026, 2023 öncelik | I/Q analog okuma ile daha iyi decoder | Yüksek örtüşme — ölçüm ön işleme ve analog nicemleme |
+| US12614101B2, Google, *Preprocessing for correlated topological quantum error correction* | Veriliş 28 Nisan 2026 | Hata olasılıklarına göre ağırlıklı tespit grafikleri | Yüksek örtüşme — kalibre edilmiş ağırlık ve adaptif önsel |
+| US20260127481A1, *Parallel decoding for quantum error correcting codes* | 2026 başvuru yayımı | Paralel düşük gecikmeli decoder, CPU üzerinde | Performans temelli istemlerde ilave karşılaştırma gerekebilir |
+| Rayan 2026 ve Rayan–Sundbo Kasım 2026 | Kamuya açık makale | kategorik footprint, monodromi kodları | Patent dışı önceki teknik (prior art) olabilir |
+
+**Patent hukuku özeti (2026 resmi kaynaklardan):**
+
+- Türkiye 6769 sayılı Sınai Mülkiyet Kanunu madde 82 yenilik, buluş basamağı ve sanayiye uygulanabilirlik arar; bilimsel teori ve matematiksel yöntem **kendileri** patentlenemez. Belirli teknik uygulama ve teknik etki ayrı değerlendirilir.
+- Madde 84, buluş sahibinin yaptığı belirli açıklamalar için başvuru öncesi 12 ay istisna sağlayabilir. Bu küresel hak değildir.
+- EPO'da genel olarak buluş sahibinin kendi preprint'ine ilişkin 12 aylık genel hoşgörü süresi yoktur; EPC m.55 istisnaları oldukça dardır (açıkça kötüye kullanım veya resmi uluslararası sergi ve altı ay). Halka açılan ve istemi teknik olarak gerçekleştirmeyi öğreten yayın, Avrupa yeniliğini engelleyebilir.
+- Türkiye 2026 TÜRKPATENT resmi listesi: temel başvuru 620 TL; gerçek kişi uygun sınıfta araştırma raporu 2.530 TL; inceleme raporu 2.530 TL; patent belgesi düzenleme 3.800 TL. Dört seçilmiş işlem toplamı **9.480 TL**. Yıllık ücret, ikinci rapor, tercüme, vekil hizmeti, uluslararası başvuru ve diğer masraflar dahil değildir.
+- PCT uluslararası başvuru başlı başına dünya patenti vermez; ilk başvurudan çoğu durumda 12 ay içinde rüçhanlı başvuru ve ülke bazında işlemler gerektirir.
+- AI yardımı kullanımında EPO'da buluş sahibi bir gerçek kişi olmalıdır. İnsan teknik yaratıcı katkısı ve ortak buluşçu hakları doğru belgelenmelidir.
+
+**Yayın değerlendirmesi:** ONL/Omnium temel makalesi kamuya açılmış gözüküyor. 2 Aralık ONL–QEC tam ikinci metninin ve 5 Aralık yeni kod raporunun hangi paragraflarının ne zaman herkese açık hâle geldiği, istem bazında tek tek doğrulanmadan Avrupa yenilik sonucu çıkarılamaz. ChatGPT'ye özel dosya yüklemek kamuya açıklamayla aynı şey değildir.
+
+## F. İktisadi değer: doğrulama olmadan fiyat değil, koşullu başabaş hesabı
+
+Önceki deneyde fark `Δp=0,04399−0,04016=0,00383` (bir işlem/deneme tanımı altında). Kurgusal olarak her bir hata için yeniden çalıştırma maliyeti `C` USD, yıllık aynı tür işlem sayısı `N`, ek işlem maliyeti `K` USD varsayılırsa:
+
+`Yıllık net yarar = N × 0,00383 × C − K`.
+
+ÖRNEK: `N=1.000.000`, `C=5 USD`, `K=5.000 USD` => `1.000.000 × .00383 × 5 − 5.000 = 14.150 USD` koşullu net yarar. Bu bir piyasa tahmini veya UST–ONL ürün geliri değildir: yüz binlerce deneme/hesap sözleşmesi, kazanımın gerçek ölçümde tekrarlanması, yeniden iş gereksinimi ve ücret modeli varsayımsaldır.
+
+| Bir başarısızlığın maliyeti | 5.000 USD ek yıllık masrafı kapatmak için en az operasyon |
+|---|---:|
+| 1 USD | 1.305.484 |
+| 5 USD | 261.097 |
+| 20 USD | 65.275 |
+
+Bir müşteriye ait somut hata maliyeti, mevcut kontrat/işlem hacmi ve hizmet gecikmesi yoksa sıfırdan gelir hesaplanamaz. Fikir patentlenmiş olsa bile ekonomik pazar otomatik oluşmaz.
+
+## G. Uygulama/IP önceliklendirmesi ve karar
+
+**Şu an geniş kapsamlı "UST–ONL kuantum hata düzeltme" patent başvurusu önerilmez.** Bu düzeydeki ana kavramlar önceden yayımlanmış veya genel matematiksel işlemlere dayanıyor. Teknik istem olarak gerçek donanım hedefli, ölçülebilir çözüm tasarımını çıkarmak daha savunulabilir:
+
+1. Düşük-bellekli gerçek zamanlı FPGA/ASIC üçlü adaptif ölçüm uygulaması, ancak aynı kalite seviyesindeki bilinen çözücülerden hız/güç/bellekte gösterilmiş avantaj varsa.
+2. Drift altında güvenli, kalibrasyonu ölçüme bağlı değiştiren ama yanlış önselin zararlı etkisini kontrol eden özgün ve test edilmiş çözümleme algoritması; mevcut ön çalışmalardan açıkça ayrılması şartıyla.
+3. Görülebilir zaman/yerel gürültü kestirimini üst-17 harmonik regularizasyonuyla yaparken cihaz verisinde başka düzenlileştiricilere karşı daha iyi genelleme ve hesap maliyeti gösterilmiş gerçekleştirim.
+
+**Yeni matematiksel tercih:** Kod tasarımında doğal MASTER17 kuplajlarıyla karışan `cos1,cos2` yerine doğrusal arka planda tam değişmez `cos3,sin3` çiftinin gürültü ve ölçüm açısından testi öncelikli olmalıdır. Bu bir işletimsel donanım başarısı değildir.
+
+**İlk somut adım:** Yenilik/istem taramasına patent vekilini dahil edip kamuya açıklama tarihleri ve özel teknik özellikler listesini yazılı tutmak; ardından uygun lisansla gerçek veri kıyaslamak. Yeni ve potansiyel patentlenebilir teknik ayrıntı çıkarsa başvuru öncesi halka açıklamayın. Yayın önceden yapılmış ve Avrupa kapsamı hedefleniyorsa vakit kaybetmeden profesyonel hukuki görüş alın.
+
+## H. Kaynak adresleri
+
+- Nature Willow: https://www.nature.com/articles/s41586-024-08449-y
+- Soft decoder APS 2026: https://journals.aps.org/apsos/abstract/10.1103/y9fh-4x6n
+- Nature reinforcement learning QEC: https://www.nature.com/articles/s41586-026-10759-2
+- Rayan: https://arxiv.org/abs/2607.08911
+- Rayan–Sundbo: https://arxiv.org/abs/2611.05526
+- Neural QEC Dec 2026: https://arxiv.org/abs/2612.02250
+- Quantum LDPC decoder: https://www.nature.com/articles/s41534-026-01292-1
+- Patent 1: https://patents.google.com/patent/EP4295281B1/en
+- Patent 2: https://patents.google.com/patent/EP4713851A1/en
+- Patent 3: https://patents.google.com/patent/US12614101B2/en
+- Patent 4: https://patents.google.com/patent/US20260127481A1/en
+- 6769 Kanun madde 82/84: https://www.wipo.int/wipolex/en/legislation/details/16609
+- EPO madde 55: https://www.epo.org/en/legal/epc/2020/a55.html
+- EPO sayısal buluş 2026: https://www.epo.org/en/news-events/in-focus/digital-innovations/patentability-digital-inventions
+- TürkPatent 2026 ücret: https://www.turkpatent.gov.tr/patent-islem-ucretleri
+- WIPO PCT: https://www.wipo.int/en/web/pct-system/filing/index
+
+**Genel hüküm:** Bilimsel yarar (kontrollü hesap) var; teknik gerçek-dünya yararı henüz bağımsız donanım testine bağlı; patentlenebilirliği genel teori için zayıf, henüz tanımlanacak özgün teknik gerçekleştirim için incelenebilir; ekonomik değer bu gerçekleştirim için eş kaynaklı performans ve maliyet verisiyle kurulmalı.

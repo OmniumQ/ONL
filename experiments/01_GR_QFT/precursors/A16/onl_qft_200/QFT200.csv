@@ -1,0 +1,201 @@
+﻿no,grup,konu,yontem,hesap,referans,olcekli_artik,tur,durum
+1,01 Görelilik ve kinematik,Lorentz faktörü,epsilon faktörleme / hızlılık,7.071067811865475e+24,7.071067811865475e+24,0.0,denetim,PASS
+2,01 Görelilik ve kinematik,Enerji-momentum kabuğu,"m=2,p=3",3.9999999999999982,4,4.440892098500626e-16,denetim,PASS
+3,01 Görelilik ve kinematik,Hızlılık bileşimi,tanh toplama,0.7615941559557649,0.7615941559557649,0.0,denetim,PASS
+4,01 Görelilik ve kinematik,Lorentz metriği,B^T eta B,"[[1.0000000000000002, -2.6248488122169576e-17], [-2.6248488122169576e-17, -1.0000000000000002]]","[[1, 0], [0, -1]]",2.220446049250313e-16,denetim,PASS
+5,01 Görelilik ve kinematik,Kütlesiz dispersiyon,"p=(1,2,2)",3.0,3,0.0,denetim,PASS
+6,01 Görelilik ve kinematik,Sonlu enerji kütle ailesi,m=M sqrt(eps),0.7071067811865476,0.7071067811865475,1.1102230246251565e-16,denetim,PASS
+7,01 Görelilik ve kinematik,Grup hızı,dE/dp,0.8320502943378437,0.8320502943378437,0.0,denetim,PASS
+8,01 Görelilik ve kinematik,İki cisim eşiği,s=(m1+m2)^2,25,25,0.0,denetim,PASS
+9,01 Görelilik ve kinematik,Källén fonksiyonu,faktörleme,7425,7425,0.0,denetim,PASS
+10,01 Görelilik ve kinematik,Göreli zaman,"tau=t/gamma, beta=.8",0.5999999999999999,0.6,1.1102230246251565e-16,denetim,PASS
+11,02 Schrödinger ve kuantum mekaniği,Schrödinger evrimi,matris üstel / Pauli kapalı form,"[[(0.8200706574998997-0.22542515580217184j), -0.5259920302050676j], [(-1.3324723834092107e-17-0.5259920302050677j), (0.8200706574998997+0.22542515580217184j)]]","[[(0.8200706574998996-0.22542515580217187j), -0.5259920302050677j], [-0.5259920302050677j, (0.8200706574998996+0.22542515580217187j)]]",1.1443916996305594e-16,denetim,PASS
+12,02 Schrödinger ve kuantum mekaniği,Born normu,üniter evrim,1.0,1,0.0,denetim,PASS
+13,02 Schrödinger ve kuantum mekaniği,Heisenberg denklemi,"komütatör i[H,Z]","[[0j, (-0-1.4j)], [1.4j, 0j]]","[[0j, -1.4j], [1.4j, 0j]]",0.0,denetim,PASS
+14,02 Schrödinger ve kuantum mekaniği,Ehrenfest,X Hamiltonyeni için Z türevi,-0.7436606770892367,-0.7436606770892367,0.0,denetim,PASS
+15,02 Schrödinger ve kuantum mekaniği,Robertson belirsizliği,"Z özdurumu, X/Y",1.0,1.0,0.0,denetim,PASS
+16,02 Schrödinger ve kuantum mekaniği,Von Neumann yoğunluk matrisi,saf durum iz,(1-2.384838874679669e-18j),1,2.384838874679669e-18,denetim,PASS
+17,02 Schrödinger ve kuantum mekaniği,Bileşik sistem kısmi iz,Bell durumu,"[[0.5, 0.0], [0.0, 0.5]]","[[0.5, 0.0], [0.0, 0.5]]",0.0,denetim,PASS
+18,02 Schrödinger ve kuantum mekaniği,Bell CHSH,"singlet yerine Phi+, X,Z ölçümleri",(2.82842712474619+0j),2.8284271247461903,1.570092458683775e-16,denetim,PASS
+19,02 Schrödinger ve kuantum mekaniği,Pauli cebiri,XY=iZ,"[[1j, 0j], [0j, -1j]]","[[1j, 0j], [0j, (-0-1j)]]",0.0,denetim,PASS
+20,02 Schrödinger ve kuantum mekaniği,Berry fazı,"katı açı yarısı, theta=pi/3",-1.5707963267948961,-1.5707963267948966,2.8271597168564594e-16,denetim,PASS
+21,03 Klein–Gordon ve klasik alan,Klein–Gordon,"m=4,k=3,omega=5",0.0,0,0.0,denetim,PASS
+22,03 Klein–Gordon ve klasik alan,Euler–Lagrange,V=phi²/2+phi⁴/4,10.0,10,0.0,denetim,PASS
+23,03 Klein–Gordon ve klasik alan,Noether enerji,osilatör q=cos t,0.5,0.5,0.0,denetim,PASS
+24,03 Klein–Gordon ve klasik alan,Noether U(1) akımı,kompleks düzlem dalgası j0=2omega|A|²,50.00000000000001,50,1.4210854715202004e-16,denetim,PASS
+25,03 Klein–Gordon ve klasik alan,Hamilton denklemleri,"qdot=p, pdot=-q","[0.955336489125606, -0.2955202066613396]","[0.955336489125606, -0.29552020666133955]",5.551115123125783e-17,denetim,PASS
+26,03 Klein–Gordon ve klasik alan,Kanonik enerji-momentum izi,"düzlem KG, t=x=0, phi=1,m=4; T trace=2m² phi² (+---)",32,32,0.0,denetim,PASS
+27,03 Klein–Gordon ve klasik alan,Alan kütle boyutu,d=4,1.0,1,0.0,denetim,PASS
+28,03 Klein–Gordon ve klasik alan,Kübik kuplaj boyutu,d=4,1,1,0.0,denetim,PASS
+29,03 Klein–Gordon ve klasik alan,Kuartik kuplaj boyutu,d=4,0,0,0.0,denetim,PASS
+30,03 Klein–Gordon ve klasik alan,Derrick ölçekleme,"3B E(lambda)=lambda^-1 T+lambda^-3 V, T=V=1",-4.0,-4,0.0,denetim,PASS
+31,"04 Dirac, Weyl ve spinor",Clifford cebiri,16 anti-komütatör,"[[[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]]]",0,0.0,denetim,PASS
+32,"04 Dirac, Weyl ve spinor",Kiral gamma5,gamma5^2,"[[(1+0j), 0j, 0j, 0j], [0j, (1+0j), 0j, 0j], [0j, 0j, (1+0j), 0j], [0j, 0j, 0j, (1+0j)]]","[[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]",0.0,denetim,PASS
+33,"04 Dirac, Weyl ve spinor",Kiral anti-komütasyon,gamma5 gamma_mu,"[[[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]], [[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]]]",0,0.0,denetim,PASS
+34,"04 Dirac, Weyl ve spinor",Weyl projektörleri,P_L+P_R,"[[(1+0j), 0j, 0j, 0j], [0j, (1+0j), 0j, 0j], [0j, 0j, (1+0j), 0j], [0j, 0j, 0j, (1+0j)]]","[[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]",0.0,denetim,PASS
+35,"04 Dirac, Weyl ve spinor",Kiral projektör ortogonalliği,P_L P_R,"[[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]]",0,0.0,denetim,PASS
+36,"04 Dirac, Weyl ve spinor",Dirac kabuğu,slash p squared,"[[(16+0j), 0j, 0j, 0j], [0j, (16+0j), 0j, 0j], [0j, 0j, (16+0j), 0j], [0j, 0j, 0j, (16+0j)]]","[[16.0, 0.0, 0.0, 0.0], [0.0, 16.0, 0.0, 0.0], [0.0, 0.0, 16.0, 0.0], [0.0, 0.0, 0.0, 16.0]]",0.0,denetim,PASS
+37,"04 Dirac, Weyl ve spinor",Dirac propagatör payı,(slash p-m)(slash p+m),"[[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]]",0,0.0,denetim,PASS
+38,"04 Dirac, Weyl ve spinor",Dirac iz özdeşliği,Tr gamma_mu gamma_nu,"[[(4+0j), 0j, 0j, 0j], [0j, (-4+0j), 0j, 0j], [0j, 0j, (-4+0j), 0j], [0j, 0j, 0j, (-4+0j)]]","[[4, 0, 0, 0], [0, -4, 0, 0], [0, 0, -4, 0], [0, 0, 0, -4]]",0.0,denetim,PASS
+39,"04 Dirac, Weyl ve spinor",Spinor Lorentz dönüşümü,boost gamma0,"[[(1.337434946304845+0j), 0j, 0j, (0.8881059821876233+0j)], [0j, (1.337434946304845+0j), (0.8881059821876233+0j), 0j], [0j, (-0.8881059821876233+0j), (-1.337434946304845+0j), 0j], [(-0.8881059821876233+0j), 0j, 0j, (-1.337434946304845+0j)]]","[[(1.3374349463048447+0j), 0j, 0j, (0.888105982187623+0j)], [0j, (1.3374349463048447+0j), (0.888105982187623+0j), 0j], [0j, (-0.888105982187623+0j), (-1.3374349463048447+0j), 0j], [(-0.888105982187623+0j), 0j, 0j, (-1.3374349463048447+0j)]]",1.6602273294750603e-16,denetim,PASS
+40,"04 Dirac, Weyl ve spinor",Dirac Hamiltonyeni,Hermitiklik,"[[(4-0j), -0j, -0j, (3-0j)], [-0j, (4-0j), (3-0j), -0j], [-0j, (3-0j), (-4-0j), -0j], [(3-0j), -0j, -0j, (-4-0j)]]","[[(4+0j), 0j, 0j, (3+0j)], [0j, (4+0j), (3+0j), 0j], [0j, (3+0j), (-4+0j), 0j], [(3+0j), 0j, 0j, (-4+0j)]]",0.0,denetim,PASS
+41,05 Kanonik kuantizasyon ve Fock,CCR kesim sınırı,"[a,a†]","[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0000000000000004, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.9999999999999991, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0000000000000004, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0000000000000009, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.9999999999999982, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0000000000000018, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0000000000000009, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.9999999999999982, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0000000000000018, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.9999999999999982, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.9999999999999982, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0000000000000018, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0000000000000018, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -15.000000000000002]]","[[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -15]]",1.1842378929335003e-16,denetim,PASS
+42,05 Kanonik kuantizasyon ve Fock,Sayı operatörü,Fock spektrumu,"[0.0, 1.0, 2.0000000000000004, 2.9999999999999996, 4.0, 5.000000000000001, 5.999999999999999, 7.000000000000001, 8.000000000000002, 9.0, 10.000000000000002, 11.0, 11.999999999999998, 12.999999999999998, 14.0, 15.000000000000002]","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",1.1842378929335003e-16,denetim,PASS
+43,05 Kanonik kuantizasyon ve Fock,Yok etme operatörü,a|4>,"[0.0, 0.0, 0.0, 2.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]","[0.0, 0.0, 0.0, 2.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",0.0,denetim,PASS
+44,05 Kanonik kuantizasyon ve Fock,Yaratma operatörü,a†|4>,"[0.0, 0.0, 0.0, 0.0, 0.0, 2.23606797749979, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]","[0.0, 0.0, 0.0, 0.0, 0.0, 2.23606797749979, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]",0.0,denetim,PASS
+45,05 Kanonik kuantizasyon ve Fock,Vakum varyansı,q²,0.4999999999999999,0.5,1.1102230246251565e-16,denetim,PASS
+46,05 Kanonik kuantizasyon ve Fock,Vakum dördüncü moment,Wick,0.7499999999999998,0.75,2.220446049250313e-16,denetim,PASS
+47,05 Kanonik kuantizasyon ve Fock,Fermiyon CAR,c c†+c† c,"[[1, 0], [0, 1]]","[[1.0, 0.0], [0.0, 1.0]]",0.0,denetim,PASS
+48,05 Kanonik kuantizasyon ve Fock,Jordan–Wigner antikomütasyon,iki mod,"[[0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j]]",0,0.0,denetim,PASS
+49,05 Kanonik kuantizasyon ve Fock,Bose dağılımı,"beta omega=1, toplam",0.5819767068693265,0.5819767068693263,1.1102230246251565e-16,denetim,PASS
+50,05 Kanonik kuantizasyon ve Fock,Fermi dağılımı,beta omega=1,0.2689414213699951,0.2689414213699951,0.0,denetim,PASS
+51,06 Propagatörler ve Green fonksiyonları,Öklid skaler propagatör,Schwinger parametresi,0.20000000000000004,0.2,2.7755575615628914e-17,denetim,PASS
+52,06 Propagatörler ve Green fonksiyonları,Yukawa Green fonksiyonu,"3B radyal Helmholtz r=2,m=1",-8.929588994392773e-103,0,8.929588994392773e-103,denetim,PASS
+53,06 Propagatörler ve Green fonksiyonları,Retarded osilatör Green,"t>0, G sin(omega t)/omega",0.0,0,0.0,denetim,PASS
+54,06 Propagatörler ve Green fonksiyonları,Feynman i epsilon,kompleks payda,(0.3333296296707814-0.0011110987655692714j),(0.33332962967078145-0.0011110987655692714j),5.551115123125783e-17,denetim,PASS
+55,06 Propagatörler ve Green fonksiyonları,Källén–Lehmann pozitif spektrum,iki kutup ağırlığı,1.0,1,0.0,denetim,PASS
+56,06 Propagatörler ve Green fonksiyonları,Spektral UV limiti,"k²G, k=1e5",0.99999999981,1,1.900000157206705e-10,denetim,PASS
+57,06 Propagatörler ve Green fonksiyonları,Euclidean 4B propagatör,"mK1(mr)/(4pi²r), Schwinger integral",0.01524648825163523,0.015246488251616222,1.9009099849753852e-14,denetim,PASS
+58,06 Propagatörler ve Green fonksiyonları,Wick rotasyonu örneği,tek frekans Öklid integral,0.24999999999999947,0.25,5.273559366969494e-16,denetim,PASS
+59,06 Propagatörler ve Green fonksiyonları,Hayalet kutup,1/[p²(1+p²/M²)] ayrıştırma,0.19047619047619047,0.19047619047619047,0.0,denetim,PASS
+60,06 Propagatörler ve Green fonksiyonları,Etkileşen tam spektral yoğunluk,Nonperturbatif fiziksel spektrum hesaplanmadı,,,,açık,OPEN
+61,"07 Dyson, Wick ve saçılma",Dyson serisi,"sabit H, 20 terim","[[(0.955336489125606+0j), -0.29552020666133955j], [-0.29552020666133955j, (0.955336489125606+0j)]]","[[(0.955336489125606+0j), -0.29552020666133966j], [-0.2955202066613396j, (0.955336489125606+0j)]]",1.1102230246251565e-16,denetim,PASS
+62,"07 Dyson, Wick ve saçılma",Wick altıncı moment,vakum q,1.8749999999999993,1.875,3.552713678800501e-16,denetim,PASS
+63,"07 Dyson, Wick ve saçılma",Wick sekizinci moment,vakum q,6.5624999999999964,6.5625,5.413658939124573e-16,denetim,PASS
+64,"07 Dyson, Wick ve saçılma",Bağlı dördüncü kümülant,Gauss vakum,1.1102230246251565e-16,0,1.1102230246251565e-16,denetim,PASS
+65,"07 Dyson, Wick ve saçılma",S-matris üniterliği,iki kanal,"[[(1.0000000000000002+2.384838874679668e-18j), (-3.4950275038519646e-17+9.413054635655542e-17j)], [(-3.4950275038519646e-17-9.713427430287655e-17j), (1-2.3848388746796685e-18j)]]","[[1.0, 0.0], [0.0, 1.0]]",2.220574115691062e-16,denetim,PASS
+66,"07 Dyson, Wick ve saçılma",Optik teorem,sonlu üniter S=I+iT,"[[(0.3598586850002006+0j), (1.3324723834092107e-17-1.1102230246251565e-16j)], [(1.3324723834092107e-17+1.1102230246251565e-16j), (0.3598586850002006+0j)]]","[[(0.3598586850002007-2.384838874679668e-18j), (-2.4023060002891145e-17-1.3888028159639104e-17j)], [(-2.4023060002891145e-17+1.689175610596023e-17j), (0.3598586850002005+2.3848388746796685e-18j)]]",1.1104791353526862e-16,denetim,PASS
+67,"07 Dyson, Wick ve saçılma",Mandelstam özdeşliği,"eşit kütle m=1,s=16,t=-3,u=-9",4,4,0.0,denetim,PASS
+68,"07 Dyson, Wick ve saçılma",İki cisim faz uzayı,"s=16,m=1, beta",0.8660254037844386,0.8660254037844386,0.0,denetim,PASS
+69,"07 Dyson, Wick ve saçılma",Phi4 ağaç seviyesi tesir kesiti,"özdeş son durum, lambda=.1,s=16; sigma=lambda²/(32pi s)",6.216989964527163e-06,,,formül değerlendirme,EVAL
+70,"07 Dyson, Wick ve saçılma",LSZ indirgeme genel ispatı,etkileşen tam asimptotik durumlar inşa edilmedi,,,,açık,OPEN
+71,08 Ayar alanları ve Maxwell,Saf ayar Maxwell,F_tx,0.0,0,0.0,denetim,PASS
+72,08 Ayar alanları ve Maxwell,Maxwell dalga denklemi,A_y=cos(t-x),0.0,0,0.0,denetim,PASS
+73,08 Ayar alanları ve Maxwell,Gauss yasası vakum,"E_y=sin(t-x), div E",0,0,0.0,denetim,PASS
+74,08 Ayar alanları ve Maxwell,Elektromanyetik invariant F²,düzlem dalga E=B=2,0,0,0.0,denetim,PASS
+75,08 Ayar alanları ve Maxwell,Elektromanyetik Poynting,"E=(0,2,0),B=(0,0,2)","[4, 0, 0]","[4, 0, 0]",0.0,denetim,PASS
+76,08 Ayar alanları ve Maxwell,U(1) bağlantı dönüşümü,"D(e^i chi psi) / e^i chi, sembolik",0j,0,0.0,denetim,PASS
+77,08 Ayar alanları ve Maxwell,SU(2) Lie cebiri,"[T1,T2]=iT3","[[0.5j, 0j], [0j, -0.5j]]","[[0.5j, 0j], [0j, (-0-0.5j)]]",0.0,denetim,PASS
+78,08 Ayar alanları ve Maxwell,Wilson döngüsü U(1),"kapalı saf ayar fazı, 0→1→2→0",(1+0j),1,0.0,denetim,PASS
+79,08 Ayar alanları ve Maxwell,Öklid ayar Laplasyeni örneği,Öklid Laplasyeninin x türevi,8.0,8,0.0,denetim,PASS
+80,08 Ayar alanları ve Maxwell,BRST genel kohomoloji,etkileşen non-Abel ghost sektörü hesaplanmadı,,,,açık,OPEN
+81,09 QED ve ince yapı,İnce yapı sabiti,e=sqrt(4pi alpha),0.007297352564331425,0.0072973525643314245,8.673617379884035e-19,denetim,PASS
+82,09 QED ve ince yapı,Schwinger anomalisi,a_e bir ilmek alpha/(2pi),0.0011614097320976644,,,formül değerlendirme,EVAL
+83,09 QED ve ince yapı,Bohr bağlanma enerjisi,"sonsuz proton kütlesi, eV",-13.605693104542366,,,formül değerlendirme,EVAL
+84,09 QED ve ince yapı,Dirac hidrojen 1s,"E-m, kararlı fark eV",-13.605874239761752,,,formül değerlendirme,EVAL
+85,09 QED ve ince yapı,Hidrojen 2p ince ayrımı,öncü m alpha^4/32 eV,4.528259912642475e-05,,,formül değerlendirme,EVAL
+86,09 QED ve ince yapı,Lamb kayması öncü log,"2s ölçek, tam tahmin değil eV",5.5202930970766024e-06,,,formül değerlendirme,EVAL
+87,09 QED ve ince yapı,Thomson tesir kesiti,"doğal birim, r_e=alpha/m",0.0017084774383267923,0.0017084774383267923,0.0,denetim,PASS
+88,09 QED ve ince yapı,Compton indirgenmiş dalga boyu kayması,"theta=pi/2, lambda=1/m",1.9569511835591835,1.9569511835591835,0.0,denetim,PASS
+89,09 QED ve ince yapı,Ward ağaç örneği,qslash=S^-1(p+q)-S^-1(p),"[[0j, 0j, 0j, (1+0j)], [0j, 0j, (1+0j), 0j], [0j, (-1+0j), 0j, 0j], [(-1+0j), 0j, 0j, 0j]]","[[0j, 0j, 0j, (1+0j)], [0j, 0j, (1+0j), 0j], [(-0+0j), (-1+0j), 0j, 0j], [(-1+0j), (-0+0j), 0j, 0j]]",0.0,denetim,PASS
+90,09 QED ve ince yapı,Tam QED Lamb ve g-2,"yüksek ilmekler, recoil, proton yapısı dahil değil",,,,açık,OPEN
+91,10 Düzenlileştirme ve renormalizasyon,Kesme tadpole,"4B Öklid radyal integral, L=10,m=1",0.6040318056759615,0.6040318056759615,0.0,denetim,PASS
+92,10 Düzenlileştirme ve renormalizasyon,Logaritmik bubble,"4B Öklid, sıfır momentum, L=10",0.02295571686325744,0.022955716863257442,3.469446951953614e-18,denetim,PASS
+93,10 Düzenlileştirme ve renormalizasyon,Feynman parametreleri,1/(AB),0.09999999999999999,0.1,1.3877787807814457e-17,denetim,PASS
+94,10 Düzenlileştirme ve renormalizasyon,DR gamma fonksiyonu,"d=4-2eps; eps=.1, iki yayıcı",9.513507698668732,9.513507698668732,0.0,denetim,PASS
+95,10 Düzenlileştirme ve renormalizasyon,MS-bar kutup katsayısı,eps Gamma(eps) eps=1e-8,0.9999999942278435,1,5.772156530525763e-09,denetim,PASS
+96,10 Düzenlileştirme ve renormalizasyon,Pauli–Villars farkı,iki kütle ayrıştırma,0.24029126213592233,0.24029126213592233,0.0,denetim,PASS
+97,10 Düzenlileştirme ve renormalizasyon,BPHZ Taylor çıkarma örneği,"log(1+x)-x, ikinci mertebe",-0.5,-0.5,0.0,denetim,PASS
+98,10 Düzenlileştirme ve renormalizasyon,Alan yeniden normalizasyonu,phi=Z^1/2 phi_R,5.999999999999999,6,1.4802973661668753e-16,denetim,PASS
+99,10 Düzenlileştirme ve renormalizasyon,Renormalizasyon ölçeği bileşimi,log mu2/mu0,2.3025850929940455,2.302585092994046,1.928654933106574e-16,denetim,PASS
+100,10 Düzenlileştirme ve renormalizasyon,Tüm ilmek renormalizasyonu,genel BPHZ/Slavnov–Taylor ispatı yok,,,,açık,OPEN
+101,"11 RG, EFT ve doğalılık",Phi4 beta fonksiyonu,tek ilmek d lambda/d ln mu,0.00019142914280532644,0.00019142914280532644,0.0,denetim,PASS
+102,"11 RG, EFT ve doğalılık",QED beta fonksiyonu,"tek Dirac yük, alpha akışı",1.1370610986363174e-05,1.1370610986363175e-05,1.6940658945086007e-21,denetim,PASS
+103,"11 RG, EFT ve doğalılık",QCD beta0,"Nc=3,nf=5",7.666666666666666,7.666666666666667,1.1584935909132068e-16,denetim,PASS
+104,"11 RG, EFT ve doğalılık",QCD bir ilmek akış,"nf=5 sabit, alpha_s(MZ)=.118, mu=1TeV",0.08774449316678627,,,formül değerlendirme,EVAL
+105,"11 RG, EFT ve doğalılık",EFT ağır propagatör,"p²/M²=.01, geometrik seri",0.009900990099009901,0.0099009901,9.900986280841906e-13,denetim,PASS
+106,"11 RG, EFT ve doğalılık",Schur tamamlayıcısı,"iki skaler, g=.4,M²=4,p²=1",0.508130081300813,0.508130081300813,0.0,denetim,PASS
+107,"11 RG, EFT ve doğalılık",Ağır eşik hassasiyeti,"g=.1, M=1e6 GeV; |delta m²| g M²/(32pi²)",316628698.88230556,,,formül değerlendirme,EVAL
+108,"11 RG, EFT ve doğalılık",Büyük terim iptali,"kesin kaynak farkı, 1e40+1-1e40",1.0,1,0.0,denetim,PASS
+109,"11 RG, EFT ve doğalılık",Wilson boyut sayımı,"phi^6, d=4",-2,-2,0.0,denetim,PASS
+110,"11 RG, EFT ve doğalılık",Higgs doğalılık çözümü,kaynak aritmetiği fiziksel eşik düzeltmesini iptal etmez,,,,açık,OPEN
+111,12 Yang–Mills ve QCD,SU(3) jeneratör normu,Tr Ta Tb,"[[(0.5+0j), 0j, 0j, 0j, 0j, 0j, 0j, 0j], [0j, (0.5+0j), 0j, 0j, 0j, 0j, 0j, 0j], [0j, 0j, (0.5+0j), 0j, 0j, 0j, 0j, 0j], [0j, 0j, 0j, (0.5+0j), 0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j, (0.5+0j), 0j, 0j, 0j], [0j, 0j, 0j, 0j, 0j, (0.5+0j), 0j, 0j], [0j, 0j, 0j, 0j, 0j, 0j, (0.5+0j), 0j], [0j, 0j, 0j, 0j, 0j, 0j, 0j, (0.5000000000000001+0j)]]","[[0.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.5, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.5, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.5, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.5, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.5, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.5]]",1.1102230246251565e-16,denetim,PASS
+112,12 Yang–Mills ve QCD,SU(3) Casimir CF,sum Ta²,"[[(1.3333333333333333+0j), 0j, 0j], [0j, (1.3333333333333333+0j), 0j], [0j, 0j, (1.3333333333333335+0j)]]","[[1.3333333333333333, 0.0, 0.0], [0.0, 1.3333333333333333, 0.0], [0.0, 0.0, 1.3333333333333333]]",1.6653345369377348e-16,denetim,PASS
+113,12 Yang–Mills ve QCD,SU(3) komütatör,"[T1,T2]","[[0.5j, 0j, 0j], [0j, -0.5j, 0j], [0j, 0j, 0j]]","[[0.5j, 0j, 0j], [0j, (-0-0.5j), 0j], [0j, 0j, 0j]]",0.0,denetim,PASS
+114,12 Yang–Mills ve QCD,Jacobi özdeşliği,3 jeneratör,"[[0j, 0j, 0j], [0j, 0j, 0j], [0j, 0j, 0j]]",0,0.0,denetim,PASS
+115,12 Yang–Mills ve QCD,Non-Abel alan şiddeti,"sabit A1=T1,A2=T2, g=1","[[(0.5-0j), -0j, -0j], [-0j, (-0.5+0j), -0j], [-0j, -0j, -0j]]","[[0.5, 0.0, 0.0], [0.0, -0.5, 0.0], [0.0, 0.0, 0.0]]",0.0,denetim,PASS
+116,12 Yang–Mills ve QCD,Ayar kovaryansı,F→UFU†,(0.5+0j),0.5,0.0,denetim,PASS
+117,12 Yang–Mills ve QCD,Renk tekil durumu,"T⊗I-I⊗T^T, delta_ij","[[0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j], [0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j, 0j]]",0,0.0,denetim,PASS
+118,12 Yang–Mills ve QCD,Asimptotik özgürlük,"nf=6,beta0",7,,,formül değerlendirme,EVAL
+119,12 Yang–Mills ve QCD,QCD hapsolma,tam Wilson alan yasası/süreklilik limiti yok,,,,açık,OPEN
+120,12 Yang–Mills ve QCD,Yang–Mills kütle aralığı,çözülmemiş genel problem,,,,açık,OPEN
+121,13 Elektrozayıf ve Standart Model,Ayar grubu boyutu,SU3+SU2+U1,12,12,0.0,denetim,PASS
+122,13 Elektrozayıf ve Standart Model,W bozonu ağaç kütlesi,g v/2,79.95,79.95,0.0,denetim,PASS
+123,13 Elektrozayıf ve Standart Model,Z ve foton kütle matrisi,özdeğerler,"[0.0, 8245.305]","[0.0, 8245.304999999998]",2.2060911070552962e-16,denetim,PASS
+124,13 Elektrozayıf ve Standart Model,Weinberg açısı,mW/mZ,0.8804710999221753,0.8804710999221753,0.0,denetim,PASS
+125,13 Elektrozayıf ve Standart Model,Elektrik yükü,g sin theta=gp cos theta,0.30816488497276134,0.30816488497276134,0.0,denetim,PASS
+126,13 Elektrozayıf ve Standart Model,Higgs potansiyeli minimumu,"V=-mu² h²/2+lambda h⁴/4, mu²=lambda v²",2.3283064365386963e-10,0,2.3283064365386963e-10,denetim,PASS
+127,13 Elektrozayıf ve Standart Model,Higgs kütlesi,V ikinci türev,15734.160000000002,15734.16,1.1560765897549386e-16,denetim,PASS
+128,13 Elektrozayıf ve Standart Model,Yukawa kütlesi,y_e=sqrt2 m/v,0.00051099895,0.00051099895,0.0,denetim,PASS
+129,13 Elektrozayıf ve Standart Model,Anomali U(1)^3,bir SM jenerasyon sol Weyl,2.220446049250313e-16,0,2.220446049250313e-16,denetim,PASS
+130,13 Elektrozayıf ve Standart Model,Karışık gravitasyon U(1) anomalisi,bir jenerasyon,0.0,0,0.0,denetim,PASS
+131,14 Parçacık fenomenolojisi,CKM iki aile örneği,üniter Cabibbo,"[[1.0000000000000002, 1.3207795828601942e-17], [1.3207795828601942e-17, 1.0]]","[[1.0, 0.0], [0.0, 1.0]]",2.220446049250313e-16,denetim,PASS
+132,14 Parçacık fenomenolojisi,Nötrino iki tat salınımı,Paa+Pab,1.0,1,0.0,denetim,PASS
+133,14 Parçacık fenomenolojisi,Muon bozunması,"ağaç seviyesi Gamma=GF²m^5/(192pi³), GeV",3.009178560994023e-19,,,formül değerlendirme,EVAL
+134,14 Parçacık fenomenolojisi,Breit–Wigner tepe,"s=M², M=2,Gamma=.1",24.999999999999996,25,1.4210854715202004e-16,denetim,PASS
+135,14 Parçacık fenomenolojisi,Eşik hız faktörü,E_cm=2m(1+eps),1.4142135623730951,1.4142135623730951,0.0,denetim,PASS
+136,14 Parçacık fenomenolojisi,Proton elektron oranı,referans yaklaşık MeV kütleleri,1836.1526734252586,,,formül değerlendirme,EVAL
+137,14 Parçacık fenomenolojisi,Proton yük yarıçapı,form faktörü verisi yok,,,,açık,OPEN
+138,14 Parçacık fenomenolojisi,Nötron ömrü,hadronik aksiyal kuplaj ve düzeltmeler hesaplanmadı,,,,açık,OPEN
+139,14 Parçacık fenomenolojisi,LHC pp çarpışma verisi,"PDF seti, olay verisi ve dedektör simülasyonu yok",,,,açık,OPEN
+140,14 Parçacık fenomenolojisi,Karanlık madde EFT fenomenolojisi,Wilson katsayıları ve veri yok,,,,açık,OPEN
+141,15 Eğri uzay-zaman QFT,Konformal KG modu,"m=0,xi=1/6 düz FLRW: omega²=k²",4.0,4,0.0,denetim,PASS
+142,15 Eğri uzay-zaman QFT,DeWitt a0,tek skaler birim,1,1,0.0,denetim,PASS
+143,15 Eğri uzay-zaman QFT,DeWitt a1,"xi=1/6, R=12",0.0,0,0.0,denetim,PASS
+144,15 Eğri uzay-zaman QFT,DeWitt a2 sabit eğrilik,"de Sitter H=1,xi=1/6; (Riem²-Ric²)/180",-0.06666666666666667,-0.06666666666666667,0.0,denetim,PASS
+145,15 Eğri uzay-zaman QFT,Unruh sıcaklığı,a=2pi doğal birim,1.0,1,0.0,denetim,PASS
+146,15 Eğri uzay-zaman QFT,Hawking sıcaklığı,Schwarzschild M=2,0.019894367886486918,0.019894367886486918,0.0,denetim,PASS
+147,15 Eğri uzay-zaman QFT,Bekenstein entropisi,"M=2,A=16pi M²",50.26548245743669,50.26548245743669,0.0,denetim,PASS
+148,15 Eğri uzay-zaman QFT,Bogoliubov normalizasyonu,ani omega 1→2,0.9999999999999998,1,2.220446049250313e-16,denetim,PASS
+149,15 Eğri uzay-zaman QFT,Off-shell adyabatik renormalizasyon,ARP genel dördüncü mertebe tensör hesabı yok,,,,açık,OPEN
+150,15 Eğri uzay-zaman QFT,Yarı klasik geri tepme,kovaryant renormalize T_mu nu ve Einstein çözümü yok,,,,açık,OPEN
+151,16 Termal ve istatistiksel QFT,KMS osilatör oranı,n/(n+1)=e^-beta omega,0.13533528323661267,0.1353352832366127,2.7755575615628914e-17,denetim,PASS
+152,16 Termal ve istatistiksel QFT,Matsubara bozon,"n=3,T=.5",9.42477796076938,9.42477796076938,0.0,denetim,PASS
+153,16 Termal ve istatistiksel QFT,Matsubara fermiyon,"n=3,T=.5",10.995574287564276,10.995574287564276,0.0,denetim,PASS
+154,16 Termal ve istatistiksel QFT,Stefan–Boltzmann,tek kütlesiz reel skaler T=1,0.32898681336964536,0.32898681336964525,1.1102230246251565e-16,denetim,PASS
+155,16 Termal ve istatistiksel QFT,Radyasyon basıncı,p=rho/3,0.10966227112321508,0.10966227112321508,0.0,denetim,PASS
+156,16 Termal ve istatistiksel QFT,Termal fermiyon enerji,"tek serbestlik, T=1",0.2878634616984397,0.28786346169843957,1.1102230246251565e-16,denetim,PASS
+157,16 Termal ve istatistiksel QFT,Termal entropi,s=(rho+p)/T,0.43864908449286033,0.43864908449286033,0.0,denetim,PASS
+158,16 Termal ve istatistiksel QFT,Bose partition,omega beta=1,0.9595173756674712,0.9595173756674719,6.661338147750939e-16,denetim,PASS
+159,16 Termal ve istatistiksel QFT,Termal skaler kütle,"phi4 lambda=.1,T=2, öncü lambda T²/24",0.016666666666666666,,,formül değerlendirme,EVAL
+160,16 Termal ve istatistiksel QFT,Sonlu sıcaklık QCD geçişi,nonperturbatif lattice ve continuum extrapolasyonu yok,,,,açık,OPEN
+161,"17 Topoloji, anomaliler ve teoremler",Sarma sayısı,U(1) winding n=3,2.9999999999999996,3,1.4802973661668753e-16,denetim,PASS
+162,"17 Topoloji, anomaliler ve teoremler",Hopf sınıfı örneği,derece 2×3 precomposition,6,6,0.0,denetim,PASS
+163,"17 Topoloji, anomaliler ve teoremler",Aharonov–Bohm fazı,flux=2pi/e,(1-2.4492935982947064e-16j),1,2.4492935982947064e-16,denetim,PASS
+164,"17 Topoloji, anomaliler ve teoremler",Instanton eylemi ölçeği,"SU2 Q=1,g=1",78.95683520871486,78.95683520871486,0.0,denetim,PASS
+165,"17 Topoloji, anomaliler ve teoremler",ABJ iz yapısı,Tr gamma5 gamma0 gamma1 gamma2 gamma3,-4j,(-0-4j),0.0,denetim,PASS
+166,"17 Topoloji, anomaliler ve teoremler",Derrick Skyrme ölçek dengesi,"E(lambda)=lambda^-1+lambda, dE/dlambda(1)",0.0,0,0.0,denetim,PASS
+167,"17 Topoloji, anomaliler ve teoremler",CPT genel teoremi,Wightman aksiyomlarından genel ispat değil,,,,açık,OPEN
+168,"17 Topoloji, anomaliler ve teoremler",Spin-istatistik ve Finkelstein–Rubinstein,genel topolojik kuantizasyon ispatı yok,,,,açık,OPEN
+169,"17 Topoloji, anomaliler ve teoremler",Weinberg–Witten teoremi,hipotezleri ve tam ispat yeniden türetilmedi,,,,açık,OPEN
+170,"17 Topoloji, anomaliler ve teoremler",Weinberg kozmolojik sabit no-go,genel teorem ve kaçış koşulları çözülmedi,,,,açık,OPEN
+171,"18 Kafes, açık sistemler ve sayısal yöntemler",Kafes dispersiyonu,4 sin²(kh/2)/h²,0.08999993250002024,0.09,6.749997975841193e-08,denetim,PASS
+172,"18 Kafes, açık sistemler ve sayısal yöntemler",Kafes Fourier Laplasyeni,periyodik N=8,"[-6.591949208711867e-17, 0.5857864376269037, 0.5857864376269042, 1.9999999999999987, 1.9999999999999996, 3.4142135623730945, 3.414213562373095, 4.0]","[0.0, 0.585786437626905, 0.5857864376269053, 1.9999999999999996, 2.0000000000000004, 3.414213562373095, 3.414213562373095, 4.0]",3.0531133177191805e-16,denetim,PASS
+173,"18 Kafes, açık sistemler ve sayısal yöntemler",Trotter birinci mertebe,"dt=1e-5, X+Z","[[(0.9999999999-9.999999999333333e-06j), (9.999999999666667e-11-9.999999999333333e-06j)], [(-9.999999999666667e-11-9.999999999333333e-06j), (0.9999999999+9.999999999333333e-06j)]]","[[(0.9999999999-9.999999999666668e-06j), (6.462348535570529e-27-9.999999999666668e-06j)], [(-1.0155666148585197e-26-9.999999999666666e-06j), (0.9999999999+9.999999999666668e-06j)]]",9.999999999722221e-11,denetim,PASS
+174,"18 Kafes, açık sistemler ve sayısal yöntemler",Strang ikinci mertebe,dt=.001,"[[(0.9999990000003335-0.0009999998333333417j), (1.2703156658538887e-23-0.0009999993333334666j)], [(2.3734660630894562e-23-0.0009999993333334666j), (0.9999990000003335+0.0009999998333333417j)]]","[[(0.9999990000001666-0.0009999996666667j), -0.0009999996666667j], [(6.783796556338429e-24-0.0009999996666667j), (0.9999990000001666+0.0009999996666667j)]]",3.333332334112815e-10,denetim,PASS
+175,"18 Kafes, açık sistemler ve sayısal yöntemler",Kraus CPTP,amplitude damping p=.2,"[[1.0, 0.0], [0.0, 1.0]]","[[1.0, 0.0], [0.0, 1.0]]",0.0,denetim,PASS
+176,"18 Kafes, açık sistemler ve sayısal yöntemler",Lindblad iz korunumu,"L=sigma-, rho=|1><1|",0,0,0.0,denetim,PASS
+177,"18 Kafes, açık sistemler ve sayısal yöntemler",Dephasing kanal,"p=.1, offdiag",0.4,0.4,0.0,denetim,PASS
+178,"18 Kafes, açık sistemler ve sayısal yöntemler",Choi pozitiflik,dephasing ağırlıkları,"[0.0, 0.0, 0.19999999999999996, 1.8]","[0.0, 0.0, 0.2, 1.8]",3.0839528461809905e-17,denetim,PASS
+179,"18 Kafes, açık sistemler ve sayısal yöntemler",Projeksiyon bilgi kaybı,"P=|0><0|, A=B=X","[[(1+0j), 0j], [0j, 0j]]","[[1, 0], [0, 0]]",0.0,denetim,PASS
+180,"18 Kafes, açık sistemler ve sayısal yöntemler",Lattice QCD continuum,"tam Monte Carlo, fermiyon determinantı yok",,,,açık,OPEN
+181,19 Dinamik kuplaj ve nonlineer alan,İki alan kütle karışımı,"m1²=1,m2²=4,g=.5","[0.9188611699158102, 4.08113883008419]","[0.9188611699158102, 4.08113883008419]",0.0,denetim,PASS
+182,19 Dinamik kuplaj ve nonlineer alan,Kritik kuplaj,g=2,"[0.0, 5.0]","[0, 5]",0.0,denetim,PASS
+183,19 Dinamik kuplaj ve nonlineer alan,Tachyonik özdeğer,g=2.1,-0.08069758011278816,-0.08069758011278827,1.1102230246251565e-16,denetim,PASS
+184,19 Dinamik kuplaj ve nonlineer alan,Duffing enerji,"q=1,p=.2,lambda=.5",0.645,0.645,0.0,denetim,PASS
+185,19 Dinamik kuplaj ve nonlineer alan,Hartree etkin kütle,"lambda=.5, var=.3, V=lambda phi^4/4",1.45,1.45,0.0,denetim,PASS
+186,19 Dinamik kuplaj ve nonlineer alan,Yüksek frekans türev ortalaması,F=cos s+.4cos2s,0.8200000000000002,0.82,2.220446049250313e-16,denetim,PASS
+187,19 Dinamik kuplaj ve nonlineer alan,Aynı anda doğrusal/nonlinear profil,"F=cos s+.4cos2s, ortalama küp",0.2999999999999999,0.3,1.1102230246251565e-16,denetim,PASS
+188,19 Dinamik kuplaj ve nonlineer alan,Magnus sıralama,"[X,Z]","[[0j, (-2+0j)], [(2+0j), 0j]]","[[-0j, (-2+0j)], [(2-0j), -0j]]",0.0,denetim,PASS
+189,19 Dinamik kuplaj ve nonlineer alan,Zamana bağlı baz bağlantısı,"U=e^-i theta Y/2, theta dot=2, H=0","[[(-0+0j), 1j], [(-0-1j), (-0+0j)]]","[[(-0-0j), 1j], [(-0-1j), (-0-0j)]]",0.0,denetim,PASS
+190,19 Dinamik kuplaj ve nonlineer alan,Geri besleme kararlılık örneği,"x_dot=(k-1)x-x³, k=2, x=1",-2,-2,0.0,denetim,PASS
+191,"20 Limitler, vakum ve açık araştırma",Vakum kesme enerjisi,"m=0, L=10",63.32573977646112,63.32573977646111,1.122044113923193e-16,denetim,PASS
+192,"20 Limitler, vakum ve açık araştırma",Casimir 1B zeta,Dirichlet L=1,-0.13089969389957473,-0.1308996938995747,2.7755575615628914e-17,denetim,PASS
+193,"20 Limitler, vakum ve açık araştırma",Casimir 3B ideal plaka,"E/A, L=1, P=-dE/dL",-0.04112335167120566,-0.041123351671205656,6.938893903907228e-18,denetim,PASS
+194,"20 Limitler, vakum ve açık araştırma",Sonsuz mod sayı yakınsaklığı,"p=1, sum j^-2",1.6449340668482264,1.6449340668482264,0.0,denetim,PASS
+195,"20 Limitler, vakum ve açık araştırma",Sonsuz mod enerji ıraksaması,"p=1, N=100000, harmonic sum",12.090146129863431,,,formül değerlendirme,EVAL
+196,"20 Limitler, vakum ve açık araştırma",Kritik log ölçek,"log(1+eps)/eps, eps=1e-50",1.0,1,0.0,denetim,PASS
+197,"20 Limitler, vakum ve açık araştırma",UV-IR çakışan limit,"m=eps, Lambda=1/eps, log ratio/log eps",-2.0,-2,0.0,denetim,PASS
+198,"20 Limitler, vakum ve açık araştırma",Kozmolojik sabit problemi,renormalize vakum enerjisi fiziksel değerinin türetimi yok,,,,açık,OPEN
+199,"20 Limitler, vakum ve açık araştırma",Tam 4B etkileşen QFT inşası,nonperturbatif varlık/aksiyomatik ispat yok,,,,açık,OPEN
+200,"20 Limitler, vakum ve açık araştırma",GR-QFT tam birleşim,kuantum kütleçekimi teorisi türetilmedi,,,,açık,OPEN

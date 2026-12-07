@@ -1,0 +1,41 @@
+﻿n,area,model,onl,real,check
+1,Aritmetik,(3+e+2e²)-(3+e),2*epsilon**2,0,PASS
+2,Kümeler teorisi,5 elemanlı kümenin merkez lifi,"7 eleman, sıfır lifi=3",5 eleman,PASS
+3,Kombinatorik,4 merkez koordinatı; k aktif yön,"[1, 8, 24, 32, 16]",1,PASS
+4,Soyut cebir,(1+e)(2-e+e²),epsilon**3 + epsilon + 2,2,PASS
+5,Sayılar teorisi,n=17 dinamik kaynak; asal koordinatları,"25 asal; ilk 10 uzaklık: [-15, -14, -12, -10, -6, -4, 0, 2, 6, 12]",25 asal,PASS
+6,Modüler aritmetik,84+e² - 2·30 - 4·6: biçimsel artık (standart mod işlemi değil),epsilon**2,0; tam sayı gcd=6,PASS
+7,Lineer cebir,"diag(1,e,e²)","rank=3, det=epsilon**3","rank=1, det=0",PASS
+8,Matris teorisi,"[[1,1],[1,1+e²]]","det=epsilon**2, ters var","det=0, ters yok",PASS
+9,Reel analiz,"f(x)=x-1 (x<0), x+2 (x>0), f(0)=0","(-1,0,2)",iki taraflı limit yok,PASS
+10,Diferansiyel hesap,"f(2+e), f=x³-2x+1",epsilon**3 + 6*epsilon**2 + 10*epsilon + 5,5,PASS
+11,İntegral,iki taraflı parçalı fonksiyon; f(0)=0,1,1,PASS
+12,Sayısal analiz,"parçalı trapez; [N, ham hata, ayrılmış hata]","[[20, np.float64(0.14985646591515023), np.float64(0.00014353408484968355)], [100, np.float64(0.029994252813802635), np.float64(5.747186197169185e-06)], [1000, np.float64(0.002999942525736099), np.float64(5.747426401470079e-08)]]",standart ayrılmış trapez aynı sonucu verir,PASS
+13,Trigonometri,x=1+e; theta=2 atan(x),pi/2 + epsilon - epsilon**2/2 + epsilon**3/6 + O(epsilon**4),pi/2,PASS
+14,Projektif geometri,"[1:e²] noktası, afin koordinat 1/e²","e**(-2), yön +; projektif limit [1:0]",sonsuzluk (reel sayı değil),PASS
+15,Topoloji,ayrık 3 bileşenli ONL; 4 kat Kartezyen çarpım,81,1,PASS
+16,Cebirsel topoloji,3 ayrık noktanın zincir kompleksi / bağlantılı yol,H0 rank=3; H1=0,H0 rank=1; H1=0,PASS
+17,Kompleks analiz,"Log(-1±ie), esas dal sınırları",± i*pi,kesit üzerinde tek taraf seçimi gerekir,PASS
+18,Olasılık,"N=e^-2 bağımsız deneme, p=e²",limit: 1 - exp(-1),0,PASS
+19,İstatistik,önsel e; olabilirlik oranı 5,5*epsilon - 20*epsilon**2 + 80*epsilon**3 + O(epsilon**4),0,PASS
+20,Bilgi teorisi,"merkez dağılımı (.2,.5,.3)",1.4854752972273344,0,PASS
+21,Ölçü teorisi,"f izleri (-1,0,2), atom ağırlıkları (.2,.5,.3)",7/5,1,PASS
+22,Fonksiyonel analiz,merkez atomlarının L² Gram matrisi,rank=3; det=3/100,tek atom: rank=1,PASS
+23,ODE,u′=-u; u(-1)=1; u(0+)=2u(0-),2*exp(-2),exp(-2),PASS
+24,PDE,"k-=1,k+=4; arayüz direnci 1/2; sınırlar 0,1",J=4/7; sıçrama=2/7,4/5,PASS
+25,Dinamik sistemler,kaynak makale küresel kübik alanı n=4,denge=80; sink=8; saddle=56; source=16,aynı alan klasik koordinatlarda da aynı,PASS
+26,Graf teorisi,"3 durumlu ağırlıklı yol, t=1","[0.508764948819936, 0.2849639112408423, 0.20627113993922155]",projeksiyonda tek durum [1],PASS
+27,Spektral analiz,3×3 Laplasyen,"[3 - sqrt(3), sqrt(3) + 3, 0]",merkez birleştirilirse tek 0 modu,PASS
+28,Fourier analizi,"sol -1, merkez 0, sağ 2; b1","b1=6/pi; merkez izleri (-1,0,2)",Fourier merkez limiti=1/2,PASS
+29,Dağılımlar teorisi,-1 den +2 ye adım; test phi=e^-x²,"<Df,phi>=3; Df=3 delta0",aynı dağılım,PASS
+30,Konveks analiz,f=|x|; yönlü merkez eğimleri,"(-1,+1); alt diferansiyel [-1,1]",tek türev yok,PASS
+31,Optimizasyon,"min |x|; x=-e,0,e","değerler=['epsilon', '0', 'epsilon']; tek kesin min Omega0",üç gözlemsel minimum,PASS
+32,Matematiksel mantık,e ve 2e karşılaştırması,eşit değil; st eşit; q eşit,0=0,PASS
+33,Kategori teorisi,3 merkezden 2 elemanlı hedefe haritalar,8 harita; 2 bölümden faktörlenir,2 harita,PASS
+34,Tensör cebiri,"diag(1,e,e²) tensör karesi",rank=9; det=epsilon**18,rank=1,PASS
+35,Stokastik süreçler,"p=e², simetrik iki durumlu geçiş, N=e^-2",P(değişik)=1/2 - exp(-2)/2,p erken 0 yapılırsa 0,PASS
+36,İnterpolasyon,sol/sağ sabit iz; tek reel polinom karşılaştırması,"iki parça sabit -1,2; merkez0",x**2/2 + 3*x/2,PASS
+37,Diferansiyel geometri,"theta=2 atan(x); metrik g=(dtheta/dx)^2, x=1+e",1 - 2*epsilon + 2*epsilon**2 - epsilon**3 + O(epsilon**4),1,PASS
+38,Asimptotik analiz,(e+e³)-e,epsilon**3; valuation=3,0,PASS
+39,Tekillik teorisi,y=e²+c e³,c/(c**2 + 1),doğrudan 0/0; limit yola bağlı,PASS
+40,Algoritmalar,"iptal testi [üs,binary64,geciktirilmiş]","[[6, 0.5, 0.5], [12, 0.4999999980397581, 0.5], [16, 0.4763705101640769, 0.5], [17, 0.0, 0.5], [20, 0.0, 0.5]]",kararlı klasik reformülasyon da 0.5,PASS

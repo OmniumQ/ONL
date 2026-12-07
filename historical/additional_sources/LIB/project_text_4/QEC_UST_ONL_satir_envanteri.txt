@@ -1,0 +1,1000 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: QEC_UST_ONL_satir_envanteri.csv>
+index,PDF_sayfasi,sayfa_ici_sira,satir_kategori,ilk_150_karakter,karar_onceligi,UST_ONL_baglantisi
+0,1,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR,düşük,none
+1,1,2,metin_diger,CORRECTION,düşük,none
+2,1,5,metin_diger,STEVEN RAYAN,düşük,none
+3,1,8,qec_operasyonel,Abstract. We develop a field-theoretic framework for quantum error correction centred,düşük,none
+4,1,9,teknik_model,on fusion-space codes in unitary fusion categories. An admissible cluster of tensor factors,düşük,none
+5,1,10,metin_diger,"determines total-charge sectors and orthogonal footprint projectors, which record locally visible",orta,ONL gözlem/UST kod-yansıtım
+6,1,11,qec_operasyonel,field-theoretic data left by an error history. The central distinction is between diagnostic,düşük,none
+7,1,12,qec_operasyonel,footprint algebras and syndrome-admissible commuting algebras: the latter may be measured,orta,ONL gözlem/UST kod-yansıtım
+8,1,13,qec_operasyonel,without revealing logical information and resolve the chosen error representatives into measured,düşük,none
+9,1,14,metin_diger,"sectors. For such algebras, exact correctability is equivalent to a fibrewise Knill–Laflamme",orta,ONL gözlem/UST kod-yansıtım
+10,1,15,metin_diger,"condition. Under a contractible-vacuum locality hypothesis, closed neutral composites give a",düşük,none
+11,1,16,teknik_model,categorical sufficient criterion for scalar action on the code.,düşük,none
+12,1,17,metin_diger,"The Ising theory supplies complementary finite examples. For four σ-punctures, pair-charge",orta,UST 17-mod/anyon karşılaştırma
+13,1,18,metin_diger,"footprints become Pauli Z- and X-type diagnostics after recoupling, and the F- and braid data",düşük,none
+14,1,19,qec_operasyonel,"give an exact one-qubit Clifford shadow. For six σ-punctures, a proper two-dimensional code2026                 admits a syndrome-admissible pair-char",orta,ONL gözlem/UST kod-yansıtım
+15,1,20,qec_operasyonel,Majorana bilinear error. A second bilinear has the same measured footprint but differs by a,orta,UST 17-mod/anyon karşılaştırma
+16,1,21,qec_operasyonel,"logical bit flip, giving a concrete nontrivial footprint fibre and an actual decoding ambiguity.Jul            We also formulate conformal-block likel",orta,UST 17-mod/anyon karşılaştırma
+17,1,22,metin_diger,9                   four-point weights.,düşük,none
+18,1,23,metin_diger,"For growing families, we prove a conditional Peierls-type threshold theorem. Bounded",orta,QEC eşik/kod mesafesi
+19,1,24,metin_diger,"connected-region growth, local stochastic noise, local neutralizability of small residual com-",orta,QEC eşik/kod mesafesi
+20,1,25,qec_operasyonel,"ponents, and component-wise decoder balance imply PrL(fail) ≤C|ΩL|e−cL below a nonzero",düşük,none
+21,1,26,qec_operasyonel,constant error rate. Its conclusion is conditional on these hypotheses and does not extend,düşük,none
+22,1,27,metin_diger,automatically to arbitrary TQFT/CFT codes. We conclude with representation-theoretic and,düşük,none
+23,1,28,geometrik_gelecek,"algebro-geometric directions involving tube and Hopf algebras, Yangian-type structures, Higgs",düşük,none
+24,1,29,geometrik_gelecek,"bundles, spectral curves, Jacobians, and abelian varieties.[quant-ph]",düşük,none
+25,1,32,metin_diger,Contents,düşük,none
+26,1,34,metin_diger,1.  Introduction                                                                 2,düşük,none
+27,1,35,denklem_bolum,1.1.  Contributions and structure of the article                                      3,yüksek,none
+28,1,36,qec_operasyonel,2.  Classical quantum error correction and its topological enlargement                 5,düşük,none
+29,1,37,teknik_model,3.  Field-theoretic code data                                                      7,düşük,none
+30,1,38,denklem_bolum,3.1.  Categorical footprint sectors and projector algebras                             9,yüksek,ONL gözlem/UST kod-yansıtım
+31,1,39,teknik_model,4.  Errors as defect networks and syndromes as fusion data                          19,düşük,none
+32,1,40,metin_diger,5.  ZX-calculus as the stabilizer shadow                                           23,düşük,none
+33,1,41,qec_operasyonel,6.  Conformal enhancement and field-theoretic decoder weights                      26,orta,ONL soft-likelihood
+34,1,42,metin_diger,"7.  Worked example: the Ising conformal-block qubit                               31arXiv:2607.08911v1            Date: July 13, 2026.",orta,UST 17-mod/anyon karşılaştırma
+35,1,43,metin_diger,"2020 Mathematics Subject Classification. 81P73 (Primary), 18M20, 57K16, 81T45, 81T40, 18M30, 81P70.",düşük,none
+36,1,44,qec_operasyonel,"Key words and phrases. Quantum error correction, fusion-space code, unitary fusion category, modular tensor",düşük,none
+37,1,45,qec_operasyonel,"category, footprint projector, syndrome algebra, Knill–Laflamme condition, topological quantum field theory,",orta,ONL gözlem/UST kod-yansıtım
+38,1,46,metin_diger,"conformal field theory, conformal blocks, Ising modular category, ZX-calculus, defect network, field-theoretic",orta,UST 17-mod/anyon karşılaştırma
+39,1,47,qec_operasyonel,"decoder, Peierls threshold theorem, Hopf algebra, tube algebra, Yangian, Higgs bundle, spectral curve, Jacobian,",orta,QEC eşik/kod mesafesi
+40,1,48,metin_diger,abelian variety.,düşük,none
+41,1,49,metin_diger,1,düşük,none
+42,2,1,metin_diger,2                                STEVEN RAYAN,düşük,none
+43,2,3,denklem_bolum,7.1.  Diagnostic pair-charge footprints in the four-σ qubit                           34,yüksek,none
+44,2,4,denklem_bolum,7.2. A syndrome-admissible six-σ code with exact recovery                          36,yüksek,ONL gözlem/UST kod-yansıtım
+45,2,5,denklem_bolum,7.3.  Conformal blocks and a geometry-sensitive likelihood model                    40,yüksek,ONL soft-likelihood
+46,2,6,denklem_bolum,7.4.  Relation to the Knill–Laflamme condition                                    42,yüksek,ONL gözlem/UST kod-yansıtım
+47,2,7,metin_diger,8.  Extensions and routes toward scalable architectures                             42,düşük,none
+48,2,8,denklem_bolum,8.1.  What must scale?                                                         43,yüksek,none
+49,2,9,denklem_bolum,8.2.  Local stochastic noise and residual histories                                   44,yüksek,QEC eşik/kod mesafesi
+50,2,10,denklem_bolum,8.3.  Many-punctured conformal-block codes                                       48,yüksek,ONL soft-likelihood
+51,2,11,denklem_bolum,8.4. A toy Ising-chain schedule                                                  50,yüksek,UST 17-mod/anyon karşılaştırma
+52,2,12,denklem_bolum,8.5.  Repeated measurement and spacetime defects                                 50,yüksek,none
+53,2,13,denklem_bolum,"8.6.  Decoder graphs, hypergraphs, and nonabelian fibres                            51",yüksek,none
+54,2,14,denklem_bolum,8.7.  String-net and Turaev–Viro realizations                                      52,yüksek,none
+55,2,15,denklem_bolum,"8.8.  Condensation, domain walls, and code deformation                            53",yüksek,none
+56,2,16,denklem_bolum,8.9.  Tensor-network and holographic realizations                                  53,yüksek,none
+57,2,17,denklem_bolum,8.10.  Measurement-based and hyperbolic routes                                   54,yüksek,none
+58,2,18,denklem_bolum,8.11.  Logical operations as controlled motion in footprint space                     55,yüksek,ONL gözlem/UST kod-yansıtım
+59,2,19,denklem_bolum,8.12.  From local tests to architecture principles                                    55,yüksek,none
+60,2,20,metin_diger,9.  Representation-theoretic enlargements                                         56,düşük,none
+61,2,21,denklem_bolum,9.1.  Hopf-algebraic realizations of sector projectors                                56,yüksek,none
+62,2,22,denklem_bolum,9.2.  Tube algebras and annular footprints                                         57,yüksek,none
+63,2,23,denklem_bolum,"9.3.  Yangians, affine Yangians, and commuting transfer data                        57",yüksek,none
+64,2,24,denklem_bolum,9.4.  Nonsemisimple and modified-trace questions                                  58,yüksek,none
+65,2,25,metin_diger,10.  Algebro-geometric and analytic directions                                     58,düşük,none
+66,2,26,denklem_bolum,10.1.  Conformal blocks over moduli and sewing likelihoods                          58,yüksek,ONL soft-likelihood
+67,2,27,denklem_bolum,10.2.  Higgs bundles and spectral curves                                          59,yüksek,none
+68,2,28,denklem_bolum,10.3.  Rank-2 test cases on P1                                                   59,yüksek,none
+69,2,29,denklem_bolum,10.4.  Matrix-valued polynomial models                                           60,yüksek,none
+70,2,30,denklem_bolum,"10.5.  Jacobians, abelian varieties, and GKP analogies                              61",yüksek,none
+71,2,31,denklem_bolum,10.6.  Continuous-variable footprints                                              61,yüksek,none
+72,2,32,denklem_bolum,10.7.  Singular spectral curves and compactified fibres                              62,yüksek,none
+73,2,33,denklem_bolum,"10.8.  Meromorphic connections, Stokes data, and irregular footprints                 62",yüksek,none
+74,2,34,denklem_bolum,10.9.  Geometric likelihoods and optimization over moduli                           63,yüksek,ONL soft-likelihood
+75,2,35,denklem_bolum,10.10. A consolidated geometric dictionary                                       63,yüksek,none
+76,2,36,metin_diger,11.  Outlook and problems                                                      64,düşük,none
+77,2,37,metin_diger,References                                                                     66,düşük,none
+78,2,42,metin_diger,1. Introduction,düşük,none
+79,2,44,qec_operasyonel,"Quantum error correction (QEC) is usually introduced through subspaces, stabilizers, parity",düşük,none
+80,2,45,qec_operasyonel,"checks, and recovery maps. This language is indispensable. It underlies the Knill–Laflamme",orta,ONL gözlem/UST kod-yansıtım
+81,2,46,metin_diger,"conditions [1], the stabilizer formalism [2], CSS codes [3, 4], threshold theorems, and the",orta,QEC eşik/kod mesafesi
+82,2,47,metin_diger,"engineering of scalable fault tolerance. Many geometrically defined codes, however, also carry",düşük,none
+83,2,48,metin_diger,"field-theoretic structure. Toric and surface codes reflect topological gauge theory, while string-net",düşük,none
+84,2,49,teknik_model,"codes are lattice fixed points built from fusion-category data. Anyonic computation, Turaev–Viro",düşük,none
+85,2,50,metin_diger,"codes, condensation constructions, and holographic tensor networks provide further instances in",düşük,none
+86,2,51,teknik_model,which field theory enters directly into the organization of the code.,düşük,none
+87,3,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION               3,düşük,none
+88,3,3,teknik_model,We make one part of this programme precise by treating a quantum code as a state space,düşük,none
+89,3,4,metin_diger,"assigned by an extended topological or conformal field theory, or by a categorical model of",orta,ONL soft-likelihood
+90,3,5,metin_diger,"one, to a spatial datum with boundaries, punctures, defects, and a chosen realization. The",düşük,none
+91,3,6,metin_diger,"field theory does not by itself implement a device. It supplies ideal state spaces, sectors, local",düşük,none
+92,3,7,qec_operasyonel,"boundary data, defect moves, and amplitude weights. A physical realization Γ, a measurement",düşük,none
+93,3,8,qec_operasyonel,"model, and a recovery protocol remain separate operational data.",orta,ONL gözlem/UST kod-yansıtım
+94,3,9,qec_operasyonel,We call the locally visible boundary datum left by an error history its footprint. The history,orta,ONL gözlem/UST kod-yansıtım
+95,3,10,metin_diger,"may be a local operator, a field insertion, a defect segment, a braid, or a string-net process.",düşük,none
+96,3,11,qec_operasyonel,"Relative to a specified measurement model, a syndrome is a measured footprint. A measured",orta,ONL gözlem/UST kod-yansıtım
+97,3,12,ispat_akil_yurutme,syndrome therefore records local field-theoretic data induced by the error. We use “footprint”,orta,ONL gözlem/UST kod-yansıtım
+98,3,13,qec_operasyonel,"for the underlying boundary datum whose measurement, when syndrome-admissible, becomes",orta,ONL gözlem/UST kod-yansıtım
+99,3,14,qec_operasyonel,"QEC syndrome data; established syndrome terminology in stabilizer, homological, and anyonic",orta,ONL gözlem/UST kod-yansıtım
+100,3,15,metin_diger,codes remains unchanged. This use is also unrelated to the common engineering use of footprint,orta,ONL gözlem/UST kod-yansıtım
+101,3,16,metin_diger,"for qubit, area, space, or hardware overhead.",düşük,none
+102,3,17,metin_diger,The usual stabilizer question is,düşük,none
+103,3,19,qec_operasyonel,Which Pauli error is compatible with the measured stabilizer syndrome?,orta,ONL gözlem/UST kod-yansıtım
+104,3,21,metin_diger,The field-theoretic version asks instead,düşük,none
+105,3,23,metin_diger,"Among all defect histories compatible with an observed footprint, which histories",orta,ONL gözlem/UST kod-yansıtım
+106,3,24,metin_diger,dominate the relevant field-theoretic weight?,düşük,none
+107,3,26,qec_operasyonel,"Here “dominate” depends on the model: it may refer to posterior probability, amplitude norm,",düşük,none
+108,3,27,qec_operasyonel,"effective action, state-sum weight, or likelihood under a physical noise model supplemented by",orta,ONL soft-likelihood
+109,3,28,metin_diger,field-theoretic data. In a topological theory the weight may depend only on the topological,düşük,none
+110,3,29,metin_diger,"class of a defect network. In a conformal theory it may also depend on cross-ratios, scaling",orta,ONL soft-likelihood
+111,3,30,metin_diger,"dimensions, modular parameters, and conformal blocks.",orta,ONL soft-likelihood
+112,3,31,teknik_model,"The mathematical core is finite and semisimple. In a unitary fusion category, an admissible",düşük,none
+113,3,32,teknik_model,"cluster of tensor factors determines a total-charge decomposition of a fusion space, and the",düşük,none
+114,3,33,metin_diger,associated orthogonal projectors are the footprint projectors. Compatible projectors generate,orta,ONL gözlem/UST kod-yansıtım
+115,3,34,qec_operasyonel,"commutative measurement algebras, whereas overlapping clusters may generate noncommuting",düşük,none
+116,3,35,qec_operasyonel,diagnostic algebras. A QEC syndrome algebra is more restrictive:  it must be syndrome-,orta,ONL gözlem/UST kod-yansıtım
+117,3,36,qec_operasyonel,"admissible, so that the no-error measurement reveals no logical information and the chosen error",düşük,none
+118,3,37,metin_diger,"representatives are resolved by measured sectors. Under this hypothesis, exact correctability",düşük,none
+119,3,38,metin_diger,is equivalent to a fibrewise Knill–Laflamme condition. The phrase “locally visible boundary,orta,ONL gözlem/UST kod-yansıtım
+120,3,39,metin_diger,datum” expresses the broad field-theoretic intuition. The theorem-level definition used below,düşük,none
+121,3,40,metin_diger,is the finite semisimple categorical one in terms of total-charge sectors and their orthogonal,düşük,none
+122,3,41,metin_diger,projectors.,düşük,none
+123,3,43,denklem_bolum,1.1. Contributions and structure of the article. The scope should be set against several,yüksek,none
+124,3,44,metin_diger,established strands of categorical and field-theoretic QEC. Surface codes already show how,düşük,none
+125,3,45,metin_diger,"topology can protect logical information: local errors create local excitations, whereas noncon-",düşük,none
+126,3,46,metin_diger,tractible strings can act logically. Kitaev’s anyonic models provide a field-theoretic setting for,düşük,none
+127,3,47,metin_diger,"this picture [25, 26], and Dennis–Kitaev–Landahl–Preskill relate topological memory to the",düşük,none
+128,3,48,qec_operasyonel,statistical mechanics of error chains [27]. Levin–Wen models and Turaev–Viro codes replace the,düşük,none
+129,3,49,qec_operasyonel,"abelian toric-code input by general fusion-category data [30, 31, 32]. Nonabelian error correction",düşük,none
+130,3,50,metin_diger,"has also been studied directly through decoding and simulation of anyonic histories, including",düşük,none
+131,3,51,metin_diger,"Fibonacci, Ising, and broader nonabelian settings [21, 22, 23]. In a different operational role,",orta,UST 17-mod/anyon karşılaştırma
+132,3,52,qec_operasyonel,measurement-only topological quantum computation uses topological-charge measurements,düşük,none
+133,3,53,metin_diger,deliberately as computational primitives [19]; this is a particularly clear precedent for the,düşük,none
+134,4,1,metin_diger,4                                STEVEN RAYAN,düşük,none
+135,4,3,qec_operasyonel,diagnostic/syndrome distinction made below. The distinction also has close relatives in operator,orta,ONL gözlem/UST kod-yansıtım
+136,4,4,metin_diger,"and subsystem QEC, where one separates preserved logical information from gauge or otherwise",düşük,none
+137,4,5,metin_diger,"operationally irrelevant degrees of freedom [5, 6]. Our use of categorical multiplicity spaces",düşük,none
+138,4,6,metin_diger,should be read against that background. Recent work has further established fault-tolerant,düşük,none
+139,4,7,metin_diger,anyonic computation under explicit active-correction schemes [24]. Anyon condensation and,orta,UST 17-mod/anyon karşılaştırma
+140,4,8,metin_diger,spacetime domain walls have been used to describe fault-tolerant gates and dynamically driven,düşük,none
+141,4,9,metin_diger,"codes [33], while holographic codes interpret tensor-network encoders through bulk/boundary",düşük,none
+142,4,10,metin_diger,reconstruction [34]. Here we isolate a common local datum that appears across these settings.,düşük,none
+143,4,11,metin_diger,The main contribution is organizational. Total-charge decompositions and Knill–Laflamme,orta,ONL gözlem/UST kod-yansıtım
+144,4,12,metin_diger,equations conditioned on measured syndromes are established ingredients. We organize the,düşük,none
+145,4,13,qec_operasyonel,code around one field-theoretic datum: the footprint of an error. This separates a latent error,orta,ONL gözlem/UST kod-yansıtım
+146,4,14,qec_operasyonel,"history from the local trace available to measurement. Stabilizer syndromes, boundaries of",düşük,none
+147,4,15,qec_operasyonel,"error chains, and total-charge or fusion-channel measurements are established constructions;",düşük,none
+148,4,16,metin_diger,"what is new here is their treatment as instances of a common intermediate datum, together",düşük,none
+149,4,17,qec_operasyonel,with an explicit criterion distinguishing diagnostic measurements from syndrome-admissible,orta,ONL gözlem/UST kod-yansıtım
+150,4,18,metin_diger,"ones. The later Peierls hypotheses are intended as a portable checklist for labelled, non-chain",orta,QEC eşik/kod mesafesi
+151,4,19,teknik_model,models; the counting mechanism itself is familiar from surface-code arguments. We then,düşük,none
+152,4,20,qec_operasyonel,ask how exact recovery depends on the measured footprint sectors. The main object is the,orta,ONL gözlem/UST kod-yansıtım
+153,4,21,qec_operasyonel,"syndrome-admissible footprint algebra. For fusion-space codes in a unitary fusion category,",orta,ONL gözlem/UST kod-yansıtım
+154,4,22,qec_operasyonel,"we construct total-charge footprint projectors, distinguish diagnostic algebras from syndrome",orta,ONL gözlem/UST kod-yansıtım
+155,4,23,metin_diger,"algebras, and prove a fibrewise Knill–Laflamme theorem. In the contractible vacuum sector, the",orta,ONL gözlem/UST kod-yansıtım
+156,4,24,metin_diger,same condition is expressed by scalarity of closed neutral composites in EndC(1) ∼= C.,düşük,none
+157,4,25,metin_diger,The same construction has diagrammatic and analytic forms. We treat the ZX-calculus as,düşük,none
+158,4,26,metin_diger,"the stabilizer shadow of a selected defect calculus, and conformal blocks as sources of geometry-",orta,ONL soft-likelihood
+159,4,27,qec_operasyonel,dependent likelihood factors once a Hermitian conformal-block datum has been fixed. The,orta,ONL soft-likelihood
+160,4,28,metin_diger,Ising calculations separate two roles that are easy to conflate. The four-puncture qubit makes,orta,UST 17-mod/anyon karşılaştırma
+161,4,29,teknik_model,"the diagnostic role explicit:  its fusion-space encoding, recoupling matrices, braid matrices,",düşük,none
+162,4,30,qec_operasyonel,"complementary footprint observables, circuit shadow, and conformal-block likelihood weights",orta,ONL soft-likelihood
+163,4,31,qec_operasyonel,are all computable. A six-puncture subspace then supplies a genuine syndrome-admissible,orta,ONL gözlem/UST kod-yansıtım
+164,4,32,qec_operasyonel,example in which a pair-charge measurement detects a specified error and a conditional recovery,orta,ONL gözlem/UST kod-yansıtım
+165,4,33,qec_operasyonel,restores an arbitrary logical state; enlarging the error family produces two same-footprint,orta,ONL gözlem/UST kod-yansıtım
+166,4,34,metin_diger,representatives whose residual difference is logical. Here “diagrammatic” has three related,düşük,none
+167,4,35,metin_diger,"meanings. At the stabilizer level, the ZX-calculus furnishes a graphical language for qubit",düşük,none
+168,4,36,teknik_model,"processes, complementary observables, and surface-code lattice surgery [36, 37, 38, 39]. At the",düşük,none
+169,4,37,metin_diger,"topological level, string-net, Wilson-line, and defect-network diagrams encode the local and",düşük,none
+170,4,38,metin_diger,"global structure of topological codes. Finally, at the conformal level, the same diagrams acquire",orta,ONL soft-likelihood
+171,4,39,metin_diger,analytic weights through conformal blocks and correlation functions. Writing TQFT and CFT,orta,ONL soft-likelihood
+172,4,40,metin_diger,"for topological and conformal field theory, respectively, the schematic progression is",orta,ONL soft-likelihood
+173,4,42,denklem_bolum,(1)  ZX diagrams ⇝defect/string-net diagrams ⇝extended TQFT/CFT amplitudes.,yüksek,none
+174,4,44,metin_diger,"Equivalently, ZX-calculus is the stabilizer or Pauli shadow of the more general field-theoretic",düşük,none
+175,4,45,metin_diger,diagrammatics in those models where an appropriate qubit stabilizer sector has been selected.,düşük,none
+176,4,46,teknik_model,"(For some prior work on the interface between TQFTs and quantum computing, at the foun-",düşük,none
+177,4,47,qec_operasyonel,dational level of gate synthesis rather than error correction but also with a view to lifting the,düşük,none
+178,4,48,metin_diger,"ZX-calculus, we point the reader to [69].)",düşük,none
+179,4,49,metin_diger,"Beyond these finite-dimensional statements, we prove a conditional threshold theorem for",orta,QEC eşik/kod mesafesi
+180,4,50,metin_diger,families of footprint codes satisfying explicit local hypotheses. The theorem has a conditional,orta,ONL gözlem/UST kod-yansıtım
+181,4,51,metin_diger,"scope:  if a growing family has bounded local geometry, local stochastic noise, neutralizability",orta,QEC eşik/kod mesafesi
+182,5,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION               5,düşük,none
+183,5,3,qec_operasyonel,"of small closed residual histories, and a decoder whose residual components contain a definite",düşük,none
+184,5,4,metin_diger,"fraction of actual faults, then logical failure is exponentially suppressed below a nonzero noise",orta,QEC eşik/kod mesafesi
+185,5,5,metin_diger,strength. This connects the categorical formalism to the architecture-level question of threshold,orta,QEC eşik/kod mesafesi
+186,5,6,metin_diger,behaviour. We then work out two Ising models. Four Ising σ-insertions with total vacuum,orta,UST 17-mod/anyon karşılaştırma
+187,5,7,metin_diger,charge define a two-dimensional logical space,düşük,none
+188,5,8,metin_diger,"HL = Hom(1, σ⊗4) ∼= C2.",düşük,none
+189,5,10,metin_diger,"The nontrivial F-move is the Hadamard matrix, the pair-charge observables become comple-",düşük,none
+190,5,11,metin_diger,"mentary diagnostics, and the two four-point conformal blocks determine geometry-dependent",orta,ONL soft-likelihood
+191,5,12,teknik_model,"relative weights for the competing fusion channels. For six σ-insertions, the vacuum fusion space",düşük,none
+192,5,13,metin_diger,is four-dimensional. Choosing a two-dimensional fixed-pair-charge subspace gives redundancy:,düşük,none
+193,5,14,ispat_akil_yurutme,"the (5, 6)-charge is constant on the code and can therefore serve as a syndrome. An explicit",orta,ONL gözlem/UST kod-yansıtım
+194,5,15,qec_operasyonel,"parity-transfer error moves the code isometrically into the orthogonal measured sector, so the",düşük,none
+195,5,16,qec_operasyonel,footprint measurement and conditional recovery can be verified exactly.,orta,ONL gözlem/UST kod-yansıtım
+196,5,17,metin_diger,The later sections turn to larger architectures and to representation-theoretic and geometric,düşük,none
+197,5,18,metin_diger,structures that may refine decoding. A first geometric layer already appears on the Riemann,düşük,none
+198,5,19,metin_diger,"sphere P1: the conformal-block example varies over the moduli space of marked spheres, with the",orta,ONL soft-likelihood
+199,5,20,metin_diger,planar anyon configuration appearing as one fibrewise picture. Parallel transport is controlled,orta,UST 17-mod/anyon karşılaştırma
+200,5,21,metin_diger,"by flat, generally meromorphic connections, notably the Knizhnik–Zamolodchikov connection,",düşük,none
+201,5,22,geometrik_gelecek,"whose monodromy encodes braid and fusion data. In semiclassical or algebro-geometric regimes,",düşük,none
+202,5,23,geometrik_gelecek,related structures are described by Higgs fields and spectral curves over P1. This leads to a,düşük,none
+203,5,24,geometrik_gelecek,"concrete question for decoding: how should insertion positions, collision divisors, monodromy,",düşük,none
+204,5,25,qec_operasyonel,and spectral data enter the relative weights of compatible error histories?,düşük,none
+205,5,26,metin_diger,The paper is organized as follows.  Section 2 recalls ordinary QEC and the homological,düşük,none
+206,5,27,teknik_model,"prototype of footprint decoding. Section 3 gives the categorical core: field-theoretic code data,",orta,ONL gözlem/UST kod-yansıtım
+207,5,28,teknik_model,"categorical footprint projectors, the footprint projector algebra, and the fibrewise Knill–Laflamme",orta,ONL gözlem/UST kod-yansıtım
+208,5,29,qec_operasyonel,"theorem. Sections 4–6 treat defect-network errors, the ZX shadow, and conformal-block likelihood",orta,ONL soft-likelihood
+209,5,30,metin_diger,weights. Section 7 works through the four-puncture Ising diagnostic example and a six-puncture,orta,UST 17-mod/anyon karşılaştırma
+210,5,31,qec_operasyonel,syndrome-admissible code with exact recovery. Section 8 turns to scalable architectures and,orta,ONL gözlem/UST kod-yansıtım
+211,5,32,metin_diger,proves the Peierls-type threshold theorem. Sections 9 and 10 develop representation-theoretic and,orta,QEC eşik/kod mesafesi
+212,5,33,metin_diger,"algebro-geometric directions, and Section 11 collects concrete open problems. Readers primarily",düşük,none
+213,5,34,metin_diger,interested in the formal QEC results may pass from the categorical setup and Theorem 3.12 in,düşük,none
+214,5,35,metin_diger,Section 3 directly to the Ising examples in Section 7 and the threshold criterion in Section 8.,orta,UST 17-mod/anyon karşılaştırma
+215,5,37,qec_operasyonel,2. Classical quantum error correction and its topological enlargement,düşük,none
+216,5,39,qec_operasyonel,We begin by recalling the elementary algebraic skeleton of quantum error correction. A,düşük,none
+217,5,40,teknik_model,quantum code is a subspace HL ⊂HP of a physical Hilbert space. Let P denote the orthogonal,düşük,none
+218,5,41,metin_diger,projection onto HL. A finite set of errors E = {Ea} ⊂End(HP ) is correctable precisely when,düşük,none
+219,5,42,metin_diger,the Knill–Laflamme condition holds:,orta,ONL gözlem/UST kod-yansıtım
+220,5,44,denklem_bolum,(2)                        PE†aEbP = λabP,yüksek,none
+221,5,46,teknik_model,"for some Hermitian matrix (λab). In words, the code corrects a family of errors if the code",düşük,none
+222,5,47,qec_operasyonel,cannot internally distinguish the composite error E†aEb except through a scalar. This condition,düşük,none
+223,5,48,qec_operasyonel,is the algebraic heart of exact quantum error correction. More general subsystem and operator-,düşük,none
+224,5,49,metin_diger,algebraic formulations place the same issue in a broader information-preserving framework [5];,düşük,none
+225,5,50,metin_diger,the present paper remains in the subspace setting except where gauge or multiplicity degrees of,düşük,none
+226,5,51,metin_diger,freedom are explicitly noted.,düşük,none
+227,6,1,metin_diger,6                                STEVEN RAYAN,düşük,none
+228,6,3,teknik_model,The topological version of (2) replaces the phrase “acts as a scalar on the code space” by a,düşük,none
+229,6,4,metin_diger,"geometric mechanism. Local operators supported in a contractible region act trivially, or create",düşük,none
+230,6,5,metin_diger,locally detectable excitations. Logical operators are represented by operators with nontrivial,düşük,none
+231,6,6,metin_diger,"topology: loops around handles, strings connecting suitable boundaries, or defect networks",düşük,none
+232,6,7,teknik_model,whose endpoints cannot be locally neutralized. The toric code is the archetype. On a closed,düşük,none
+233,6,8,qec_operasyonel,"surface Σ, its logical operators are governed by the homology of Σ, and local error strings are",düşük,none
+234,6,9,qec_operasyonel,"detected by their endpoints. The stabilizer syndrome records the boundary of an error chain,",orta,ONL gözlem/UST kod-yansıtım
+235,6,10,qec_operasyonel,while a logical error corresponds to a cycle with nontrivial homology class.,düşük,none
+236,6,11,metin_diger,This picture can be expressed schematically as,düşük,none
+237,6,13,metin_diger,physical qubits ⇝  edges or cells of a lattice,düşük,none
+238,6,14,metin_diger,stabilizer checks ⇝  local flatness or charge constraints,düşük,none
+239,6,15,qec_operasyonel,syndrome  ⇝  boundary of an error chain,orta,ONL gözlem/UST kod-yansıtım
+240,6,16,metin_diger,logical operator ⇝  nontrivial cycle or Wilson line,düşük,none
+241,6,18,metin_diger,The topological memory of Dennis–Kitaev–Landahl–Preskill can be read in precisely this way:,düşük,none
+242,6,19,qec_operasyonel,"error correction is an inference problem over chains with fixed boundary, modulo the homological",düşük,none
+243,6,20,metin_diger,distinction between correctable and logical chains [27].,düşük,none
+244,6,21,metin_diger,Three layers will be kept separate throughout. The algebraic layer consists of the projection,düşük,none
+245,6,22,qec_operasyonel,"P, the error operators Ea, and the condition PE†aEbP = λabP. The measurement layer extracts",düşük,none
+246,6,23,qec_operasyonel,classical information that distinguishes some error classes without revealing the encoded state.,düşük,none
+247,6,24,qec_operasyonel,The inference layer chooses a recovery representative among errors compatible with the measured,orta,ONL gözlem/UST kod-yansıtım
+248,6,25,qec_operasyonel,"data. In a stabilizer code these are the code projector, the syndrome map, and the decoder. In",orta,ONL gözlem/UST kod-yansıtım
+249,6,26,teknik_model,"a topological code they are the ground-state projector, the boundary or endpoint data of an",orta,ONL gözlem/UST kod-yansıtım
+250,6,27,qec_operasyonel,"error chain, and the choice of a compatible homology class.",düşük,none
+251,6,28,qec_operasyonel,A syndrome is a deliberately coarse local witness rather than a complete microscopic record,orta,ONL gözlem/UST kod-yansıtım
+252,6,29,qec_operasyonel,of the error. A more detailed record would usually carry unnecessary information and could,düşük,none
+253,6,30,qec_operasyonel,"disturb the encoded data. In a surface code, an error chain c and another error chain c + c0,",düşük,none
+254,6,31,ispat_akil_yurutme,"where c0 is a cycle, have the same boundary. They therefore have the same local syndrome, but",orta,ONL gözlem/UST kod-yansıtım
+255,6,32,qec_operasyonel,they may differ by a logical operator if c0 is homologically nontrivial. The decoder consequently,düşük,none
+256,6,33,metin_diger,solves an equivalence problem: it selects a representative in a class of chains with a fixed local,düşük,none
+257,6,34,metin_diger,boundary. The proposed footprint terminology is designed to preserve exactly this distinction,orta,ONL gözlem/UST kod-yansıtım
+258,6,35,qec_operasyonel,in the field-theoretic setting. A footprint records the local boundary datum left by an error,orta,ONL gözlem/UST kod-yansıtım
+259,6,36,metin_diger,history.,düşük,none
+260,6,37,teknik_model,"One may write the surface-code situation, at the coarsest level, as",düşük,none
+261,6,39,metin_diger,"fp(c) = ∂c,     c ∼c′ ⇐⇒  ∂c = ∂c′.",düşük,none
+262,6,41,metin_diger,The logical ambiguity is then measured not by the footprint but by the class of c −c′ in,orta,ONL gözlem/UST kod-yansıtım
+263,6,42,metin_diger,homology. This elementary formula is the prototype for the more general constructions below.,düşük,none
+264,6,43,metin_diger,"The boundary operator ∂will be replaced by a local field-theoretic boundary map, homology",düşük,none
+265,6,44,metin_diger,"classes will be replaced by topological or categorical classes of defect networks, and stochastic",orta,QEC eşik/kod mesafesi
+266,6,45,metin_diger,"chain weights will be replaced, or supplemented, by topological and conformal amplitudes.",orta,ONL soft-likelihood
+267,6,47,teorem_tanim_kanit,Proposition 2.1 (Homological prototype of footprint decoding). Consider a CSS surface-code,yüksek,ONL gözlem/UST kod-yansıtım
+268,6,48,metin_diger,"model in which a family of Pauli X-type errors is represented by 1-chains c ∈C1(Γ; Z2), and",düşük,none
+269,6,49,qec_operasyonel,in which the measured Z-type syndrome is the boundary ∂c ∈C0(Γ; Z2). Let P be the code,orta,ONL gözlem/UST kod-yansıtım
+270,6,50,qec_operasyonel,"projector. If two chains c, c′ have different boundaries, then they lie in different ideal syndrome",orta,ONL gözlem/UST kod-yansıtım
+271,6,51,qec_operasyonel,"sectors.  If they have the same boundary, then c + c′ is a cycle. The composite Pauli error",düşük,none
+272,6,52,teknik_model,X(c)X(c′) = X(c + c′) is correctable on the code precisely when the homology class of c + c′ acts,düşük,none
+273,7,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION               7,düşük,none
+274,7,3,metin_diger,"trivially on the encoded space, equivalently when the cycle is a stabilizer boundary in the chosen",düşük,none
+275,7,4,teknik_model,surface-code realization.,düşük,none
+276,7,6,ispat_akil_yurutme,Proof. Let us write the CSS syndrome calculation explicitly. The chain c = Pe cee specifies the,orta,ONL gözlem/UST kod-yansıtım
+277,7,7,metin_diger,Pauli operator X(c) = Q e Xcee  . A vertex Z-check anticommutes with precisely those incident,düşük,none
+278,7,8,ispat_akil_yurutme,Xe’s which occur in the support of c. Hence the measured sign at a vertex is the parity of the,düşük,none
+279,7,9,ispat_akil_yurutme,"incident coefficients of c, which is exactly the coefficient of ∂c at that vertex. Thus the ideal",düşük,none
+280,7,10,qec_operasyonel,"syndrome of X(c) is ∂c. If ∂c ̸= ∂c′, the corresponding error spaces are separated by orthogonal",orta,ONL gözlem/UST kod-yansıtım
+281,7,11,qec_operasyonel,"eigenspaces of the commuting check algebra, so they are different ideal syndrome sectors.",orta,ONL gözlem/UST kod-yansıtım
+282,7,12,ispat_akil_yurutme,"If ∂c = ∂c′, then ∂(c + c′) = 0, since the chains are over Z2. The two errors therefore differ",düşük,none
+283,7,13,metin_diger,by a cycle. The Knill–Laflamme composite is,orta,ONL gözlem/UST kod-yansıtım
+284,7,14,metin_diger,"PX(c)†X(c′)P = PX(c + c′)P,",düşük,none
+285,7,16,metin_diger,because Pauli X-operators are self-adjoint and the product is addition of chains mod 2. A closed,düşük,none
+286,7,17,teknik_model,chain which is a stabilizer boundary acts trivially on the code space; in the usual surface-code,düşük,none
+287,7,18,metin_diger,realization it is a product of plaquette-type stabilizers. A closed chain representing a nontrivial,düşük,none
+288,7,19,metin_diger,homology class acts instead as a logical operator. Consequently the boundary ∂c is the local,düşük,none
+289,7,20,metin_diger,"footprint, and the only residual ambiguity inside a footprint fibre is the homology class of the",orta,ONL gözlem/UST kod-yansıtım
+290,7,21,metin_diger,difference cycle.                                           □,düşük,none
+291,7,23,teknik_model,The same pattern persists beyond the abelian toric code. In a Levin–Wen string-net model,düşük,none
+292,7,24,teknik_model,"associated to a unitary fusion category C, the local Hilbert space is spanned by labels on edges,",düşük,none
+293,7,25,teknik_model,"vertex constraints enforce admissible fusion, and plaquette terms impose a topological vacuum",düşük,none
+294,7,26,metin_diger,constraint. Excitations are no longer merely e- and m-type defects. They are described by the,düşük,none
+295,7,27,metin_diger,"Drinfeld center Z(C), and errors are better understood as string operators or local violations",düşük,none
+296,7,28,teknik_model,carrying nontrivial anyon charge. The passage from the toric code to a general string-net code,orta,UST 17-mod/anyon karşılaştırma
+297,7,29,ispat_akil_yurutme,is therefore already a passage from binary stabilizer syndrome to categorical fusion syndrome.,orta,ONL gözlem/UST kod-yansıtım
+298,7,30,metin_diger,The resulting relation will recur throughout the paper:,düşük,none
+299,7,32,metin_diger,"For topological stabilizer codes admitting an anyonic description, stabilizer",düşük,none
+300,7,33,teknik_model,syndromes form an abelian shadow of fusion-sector data.,düşük,none
+301,7,35,teknik_model,"In the abelian topological case, the fusion data are often governed by a finite abelian group and",düşük,none
+302,7,36,qec_operasyonel,"the syndrome is a list of violated checks. In the nonabelian case, the syndrome can include",orta,ONL gözlem/UST kod-yansıtım
+303,7,37,teknik_model,topological charge labels and fusion-channel data. This statement is deliberately scoped to,düşük,none
+304,7,38,teknik_model,topological code families: a general stabilizer code need not possess a natural fusion interpretation.,düşük,none
+305,7,39,metin_diger,The close relation between Abelian anyon theories and Pauli topological subsystem codes has,orta,UST 17-mod/anyon karşılaştırma
+306,7,40,metin_diger,"been made precise in complementary directions [14]. In a conformal enhancement, the same",orta,ONL soft-likelihood
+307,7,41,teknik_model,fusion-channel alternatives may carry geometry-dependent weights.,orta,ONL soft-likelihood
+308,7,43,teknik_model,3. Field-theoretic code data,düşük,none
+309,7,45,teknik_model,"We begin with a broad code datum that can specialize to surface codes, string-net codes,",düşük,none
+310,7,46,metin_diger,"conformal-block encodings, and defect-network models, including realizations obtained by",orta,ONL soft-likelihood
+311,7,47,metin_diger,discretizing a continuum field theory or by choosing a tensor network.  The background,düşük,none
+312,7,48,teknik_model,"formalism is the standard theory of quantum groups, modular categories, and three-dimensional",düşük,none
+313,7,49,metin_diger,"state-sum or surgery TQFTs; see, for example, [49, 50, 51, 60, 48].",düşük,none
+314,7,51,teorem_tanim_kanit,Definition 3.1 (Field-theoretic quantum code datum). A field-theoretic quantum code datum,yüksek,none
+315,7,52,metin_diger,is a tuple,düşük,none
+316,7,54,denklem_bolum,"(3)                  Q = (F, Σ, D, Γ, E, µ)",yüksek,none
+317,8,1,metin_diger,8                                STEVEN RAYAN,düşük,none
+318,8,3,metin_diger,with the following constituents:,düşük,none
+319,8,4,metin_diger,"(i) F is a field theory input. Depending on context, this may be an extended topological",düşük,none
+320,8,5,teknik_model,"quantum field theory, a rational conformal field theory, a modular functor, a unitary",orta,ONL soft-likelihood
+321,8,6,teknik_model,"modular tensor category, a unitary fusion category together with its string-net/Turaev–",düşük,none
+322,8,7,metin_diger,"Viro theory, or a defect field theory.",düşük,none
+323,8,8,metin_diger,"(ii) Σ is the spatial datum. It may be a compact oriented surface, punctured surface, manifold,",düşük,none
+324,8,9,metin_diger,"stratified space, or boundary component to which F assigns a state space.",düşük,none
+325,8,10,metin_diger,"(iii) D is the decoration datum.  It records labels of punctures, boundary conditions, con-",düşük,none
+326,8,11,metin_diger,"densable algebras, domain walls, defect lines, marked sectors, or prescribed total charge",düşük,none
+327,8,12,metin_diger,constraints.,düşük,none
+328,8,13,metin_diger,"(iv) Γ is a physical realization datum. It may be a lattice, cellulation, spine, tensor network,",düşük,none
+329,8,14,metin_diger,"hardware graph, or other discretization through which the continuum or categorical state",düşük,none
+330,8,15,metin_diger,space is represented in a physical Hilbert space.,düşük,none
+331,8,16,qec_operasyonel,"(v) E is an error model. It is a specified class of local field insertions, local operators, defect",düşük,none
+332,8,17,metin_diger,"segments, Pauli errors, anyon pair-creation events, or spacetime defect networks.",orta,UST 17-mod/anyon karşılaştırma
+333,8,18,metin_diger,"(vi) µ is a weighting or inference structure on errors. In a stochastic Pauli model, µ is",orta,QEC eşik/kod mesafesi
+334,8,19,qec_operasyonel,"a probability distribution. In a topological model, µ may be a topological path-integral",düşük,none
+335,8,20,metin_diger,"weight. In a conformal model, µ may be built from conformal-block norms, correlation",orta,ONL soft-likelihood
+336,8,21,metin_diger,"functions, scaling dimensions, or modular data.",düşük,none
+337,8,22,metin_diger,The associated logical Hilbert space is the field-theoretic state space,düşük,none
+338,8,24,denklem_bolum,"(4)                         HL(Q) = ZF(Σ, D),",yüksek,none
+339,8,26,metin_diger,while the associated physical Hilbert space is a realization,düşük,none
+340,8,28,denklem_bolum,(5)                       HP (Q) = HP (Γ).,yüksek,none
+341,8,30,metin_diger,A choice of discretized realization supplies an encoding map,düşük,none
+342,8,32,denklem_bolum,"(6)                         VΓ : ZF(Σ, D) −→HP (Γ),",yüksek,none
+343,8,34,metin_diger,usually required to be an isometry or an approximate isometry onto a protected subspace.,düşük,none
+344,8,36,teorem_tanim_kanit,Definition 3.1 separates the abstract code space from its physical implementation. A topolog-,yüksek,none
+345,8,37,metin_diger,ical field theory may assign a finite-dimensional Hilbert space to a decorated surface without,düşük,none
+346,8,38,metin_diger,"specifying a microscopic qubit Hamiltonian; a lattice realization, tensor network, or hardware",düşük,none
+347,8,39,metin_diger,"graph then supplies the physical degrees of freedom.  Conversely, different physical realiza-",düşük,none
+348,8,40,teknik_model,"tions may represent the same field-theoretic code space, just as different surface-code lattices,",düşük,none
+349,8,41,metin_diger,"boundaries, and surgery protocols can realize the same homological logic.",düşük,none
+350,8,42,metin_diger,"There are two conventions implicit in Definition 3.1. First, the object ZF(Σ, D) is meant to",düşük,none
+351,8,43,metin_diger,be the ideal logical space. It is the state space seen by the continuum or categorical theory,düşük,none
+352,8,44,metin_diger,"after imposing the topological, conformal, or defect constraints. The physical Hilbert space",orta,ONL soft-likelihood
+353,8,45,metin_diger,"HP (Γ) is usually much larger. It contains microscopic degrees of freedom, ultraviolet choices,",düşük,none
+354,8,46,ispat_akil_yurutme,"leakage sectors, and excited sectors that are not part of the protected logical space. Thus the",düşük,none
+355,8,47,metin_diger,encoding map VΓ should be included explicitly among the data. In an exactly solvable lattice,düşük,none
+356,8,48,metin_diger,model it may be the inclusion of the ground-state sector into the full lattice Hilbert space. In,düşük,none
+357,8,49,metin_diger,a tensor-network realization it may be the isometry defined by contracting the network with,düşük,none
+358,8,50,metin_diger,open physical legs. In a conformal-block realization it may be an experimentally engineered,orta,ONL soft-likelihood
+359,8,51,teknik_model,embedding of a fusion or block space into a device-level Hilbert space.,düşük,none
+360,8,52,metin_diger,"Second, the field-theoretic datum is allowed to be exact or approximate. A topological",düşük,none
+361,8,53,teknik_model,"fixed-point model may supply an exact commuting-projector code, whereas a physical platform",orta,ONL gözlem/UST kod-yansıtım
+362,8,54,metin_diger,"may only approximate the ideal state space up to finite correlation length, finite temperature,",düşük,none
+363,9,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION               9,düşük,none
+364,9,3,metin_diger,"device noise, or truncation of a continuum theory. In the exact case, one can ask for strict",düşük,none
+365,9,4,metin_diger,"Knill–Laflamme conditions on a prescribed family of errors.  In the approximate case, the",orta,ONL gözlem/UST kod-yansıtım
+366,9,5,qec_operasyonel,same formalism should be read as a blueprint for approximate quantum error correction: local,düşük,none
+367,9,6,metin_diger,"neutral insertions act nearly as scalars on the low-energy or protected sector, and nonlocal",düşük,none
+368,9,7,metin_diger,defect histories account for logical failure modes.,orta,QEC eşik/kod mesafesi
+369,9,8,metin_diger,The decoration datum D is broad because it changes the local operator theory. In a modular,düşük,none
+370,9,9,metin_diger,"functor it records labelled punctures and total-charge constraints; in a boundary TQFT, boundary",düşük,none
+371,9,10,metin_diger,"conditions such as condensable-algebra data; and in a defect field theory, domain walls and",düşük,none
+372,9,11,metin_diger,"junctions. These labels determine which charges may end on a boundary, which measurements",düşük,none
+373,9,12,metin_diger,"are available, and which defect moves are treated as gauge equivalences. The logical Hilbert",düşük,none
+374,9,13,ispat_akil_yurutme,"space is therefore attached to the decorated pair (Σ, D), not to Σ alone.",düşük,none
+375,9,14,qec_operasyonel,The inference structure µ is part of the code specification. A code and a syndrome map,orta,ONL gözlem/UST kod-yansıtım
+376,9,15,qec_operasyonel,do not determine how one should choose among distinct errors with the same syndrome; a,orta,ONL gözlem/UST kod-yansıtım
+377,9,16,qec_operasyonel,noise or likelihood model is still needed. Here a topological theory may identify representatives,orta,ONL soft-likelihood
+378,9,17,metin_diger,"of a topological class, whereas a conformal or geometric refinement may distinguish them by",orta,ONL soft-likelihood
+379,9,18,metin_diger,"distances, cross-ratios, scaling behaviour, or moduli. The tuple Q records both the protected",orta,ONL soft-likelihood
+380,9,19,metin_diger,state space and the additional structure used for decoding.,düşük,none
+381,9,20,teorem_tanim_kanit,Definition 3.1 is broader than the hypotheses of the main theorems. Three specializations,yüksek,none
+382,9,21,metin_diger,"will be used repeatedly. In the semisimple categorical regime, F is represented by a semisimple",düşük,none
+383,9,22,teknik_model,"unitary fusion category, often a unitary modular tensor category or its modular functor; the",düşük,none
+384,9,23,teknik_model,logical spaces are fusion spaces; and footprints are local total-charge or fusion-channel sectors.,düşük,none
+385,9,24,metin_diger,"In the conformal-block regime, these spaces vary in a bundle over a configuration or moduli",orta,ONL soft-likelihood
+386,9,25,metin_diger,"space of marked curves. In the state-sum regime, the physical realization is a string-net or",düşük,none
+387,9,26,metin_diger,Turaev–Viro lattice model. The categorical and conformal-block results below are always subject,orta,ONL soft-likelihood
+388,9,27,metin_diger,to the corresponding semisimplicity and unitarity assumptions.,düşük,none
+389,9,29,denklem_bolum,3.1. Categorical footprint sectors and projector algebras. The theorem-level statements,yüksek,ONL gözlem/UST kod-yansıtım
+390,9,30,ispat_akil_yurutme,"in this part of the paper are made in a finite semisimple unitary setting. Thus, throughout",düşük,none
+391,9,31,teknik_model,"this subsection, C is a unitary fusion category: a finite semisimple rigid C∗-tensor category",düşük,none
+392,9,32,metin_diger,"with simple tensor unit, finitely many isomorphism classes of simple objects, and unitary",düşük,none
+393,9,33,metin_diger,associativity constraints. Braiding or modularity is imposed only when explicitly needed later.,düşük,none
+394,9,34,metin_diger,This convention makes the footprint construction a finite-dimensional Hilbert-space construction,orta,ONL gözlem/UST kod-yansıtım
+395,9,35,metin_diger,rather than a purely formal graphical idea.,düşük,none
+396,9,37,teorem_tanim_kanit,"Definition 3.2 (Admissible cluster). Let X1, . . . , Xn ∈C and fix a parenthesized tensor product,",yüksek,none
+397,9,38,teknik_model,equivalently a planar fusion tree. An admissible cluster is a subexpression represented by an,düşük,none
+398,9,39,teknik_model,"internal edge of this fusion tree. Equivalently, it is a collection of tensor factors that has been",düşük,none
+399,9,40,metin_diger,"grouped by specified associators. If C is braided, more general ordered subsets may be treated",düşük,none
+400,9,41,metin_diger,as admissible after specifying the braiding and recoupling convention used to bring the chosen,düşük,none
+401,9,42,metin_diger,factors into a single tensor factor.,düşük,none
+402,9,44,metin_diger,The phrase “cluster” will always mean admissible cluster in the categorical theorem-level,düşük,none
+403,9,45,teknik_model,"statements below. This convention is important in a non-braided fusion category, where arbitrary",düşük,none
+404,9,46,metin_diger,non-contiguous subsets cannot be regrouped without extra planar or braiding data.,düşük,none
+405,9,48,teorem_tanim_kanit,"Definition 3.3 (Categorical footprint sectors). Let X1, . . . , Xn be objects of a unitary fusion",yüksek,ONL gözlem/UST kod-yansıtım
+406,9,49,metin_diger,category C. Set,düşük,none
+407,9,50,metin_diger,"H(⃗X) = HomC(1, X1 ⊗· · · ⊗Xn),",düşük,none
+408,9,51,metin_diger,with the inner product determined by the unitary categorical structure. For an admissible cluster,düşük,none
+409,9,52,metin_diger,"I, write XI for the corresponding subexpression and XIc for the complementary tensor factor",düşük,none
+410,10,1,metin_diger,10                               STEVEN RAYAN,düşük,none
+411,10,3,metin_diger,determined by the chosen cut or recoupling convention. The coarse categorical footprint of the,orta,ONL gözlem/UST kod-yansıtım
+412,10,4,metin_diger,cluster I is its total simple charge a ∈Irr(C). A refined footprint may additionally include a,orta,ONL gözlem/UST kod-yansıtım
+413,10,5,metin_diger,"measured multiplicity label, or more generally a projection in the multiplicity space HomC(a, XI),",düşük,none
+414,10,6,metin_diger,whenever that space has dimension greater than one.,düşük,none
+415,10,8,teorem_tanim_kanit,Theorem 3.4 (Categorical footprint decomposition). Let C be a unitary fusion category. For,yüksek,ONL gözlem/UST kod-yansıtım
+416,10,9,metin_diger,"every admissible bipartition I|Ic of the labelled tensor product X1 ⊗· · · ⊗Xn, there is a natural",düşük,none
+417,10,10,metin_diger,total-charge decomposition,düşük,none
+418,10,12,denklem_bolum,"(7)         HomC(1, X1 ⊗· · · ⊗Xn) ∼= M  HomC(a, XI) ⊗HomC(a∗, XIc).",yüksek,none
+419,10,13,metin_diger,a∈Irr(C),düşük,none
+420,10,15,metin_diger,The decomposition is canonical at the level of total-charge isotypic summands. The displayed,düşük,none
+421,10,16,metin_diger,tensor-factor identification is unique only up to the unitary recouplings determined by the,düşük,none
+422,10,17,teknik_model,"associator, together with basis choices inside multiplicity spaces. The orthogonal projector onto",orta,ONL gözlem/UST kod-yansıtım
+423,10,18,teknik_model,"the summand indexed by a is the coarse footprint projector PI,a. It measures the total charge",orta,ONL gözlem/UST kod-yansıtım
+424,10,19,metin_diger,"a of the admissible cluster I, while forgetting multiplicity data inside HomC(a, XI) unless the",düşük,none
+425,10,20,qec_operasyonel,measurement is refined.,düşük,none
+426,10,22,ispat_akil_yurutme,Proof. The decomposition follows from semisimple resolution of the intermediate tensor factor.,düşük,none
+427,10,23,metin_diger,"Since C is finite semisimple, the object XI admits a decomposition",düşük,none
+428,10,24,metin_diger,"XI ∼= M  HomC(a, XI) ⊗a,",düşük,none
+429,10,25,metin_diger,a∈Irr(C),düşük,none
+430,10,27,metin_diger,"where the vector space HomC(a, XI) records multiplicity. Substituting this into HomC(1, XI ⊗",düşük,none
+431,10,28,metin_diger,XIc) gives,düşük,none
+432,10,29,metin_diger,"HomC(1, XI ⊗XIc) ∼= M HomC(a, XI) ⊗HomC(1, a ⊗XIc).",düşük,none
+433,10,30,metin_diger,a,düşük,none
+434,10,31,metin_diger,"Rigid duality identifies the second factor with HomC(a∗, XIc).  Concretely, a vector in the",düşük,none
+435,10,32,metin_diger,"summand labelled by a is obtained by choosing morphisms f : a →XI and g : a∗→XIc, and",düşük,none
+436,10,33,metin_diger,composing,düşük,none
+437,10,34,metin_diger,coeva                        1 −−−→a ⊗a∗f⊗g−−→XI ⊗XIc.,düşük,none
+438,10,36,metin_diger,Every vacuum vector is a finite sum of such composites.,düşük,none
+439,10,37,metin_diger,The unitary structure supplies the graphical inner product.  Distinct simple labels give,düşük,none
+440,10,38,metin_diger,orthogonal isotypic summands because morphisms between nonisomorphic simple objects vanish,düşük,none
+441,10,39,ispat_akil_yurutme,and the category is C∗-semisimple. The orthogonal projection onto the a-summand is therefore,düşük,none
+442,10,40,teknik_model,well defined. Changing the fusion tree only changes the displayed tensor-factor coordinates by,düşük,none
+443,10,41,metin_diger,"the unitary associator, i.e. by F-moves, and changing bases in the multiplicity spaces conjugates",düşük,none
+444,10,42,ispat_akil_yurutme,"within the same summand. Thus the coarse total-charge sector, and hence the projector PI,a, is",orta,ONL gözlem/UST kod-yansıtım
+445,10,43,metin_diger,intrinsic after the admissible cluster and its planar recoupling convention have been fixed. □,düşük,none
+446,10,45,metin_diger,This theorem is the categorical prototype for the paper’s use of the word footprint. A local,orta,ONL gözlem/UST kod-yansıtım
+447,10,46,qec_operasyonel,cluster measurement selects a total-charge summand already present in the fusion space. The,düşük,none
+448,10,47,metin_diger,terminology emphasizes that this measured charge is local boundary data associated with a,düşük,none
+449,10,48,metin_diger,latent defect history.,düşük,none
+450,10,50,teorem_tanim_kanit,"Definition 3.5 (Diagnostic and syndrome footprint algebras). For a fixed admissible cluster I,",yüksek,ONL gözlem/UST kod-yansıtım
+451,10,51,metin_diger,define,düşük,none
+452,10,52,metin_diger,"AI = spanC{PI,a : a ∈Irr(C)} ⊆End(H(⃗X)).",düşük,none
+453,11,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION              11,düşük,none
+454,11,3,metin_diger,This is a finite-dimensional commutative ∗-algebra with,düşük,none
+455,11,4,metin_diger,"PI,aPI,b = δabPI,a,  X  PI,a = idH( ⃗X) .",düşük,none
+456,11,5,metin_diger,a∈Irr(C),düşük,none
+457,11,7,metin_diger,"The generally noncommutative ∗-algebra generated by footprint projectors for several, possibly",orta,ONL gözlem/UST kod-yansıtım
+458,11,8,metin_diger,"overlapping, clusters will be called the diagnostic footprint algebra and denoted Adiag. It records",orta,ONL gözlem/UST kod-yansıtım
+459,11,9,teknik_model,"all selected footprint measurements as quantum observables, whether or not they can be measured",orta,ONL gözlem/UST kod-yansıtım
+460,11,10,metin_diger,simultaneously.,düşük,none
+461,11,11,qec_operasyonel,"A footprint measurement algebra, in the sense used for syndrome extraction, is a finite-",orta,ONL gözlem/UST kod-yansıtım
+462,11,12,metin_diger,dimensional commutative ∗-subalgebra,düşük,none
+463,11,13,metin_diger,Afp = spanC{Πs : s ∈S} ⊆End(H(⃗X)),düşük,none
+464,11,15,metin_diger,"generated by a compatible family of footprint projectors, or by chosen coarse-grainings of",orta,ONL gözlem/UST kod-yansıtım
+465,11,16,metin_diger,them. The projectors Πs are orthogonal and sum to the identity on the measured Hilbert space.,düşük,none
+466,11,17,metin_diger,"Noncommuting footprint projectors may be diagnostically meaningful, but they do not jointly",orta,ONL gözlem/UST kod-yansıtım
+467,11,18,qec_operasyonel,define a classical syndrome algebra without specifying an ordered or adaptive measurement,orta,ONL gözlem/UST kod-yansıtım
+468,11,19,metin_diger,instrument.,düşük,none
+469,11,21,teorem_tanim_kanit,Definition 3.6 (Syndrome-admissible footprint algebra). Let P be the projection onto a code,yüksek,ONL gözlem/UST kod-yansıtım
+470,11,22,qec_operasyonel,"subspace HL ⊆H(⃗X), let E = {Eα} be an error family, and let",düşük,none
+471,11,24,metin_diger,Afp = span{Πs : s ∈S},düşük,none
+472,11,26,qec_operasyonel,be a commuting footprint measurement algebra. We say that Afp is syndrome-admissible for,orta,ONL gözlem/UST kod-yansıtım
+473,11,27,metin_diger,"(P, E) if the following two conditions hold.",düşük,none
+474,11,28,qec_operasyonel,"(i) The no-error measurement does not reveal logical information. In the sharpest case, there",düşük,none
+475,11,29,metin_diger,is a distinguished sector s0 ∈S such that,düşük,none
+476,11,31,metin_diger,"Πs0P = P,    ΠsP = 0  (s ̸= s0).",düşük,none
+477,11,33,qec_operasyonel,"More generally, the no-error outcome distribution of the measurement instrument should",düşük,none
+478,11,34,metin_diger,be independent of the encoded state.,düşük,none
+479,11,35,qec_operasyonel,"(ii) The chosen error representatives are footprint-resolved: for each Eα ∈E, there is a",orta,ONL gözlem/UST kod-yansıtım
+480,11,36,metin_diger,sector s(α) ∈S such that,düşük,none
+481,11,38,metin_diger,"ΠtEαP = δt,s(α)EαP.",düşük,none
+482,11,40,teorem_tanim_kanit,Remark 3.7 (Resolving general errors into measured sectors). Condition (ii) is a condition on,yüksek,none
+483,11,41,qec_operasyonel,"the chosen representatives, not a claim that every physical error is sector-homogeneous. For an",düşük,none
+484,11,42,metin_diger,"arbitrary operator E,",düşük,none
+485,11,43,metin_diger,EP = X ΠsEP.,düşük,none
+486,11,44,metin_diger,s∈S,düşük,none
+487,11,45,ispat_akil_yurutme,"Thus one may replace a general error family by its resolved family {ΠsEα : s ∈S, α}. Exact",düşük,none
+488,11,46,metin_diger,correctability of the resolved family implies exact correctability of its linear span by the linearity,düşük,none
+489,11,47,metin_diger,of the Knill–Laflamme conditions. This is the operator-level reason that sector-homogeneous,orta,ONL gözlem/UST kod-yansıtım
+490,11,48,metin_diger,representatives can be used without excluding coherent superpositions of measured footprints.,düşük,none
+491,11,50,metin_diger,"Three pieces of data are sometimes conflated in stabilizer notation. First, there is a sector",düşük,none
+492,11,51,metin_diger,"decomposition, encoded here by the projectors Πs. Second, there is an instrument, meaning a",düşük,none
+493,11,52,qec_operasyonel,"physical procedure whose Kraus operators realize or approximate this measurement. Third,",düşük,none
+494,11,53,qec_operasyonel,there is an interpretation of the outcome as a footprint of some error history. Definition 3.6,orta,ONL gözlem/UST kod-yansıtım
+495,11,54,metin_diger,is stated at the level of the first and third pieces:  it specifies which sector information is,düşük,none
+496,12,1,metin_diger,12                               STEVEN RAYAN,düşük,none
+497,12,3,qec_operasyonel,allowed to become classical syndrome data. A device-level construction must still implement,orta,ONL gözlem/UST kod-yansıtım
+498,12,4,metin_diger,the corresponding instrument without coupling to the encoded state in an uncontrolled way.,düşük,none
+499,12,5,metin_diger,The sharp projective condition in (i) is stronger than mere independence of the outcome,düşük,none
+500,12,6,teknik_model,probabilities from the logical state. It says that the code subspace is contained in one sector,düşük,none
+501,12,7,qec_operasyonel,before any error occurs.  This is the direct analogue of the stabilizer convention that the,düşük,none
+502,12,8,metin_diger,codespace is the simultaneous +1-eigenspace of the check operators. The more general instrument,düşük,none
+503,12,9,metin_diger,language is included because topological and conformal realizations may produce noisy or coarse,orta,ONL soft-likelihood
+504,12,10,qec_operasyonel,measurements whose outcomes have state-independent probabilities but whose post-measurement,düşük,none
+505,12,11,metin_diger,"states depend on the details of the detector. Such measurements can still be useful, but then",düşük,none
+506,12,12,qec_operasyonel,the detector itself becomes part of the error model.,düşük,none
+507,12,13,qec_operasyonel,A commuting footprint algebra can fail to be syndrome-admissible. It may instead serve as a,orta,ONL gözlem/UST kod-yansıtım
+508,12,14,qec_operasyonel,"diagnostic, tomography, or gate-measurement algebra. This distinction is essential in nonabelian",düşük,none
+509,12,15,teknik_model,"fusion settings, where even natural local charge measurements may reveal logical information.",düşük,none
+510,12,16,qec_operasyonel,"For a projective measurement Πs, we say that it is selectively nondisturbing on the code if, for",düşük,none
+511,12,17,qec_operasyonel,"every code state ψ and every outcome s of nonzero probability, the normalized post-measurement",düşük,none
+512,12,18,metin_diger,state represents the same ray as ψ.,düşük,none
+513,12,20,teorem_tanim_kanit,Lemma 3.8 (No-error safety for projective footprint measurements). Let Afp = span{Πs : s ∈,yüksek,ONL gözlem/UST kod-yansıtım
+514,12,21,qec_operasyonel,S} be a projective footprint measurement algebra and let P be the code projection. In the sharp,orta,ONL gözlem/UST kod-yansıtım
+515,12,22,qec_operasyonel,"projective case, the no-error measurement is selectively nondisturbing and reveals no logical",düşük,none
+516,12,23,teknik_model,"information precisely when the code lies in a single measured sector, i.e. there is an s0 such that",düşük,none
+517,12,24,metin_diger,"Πs0P = P,    ΠsP = 0  (s ̸= s0).",düşük,none
+518,12,25,qec_operasyonel,"More generally,  if a measurement instrument has several possible no-error outcomes with",düşük,none
+519,12,26,metin_diger,"probabilities independent of the encoded state, the instrument is additional operational data; the",düşük,none
+520,12,27,metin_diger,bare projectors do not specify it. Anyonic interferometry provides a canonical physical setting in,düşük,none
+521,12,28,metin_diger,which topological-charge measurements are implemented by a specified instrument rather than by,düşük,none
+522,12,29,teknik_model,an abstract projector alone [15].,orta,ONL gözlem/UST kod-yansıtım
+523,12,31,ispat_akil_yurutme,"Proof. If the displayed condition holds, then for any code vector ψ ∈PH the Born probabilities",düşük,none
+524,12,32,qec_operasyonel,of the sharp measurement are,düşük,none
+525,12,33,metin_diger,"(∥ψ∥2,  s = s0,",düşük,none
+526,12,34,metin_diger,∥Πsψ∥2 =,düşük,none
+527,12,35,metin_diger,"0,      s ̸= s0.",düşük,none
+528,12,37,ispat_akil_yurutme,The outcome is deterministic and the selective post-measurement state is again ψ. Hence the,düşük,none
+529,12,38,qec_operasyonel,measurement is nondisturbing on the code and reveals no logical information.,düşük,none
+530,12,39,qec_operasyonel,"Conversely, assume that the projective measurement is selectively nondisturbing on the code",düşük,none
+531,12,40,metin_diger,and that its outcome distribution is independent of the encoded state. The restriction PΠsP is,düşük,none
+532,12,41,teknik_model,"a positive operator on the code space. State-independence says that the quadratic form ⟨ψ, Πsψ⟩",düşük,none
+533,12,42,metin_diger,has the same value ps on every unit vector in PH. By the polarization identity this forces,düşük,none
+534,12,43,metin_diger,PΠsP = psP.,düşük,none
+535,12,45,metin_diger,Selective nondisturbance now adds more than state-independent probabilities: whenever outcome,düşük,none
+536,12,46,ispat_akil_yurutme,"s occurs, every code vector must be preserved up to normalization. Hence every code vector",düşük,none
+537,12,47,teknik_model,"lies in an eigenspace of the projector Πs. A projector has only the eigenvalues 0 and 1, so",orta,ONL gözlem/UST kod-yansıtım
+538,12,48,ispat_akil_yurutme,"ps ∈{0, 1}. Orthogonality and Ps Πs = 1 imply that exactly one scalar is equal to 1. Thus the",düşük,none
+539,12,49,teknik_model,code lies in a single measured sector. The last assertion is a warning about general instruments:,düşük,none
+540,12,50,metin_diger,a non-projective or noisy detector may have state-independent outcome probabilities without,düşük,none
+541,12,51,teknik_model,"being encoded by one sharp sector projector, and its Kraus operators must then be included as",orta,ONL gözlem/UST kod-yansıtım
+542,12,52,metin_diger,part of the operational model.                                   □,düşük,none
+543,13,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION              13,düşük,none
+544,13,3,teorem_tanim_kanit,Proposition 3.9 (Relations among footprint projectors). Let C be a unitary fusion category,yüksek,ONL gözlem/UST kod-yansıtım
+545,13,4,teknik_model,and let H(⃗X) be a fusion space.,düşük,none
+546,13,5,metin_diger,"(i) For a fixed admissible cluster I, the projectors PI,a are pairwise orthogonal and sum to",düşük,none
+547,13,6,metin_diger,the identity.,düşük,none
+548,13,7,teknik_model,"(ii) If clusters I and J are represented by disjoint vertices of a common fusion tree, the",düşük,none
+549,13,8,metin_diger,corresponding footprint algebras commute in that tree basis. Their joint eigenspaces are,orta,ONL gözlem/UST kod-yansıtım
+550,13,9,teknik_model,the fusion paths with the specified intermediate charges.,düşük,none
+551,13,10,teknik_model,"(iii) If I ⊂J and both clusters occur as vertices of a common fusion tree, then the projectors",düşük,none
+552,13,11,metin_diger,"for I and J commute, and their products refine the total-charge decomposition according",düşük,none
+553,13,12,teknik_model,to the relevant fusion multiplicities.,düşük,none
+554,13,13,teknik_model,(iv) For overlapping clusters which are not simultaneously represented in a common fusion,düşük,none
+555,13,14,metin_diger,"tree, the corresponding footprint projectors need not commute. They generate a noncom-",orta,ONL gözlem/UST kod-yansıtım
+556,13,15,qec_operasyonel,mutative diagnostic footprint algebra; a classical syndrome algebra requires a compatible,orta,ONL gözlem/UST kod-yansıtım
+557,13,16,metin_diger,commuting family.,düşük,none
+558,13,18,ispat_akil_yurutme,"Proof. For (i), Theorem 3.4 writes the fusion space as an orthogonal direct sum over the possible",düşük,none
+559,13,19,ispat_akil_yurutme,total charges of the fixed admissible cluster. The projectors onto distinct summands are therefore,düşük,none
+560,13,20,teknik_model,"orthogonal idempotents, and their sum is the identity on the whole fusion space.",düşük,none
+561,13,21,teknik_model,"For (ii) and (iii), choose the common planar fusion tree. A basis vector, or more invariantly a",düşük,none
+562,13,22,metin_diger,"joint summand, is specified by simple labels on compatible internal edges together with possible",düşük,none
+563,13,23,metin_diger,multiplicity data at vertices. Projectors associated to those internal edges act by asking whether,düşük,none
+564,13,24,metin_diger,"the corresponding edge label has a prescribed value. Such diagonal operators commute. If I ⊂J,",düşük,none
+565,13,25,teknik_model,then the label of I and the label of J are two labels in the same nested fusion path; imposing,düşük,none
+566,13,26,teknik_model,both conditions simply refines the summand according to the allowed fusion multiplicities,düşük,none
+567,13,27,metin_diger,between them.,düşük,none
+568,13,28,metin_diger,"For (iv), no common diagonalization is available in general. Passing from one overlapping",düşük,none
+569,13,29,metin_diger,"cluster to another requires an associator move, or a product of such moves, and the relevant",düşük,none
+570,13,30,teknik_model,projectors are related by conjugation by the corresponding F-matrix. A diagonal projector and,orta,ONL gözlem/UST kod-yansıtım
+571,13,31,metin_diger,its conjugate by a nontrivial F-matrix need not commute. The four-puncture Ising calculation,orta,UST 17-mod/anyon karşılaştırma
+572,13,32,metin_diger,below is the smallest visible instance: in the (12)3 channel the (12)-footprint is represented by,orta,ONL gözlem/UST kod-yansıtım
+573,13,33,metin_diger,"Z, while the (23)-footprint is represented after recoupling by X.                □",orta,ONL gözlem/UST kod-yansıtım
+574,13,35,teorem_tanim_kanit,Proposition 3.10 (Fusion-tree footprint algebra). Fix a planar fusion tree T for X1 ⊗· · ·⊗Xn.,yüksek,ONL gözlem/UST kod-yansıtım
+575,13,36,teknik_model,"Let E(T) denote its internal edges, and let Pe,a be the total-charge footprint projector associated",orta,ONL gözlem/UST kod-yansıtım
+576,13,37,metin_diger,to the admissible cluster cut by the edge e. The algebra,düşük,none
+577,13,39,metin_diger,"AT := alg{Pe,a : e ∈E(T), a ∈Irr(C)}",düşük,none
+578,13,40,geometrik_gelecek,generated by these projectors is a finite-dimensional commutative ∗-algebra. Its joint spectral,düşük,none
+579,13,41,teknik_model,projectors are indexed by admissible labellings γ : E(T) →Irr(C) satisfying the fusion rules at,düşük,none
+580,13,42,metin_diger,"every vertex. Equivalently,",düşük,none
+581,13,43,metin_diger,"H(⃗X) = M   Hγ,",düşük,none
+582,13,44,metin_diger,γ∈Path(T; ⃗X),düşük,none
+583,13,45,teknik_model,where Path(T; ⃗X) is the Bratteli set of fusion paths compatible with the external labels. The,düşük,none
+584,13,46,metin_diger,minimal central projectors of AT are the projections onto these joint path sectors. If the relevant,düşük,none
+585,13,47,teknik_model,"fusion multiplicities are all zero or one, then the summands Hγ are one-dimensional and AT is",düşük,none
+586,13,48,teknik_model,a maximal diagonal algebra in this fusion-tree basis.,düşük,none
+587,13,50,ispat_akil_yurutme,Proof. A fixed planar fusion tree is precisely a compatible collection of cuts. Label its internal,düşük,none
+588,13,51,metin_diger,"edges by simple objects. For each edge e, the projectors Pe,a ask for the value of one of these",düşük,none
+589,13,52,teknik_model,"labels, so they are all diagonal in the same fusion-tree decomposition and commute.",düşük,none
+590,14,1,metin_diger,14                               STEVEN RAYAN,düşük,none
+591,14,3,metin_diger,"Given a function γ : E(T) →Irr(C), form the product",düşük,none
+592,14,4,metin_diger,"Qγ = Y  Pe,γ(e).",düşük,none
+593,14,5,metin_diger,e∈E(T),düşük,none
+594,14,7,metin_diger,"Because the factors commute, Qγ is again a projection.  It is zero exactly when the labels",düşük,none
+595,14,8,teknik_model,assigned by γ violate a fusion rule at some vertex of the tree.  If all vertex constraints are,düşük,none
+596,14,9,metin_diger,"satisfied, Qγ projects onto the tensor product of the corresponding vertex multiplicity spaces.",düşük,none
+597,14,10,metin_diger,"The nonzero Qγ’s are pairwise orthogonal and sum to the identity, giving the Bratteli, or",düşük,none
+598,14,11,teknik_model,"fusion-path, decomposition",düşük,none
+599,14,12,metin_diger,H(⃗X) = M   Hγ.,düşük,none
+600,14,13,metin_diger,γ∈Path(T; ⃗X),düşük,none
+601,14,14,ispat_akil_yurutme,The algebra generated by the edge projectors is therefore the algebra of functions on this,düşük,none
+602,14,15,metin_diger,"finite set of joint sectors, with values constant on unresolved multiplicity spaces. When all",düşük,none
+603,14,16,teknik_model,"fusion multiplicities are zero or one, those unresolved factors are one-dimensional, so the joint",düşük,none
+604,14,17,teknik_model,projectors are rank one in the chosen fusion-tree basis and the algebra is maximal diagonal,düşük,none
+605,14,18,metin_diger,there.                                                □,düşük,none
+606,14,20,qec_operasyonel,This proposition clarifies the relation with stabilizer syndrome algebras.  In an abelian,orta,ONL gözlem/UST kod-yansıtım
+607,14,21,metin_diger,"stabilizer-type situation, the measured check algebra is commuting from the outset.  In a",düşük,none
+608,14,22,teknik_model,"nonabelian fusion setting, a chosen fusion tree supplies a commuting classical footprint algebra,",orta,ONL gözlem/UST kod-yansıtım
+609,14,23,metin_diger,while changing to an overlapping cluster generally conjugates this algebra by nontrivial recoupling,düşük,none
+610,14,24,metin_diger,matrices and produces noncommuting diagnostics.,düşük,none
+611,14,26,teorem_tanim_kanit,Remark 3.11 (Syndromes versus diagnostics). Unlike stabilizer checks in an ordinary stabilizer,yüksek,none
+612,14,27,qec_operasyonel,"code, arbitrary categorical footprint projectors do not form a commuting syndrome algebra.",orta,ONL gözlem/UST kod-yansıtım
+613,14,28,qec_operasyonel,"A QEC syndrome-extraction protocol must specify a commuting, syndrome-admissible foot-",orta,ONL gözlem/UST kod-yansıtım
+614,14,29,qec_operasyonel,"print measurement algebra Afp, or else an ordered/adaptive measurement instrument whose",düşük,none
+615,14,30,metin_diger,disturbance is part of the protocol. Noncommuting footprint measurements are still meaningful:,orta,ONL gözlem/UST kod-yansıtım
+616,14,31,metin_diger,"they may be alternative diagnostics, tomography measurements, logical operations, or gate",düşük,none
+617,14,32,ispat_akil_yurutme,primitives. A measured syndrome therefore records a chosen compatible measurement protocol;,orta,ONL gözlem/UST kod-yansıtım
+618,14,33,metin_diger,incompatible local footprint projectors do not possess simultaneous measured values.,orta,ONL gözlem/UST kod-yansıtım
+619,14,35,teorem_tanim_kanit,Theorem 3.12 (Footprint-algebra Knill–Laflamme theorem). Let P be the projection onto,yüksek,ONL gözlem/UST kod-yansıtım
+620,14,36,qec_operasyonel,"a finite-dimensional code subspace HL ⊆H(⃗X), and let Afp ⊆End(H(⃗X)) be a syndrome-",orta,ONL gözlem/UST kod-yansıtım
+621,14,37,qec_operasyonel,"admissible footprint algebra for a finite error family E = {Eα}, with orthogonal sector projectors",orta,ONL gözlem/UST kod-yansıtım
+622,14,38,ispat_akil_yurutme,"{Πs}s∈S. Then exact recovery conditioned on the measurement of Afp exists if and only if, for",orta,ONL gözlem/UST kod-yansıtım
+623,14,39,metin_diger,"every measured sector s and all Eα, Eβ with s(α) = s(β) = s, there are scalars λ(s)αβ such that",düşük,none
+624,14,40,denklem_bolum,(8)                        PE†αEβP = λ(s)αβP.,yüksek,none
+625,14,41,metin_diger,"Equivalently, after conditioning on the measured footprint sector, every indistinguishable neutral",orta,ONL gözlem/UST kod-yansıtım
+626,14,42,teknik_model,composite ambiguity must act as a scalar on the code.,düşük,none
+627,14,44,ispat_akil_yurutme,Proof. Let Πs be the orthogonal sector projectors of the syndrome-admissible footprint algebra.,orta,ONL gözlem/UST kod-yansıtım
+628,14,45,qec_operasyonel,"By definition, the no-error sector carries no logical information, and each chosen representative",düşük,none
+629,14,46,metin_diger,has a definite measured footprint:,orta,ONL gözlem/UST kod-yansıtım
+630,14,48,metin_diger,"ΠtEαP = δt,s(α)EαP.",düşük,none
+631,14,50,metin_diger,"If s(α) ̸= s(β), then orthogonality of the measured sectors gives",düşük,none
+632,14,51,metin_diger,PE†αEβP = PE†αΠs(α)Πs(β)EβP = 0.,düşük,none
+633,15,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION              15,düşük,none
+634,15,3,ispat_akil_yurutme,Thus cross-sector ambiguities have already been converted into classical syndrome information;,orta,ONL gözlem/UST kod-yansıtım
+635,15,4,qec_operasyonel,a recovery need not preserve coherence between distinct measured outcomes.,orta,ONL gözlem/UST kod-yansıtım
+636,15,5,metin_diger,"Fix a sector s. On the subfamily {Eα : s(α) = s}, the problem is exactly the usual finite-",düşük,none
+637,15,6,qec_operasyonel,"dimensional error-correction problem, but conditioned on the observed sector. The ordinary",düşük,none
+638,15,7,qec_operasyonel,Knill–Laflamme theorem says that a recovery acting after this conditioning exists precisely when,orta,ONL gözlem/UST kod-yansıtım
+639,15,8,metin_diger,PE†αEβP = λ(s)αβP,düşük,none
+640,15,9,metin_diger,"for all representatives in that sector. If the equations hold in every sector, the corresponding",düşük,none
+641,15,10,qec_operasyonel,conditional recovery maps assemble over the mutually orthogonal syndrome sectors to give a,orta,ONL gözlem/UST kod-yansıtım
+642,15,11,qec_operasyonel,"recovery for the whole syndrome-resolved family. Conversely, any recovery conditioned on the",orta,ONL gözlem/UST kod-yansıtım
+643,15,12,qec_operasyonel,"footprint measurement restricts to an exact recovery for each fixed sector, so the same scalar",orta,ONL gözlem/UST kod-yansıtım
+644,15,13,metin_diger,equations are necessary in every fibre.                              □,düşük,none
+645,15,15,teorem_tanim_kanit,Remark 3.13 (Equivalence with ordinary Knill–Laflamme after sector resolution). Under,yüksek,ONL gözlem/UST kod-yansıtım
+646,15,16,qec_operasyonel,"syndrome-admissibility, Theorem 3.12 is equivalent to the ordinary Knill–Laflamme crite-",orta,ONL gözlem/UST kod-yansıtım
+647,15,17,qec_operasyonel,"rion applied to the sector-resolved error family. Indeed, if s(α) ̸= s(β), then the cross-sector",düşük,none
+648,15,18,metin_diger,"compression vanishes automatically, so the corresponding Knill–Laflamme scalar is zero; within",orta,ONL gözlem/UST kod-yansıtım
+649,15,19,metin_diger,"a fixed sector, the equations are exactly the usual scalar equations. No stronger exact-correction",düşük,none
+650,15,20,metin_diger,criterion is claimed. The additional structure is the measure-then-recover factorization: cross-,düşük,none
+651,15,21,teknik_model,"sector coherence has become classical outcome data, while the remaining quantum ambiguity is",düşük,none
+652,15,22,metin_diger,isolated inside each measured fibre.,düşük,none
+653,15,24,ispat_akil_yurutme,The preceding proof is compressed to emphasize its relation with the ordinary Knill–Laflamme,orta,ONL gözlem/UST kod-yansıtım
+654,15,25,qec_operasyonel,"theorem. We record the corresponding recovery picture explicitly, since it is the bridge between",orta,ONL gözlem/UST kod-yansıtım
+655,15,26,metin_diger,the algebraic theorem and the field-theoretic language of neutral composites.,düşük,none
+656,15,28,teorem_tanim_kanit,Proposition 3.14 (Conditional recovery inside a footprint fibre). Fix a measured sector s and,yüksek,ONL gözlem/UST kod-yansıtım
+657,15,29,metin_diger,write Es = {Eα : s(α) = s}. Suppose the fibrewise scalar equations,düşük,none
+658,15,30,metin_diger,"PE†αEβP = λ(s)αβP    (Eα, Eβ ∈Es)",düşük,none
+659,15,31,teknik_model,"hold. Then, after the outcome s has been observed, the restricted noise channel on the code is",düşük,none
+660,15,32,qec_operasyonel,"correctable by a recovery depending only on s. More precisely, after diagonalizing the positive",orta,ONL gözlem/UST kod-yansıtım
+661,15,33,qec_operasyonel,"matrix Λ(s) = (λ(s)αβ), the corresponding linear combinations of error operators have mutually",düşük,none
+662,15,34,teknik_model,orthogonal images of the code and are corrected by partial isometries back to HL.,düşük,none
+663,15,35,ispat_akil_yurutme,Proof. The matrix Λ(s) is positive semidefinite because for any coefficients cα one has,düşük,none
+664,15,36,metin_diger,†,düşük,none
+665,15,37,metin_diger,"P X cαEα X cβEβ P = X cαcβλ(s)αβ P,",düşük,none
+666,15,38,metin_diger,"α            β                 α,β",düşük,none
+667,15,39,metin_diger,and the scalar multiplying P is nonnegative by positivity of the Hilbert-space inner product.,düşük,none
+668,15,40,metin_diger,"Choose a unitary matrix U diagonalizing Λ(s), with eigenvalues dj ≥0, and set",düşük,none
+669,15,41,metin_diger,Fj = X UjαEα.,düşük,none
+670,15,42,metin_diger,α,düşük,none
+671,15,43,metin_diger,Then,düşük,none
+672,15,44,metin_diger,†,düşük,none
+673,15,45,metin_diger,PFi FjP = djδijP.,düşük,none
+674,15,46,metin_diger,"For dj > 0, the operator d−1/2j   FjP is an isometry from HL onto its image. These images are",düşük,none
+675,15,47,qec_operasyonel,mutually orthogonal. A recovery for the sector s first projects onto the orthogonal sum of these,orta,ONL gözlem/UST kod-yansıtım
+676,15,48,metin_diger,images and then applies the adjoint partial isometry on each summand. Operators with dj = 0,düşük,none
+677,15,49,ispat_akil_yurutme,vanish on the code and do not require correction. This is the standard constructive proof of,düşük,none
+678,15,50,metin_diger,"Knill–Laflamme, applied after the classical footprint sector has already been measured.   □",orta,ONL gözlem/UST kod-yansıtım
+679,16,1,metin_diger,16                               STEVEN RAYAN,düşük,none
+680,16,3,qec_operasyonel,The phrase “inside a footprint fibre” has a literal operator meaning. The footprint measurement,orta,ONL gözlem/UST kod-yansıtım
+681,16,4,qec_operasyonel,"converts the cross-sector part of the error-correction problem into classical information, leaving",düşük,none
+682,16,5,metin_diger,"a family of indistinguishable representatives within one sector. Categorically, the matrix Λ(s)",düşük,none
+683,16,6,teknik_model,is the Gram matrix obtained by closing pairs of compatible histories against the code. In the,düşük,none
+684,16,7,metin_diger,"contractible vacuum case, these closures are neutral diagrams and the matrix entries are their",düşük,none
+685,16,8,metin_diger,scalar evaluations.,düşük,none
+686,16,9,ispat_akil_yurutme,The next proposition uses Proposition 4.1; its proof is independent of the results of the,düşük,none
+687,16,10,metin_diger,present section.,düşük,none
+688,16,12,teorem_tanim_kanit,"Proposition 3.15 (Contractible-vacuum sufficient criterion). In the setting of Theorem 3.12,",yüksek,none
+689,16,13,metin_diger,"suppose that for every measured footprint sector s and every pair Eα, Eβ in that sector, the",orta,ONL gözlem/UST kod-yansıtım
+690,16,14,teknik_model,compressed composite PE†αEβP  is represented on the code by insertion of a defect-network,düşük,none
+691,16,15,metin_diger,"composite contained in a contractible disk D, disjoint from labelled punctures and unresolved",düşük,none
+692,16,16,metin_diger,"multiplicity spaces, whose boundary carries total charge 1. Then",düşük,none
+693,16,17,metin_diger,PE†αEβP = λ(s)αβP,düşük,none
+694,16,18,ispat_akil_yurutme,for some scalar λ(s)αβ ∈C. Hence the error family satisfies the fibrewise Knill–Laflamme condition,orta,ONL gözlem/UST kod-yansıtım
+695,16,19,qec_operasyonel,and is exactly correctable by a recovery conditioned on the measured footprint.,orta,ONL gözlem/UST kod-yansıtım
+696,16,21,ispat_akil_yurutme,"Proof. Fix s and a pair Eα, Eβ in the corresponding footprint fibre. By hypothesis, their residual",orta,ONL gözlem/UST kod-yansıtım
+697,16,22,teknik_model,composite is represented on the code by a network contained in a contractible disk D with,düşük,none
+698,16,23,metin_diger,"vacuum total charge on ∂D, and D is disjoint from punctures and unresolved multiplicity data.",düşük,none
+699,16,24,teorem_tanim_kanit,Proposition 4.1 applies to this local insertion. Its evaluation lies in,yüksek,none
+700,16,25,metin_diger,"EndC(1) ∼= C,",düşük,none
+701,16,26,teknik_model,so gluing the disk back into the ambient surface multiplies every code vector by a scalar λ(s)αβ.,düşük,none
+702,16,27,ispat_akil_yurutme,Therefore,düşük,none
+703,16,28,metin_diger,PE†αEβP = λ(s)αβP.,düşük,none
+704,16,29,teorem_tanim_kanit,Theorem 3.12 then gives exact recovery conditioned on the measured sector.         □,yüksek,ONL gözlem/UST kod-yansıtım
+705,16,31,teorem_tanim_kanit,Remark 3.16 (Why no unconditional converse is claimed). The converse to Proposition 3.15 is,yüksek,none
+706,16,32,metin_diger,false without an additional faithfulness hypothesis. A residual operator may be non-scalar in,düşük,none
+707,16,33,metin_diger,the ambient field-theoretic or physical operator algebra and nevertheless compress to a scalar,düşük,none
+708,16,34,teknik_model,on the chosen code:,düşük,none
+709,16,35,metin_diger,X /∈CI    but   PXP = λP.,düşük,none
+710,16,37,ispat_akil_yurutme,"Thus failure to reduce categorically to an element of EndC(1) is a warning that extra boundary,",düşük,none
+711,16,38,ispat_akil_yurutme,"multiplicity, or topological data remain; it is not by itself a proof of QEC failure. A converse",düşük,none
+712,16,39,metin_diger,"becomes available only after one assumes, for example, that the relevant residual operator",düşük,none
+713,16,40,teknik_model,algebra preserves the code and acts faithfully modulo scalars on the protected subspace. Under,düşük,none
+714,16,41,metin_diger,such an assumption a non-scalar residual class cannot disappear under compression.,düşük,none
+715,16,43,metin_diger,The contractible-vacuum hypothesis in Proposition 3.15 is essential for that sufficient argument.,düşük,none
+716,16,44,metin_diger,"If the composite acts near labelled punctures, nontrivial boundary sectors, or unresolved",düşük,none
+717,16,45,metin_diger,"multiplicity spaces, the relevant endomorphism algebra may be larger than EndC(1). One may",düşük,none
+718,16,46,metin_diger,"then refine the footprint algebra to measure the additional sector, treat it as gauge or leakage",orta,ONL gözlem/UST kod-yansıtım
+719,16,47,metin_diger,"data, include it deliberately in the protected logical subsystem, or verify the compressed Knill–",orta,ONL gözlem/UST kod-yansıtım
+720,16,48,metin_diger,Laflamme equations directly. Remark 3.16 explains why a non-scalar ambient representative is,orta,ONL gözlem/UST kod-yansıtım
+721,16,49,metin_diger,not automatically an obstruction.,düşük,none
+722,17,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION              17,düşük,none
+723,17,3,teorem_tanim_kanit,Corollary 3.17 (Contractible-vacuum categorical footprint correctability). Let Afp be a,yüksek,ONL gözlem/UST kod-yansıtım
+724,17,4,qec_operasyonel,syndrome-admissible footprint algebra for a fusion-space code and an error family represented,orta,ONL gözlem/UST kod-yansıtım
+725,17,5,metin_diger,"by contractible local defect networks. Suppose that, inside each measured footprint fibre, every",orta,ONL gözlem/UST kod-yansıtım
+726,17,6,qec_operasyonel,indistinguishable composite closes to a contractible neutral vacuum diagram. Then the error,düşük,none
+727,17,7,qec_operasyonel,"family is exactly correctable by a recovery conditioned on Afp. Within the stated hypotheses, the",orta,ONL gözlem/UST kod-yansıtım
+728,17,8,metin_diger,"contractible-vacuum evaluation supplies the required scalar equations. Outside those hypotheses,",düşük,none
+729,17,9,metin_diger,noncontractible Wilson lines and unresolved boundary or multiplicity operators are possible,düşük,none
+730,17,10,metin_diger,sources of non-scalar compressed action and must be checked separately.,düşük,none
+731,17,12,ispat_akil_yurutme,"Proof. By hypothesis, every indistinguishable composite inside a measured footprint fibre is",orta,ONL gözlem/UST kod-yansıtım
+732,17,13,metin_diger,represented by a contractible neutral vacuum diagram. Proposition 3.15 evaluates each such,düşük,none
+733,17,14,ispat_akil_yurutme,"diagram as a scalar element of EndC(1). Hence, for every pair of error representatives in the",düşük,none
+734,17,15,metin_diger,"same measured fibre, the composite satisfies",düşük,none
+735,17,16,metin_diger,PE†αEβP = λ(s)αβP.,düşük,none
+736,17,18,ispat_akil_yurutme,"The fibrewise Knill–Laflamme equations of Theorem 3.12 are therefore satisfied, and an exact",orta,ONL gözlem/UST kod-yansıtım
+737,17,19,qec_operasyonel,recovery conditioned on the footprint measurement exists.,orta,ONL gözlem/UST kod-yansıtım
+738,17,20,metin_diger,"If a composite in a measured fibre is instead a noncontractible Wilson line, an operator on",düşük,none
+739,17,21,metin_diger,"an unresolved multiplicity space, or a boundary-sector operator, then it is not forced by the",düşük,none
+740,17,22,ispat_akil_yurutme,vacuum evaluation to be scalar. In that case the contractible-vacuum proof no longer applies.,düşük,none
+741,17,23,qec_operasyonel,"Exact correction may still be possible after refining the syndrome algebra, changing the code",orta,ONL gözlem/UST kod-yansıtım
+742,17,24,metin_diger,"subsystem, or treating the extra sector as gauge or leakage data, but it is not a consequence of",düşük,none
+743,17,25,metin_diger,contractible-vacuum scalarity alone.                               □,düşük,none
+744,17,27,teorem_tanim_kanit,"Definition 3.18 (Footprint, field-theoretic syndrome, and decoder). Let E be the allowed class",yüksek,ONL gözlem/UST kod-yansıtım
+745,17,28,qec_operasyonel,of error insertions or defect histories. A footprint map is a map,orta,ONL gözlem/UST kod-yansıtım
+746,17,30,denklem_bolum,(9)                                       fp : E −→S,yüksek,none
+747,17,32,metin_diger,from errors to a space S of locally visible field-theoretic boundary data. The footprint space may,orta,ONL gözlem/UST kod-yansıtım
+748,17,33,metin_diger,"consist of stabilizer eigenvalue data, boundary data of chains, topological charge assignments,",düşük,none
+749,17,34,teknik_model,"fusion-channel labels, defect endpoints, boundary-sector changes, or conformal-sector labels. In",orta,ONL soft-likelihood
+750,17,35,qec_operasyonel,"an idealized measurement model, the syndrome map is the measurement of the footprint. At that",orta,ONL gözlem/UST kod-yansıtım
+751,17,36,metin_diger,"level one may write Synd = fp as maps, while keeping their roles distinct: the footprint is the",orta,ONL gözlem/UST kod-yansıtım
+752,17,37,qec_operasyonel,"local field-theoretic datum induced by the error history, whereas the syndrome is the classical",orta,ONL gözlem/UST kod-yansıtım
+753,17,38,qec_operasyonel,value exposed by the chosen measurement model. Outside the idealized model the detector and,düşük,none
+754,17,39,metin_diger,"its coarse-graining are additional data, so the two maps need not literally coincide.",düşük,none
+755,17,40,qec_operasyonel,"Given an observed footprint, or syndrome, s ∈S, a field-theoretic decoder is a rule assigning",orta,ONL gözlem/UST kod-yansıtım
+756,17,41,qec_operasyonel,"to s a recovery class bE(s), usually modulo locally neutral networks and stabilizer-like equivalences,",orta,ONL gözlem/UST kod-yansıtım
+757,17,42,metin_diger,obtained from an optimization or inference problem of the form,düşük,none
+758,17,44,denklem_bolum,"(10)                               bE(s) ∈  arg max µ(E | s),",yüksek,none
+759,17,45,metin_diger,E∈E: fp(E)=s,düşük,none
+760,17,47,qec_operasyonel,"where µ(E | s) is the field-theoretic weight, probability, amplitude norm, or posterior assigned",düşük,none
+761,17,48,qec_operasyonel,to the compatible error history E. In a microscopic implementation this recovery class must,orta,ONL gözlem/UST kod-yansıtım
+762,17,49,qec_operasyonel,"be represented by an actual physical recovery operation, for instance a Pauli-frame update, a",orta,ONL gözlem/UST kod-yansıtım
+763,17,50,teknik_model,"code-deformation step, or a completely positive trace-preserving map.",düşük,none
+764,17,52,teorem_tanim_kanit,Remark 3.19 (Representative MAP versus class maximum likelihood). Equation (10) is a most-,yüksek,ONL soft-likelihood
+765,17,53,qec_operasyonel,likely-representative rule. If the physical recovery depends only on an equivalence class [E] of,orta,ONL gözlem/UST kod-yansıtım
+766,18,1,metin_diger,18                               STEVEN RAYAN,düşük,none
+767,18,3,qec_operasyonel,"compatible histories and µ is a posterior probability, class-level maximum-likelihood decoding",orta,ONL soft-likelihood
+768,18,4,metin_diger,instead uses,düşük,none
+769,18,5,metin_diger,[E](s) ∈arg max X µ(E′ | s).             c,düşük,none
+770,18,6,metin_diger,[E]⊆fp−1(s) E′∈[E],düşük,none
+771,18,7,metin_diger,"The distinction is consequential in degenerate codes, where a class of individually less likely",düşük,none
+772,18,8,metin_diger,"representatives may carry more total posterior mass. For amplitude-valued weights, aggregation",düşük,none
+773,18,9,qec_operasyonel,over a class requires a specified physical inner product and interference or measurement rule; a,düşük,none
+774,18,10,qec_operasyonel,probability sum should not be inserted by convention.,düşük,none
+775,18,12,qec_operasyonel,"In ordinary surface-code decoding, E is an error chain, its footprint is fp(E) = ∂E, and",orta,ONL gözlem/UST kod-yansıtım
+776,18,13,qec_operasyonel,µ(E | s) is determined by the stochastic error model once the boundary syndrome s is observed.,orta,QEC eşik/kod mesafesi
+777,18,14,qec_operasyonel,"In a TQFT decoder, E is a defect network in spacetime, and µ depends on the topological",düşük,none
+778,18,15,qec_operasyonel,"amplitude of the corresponding decorated bordism. In a conformal-block likelihood model, E is",orta,ONL soft-likelihood
+779,18,16,metin_diger,"a family of insertions, the footprint records the compatible local channels or sectors, and µ is",orta,ONL gözlem/UST kod-yansıtım
+780,18,17,metin_diger,built from the squared norm of conformal blocks or from a full correlation function.,orta,ONL soft-likelihood
+781,18,19,teorem_tanim_kanit,"Principle 3.20 (Field-theoretic organization of operations). In a field-theoretic code, the field",yüksek,none
+782,18,20,metin_diger,theory organizes the ideal structures underlying four operations:,düşük,none
+783,18,22,metin_diger,encoding   :  state spaces assigned to decorated spatial data,düşük,none
+784,18,23,qec_operasyonel,"measurements of error footprints:  charges, channels, or",düşük,none
+785,18,24,metin_diger,extraction   :,düşük,none
+786,18,25,metin_diger,boundary sectors,düşük,none
+787,18,26,metin_diger,detection   :  local identification of nontrivial defect endpoints or violations,düşük,none
+788,18,27,metin_diger,inference over compatible defect histories weighted by field-,düşük,none
+789,18,28,metin_diger,correction   :,düşük,none
+790,18,29,metin_diger,theoretic amplitudes,düşük,none
+791,18,31,teorem_tanim_kanit,Principle 3.20 treats the field theory as organizing ideal state spaces and sector data rather,yüksek,none
+792,18,32,qec_operasyonel,"than as implementing a device by itself. The physical realization, measurement model, and",düşük,none
+793,18,33,qec_operasyonel,recovery map remain part of the code datum. In this formulation the protected space is attached,orta,ONL gözlem/UST kod-yansıtım
+794,18,34,qec_operasyonel,"to decorated spatial data, syndrome extraction exposes selected local sector information, and",orta,ONL gözlem/UST kod-yansıtım
+795,18,35,metin_diger,decoding compares compatible field histories.,düşük,none
+796,18,37,metin_diger,Footprint fibres and exact correctability. It is worth making explicit how Definition 3.18,orta,ONL gözlem/UST kod-yansıtım
+797,18,38,metin_diger,reduces to the usual exact algebraic conditions when the field-theoretic model is realized by,düşük,none
+798,18,39,metin_diger,"honest operators on a physical Hilbert space. For each footprint value s ∈S, write",orta,ONL gözlem/UST kod-yansıtım
+799,18,40,metin_diger,Es = fp−1(s),düşük,none
+800,18,42,metin_diger,for the fibre of allowed errors with that footprint. We impose the following explicit ideal,orta,ONL gözlem/UST kod-yansıtım
+801,18,43,qec_operasyonel,footprint measurement hypothesis. Assume that the measurement protocol determines orthog-,orta,ONL gözlem/UST kod-yansıtım
+802,18,44,qec_operasyonel,"onal syndrome subspaces with projectors Πs, and that the chosen, syndrome-resolved error",orta,ONL gözlem/UST kod-yansıtım
+803,18,45,metin_diger,representatives satisfy,düşük,none
+804,18,46,metin_diger,"ΠtEaP = δt,fp(Ea)EaP.",düşük,none
+805,18,47,ispat_akil_yurutme,"Thus distinct footprint sectors are orthogonally distinguishable, while the logical state is",orta,ONL gözlem/UST kod-yansıtım
+806,18,48,qec_operasyonel,protected from the information revealed by the measurement. This is a hypothesis on the,düşük,none
+807,18,49,qec_operasyonel,measurement model and on the chosen error representatives. It is not automatic for an arbitrary,düşük,none
+808,18,50,qec_operasyonel,named error set before one has resolved the syndrome sectors or diagonalized the corresponding,orta,ONL gözlem/UST kod-yansıtım
+809,18,51,metin_diger,Knill–Laflamme matrix. Under this hypothesis one obtains the two requirements,orta,ONL gözlem/UST kod-yansıtım
+810,18,52,denklem_bolum,"(11)      PE†aEbP = 0,                fp(Ea) ̸= fp(Eb),",yüksek,none
+811,18,53,denklem_bolum,"(12)      PE†aEbP = λ(s)ab P,           Ea, Eb ∈Es and E−1a Eb locally neutral.",yüksek,none
+812,19,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION              19,düşük,none
+813,19,3,metin_diger,with the obvious modification when the errors are not invertible and one replaces E−1a Eb by the,düşük,none
+814,19,4,metin_diger,composite E†aEb. Equation (11) says that different footprints are detectable without measuring,düşük,none
+815,19,5,metin_diger,the encoded state. Equation (12) says that the residual ambiguity inside a fixed footprint fibre,orta,ONL gözlem/UST kod-yansıtım
+816,19,6,teknik_model,is harmless exactly when the composite ambiguity acts as a scalar on the code. Together these,düşük,none
+817,19,7,qec_operasyonel,two formulas are the Knill–Laflamme condition reorganized after decomposing the error set by,orta,ONL gözlem/UST kod-yansıtım
+818,19,8,metin_diger,locally visible field-theoretic data.,düşük,none
+819,19,9,teknik_model,"In the surface-code case, Es is the set of chains with boundary s.  If c, c′ ∈Es, then c −c′",düşük,none
+820,19,10,metin_diger,"is a cycle. The cycle is harmless if it is a stabilizer boundary, and harmful if it represents a",düşük,none
+821,19,11,teknik_model,"nontrivial homology class. In a modular-category code, the same sentence becomes: two defect",düşük,none
+822,19,12,metin_diger,"histories with the same footprint differ by a closed or globally neutral defect network, which is",orta,ONL gözlem/UST kod-yansıtım
+823,19,13,metin_diger,harmless precisely when it evaluates locally to a scalar and harmful when it acts as a nontrivial,düşük,none
+824,19,14,teknik_model,Wilson or fusion-channel operator. This is the local-to-global ambiguity that the proposed,düşük,none
+825,19,15,qec_operasyonel,decoder is designed to resolve.,düşük,none
+826,19,16,qec_operasyonel,A physical recovery map adds one further layer. The field-theoretic decoder may output a,orta,ONL gözlem/UST kod-yansıtım
+827,19,17,metin_diger,class [ bE(s)] of compatible histories rather than a unique microscopic operator. A device-level,düşük,none
+828,19,18,qec_operasyonel,recovery must then choose a representative physical operation Rs. Exact correction in the,orta,ONL gözlem/UST kod-yansıtım
+829,19,19,metin_diger,ordinary sense asks that,düşük,none
+830,19,20,metin_diger,"RsEaP = ua,sP    (Ea ∈Es)",düşük,none
+831,19,21,qec_operasyonel,up to harmless scalars or unitary transformations on an auxiliary syndrome register. The,orta,ONL gözlem/UST kod-yansıtım
+832,19,22,ispat_akil_yurutme,field-theoretic formalism therefore does not replace the operational recovery map. It organizes,orta,ONL gözlem/UST kod-yansıtım
+833,19,23,qec_operasyonel,the hypothesis space on which the recovery map is based.,orta,ONL gözlem/UST kod-yansıtım
+834,19,25,teorem_tanim_kanit,Remark 3.21 (Operator interpretation of the fibrewise theorem). The ideal footprint-measurement,yüksek,ONL gözlem/UST kod-yansıtım
+835,19,26,metin_diger,hypothesis above is exactly the operator-level situation already covered by Theorem 3.12. If,düşük,none
+836,19,27,metin_diger,E = F s Es and,düşük,none
+837,19,28,metin_diger,"ΠtEaP = δt,fp(Ea)EaP,",düşük,none
+838,19,29,metin_diger,"then orthogonality gives PE†aEbP = 0 for distinct measured fibres, while exact correction within",düşük,none
+839,19,30,metin_diger,a fixed fibre is equivalent to,düşük,none
+840,19,31,metin_diger,PE†aEbP = λ(s)ab P.,düşük,none
+841,19,32,qec_operasyonel,"The constructive recovery is Proposition 3.14: diagonalize the positive Gram matrix Λ(s), obtain",orta,ONL gözlem/UST kod-yansıtım
+842,19,33,qec_operasyonel,"mutually orthogonal error images, and apply the inverse partial isometries after observing s.",düşük,none
+843,19,34,ispat_akil_yurutme,We do not repeat the theorem and proof in operator notation. The operator formulation is the,düşük,none
+844,19,35,metin_diger,"Hilbert-space shadow of the categorical statement, and the mathematical gain of the footprint",orta,ONL gözlem/UST kod-yansıtım
+845,19,36,qec_operasyonel,language is the prior organization of the error family by measured field-theoretic sectors.,düşük,none
+846,19,38,teknik_model,4. Errors as defect networks and syndromes as fusion data,düşük,none
+847,19,40,metin_diger,We next describe errors and syndromes in the field-theoretic picture. Let C be a unitary,düşük,none
+848,19,41,teknik_model,"modular tensor category with simple objects a, b, c, . . ., tensor unit 1, fusion coefficients Ncab,",düşük,none
+849,19,42,teknik_model,"quantum dimensions da, and duals a∗. The discussion below has analogues for fusion categories,",düşük,none
+850,19,43,metin_diger,"rational conformal field theories, and extended TQFTs with defects.",orta,ONL soft-likelihood
+851,19,44,qec_operasyonel,"A local error insertion may be represented by an object label a, or by a small segment of",düşük,none
+852,19,45,metin_diger,"defect line carrying label a. In a disk, topological charge conservation requires that a collection",düşük,none
+853,19,46,metin_diger,"of labels a1, . . . , an have a possible total charge c, encoded by",düşük,none
+854,19,47,denklem_bolum,"(13)                    V a1···anc   = Hom(c, a1 ⊗· · · ⊗an).",yüksek,none
+855,19,48,qec_operasyonel,"A syndrome measurement in this setting asks for the total charge c, or more finely for an",orta,ONL gözlem/UST kod-yansıtım
+856,19,49,teknik_model,intermediate fusion channel in a chosen fusion tree.,düşük,none
+857,20,1,metin_diger,20                               STEVEN RAYAN,düşük,none
+858,20,3,qec_operasyonel,"In footprint language, if E is an error insertion or defect network, then fp(E) is the local",orta,ONL gözlem/UST kod-yansıtım
+859,20,4,teknik_model,"charge, endpoint, boundary-sector, or fusion-channel datum induced on the boundary of a small",düşük,none
+860,20,5,metin_diger,neighbourhood of the support of E. The footprint is boundary-like without necessarily being a,orta,ONL gözlem/UST kod-yansıtım
+861,20,6,metin_diger,literal boundary component of spacetime; it is the local datum through which the ambient field,düşük,none
+862,20,7,metin_diger,theory detects the insertion.,düşük,none
+863,20,8,qec_operasyonel,"For a stabilizer code, the syndrome is a vector of signs. For a modular category, the footprint",orta,ONL gözlem/UST kod-yansıtım
+864,20,9,qec_operasyonel,is categorical and the syndrome is its measured value. Pair creation of a and a∗in a contractible,orta,ONL gözlem/UST kod-yansıtım
+865,20,10,metin_diger,disk has total vacuum charge and may be locally invisible unless the pair is separated. A single,düşük,none
+866,20,11,qec_operasyonel,"nontrivial charge cannot appear in isolation on a closed surface, but endpoints of an open error",düşük,none
+867,20,12,ispat_akil_yurutme,string can carry detectable charge. Thus the categorical replacement for “boundary of an error,düşük,none
+868,20,13,teknik_model,chain” is “the collection of nontrivial charges or defect endpoints left after local fusion.”,düşük,none
+869,20,14,qec_operasyonel,Choose a small regular neighborhood U of the support of an error network E. The complement,düşük,none
+870,20,15,metin_diger,"sees the network through labelled data induced on ∂U: total charge, endpoints of open strings,",düşük,none
+871,20,16,metin_diger,"defect-junction labels, or boundary-condition changes. In a fully extended theory, excision",düşük,none
+872,20,17,qec_operasyonel,"makes this picture literal: the error neighborhood and its complement are glued along ∂U, and",düşük,none
+873,20,18,qec_operasyonel,the measurement protocol accesses selected data in the boundary state assigned there.,düşük,none
+874,20,19,metin_diger,This local record need not be complete. Two networks inducing the same measured boundary,düşük,none
+875,20,20,teknik_model,"sector may still differ by internal fusion multiplicity, braiding inside U, or a global route taken",düşük,none
+876,20,21,qec_operasyonel,before entering U. These are latent variables for the decoder. In a semisimple theory the,düşük,none
+877,20,22,teknik_model,"boundary state decomposes into simple sectors; with fusion multiplicities, one must decide",düşük,none
+878,20,23,qec_operasyonel,"whether multiplicity labels are measured syndrome data, unobserved environment data, leakage,",orta,ONL gözlem/UST kod-yansıtım
+879,20,24,metin_diger,or protected logical information.,düşük,none
+880,20,25,qec_operasyonel,There is a corresponding gluing picture. If E1 and E2 are two error histories whose neighbor-,düşük,none
+881,20,26,metin_diger,"hoods have compatible boundary labels, then composing the histories corresponds to gluing their",düşük,none
+882,20,27,metin_diger,footprint boundaries and summing over intermediate sectors. The same gluing operation appears,orta,ONL gözlem/UST kod-yansıtım
+883,20,28,ispat_akil_yurutme,in TQFT state sums and in conformal-block factorization. Footprint formation is therefore not,orta,ONL soft-likelihood
+884,20,29,teknik_model,"an auxiliary operation imposed on the code, but a local boundary operation already present in",düşük,none
+885,20,30,metin_diger,the field theory.,düşük,none
+886,20,31,metin_diger,The central protection mechanism is the following standard field-theoretic principle:,düşük,none
+887,20,33,teorem_tanim_kanit,Proposition 4.1 (Local neutrality acts scalarly). Let Z be a semisimple unitary topological,yüksek,none
+888,20,34,metin_diger,field theory associated to a modular tensor category C. Let Σ be a decorated surface and let,düşük,none
+889,20,35,metin_diger,D ⊂Σ be a contractible disk disjoint from the marked boundary data. Suppose a defect network,düşük,none
+890,20,36,metin_diger,N ⊂D has total vacuum charge at ∂D. Then the local evaluation of N is an endomorphism of,düşük,none
+891,20,37,metin_diger,"the tensor unit,",düşük,none
+892,20,38,metin_diger,"ev(N) ∈EndC(1) ∼= C,",düşük,none
+893,20,39,metin_diger,"and the operator induced by inserting N acts on the topological state space Z(Σ, D) by this",düşük,none
+894,20,40,metin_diger,scalar.,düşük,none
+895,20,42,ispat_akil_yurutme,"Proof. Choose a small circle ∂D enclosing the network N. Locality, or equivalently the gluing",düşük,none
+896,20,43,metin_diger,"axiom of the field theory, says that insertion of N factors through the state space assigned to",düşük,none
+897,20,44,metin_diger,this artificial boundary. The hypothesis that the total boundary charge is vacuum means that,düşük,none
+898,20,45,metin_diger,the local contribution of N is a morphism from the tensor unit to itself. In the categorical,düşük,none
+899,20,46,metin_diger,notation this is,düşük,none
+900,20,47,metin_diger,ev(N) ∈EndC(1).,düşük,none
+901,20,48,ispat_akil_yurutme,"Since C is a unitary fusion category with simple tensor unit, EndC(1) ∼= C. Thus the disk",düşük,none
+902,20,49,metin_diger,containing N contributes only a complex scalar.,düşük,none
+903,20,50,metin_diger,Gluing the disk back into Σ pairs this scalar local morphism with the complementary surface.,düşük,none
+904,20,51,metin_diger,There is no remaining boundary label or multiplicity index through which the local insertion,düşük,none
+905,21,1,qec_operasyonel,A DIAGRAMMATIC FIELD THEORY OF QUANTUM ERROR CORRECTION              21,düşük,none
+906,21,3,ispat_akil_yurutme,"could act nontrivially on the external state space. Hence the induced operator on Z(Σ, D)",düşük,none
+907,21,4,metin_diger,"is multiplication by that scalar. In ribbon-graph language, this is the usual evaluation of a",düşük,none
+908,21,5,metin_diger,closed neutral diagram inside a ball or disk before the diagram is removed from the ambient,düşük,none
+909,21,6,metin_diger,surface.                                               □,düşük,none
+910,21,8,teknik_model,The scalar mechanism can be seen concretely in the fusion-space notation. Suppose that the,düşük,none
+911,21,9,metin_diger,boundary of a small disk carries total charge c. The local state space is a direct sum of spaces,düşük,none
+912,21,10,metin_diger,of the form,düşük,none
+913,21,11,metin_diger,"V a1···anc   = Hom(c, a1 ⊗· · · ⊗an).",düşük,none
+914,21,12,metin_diger,"If c = 1 and the disk is otherwise isolated from marked data, a closed neutral network defines",düşük,none
+915,21,13,metin_diger,an element of,düşük,none
+916,21,14,metin_diger,End(1) ∼= C,düşük,none
+917,21,15,ispat_akil_yurutme,"in a simple semisimple category. Hence it is a scalar.  If instead c ̸= 1, the same disk has a",düşük,none
+918,21,16,metin_diger,nontrivial footprint: the complement sees charge c on the artificial boundary. If the channel c is,orta,ONL gözlem/UST kod-yansıtım
+919,21,17,metin_diger,"vacuum but a multiplicity space occurs, say",düşük,none
+920,21,18,metin_diger,"dim Va1···an1   = m > 1,",düşük,none
+921,21,19,metin_diger,then a local insertion may act by an m × m matrix on this multiplicity space. An operational,düşük,none
+922,21,20,teknik_model,code must then make a decision. It may measure the multiplicity label and include it in the,düşük,none
+923,21,21,metin_diger,footprint; it may treat the multiplicity space as leakage; or it may encode in it deliberately.,orta,ONL gözlem/UST kod-yansıtım
+924,21,22,ispat_akil_yurutme,"The scalar conclusion of Proposition 4.1 therefore applies when multiplicity data are absent,",düşük,none
+925,21,23,metin_diger,"resolved by the footprint, or excluded from the encoded subsystem. It does not remove the need",orta,ONL gözlem/UST kod-yansıtım
+926,21,24,metin_diger,to specify how unresolved multiplicities are treated.,düşük,none
+927,21,25,metin_diger,This distinction is often invisible in abelian stabilizer examples because the relevant local,düşük,none
+928,21,26,metin_diger,sectors are one-dimensional. In a nonabelian theory it becomes important. A coarse footprint,orta,ONL gözlem/UST kod-yansıtım
+929,21,27,metin_diger,"might record only the total charge c, while a refined footprint records (c, α), where α is an",orta,ONL gözlem/UST kod-yansıtım
+930,21,28,qec_operasyonel,"intermediate channel or multiplicity label. If the measurement is coarse, correctability requires",düşük,none
+931,21,29,qec_operasyonel,that all unmeasured α-ambiguities satisfy a Knill–Laflamme scalar condition. If the measurement,orta,ONL gözlem/UST kod-yansıtım
+932,21,30,ispat_akil_yurutme,"is refined, the decoder may condition separately on each (c, α). Thus the footprint is not a",orta,ONL gözlem/UST kod-yansıtım
+933,21,31,metin_diger,purely mathematical label; it is a specification of which part of the local field-theoretic boundary,düşük,none
+934,21,32,metin_diger,data is actually observed.,düşük,none
+935,21,33,metin_diger,Semisimplicity enters through the one-dimensional vacuum boundary sector.  If a theory,düşük,none
+936,21,34,metin_diger,"assigns a higher-dimensional local state space to the same apparent boundary label, a locally",düşük,none
+937,21,35,metin_diger,"neutral insertion may act nontrivially there. QEC can still accommodate this possibility, but",düşük,none
+938,21,36,metin_diger,"only after the additional sector is measured, energetically suppressed, treated as leakage, or",düşük,none
+939,21,37,ispat_akil_yurutme,included in the physical noise model.  Scalarity is therefore a statement about the chosen,düşük,none
+940,21,38,metin_diger,"protected sector and allowed local errors, not a property of arbitrary field theories.",düşük,none
+941,21,39,ispat_akil_yurutme,The same proof may be read as a local-to-global argument. A contractible neutral network,düşük,none
+942,21,40,metin_diger,"can be enclosed by a small circle, evaluated there, and then forgotten by the rest of the surface.",düşük,none
+943,21,41,metin_diger,A noncontractible neutral network cannot be enclosed in this way without cutting through,düşük,none
+944,21,42,metin_diger,nontrivial topology or through marked sectors. This is exactly the difference between a stabilizer-,düşük,none
+945,21,43,ispat_akil_yurutme,like operation and a logical Wilson line. The field-theoretic version of distance should therefore,düşük,none
+946,21,44,qec_operasyonel,measure how difficult it is for an allowed error network to evade all such local enclosures and,düşük,none
+947,21,45,metin_diger,nevertheless return a neutral footprint.,orta,ONL gözlem/UST kod-yansıtım
+948,21,46,teorem_tanim_kanit,Proposition 4.1 is the field-theoretic analogue of the Knill–Laflamme scalar condition. In,yüksek,ONL gözlem/UST kod-yansıtım
+949,21,47,metin_diger,"the algebraic theory, correctable composites satisfy PE†aEbP = λabP. In the topological theory,",düşük,none
+950,21,48,metin_diger,locally neutral networks in contractible regions evaluate to scalars. Logical operators must,düşük,none
+951,21,49,ispat_akil_yurutme,therefore arise from networks that cannot be reduced to local neutral evaluations: noncontractible,düşük,none
+952,22,1,metin_diger,22                               STEVEN RAYAN,düşük,none
+953,22,3,metin_diger,"loops, strings connecting appropriate boundaries, nontrivial domain walls, or changes of global",düşük,none
+954,22,4,teknik_model,fusion channel.,düşük,none
+955,22,6,teorem_tanim_kanit,Remark 4.2. The proposition is stated in a semisimple modular setting. If multiplicity spaces,yüksek,none
+956,22,7,metin_diger,"occur, then a locally neutral disk insertion is scalar only after fixing the appropriate simple",düşük,none
+957,22,8,metin_diger,vacuum sector; more generally it may act on a local multiplicity space. The point is structural: a,düşük,none
+958,22,9,qec_operasyonel,"field-theoretic code must specify which local sectors are treated as gauge, syndrome, leakage, or",orta,ONL gözlem/UST kod-yansıtım
+959,22,10,metin_diger,"logical degrees of freedom. Nonsemisimple TQFTs, logarithmic CFTs, higher-categorical defect",düşük,none
+960,22,11,metin_diger,"theories, and nonunitary theories may also exhibit nilpotent or nonsemisimple local sectors.",düşük,none
+961,22,12,qec_operasyonel,"Those cases are mathematically rich, but for quantum error correction the unitary semisimple",düşük,none
+962,22,13,metin_diger,setting is the most immediate starting point.,düşük,none
+963,22,15,teorem_tanim_kanit,Proposition 4.3 (Multiplicity-resolved footprint sectors). Let C be a semisimple unitary,yüksek,ONL gözlem/UST kod-yansıtım
+964,22,16,teknik_model,"fusion category, and fix labels a1, . . . , an on a contractible cluster. Suppose the local state space",düşük,none
+965,22,17,metin_diger,decomposes as,düşük,none
+966,22,18,metin_diger,a1 ⊗· · · ⊗an ∼= M V a1···anc    ⊗c.,düşük,none
+967,22,19,metin_diger,c∈Irr(C),düşük,none
+968,22,20,qec_operasyonel,A footprint measurement which records only the total charge c has projectors onto the summands,orta,ONL gözlem/UST kod-yansıtım
+969,22,21,qec_operasyonel,indexed by c. It is an exact local syndrome measurement for a code only if every unobserved,orta,ONL gözlem/UST kod-yansıtım
+970,22,22,metin_diger,operator acting inside the multiplicity space V a1···anc      is either scalar on the protected sector,düşük,none
+971,22,23,qec_operasyonel,or else is included in the error model and corrected by a fibrewise Knill–Laflamme condition.,orta,ONL gözlem/UST kod-yansıtım
+972,22,24,metin_diger,"Equivalently, if multiplicity labels are not measured, they remain latent variables inside the",düşük,none
+973,22,25,metin_diger,footprint fibre.,orta,ONL gözlem/UST kod-yansıtım
+974,22,27,ispat_akil_yurutme,Proof. The displayed decomposition is the semisimple decomposition of the tensor product into,düşük,none
+975,22,28,qec_operasyonel,simple total-charge summands and multiplicity spaces. A coarse charge measurement applies,düşük,none
+976,22,29,ispat_akil_yurutme,the projector onto the full isotypic summand with fixed label c. It therefore sees the simple,orta,ONL gözlem/UST kod-yansıtım
+977,22,30,metin_diger,"object c, but it does not distinguish vectors or operators inside the factor V a1···an.c",düşük,none
+978,22,31,metin_diger,"Consequently, two local histories which differ only by an endomorphism of this multiplicity",düşük,none
+979,22,32,qec_operasyonel,space have the same coarse footprint. From the point of view of the decoder they lie in the,orta,ONL gözlem/UST kod-yansıtım
+980,22,33,metin_diger,same footprint fibre. They are harmless exactly when the corresponding compressed composites,orta,ONL gözlem/UST kod-yansıtım
+981,22,34,metin_diger,"act as scalars on the protected sector, i.e. when the fibrewise Knill–Laflamme equations hold",orta,ONL gözlem/UST kod-yansıtım
+982,22,35,teknik_model,"after projection to the code. If the equations fail, the unmeasured multiplicity variable carries",düşük,none
+983,22,36,qec_operasyonel,information that is not being recorded by the syndrome. The available remedies are precisely the,orta,ONL gözlem/UST kod-yansıtım
+984,22,37,qec_operasyonel,"alternatives stated in the proposition: refine the footprint measurement, suppress the multiplicity",orta,ONL gözlem/UST kod-yansıtım
+985,22,38,metin_diger,"dynamically, treat it as leakage, or incorporate it deliberately as logical or gauge data.   □",düşük,none
+986,22,40,teorem_tanim_kanit,Corollary 4.4 (Coarse-graining criterion). Let a fine footprint algebra have pairwise orthogonal,yüksek,ONL gözlem/UST kod-yansıtım
+987,22,41,metin_diger,"projectors Qr, and let a coarse measured algebra be obtained by grouping them as",düşük,none
+988,22,42,metin_diger,Πs = X Qr.,düşük,none
+989,22,43,metin_diger,r∈Rs,düşük,none
+990,22,44,qec_operasyonel,A coarse sector s is harmless for a code and error family exactly when all error representatives,düşük,none
+991,22,45,metin_diger,whose fine footprints lie in the same block Rs satisfy the Knill–Laflamme scalar equations after,orta,ONL gözlem/UST kod-yansıtım
+992,22,46,ispat_akil_yurutme,compression to the code. Thus coarse-graining is allowed precisely when the fine information that,düşük,none
+993,22,47,metin_diger,has been forgotten is not logical information and does not distinguish uncorrectable representatives.,düşük,none
+994,22,49,ispat_akil_yurutme,Proof. The coarse measurement identifies all fine sectors inside the same block Rs. Hence,düşük,none
+995,22,50,qec_operasyonel,"representatives with fine labels r, r′ ∈Rs are indistinguishable to the measured syndrome. They",orta,ONL gözlem/UST kod-yansıtım
+996,22,51,ispat_akil_yurutme,must therefore be treated as lying in one footprint fibre. Applying Theorem 3.12 to the coarse,orta,ONL gözlem/UST kod-yansıtım

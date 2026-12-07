@@ -1,0 +1,16 @@
+refined 24 cases 15 a priori comparisons
+{'T': 0.4, 'freq': 0, 'eta': 0.01, 'old_k': 9, 'new_k': 5, 'old_rank': '81', 'new_rank': '9', 'old_dimension': '29524', 'new_dimension': '364', 'new_bound': 0.0029684577055789484}
+{'T': 0.4, 'freq': 0, 'eta': 0.0001, 'old_k': 12, 'new_k': 8, 'old_rank': '729', 'new_rank': '81', 'old_dimension': '797161', 'new_dimension': '9841', 'new_bound': 5.950470540597123e-05}
+{'T': 0.4, 'freq': 0, 'eta': 1e-06, 'old_k': 18, 'new_k': 11, 'old_rank': '19683', 'new_rank': '243', 'old_dimension': '581130733', 'new_dimension': '265720', 'new_bound': 8.504442129623969e-07}
+{'T': 0.4, 'freq': 0, 'eta': 1e-09, 'old_k': 24, 'new_k': 16, 'old_rank': '531441', 'new_rank': '6561', 'old_dimension': '423644304721', 'new_dimension': '64570081', 'new_bound': 4.087465522161478e-10}
+{'T': 0.4, 'freq': 0, 'eta': 1e-12, 'old_k': 30, 'new_k': 20, 'old_rank': '14348907', 'new_rank': '59049', 'old_dimension': '308836698141973', 'new_dimension': '5230176601', 'new_bound': 6.119321593073478e-13}
+{'T': 0.4, 'freq': 320, 'eta': 0.01, 'old_k': 9, 'new_k': 5, 'old_rank': '81', 'new_rank': '9', 'old_dimension': '29524', 'new_dimension': '364', 'new_bound': 0.005329276899530149}
+{'T': 0.4, 'freq': 320, 'eta': 0.0001, 'old_k': 15, 'new_k': 9, 'old_rank': '2187', 'new_rank': '81', 'old_dimension': '21523360', 'new_dimension': '29524', 'new_bound': 3.1819596003087894e-05}
+{'T': 0.4, 'freq': 320, 'eta': 1e-06, 'old_k': 21, 'new_k': 12, 'old_rank': '59049', 'new_rank': '729', 'old_dimension': '15690529804', 'new_dimension': '797161', 'new_bound': 4.605381148686665e-07}
+{'T': 0.4, 'freq': 320, 'eta': 1e-09, 'old_k': 27, 'new_k': 17, 'old_rank': '1594323', 'new_rank': '6561', 'old_dimension': '11438396227480', 'new_dimension': '193710244', 'new_bound': 2.3070944251946725e-10}
+{'T': 0.4, 'freq': 320, 'eta': 1e-12, 'old_k': 33, 'new_k': 21, 'old_rank': '43046721', 'new_rank': '59049', 'old_dimension': '8338590849833284', 'new_dimension': '15690529804', 'new_bound': 3.621370386368761e-13}
+{'T': 1.2, 'freq': 0, 'eta': 0.01, 'old_k': 15, 'new_k': 9, 'old_rank': '2187', 'new_rank': '81', 'old_dimension': '21523360', 'new_dimension': '29524', 'new_bound': 0.004327910765253591}
+{'T': 1.2, 'freq': 0, 'eta': 0.0001, 'old_k': 21, 'new_k': 13, 'old_rank': '59049', 'new_rank': '729', 'old_dimension': '15690529804', 'new_dimension': '2391484', 'new_bound': 7.396502792155874e-05}
+{'T': 1.2, 'freq': 0, 'eta': 1e-06, 'old_k': 30, 'new_k': 17, 'old_rank': '14348907', 'new_rank': '6561', 'old_dimension': '308836698141973', 'new_dimension': '193710244', 'new_bound': 8.250918037580887e-07}
+{'T': 1.2, 'freq': 0, 'eta': 1e-09, 'old_k': 36, 'new_k': 23, 'old_rank': '387420489', 'new_rank': '177147', 'old_dimension': '225141952945498681', 'new_dimension': '141214768240', 'new_bound': 5.275120340167433e-10}
+{'T': 1.2, 'freq': 0, 'eta': 1e-12, 'old_k': 45, 'new_k': 28, 'old_rank': '31381059609', 'new_rank': '4782969', 'old_dimension': '4431469059826250547964', 'new_dimension': '34315188682441', 'new_bound': 7.369952269372994e-13}

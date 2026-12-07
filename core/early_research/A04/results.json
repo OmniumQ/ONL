@@ -1,0 +1,366 @@
+{
+  "40": [
+    {
+      "n": 1,
+      "area": "Aritmetik",
+      "model": "(3+e+2e²)-(3+e)",
+      "onl": "2*epsilon**2",
+      "real": "0",
+      "check": "PASS"
+    },
+    {
+      "n": 2,
+      "area": "Kümeler teorisi",
+      "model": "5 elemanlı kümenin merkez lifi",
+      "onl": "7 eleman, sıfır lifi=3",
+      "real": "5 eleman",
+      "check": "PASS"
+    },
+    {
+      "n": 3,
+      "area": "Kombinatorik",
+      "model": "4 merkez koordinatı; k aktif yön",
+      "onl": "[1, 8, 24, 32, 16]",
+      "real": "1",
+      "check": "PASS"
+    },
+    {
+      "n": 4,
+      "area": "Soyut cebir",
+      "model": "(1+e)(2-e+e²)",
+      "onl": "epsilon**3 + epsilon + 2",
+      "real": "2",
+      "check": "PASS"
+    },
+    {
+      "n": 5,
+      "area": "Sayılar teorisi",
+      "model": "n=17 dinamik kaynak; asal koordinatları",
+      "onl": "25 asal; ilk 10 uzaklık: [-15, -14, -12, -10, -6, -4, 0, 2, 6, 12]",
+      "real": "25 asal",
+      "check": "PASS"
+    },
+    {
+      "n": 6,
+      "area": "Modüler aritmetik",
+      "model": "84+e² - 2·30 - 4·6: biçimsel artık (standart mod işlemi değil)",
+      "onl": "epsilon**2",
+      "real": "0; tam sayı gcd=6",
+      "check": "PASS"
+    },
+    {
+      "n": 7,
+      "area": "Lineer cebir",
+      "model": "diag(1,e,e²)",
+      "onl": "rank=3, det=epsilon**3",
+      "real": "rank=1, det=0",
+      "check": "PASS"
+    },
+    {
+      "n": 8,
+      "area": "Matris teorisi",
+      "model": "[[1,1],[1,1+e²]]",
+      "onl": "det=epsilon**2, ters var",
+      "real": "det=0, ters yok",
+      "check": "PASS"
+    },
+    {
+      "n": 9,
+      "area": "Reel analiz",
+      "model": "f(x)=x-1 (x<0), x+2 (x>0), f(0)=0",
+      "onl": "(-1,0,2)",
+      "real": "iki taraflı limit yok",
+      "check": "PASS"
+    },
+    {
+      "n": 10,
+      "area": "Diferansiyel hesap",
+      "model": "f(2+e), f=x³-2x+1",
+      "onl": "epsilon**3 + 6*epsilon**2 + 10*epsilon + 5",
+      "real": "5",
+      "check": "PASS"
+    },
+    {
+      "n": 11,
+      "area": "İntegral",
+      "model": "iki taraflı parçalı fonksiyon; f(0)=0",
+      "onl": "1",
+      "real": "1",
+      "check": "PASS"
+    },
+    {
+      "n": 12,
+      "area": "Sayısal analiz",
+      "model": "parçalı trapez; [N, ham hata, ayrılmış hata]",
+      "onl": "[[20, np.float64(0.14985646591515023), np.float64(0.00014353408484968355)], [100, np.float64(0.029994252813802635), np.float64(5.747186197169185e-06)], [1000, np.float64(0.002999942525736099), np.float64(5.747426401470079e-08)]]",
+      "real": "standart ayrılmış trapez aynı sonucu verir",
+      "check": "PASS"
+    },
+    {
+      "n": 13,
+      "area": "Trigonometri",
+      "model": "x=1+e; theta=2 atan(x)",
+      "onl": "pi/2 + epsilon - epsilon**2/2 + epsilon**3/6 + O(epsilon**4)",
+      "real": "pi/2",
+      "check": "PASS"
+    },
+    {
+      "n": 14,
+      "area": "Projektif geometri",
+      "model": "[1:e²] noktası, afin koordinat 1/e²",
+      "onl": "e**(-2), yön +; projektif limit [1:0]",
+      "real": "sonsuzluk (reel sayı değil)",
+      "check": "PASS"
+    },
+    {
+      "n": 15,
+      "area": "Topoloji",
+      "model": "ayrık 3 bileşenli ONL; 4 kat Kartezyen çarpım",
+      "onl": "81",
+      "real": "1",
+      "check": "PASS"
+    },
+    {
+      "n": 16,
+      "area": "Cebirsel topoloji",
+      "model": "3 ayrık noktanın zincir kompleksi / bağlantılı yol",
+      "onl": "H0 rank=3; H1=0",
+      "real": "H0 rank=1; H1=0",
+      "check": "PASS"
+    },
+    {
+      "n": 17,
+      "area": "Kompleks analiz",
+      "model": "Log(-1±ie), esas dal sınırları",
+      "onl": "± i*pi",
+      "real": "kesit üzerinde tek taraf seçimi gerekir",
+      "check": "PASS"
+    },
+    {
+      "n": 18,
+      "area": "Olasılık",
+      "model": "N=e^-2 bağımsız deneme, p=e²",
+      "onl": "limit: 1 - exp(-1)",
+      "real": "0",
+      "check": "PASS"
+    },
+    {
+      "n": 19,
+      "area": "İstatistik",
+      "model": "önsel e; olabilirlik oranı 5",
+      "onl": "5*epsilon - 20*epsilon**2 + 80*epsilon**3 + O(epsilon**4)",
+      "real": "0",
+      "check": "PASS"
+    },
+    {
+      "n": 20,
+      "area": "Bilgi teorisi",
+      "model": "merkez dağılımı (.2,.5,.3)",
+      "onl": "1.4854752972273344",
+      "real": "0",
+      "check": "PASS"
+    },
+    {
+      "n": 21,
+      "area": "Ölçü teorisi",
+      "model": "f izleri (-1,0,2), atom ağırlıkları (.2,.5,.3)",
+      "onl": "7/5",
+      "real": "1",
+      "check": "PASS"
+    },
+    {
+      "n": 22,
+      "area": "Fonksiyonel analiz",
+      "model": "merkez atomlarının L² Gram matrisi",
+      "onl": "rank=3; det=3/100",
+      "real": "tek atom: rank=1",
+      "check": "PASS"
+    },
+    {
+      "n": 23,
+      "area": "ODE",
+      "model": "u′=-u; u(-1)=1; u(0+)=2u(0-)",
+      "onl": "2*exp(-2)",
+      "real": "exp(-2)",
+      "check": "PASS"
+    },
+    {
+      "n": 24,
+      "area": "PDE",
+      "model": "k-=1,k+=4; arayüz direnci 1/2; sınırlar 0,1",
+      "onl": "J=4/7; sıçrama=2/7",
+      "real": "4/5",
+      "check": "PASS"
+    },
+    {
+      "n": 25,
+      "area": "Dinamik sistemler",
+      "model": "kaynak makale küresel kübik alanı n=4",
+      "onl": "denge=80; sink=8; saddle=56; source=16",
+      "real": "aynı alan klasik koordinatlarda da aynı",
+      "check": "PASS"
+    },
+    {
+      "n": 26,
+      "area": "Graf teorisi",
+      "model": "3 durumlu ağırlıklı yol, t=1",
+      "onl": "[0.508764948819936, 0.2849639112408423, 0.20627113993922155]",
+      "real": "projeksiyonda tek durum [1]",
+      "check": "PASS"
+    },
+    {
+      "n": 27,
+      "area": "Spektral analiz",
+      "model": "3×3 Laplasyen",
+      "onl": "[3 - sqrt(3), sqrt(3) + 3, 0]",
+      "real": "merkez birleştirilirse tek 0 modu",
+      "check": "PASS"
+    },
+    {
+      "n": 28,
+      "area": "Fourier analizi",
+      "model": "sol -1, merkez 0, sağ 2; b1",
+      "onl": "b1=6/pi; merkez izleri (-1,0,2)",
+      "real": "Fourier merkez limiti=1/2",
+      "check": "PASS"
+    },
+    {
+      "n": 29,
+      "area": "Dağılımlar teorisi",
+      "model": "-1 den +2 ye adım; test phi=e^-x²",
+      "onl": "<Df,phi>=3; Df=3 delta0",
+      "real": "aynı dağılım",
+      "check": "PASS"
+    },
+    {
+      "n": 30,
+      "area": "Konveks analiz",
+      "model": "f=|x|; yönlü merkez eğimleri",
+      "onl": "(-1,+1); alt diferansiyel [-1,1]",
+      "real": "tek türev yok",
+      "check": "PASS"
+    },
+    {
+      "n": 31,
+      "area": "Optimizasyon",
+      "model": "min |x|; x=-e,0,e",
+      "onl": "değerler=['epsilon', '0', 'epsilon']; tek kesin min Omega0",
+      "real": "üç gözlemsel minimum",
+      "check": "PASS"
+    },
+    {
+      "n": 32,
+      "area": "Matematiksel mantık",
+      "model": "e ve 2e karşılaştırması",
+      "onl": "eşit değil; st eşit; q eşit",
+      "real": "0=0",
+      "check": "PASS"
+    },
+    {
+      "n": 33,
+      "area": "Kategori teorisi",
+      "model": "3 merkezden 2 elemanlı hedefe haritalar",
+      "onl": "8 harita; 2 bölümden faktörlenir",
+      "real": "2 harita",
+      "check": "PASS"
+    },
+    {
+      "n": 34,
+      "area": "Tensör cebiri",
+      "model": "diag(1,e,e²) tensör karesi",
+      "onl": "rank=9; det=epsilon**18",
+      "real": "rank=1",
+      "check": "PASS"
+    },
+    {
+      "n": 35,
+      "area": "Stokastik süreçler",
+      "model": "p=e², simetrik iki durumlu geçiş, N=e^-2",
+      "onl": "P(değişik)=1/2 - exp(-2)/2",
+      "real": "p erken 0 yapılırsa 0",
+      "check": "PASS"
+    },
+    {
+      "n": 36,
+      "area": "İnterpolasyon",
+      "model": "sol/sağ sabit iz; tek reel polinom karşılaştırması",
+      "onl": "iki parça sabit -1,2; merkez0",
+      "real": "x**2/2 + 3*x/2",
+      "check": "PASS"
+    },
+    {
+      "n": 37,
+      "area": "Diferansiyel geometri",
+      "model": "theta=2 atan(x); metrik g=(dtheta/dx)^2, x=1+e",
+      "onl": "1 - 2*epsilon + 2*epsilon**2 - epsilon**3 + O(epsilon**4)",
+      "real": "1",
+      "check": "PASS"
+    },
+    {
+      "n": 38,
+      "area": "Asimptotik analiz",
+      "model": "(e+e³)-e",
+      "onl": "epsilon**3; valuation=3",
+      "real": "0",
+      "check": "PASS"
+    },
+    {
+      "n": 39,
+      "area": "Tekillik teorisi",
+      "model": "y=e²+c e³",
+      "onl": "c/(c**2 + 1)",
+      "real": "doğrudan 0/0; limit yola bağlı",
+      "check": "PASS"
+    },
+    {
+      "n": 40,
+      "area": "Algoritmalar",
+      "model": "iptal testi [üs,binary64,geciktirilmiş]",
+      "onl": "[[6, 0.5, 0.5], [12, 0.4999999980397581, 0.5], [16, 0.4763705101640769, 0.5], [17, 0.0, 0.5], [20, 0.0, 0.5]]",
+      "real": "kararlı klasik reformülasyon da 0.5",
+      "check": "PASS"
+    }
+  ],
+  "QEC": [
+    {
+      "epsilon": 0.01,
+      "N": 100,
+      "coherent": 0.22984884706593015,
+      "random_sign": 0.002493801863616018,
+      "p3": 0.00029800000000000003,
+      "common_logical": 0.01029204
+    },
+    {
+      "epsilon": 0.001,
+      "N": 1000,
+      "coherent": 0.22984884706593015,
+      "random_sign": 0.00024993755206121433,
+      "p3": 2.998e-06,
+      "common_logical": 0.001002992004
+    },
+    {
+      "epsilon": 0.0001,
+      "N": 10000,
+      "coherent": 0.22984884706593015,
+      "random_sign": 2.4999375052081127e-05,
+      "p3": 2.9998e-08,
+      "common_logical": 0.00010002999200040001
+    },
+    {
+      "epsilon": 1e-05,
+      "N": 100000,
+      "coherent": 0.22984884706593015,
+      "random_sign": 2.499993750052083e-06,
+      "p3": 2.9999800000000003e-10,
+      "common_logical": 1.0000299992000041e-05
+    },
+    {
+      "epsilon": 1e-06,
+      "N": 1000000,
+      "coherent": 0.22984884706593015,
+      "random_sign": 2.4999993750005207e-07,
+      "p3": 2.999998e-12,
+      "common_logical": 1.000002999992e-06
+    }
+  ]
+}

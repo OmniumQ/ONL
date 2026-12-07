@@ -1,0 +1,196 @@
+﻿domain,group,topic,status,code
+GR,Diferansiyel geometri,Jakobiyen ve metrik pullback,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Diferansiyel geometri,Metrik determinantı,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Diferansiyel geometri,Christoffel sembolleri,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Diferansiyel geometri,Ricci tensörü,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Diferansiyel geometri,Ricci skaleri,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Diferansiyel geometri,Kretschmann değişmezi,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Diferansiyel geometri,Lorentz dönüşümü,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Diferansiyel geometri,Tensör rütbesi,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Diferansiyel geometri,Tanjant ve kotanjant uzayı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Levi-Civita bağlantısı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Riemann tensör dönüşümü,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Weyl tensörü,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Bianchi özdeşlikleri,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Hodge yıldızı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Lie türevi,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Kovaryant türev,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Paralel taşıma,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Geodezik denklemi,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Geodezik sapma,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Tetrad ve spin bağlantısı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Dış cebir,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Hacim formu,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Üstel harita,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Killing vektörleri,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Diferansiyel geometri,Global holonomi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Diferansiyel geometri,Gauss-Bonnet genel manifold,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Diferansiyel geometri,Fermi normal koordinatlar,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Einstein dinamiği,Vakum Einstein denklemi Schwarzschild,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Einstein dinamiği,de Sitter Einstein denklemi,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Einstein dinamiği,ADM Hamilton kısıtı özel durum,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Einstein dinamiği,İki dinamik skaler alan FLRW,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Einstein dinamiği,Newton limiti vakum,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Einstein dinamiği,Lineer TT dalga,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Einstein dinamiği,Einstein-Hilbert eylemi ve varyasyon,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Einstein dinamiği,Kozmolojik sabit,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Einstein dinamiği,Kovaryant enerji momentum korunumu,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Einstein dinamiği,Stres-enerji tensörü dönüşümü,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Einstein dinamiği,ADM lapse ve shift,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Einstein dinamiği,Momentum kısıtı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Einstein dinamiği,Hamilton evrim denklemleri,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Einstein dinamiği,Gibbons-Hawking-York sınır terimi,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Einstein dinamiği,Genel Cauchy varlık ve teklik,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Einstein dinamiği,Choquet-Bruhat-Geroch,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Einstein dinamiği,Post-Newton genişleme yüksek mertebeler,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Einstein dinamiği,Sayısal görelilik BSSN,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Einstein dinamiği,Harmonik gauge hiperboliklik,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Schwarzschild ufuk limiti,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kara delikler ve nedensellik,Schwarzschild merkez tekilliği,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kara delikler ve nedensellik,Eddington-Finkelstein metrik,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kara delikler ve nedensellik,Foton küresi,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kara delikler ve nedensellik,ISCO,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kara delikler ve nedensellik,Kerr ufukları,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kara delikler ve nedensellik,Kerr ekstremal limit,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kara delikler ve nedensellik,Hawking sıcaklık ölçeklenmesi,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kara delikler ve nedensellik,Bekenstein-Hawking alan ölçeklenmesi,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kara delikler ve nedensellik,Null timelike spacelike ayrımı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kara delikler ve nedensellik,Işık konileri,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kara delikler ve nedensellik,Öz zaman,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kara delikler ve nedensellik,Penrose diyagramı nedensel yapı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kara delikler ve nedensellik,Kruskal koordinatları,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kara delikler ve nedensellik,Reissner-Nordstrom metrik kovaryansı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kara delikler ve nedensellik,Kerr metrik kovaryansı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kara delikler ve nedensellik,Birkhoff teoremi genel ispat,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,No-hair teoremleri,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Kozmik sansür,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Penrose tekillik teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Hawking tekillik teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Raychaudhuri odaklanma genel uygulaması,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Pozitif kütle teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Alan artış teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Kara delik kararlılığı,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Kerr geodezikleri ve Carter sabiti,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Kütleçekimsel merceklenme,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Shapiro gecikmesi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Perihelion ilerlemesi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kara delikler ve nedensellik,Kerr süperradyansı,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Düz FLRW madde seyrelmesi,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kozmoloji ve kütleçekim dalgaları,Düz FLRW radyasyon seyrelmesi,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kozmoloji ve kütleçekim dalgaları,Friedmann kısıtı,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kozmoloji ve kütleçekim dalgaları,Hızlı kaynak türevi zayıf limit,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kozmoloji ve kütleçekim dalgaları,Yön dağılımı anizotropik stres,Temsilî örnek hesaplandı (genel ispat değil),T
+GR,Kozmoloji ve kütleçekim dalgaları,Friedmann denklemleri kovaryant temsil,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kozmoloji ve kütleçekim dalgaları,Süreklilik denklemi,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kozmoloji ve kütleçekim dalgaları,Kozmolojik kırmızıya kayma,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kozmoloji ve kütleçekim dalgaları,FLRW geodezikleri,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+GR,Kozmoloji ve kütleçekim dalgaları,Bianchi kozmolojileri,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Mukhanov-Sasaki perturbasyonları,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Skaler vektör tensör perturbasyonları,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,CMB transfer fonksiyonları,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Kütleçekim dalgası kuadrupol formülü,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Isaacson yüksek frekans tam limit,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Bondi-Sachs,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Bellek etkisi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Enflasyon gözlemsel parametreleri,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Kozmolojik sabit problemi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+GR,Kozmoloji ve kütleçekim dalgaları,Karanlık madde ve enerji fenomenolojisi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,Klein-Gordon dispersiyonu,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Temel alanlar ve kanonik yapı,Dirac Clifford cebiri,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Temel alanlar ve kanonik yapı,Dirac propagatör payı,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Temel alanlar ve kanonik yapı,Sonlu Fock komütatörü,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Temel alanlar ve kanonik yapı,Noether U1 akımı örneği,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Temel alanlar ve kanonik yapı,Zamana bağlı üniter baz bağlantısı,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Temel alanlar ve kanonik yapı,Sıkıştırılmış durum Bogoliubov örneği,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Temel alanlar ve kanonik yapı,Kompleks kaynak kaydırma,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Temel alanlar ve kanonik yapı,Kuartik potansiyel açılımı,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Temel alanlar ve kanonik yapı,Kanonik momentum,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Temel alanlar ve kanonik yapı,Euler-Lagrange alan denklemleri,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Temel alanlar ve kanonik yapı,Hamiltonyen dönüşümü,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Temel alanlar ve kanonik yapı,CCR ve CAR baz kovaryansı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Temel alanlar ve kanonik yapı,Poincare simetrisi,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Temel alanlar ve kanonik yapı,Lorentz temsilleri,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Temel alanlar ve kanonik yapı,Spinor dönüşümü,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Temel alanlar ve kanonik yapı,Alan yeniden tanımlama uygun koşullarda,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Temel alanlar ve kanonik yapı,Dolaşıklık üniter baz invariansı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Temel alanlar ve kanonik yapı,Wightman aksiyomları,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,Haag-Kastler aksiyomları,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,GNS inşası,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,Haag teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,Reeh-Schlieder teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,Spin-istatistik teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,CPT teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,Wigner sınıflaması,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,LSZ indirgeme,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Temel alanlar ve kanonik yapı,Osterwalder-Schrader yeniden inşa,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,Gaussian Wick dördüncü moment,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Korelasyonlar ve pertürbasyon,Gaussian üreteç fonksiyonu sıfır boyut,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Korelasyonlar ve pertürbasyon,Kallen-Lehmann pozitif spektral örnek,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Korelasyonlar ve pertürbasyon,Serbest propagatör UV limiti,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Korelasyonlar ve pertürbasyon,Feynman kutup sınırı,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Korelasyonlar ve pertürbasyon,Sonlu S matrisi üniterlik özdeşliği,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Korelasyonlar ve pertürbasyon,Serbest mod harici kaynak uyarılması,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Korelasyonlar ve pertürbasyon,Kütlesiz Pauli-Jordan destek örneği,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Korelasyonlar ve pertürbasyon,Zaman sıralaması dönüşümü,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Korelasyonlar ve pertürbasyon,Heisenberg Schrödinger etkileşim temsilleri,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Korelasyonlar ve pertürbasyon,Çok nokta korelasyonlarının koordinat pullbacki,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Korelasyonlar ve pertürbasyon,Serbest alan dağılım kovaryansı,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Korelasyonlar ve pertürbasyon,Dyson serisi genel yakınsaklık,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,Schwinger-Dyson hiyerarşisi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,1PI etkin eylem,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,Bethe-Salpeter denklemi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,Feynman diyagramları genel ilmek integralleri,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,Cutkosky kuralları,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,Çaprazlama simetrisi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,Analitiklik ve dispersiyon bağıntıları,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,OPE,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Korelasyonlar ve pertürbasyon,S-matris analitik yapısı,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,U1 saf ayar alanı,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Ayar teorisi ve renormalizasyon,Ağaç Ward özdeşliği,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Ayar teorisi ve renormalizasyon,Phi4 bir ilmek RG çözümü,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Ayar teorisi ve renormalizasyon,EFT boyut 6 güç sayımı,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Ayar teorisi ve renormalizasyon,Dört türev negatif kalıntı,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Ayar teorisi ve renormalizasyon,İki mod kuplaj kütle spektrumu,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Ayar teorisi ve renormalizasyon,Gauge kovaryant türev,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Ayar teorisi ve renormalizasyon,Yang-Mills eğrilik dönüşümü,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Ayar teorisi ve renormalizasyon,Yerel gauge dönüşümü,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Ayar teorisi ve renormalizasyon,Kütle matrisi üniter benzerlik,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Ayar teorisi ve renormalizasyon,Düzenleyici sonrası uygun alan dönüşümü,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Ayar teorisi ve renormalizasyon,BRST ko homoloji,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Slavnov-Taylor özdeşlikleri,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Faddeev-Popov,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Batalin-Vilkovisky,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Anomali iptali,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Kiral anomali,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Higgs mekanizması tam SM,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Goldstone teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Coleman-Mandula,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Weinberg güç sayımı genel ispat,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Zimmermann orman formülü,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Callan-Symanzik genel,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,QCD asimptotik özgürlük,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Konfinman,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Kütle boşluğu,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Instantonlar,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Solitonlar,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Lattice QCD continuum limiti,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Ayar teorisi ve renormalizasyon,Wilsonian RG sabit noktaları,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Floquet mod kararlılığı,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Eğri uzay-zaman ve dinamik alanlar,Unruh sıcaklığı ölçek örneği,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Eğri uzay-zaman ve dinamik alanlar,Sonsuz mod sonlu norm ve enerji yakınsaklığı,Temsilî örnek hesaplandı (genel ispat değil),T
+QFT,Eğri uzay-zaman ve dinamik alanlar,Klein-Gordon kovaryant pullback,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Eğri uzay-zaman ve dinamik alanlar,Yerel kovaryant QFT uygun gömme,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Eğri uzay-zaman ve dinamik alanlar,Klein-Gordon iç çarpımı uygun Cauchy yüzeyinde,Pasif kovaryans: varsayımları altında aktarım; ayrı genel denetim yok,K
+QFT,Eğri uzay-zaman ve dinamik alanlar,Hadamard durumları ve microlocal spektrum,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Radzikowski teoremi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Adiyabatik renormalizasyon,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Nokta ayırma,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Renormalize stres-enerji,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,İz anomalisi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Yarı klasik Einstein denklemi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Hawking spektrumu türetimi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Shale-Stinespring koşulu tam ispat,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Dinamik Casimir fiziksel sınırlar,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Unruh-DeWitt dedektör yanıtı,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Eğri uzayda etkileşen pertürbatif AQFT,Envanterde; ayrıntılı hesap/ispat yapılmadı,A
+QFT,Eğri uzay-zaman ve dinamik alanlar,Genel GR-QFT kuantum geri-etkisi,Envanterde; ayrıntılı hesap/ispat yapılmadı,A

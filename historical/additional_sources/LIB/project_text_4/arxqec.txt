@@ -1,0 +1,999 @@
+Skip to main content
+archive
+Search
+Submit
+Donate
+Log in
+Showing 1–200 of 615 results for all: QEC
+Search v0.5.6 released 2020-02-24  
+QEC
+
+All fields
+ Show abstracts  Hide abstracts
+Advanced Search
+
+200
+ results per page.
+Sort results by 
+Announcement date (newest first)
+arXiv:2612.02250  [pdf, ps, other]  quant-ph
+Scaling Laws for Neural Quantum Error Decoding
+
+Authors: Zhai Wang, Muchun Yang, Boyu Jin, Di Luo
+
+Abstract: We derive geometric and noise scaling laws for predictive information in quantum error correction (QEC) and use them to guide the design of generative neural decoders. For finite Calderbank-Shor-Steane (CSS) codes under independent Pauli noise, the mutual information across a cut in the joint syndrome-logical distribution has a leading low-noise term proport… ▽ More
+
+Submitted 1 December, 2026; originally announced December 2026.
+
+Comments: 6 pages, 5 figures, 1 table
+
+arXiv:2612.00193  [pdf, ps, other]  quant-ph cs.AR cs.DC
+CXL Is All You Need for Real-Time Quantum Error Correction
+
+Authors: Emmanouil Giortamis, Nicolò Carpentieri, Anubhav Panda, Harshavardhan Unnibhavi, Pramod Bhatotia
+
+Abstract: …host on the path. Every piece of the loop's state has one writer at a time and a scheduled read, so posted stores suffice if reads check versions. We present QCXL, the first QEC control plane on CXL, built from four mechanisms: versioned line records, a deadline latch for incast, a branch barrier for multicast, and an epoch switch for rebinding. In simul… ▽ More
+
+Submitted 30 November, 2026; originally announced December 2026.
+
+arXiv:2611.41716  [pdf, ps, other]  quant-ph physics.chem-ph
+Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application
+
+Authors: Christopher Erickson, Annie Ray, Aleksei V. Ivanov, Jonathan Kunjummen, Andreas Juul Bay-Smidt, Joonas Majaniemi, Marius Bothe, Christoph Sünderhauf, Marco Radaelli, Modesto Orozco-Ruiz, Róbert Izsák, Erik G. C. P. van Loon, Ophelia Crawford, Earl T. Campbell, Nick S. Blunt
+
+Abstract: …a series of breakthrough systems at different scales. In this paper, we study error-corrected quantum computing at the MegaQuOp scale, defined informally as the regime where a QEC code can support on the order of a million quantum operations. We develop a quantum simulation to probe magnetic excitations of strongly correlated two-dimensional materials using… ▽ More
+
+Submitted 30 November, 2026; originally announced November 2026.
+
+Comments: 77 pages, 40 figures
+
+arXiv:2611.40533  [pdf, ps, other]  quant-ph
+Syndrome-adapted quantum error correction for non-Markovian noise
+
+Authors: Tejas Acharya, Prabha Mandayam, Hui Khoon Ng
+
+Abstract: Noise-adapted quantum error-correcting (QEC) codes use knowledge of the noise to protect quantum information with fewer physical qubits than general-purpose codes. Such adaptive codes are, however, usually designed for a fixed noise channel that is assumed to act independently and identically in every cycle of… ▽ More
+
+Submitted 30 November, 2026; originally announced November 2026.
+
+Comments: 12 + 6 pages, 3 figures
+
+arXiv:2611.38642  [pdf, ps, other]  quant-ph
+Logical entanglement deviation as a geometric diagnostic for quantum error correction
+
+Authors: Kyungho Cho, Ilkwon Sohn, Yongsoo Hwang, Jeongho Bang
+
+Abstract: Code distance in quantum error correction (QEC) specifies how many qubit losses can always be corrected. It is fixed by the smallest uncorrectable pattern, offering limited guidance on larger loss geometries. A safely erasable region reveals nothing about the stored state, so its entanglement with the remaining qubits stays fixed across pure logical inputs.… ▽ More
+
+Submitted 28 November, 2026; originally announced November 2026.
+
+arXiv:2611.38575  [pdf, ps, other]  quant-ph
+Reinforcement Learning Control of Information Erasure in Quantum Error Correction
+
+Authors: Ramon Jose C. Bagunu
+
+Abstract: Every round of quantum error correction (QEC) erases information. Standard protocols erase every round, and by Landauer's principle every erasure dissipates heat. In this paper we ask how much of that erasure protection actually needs. The decisions made in each round, whether to check or skip, keep or erase the syndrome, and correct now or in software,… ▽ More
+
+Submitted 28 November, 2026; originally announced November 2026.
+
+Comments: 16 pages, 7 figures
+
+arXiv:2611.36028  [pdf, ps, other]  quant-ph cs.AR
+qSink: Hiding QEC Decoder Latency through Conditional-Correction Sinking
+
+Authors: Alessio Cicero, Luigi Altamura, Mats Granath, Pedro Trancoso
+
+Abstract: Parallel window decoding is a leading approach to scalable quantum error correction because it increases decoder throughput by processing decoding windows concurrently. However, dependencies between decoding windows can delay the decoder feedback required for measurement-dependent execution. In fault-tolerant Clifford+T circuits, for example, the decoded outcome of a T-gate teleportation determine… ▽ More
+
+Submitted 26 November, 2026; originally announced November 2026.
+
+Comments: Accepted for publication at DATE 2027 (Design, Automation and Test in Europe Conference)
+
+arXiv:2611.35242  [pdf, ps, other]  quant-ph
+Demonstration of Logical Gates on a Fault-Tolerantly Encoded Logical Qutrit
+
+Authors: Peter Tirler, Irina Heinz, Lukas Gerster, Manuel John, Keshav Pareek, Tim Gollerthan, Michael Meth, Markus Müller, Martin Ringbauer
+
+Abstract: …. This fault-tolerant demonstration of a qutrit QEC code with logical gate operations paves the way towards error-corrected qudit quantum computing. ▽ More
+
+Submitted 25 November, 2026; originally announced November 2026.
+
+Comments: 16 pages, 8 figures
+
+arXiv:2611.33389  [pdf, ps, other]  quant-ph
+Constructively Embedding Quantum Error-Correcting Codes
+
+Authors: Yucheng He, Todd A. Brun
+
+Abstract: Quantum error-correcting codes must fit physical hardware, not only have good parameters. Surface codes map naturally onto two-dimensional arrays, but many quantum low-density parity-check (qLDPC) codes have Tanner graphs with nonlocal connections. We develop a constructive pipeline that maps a Tanner graph onto a target hardware lattice in three stages: continuous embedding, grid assignment, and… ▽ More
+
+Submitted 2 December, 2026; v1 submitted 24 November, 2026; originally announced November 2026.
+
+Comments: 26 pages, 10 figures, 5 tables. v2: added a comparison with Hardware-Aware Layout (HAL) and an ablation study on nine qLDPC codes; code and data at https://github.com/Yucheng-He/qec-embedding
+
+arXiv:2611.31445  [pdf, ps, other]  hep-ph
+Quarkonium Energy Correlators in Proton-Proton Collisions: Analytic Calculation and Angular-Momentum Hierarchy
+
+Authors: June-Haak Ee, Christopher Lee, Bianka Meçaj, Hugo Pereira Da Costa, Bade Sayki
+
+Abstract: We present the first complete leading-order (LO) analytic calculation of the quarkonium energy correlator (QEC) in pp collisions, for the color-singlet 3S[1]1 and the color-octet 1S[8]0, 3S[8]1, and 3P[8]J channels of J/ψ production. Instead of the high-pT fragmentation approximation, the calculation retains the ful… ▽ More
+
+Submitted 23 November, 2026; originally announced November 2026.
+
+Comments: 54 pages, 14 figures
+
+Report number: MIT-CTP/6079, LA-UR-26-30532, CERN-TH-2026-291
+
+arXiv:2611.30676  [pdf, ps, other]  quant-ph cs.ET
+THeatA: Transport- and Heating-aware QEC simulation with Cooling Strategies for QCCD Trapped-Ion Systems
+
+Authors: Eitaro Ishikawa, Noah Hirai, Koichiro Miyanishi, Hana Ebi, Kazufumi Tanji, Isamu Kudo, Kenji Toyoda, Masahiro Takeoka, Hiroki Takahashi, Takahiko Satoh, Shin Nishio
+
+Abstract: …during transport increases the mean phonon number of ions and degrades the fidelity of the two-qubit Molmer-Sorensen gates. However, existing quantum error correction (QEC) simulation frameworks do not jointly track per-ion motional excitation and explicitly schedule cooling operations with their transport time and heating costs. We develop a full-stack soft… ▽ More
+
+Submitted 23 November, 2026; originally announced November 2026.
+
+Comments: 14 pages, 8 figures + 6 page appendix with 6 additional figures. Comments are welcome
+
+ACM Class: I.6; D.3
+
+arXiv:2611.26395  [pdf, ps, other]  quant-ph cs.IT
+Non-Binary Detector Error Models
+
+Authors: Stefano Tinelli, Francisco Lázaro, Francisco García Herrero
+
+Abstract: A key challenge in fault-tolerant quantum error correction (QEC) is that the syndrome extraction circuits are themselves faulty. Such circuit-level noise is commonly described by a detector error model (DEM). In Stim and in almost all related works, DEMs are binary: every non-binary circuit error (e.g., CNOT gate), is decomposed into independent binary error… ▽ More
+
+Submitted 19 November, 2026; originally announced November 2026.
+
+arXiv:2611.25095  [pdf, ps, other]  quant-ph
+A measurement-free quantum error correction protocol for superconducting cavities
+
+Authors: Q. Rumman Rahman, S. M. Girvin, D. K. Weiss
+
+Abstract: The realization of large-scale quantum computation will require quantum error correction (QEC). One way to reduce the demands placed on QEC is to correct dominant physical errors at a lower level before passing the remaining errors to an outer code. Recently, Krastanov et al. [Nat. Commun. 12, 191 (2021)] proposed a me… ▽ More
+
+Submitted 30 November, 2026; v1 submitted 18 November, 2026; originally announced November 2026.
+
+Comments: 12 pages, 5 figures
+
+arXiv:2611.24328  [pdf, ps, other]  quant-ph
+QuFrame: Pauli Frame Tracking for Fault-Tolerant Quantum Control
+
+Authors: Aleksandra Świerkowska, Ilgaz Er, Emmanouil Giortamis, Pramod Bhatotia
+
+Abstract: Fault-tolerant quantum computing requires continuous quantum error correction (QEC) to suppress physical noise. While Clifford-only workloads can defer corrections to software post-processing, universal computation breaks this paradigm: executing non-Clifford gates via magic-state gadgets introduces hard, real-time control-flow dependencies on error-correcte… ▽ More
+
+Submitted 19 November, 2026; v1 submitted 18 November, 2026; originally announced November 2026.
+
+arXiv:2611.22247  [pdf, ps, other]  quant-ph
+CHEQ: A Concurrent Hardware Evaluation Platform for QEC Decoders via Batch-Invariant Circuit-Level Noise Sampling
+
+Authors: Sechan Park, Kyeongwon Lee, Mundo Jung, Chaebin Jung, Woojoo Lee
+
+Abstract: Hardware quantum error correction (QEC) decoders require validation of logical error suppression and timing compliance before deployment. Rare logical failures and deadline violations demand extensive sampling, while algorithm-level software evaluation does not directly measure hardware response times. Circuit-level noise models contain many error mechanisms… ▽ More
+
+Submitted 17 November, 2026; v1 submitted 17 November, 2026; originally announced November 2026.
+
+Comments: 7 pages, 3 figures, 7 tables. This paper has been accepted for publication in the Proceedings of DATE 2027
+
+arXiv:2611.22232  [pdf, ps, other]  cs.ET quant-ph
+MASQ: Measurement-Adaptive Sampling for Near-Clifford Quantum Error Correction Circuits
+
+Authors: Chaebin Jung, Sangmin Jeon, Kyeongwon Lee, Sechan Park, Woojoo Lee
+
+Abstract: Classical sampling of quantum error correction (QEC) circuits supports fault-tolerant protocol evaluation, but estimating rare logical failures requires many independent shots. Frame-active-state simulators isolate non-stabilizer information in a dense active-state vector, yet dense-state processing remains exponential in the active width. This paper present… ▽ More
+
+Submitted 18 November, 2026; v1 submitted 17 November, 2026; originally announced November 2026.
+
+Comments: 7 pages, 3 figures, and 1 table. This paper has been accepted for publication at DATE 2027
+
+arXiv:2611.21928  [pdf, ps, other]  quant-ph
+Simplifying models of noisy stabilizer QEC on leakage qubits by Pauli twirling
+
+Authors: Alex Kwiatkowski, Aaron J. Friedman
+
+Abstract: The growing capabilities of quantum error-correction (QEC) experiments make it increasingly important to develop methods that predict or assess logical performance over many… ▽ More
+
+Submitted 16 November, 2026; originally announced November 2026.
+
+arXiv:2611.21906  [pdf, ps, other]  quant-ph
+Probing the real-time decoding accuracy bounds in trapped ion architectures
+
+Authors: Arianna Meinking, Evangelia Takou, Kenneth R. Brown
+
+Abstract: Fault tolerant quantum computers will rely on real-time decoders that process syndromes faster than the QEC cycle duration. The millisecond cycle times offered by trapped ion platforms relax low-latency decoding demands, but simulations and experiments have not yet exploited this time budget to reach maximum logical error suppression. We show how a hybrid sl… ▽ More
+
+Submitted 16 November, 2026; originally announced November 2026.
+
+Comments: 19 pages, 12 figures
+
+arXiv:2611.21578  [pdf, ps, other]  quant-ph
+Resolving and Suppressing Temporally Correlated Noise in Quantum Error Correction
+
+Authors: Alec Eickbusch, Nick Noll, Michael Newman, Matt McEwen, Leigh S. Martin, Alexis Morvan, Gabrielle Roberts, Chunyang Ding, Volodymyr Sivak, Nathan Lacroix, Laura De Lorenzo, Felix Borjans, Yan-Cheng Wei, Alexandre Bourassa, Rodrigo G. Cortiñas, Emma Rosenfeld, Vladislav D. Kurilovich, Andreas Bengtsson, Kevin J. Satzinger, Dmitry Abanin, Amira Abbas, Rajeev Acharya, Laleh Aghababaie Beni, Ross Alcaraz, Sayra Alcaraz , et al. (337 additional authors not shown)
+
+Abstract: Scaling fault-tolerant quantum error correction (QEC) requires suppressing errors in both space and time, yet standard logical memory experiments primarily probe spatial faults. Here, we use a 105-qubit Willow superconducting quantum processor to realize and scale the surface code stability experiment, which is alternatively sensitive to temporal error chain… ▽ More
+
+Submitted 16 November, 2026; originally announced November 2026.
+
+Comments: 34 pages, 18 figures, 6 tables
+
+arXiv:2611.21321  [pdf, ps, other]  quant-ph
+TCBP-JOBS: GPU-Accelerated Quantum Error Correction Decoding and Noise Learning with Near-Optimal Accuracy
+
+Authors: Ben Howe, Satvik Maurya, Jan Olle, Ivan Basov, Muyuan Li, Justin G. Lietz, Kevin Young, Krysta M. Svore
+
+Abstract: Achieving near-optimal quantum error correction (QEC) decoding accuracy often requires computationally expensive searches that limit both large-scale simulation and real-time operation. We introduce trajectory-calibrated belief propagation (TCBP), which learns calibrated fault probabilities from BP trajectories, and jittered OSD beam search (JOBS), which use… ▽ More
+
+Submitted 16 November, 2026; originally announced November 2026.
+
+arXiv:2611.21236  [pdf, ps, other]  quant-ph cs.PL
+Specifying & Verifying Quantum Error-Correcting Codes
+
+Authors: Stavan Jain, Nithin Raveendran, Aws Albarghouthi
+
+Abstract: Building quantum computers is challenging due to the noise that affects qubits. Quantum error correction tackles noise by encoding information in quantum error-correcting (QEC) codes. These codes are often complex, increasingly found by computational search, presented in diverse formalisms with informal arguments, and hard to reason about algorithmically. Gi… ▽ More
+
+Submitted 16 November, 2026; originally announced November 2026.
+
+Comments: 30 pages
+
+arXiv:2611.20501  [pdf, ps, other]  cs.SE
+A Testing Method for Detector Error Models in Quantum Error Correction Compilers
+
+Authors: Junjie Luo, Yasunari Suzuki
+
+Abstract: A quantum error correction (QEC) compiler produces, from a code and a noise model, both the physical circuit to execute and a detector error model (DEM). The DEM lists the probability of each error mechanism and the measurements it flips. Decoders consume the DEM without verification, so a defect that describes the noise incorrectly calibrates the decoder ag… ▽ More
+
+Submitted 15 November, 2026; originally announced November 2026.
+
+arXiv:2611.19224  [pdf, ps, other]  math.CO
+Quadratic Embedding Constants of Block Graphs and Characterization of Cactus-like Graphs
+
+Authors: Wojciech Młotkowski, Nobuaki Obata
+
+Abstract: …with at least two vertices is cactus-like if and only if its quadratic embedding constant satisfies QEC(G)<−1/2. Moreover, we establish upper and lower bounds for QEC(G) in terms of the clique degree of a block graph G. For the proofs, we develop a method for constructing a conditionally neg… ▽ More
+
+Submitted 14 November, 2026; originally announced November 2026.
+
+MSC Class: 05C12 05C50 05C62 05C76 43A35
+
+arXiv:2611.18192  [pdf, ps, other]  quant-ph math-ph math.OA
+Entropic quantum error correction for independent and correlated amplitude damping errors
+
+Authors: Gang Zhou
+
+Abstract: The idea of using quantum entropy for quantum error correction (QEC) has existed for a long time. However, its computational complexity has limited its practical use: even a [[4,1]] code for standard independent amplitude damping errors involves a 256×256 Hermitian matrix, so the approach scales poorly as the codeword length increases. For correlat… ▽ More
+
+Submitted 13 November, 2026; originally announced November 2026.
+
+Comments: 59 pages
+
+MSC Class: 81P17; 81P45; 94A17; 82B10
+
+arXiv:2611.16285  [pdf, ps, other]  quant-ph cs.ET
+Scaling Pêlagos: Multi-GPU Orchestration for Relay Belief-Propagation Decoding
+
+Authors: Xulong Tang, Dionysios Diamantopoulos, Tristan Müller, Apo Kayi, Nelson Mimura Gonzalez, Muhammad Osama, Seetharami Seelam, Haralampos Pozidis, Blake R. Johnson, Yasuko Eckert
+
+Abstract: Fault-tolerant quantum computing requires quantum error-correction (QEC) decoders that achieve low logical error rates under real-time operating constraints. These constraints motivate heuristic decoding algorithms whose error-correction performance must be evaluated through large-scale simulation. High-throughput decoding accelerates this evaluation and the… ▽ More
+
+Submitted 11 November, 2026; originally announced November 2026.
+
+arXiv:2611.16271  [pdf, ps, other]  quant-ph cs.ET
+Hierarchical Decoding for Quantum Error Correction
+
+Authors: Xulong Tang, Narges Alavisamani, Joan Camps, Matthew Cha, Elise Jennings, Jack O'Connor, Humberto Munoz Bauza, Josh Izaac, Namit Anand, Ron Bewtra, Jeremiah Coleman, Johannes Heinsoo, Michael Ferguson, Ben Lau, P. Aaron Lott, Leonhard Neuhaus, Lee J. O'Riordan, Muhammad Osama, Masoud Mohseni, Blake R. Johnson, Yasuko Eckert
+
+Abstract: …integrated circuits (ASICs), and cryogenic platforms. By assessing design trade-offs, this paper clarifies connections across the literature and provides a shared foundation for QEC design exploration. It also identifies gaps in performance reporting and system integration to guide future research toward practical quantum error correction. ▽ More
+
+Submitted 11 November, 2026; originally announced November 2026.
+
+arXiv:2611.15887  [pdf, ps, other]  hep-th
+Subsystem Flow: Quantum Error Correction, Petz Recovery, and Ergodic Inclusions
+
+Authors: Yidong Chen, Nima Lashkari, Kwing Lam Leung
+
+Abstract: In quantum error correction (QEC), the goal is to engineer an encoding that protects logical information against the erasure of a physical subsystem. In local many-body quantum systems, by contrast, nature provides a subsystem inclusion $\mN\subset \mM$ in a fixed reference state $\ketΩ$. Asking whether the inclusion admits a reference-preserving code that p… ▽ More
+
+Submitted 11 November, 2026; originally announced November 2026.
+
+arXiv:2611.13111  [pdf, ps, other]  quant-ph
+FusionQ: A Generic and Optimal Decoding Framework for Ultra-Low-Latency Quantum Error Correction
+
+Authors: Junyu Zhou, Sean Garner, Aarthi Sundaram, Gushu Li, Yue Wu
+
+Abstract: Quantum error correction (QEC) decoding has traditionally been organized around fixed decoding instances: a monolithic space-time detector error model (DEM), or a predetermined temporal window, is handed to a backend decoder after enough syndrome data has arrived. This paper presents FusionQ, a fusion decoding framework that changes this paradigm by deriving… ▽ More
+
+Submitted 9 November, 2026; originally announced November 2026.
+
+arXiv:2611.12985  [pdf, ps, other]  cs.PL quant-ph
+Parametric Proof-Carrying Compilation for Quantum Error-Correction
+
+Authors: John Zhuoyang Ye, Jens Palsberg
+
+Abstract: We present PC-QEC, a proof-carrying compilation framework for quantum error correction parameterized by both code distance and syndrome-extraction scheme. It covers all four schemes---Standard, Flag, Shor and Knill---with circuit-level distance guarantees for every legal code distance in each proved family under the declared error and readout contracts. The… ▽ More
+
+Submitted 13 November, 2026; v1 submitted 8 November, 2026; originally announced November 2026.
+
+arXiv:2611.12833  [pdf, ps, other]  quant-ph
+GARI++: A General-Purpose Decoder for Quantum Error Correction
+
+Authors: Arshpreet Singh Maan, Francisco Garcia-Herrero, Daniel Bascones, Valentin Savin, Alexandru Paler
+
+Abstract: …GARI transformed matrix. The second stage decoder is used only for the cases that the first stage does not converge, and the decoder is configurable based on the choice of the QEC code. The first stage pipelines towards the second stage both the residual syndrome and the soft information. GARI++ pipelining is predictive, meaning that GARI++ chooses the first… ▽ More
+
+Submitted 9 November, 2026; originally announced November 2026.
+
+arXiv:2611.05722  [pdf, ps, other]  quant-ph cs.CR
+Trinetra.Q: Statistical and Behavioral Detection of Attacks on the Quantum-Error-Correction Layer and Classical Control Stack of Quantum Computing Systems
+
+Authors: Garrv Sipani
+
+Abstract: Most quantum-computer security work targets physical-layer attacks on qubits, while two surfaces remain inadequately defended: the quantum-error-correction (QEC) syndrome-and-decoder pipeline, and the classical control and software stack that runs it. Tampering on these surfaces can corrupt a computation while the physical error rate appears normal, and can… ▽ More
+
+Submitted 3 November, 2026; originally announced November 2026.
+
+Comments: 9 pages
+
+arXiv:2611.05233  [pdf, ps, other]  quant-ph cs.AR
+DynaMite: Dynamic Measurement Scheduling To Accelerate Fault-Tolerant Quantum Programs
+
+Authors: Dongwhee Kim, Suhas Vittal, Poulami Das
+
+Abstract: Fault-tolerant quantum computers run millions of logical cycles to perform quantum error correction (QEC). As logical operations span entire logical cycles, the logical cycle time (LCT) dictates program runtime. Qubit measurements, critical to extract parity information for… ▽ More
+
+Submitted 3 November, 2026; originally announced November 2026.
+
+Comments: 19 pages, 18 figures
+
+arXiv:2611.03329  [pdf, ps, other]  quant-ph
+Agentic Pipelines for Mapping Topological Codes to Quantum Hardware
+
+Authors: Arpit Arora, Adam Holmes, Krysta M. Svore, Taylor L. Patti
+
+Abstract: …device Hamiltonian retains the intended low-energy subspace of the target many-body Hamiltonian. We demonstrate this approach with topological quantum error correction (QEC), providing, to our knowledge, the first Lean-verified pipeline connecting a code space to low-energy states of a device model. Starting from qubits and parity checks, the pipeline constr… ▽ More
+
+Submitted 2 November, 2026; originally announced November 2026.
+
+arXiv:2610.41413  [pdf, ps, other]  quant-ph
+Real-time BP decoding of a high-rate QEC code
+
+Authors: Andreas Kell, Daniel Herr, Daniel Bascones García, Alexandru Paler, Davide Orsucci, Francisco Lázaro, Francisco García Herrero
+
+Abstract: We present a real-time FPGA decoder for a high-rate [[512,174,8]] 3D product qLDPC code. We construct a circuit-level detector-error model for a compact syndrome-extraction schedule and propose a small parallel ensemble of row-wise serial min-sum decoders with cumulative memory. The decoder matches BP+OSD-CS10 accuracy with one core and Relay-BP accuracy with three cores. The FP… ▽ More
+
+Submitted 30 October, 2026; originally announced October 2026.
+
+arXiv:2610.30087  [pdf, ps, other]  quant-ph
+Injection is all you need: parallel universal logic in high-rate concatenated self-dual codes
+
+Authors: Joseph Sullivan, David Amaro, Michael A. Perlin
+
+Abstract: …is used to prepare the stabilizer resource states while a concatenated cultivation protocol prepares the global magic states. These resource states are consumed by Steane-QEC or Knill-QEC teleportation gadgets, which simultaneously perform quantum error correction. Any quantum algorithm with T-depth DT can be exec… ▽ More
+
+Submitted 21 October, 2026; originally announced October 2026.
+
+Comments: 21 pages, 13 figues
+
+arXiv:2610.28867  [pdf, ps, other]  cs.DC quant-ph
+Engineering Low-Latency, High-Throughput Quantum Decoders on NVIDIA GPUs
+
+Authors: Stefano Markidis, Luca Pennati, Ivy Peng
+
+Abstract: We design and optimize a quantum error correction (QEC) decoder for NVIDIA GPUs, combining Relay belief propagation, a state-of-the-art message-passing algorithm, with order-zero ordered statistics post-processing. Our implementation uses CUDA Graphs to control GPU execution, stops updates for converged samples, and collects unresolved samples in queues for… ▽ More
+
+Submitted 20 October, 2026; originally announced October 2026.
+
+Comments: 8 pages, 5 figures, 4 tables
+
+arXiv:2610.23840  [pdf, ps, other]  quant-ph
+Demonstration of Logical Error Suppression in a Surface Code Memory on a Cloud-Accessible IBM Superconducting Processor
+
+Authors: Shuwen Kan, Aaron Hoyt, Sean Garner, Ethan Vo, Adrian Harkness, Rod Rofougaran, Zefan Du, Chenxu Liu, Norm Tubman, Ying Mao, Samuel Stein
+
+Abstract: …decoding are 1.68 and 1.85. These results connect circuit compilation and optimization to surface-code memory performance and limitations, and motivate QPU and QEC circuit codesign for fault-tolerant quantum computing primitives on current cloud hardware. ▽ More
+
+Submitted 16 October, 2026; originally announced October 2026.
+
+arXiv:2610.22275  [pdf, ps, other]  quant-ph cs.ET 
+doi
+10.1145/3828523.3857026
+SynDebug: A Framework to Debug Logic Bugs in Fault-Tolerant Quantum Computing Programs
+
+Authors: Nicholas S. DiBrita, Jack Lange, Tirthak Patel
+
+Abstract: Fault-tolerant quantum computing (FTQC) introduces substantial systems-level complexity through quantum error correction (QEC), making debugging FTQC programs challenging. Existing quantum debugging approaches primarily target logical-level circuits and do not naturally support debugging within realistic FTQC execution flows. We present SynDebug, the first s… ▽ More
+
+Submitted 15 October, 2026; originally announced October 2026.
+
+Comments: SynDebug will appear at SIGOPS ATC 2026
+
+arXiv:2610.22199  [pdf, ps, other]  quant-ph
+Energetics of Fault-Tolerant Spin-Qubit Quantum Computation
+
+Authors: João Santos, Jayshankar Nath, Marco Pezzutto, Valentin Savin, Tristan Meunier, Yasser Omar
+
+Abstract: …classical Fast Fourier Transform (FFT). We develop a detailed energy budget, identifying cryogenic cooling as the dominant baseline contribution before quantum error correction (QEC). The comparison between the QFT and the classical FFT reveals that, for any quantum workload operating under a polynomially bounded sampling regime, the crossover in energy cons… ▽ More
+
+Submitted 15 October, 2026; originally announced October 2026.
+
+Comments: Keywords: Quantum Computation, Energetics, Spin-qubits, Semiconductors, Quantum Error Correction, Fault-Tolerant, Benchmarking
+
+arXiv:2610.19034  [pdf, ps, other]  quant-ph
+Logical gate set tomography
+
+Authors: Piper C. Wysocki, Juan Gonzalez De Mendoza, Karl Mayer, Natalie C. Brown, Ciaran Ryan-Anderson, Jalan A. Ziyad, Jordan H. Hines, Daniel G. Hothem, Corey I. Ostrove, Timothy J. Proctor, Kevin C. Young, Robin J. Blume-Kohout, Charles H. Baldwin, Kenneth M. Rudinger
+
+Abstract: Quantum error correction (QEC) can strongly suppress noise, but predicting whether a computation succeeds requires understanding not only how much effective noise persists after QEC, but what form that noise takes. To thoroughly characterize this noise, we introduce logical gate set tomography (``logical GST'')… ▽ More
+
+Submitted 13 October, 2026; originally announced October 2026.
+
+arXiv:2610.18225  [pdf, ps, other]  quant-ph
+PPVM: A Circuit Simulation Framework for Digital Twins of Quantum Processors
+
+Authors: Xiu-Zhe Luo, David Plankensteiner, Kai-Hsin Wu, Rob Patterson, Alexander Schuckert, Oriol Rubies-Bigorda, Refaat Ismail, Jonhas Colina, Neelay Fruitwala, Danylo Lykov, Tyson Jones, Stefan Krastanov, Rafael Haenel, Stefan Ostermann, Sheng-Tao Wang
+
+Abstract: …integrate them into both backends. We demonstrate loss-aware magic state distillation on over a thousand physical qubits and integration with classical decoding through Bloqade QEC Studio. ▽ More
+
+Submitted 20 October, 2026; v1 submitted 13 October, 2026; originally announced October 2026.
+
+Comments: 21 pages, 8 figures, 1 table. Code available at https://github.com/QuEraComputing/ppvm
+
+arXiv:2610.15975  [pdf, ps, other]  quant-ph
+QuasiStim: Scalable Accurate Non-Pauli Noise Simulation for Fault-Tolerant Quantum Circuits
+
+Authors: Yuewen Hou, Gokul Subramanian Ravi
+
+Abstract: Fault-tolerant quantum computer design relies on simulating noisy quantum error correction (QEC) circuits with hundreds to thousands of physical qubits and large circuit depths. High-throughput stabilizer simulators, such as Stim, are the de facto tools for this regime. However, these simulators typically support only Clifford gates and stochastic Pauli nois… ▽ More
+
+Submitted 18 November, 2026; v1 submitted 11 October, 2026; originally announced October 2026.
+
+arXiv:2610.13589  [pdf, ps, other]  quant-ph
+Decoder- and Noise-Aware Optimization Framework for Clifford-Deformed Quantum Error-Correcting Codes
+
+Authors: Julius Rye Bønnelykke, Benjamin Joecker, Peter Krogstrup, Vincent Philippe Michal, Mark Kamper Svendsen
+
+Abstract: Practical fault-tolerant quantum computing requires qubit-efficient quantum error correction (QEC). Clifford deformations (CDs) modify the stabilizers of a QEC code to lower its logical error rate at no additional resource cost. However, the number of possible CDs grows exponentially with the number of qubits, making e… ▽ More
+
+Submitted 9 October, 2026; originally announced October 2026.
+
+arXiv:2610.06606  [pdf, ps, other]  quant-ph
+Staying Sober: A Shot-Free Predictor of Logical Error Rates for Concatenated Quantum Error Correcting Codes
+
+Authors: Sayam Sethi, Aditi Awasthi, Maxwell Poster, Joshua Viszlai, Jonathan Mark Baker
+
+Abstract: Estimating the logical error rate (LER) of a quantum error-correcting (QEC) code by Monte Carlo sampling takes O(p−⌈d/2⌉/ε2) samples at physical error rate p, code distance d and relative error ε, which becomes intractable at large distances and low error rates, and especially for concatenated codes, whose distance… ▽ More
+
+Submitted 5 October, 2026; originally announced October 2026.
+
+Comments: 25 pages, 10 figures
+
+arXiv:2610.05928  [pdf, ps, other]  quant-ph
+Evaluating the performance of QEC primitives on quantum processors at large width and depth
+
+Authors: J. A. Montanez-Barrera, Kristel Michielsen
+
+Abstract: Quantum error correction (QEC) relies on repeated parity extraction, mid-circuit measurement (MCM), reset, feed-forward, and scheduling, yet these primitives are usually assessed either in isolation or through resource-demanding experiments. We introduce a few-sample benchmark of… ▽ More
+
+Submitted 5 October, 2026; originally announced October 2026.
+
+Comments: 17 pages, 10 figures
+
+arXiv:2610.03545  [pdf, ps, other]  quant-ph
+What Must a Quantum-Memory Decoder Know About Temporally Correlated Noise?
+
+Authors: Danesh Morales-Hashemi, Graeme Smith, Ningping Cao
+
+Abstract: …, we prove matching calibration bounds. With logical preparation and final readout, complete QEC cycles require a number of noise intervals scaling as the inverse rotation angle raised to the code's X distance. Allowing two uninterrupted intervals before one extraction reduces the optimal cost to inverse-square scaling. Physical Pauli twirling of every… ▽ More
+
+Submitted 2 October, 2026; originally announced October 2026.
+
+arXiv:2610.03399  [pdf, ps, other]  quant-ph
+Optimizing quantum error correction through error attribution
+
+Authors: Yuguo Shao, Zi-Wen Liu
+
+Abstract: Logical error rate is a standard benchmark for quantum error correction, providing an aggregate measure of the overall effect of physical noise. In actual QEC architectures, errors at different circuit locations can have markedly different effects on logical failure even when their probabilities are equal. Here we introduce an error attribution scheme to qua… ▽ More
+
+Submitted 2 October, 2026; originally announced October 2026.
+
+arXiv:2609.39016  [pdf, ps, other]  quant-ph
+Entropy threshold: A simple proxy for performance of quantum error correction
+
+Authors: Diego Ruiz, Aleksander Kubica
+
+Abstract: The rapidly growing landscape of quantum error-correction (QEC) protocols has produced a wealth of numerical data, but comparatively few heuristics for understanding and predicting their performance. Here, we develop a simple entropy-based proxy that predicts the thresholds of a variety of… ▽ More
+
+Submitted 30 September, 2026; originally announced September 2026.
+
+Comments: 14 pages, 4 figures
+
+arXiv:2609.38168  [pdf, ps, other]  quant-ph
+When Classical Correlations Certify Entanglement Recovery
+
+Authors: Takeru Utsumi, Yota Tachibana, Yoshifumi Nakata, Takaya Matsuura, Ryuji Takagi, Francesco Buscemi, Masato Koashi
+
+Abstract: …bases. This connection provides insights into quantum and classical correlations and underlies many information-processing tasks, most notably quantum error correction (QEC). However, it has remained largely open whether the connection between entanglement and distinguishability extends to general measurements without assuming complementarity. We answer this… ▽ More
+
+Submitted 29 September, 2026; originally announced September 2026.
+
+Comments: 52 pages, 6 figures
+
+arXiv:2609.27805  [pdf, ps, other]  quant-ph
+Decoder-Prior Poisoning in Quantum Error Correction: Attacks and PriorGuard Defense
+
+Authors: Xinyi Li, Yifeng Peng, Juntao Chen, Ying Wang
+
+Abstract: Quantum error correction (QEC) protects quantum computations by repeatedly measuring stabilizer syndromes and using a classical decoder to infer corrections. Modern surface-code decoders are increasingly calibration-aware: they use recent device behavior to set priors such as matching-graph edge probabilities, and these priors directly shape the selected cor… ▽ More
+
+Submitted 17 August, 2026; originally announced September 2026.
+
+Comments: Accepted at IEEE QCE 2026. 4 pages, 8 figures
+
+arXiv:2609.26880  [pdf, ps, other]  quant-ph
+Bosonic Error Correction with Fluxonium
+
+Authors: Shantanu R. Jha, Shoumik D. Chowdhury, Gabriele Rolleri, Anaida Ali, Lev-Arcady Sellem, Réouven Assouly, David Pahl, Lukas Pahl, Junyoung An, Farid Hassani, Hung-Yu Tsao, Chia-Chin Tsai, Aranya Goswami, Gabriel D. Cutter, Jeremie Boudreault, Jeffrey M. Gertler, Michael A. Gingras, Bethany M. Niedzielski, Jeffrey M. Knecht, Mollie E. Schwartz, Kyle Serniak, Jeffrey A. Grover, Baptiste Royer, Max Hays, William D. Oliver
+
+Abstract: Bosonic quantum error correction (QEC) offers a hardware-efficient route to fault-tolerant quantum computing. To date, however, superconducting circuit implementations of bosonic codes have utilized centimeter-scale 3D microwave cavities controlled by fixed-frequency transmon qubits, with logical lifetimes limited by transmon bit-flip errors. Here, we realiz… ▽ More
+
+Submitted 29 September, 2026; v1 submitted 22 September, 2026; originally announced September 2026.
+
+Comments: 40 pages, 17 figures, including supplementary material
+
+arXiv:2609.26660  [pdf, ps, other]  quant-ph
+Error Correction Properties of Covariant Bosonic Encodings
+
+Authors: Frederic St-Amand, Jean-Philippe Burelle, Baptiste Royer
+
+Abstract: …on finite groups. Here, a physical, logical representation and an initial seed state together define the codewords via a covariant encoding. A central observation is that QEC matrices can be viewed as morphisms of group representations, so that Schur's lemma forces entire irreducible representations blocks to vanish. We recover several known single- and… ▽ More
+
+Submitted 22 September, 2026; originally announced September 2026.
+
+Comments: 19 pages, 6 figures
+
+arXiv:2609.25251  [pdf, ps, other]  quant-ph
+Exploring Asymmetric QEC Code Concatenation
+
+Authors: Sayam Sethi, Maxwell Poster, Aditi Awasthi, Willers Yang, Joshua Viszlai, Jonathan Mark Baker
+
+Abstract: Concatenated quantum error-correcting codes have recently gained popularity because they improve the effective distance of a joint code without requiring the discovery of new codes with desirable parameters. A common building block for such studies is the [[4,1,2]] Iceberg code, the smallest error-detecting code and therefore the one with the lowest resource overhead. However, it has an asymmetr… ▽ More
+
+Submitted 21 September, 2026; originally announced September 2026.
+
+Comments: Accepted poster at the 8th International Quantum Error Correction (QEC) conference; 6 pages, 5 figures
+
+arXiv:2609.23664  [pdf, ps, other]  quant-ph
+QuWARP: A Workload-Aware Reuse Planner for simulating Quantum Circuits
+
+Authors: Tim Littau, Rihan Hai
+
+Abstract: …often appears as repeated-run workloads rather than isolated circuits: variational quantum eigensolver (VQE) sweeps, noisy multishot studies, and quantum error correction (QEC) cycles revisit closely related structure across many runs. Existing simulators optimise individual executions well, but they largely ignore cross-task shared state and therefore repea… ▽ More
+
+Submitted 20 September, 2026; originally announced September 2026.
+
+Comments: Accepted for presentation at IEEE QCE 2026 and publication in the Proceedings of the IEEE International Conference on Quantum Computing and Engineering (QCE) on the Quantum System Software Paper Track
+
+arXiv:2609.22572  [pdf, ps, other]  quant-ph
+Modular fault-tolerant quantum computing on a non-CSS code
+
+Authors: Robert Freund, Friederike Butt, César Benito, Ivan Pogorelov, Marcel Meyer, Alex Steiner, Alejandro Bermudez, Markus Müller, Thomas Monz
+
+Abstract: …code, on a trapped-ion quantum computer. This code is the smallest quantum error-correcting (QEC) code capable of correcting any single-qubit error, making it a compact alternative to larger CSS codes. We demonstrate logical state teleportation and a full suite of fault-tolerant operations required for universal logical control, including logical state prep… ▽ More
+
+Submitted 18 September, 2026; originally announced September 2026.
+
+Comments: 24 pages, 16 figures
+
+arXiv:2609.21152  [pdf, ps, other]  quant-ph cs.ET
+ReFINE: Scheduling of Distillation and Coding for Rate-Fidelity Tradeoff in Quantum Networks
+
+Authors: Narges Alavisamani, Matthieu Bloch, Moinuddin Qureshi
+
+Abstract: …and may destroy all involved EPR pairs upon failure. This failure reduces available EPR pairs for application use, thereby decreasing the service rate. Quantum Error Correction (QEC) is another mechanism to protect EPR pairs against error by forming what we term as Coding-Enhanced Memory (CEM). While effective, CEM requires extra time and resources to form t… ▽ More
+
+Submitted 17 September, 2026; originally announced September 2026.
+
+arXiv:2609.20182  [pdf, ps, other]  quant-ph
+QECirc: A Community-Driven, FAIR Library of Quantum Error Correction Circuits
+
+Authors: Ludwig Schmid, Tom Peham, Robert Wille
+
+Abstract: Quantum error correction (QEC) underpins fault-tolerant quantum computing, but the circuits that realize… ▽ More
+
+Submitted 27 July, 2026; originally announced September 2026.
+
+Comments: 2 pages extended abstract
+
+arXiv:2609.19639  [pdf]  quant-ph cs.AR cs.NI eess.SY
+Quantum computers will not be that different: A blueprint for quantum computer architecture at scale
+
+Authors: Torsten Hoefler, Matthias Troyer
+
+Abstract: …to minimize the cost for utility scale quantum computations. Its low-level implementation through specialized local hardware for control, readout, and quantum error correction (QEC) closely resembles the architecture of high-performance network stacks. One of our main insights is that the design principles and the resulting architecture closely follow establ… ▽ More
+
+Submitted 16 September, 2026; originally announced September 2026.
+
+arXiv:2609.17465  [pdf, ps, other]  quant-ph
+Quantum Compiler Design for Fault-Tolerant Quantum Computing
+
+Authors: Chenghong Zhu, Jiahan Chen, Keming He, Hongshun Yao, Zhaohui Yang, Jin-Guo Liu, Anbang Wu, Xiaotong Ni, Xingsheng Luan, Zhuo Fu, Shenggen Zheng, Xin Wang
+
+Abstract: Scalable quantum computation is expected to rely on fault-tolerant quantum computation (FTQC), in which quantum error correction (QEC) suppresses physical errors sufficiently to support reliable logical operations. This requires quantum compilation to move beyond general-purpose circuit optimization toward encoding-aware and protocol-structured compilation a… ▽ More
+
+Submitted 15 September, 2026; originally announced September 2026.
+
+Comments: 60 pages, comments are welcome
+
+arXiv:2609.15924  [pdf, ps, other]  quant-ph
+Quantum Codes for Generalized Amplitude-damping Noise
+
+Authors: Sourav Dutta, Anubhab Rudra, Manav Seksaria, Anil Prabhakar, Prabha Mandayam
+
+Abstract: Quantum error correcting (QEC) plays a crucial role in protecting quantum information against decoherence and enabling scalable, reliable quantum computing. One of the most realistic and ubiquitous sources of noise affecting quantum hardware today is generalized amplitude-damping (GAD) noise. Conventional, deterministic… ▽ More
+
+Submitted 14 September, 2026; originally announced September 2026.
+
+Comments: 15+3 pages, 5+1 figures
+
+arXiv:2609.15612  [pdf, ps, other]  quant-ph
+Reducing Decoding Latency in Quantum Error Correction by Early Starting Clustering
+
+Authors: Tommaso Peduzzi, Lukas Bödeker, Markus Müller, Luis Colmenarez
+
+Abstract: …post-measurement idling can outweigh the accuracy loss, yielding an improved speed-accuracy trade-off. These results demonstrate that real-time, early-starting decoding during QEC cycles is both feasible and can be advantageous for quantum error correction. Demonstrated here for the surface code, CAYG is broadly applicable to other quantum error-correcting c… ▽ More
+
+Submitted 17 September, 2026; v1 submitted 14 September, 2026; originally announced September 2026.
+
+Comments: 20 pages and 10 figures; added references to additional previous works and updated the description of the methodology
+
+arXiv:2609.13546  [pdf, ps, other]  quant-ph cs.AR
+WISER: Systematic Design-Space Exploration of Trapped Ions with Multiplexed Control
+
+Authors: Scott Jones, Song-qing-hao Yang, Prakash Murali
+
+Abstract: …this leaves an execution model with limited parallelism and limited flexibility in ion movement. Further, these devices need to be paired with a quantum error correction (QEC) code to enable fault-tolerant quantum computation (FTQC). Can WISE architectures efficiently support FTQC requirements? Which… ▽ More
+
+Submitted 2 October, 2026; v1 submitted 11 September, 2026; originally announced September 2026.
+
+Comments: Version 2, 31 pages, 12 figures, 5 tables
+
+arXiv:2609.13388  [pdf, ps, other]  quant-ph
+CUDA-Q Logical: Retargetable Compilation for Fault-Tolerant Quantum Computing
+
+Authors: Alexander McCaskey, Justin Lietz, Adam Holmes, Kohei Nakaji, Vadym Kliuchnikov, Yifan Hong, Amalee Wilson, Andres Paz, Bettina Heim, Bruno Schmitt, Krysta M. Svore
+
+Abstract: Realizing fault-tolerant quantum computing requires mapping logical programs to heterogeneous quantum error correction (QEC) codes and diverse fault-tolerant execution models, scheduling physical resources, and coupling to real-time classical control and feedback. Specialized tools exist for each step but rely on manual composition and translation that disca… ▽ More
+
+Submitted 11 September, 2026; originally announced September 2026.
+
+arXiv:2609.13065  [pdf, ps, other]  quant-ph
+Error Correction in a Distributed Quantum Computer
+
+Authors: E. M. Ainley, A. Agrawal, T. Araki, A. R. Martínez, D. Main, E. Malinowski, J. A. Blackmore, S. Chen, P. Drmota, M. Mallweger, D. P. Nadlinger, R. Srinivas, S. C. Benjamin, G. Araneda, D. M. Lucas
+
+Abstract: …feedforward to actively correct arbitrary single-qubit Pauli errors on a distributed Bell state. These results provide an experimental foundation for quantum error correction (QEC) across modular quantum architectures. ▽ More
+
+Submitted 15 October, 2026; v1 submitted 11 September, 2026; originally announced September 2026.
+
+Comments: 11 pages, 3 figures
+
+arXiv:2609.09270  [pdf, ps, other]  quant-ph cs.DC cs.PL
+Python in the front, party in the Backline: compiling quantum workloads across CPUs, GPUs, and FPGAs
+
+Authors: Joseph K. L. Lee, Mehrdad Malekmohammadi, Hong-Sheng Zheng, Shuli Shu, Cheick Doumbia, Kalman Szenes, Mehran Zamani Abnili, Thomas Ainsworth, Matthew Seymour, Thomas Germain, Leonhard Neuhaus, Josh Izaac, Lee J. O'Riordan
+
+Abstract: …platform builders. While Python frameworks have enabled an easy entry point for quantum algorithm design, the low-latency requirements for real-time quantum error correction (QEC) demand performance that traditional interpreted environments cannot provide. FPGAs and ASICs play a central role at these layers, but their specialized programming models make deve… ▽ More
+
+Submitted 8 September, 2026; originally announced September 2026.
+
+arXiv:2609.05226  [pdf, ps, other]  quant-ph cs.AR
+TETRIS-Q: Tiling-based Effective Transient-fault Reduction on Interleaved Superconducting Qubits
+
+Authors: Marzio Vallero, Gioele Casagranda, Flavio Vella, Paolo Rech
+
+Abstract: …of the error mechanisms induced by the interaction of external radiation with superconducting quantum devices. Despite the rapid advancements in quantum error correction (QEC) of recent years, radiation-induced faults are yet to be fully addressed. These events are known to be the cause of simultaneous correlated defects in qubits that lie onto a single subs… ▽ More
+
+Submitted 4 September, 2026; originally announced September 2026.
+
+Comments: 10 pages, 8 figures
+
+arXiv:2609.03194  [pdf, ps, other]  quant-ph
+Experimental validation of a compact fault-tolerant architecture for trapped ions
+
+Authors: Noah Berthusen, Ali Lavasani, Asmae Benhemou, M. S. Allman, Joan Dreiling, Brian Estey, Cameron Foltz, Trent Jacobs, Michael Mills, Annie Jihyun Park, Adam P. Reed, David Hayes, Tzvetan S. Metodi, Andrew C. Potter
+
+Abstract: Quantum error correction (QEC) is beginning to enable logical operations that outperform their unencoded physical counterparts, but useful fault-tolerant computation will require more than low-error quantum memory. An effective architecture must orchestrate efficient logical encoding, low-overhead logical operations, and access to the non-Clifford resources… ▽ More
+
+Submitted 2 September, 2026; originally announced September 2026.
+
+Comments: 18 pages, 14 figures
+
+arXiv:2609.03073  [pdf, ps, other]  quant-ph
+Optimized Matrix-Product State Simulations of Quantum Error Correction Circuits
+
+Authors: Asier Piñeiro Orioli, Chen Zhao, Guido Masella, Tommaso Macrì, Hengyun Zhou, Shannon Whitlock
+
+Abstract: Simulating quantum error correction (QEC) circuits including non-Clifford gates at scale is important to accelerate progress toward fault-tolerant quantum computing. Here we demonstrate that matrix product state (MPS) techniques can handle many… ▽ More
+
+Submitted 2 September, 2026; originally announced September 2026.
+
+Comments: 15 pages, 10 figures
+
+arXiv:2609.01901  [pdf, ps, other]  quant-ph
+Need One Bell-pair Only (NOBOL) for Low-Overhead Fault-Tolerant Quantum Computing
+
+Authors: Sean Grzenda, Shahram Babaie, Chunming Qiao
+
+Abstract: …effective methods to contain error propagation without incurring much additional overhead. Since NOBOL can be effectively applied to a wide range of quantum error-correcting (QEC) codes and, in addition, is agnostic to qubit modalities and effective for various architectures, including those based on either a monolithic QPU or distributed QPUs. ▽ More
+
+Submitted 1 September, 2026; originally announced September 2026.
+
+arXiv:2608.28962  [pdf, ps, other]  quant-ph cs.IT
+Universal recovery in approximate quantum error correction
+
+Authors: Dor Elimelech, Victor V. Albert, Alexander Barg
+
+Abstract: Universal recovery -- the existence of a single recovery map that corrects an entire family of error channels -- is a central feature of quantum error correction (QEC). In exact QEC, linearity guarantees that a code correcting a given error set also corrects every channel whose Kraus operators lie in its linear span, a… ▽ More
+
+Submitted 4 October, 2026; v1 submitted 28 August, 2026; originally announced August 2026.
+
+Comments: v2: 40pp, 4 figures. Added experimental data to support the theory
+
+arXiv:2608.27901  [pdf, ps, other]  quant-ph
+High-Throughput Normalized Min-Sum Belief Propagation Decoding for Quantum LDPC Codes with Near-Memory Processing
+
+Authors: Jeonggeun Seo, Youngsun Han, Leanghok Hour, Dongmin Kim
+
+Abstract: …for every evaluated value of p. For one to five iterations, the maximum sampled serialized X+Z DPU compute latency remains below the 1 ms decoder-side reference for trapped-ion QEC, reaching approximately 0.873 ms at five iterations. These results show that near-memory processing can provide high aggregate throughput and sub-millisecond compute latency for q… ▽ More
+
+Submitted 28 August, 2026; originally announced August 2026.
+
+Comments: 22 pages, 8 figures, 1 table. Submitted to Physica Scripta
+
+arXiv:2608.27682  [pdf, ps, other]  quant-ph cs.IT
+Logical Neural Belief Propagation for Linear-Complexity Decoding of Surface Codes
+
+Authors: Hee-Youl Kwak, Seong-Joon Park, Dae-Young Yun, Eliya Nachmani, Jae-Won Kim
+
+Abstract: Quantum error correction (QEC) requires accurate and efficient decoders, yet belief propagation (BP), despite its linear decoding complexity, often provides insufficient logical accuracy on surface codes. We propose Logical Neural Belief Propagation (L-NBP), a BP-based neural decoder that redirects the decoding objective from physical-level to logical-level… ▽ More
+
+Submitted 13 September, 2026; v1 submitted 27 August, 2026; originally announced August 2026.
+
+Comments: 15 pages, 8 figures
+
+arXiv:2608.26600  [pdf, ps, other]  quant-ph
+Auditing Encoder Reseeding for Quantum Error Correction under a Bounded Cloud Fault Model
+
+Authors: Ziqing Guo, Anthony Lawrence, Renyu Wang, Randy Kuang, Ziwen Pan
+
+Abstract: Quantum error correction (QEC) is essential for large-scale quantum computation due to the inherent noise in physical qubits, which renders them unsuitable for algorithm execution. This issue poses a security risk for shared cloud processors, where faults may be introduced by adversaries rather than random noise. Given that the same code is used for every ex… ▽ More
+
+Submitted 19 November, 2026; v1 submitted 27 August, 2026; originally announced August 2026.
+
+arXiv:2608.22766  [pdf, ps, other]  cs.NI
+Spatio-temporal Path Optimization for Stabilizer-Code-Protected Quantum Networks
+
+Authors: Yuanbo Zhang, Qianfan Wang, Yangming Zhao, Lin Chen, Deke Guo
+
+Abstract: Quantum Error Correction~(QEC)-protected direct transmission is a fundamental approach to preserve fragile quantum states while they are physically forwarded across noisy quantum networks. When a logical qubit traverses multiple hops, selected… ▽ More
+
+Submitted 25 August, 2026; v1 submitted 23 August, 2026; originally announced August 2026.
+
+Comments: ICNP 2026 extended version
+
+arXiv:2608.21842  [pdf, ps, other]  quant-ph 
+doi
+10.1103/9xmv-s7wp
+Noise-Symmetry Optimization of Quantum Error-Corrected Metrology
+
+Authors: Shuyun Su, Shengshi Pang
+
+Abstract: Quantum error correction (QEC) codes have emerged as a powerful tool to protect quantum-enhanced metrology against noise. However, the ability to correct errors alone does not guarantee high metrological sensitivity, as the encoded states may become insensitive to the parameter of interest. Here we show that this limitation can be overcome by exploiting an i… ▽ More
+
+Submitted 22 August, 2026; originally announced August 2026.
+
+Journal ref: Phys. Rev. Lett. 137, 110803 (2026)
+
+arXiv:2608.20164  [pdf, ps, other]  quant-ph cs.AR
+Architecture and Compilation Co-Design for High-Rate Quantum Product Codes on Neutral Atom Arrays
+
+Authors: Adrian Liu, Wan-Hsuan Lin, Daniel Bochen Tan, Qian Xu, Jason Cong
+
+Abstract: Achieving fault-tolerant quantum computing at a practical scale demands quantum error correction (QEC) codes with high encoding rates. Quantum low-density parity-check (qLDPC) codes emerge as a promising candidate, especially given the rise of neutral atom arrays that provide dynamic long-range connectivity via atom movements. In general, synthesizing valid… ▽ More
+
+Submitted 20 August, 2026; originally announced August 2026.
+
+Comments: 20 pages, 16 figures
+
+arXiv:2608.17913  [pdf, ps, other]  quant-ph
+Where Atom Loss Lands Matters: Decoder-Aware Risk Deposition in Neutral-Atom QEC
+
+Authors: Xinyi Li, Yifeng Peng, Ying Wang
+
+Abstract: Neutral-atom arrays are emerging as a leading platform for scalable quantum error correction (QEC). Qubits are routed and reused across the array, while detected loss is reported to the decoder as erasure information. Existing neutral-atom compilers optimize this movement, including routing, shuttling, and reuse, and often model loss through scalar exposure… ▽ More
+
+Submitted 18 August, 2026; originally announced August 2026.
+
+Comments: Accepted at IEEE QCE 2026. 4 pages, 8 figures
+
+arXiv:2608.17331  [pdf, ps, other]  quant-ph
+Beyond Legal Spacing: A Residual-Aware Characterization of Entangling-Zone Spacing in Neutral-Atom Compilation
+
+Authors: Xinyi Li, Yifeng Peng, Ying Wang
+
+Abstract: …show that near-floor spacing can produce structured correlated exposure that is visible both at the physical layer and, in the tightest case, after quantum error correction (QEC). Modest geometric slack strongly suppresses this residual contribution, but the timing cost of looser spacing is mediated by placement and scheduling rather than by a simple monoton… ▽ More
+
+Submitted 17 August, 2026; originally announced August 2026.
+
+Comments: Accepted at IEEE QCE 2026. 4 pages, 6 figures
+
+arXiv:2608.17023  [pdf, ps, other]  quant-ph
+Hardware-Aware Compilation and Execution of Bivariate Bicycle Codes on Neutral-Atom Systems
+
+Authors: Jason Ludmir, Aditya Ranjan, Nicholas S. DiBrita, Jason Han, Tirthak Patel
+
+Abstract: Quantum computers are noisy; without quantum error correction (QEC), deep programs fail as qubits lose information due to decoherence. Among QEC approaches, bivariate bicycle (BB) codes offer low overhead and constant-depth syndrome extraction, while neutral-atom arrays provide scalable, reconfigurable qubit layouts. H… ▽ More
+
+Submitted 17 August, 2026; originally announced August 2026.
+
+arXiv:2608.15760  [pdf, ps, other]  quant-ph cs.LG
+Machine Learning Approaches to Decoding Topological Quantum Codes
+
+Authors: Changwon Lee, Tak Hur, Jeongwoo Jae, Daniel K. Park
+
+Abstract: Decoding is an essential component of quantum error correction (QEC), translating stabilizer measurement outcomes into corrective actions that suppress logical errors and preserve logical quantum information. Building fault-tolerant architectures requires increasing the code distance, which in turn places growing demands on decoding accuracy, scalability, an… ▽ More
+
+Submitted 16 August, 2026; originally announced August 2026.
+
+Comments: 42 pages, 5 figures. To appear as a book chapter in Quantum Error Decoding, Springer Quantum Science and Technology series
+
+arXiv:2608.10081  [pdf, ps, other]  quant-ph cond-mat.dis-nn cond-mat.stat-mech
+Kinetics of sliding-window quantum error correction
+
+Authors: Adithya Sriram, Charles Stahl, Aleksander Kubica, Yaodong Li
+
+Abstract: Practical implementations of quantum error correction (QEC) require rapid measurement and continuous processing of the syndrome information in order to prevent a backlog of unprocessed data. While ``static''… ▽ More
+
+Submitted 10 August, 2026; originally announced August 2026.
+
+Comments: 8 pages, 3 pages of supplemental information
+
+arXiv:2608.07431  [pdf, ps, other]  quant-ph
+Designer Codes from GALA: Compact, Self-Dual, and Rate-1/2 QEC on Reconfigurable Atom Arrays
+
+Authors: Willers Yang, Casey Duckering, Arpit Dua
+
+Abstract: Achieving useful fault-tolerant applications requires co-designing the quantum error-correcting code for footprint, logical instruction set, and hardware compatibility simultaneously. Recent breakthroughs in ultra-high-rate codes have the potential to reduce footprint of large scale quantum applications but their practical utility is limited without an addressable logical instruction set and effic… ▽ More
+
+Submitted 5 October, 2026; v1 submitted 7 August, 2026; originally announced August 2026.
+
+arXiv:2608.06875  [pdf, ps, other]  quant-ph cs.AR
+QCORE: A Quantum-Computing-Oriented,Resource-Efficient Runtime Architecture with Lifecycle Coordination
+
+Authors: Heyue Li, Shaolin Xiang, Tian Tian, Qichun Liu, Tiefu Li, Zhihua Wang, Yanshu Guo, Hanjun Jiang
+
+Abstract: As quantum processors scale, online calibration, quantum error correction (QEC), and measurement-driven feedback require continuous classical processing and parameter updates. Sharing on-chip resources reduces hardware cost, but computation completion, the last parameter read, and result consumption occur at different times. Their dependencies must be manage… ▽ More
+
+Submitted 9 November, 2026; v1 submitted 7 August, 2026; originally announced August 2026.
+
+Comments: 18 pages, 10 figures
+
+arXiv:2608.05992  [pdf, ps, other]  quant-ph
+Towards fault-tolerance with universal phase-error-transparent gates for high-spin cat codes
+
+Authors: Kelvin Onggadinata, Si Yan Koh, Arghya Maity, Kuan Eng Johnson Goh, Bent Weber, Kay Jin Lim, Hui Khoon Ng, Teck Seng Koh
+
+Abstract: High-dimensional nuclear spins offer a hardware-efficient route to quantum error correction (QEC), with the spin cat code providing intrinsic robustness against phase errors -- the dominant noise channel in donor-in-silicon architectures. However, realizing the full potential of this encoding requires gate operations that preserve its error-correcting proper… ▽ More
+
+Submitted 6 August, 2026; originally announced August 2026.
+
+Comments: 15+7 pages, 8 figures
+
+arXiv:2608.05821  [pdf, ps, other]  quant-ph cond-mat.supr-con
+Quantum error correction with global control
+
+Authors: Roberto Menta, Lindsay Bassman Oftelie, Ashkan Abedi, Francesco Cioni, Marco Polini, Seth Lloyd, Francesco Caravelli, Vittorio Giovannetti
+
+Abstract: …architectures cannot sustain without solving the so-called `wiring problem'. Global control sidesteps this bottleneck, but implementing quantum error correction (QEC) on previously proposed global architectures incurs extremely steep overhead costs, due to the need for separate correction procedures for the computational and auxiliary qubits that compris… ▽ More
+
+Submitted 6 August, 2026; originally announced August 2026.
+
+Comments: 7+9 pages, 3+2 figures
+
+arXiv:2608.05518  [pdf, ps, other]  quant-ph
+X-Z Round Scheduling for the Surface Code with Defects under Biased Noise
+
+Authors: Lakshika Rathi, Pau Escofet, Joshua Viszlai, Margaret Martonosi
+
+Abstract: Fault-tolerant Quantum Computing (FTQC) relies on Quantum Error Correction (QEC) codes that encode logical qubits across many physical qubits to detect and correct errors. The surface code is among the most widely studied codes due to its high error threshold, the existence of efficient decoders, and hardware-friendly properties: a planar, two-dimensional la… ▽ More
+
+Submitted 5 August, 2026; originally announced August 2026.
+
+arXiv:2608.03948  [pdf, ps, other]  quant-ph cs.DC
+Real-time decoding of quantum error correction codes using high-performance computing
+
+Authors: Lingling Lao, Qiang Wang, Yuanqi Liu, Yantong Liu, Haowen Wang, Yitao Chen, Yankang Zhao, Zhenwei Wu, Wei Zhang, Yong Dong, Yingwen Liu, Mingche Lai, Junjie Wu
+
+Abstract: Quantum error correction (QEC) is indispensable for building scalable fault-tolerant quantum computers. Effective QEC demands stringent real-time decoding: the decoder must process syndrome measurements and determine corrections within a time scale--typically on the order of microseconds, to avoid data backlog. Scaling… ▽ More
+
+Submitted 4 August, 2026; originally announced August 2026.
+
+Comments: 11 pages, 11 figures
+
+arXiv:2608.03944  [pdf, ps, other]  quant-ph
+Exact Tradeoff Between Quantum Error Correction and Quantum Darwinism: An Information-Theoretic No-Go Theorem
+
+Authors: Arghya Maity, Kelvin Onggadinata, Teck Seng Koh
+
+Abstract: Quantum error correction (QEC) and Quantum Darwinism describe opposing consequences of system-environment interactions: QEC seeks to preserve logical quantum information, whereas Quantum Darwinism explains the emergence of objective classical information through its proliferation into the environment. Despite their com… ▽ More
+
+Submitted 4 August, 2026; originally announced August 2026.
+
+Comments: 14 pages, 2 figures
+
+arXiv:2608.01939  [pdf, ps, other]  quant-ph
+Oraqle: An Empirical Analysis of Qubit Readout and Discriminators in Quantum Error Correction
+
+Authors: Emmanouil Giortamis, Aleksandra Świerkowska, Sandra Stankovic, Felix Gust, Benjamin Lienhard, Pramod Bhatotia
+
+Abstract: Quantum error correction (QEC) is the most promising route toward fault-tolerant quantum computing and, thus, useful quantum computers.… ▽ More
+
+Submitted 11 August, 2026; v1 submitted 3 August, 2026; originally announced August 2026.
+
+arXiv:2607.29443  [pdf, ps, other]  quant-ph
+Erasure surface code circuit without mid-circuit erasure checks
+
+Authors: Margaret Pavlovich, Ivan Rojkov, Chen Wang, Shruti Puri
+
+Abstract: Quantum error correction (QEC) codes can correct twice as many erasure errors as Pauli errors. Because of this scaling advantage, there is significant interest in developing qubits whose dominant error channel can be converted into erasures via mid-circuit erasure checks. However, such erasure checks come with hardware overhead in practice. End-of-the-line t… ▽ More
+
+Submitted 4 September, 2026; v1 submitted 31 July, 2026; originally announced July 2026.
+
+Comments: 10 pages main text (5 figures), 9 pages appendix. See also separate Supplementary Materials. v2: added missing funding acknowledgement. v3: updated results after fixing bug in simulation code. Minimal effect. v4: fixed analytical error in Sec. V.A, Table IV
+
+arXiv:2607.27930  [pdf, ps, other]  quant-ph
+Design of a Quantum Error Correction Decoder Exploiting Temporal Parallelism
+
+Authors: Leo Itoh, Takuya Kasamura, Hidetsugu Irie, Junichiro Kadomoto
+
+Abstract: In the pursuit of fault-tolerant quantum computing, low-latency quantum error correction (QEC) is essential to prevent rapid error accumulation within the syndrome measurement cycle. In this work, we propose a microarchitecture that implements the sandwich decoding method using the Union-Find algorithm by exploiting temporal parallelism, and we present an AS… ▽ More
+
+Submitted 30 July, 2026; originally announced July 2026.
+
+Comments: 11 pages, 11 figures, 2 tables. Accepted at IEEE International Conference on Quantum Computing and Engineering (QCE) 2026
+
+arXiv:2607.25865  [pdf, ps, other]  quant-ph cs.AI cs.MA
+OmniQEC: discovering practical quantum error-correcting codes by an AI scientist
+
+Authors: Ge Yan, Shanchuan Li, Pengyue Ma, Qixin Zhang, Pingchuan Ma, Jianping Wang, Min-Hsiu Hsieh, Yuxuan Du
+
+Abstract: Quantum error correction (QEC) is indispensable for scalable fault-tolerant quantum computing. However, discovering… ▽ More
+
+Submitted 28 July, 2026; originally announced July 2026.
+
+Comments: Comments are welcome
+
+arXiv:2607.22995  [pdf, ps, other]  quant-ph cs.IT
+Theory of approximate quantum error correction and the error-set model
+
+Authors: Dor Elimelech, Victor V. Albert, Alexander Barg
+
+Abstract: We develop a theory of approximate quantum error correction (QEC) based on the error-set model, complemented by general methods for code construction. Exact QEC has a powerful error-set structure: by the Knill-Laflamme conditions, a code correcting a given error set automatically protects against every channel whose Kr… ▽ More
+
+Submitted 4 October, 2026; v1 submitted 24 July, 2026; originally announced July 2026.
+
+Comments: 97 pages, 3 figures. v2: Corrected an indexing error inherited from the literature; results unchanged. v3: Added experimental data to support the theory
+
+arXiv:2607.22782  [pdf, ps, other]  math.AP math.DG
+Geometry of the Atomic Condition
+
+Authors: Jacek Jakimiuk, Sławomir Kolasiński, Maciej Leśniak
+
+Abstract: …in terms of convex geometry and study properties of the related convex sets. In the second part, we define a quantitative version QEC and prove it governs the validity of a Caccioppoli-type inequality and is stable under perturbations of class C1,1. Finally, for all k≥2 and n−k≥3 we construct strictly polyconvex integ… ▽ More
+
+Submitted 1 December, 2026; v1 submitted 24 July, 2026; originally announced July 2026.
+
+MSC Class: 49Q15; 52A21

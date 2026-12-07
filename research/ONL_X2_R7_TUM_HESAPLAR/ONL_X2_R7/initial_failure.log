@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/mnt/data/ONL_X2_R7/run.py", line 64, in <module>
+    words=[w for w in itertools.product(range(N),repeat=2)]; M=np.array([[f.val(u+v) for v in words] for u in words]);sv=np.linalg.svd(M,compute_uv=False); lower=np.linalg.norm(sv[k:]);assert ef+1e-8>=lower and err+1e-8>=ef
+                                                                                                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,1559 @@
+group,test,error,tolerance,passed,batch
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,8.673617379884035e-19,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,8.673617379884035e-19,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,8.673617379884035e-19,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,2.220446049250313e-16,1e-11,True,main
+jet,potential value,3.469446951953614e-18,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,1.1102230246251563e-16,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,6.938893903907228e-18,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,4.77048955893622e-17,1e-12,True,main
+jet,aux constraint derivative,1.1102230246251563e-16,1e-12,True,main
+jet,effective Hessian,8.881784197001252e-16,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,2.220446049250313e-16,1e-11,True,main
+jet,potential value,1.734723475976807e-18,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,1.3877787807814457e-17,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,8.933825901280557e-17,1e-12,True,main
+jet,aux constraint derivative,2.220446049250313e-16,1e-12,True,main
+jet,effective Hessian,4.440892098500626e-16,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,1.3877787807814457e-17,1e-12,True,main
+jet,effective Hessian,2.220446049250313e-16,1e-11,True,main
+jet,potential value,3.903127820947816e-17,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,4.440892098500626e-16,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,1.1102230246251563e-16,1e-11,True,main
+jet,potential value,5.117434254131581e-17,1e-12,True,main
+jet,aux constraint derivative,2.220446049250313e-16,1e-12,True,main
+jet,effective Hessian,1.1102230246251563e-16,1e-11,True,main
+jet,potential value,5.551115123125783e-17,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,4.440892098500626e-16,1e-12,True,main
+jet,aux constraint derivative,2.775557561562892e-17,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,8.673617379884034e-17,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,0.0,1e-11,True,main
+jet,potential value,0.0,1e-12,True,main
+jet,aux constraint derivative,0.0,1e-12,True,main
+jet,effective Hessian,1.7763568394002505e-15,1e-11,True,main
+jet,potential value,4.440892098500626e-16,1e-12,True,main
+jet,GR tangent finite difference,0.0,1e-06,True,main
+GR,old H final,2.3638035973050364e-12,1e-08,True,main
+jet,GR tangent finite difference,0.0,1e-06,True,main
+GR,old H final,2.3638035973050364e-12,1e-08,True,main
+jet,GR tangent finite difference,0.0,1e-06,True,main
+GR,old H final,2.3638035973050364e-12,1e-08,True,main
+jet,GR tangent finite difference,2.5110042517484388e-11,1e-06,True,main
+GR,old H final,6.43013420287275e-13,1e-08,True,main
+jet,GR tangent finite difference,5.5950643423896545e-11,1e-06,True,main
+GR,old H final,8.647804694561502e-13,1e-08,True,main
+jet,GR tangent finite difference,1.4928549715853556e-11,1e-06,True,main
+GR,old H final,3.7694847243585627e-13,1e-08,True,main
+jet,GR tangent finite difference,3.1487997279033836e-10,1e-06,True,main
+GR,old H final,1.1682599332374366e-12,1e-08,True,main
+jet,GR tangent finite difference,1.0172983289091776e-10,1e-06,True,main
+GR,old H final,2.229050277691158e-13,1e-08,True,main
+jet,GR tangent finite difference,1.0348293055795209e-10,1e-06,True,main
+GR,old H final,6.907252547705411e-13,1e-08,True,main
+jet,GR tangent finite difference,2.032015552350108e-09,1e-06,True,main
+GR,old H final,2.0400625633243408e-12,1e-08,True,main
+jet,GR tangent finite difference,5.315263507110757e-11,1e-06,True,main
+GR,old H final,4.991229651807316e-12,1e-08,True,main
+GR,bounce root scaled,8.873935306498488e-16,1e-10,True,main
+GR,turn root,0.0,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,8.873935306498488e-16,1e-10,True,main
+GR,turn root,1.3322676295501878e-15,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,8.873935306498488e-16,1e-10,True,main
+GR,turn root,7.771561172376097e-16,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,8.873935306498488e-16,1e-10,True,main
+GR,turn root,4.440892098500626e-16,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,1.9376452722408173e-15,1e-10,True,main
+GR,turn root,1.1102230246251563e-16,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,1.9376452722408173e-15,1e-10,True,main
+GR,turn root,1.3322676295501878e-15,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,1.9376452722408173e-15,1e-10,True,main
+GR,turn root,1.1102230246251563e-16,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,1.9376452722408173e-15,1e-10,True,main
+GR,turn root,4.440892098500626e-16,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,4.564697164764545e-15,1e-10,True,main
+GR,turn root,1.1102230246251563e-16,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,4.564697164764545e-15,1e-10,True,main
+GR,turn root,1.3322676295501878e-15,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,4.564697164764545e-15,1e-10,True,main
+GR,turn root,1.1102230246251563e-16,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+GR,bounce root scaled,4.564697164764545e-15,1e-10,True,main
+GR,turn root,4.440892098500626e-16,1e-10,True,main
+GR,bounce requires NEC violation,0.0,1e-10,True,main
+GR,turn Hdot negative,0.0,1e-10,True,main
+geometry,phase fraction,0.0,1e-12,True,main
+geometry,phase fraction,0.0,1e-12,True,main
+geometry,phase fraction,5.551115123125783e-17,1e-12,True,main
+geometry,phase fraction,2.775557561562892e-17,1e-12,True,main
+geometry,phase fraction,5.551115123125783e-17,1e-12,True,main
+geometry,phase fraction,2.775557561562892e-17,1e-12,True,main
+geometry,phase fraction,5.551115123125783e-17,1e-12,True,main
+geometry,phase fraction,1.7347234759768068e-17,1e-12,True,main
+geometry,phase fraction,1.2468324983583301e-18,1e-12,True,main
+geometry,phase fraction,2.723740321014609e-20,1e-12,True,main
+geometry,phase fraction,3.1727745794273914e-23,1e-12,True,main
+spectral,positive spectral formula,1.506487023868994e-14,1e-12,True,main
+spectral,Schur identity,7.899870978825212e-15,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.8189885031461047e-16,1e-12,True,main
+spectral,Schur identity,9.458740216359744e-15,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.435157017788043e-16,1e-12,True,main
+spectral,Schur identity,2.870314035576086e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.599190537061262e-16,1e-12,True,main
+spectral,Schur identity,1.599190537061262e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.2169373048002103e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.6872188429421554e-13,1e-12,True,main
+spectral,Schur identity,1.3521639603415177e-13,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.0768309595583829e-13,1e-12,True,main
+spectral,Schur identity,1.304202361492163e-13,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.2892340660388552e-15,1e-12,True,main
+spectral,Schur identity,2.8649645911974563e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.722289837454059e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.2650327714e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.9986234889302063e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.03653655456301e-12,1e-12,False,main
+spectral,Schur identity,1.4954639408264625e-13,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.0367980420139632e-14,1e-12,True,main
+spectral,Schur identity,6.493629842087453e-14,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.4278269991449147e-15,1e-12,True,main
+spectral,Schur identity,2.570870249358686e-15,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.068990525524555e-16,1e-12,True,main
+spectral,Schur identity,3.068990525524555e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.999289622744981e-16,1e-12,True,main
+spectral,Schur identity,1.999289622744981e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.66555658154266e-16,1e-12,True,main
+spectral,Schur identity,1.66555658154266e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.8424551601318914e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,1.4352963121666558e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.4210158172965203e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,5.325149592485662e-16,1e-12,True,main
+spectral,Schur identity,1.7750498641618875e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.4573004525257846e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.2316582025683097e-16,1e-12,True,main
+spectral,Schur identity,1.1158291012841549e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.5582096440700717e-15,1e-12,True,main
+spectral,Schur identity,8.52736548023357e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.1482368336373817e-15,1e-12,True,main
+spectral,Schur identity,4.3058881261401814e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,5.678713824807454e-16,1e-12,True,main
+spectral,Schur identity,8.518070737211181e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,6.999823758341248e-16,1e-12,True,main
+spectral,Schur identity,1.749955939585312e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.2204460492503126e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,9.522224785975104e-15,1e-12,True,main
+spectral,Schur identity,3.5530689499907105e-15,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.7270616699510625e-15,1e-12,True,main
+spectral,Schur identity,1.1482364926109737e-15,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.4175679332243583e-16,1e-12,True,main
+spectral,Schur identity,8.505407599346149e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.026212753917742e-15,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.0872192862952947e-16,1e-12,True,main
+spectral,Schur identity,2.0872192862952947e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.796216757085332e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.2009950210820647e-16,1e-12,True,main
+spectral,Schur identity,1.6004975105410323e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.5526788516886607e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.196135335682087e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.5077048520553112e-16,1e-12,True,main
+spectral,Schur identity,1.5077048520553112e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.4092938865083344e-16,1e-12,True,main
+spectral,Schur identity,1.2046469432541672e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,1.5987389190250663e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,1.7760050855706659e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.5855207055527555e-16,1e-12,True,main
+spectral,Schur identity,1.5855207055527555e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,5.861977570020828e-16,1e-12,True,main
+spectral,Schur identity,1.465494392505207e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.3964831775156204e-16,1e-12,True,main
+spectral,Schur identity,2.1982415887578102e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.4388650271177617e-15,1e-12,True,main
+spectral,Schur identity,3.1974778380394707e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.600497423490664e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,1.77547745482629e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.697160092074656e-16,1e-12,True,main
+spectral,Schur identity,1.5657200306915516e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.398881011027697e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.8651746813702627e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,2.1325252674841095e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.1106627604460264e-16,1e-12,True,main
+spectral,Schur identity,1.1106627604460264e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.265050534964843e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.1334045463579086e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.1105791753776103e-16,1e-12,True,main
+spectral,Schur identity,1.1105791753776103e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.4593382567613215e-16,1e-12,True,main
+spectral,Schur identity,1.4593382567613215e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.2641445929803015e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.2657652703751409e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.1334045197152199e-16,1e-12,True,main
+spectral,Schur identity,2.1334045197152199e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.441789070766067e-16,1e-12,True,main
+spectral,Schur identity,1.1104472676915167e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.34831375799216e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.130917830025282e-16,1e-12,True,main
+spectral,Schur identity,2.065458915012641e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.1984636333627352e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.110227465517211e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.110667113395358e-16,1e-12,True,main
+spectral,Schur identity,1.110667113395358e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.2182475878154115e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.7645652543883853e-16,1e-12,True,main
+spectral,Schur identity,1.3822826271941924e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.440909862065467e-16,1e-12,True,main
+spectral,Schur identity,2.220454931032733e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.442668419816441e-16,1e-12,True,main
+spectral,Schur identity,1.1106671049541103e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.309088014305533e-16,1e-12,True,main
+spectral,Schur identity,1.1545440071527663e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.503303088536478e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.3520742565306136e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.8302694349567903e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.330682396545102e-16,1e-12,True,main
+spectral,Schur identity,2.220454931030068e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,2.221334183265532e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.1544120994666727e-16,1e-12,True,main
+spectral,Schur identity,1.1544120994666727e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.9868055022117515e-16,1e-12,True,main
+spectral,Schur identity,1.4934027511058758e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,2.1094237467877976e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.1974511927045597e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.1983304884608543e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.286251446112504e-16,1e-12,True,main
+spectral,Schur identity,1.643125723056252e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.9980747005156912e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.35337285932524e-16,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.504407159902959e-16,1e-12,True,main
+spectral,Schur identity,1.504407159902959e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,3.197451192702872e-16,1e-12,True,main
+spectral,Schur identity,1.5987255963514358e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,0.0,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,1.332267629550188e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,1.398881011027697e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.598725596350103e-16,1e-12,True,main
+spectral,Schur identity,1.598725596350103e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,1.5991652224678354e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,4.928730690905225e-16,1e-12,True,main
+spectral,Schur identity,1.642910230301741e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,1.9819008819409446e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,0.0,1e-12,True,main
+spectral,Schur identity,2.597921877622866e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,positive spectral formula,1.2323475573339236e-16,1e-12,True,main
+spectral,Schur identity,1.2323475573339236e-16,1e-12,True,main
+spectral,positive eigenvalues,0.0,1e-10,True,main
+spectral,old Wilson matrix,1.734723475976807e-18,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,1.734723475976807e-18,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,1.734723475976807e-18,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,1.734723475976807e-18,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,4.336808689942019e-19,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,0.0,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,0.0,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,0.0,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,4.336808689942019e-19,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,0.0,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,0.0,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,0.0,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,4.336808689942019e-19,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,0.0,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,0.0,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,old Wilson matrix,0.0,1e-12,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+spectral,Wilson PSD,0.0,1e-10,True,main
+spectral,Cauchy Schwarz,0.0,1e-10,True,main
+dynamics,spectral leakage bound,1.1045309632196076e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.0283777520973456e-17,1e-12,True,main
+dynamics,transport probability,1.1085967213664284e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0744717078609164e-16,1e-12,True,main
+dynamics,transport probability,1.1045309632196076e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.228298960349238e-17,1e-12,True,main
+dynamics,transport probability,6.7085009422540595e-18,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.679684432044192e-17,1e-12,True,main
+dynamics,transport probability,1.1993986533120893e-17,1e-12,True,main
+dynamics,spectral leakage bound,1.1275702593849246e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.2693682333376827e-16,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.3373111163918275e-17,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.8652470102365907e-17,1e-12,True,main
+dynamics,transport probability,1.9255430583342559e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.433886909157561e-17,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,spectral leakage bound,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.157572440426154e-16,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.721066814637484e-17,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.0353843561792e-17,1e-12,True,main
+dynamics,transport probability,3.3306690738754696e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.5720442741796e-18,1e-12,True,main
+dynamics,transport probability,5.8841820305133305e-15,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.503080783868582e-18,1e-12,True,main
+dynamics,transport probability,3.677613769070831e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0102154770340864e-15,1e-12,True,main
+dynamics,transport probability,3.05311331771918e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.545497288210232e-17,1e-12,True,main
+dynamics,transport probability,2.983724378680108e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.235269577555126e-17,1e-12,True,main
+dynamics,transport probability,2.5673907444456745e-16,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.028379510554792e-17,1e-12,True,main
+dynamics,transport probability,5.622943517052946e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0744017857310548e-16,1e-12,True,main
+dynamics,transport probability,5.622943517052946e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.224772467008665e-17,1e-12,True,main
+dynamics,transport probability,6.053913880615934e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.679684432044192e-17,1e-12,True,main
+dynamics,transport probability,5.5362073432541064e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.686835007912808e-17,1e-12,True,main
+dynamics,transport probability,1.3877787807814457e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,7.183241006703524e-17,1e-12,True,main
+dynamics,transport probability,1.7347234759768068e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.8670812365488986e-17,1e-12,True,main
+dynamics,transport probability,1.006139616066548e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.433886909157561e-17,1e-12,True,main
+dynamics,transport probability,2.0816681711721685e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.345411938675665e-17,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.370808858562312e-17,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.03538849225256e-17,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.5720442741796e-18,1e-12,True,main
+dynamics,transport probability,5.9952043329758445e-15,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,7.735626002604654e-18,1e-12,True,main
+dynamics,transport probability,5.342948306008566e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,9.560648935747466e-16,1e-12,True,main
+dynamics,transport probability,4.926614671774132e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.544911917353187e-17,1e-12,True,main
+dynamics,transport probability,4.649058915617843e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.2352695775551277e-17,1e-12,True,main
+dynamics,transport probability,4.232725281383409e-16,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.028751919732972e-17,1e-12,True,main
+dynamics,transport probability,7.056800890165027e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0744377655096711e-16,1e-12,True,main
+dynamics,transport probability,7.056800890165027e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.139247222644194e-17,1e-12,True,main
+dynamics,transport probability,6.646159317336142e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.679684432044192e-17,1e-12,True,main
+dynamics,transport probability,7.13811605310144e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.2055944244895176e-16,1e-12,True,main
+dynamics,transport probability,6.071532165918825e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,7.048796915773586e-17,1e-12,True,main
+dynamics,transport probability,6.071532165918825e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.859917699069717e-17,1e-12,True,main
+dynamics,transport probability,1.908195823574488e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.433886909157561e-17,1e-12,True,main
+dynamics,transport probability,5.724587470723462e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.2589376232303052e-16,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.721434366486834e-17,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.0353404253293405e-17,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.5720442741796e-18,1e-12,True,main
+dynamics,transport probability,5.6621374255882976e-15,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.5129253730951892e-18,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,9.538918481420638e-16,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.545451843302717e-17,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.235269577555126e-17,1e-12,True,main
+dynamics,transport probability,8.326672684688674e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.028769358523236e-17,1e-12,True,main
+dynamics,transport probability,1.943432394180267e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0744717814143972e-16,1e-12,True,main
+dynamics,transport probability,1.940721888749053e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.92981533840231e-17,1e-12,True,main
+dynamics,transport probability,2.294442847522449e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.679684432044192e-17,1e-12,True,main
+dynamics,transport probability,1.872959252968709e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.676453096677662e-17,1e-12,True,main
+dynamics,transport probability,1.1622647289044608e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.3944737006404434e-17,1e-12,True,main
+dynamics,transport probability,1.1969591984239971e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.8378164408012746e-17,1e-12,True,main
+dynamics,transport probability,5.030698080332741e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.433886909157561e-17,1e-12,True,main
+dynamics,transport probability,1.1969591984239971e-16,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.1611222456423612e-16,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.760781693719595e-17,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.0353302866032094e-17,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.5720442741796e-18,1e-12,True,main
+dynamics,transport probability,4.551914400963142e-15,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.103647099285679e-18,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.451328787705815e-16,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.543913082065753e-17,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.235269577555126e-17,1e-12,True,main
+dynamics,transport probability,2.220446049250313e-16,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.0285649507541926e-17,1e-12,True,main
+dynamics,transport probability,1.7774139365184238e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.2093959984115484e-16,1e-12,True,main
+dynamics,transport probability,1.77470343108721e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.435517194487802e-17,1e-12,True,main
+dynamics,transport probability,1.991543865584311e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.679684432044192e-17,1e-12,True,main
+dynamics,transport probability,1.7306577178299865e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.2050690482367844e-16,1e-12,True,main
+dynamics,transport probability,5.724587470723462e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.909041262864769e-17,1e-12,True,main
+dynamics,transport probability,5.724587470723462e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.7918491029080317e-17,1e-12,True,main
+dynamics,transport probability,9.887923813067799e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.433886909157561e-17,1e-12,True,main
+dynamics,transport probability,5.724587470723462e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.940083627026963e-17,1e-12,True,main
+dynamics,transport probability,5.551115123125783e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.125748930010667e-17,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.0353308994998077e-17,1e-12,True,main
+dynamics,transport probability,5.551115123125783e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.5720442741796e-18,1e-12,True,main
+dynamics,transport probability,2.997602166487923e-15,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.586271439650164e-18,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.7296492969034645e-16,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.541277620924197e-17,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.235269577555126e-17,1e-12,True,main
+dynamics,transport probability,1.1102230246251563e-16,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.0285416875525504e-17,1e-12,True,main
+dynamics,transport probability,3.835365185167472e-18,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0744194010556593e-16,1e-12,True,main
+dynamics,transport probability,3.8285889215894375e-18,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.8932460910294106e-17,1e-12,True,main
+dynamics,transport probability,4.712891318522927e-18,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.679684432044192e-17,1e-12,True,main
+dynamics,transport probability,3.6557942003495595e-18,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.6842791941368615e-17,1e-12,True,main
+dynamics,transport probability,3.079134169858833e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.192856461725133e-17,1e-12,True,main
+dynamics,transport probability,3.165870343657673e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.7454805546050756e-17,1e-12,True,main
+dynamics,transport probability,1.474514954580286e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.433886909157561e-17,1e-12,True,main
+dynamics,transport probability,3.165870343657673e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.247461215207295e-17,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.382405748814044e-17,1e-12,True,main
+dynamics,transport probability,8.326672684688674e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.035311611532371e-17,1e-12,True,main
+dynamics,transport probability,8.326672684688674e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.5720442741796e-18,1e-12,True,main
+dynamics,transport probability,1.2490009027033013e-15,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.3075466386041733e-18,1e-12,True,main
+dynamics,transport probability,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.2314536536736994e-16,1e-12,True,main
+dynamics,transport probability,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.539215606829964e-17,1e-12,True,main
+dynamics,transport probability,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.235269577555126e-17,1e-12,True,main
+dynamics,transport probability,0.0,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.0283843375443664e-17,1e-12,True,main
+dynamics,transport probability,3.7162723527835167e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0744050095194402e-16,1e-12,True,main
+dynamics,transport probability,3.716018242899341e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.61524036675355e-17,1e-12,True,main
+dynamics,transport probability,3.7419374510853226e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.679684432044192e-17,1e-12,True,main
+dynamics,transport probability,3.711020748510541e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.4379477802502985e-17,1e-12,True,main
+dynamics,transport probability,1.4203048459560108e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.5128400781723234e-17,1e-12,True,main
+dynamics,transport probability,1.4203048459560108e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.723219768882691e-17,1e-12,True,main
+dynamics,transport probability,1.919037845299343e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.433886909157561e-17,1e-12,True,main
+dynamics,transport probability,1.4203048459560108e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.082777624931747e-17,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.2812076742259127e-17,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.0353254087336376e-17,1e-12,True,main
+dynamics,transport probability,4.163336342344337e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.5720442741796e-18,1e-12,True,main
+dynamics,transport probability,3.8857805861880484e-16,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.7528834195068543e-18,1e-12,True,main
+dynamics,transport probability,8.326672684688674e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.39651402709287e-16,1e-12,True,main
+dynamics,transport probability,8.326672684688674e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.53813879668896e-17,1e-12,True,main
+dynamics,transport probability,8.326672684688674e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.235269577555126e-17,1e-12,True,main
+dynamics,transport probability,8.326672684688674e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.028433433782088e-17,1e-12,True,main
+dynamics,transport probability,9.675509125720103e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0766621006023087e-16,1e-12,True,main
+dynamics,transport probability,9.675509125720103e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.515410126189709e-17,1e-12,True,main
+dynamics,transport probability,9.671189257689105e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.679684432044192e-17,1e-12,True,main
+dynamics,transport probability,9.676377334491039e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.6802090418887153e-17,1e-12,True,main
+dynamics,transport probability,5.654114329511906e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.2686984079180745e-17,1e-12,True,main
+dynamics,transport probability,5.654114329511906e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.7155180769181438e-17,1e-12,True,main
+dynamics,transport probability,5.734074239732712e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.433886909157561e-17,1e-12,True,main
+dynamics,transport probability,5.651403824080692e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.282338200021224e-17,1e-12,True,main
+dynamics,transport probability,1.214306433183765e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.8543363346168978e-17,1e-12,True,main
+dynamics,transport probability,1.214306433183765e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.03530329828848e-17,1e-12,True,main
+dynamics,transport probability,1.1969591984239971e-16,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.5720442741796e-18,1e-12,True,main
+dynamics,transport probability,6.071532165918825e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.5321560449607365e-18,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0131233274498322e-16,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.53773144191542e-17,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.2352695775551246e-17,1e-12,True,main
+dynamics,transport probability,2.775557561562892e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,5.02839515525241e-17,1e-12,True,main
+dynamics,transport probability,5.5370277409856365e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.0744024215886831e-16,1e-12,True,main
+dynamics,transport probability,5.5370284027301265e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.4951108045011266e-17,1e-12,True,main
+dynamics,transport probability,5.5369843967215393e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.679684432044192e-17,1e-12,True,main
+dynamics,transport probability,5.537036674536253e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.689755512024287e-17,1e-12,True,main
+dynamics,transport probability,3.029265105089236e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.3918685018785844e-17,1e-12,True,main
+dynamics,transport probability,3.029222753441873e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.7139975828519618e-17,1e-12,True,main
+dynamics,transport probability,3.030048610565446e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.433886909157561e-17,1e-12,True,main
+dynamics,transport probability,3.02918040179451e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.8661673150065736e-17,1e-12,True,main
+dynamics,transport probability,2.9693586998946747e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,1.8103714308094162e-17,1e-12,True,main
+dynamics,transport probability,2.9693586998946747e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,3.035310634671232e-17,1e-12,True,main
+dynamics,transport probability,2.9693586998946747e-17,1e-12,True,main
+dynamics,rotating projector algebra scaled,8.5720442741796e-18,1e-12,True,main
+dynamics,transport probability,2.907017074976759e-17,1e-12,True,main
+dynamics,spectral leakage bound,0.0,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.79498140624774e-18,1e-12,True,main
+dynamics,transport probability,7.480994990149979e-18,1e-12,True,main
+dynamics,rotating projector algebra scaled,2.2209535955574876e-17,1e-12,True,main
+dynamics,transport probability,7.480994990149979e-18,1e-12,True,main
+dynamics,rotating projector algebra scaled,6.53764974308964e-17,1e-12,True,main
+dynamics,transport probability,7.480994990149979e-18,1e-12,True,main
+dynamics,rotating projector algebra scaled,4.235269577555126e-17,1e-12,True,main
+dynamics,transport probability,7.480994990149979e-18,1e-12,True,main
+probability,density trace,0.0,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,0.0,1e-10,True,main
+probability,density trace,3.3306690738754696e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,0.0,1e-10,True,main
+probability,density trace,1.1102230246251563e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,0.0,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,0.0,1e-10,True,main
+probability,density trace,6.661338147750939e-16,1e-10,True,main
+probability,density positive,3.173420984235714e-13,1e-10,True,main
+probability,noise energy ledger,1.908195823574488e-17,1e-10,True,main
+probability,density trace,3.3306690738754696e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,2.6879542365365372e-17,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,3.7048414293449545e-18,1e-10,True,main
+probability,density trace,1.1102230246251563e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,2.328184523966976e-17,1e-10,True,main
+probability,density trace,4.440892098500626e-16,1e-10,True,main
+probability,density positive,9.20229340697638e-13,1e-10,True,main
+probability,noise energy ledger,1.3877787807814457e-17,1e-10,True,main
+probability,density trace,1.1102230246251563e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,1.416731522515749e-17,1e-10,True,main
+probability,density trace,1.1102230246251563e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,1.9905960961168665e-17,1e-10,True,main
+probability,density trace,4.440892098500626e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,8.811714209676306e-17,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,1.4235353661130914e-12,1e-10,True,main
+probability,noise energy ledger,2.775557561562892e-17,1e-10,True,main
+probability,density trace,0.0,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,2.7788688510979256e-17,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,8.199975367095551e-19,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,4.620866736606226e-17,1e-10,True,main
+probability,density trace,4.440892098500626e-16,1e-10,True,main
+probability,density positive,2.0017183322244278e-12,1e-10,True,main
+probability,noise energy ledger,0.0,1e-10,True,main
+probability,density trace,0.0,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,3.438546483034902e-19,1e-10,True,main
+probability,density trace,0.0,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,6.8348423157625125e-19,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,5.720947510119697e-17,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,2.3904485207432964e-12,1e-10,True,main
+probability,noise energy ledger,0.0,1e-10,True,main
+probability,density trace,6.661338147750939e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,2.97403051946542e-19,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,2.983229933242707e-18,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,3.333666100034967e-17,1e-10,True,main
+probability,density trace,0.0,1e-10,True,main
+probability,density positive,9.843529163129377e-13,1e-10,True,main
+probability,noise energy ledger,0.0,1e-10,True,main
+probability,density trace,1.1102230246251563e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,8.254980259408372e-20,1e-10,True,main
+probability,density trace,1.1102230246251563e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,3.7294131444849625e-18,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,1.032098768589463e-18,1e-10,True,main
+probability,density trace,0.0,1e-10,True,main
+probability,density positive,3.864031218831855e-13,1e-10,True,main
+probability,noise energy ledger,0.0,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,1.7597107209638334e-20,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,9.553067589110837e-19,1e-10,True,main
+probability,density trace,1.1102230246251563e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,2.617456179533504e-19,1e-10,True,main
+probability,density trace,0.0,1e-10,True,main
+probability,density positive,3.695336312527818e-13,1e-10,True,main
+probability,noise energy ledger,0.0,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,1.7621632594485642e-23,1e-10,True,main
+probability,density trace,2.220446049250313e-16,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,1.1173992687964001e-20,1e-10,True,main
+probability,density trace,0.0,1e-10,True,main
+probability,density positive,0.0,1e-10,True,main
+probability,noise energy ledger,1.2541633636830454e-21,1e-10,True,main
+Fock,norm conservation,6.179501355063621e-12,1e-08,True,main
+Fock,Friedmann constraint,2.373484742079768e-11,1e-08,True,main
+Fock,continuity equation,2.3549384664534042e-11,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,8.548717289613705e-13,1e-08,True,main
+Fock,Friedmann constraint,7.808420576793651e-12,1e-08,True,main
+Fock,continuity equation,9.227951736079376e-12,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,2.220446049250313e-15,1e-08,True,main
+Fock,Friedmann constraint,6.222800053024002e-14,1e-08,True,main
+Fock,continuity equation,6.283862319378386e-14,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,5.848099782213012e-12,1e-08,True,main
+Fock,Friedmann constraint,2.1240842418279726e-11,1e-08,True,main
+Fock,continuity equation,2.095146278691118e-11,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,3.7125857943465245e-13,1e-08,True,main
+Fock,Friedmann constraint,1.3870460335851929e-11,1e-08,True,main
+Fock,continuity equation,1.6008083747465207e-11,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,1.5543122344752194e-15,1e-08,True,main
+Fock,Friedmann constraint,9.992007221626409e-16,1e-08,True,main
+Fock,continuity equation,2.4424906541753444e-15,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,6.159517340620369e-12,1e-08,True,main
+Fock,Friedmann constraint,2.0906998354774945e-11,1e-08,True,main
+Fock,continuity equation,2.3016699657318892e-11,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,8.437694987151191e-15,1e-08,True,main
+Fock,Friedmann constraint,6.217248937900878e-14,1e-08,True,main
+Fock,continuity equation,1.1013412404281553e-13,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,9.103828801926284e-15,1e-08,True,main
+Fock,Friedmann constraint,1.887379141862766e-15,1e-08,True,main
+Fock,continuity equation,2.886579864025407e-15,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,4.179767643108789e-12,1e-08,True,main
+Fock,Friedmann constraint,2.0495827257605012e-11,1e-08,True,main
+Fock,continuity equation,2.3776536295372352e-11,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,1.7763568394002505e-15,1e-08,True,main
+Fock,Friedmann constraint,3.1086244689504387e-15,1e-08,True,main
+Fock,continuity equation,1.3322676295501878e-15,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,1.3100631690576847e-14,1e-08,True,main
+Fock,Friedmann constraint,3.3306690738754696e-15,1e-08,True,main
+Fock,continuity equation,1.5543122344752194e-15,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,3.196554132500751e-12,1e-08,True,main
+Fock,Friedmann constraint,2.669975351921039e-11,1e-08,True,main
+Fock,continuity equation,3.030353745714365e-11,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,6.3282712403633915e-15,1e-08,True,main
+Fock,Friedmann constraint,6.661338147750939e-15,1e-08,True,main
+Fock,continuity equation,6.217248937900877e-15,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+Fock,norm conservation,2.5091040356528535e-14,1e-08,True,main
+Fock,Friedmann constraint,4.3853809472693675e-15,1e-08,True,main
+Fock,continuity equation,3.3306690738754696e-15,1e-08,True,main
+Fock,NEC nonnegative,0.0,1e-10,True,main
+limits,barrier archived log10,2.3592239273284576e-16,1e-11,True,main
+limits,barrier archived log10,1.1102230246251563e-16,1e-11,True,main
+limits,barrier archived log10,4.440892098500626e-16,1e-11,True,main
+limits,barrier archived log10,0.0,1e-11,True,main
+limits,barrier archived log10,1.7763568394002505e-15,1e-11,True,main
+limits,barrier archived log10,1.4210854715202004e-14,1e-11,True,main
+limits,barrier archived log10,5.684341886080803e-14,1e-11,True,main
+limits,barrier archived log10,9.020562075079396e-17,1e-11,True,main
+limits,barrier archived log10,1.1102230246251563e-16,1e-11,True,main
+limits,barrier archived log10,0.0,1e-11,True,main
+limits,barrier archived log10,0.0,1e-11,True,main
+limits,barrier archived log10,1.7763568394002505e-15,1e-11,True,main
+limits,barrier archived log10,1.4210854715202004e-14,1e-11,True,main
+limits,barrier archived log10,5.684341886080803e-14,1e-11,True,main
+limits,barrier archived log10,1.9775847626135598e-16,1e-11,True,main
+limits,barrier archived log10,1.1102230246251563e-16,1e-11,True,main
+limits,barrier archived log10,0.0,1e-11,True,main
+limits,barrier archived log10,0.0,1e-11,True,main
+limits,barrier archived log10,1.7763568394002505e-15,1e-11,True,main
+limits,barrier archived log10,0.0,1e-11,True,main
+limits,barrier archived log10,0.0,1e-11,True,main
+jet,loop archived,1.1404899993189567e-16,1e-09,True,main
+jet,loop archived,1.195890561114794e-16,1e-09,True,main
+jet,loop archived,1.2247142660559755e-16,1e-09,True,main
+jet,loop archived,1.9613054075998287e-16,1e-09,True,main
+jet,loop archived,1.5830859256533741e-16,1e-09,True,main
+jet,loop archived,1.3745760028250522e-16,1e-09,True,main
+jet,loop archived,1.0176340611600982e-15,1e-09,True,main
+jet,loop archived,1.4353612347515801e-15,1e-09,True,main
+jet,loop archived,2.4619858692126097e-16,1e-09,True,main
+jet,loop archived,1.4598271991282647e-16,1e-09,True,main
+jet,loop archived,1.5307399182269363e-16,1e-09,True,main
+jet,loop archived,3.135268521103298e-16,1e-09,True,main
+jet,loop archived,1.2552354608638903e-16,1e-09,True,main
+jet,loop archived,0.0,1e-09,True,main
+jet,loop archived,3.518914567232134e-16,1e-09,True,main
+jet,loop archived,1.3025715982849256e-15,1e-09,True,main
+jet,loop archived,1.492775684141643e-15,1e-09,True,main
+jet,loop archived,3.1513419125921403e-16,1e-09,True,main
+jet,loop archived,0.0,1e-09,True,main
+jet,loop archived,1.9593470953304784e-16,1e-09,True,main
+jet,loop archived,0.0,1e-09,True,main
+jet,loop archived,0.0,1e-09,True,main
+jet,loop archived,1.2968639902952438e-16,1e-09,True,main
+jet,loop archived,1.497650039813996e-13,1e-09,True,main
+jet,loop archived,2.028538169062391e-14,1e-09,True,main
+jet,loop archived,2.9984122049466607e-14,1e-09,True,main
+jet,loop archived,6.050576472176911e-15,1e-09,True,main
+jet,loop archived,0.0,1e-09,True,main
+jet,loop archived,1.7416418625159807e-16,1e-09,True,main
+jet,loop archived,1.7836194253387652e-16,1e-09,True,main
+jet,loop archived,1.4281790132495818e-16,1e-09,True,main
+jet,loop archived,1.7983180665427383e-14,1e-09,True,main
+jet,loop archived,1.121047983018664e-14,1e-09,True,main
+jet,loop archived,1.1115277638698037e-15,1e-09,True,main
+jet,loop archived,2.612995385574432e-16,1e-09,True,main
+jet,loop archived,1.792763399163529e-16,1e-09,True,main
+geometry,one origin blowdown,0.0,1e-10,True,main
+geometry,polar norm,0.0,1e-10,True,main
+Lie,orthogonal transformation,5.98648700672977e-16,1e-11,True,main
+symplectic,cotangent lift,1.5722040502305978e-16,1e-10,True,main
+tensor,wedge norm identity,2.324529457808921e-16,1e-11,True,main
+algebra,source representation product,0.0,1e-10,True,main
+category,source morphism covariance,1.197297401345954e-15,1e-10,True,main
+operator,conditional expectation,0.0,1e-10,True,main
+operator,projection defect,2.775557561562892e-17,1e-10,True,main
+operator,PSD defect,0.0,1e-10,True,main
+NCG,two sector Connes norm,1.1102230246251563e-16,1e-10,True,main
+geometry,one origin blowdown,0.0,1e-10,True,main
+geometry,polar norm,0.0,1e-10,True,main
+Lie,orthogonal transformation,6.615874588790384e-16,1e-11,True,main
+symplectic,cotangent lift,3.850599250733783e-16,1e-10,True,main
+tensor,wedge norm identity,1.9835209834517012e-16,1e-11,True,main
+algebra,source representation product,0.0,1e-10,True,main
+category,source morphism covariance,1.332828294578036e-15,1e-10,True,main
+operator,conditional expectation,0.0,1e-10,True,main
+operator,projection defect,4.996003610813204e-16,1e-10,True,main
+operator,PSD defect,0.0,1e-10,True,main
+NCG,two sector Connes norm,0.0,1e-10,True,main
+geometry,one origin blowdown,0.0,1e-10,True,main
+geometry,polar norm,0.0,1e-10,True,main
+Lie,orthogonal transformation,1.170789201570377e-15,1e-11,True,main
+symplectic,cotangent lift,1.5918277132612638e-16,1e-10,True,main
+tensor,wedge norm identity,1.525116182305475e-16,1e-11,True,main
+algebra,source representation product,0.0,1e-10,True,main
+category,source morphism covariance,2.4005188681553068e-15,1e-10,True,main
+operator,conditional expectation,0.0,1e-10,True,main
+operator,projection defect,4.440892098500626e-16,1e-10,True,main
+operator,PSD defect,0.0,1e-10,True,main
+NCG,two sector Connes norm,4.440892098500626e-16,1e-10,True,main
+geometry,one origin blowdown,0.0,1e-10,True,main
+geometry,polar norm,0.0,1e-10,True,main
+Lie,orthogonal transformation,7.4356929154553e-16,1e-11,True,main
+symplectic,cotangent lift,2.277445924295523e-16,1e-10,True,main
+tensor,wedge norm identity,0.0,1e-11,True,main
+algebra,source representation product,0.0,1e-10,True,main
+category,source morphism covariance,1.872358245697422e-15,1e-10,True,main
+operator,conditional expectation,0.0,1e-10,True,main
+operator,projection defect,0.0,1e-10,True,main
+operator,PSD defect,0.0,1e-10,True,main
+NCG,two sector Connes norm,1.3322676295501878e-15,1e-10,True,main
+geometry,one origin blowdown,0.0,1e-10,True,main
+geometry,polar norm,0.0,1e-10,True,main
+Lie,orthogonal transformation,1.2588331294529877e-15,1e-11,True,main
+symplectic,cotangent lift,4.976808088597903e-16,1e-10,True,main
+tensor,wedge norm identity,6.269873415237244e-16,1e-11,True,main
+algebra,source representation product,0.0,1e-10,True,main
+category,source morphism covariance,2.6659536851741923e-15,1e-10,True,main
+operator,conditional expectation,0.0,1e-10,True,main
+operator,projection defect,1.4459562744518878e-15,1e-10,True,main
+operator,PSD defect,0.0,1e-10,True,main
+NCG,two sector Connes norm,0.0,1e-10,True,main
+geometry,one origin blowdown,0.0,1e-10,True,main
+geometry,polar norm,0.0,1e-10,True,main
+Lie,orthogonal transformation,2.1629973965757744e-15,1e-11,True,main
+symplectic,cotangent lift,1.2562135899799094e-15,1e-10,True,main
+tensor,wedge norm identity,8.14510423948529e-16,1e-11,True,main
+algebra,source representation product,0.0,1e-10,True,main
+category,source morphism covariance,4.4138074955150326e-15,1e-10,True,main
+operator,conditional expectation,0.0,1e-10,True,main
+operator,projection defect,1.1445869027428273e-14,1e-10,True,main
+operator,PSD defect,0.0,1e-10,True,main
+NCG,two sector Connes norm,3.552713678800501e-15,1e-10,True,main
+geometry,one origin blowdown,0.0,1e-10,True,main
+geometry,polar norm,5.087681048627601e-16,1e-10,True,main
+Lie,orthogonal transformation,3.4914786282894758e-15,1e-11,True,main
+symplectic,cotangent lift,2.155335927985574e-15,1e-10,True,main
+tensor,wedge norm identity,4.067137216234271e-16,1e-11,True,main
+algebra,source representation product,0.0,1e-10,True,main
+category,source morphism covariance,6.84669144528584e-15,1e-10,True,main
+operator,conditional expectation,0.0,1e-10,True,main
+operator,projection defect,4.2405932227792825e-14,1e-10,True,main
+operator,PSD defect,0.0,1e-10,True,main
+NCG,two sector Connes norm,1.7763568394002505e-15,1e-10,True,main
+geometry,one origin blowdown,0.0,1e-10,True,main
+geometry,polar norm,2.775557561562892e-17,1e-10,True,main
+Lie,orthogonal transformation,5.22495410450482e-15,1e-11,True,main
+symplectic,cotangent lift,4.033439680257064e-15,1e-10,True,main
+tensor,wedge norm identity,1.7472778110487778e-15,1e-11,True,main
+algebra,source representation product,0.0,1e-10,True,main
+category,source morphism covariance,1.060181110816438e-14,1e-10,True,main
+operator,conditional expectation,0.0,1e-10,True,main
+operator,projection defect,1.835820756444891e-13,1e-10,True,main
+operator,PSD defect,0.0,1e-10,True,main
+NCG,two sector Connes norm,2.131628207280301e-14,1e-10,True,main
+spectral_stable,rationalized Schur,1.5891106332592374e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,2.9290004315086663e-19,1e-14,True,extra
+spectral_stable,rationalized Schur,3.5926952031928444e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.2883193769979629e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,8.736685742297768e-18,1e-14,True,extra
+spectral_stable,rationalized Schur,3.955933490575749e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,2.104033707465054e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.340843093878653e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,8.537768951667897e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,7.25698807876084e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,5.702105454474802e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,6.95221658020273e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.1641796754437655e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,8.626604080609936e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.3591767975133798e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.4179890696900528e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,8.721912081455231e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,7.416289804496045e-18,1e-14,True,extra
+spectral_stable,rationalized Schur,2.4027252992672328e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.527305913025799e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.6042760797987088e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,8.576339243146709e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,3.1657844662578722e-18,1e-14,True,extra
+spectral_stable,rationalized Schur,3.9968028886505634e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,8.118565595889528e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.0437067823892698e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.4337486093852321e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,9.729220487357335e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,0.0,1e-14,True,extra
+spectral_stable,rationalized Schur,1.176836406102666e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.9581757966680632e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,5.512940591208165e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,2.557250341077192e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,4.1638456189611377e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.7763568394002505e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,7.105427357601002e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,5.731220671107475e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,3.0132264984725004e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.0379350006122138e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.0452978194971998e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,8.872990351261648e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,4.1232144211573876e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.7078131720940602e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,2.396850130518165e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,3.696932748930026e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,4.9167601692390416e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.376676550535194e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.554312234475219e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,8.85901592016829e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.901321704706564e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.75876914792104e-18,1e-14,True,extra
+spectral_stable,rationalized Schur,6.640967083078917e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,2.242650509742816e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,8.881784197001254e-18,1e-14,True,extra
+spectral_stable,rationalized Schur,4.143451843137035e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.1442740043617938e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.62656151332624e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.5481623108975906e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.5707127567795828e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.2574320023061477e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.0284327361699735e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,2.326889486012404e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,6.672550301068936e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.4113929189492526e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.5929479957321747e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.529332216421153e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,7.64673458174969e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,6.119962717447662e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,2.91146644746849e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,2.542235535235429e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.3318235403403378e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.1679546219056649e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,7.047707221240245e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,3.0425554380429965e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,4.9498032702629265e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.8398500191898772e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,9.013691883095331e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,5.056461300272991e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.8405331116290759e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.0338018834371127e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,2.243310048173287e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.627077677483679e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,2.220446049250313e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,9.992007221626408e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.2875267100687513e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.850935940641284e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,4.8300197724781556e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,9.460322433686656e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,5.551115123125783e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,0.0,1e-14,True,extra
+spectral_stable,rationalized Schur,6.14806048401571e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.470227514446956e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,3.0327448990289936e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.615211633159081e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,4.59918132181352e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,3.537324448756192e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,6.973465926072609e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,8.403164286906434e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,3.3311087661624504e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,2.317086380054382e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,4.440892098500626e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,2.242650509742816e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,1.5520284134330299e-16,1e-14,True,extra
+spectral_stable,rationalized Schur,2.052391076030941e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,8.55641190463586e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,3.0108433585247364e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,8.43769498715119e-17,1e-14,True,extra
+spectral_stable,rationalized Schur,1.376676550535194e-16,1e-14,True,extra
+relativity,collision invariant,9.19719053738928e-17,1e-14,True,extra
+relativity,collision invariant,1.3649047875126034e-16,1e-14,True,extra
+relativity,collision invariant,2.1293699986557715e-16,1e-14,True,extra
+relativity,collision invariant,1.2726394136372764e-16,1e-14,True,extra
+relativity,collision invariant,2.456791639305434e-17,1e-14,True,extra
+relativity,collision invariant,2.1575740636748235e-16,1e-14,True,extra
+relativity,collision invariant,9.385405181405105e-17,1e-14,True,extra
+relativity,collision invariant,9.60325166765547e-17,1e-14,True,extra
+relativity,collision invariant,1.0906863551882795e-16,1e-14,True,extra
+relativity,collision invariant,6.317479777195202e-17,1e-14,True,extra
+relativity,collision invariant,2.942285148118236e-17,1e-14,True,extra
+relativity,collision invariant,3.8276806948002937e-17,1e-14,True,extra
+relativity,collision invariant,1.7121684880234832e-17,1e-14,True,extra
+relativity,collision invariant,3.710265798465098e-16,1e-14,True,extra
+relativity,collision invariant,2.8750740105275936e-17,1e-14,True,extra
+relativity,collision invariant,5.4842978545790426e-17,1e-14,True,extra
+relativity,collision invariant,1.7188698586221634e-17,1e-14,True,extra
+relativity,collision invariant,7.629950123996385e-17,1e-14,True,extra
+relativity,collision invariant,1.2631082052777982e-16,1e-14,True,extra
+relativity,collision invariant,7.616223705782343e-18,1e-14,True,extra
+relativity,collision invariant,1.7188698586221634e-17,1e-14,True,extra
+relativity,collision invariant,1.2631082052777982e-16,1e-14,True,extra
+relativity,collision invariant,1.9991899802602885e-17,1e-14,True,extra
+relativity,collision invariant,1.9991899802602885e-17,1e-14,True,extra
+relativity,stable speed gap identity,0.0,1e-20,True,extra
+relativity,stable speed gap identity,0.0,1e-20,True,extra
+relativity,stable speed gap identity,0.0,1e-20,True,extra
+relativity,stable speed gap identity,0.0,1e-20,True,extra
+relativity,stable speed gap identity,0.0,1e-20,True,extra
+relativity,stable speed gap identity,0.0,1e-20,True,extra
+relativity,stable speed gap identity,0.0,1e-20,True,extra
+relativity,stable speed gap identity,0.0,1e-20,True,extra
+relativity,trace near source,0.0,1e-14,True,extra
+relativity,trace near source,2.1694890895157672e-16,1e-14,True,extra
+relativity,trace near source,0.0,1e-14,True,extra
+relativity,trace near source,0.0,1e-14,True,extra
+relativity,trace near source,0.0,1e-14,True,extra
+relativity,trace near source,0.0,1e-14,True,extra
+relativity,trace near source,0.0,1e-14,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,8.881784197001252e-16,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,1.7763568394002505e-15,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,8.881784197001252e-16,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,7.105427357601002e-15,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True,extra
+vacuum,high precision cancellation,3.101536836321495e-171,1e-100,True,extra
+vacuum,high precision cancellation,1.0035282495744078e-149,1e-100,True,extra
+vacuum,high precision cancellation,3.101536836321495e-171,1e-100,True,extra
+vacuum,high precision cancellation,4.402029563155891e-149,1e-100,True,extra
+vacuum,high precision cancellation,2.5684889002583862e-170,1e-100,True,extra
+vacuum,high precision cancellation,4.402029563155891e-149,1e-100,True,extra
+vacuum,high precision cancellation,3.1887962675226847e-170,1e-100,True,extra
+vacuum,high precision cancellation,4.402029563155891e-149,1e-100,True,extra
+vacuum,high precision cancellation,3.1887962675226847e-170,1e-100,True,extra
+vacuum,high precision cancellation,4.402029563155891e-149,1e-100,True,extra
+vacuum,high precision cancellation,8.325774068039456e-170,1e-100,True,extra
+vacuum,high precision cancellation,4.9973991454147855e-148,1e-100,True,extra
+vacuum,high precision cancellation,8.325774068039456e-170,1e-100,True,extra
+vacuum,high precision cancellation,4.9973991454147855e-148,1e-100,True,extra
+unitarity,one way block identity,2.220446049250313e-16,1e-11,True,extra
+unitarity,one way block identity,0.0,1e-11,True,extra
+unitarity,one way block identity,4.440892098500626e-16,1e-11,True,extra
+unitarity,one way block identity,0.0,1e-11,True,extra
+unitarity,one way block identity,4.440892098500626e-16,1e-11,True,extra
+unitarity,one way block identity,6.661338147750939e-16,1e-11,True,extra
+unitarity,one way block identity,0.0,1e-11,True,extra
+unitarity,one way block identity,0.0,1e-11,True,extra
+unitarity,one way block identity,2.220446049250313e-16,1e-11,True,extra
+unitarity,one way block identity,0.0,1e-11,True,extra
+unitarity,one way block identity,0.0,1e-11,True,extra
+unitarity,one way block identity,6.661338147750939e-16,1e-11,True,extra
+unitarity,one way block identity,0.0,1e-11,True,extra
+unitarity,one way block identity,7.105427357601002e-15,1e-11,True,extra
+unitarity,one way block identity,0.0,1e-11,True,extra
+probability,energy exchange ledger,0.0,1e-10,True,extra
+probability,density positivity,1.3403661658826898e-12,1e-10,True,extra
+probability,energy exchange ledger,4.510281037539698e-17,1e-10,True,extra
+probability,density positivity,0.0,1e-10,True,extra
+probability,energy exchange ledger,3.3306690738754696e-16,1e-10,True,extra
+probability,density positivity,0.0,1e-10,True,extra
+probability,energy exchange ledger,1.1102230246251563e-16,1e-10,True,extra
+probability,density positivity,0.0,1e-10,True,extra
+probability,energy exchange ledger,1.1102230246251563e-16,1e-10,True,extra
+probability,density positivity,0.0,1e-10,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,3.02196789673137e-17,1e-15,True,extra
+infinite,Schur tail plus rounding,3.02196789673137e-17,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,3.79025489315588e-17,1e-15,True,extra
+infinite,Schur tail plus rounding,3.79025489315588e-17,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,5.051908353609824e-18,1e-15,True,extra
+infinite,Schur tail plus rounding,5.051908353609824e-18,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,1.2123742741477401e-18,1e-15,True,extra
+infinite,Schur tail plus rounding,1.2123742741477401e-18,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,2.529003747358267e-17,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,6.132561637590972e-17,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,7.149276808388151e-18,1e-15,True,extra
+infinite,Schur tail plus rounding,4.2481791699494337e-17,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,1.1010026852930797e-18,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra
+infinite,Schur tail plus rounding,0.0,1e-15,True,extra

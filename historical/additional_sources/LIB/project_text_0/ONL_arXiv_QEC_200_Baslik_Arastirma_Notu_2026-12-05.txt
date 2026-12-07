@@ -1,0 +1,126 @@
+# arXiv QEC araması (ilk 200 sonuç) ile ONL karşılaştırması
+
+**Tarih:** 5 Aralık 2026  
+**Tam arama bağlantısı:** https://arxiv.org/search/?query=QEC&searchtype=all&abstracts=show&order=-announced_date_first&size=200&start=0
+
+## Kapsam ve delil seviyeleri
+
+Arama sayfası başvuru anında 615 eşleşme ve bunların sıralanmış ilk 200 kaydını gösteriyordu (26 Ocak–1 Aralık 2026 duyuru aralığı). Başlık düzeyinde tematik tarama yapıldı; kritik yayınların arXiv özetleri ayrı doğrulandı. **200 makalenin tüm PDF'leri satır satır okunmuş veya tüm sonuçları yeniden üretilmiş değildir.** QEC ifadesi kimi sonuçlarda 'quantum error correction' değil başka bir açılımdır. Başlık tek başına kanıt oluşturmaz.
+
+Kaynak ONL metinleri: `ONL_Omnium_EN.pdf` ve `ONL_Research_TR.pdf` (2 Aralık 2026). UST modeli bu incelemeye **dahil edilmemiştir**.
+
+## Ön incelemeden çıkan araştırma kümeleri
+
+| Küme | Açık problem | ONL ile test edilebilecek mekanizma | Sınır |
+|---|---|---|---|
+| Çok seviyeli dedektör ve soft ölçüm | Sert ikili kararda güven bilgisi kaybı | -0 / Ω0 / +0 klasik eşikleri, dinamik eşik ve dereceli gözlem | Ham analog verinin Bayes-optimal işlenmesinden daha çok bilgi üretilemez |
+| Zamansal/korelasyonlu gürültü | Hatalar bağımsız ve durağan değil | Geçmişe bağımlı koşullu ONL sınıflaması, değişen kaynak noktası | Ek bilgi olmadan aynı sendromun ayırt edemediği iki fiziksel modeli çözemez |
+| Hız, enerji ve ısı | Düzeltici birkaç µs içindeki iş yüküne yetişmeli | Kısıtlı bant genişliğinde belirsizliğe göre hesap ayırma, kodlama | Üçlü sembol 2 bit sabit saklamaya ihtiyaç duyar; toplam enerji bilinmiyor |
+| QEC kodları ve qLDPC | Düşük fiziksel kübit maliyeti ve az mantıksal hata | Değerleme ile kararlı polinom/matris hesapları; kod tasarımı denemeleri | ONL etiketleri Knill–Laflamme koşulunu kendiliğinden değiştirmez |
+| Dolanıklık ve silinme | Hangi kayıp alanı düzeltilebilir? | Yön/topoloji etiketleriyle hata yüzeyi özelliklerini kayıpsız tutma | Yeni bir kod teoremi gösterilmedi |
+| Sürekli-değişken / bosonik / qutrit | Daha yüksek boyutlu kuantum mantığı | Çok seviyeli klasik belirsizlik ölçümünü gerçek qudit readoutuna uygulama | Üç ONL etiketi fiziksel qutrit değildir |
+| Güvenlik ve doğrulama | Önsel zehirleme ve hatalı kalibrasyon | İşaret/limit/kalanı saklayan kontrol; yön değişim testi | Benzer kalibrasyon ve sağlam Bayes yöntemleri zaten mevcut |
+| Kapsam dışı eşleşmeler | Arama terimi QEC başka açılımla kullanılıyor | Uygulanmaz | Örn. quarkonium energy correlators / quadratic embedding constants |
+
+## Yakından karşılaştırmaya değer yayınlar (arXiv kaynakları)
+
+Aşağıdaki liste, 200 başlıklı taramadan konuyla doğrudan veya dolaylı ilgili **seçilmiş 50 çalışma** için eşleme ve öncelik indeksidir. Makale başlığına eklenen ONL yorumu bizim araştırma hipotezimizdir; yayının kendi bulgusu değildir.
+
+| arXiv | Yayın başlığı | ONL ilişkisi / sınanacak hipotez |
+|---|---|---|
+| [2612.02250](https://arxiv.org/abs/2612.02250) | Scaling Laws for Neural Quantum Error Decoding | Karşılıklı bilgi vs. bellek genişliği |
+| [2612.00193](https://arxiv.org/abs/2612.00193) | CXL Is All You Need for Real-Time Quantum Error Correction | Üçlü çıktı taşıma ve gecikme bütçesi |
+| [2611.41716](https://arxiv.org/abs/2611.41716) | Quantum computing at the MegaQuOp scale: lattice surgery resource estimates for a condensed matter application | Hata azaltımının uçtan uca kaynak etkisi |
+| [2611.40533](https://arxiv.org/abs/2611.40533) | Syndrome-adapted quantum error correction for non-Markovian noise | Geçmişe koşullu kaynak/karar merkezi |
+| [2611.38642](https://arxiv.org/abs/2611.38642) | Logical entanglement deviation as a geometric diagnostic for quantum error correction | Kayıp bölgesi, topoloji ve dolanıklık ölçüsü |
+| [2611.38575](https://arxiv.org/abs/2611.38575) | Reinforcement Learning Control of Information Erasure in Quantum Error Correction | Belirsiz sonucu geciktirme ve silme maliyeti |
+| [2611.36028](https://arxiv.org/abs/2611.36028) | qSink: Hiding QEC Decoder Latency through Conditional-Correction Sinking | Kararın geri besleme gecikmesi |
+| [2611.35242](https://arxiv.org/abs/2611.35242) | Demonstration of Logical Gates on a Fault-Tolerantly Encoded Logical Qutrit | Gerçek kuantum qutrit ile klasik ONL etiket farkı |
+| [2611.33389](https://arxiv.org/abs/2611.33389) | Constructively Embedding Quantum Error-Correcting Codes | ONL geometrisinin fiziksel gömme sınaması |
+| [2611.30676](https://arxiv.org/abs/2611.30676) | THeatA: Transport- and Heating-aware QEC simulation with Cooling Strategies for QCCD Trapped-Ion Systems | Isı–mantıksal hata ortak maliyeti |
+| [2611.26395](https://arxiv.org/abs/2611.26395) | Non-Binary Detector Error Models | En doğrudan rakip: çok durumlu hata alfabesi |
+| [2611.25095](https://arxiv.org/abs/2611.25095) | A measurement-free quantum error correction protocol for superconducting cavities | ONL ölçüm bilgisinin gerekmediği sınır durumu |
+| [2611.24328](https://arxiv.org/abs/2611.24328) | QuFrame: Pauli Frame Tracking for Fault-Tolerant Quantum Control | Üçlü kararların Pauli çerçevesine uygulanması |
+| [2611.22247](https://arxiv.org/abs/2611.22247) | CHEQ: A Concurrent Hardware Evaluation Platform for QEC Decoders via Batch-Invariant Circuit-Level Noise Sampling | Eş örneklemlerle adil kıyaslama |
+| [2611.22232](https://arxiv.org/abs/2611.22232) | MASQ: Measurement-Adaptive Sampling for Near-Clifford Quantum Error Correction Circuits | Ölçüm sayısı ve örnekleme bedeli |
+| [2611.21928](https://arxiv.org/abs/2611.21928) | Simplifying models of noisy stabilizer QEC on leakage qubits by Pauli twirling | Sızıntı alfabesinin üç etiketten farkı |
+| [2611.21906](https://arxiv.org/abs/2611.21906) | Probing the real-time decoding accuracy bounds in trapped ion architectures | Hata-gecikme Pareto cephesi |
+| [2611.21578](https://arxiv.org/abs/2611.21578) | Resolving and Suppressing Temporally Correlated Noise in Quantum Error Correction | Bellekli gürültüye kalibrasyon |
+| [2611.21321](https://arxiv.org/abs/2611.21321) | TCBP-JOBS: GPU-Accelerated Quantum Error Correction Decoding and Noise Learning with Near-Optimal Accuracy | Üçlü çözümleyicinin GPU maliyet ölçümü |
+| [2611.21236](https://arxiv.org/abs/2611.21236) | Specifying & Verifying Quantum Error-Correcting Codes | ONL önerisinin formel denetimi |
+| [2611.18192](https://arxiv.org/abs/2611.18192) | Entropic quantum error correction for independent and correlated amplitude damping errors | Von Neumann entropisi ve kanal bağımlılığı |
+| [2611.16285](https://arxiv.org/abs/2611.16285) | Scaling Pêlagos: Multi-GPU Orchestration for Relay Belief-Propagation Decoding | Kaynak ve iş bölümü maliyeti |
+| [2611.16271](https://arxiv.org/abs/2611.16271) | Hierarchical Decoding for Quantum Error Correction | Hiyerarşik sert / soft bilgi alışverişi |
+| [2611.13111](https://arxiv.org/abs/2611.13111) | FusionQ: A Generic and Optimal Decoding Framework for Ultra-Low-Latency Quantum Error Correction | Gecikme karşılaştırması |
+| [2611.12833](https://arxiv.org/abs/2611.12833) | GARI++: A General-Purpose Decoder for Quantum Error Correction | Rekabetçi baz çizgi |
+| [2611.05233](https://arxiv.org/abs/2611.05233) | DynaMite: Dynamic Measurement Scheduling To Accelerate Fault-Tolerant Quantum Programs | Belirsiz ölçümlerde daha akıllı zamanlama |
+| [2610.23840](https://arxiv.org/abs/2610.23840) | Demonstration of Logical Error Suppression in a Surface Code Memory on a Cloud-Accessible IBM Superconducting Processor | Gerçek veriye karşı sınama |
+| [2610.22199](https://arxiv.org/abs/2610.22199) | Energetics of Fault-Tolerant Spin-Qubit Quantum Computation | Enerji bütçesi gerekliliği |
+| [2610.15975](https://arxiv.org/abs/2610.15975) | QuasiStim: Scalable Accurate Non-Pauli Noise Simulation for Fault-Tolerant Quantum Circuits | Pauli dışı gürültüde genelleme |
+| [2610.13589](https://arxiv.org/abs/2610.13589) | Decoder- and Noise-Aware Optimization Framework for Clifford-Deformed Quantum Error-Correcting Codes | Gürültüye göre kod tasarımı |
+| [2610.03545](https://arxiv.org/abs/2610.03545) | What Must a Quantum-Memory Decoder Know About Temporally Correlated Noise? | Bilgi yetersizliğine ait karşı-örnek |
+| [2610.03399](https://arxiv.org/abs/2610.03399) | Optimizing quantum error correction through error attribution | Kaynak işareti ve hata nedeni |
+| [2609.39016](https://arxiv.org/abs/2609.39016) | Entropy threshold: A simple proxy for performance of quantum error correction | ONL entropi eşiği |
+| [2609.38168](https://arxiv.org/abs/2609.38168) | When Classical Correlations Certify Entanglement Recovery | Klasik gözlemden dolanıklık testi |
+| [2609.27805](https://arxiv.org/abs/2609.27805) | Decoder-Prior Poisoning in Quantum Error Correction: Attacks and PriorGuard Defense | ONL önseli kötü kalibre edilirse güvenlik riski |
+| [2609.25251](https://arxiv.org/abs/2609.25251) | Exploring Asymmetric QEC Code Concatenation | ONL yaklaşımının kod düzeyi dışı maliyeti |
+| [2609.15924](https://arxiv.org/abs/2609.15924) | Quantum Codes for Generalized Amplitude-damping Noise | Üç seviyeli sınıflama ile sürekli gürültü farkı |
+| [2609.15612](https://arxiv.org/abs/2609.15612) | Reducing Decoding Latency in Quantum Error Correction by Early Starting Clustering | Belirsizlik olursa erken/ geç işlem |
+| [2608.27901](https://arxiv.org/abs/2608.27901) | High-Throughput Normalized Min-Sum Belief Propagation Decoding for Quantum LDPC Codes with Near-Memory Processing | Donanım bellek maliyeti |
+| [2608.03944](https://arxiv.org/abs/2608.03944) | Exact Tradeoff Between Quantum Error Correction and Quantum Darwinism: An Information-Theoretic No-Go Theorem | Bilgi-teorik imkânsızlık koşulları |
+| [2607.25865](https://arxiv.org/abs/2607.25865) | OmniQEC: discovering practical quantum error-correcting codes by an AI scientist | İsim benzerliği ONL/Omnium ilişkisi kurmaz |
+| [2607.22503](https://arxiv.org/abs/2607.22503) | Correlated Coherent Errors in Stabilizer Codes: A General Cumulant Framework and Interference-Based Error Suppression | Süperpozisyon fazları ve eşiklerin sınırı |
+| [2607.05814](https://arxiv.org/abs/2607.05814) | Latency-Constrained Hardware-Aware Quantum Error Correction Co-Design with Adaptive Confidence-Gated Neural Decoding for the Rotated Surface Code | Belirsizlik sınıfıyla hesap atama |
+| [2606.30805](https://arxiv.org/abs/2606.30805) | CryoZip: An Efficient Cryogenic Compressor for Quantum Error Correction Syndromes | Üçlü etiketlerin veri maliyeti |
+| [2605.06101](https://arxiv.org/abs/2605.06101) | Syndrome resampling enhances quantum error correction thresholds | Aynı veriyle sağlanan kazanım için zor kıyas |
+| [2605.04892](https://arxiv.org/abs/2605.04892) | Real-time Surface-Code Error Correction Using an FPGA-based Neural-Network Decoder | Gerçek zamanlı kaynak gereksinimi |
+| [2604.15043](https://arxiv.org/abs/2604.15043) | SyQMA: A memory-efficient, symbolic and exact universal simulator for quantum error correction | ONL değerleme/simgesel yöntem kıyası |
+| [2604.11963](https://arxiv.org/abs/2604.11963) | The Rotation Gap Is Not An Error: Ternary Structure in IBM Quantum Hardware | Üçlü durum iddiası ayrıca doğrulanmalı |
+| [2603.16203](https://arxiv.org/abs/2603.16203) | A Scalable Open-Source QEC System with Sub-Microsecond Decoding-Feedback Latency | Alt-mikrosaniye çalışma zorunluluğu |
+| [2602.02985](https://arxiv.org/abs/2602.02985) | Accelerating the Tesseract Decoder for Quantum Error Correction | Tesseract ONL'nin 4B topolojik etiketiyle otomatik özdeş değil |
+
+Ayrıca ana arama sayfasında QEC dışı yakın terim eşleşmeleri bulundu: ör. [2611.31445](https://arxiv.org/abs/2611.31445) quarkonium energy correlators, [2611.19224](https://arxiv.org/abs/2611.19224) quadratic embedding constants, [2603.14962](https://arxiv.org/abs/2603.14962) quadratic embedding constants ve [2601.18556](https://arxiv.org/abs/2601.18556) medical image diagnosis. Bunlar QEC kodu araştırması olarak yanlış sayılmamalıdır.
+
+## Yeniden hesaplanan ONL bilgi kuramı denetimi
+
+ONL makalesinin Gauss okuma modeli: \(S\sim\mathrm{Bernoulli}(0.2)\), \(Y=2S-1+1.25Z\), \(Z\sim N(0,1)\).
+
+\[
+I(S;Q(Y))=H(Q(Y))-(1-p)H(Q(Y)|S=0)-pH(Q(Y)|S=1).
+\]
+
+| Gözlem | Hesaplanan karşılıklı bilgi (bit) |
+|---|---:|
+| Kaynak ONL'nin sıfır eşikli ikilisi | 0.166935425 |
+| Yeniden optimize edilen **ikili** eşiği 0.277557 | 0.170089528 |
+| Makaledeki üçlü ONL eşikleri (-0.45,1.0) | 0.206533855 |
+| Serbest üçlü MI-optimum (-0.439427,0.990159) | 0.206541831 |
+| Serbest dört seviyeli MI-optimum (-0.864859,0.289665,1.400616) | 0.220295610 |
+| Analog veri | 0.239884027 |
+
+**Yeni hesap:** Makaledeki üçlü yaklaşım, optimal ikili nicemlemeye göre +%21.43 karşılıklı bilgi korur ve ham analog verideki bilginin %86.10'unu tutar. Bu, fiziksel bir QEC hata oranı değil, sentetik **ölçüm kanalı** sonucudur. Analog veriyi kayıpsız kullanmak daha iyidir; ONL'nin olası faydası sınırlı veri / gecikme / enerji bütçesinde aranmalıdır.
+
+Kaynak makalenin ayrı üç-qubit QEC çalışmasında ikili %4.64379231, risk-adaptif üçlü %3.90903088 ve analog %3.72274840 mantıksal hata bildirilmiştir; aynı deney koşullarıyla üçlü/ikili göreli azalması %15.8224'tür. Bu eski simülasyonun tekrar koşumu değildir; bu raporda *ayrıca* ölçüm kanalı MI sonucu yeniden hesaplandı.
+
+**Veri işleme sınırı**: \(I(L;Q(Y))\le I(L;Y)\). **Kuantum kodu sınırı**: \(P E_i^\dagger E_j P=c_{ij}P\). ONL etiketlemesinin kendisi ikinci bağıntıyı doğru hâle getirmez.
+
+## Ayrışmayı sağlayabilecek somut ONL deneyi
+
+Sabit dereceli kod, aynı ölçüm akışı ve aynı cihazda iki koşul kıyaslanmalı: (i) kalibre ikili, ONL üçlü, dört seviyeli ve tam analog; (ii) aynı toplam kayıt biti ve aynı gecikmede her çözümleyici. Amaç yalnız p_L değil, aynı zamanda FPGA gecikmesi, kuyruk yüzdelikleri, ısı/enerji, yeni kalibrasyon sıklığı, bellek ve periyodik/korelasyonlu gürültüye sağlamlıktır.
+
+ONL-adaptif karar örnek hedefi:
+
+\[
+\underset{a_t,b_t,\pi}{\mathrm{minimize}}\quad
+J=p_L+\alpha\mathbb E[t_{\mathrm{dec}}]+\beta\mathbb E[B_{\mathrm{record}}]+\gamma\mathbb E[E_{\mathrm{control}}]
+\]
+
+bu çözücünün girdi fiziksel istatistikleri, gecikme ve enerji ölçüm birimleri açıkça normalize edilmelidir. Karşılaştırmanın adaleti için aynı veri, aynı kaynak maliyeti ve aynı hata modeli gerekir.
+
+## Son hüküm
+
+ONL'nin mevcut kanıtlanmış katkısı aynı QEC problemini tamamen çözmek değil, **ölçüm bilgisinin sınırlı donanım kaynaklarıyla korunması ve karar eşiğinin adaptif tasarlanması** için hesaplanabilir bir temsil sağlamaktır. Bu temsil bilinen çok seviyeli nicemleme ve Bayesian çözümlemeden deneysel/matematiksel olarak ayrışmadıkça genel özgünlük gösterilmez. İlk gerçek donanım sınaması için ONL'nin üçlü bilgiyi analogdan daha ucuza işleyerek **aynı kaynak bütçesinde** mevcut dekoderi geçmesi gerekir.
+
+## Hesap kodu
+
+`ONL_QEC_Bilgi_Kurami_Hesap.py` ve ürettiği `ONL_QEC_Bilgi_Kurami_Sonuclar.json` eşik-optimizasyonunu ve Gauss MI integrasyonunu yeniden üretir.

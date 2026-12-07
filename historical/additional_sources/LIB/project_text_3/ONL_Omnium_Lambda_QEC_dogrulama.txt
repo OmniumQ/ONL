@@ -1,0 +1,241 @@
+{
+  "g_C": 0.6335453401820732,
+  "g_Q": 0.3664546598179268,
+  "omega": "unit frequency; free physical calibration",
+  "dark_state_amplitudes_C_O_Q": [
+    0.5006936768790314,
+    0.0,
+    -0.8656245386617435
+  ],
+  "Hamiltonian_eigenvalues_dimensionless": [
+    -0.7318939238500967,
+    -8.500145032286355e-17,
+    0.7318939238500968
+  ],
+  "dark_ground_population_when_initial_Q": 0.7493058419333563,
+  "ideal": {
+    "gamma": 1.0,
+    "detuning": 0.0,
+    "gamma_phi": 0.0,
+    "slowest_Liouvillian_decay_rate": 0.10774742102356015,
+    "steady_dark_fidelity": 0.9999999999999989,
+    "steady_equation_max_residual": 4.518687104516789e-16,
+    "p_dark_given_initial_bright": {
+      "0": 0.0,
+      "1": 0.02841742287896765,
+      "2": 0.12865871708988819,
+      "5": 0.3823291373733762,
+      "10": 0.6394802650111603,
+      "20": 0.8772767222662282,
+      "50": 0.9951571227780952,
+      "100": 0.9999778487652629
+    }
+  },
+  "detuning_cases": [
+    {
+      "gamma": 1.0,
+      "detuning": 0.01,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.10777776049301163,
+      "steady_dark_fidelity": 0.9996901117315552,
+      "steady_equation_max_residual": 5.004930829286952e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    },
+    {
+      "gamma": 1.0,
+      "detuning": 0.05,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.10850565564635449,
+      "steady_dark_fidelity": 0.9923079917044779,
+      "steady_equation_max_residual": 2.8929156772712353e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    },
+    {
+      "gamma": 1.0,
+      "detuning": 0.1,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.11077716923814848,
+      "steady_dark_fidelity": 0.9699026324954841,
+      "steady_equation_max_residual": 7.574158009706637e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    },
+    {
+      "gamma": 1.0,
+      "detuning": 0.2,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.1198130044568643,
+      "steady_dark_fidelity": 0.8892920321169232,
+      "steady_equation_max_residual": 4.953569634542593e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    },
+    {
+      "gamma": 1.0,
+      "detuning": 0.5,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.1801788832990164,
+      "steady_dark_fidelity": 0.5601640189772991,
+      "steady_equation_max_residual": 4.2201649546416797e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    }
+  ],
+  "pure_dephasing_cases": [
+    {
+      "gamma": 1.0,
+      "detuning": 0.0,
+      "gamma_phi": 0.001,
+      "slowest_Liouvillian_decay_rate": 0.108840123950144,
+      "steady_dark_fidelity": 0.9926847771844493,
+      "steady_equation_max_residual": 2.7701816078044746e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    },
+    {
+      "gamma": 1.0,
+      "detuning": 0.0,
+      "gamma_phi": 0.01,
+      "slowest_Liouvillian_decay_rate": 0.11862745667130449,
+      "steady_dark_fidelity": 0.9331940145300349,
+      "steady_equation_max_residual": 4.2003956583559435e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    },
+    {
+      "gamma": 1.0,
+      "detuning": 0.0,
+      "gamma_phi": 0.05,
+      "slowest_Liouvillian_decay_rate": 0.1611873739618045,
+      "steady_dark_fidelity": 0.7588766326719828,
+      "steady_equation_max_residual": 5.565104984571369e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    },
+    {
+      "gamma": 1.0,
+      "detuning": 0.0,
+      "gamma_phi": 0.1,
+      "slowest_Liouvillian_decay_rate": 0.21259634582304596,
+      "steady_dark_fidelity": 0.6420485374671042,
+      "steady_equation_max_residual": 3.6085832034832816e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    },
+    {
+      "gamma": 1.0,
+      "detuning": 0.0,
+      "gamma_phi": 0.2,
+      "slowest_Liouvillian_decay_rate": 0.31166197067738055,
+      "steady_dark_fidelity": 0.5272855793832293,
+      "steady_equation_max_residual": 1.838229379016758e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0
+      }
+    }
+  ],
+  "pump_rate_cases": [
+    {
+      "gamma": 0.1,
+      "detuning": 0.0,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.012515553186703587,
+      "steady_dark_fidelity": 1.000000000000002,
+      "steady_equation_max_residual": 1.7971042548373369e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0,
+        "20": 0.22257672941803577
+      }
+    },
+    {
+      "gamma": 1,
+      "detuning": 0.0,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.10774742102356015,
+      "steady_dark_fidelity": 0.9999999999999989,
+      "steady_equation_max_residual": 4.518687104516789e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0,
+        "20": 0.8772767222662282
+      }
+    },
+    {
+      "gamma": 2,
+      "detuning": 0.0,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.14394998715695745,
+      "steady_dark_fidelity": 1.0000000000000002,
+      "steady_equation_max_residual": 4.643899241574396e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0,
+        "20": 0.9372432395995307
+      }
+    },
+    {
+      "gamma": 3,
+      "detuning": 0.0,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.1329102059124423,
+      "steady_dark_fidelity": 1.0000000000000004,
+      "steady_equation_max_residual": 3.7049955166653e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0,
+        "20": 0.9227553272959995
+      }
+    },
+    {
+      "gamma": 5,
+      "detuning": 0.0,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.09641041091159601,
+      "steady_dark_fidelity": 0.9999999999999997,
+      "steady_equation_max_residual": 9.691700845669754e-16,
+      "p_dark_given_initial_bright": {
+        "0": 0.0,
+        "20": 0.8468453176636797
+      }
+    },
+    {
+      "gamma": 10,
+      "detuning": 0.0,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.052292186015066494,
+      "steady_dark_fidelity": 0.999999999999997,
+      "steady_equation_max_residual": 1.670892596486448e-14,
+      "p_dark_given_initial_bright": {
+        "0": 0.0,
+        "20": 0.643193650845961
+      }
+    },
+    {
+      "gamma": 20,
+      "detuning": 0.0,
+      "gamma_phi": 0.0,
+      "slowest_Liouvillian_decay_rate": 0.026678652781390165,
+      "steady_dark_fidelity": 0.9999999999999746,
+      "steady_equation_max_residual": 2.394648275729569e-15,
+      "p_dark_given_initial_bright": {
+        "0": 0.0,
+        "20": 0.41115784983171055
+      }
+    }
+  ],
+  "pump_optimum_spectral_gap": {
+    "gamma_over_omega": 2.080113610891929,
+    "gap_over_omega": 0.14408839581223418
+  },
+  "initial_purity_loss_per_gamma_phi": 0.751386388711602,
+  "thermal_C_to_O_loss_per_gamma_up": 0.2506941580666439,
+  "warning": "The 3-level dark state is one dimensional, not a logical qubit code. ONL labels to Hilbert basis and Lindblad jump are extra physical model assumptions. No experimental calibration."
+}

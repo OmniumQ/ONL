@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research archive, please cite it and state the applicable model assumptions."
+title: "Omnium Number Line (ONL): Mathematical Source Framework and Research Archive"
+type: software
+authors:
+  - family-names: "ÖCAL"
+    given-names: "Niyazi"
+    orcid: "https://orcid.org/0009-0003-6379-1479"
+version: "2026.12.07"
+date-released: "2026-12-07"
+abstract: "Research archive of ONL foundations, mathematical proofs, numerical records, and four closed experimental programmes. Independent ONL research is ongoing."

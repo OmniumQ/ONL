@@ -1,0 +1,343 @@
+# Steven Rayan (2026) — “A Diagrammatic Field Theory of Quantum Error Correction”
+## UST–MASTER17 ve Omnium Sayı Doğrusu (ONL) ile bağımsız, hesaplamalı karşılaştırma
+
+**Denetim tarihi:** 5 Aralık 2026  
+**Makale:** Steven Rayan, arXiv:2607.08911v1, 69 PDF sayfası; PDF sayfası 1–69.  
+**UST temel verileri:** MASTER17 referans (27 Kasım 2026), altın oransız teknik rapor (30 Kasım 2026).  
+**ONL temel verileri:** Niyazi Öcal, *Omnium Sayı Doğrusu (ONL): Aksiyomatik Temeller, Cebirsel ve Geometrik Köprüler, Çok Boyutlu Matematik, İleri Analiz ve Kuantum Hata Düzeltme* (2 Aralık 2026), bölüm 36–40.  
+**Sınır:** Bu rapor bir hakem kararı, bağımsız deney, fiziksel anyon üretimi, mikro-kelvin/kelvin donanım ölçümü veya tam UST GR+QFT ispatı değildir. Makaledeki tüm 69 PDF sayfası dizinlenmiş, temel tanım, lemma, teorem, sayısal örnek ve ölçekleme iddiaları karşılaştırılmıştır. PDF'nin her fiziksel metin satırına otomatik başlık/denklem/kanıt sınıflandırması uygulanan ayrı CSV envanter de üretilmiştir. Envanter satır etiketlemesi, bütün ispatların matematiksel olarak yeniden ispatlandığı anlamına gelmez.
+
+## A. Ana hesap sonuçları — 12 maddelik özet
+
+1. Rayan'ın ana teoremi (3.12) fiziksel sendromu mantıksal bilgiyi açığa çıkarmadan ölçebilme koşulu altında, her ölçülmüş sektör içindeki Knill–Laflamme denklemlerini verir. Bu, genel KL ölçütünün sektörel biçimidir; daha güçlü yeni bir evrensel QEC ispatı değildir.
+2. Dört Ising sigma-anyonlu alan iki boyutludur, fakat alanın tümü mantıksal alan olarak kodlandığından sıfırdan farklı ölçücü projektörler mantıksal bilgi okuyabilir ve sendrom-admissible değildir.
+3. Altı sigma-anyonlu seçilmiş altuzay iki boyutlu koddur. `I` ve `T=i gamma4 gamma5` için tam düzeltme vardır; `Eprime=i gamma1 gamma6` eklendiğinde `T` ve `Eprime` aynı ayak izine sahip olup mantıksal X kadar ayrılır. Exact KL fail.
+4. Rayan'ın konformal blok örneği x=1/2 için `Pr(vacuum)=0.8535533906`, `Pr(psi)=0.1464466094` verir. Bu örnek **detektör kalibrasyonu olmadan fiziksel hata olasılığı değildir**.
+5. Rayan'ın Peierls-eşiği, varsayımları P1–P3 doğrulanmış bir kod ailesi için `q(p)=2 B p^kappa`, `q(p)<1` ve `P_fail ≤ A |Omega_L| q(p)^(delta L)/(1-q)` biçimindedir. Bütün TQFT veya bütün UST kodları için otomatik eşik ispatı değildir.
+6. 17 çember Laplasyeni için rank 16, sıfır özdeğer 1 adet, pozitif özdeğerler 8 çiftlidir. İlk iki Fourier özdeğeri `0.1350555411912884`, `0.5219821655586817`.
+7. 17 iç modlu MASTER17 içinde 2-boyutlu mantıksal `P=span(q_cos,c_cos)`, 2-boyutlu bağımsız sendrom altuzayı `span(q_sin,c_sin)` kurduk. İki boyutu eşölçekli değiştiren üniter hata `E` için `(P E P)=0`, `(P E†E P)=P` ve uygun sektörel düzeltme var; sayısal tolerans yaklaşık `1e-15`. Bu **yeni koşullu kod tasarımıdır**; fiziksel cihaz değildir.
+8. Aynı sentetik 17-modlu modelde `Eprime=E X_L` eklendiğinde `P E†Eprime P=X_L`; skaler değil. Rayan'ın altı sigma örneğindeki sendrom belirsizliği yeniden üretilmiştir.
+9. Tek boyutlu Omnium `O_1` içine 2-boyutlu kuantum kodun tamamını izometrik hata sektörü olarak aktarmak imkânsızdır. `rank(P E† E P) ≤ 1` olduğundan `cP` biçiminde (c>0) iki-boyutlu altuzayı düzeltme koşulu sağlanmaz. Örnek Omnium hata Gram özdeğerleri `0, 0.5356687158`. Bu, salt Q–O–C aracılı geçişin otomatik bir QEC/DFS ispatı olmadığını gösterir.
+10. UST 17 çemberinde `q,c` Fourier modları farklı Laplasyen özdeğerlerine sahiptir. Omnium kuplajının karanlık bileşeni Laplasyen tarafından parlak bileşene karışır; karışım çekirdeği `-0.45690993998` boyutsuzdur. Bu nedenle önerilmiş karanlık mod, tam 17-Hamiltonyende otomatik kararlı DFS değildir.
+11. 17 fiziksel bit üzerinde, faz ve iki düşük harmonikle heterojen üretilmiş **varsayımsal** bağımsız bit-çevirme gürültüsünde, örnek `(p0=0.12,eta=1.5)` için tam 131.072 desen sayımı: eşit-ağırlık hata `9.37924184×10^-5`, doğru ağırlıklı MAP `2.94838684×10^-5`; göreli risk azalması `%68.5648`. Aynı gürültü modeli yanlış fazda kalibre edilirse `9.52524929×10^-4` olup daha kötü olabilir. Bu, bilinen gürültü modelini hesaba katan standart Bayes çözümlemesinin etkisidir; UST'ye özgü yeni fizik ölçümü değildir.
+12. 17 fiziksel bitli, üç çevrimli, ilk iki çevrimde Gauss-gürültülü sendrom, son çevrimde ideal sendrom koşullu ortak deneyde **100.000 eşleştirilmiş sentetik tekrar** yapıldı. Gerçek uzaysal gürültü profili log-olasılık harmoniklerinin UST `Nb`/`Ccb` ağırlıklarıyla üretildi. İkili `%4.399`, üçlü ONL `%4.016`, dört seviyeli `%3.996`, analog `%3.628` mantıksal hata verdi. Üçlü–ikili farkı `0.383 yüzde puanı`, eşli `%95 GA [0.2961,0.4699]` yüzde puan; analog hepsinden daha iyi. Bu birleşik hesap, ONL üç etiket + UST 17 harmonik gürültü profili + makaledeki footprint mantığı için **çalışan bir sentetik prototiptir**; donanım öngörüsü veya deney değil.
+
+## B. Makalenin sayfa/satır yapısı ve bütün 69 sayfa üzerinden konu denetimi
+
+Aşağıdaki numaralar PDF'nin fiilî sayfalarıdır; basılı sayfa numaraları bazı referanslardan dolayı farklı görünebilir. Her sayfadan seçilen ana matematiksel nesne, makalenin teorem/öneri statüsüne göre işaretlenmiştir. Bu denetimin makine-okunur fiziksel satır dizini `QEC_UST_ONL_satir_envanteri.csv` dosyasındadır.
+
+| PDF sayfası | Sayfadaki teknik içerik ve UST/ONL karşılaştırma notu |
+|---:|---|
+| 1 | Özet ve içerik: footprint projektörü, sendrom-admissibility, KL ve koşullu eşik; UST için hedef testler. |
+| 2 | Bölüm dökümü ve giriş: fiziki donanım ile kategorik ideal kod ayrımı. |
+| 3 | Katkıların literatürde konumlandırılması; yerel hata izinin bilgiyi ifşa etmeden okunması. |
+| 4 | Yenilik iddiasının organizasyonel sınırı; birimler, yerel ağ ve Peierls varsayımları. |
+| 5 | KL koşulu P Ea† Eb P=cabP; bit-flip zinciri ve topolojik ayak izi ayrımı. |
+| 6 | Önerme 2.1: aynı sınır/sindrom iki hatayı ancak homoloji sınıfına kadar ayırır. |
+| 7 | Tanım 3.1: teori/uzay/süsleme/gerçekleme/hata/önsel altılısı; UST bu altı öğeyi tamamlamalı. |
+| 8 | İdeal mantıksal Hilbert uzayı ile fiziksel Hilbert uzayı ayrımı ve izometrik kodlama. |
+| 9 | Admissible cluster ile footprint sektörlerinin tanımlanması; ek örgü kısıtları. |
+| 10 | Teorem 3.4 fusion yük ayrışımı; commute footprint cebri ve projektör yapısı. |
+| 11 | Tanım 3.6 sendrom-admissibility; başlangıçta mantıksal bilgiyi ifşa etmeme. |
+| 12 | Lemma 3.8, ölçümün mantıksal durumu bozmadığı keskin projektif durum. |
+| 13 | Önerme 3.9 ve 3.10, uyumlu ağaç projektörleri ve çakışan ölçümlerin komütatörleri. |
+| 14 | Teorem 3.12 sektörel Knill–Laflamme; UST testinin referans özdeşliği. |
+| 15 | Önerme 3.14 ölçümden sonra Gram matrisi köşegenleyerek koşullu kurtarma. |
+| 16 | Önerme 3.15, daralmış nötr vakum ağlarının koda skaler etkisi. |
+| 17 | Sonuç 3.17, tanım 3.18 ve maksimum posterior/kod sınıfı farkı. |
+| 18 | İki aşamalı operasyonalizm: kodlama, ölçme, saptama, düzeltme. |
+| 19 | Algılanabilir farklı izler ve aynı izli gizli operatörler; kompozit hata. |
+| 20 | Önerme 4.1: kontraktibl yerel vakum ağlarının skalerliği. |
+| 21 | İç multiplicity ve nokta sınırı sorunları; UST Ω0 etiketine otomatik eşleme yok. |
+| 22 | Önerme 4.3, coarse grain sendromun güvenliği; ONL nicemleyicisinin bilgi kaybı. |
+| 23 | ZX calculus ve Ising F/örgü operatörlerinin Clifford gölgesi. |
+| 24 | Matematiksel F–R bağları; evrensel bir ZX→TQFT funktörü ispatlanmaz. |
+| 25 | ZX şekilleri ve tablo; gösterim ile fiziksel kapı eşlemesinin sınırı. |
+| 26 | Konformal örüntü ağırlıkları ve geometrik açıklama. |
+| 27 | Tanım 6.1: Hermitian form, bağlantı, projektör, önsel ve ölçüm fonksiyonu. |
+| 28 | Önerme 6.2 basis covariance, 6.3 sewing parametrizasyonu. |
+| 29 | Sewing yakınında log-olabilirlik oranının asimptotik türetimi. |
+| 30 | Ölçücü gürültüsü, yanlış ölçüm ve geometrik önsel; ONL soft decoder ile doğrudan temas. |
+| 31 | Dört Ising sigma, iki kanallı 1/ψ ve tam kodda nontrivial sharp syndrome yokluğu. |
+| 32 | Dört sigma örneğinin fusion bazları ve mantıksal kodun korunması. |
+| 33 | Ising F Hadamard ve R braid fazları; Clifford, evrensel olmayan kapı seti. |
+| 34 | Komplementer Z/X footprint gözlemleri ve noncommuting ölçümler. |
+| 35 | Ancilla ölçümleri, komütatör ve iki bağlaşık tanılama. |
+| 36 | Altı sigma fiziksel dört boyut, iki boyutlu altkod. |
+| 37 | Sendrom-admissibility, sabit pair (5,6) ve Majorana operatörleri. |
+| 38 | T=iγ4γ5 hatası, KL doğrulaması, tam toparlama. |
+| 39 | Eprime=iγ1γ6 aynı footprint fakat X_L farklılığı; tam düzeltme no-go. |
+| 40 | Kross-oran ve Ising conformal block ağırlıkları formülleri. |
+| 41 | x=1/2 sayıları ve sınırlı decoder önsel yorumu. |
+| 42 | Ising yerel topolojik koruma ile makro kod mesafesi farkı. |
+| 43 | Büyüyen kod ailesi; footprint-distance tanımı ve donanım gerçekleme koşulları. |
+| 44 | Minimum hata ağırlığı, etkili tanılama ve syndrome güvenlik kriterleri. |
+| 45 | Connected region bound, local stochastic noise tanımı. |
+| 46 | Üç Peierls varsayımı P1–P3 ve teorem 8.6 eşiği. |
+| 47 | Peierls teoremi olasılık birleşimi üzerinden koşullu ispat ve sınırlar. |
+| 48 | Önerme 8.8, minweight κ=1/2, surface code geri kazanımı. |
+| 49 | 2m Ising sigma fusion boyutları ve 17 σ odd-vacuum yasak örüntüsü. |
+| 50 | Sağlam sendrom seçimi gerekli olan alternating fusion pair ölçümleri. |
+| 51 | Tekrarlı ölçüm, uzay-zaman footprint map, veri/gözlem gürültüleri. |
+| 52 | Kaba ikili detektör grafı, iki-aşamalı decoder ve string-net/Turaev–Viro weight şablonu. |
+| 53 | Condensation, duvar ve kod deformasyonu; ölçüm sırası. |
+| 54 | Tensor-network, holografik, MBQC ve hiperbolik olası mimariler. |
+| 55 | Mantıksal ağ harekâtı ve mimari tasarım ilkeleri. |
+| 56 | Hopf cebri iz/karakter projektörleri için matematiksel yol. |
+| 57 | Tube cebri, Yangian/transfer yaklaşımı; otomatik fiziksel sendrom değil. |
+| 58 | Nonsemisimple durum ve moduli/conformal bundle yönleri. |
+| 59 | Higgs bağları ve rütbe 2 spektral eğri girişimi. |
+| 60 | Matris polinomları, tekillik ve dallanma diskiriminantı. |
+| 61 | Jacobian, Abelian variety, GKP analogları ve sürekli değişken ölçümleri. |
+| 62 | Tekil spektral eğri, meromorfik bağlantı ve Stokes data. |
+| 63 | Geometrik-decoding optimizasyonu ve moduliye bağlı olasılıklar. |
+| 64 | Geometrik sözlük ve açık problem 11.1–11.2. |
+| 65 | Açık problemler 11.3–11.12; büyütme/Peierls/geometry/transfer-matrix. |
+| 66 | Teşekkür ve bibliyografya başlangıcı; yeni fiziksel deney bu sayfada değil. |
+| 67 | Kaynakça: mevcut QEC, fusion, topolojik kuram literatürü. |
+| 68 | Kaynakça: çalışma alanlarını izleme, yeni UST kanıtı değil. |
+| 69 | Kaynakça sonu; no-go donanım veya resmi UST doğrulaması yok. |
+
+## C. Rayan makalesinin ispat düzeyindeki omurgası — doğrudan denetim
+
+### C.1. Matematiksel nesnenin tanımı: Q=(F, Sigma, D, Gamma, E, mu)
+
+Rayan'ın tanım 3.1'indeki altı veri farklı rol oynar: alan teorisi `F`; topolojik/geometrik yer `Sigma`; füzyon/sınır etiketleri `D`; fiziksel donanım gerçekleştirmesi `Gamma`; hata ailesi `E`; hataların prior/olabilirlik ağırlığı `mu`. UST'nin `ONL` tanımı tek başına bu altı öğeyi sağlamaz. ONL klasik ölçüm etiketleri ve Bayes karar kuralları, bu altılının özellikle **mu, gözlem modeli ve decoder** kısmına oturur. UST 17 iç modlar fiziksel koda girdi olarak seçilirse `Gamma`, kodlama izometrisi, sensör operatörleri ve hata kanalı ayrıca verilir.
+
+### C.2. Tam doğru düzeltilebilirlik
+
+Bir kod projektörü P ve hata operatörleri Ei için zorunlu/yeterli doğru QEC ölçütü:
+
+`P Ei† Ej P = lambda_ij P`.
+
+Farklı ölçülmüş sendrom sektörleri arasında ölçüm projektörü gereği çarpım sıfır olur. Aynı sendromda kalan hata temsilleri ise ayrıca skaler olmalıdır. Rayan Teorem 3.12 bu iki durumu ayırır, böylece seçilmiş ölçümlerin mantıksal bilgiyi açığa vurmadığının operasyonel şartı netleşir.
+
+Salt `H†=H`, `U†U=I`, `tr rho=1` veya `17=16+1` koşulu KL'yi sağlamaz. Bu ifadeler dinamiğin belirli yönlerini denetler, hata kanalının kodu koruyup korumadığını denetlemez.
+
+### C.3. Ising dört-sigma ve altı-sigma
+
+Dört sigma, toplam vakum yükü için iki boyutlu alan verir. F-yeniden bağlama matrisi `Hadamard`, ölçümler `Z` ve `X` türündedir ve komütatör sıfır değildir. `||[(I+Z)/2,(I+X)/2]||_F=sqrt(1/2)=0.7071067811865476`. Kodun tamamının ölçümü mantıksal bilgiye erişir; syndrom-algebra olarak emniyetli değildir.
+
+Altı sigma örneğinde `dim H6=4`, `dim C6=2`. Hata `T=i gamma4 gamma5` kodu ortogonal sendrom alanına taşır ve `T²=I` olduğundan ölçüm sonrası geri döndürülür. `Eprime=i gamma1 gamma6` aynı sendrom alanına taşır, fakat `P T† Eprime P = X_L` (baz fazları önemsiz) olduğundan `{I,T,Eprime}` tek ölçümle exact QEC oluşturmaz. Bu yapı bizim 17-mod doğrulama deneyinin karşılaştırma referansıdır.
+
+### C.4. Konformal blok ve geometri
+
+Dört noktaya ait `x` kross-oranı için normalize ağırlıklar, makalenin belirli basitleştirilmiş blok-norm modelinde:
+
+`P(1|x)=(1+sqrt(1-x))/2` ve `P(psi|x)=(1-sqrt(1-x))/2`.
+
+`x=1/2` için ağırlıklar sırasıyla `0.853553390593`, `0.146446609407` olur. Burada `x`, somut hazırlanma, fiziksel dedektör ve gürültü modeli olmaksızın `P(T)` veya `P(Eprime)` ile özdeşleştirilemez. Bu ayrım UST katsayılarının ONL önsellerine otomatik atanmasını da engeller.
+
+### C.5. Eşik teoremi
+
+Rayan'ın tanımı P1 (bağlı bileşen sayımı), P2 (küçük bileşenlerin mantıksal etkisizliği), P3 (çözücünün gerçek hataya göre bileşen dengesi) sağlandığında:
+
+`q(p)=2 B p^kappa`, `P_fail ≤ [A |Omega_L|/(1-q)] q^(delta L)`.
+
+Bu koşulların biri doğrulanmadan formül UST'nin 17-mod eşiğine dönüşmez. Örnek `B=4`, `kappa=1/2` için sağlanan **koşullu/çok kaba** yeterli sınır `p<(2B)^(-1/kappa)=1/64=0.015625` olur. Bu sayı bir donanım eşiği, ampirik threshold veya evrensel UST sabiti değildir.
+
+## D. UST–MASTER17 ve ONL ile terim-terim birleştirme
+
+| Rayan niceliği | UST/ONL'de kullanılabilecek tanım | Matematiksel denetim / sınır |
+|---|---|---|
+| Mantıksal kod alanı HL | 17 iç mod içinden seçilmiş P-rank2 altalan | ONL etiketleri kendiliğinden fiziksel kod değildir |
+| Ortam/fiziksel Hilbert alanı HP | C^17 iç mod + gerçek fiziksel donanım | 17 iç mod =17 fiziksel kübit eşitliği doğru değil |
+| Ising sigma fusion yükleri | Kategorik 1, sigma, psi etiketleri | ONL `-0, Omega0,+0` ile izomorfik olduğu ispatlanmadı |
+| Footprint projektörleri | UST Fourier kanallarındaki ortogonal projektörler | Komütatörler ve mantıksal bilgi ifşa etmeme şartı aranır |
+| Kategoriye özgü F ve R | UST 17 halka Fourier baz değiştirmeleri | Baz üniteri olmak, Ising F,R örgü kategorisi ispatı değildir |
+| Hata ailesi | Gerçek fiziksel CPTP Kraus operatörleri | Üçlü Hermisyen H tek başına gürültü kanalı tanımlamaz |
+| Ölçüm kayıtları | ONL'de ikili, -0/Ω0/+0 üçlü, dört-kademe, analog | Etiketler klasik sensör çıktısıdır; 3 quantum state değildir |
+| `mu(E|s)` | ONL Bayes olasılıkları, kalibre Gauss veya fiziksel gürültü | Önseli/veriyi bilmeden `Nb` veya `TOm` yeni gerçek fiziksel hata oranı değildir |
+| Tekrarlı sendrom | UST Kasa2 ve QFT-zamanlı ölçüm akışı | 0.6 saniyelik UST tık = fiziksel QEC kapı süresi değildir |
+| Geometrik decoder | 17 halka `k=1,2` Fourier harmonikleri | Kategoriyle geometrik bağlantı ayrıca gerekir |
+| Peierls-eşiği | 17 çevrim kod ailesi, kod mesafesi | Her boy L'de büyüyen kod ailesi ve P1–P3 ispatı şart |
+| Termal maliyet | ONL karar hesaplaması, elektronik okuma | Mantıksal hata iyileşmesi = otomatik soğutma avantajı değildir |
+
+### D.1. Önemli yeni parite örüntüsü: 17 Ising sigma ile toplam vakum
+
+Ising füzyon kuralı `sigma × sigma = 1 + psi` ve `psi × sigma = sigma` olduğundan:
+
+`dim Hom(1,sigma^(2m))=2^(m-1)`; `dim Hom(sigma,sigma^(2m+1))=2^m`; `dim Hom(1,sigma^(2m+1))=0`.
+
+Dolayısıyla **17 adet sigma-anyonun toplam vakum yükü altuzayı sıfır boyutludur**. On yedi sigma toplam `sigma` yükünde 256 boyut oluşturabilir; 16 sigma toplam vakumda 128 boyut, 18 sigma toplam vakumda 256 boyut oluşturur. Sonuç: UST'nin 17 yapısal postulatını doğrudan “17 Ising anyonlu vakum kodu” şeklinde yorumlamak matematiksel engelle karşılaşır. UST'nin `16+1` ayrımı, 16 sigma + bir etiket gibi alternatifleri incelemek için bir sayı sayımıdır; otomatik kategori isomorfizmi değildir.
+
+### D.2. UST ring Laplasyeni ve fiziksel eşleme
+
+`L17 = 2I - S - S†`, `lambda_k=4 sin²(pi k/17)` ve sabit `o=(1,...,1)/sqrt17` için `L17 o=0`. Rank tam 16'dır. `q0,sq0` frekans birin, `c0,sc0` frekans ikinin sinüs/kosinüs ikilileridir. `K5=span{q0,sq0,o,c0,sc0}` seçilmiş Hermisyen MASTER17 `B17` operatöründe değişmezdir; `||(I-P_K5) B P_K5||_F≈6.65×10^-15`. Bu sayısal gözlem iç-modelin doğrusal, belirli W faz kuplajıyla sınırlıdır; tam QFT potansiyelinin doğrusal olmayan terimleri için kanıt değildir.
+
+### D.3. 17-modun içinde açık ve tam bir iki-boyutlu kod
+
+Ortonormal iç modlar `q=cos(k1)`, `c=cos(k2)`, `qprime=sin(k1)`, `cprime=sin(k2)`. Kod `P=|q><q|+|c><c|`, sendrom `Ps=|qprime><qprime|+|cprime><cprime|`, geri kalan `Prest=I-P-Ps` seçilsin.
+
+İki mantıksal vektörü aynı anda sendroma taşıyan üniter `E`:
+
+`E=|qprime><q|+|q><qprime|+|cprime><c|+|c><cprime|+Prest`.
+
+Seçilen P altında `E†=E`, `E²=I`, `P E P=0`, `P E† E P=P`; `Ps E P = E P`. Böylece `{I,E}` için Rayan'ın sektörel KL koşulları sağlanır; kodda hesaplanan norm artık hata `~10^-15` düzeyindedir. Ölçüm `(P,Ps,Prest)` olarak ayrılırsa `Ps` algılandığında E uygulanarak her `a|q>+b|c>` durumu tam geri getirilir. **Bu matematiksel bir kod tasarımıdır, seçilmiş MASTER17 fiziksel hata modeli değildir**.
+
+Aynı sendroma başka bir hata ekleyelim: `Eprime=E X_L`, `X_L=|q><c|+|c><q|+I-P` birimleştirilmiş mantıksal swap olsun. `P E† Eprime P = [[0,1],[1,0]]`, yani `X_L` skaler değildir. Bu, Rayan'ın Eprime gerilimini aynı 17 iç mod ortamında yineleyen **yeni bağımsız karşı-örnektir**. Özellikle tek başına 17 sayısı sendrom belirsizliğini gidermez.
+
+### D.4. Tek Omnium sıfır-modunu sendrom alanı kullanmak neden yetmez?
+
+İki-boyutlu mantıksal koddan `O1` tek-boyutlu moda yalnızca `Eo=|o>(b<q|+a<c|)` ile aktarım yapılırsa:
+
+`P Eo† Eo P = [[b²,ab],[ab,a²]]`, `a=Nb=0.633545340182`, `b=Ccb=0.366454659818`.
+
+Bu Gram matrisinin özdeğerleri `[0, a²+b²]=[0,0.535668715769]`. Skaler `lambda I2` değildir. Bu hata yalnız bazı kod süperpozisyonlarını taşır ve ölçüm mantıksal bilgi bağımlılığı oluşturur. Genel rank argümanı: `rank(Eo P)≤1`, oysa pozitif `lambda P` için `rank(P Eo†Eo P)=2` gerekirdi. Omnium aracılığı fiziksel kuantum hata düzeltme izometrisiyle özdeş değildir.
+
+### D.5. Karanlık durum ve enerji detuningi
+
+Sadece Q–O–C aracı kuplajında `|D>=(a|q>-b|c>)/sqrt(a²+b²)` bir karanlık vektördür. Ancak MASTER17'de `L17 q=lambda1 q`, `L17 c=lambda2 c` ve `lambda1 ≠ lambda2`. Parlak vektör `|B>=(b|q>+a|c>)/sqrt(a²+b²)` için:
+
+`<B| (a/Tom) L17 |D> = (a/Tom) ab/(a²+b²) (lambda1-lambda2) = -0.456909939984`.
+
+Dolayısıyla karanlık altuzay, tam modelin serbest 17 çevrimsel terimi altında korunmaz. Sabit faz, vites1 için iç Omnium moduna sızıntı olasılıkları `u=0.1`'de parlak `0.02103239`, karanlık `0.0000110261`; `u=1`'de parlak `0.79308245`, karanlık `0.07028018`. Bu sayılar modelin boyutsuz evrimine aittir, fiziksel decoherence oranları değildir. DFS iddiası için ayrıca gerçek ortam Lindblad operatörleri ve syndrome-safe koşulu gerekir.
+
+## E. ONL özgün 2 Aralık 2026 verileriyle yeniden denetim
+
+ONL makalesindeki `Y=2S-1+sigma Z`, `Z~N(0,1)` klasik stabilizer gözlemi üç sembole `{-0,Omega0,+0}` nicemlenir. Sabit `p(S=1)=0.2`, `sigma=1.25` için bağımsız hesap:
+
+| Nicemleme | Eşik(ler) | Mutual information bit |
+|---|---|---:|
+| İkili | 0 | 0.166935424764 |
+| Üçlü simetrik | -0.7, +0.7 | 0.204606228765 |
+| Üçlü optimize örnek | -0.45, +1.00 | 0.206533855391 |
+
+Bu değerler 2 Aralık ONL makalesinin bölüm 39'unda yazılı sayılarla (yuvarlama içinde) birebir uyuşur. **Bu kontrol, hesapların okunabilir ve yeniden üretilebilir olduğuna ilişkin olumlu iç doğrulamadır**; fiziksel ONL avantajı veya yeni kuantum fiziği kanıtı değildir.
+
+ONL makalesinin bölüm 40.1'inde tam ayrık üç-kubit Bayes karşılaştırması: ikili `%4.64379231`, son aşama risk-adaptif üçlü `%3.90903088`, dört seviyeli `%3.87280141`, analog `%3.72274840`. Bölüm 40.2'de ayrı 450.000 sentetik denemede d=3/5/7 için ikili üçlüye karşı sırasıyla `%1.874→%1.772667`, `%0.717333→%0.622000`, `%0.280667→%0.210000` raporlanır. Bu sonuçlar daha eski ONL çalışmasında vardır; bu raporda yeni deney sonucu diye sunulmaz. Ayrıca dört seviyeli ve ideal analog okuma aynı veriyi kullanınca daha iyi olduğundan ONL etiketlerine salt ad vermek fiziksel bilgi kapasitesini artırmaz.
+
+Veri işleme eşitsizliğinin zorunlu sınırı: `I(S; Q(Y)) ≤ I(S;Y)`. ONL etiketlemesi, veri azaltılmış okumada ara güven seviyesi sunar; yeterli fiziksel ek veri olmaksızın analog bilgiden daha iyi enformasyon üretmez.
+
+## F. Yeni tam 2^17 hata-deseni hesabı — heterojen bit flip
+
+17 fiziksel qubitli (17 iç UST modu ile özdeş değildir) bit-flip tekrar-kodu çevriminde her qubitin hata olasılığı aşağıdaki **seçilmiş örnek model** ile verilmiştir:
+
+`p_j = logistic(logit(p0)+eta[ Nb cos(2pi j/17) + Ccb cos(4pi j/17)])`, j=0,...,16.
+
+Burada `Nb`, `Ccb` UST referansından alınmış boyutsuz harmonik ağırlıkları; `p0` ve `eta` hesaplama için seçilmiş sentetik parametrelerdir. `p_j` gerçek bir kuantum çipinden alınmamıştır. Bütün `2^17=131072` hata vektörü ayrı ayrı sayılarak yanlış mantıksal kararın tam olasılığı elde edildi. Parite sendromu iki complement deseni ayıramaz; MAP, doğru önselde bu iki desenin olabilirliklerini karşılaştırır. Geleneksel eşit-ağırlık çözümleyici `w>=9` hata desenlerini kaçırır.
+
+| p0 | eta | Ortalama p_j | Eşit-ağırlık P_fail | Doğru-kalibre MAP P_fail | Göreli azalma |
+|---:|---:|---:|---:|---:|---:|
+| .10 | 0 | .100000 | 0.0000114644 | 0.0000114644 | %0 |
+| .10 | 1.5 | .123452 | 0.0000232176 | 0.00000761872 | %67.19 |
+| .12 | 1.5 | .145170 | 0.0000937924 | 0.0000294839 | %68.56 |
+| .15 | 1.5 | .176491 | 0.0004879262 | 0.0001458931 | %70.10 |
+
+`p0=.12, eta=1.5` için yanlış harmonik faz önselinin hata riski `0.0009525249`, eşit-ağırlıktan yaklaşık 10.2 kat daha yüksektir. Kalibrasyonun neden zorunlu olduğu doğrudan görülür.
+
+Bu kodun fiziksel sınırlaması: 17 fiziksel qubit üzerinde sadece X-bit çevirme hatalarına karşı kurulmuş tekrar kodu, genel `X/Z/Y` Pauli gürültüsüne karşı tam fault-tolerant code değildir; Z-kod mesafesi 1'dir. Bir mantıksal qubit için 17 fiziksel qubit harcar. Bu nedenle bilinen surface-code mimarilerine kıyasla otomatik olarak daha iyi donanım verimliliği olduğu iddia edilemez.
+
+## G. Yeni birleşik deney: Makale × UST-17 harmonikleri × ONL çok seviyeli gözlem
+
+### G.1. Bütün varsayımlar açık
+
+* Fiziksel prototip: 17 **fiziksel qubit** varsayan sentetik X-hata repetition ring; Rayan'ın footprint, yani parite sendromu kavramı kullanılır. Bu, UST iç Hilbert modlarının fiziksel olarak 17 qubite dönüştüğünün kanıtı değildir.
+* Fiziksel hata yeri j ve tur t için Bernoulli `F_j,t`, `P(F_j,t=1)=p_j` olup turlar ve yerler koşullu bağımsızdır. Sabit `p0=.18`, `eta=1.2`, ortalama `p_j=.19758034`, min `.10926409`, max `.42156615`.
+* Üç tur vardır. İlk iki turda komşu Z-parite sendromları gürültülü analog `Y_j,t = 2 s_j,t-1+sigma Z_j,t`, `sigma=1.25`. ONL üç etiket eşikleri `(-.5,+.5)` olarak seçildi; dört seviye `(-.5,0,+.5)`. Son turda **ideal/hatasız** sendrom varsayılır; gerçek donanımın zorunlu koşulu olarak sunulmaz.
+* Son ideal çevrim sendromu, iki complement son-error vektörü bırakır. Ara iki turdaki gizli `2^34` olası hata dizisi tek tek enumerate edilmek yerine her spatial site için `(e_{1,j},e_{2,j})∈{0,1}²` 4 durumlu transfer matrisleriyle tam marjinalize edilir. Bu, `tr(product_j M_j)` hesabıdır. Dolayısıyla her sentetik denemede decoder son posterior oranı tam hesaplanır; Monte Carlo yaklaşımı yalnız gerçek gürültü ve okuma olaylarının istatistiksel ortalamasındadır.
+* `n=100000` eşleştirilmiş sentetik deney, tek random seed `20261205`, bütün yöntemler **aynı** hata ve analog okuma geçmişlerini almıştır.
+
+### G.2. Tam Bayes/transfer-matris denklemi
+
+`E3^(0), E3^(1)=complement(E3^(0))` final ideal sendromla uyumlu iki olasılık olsun. `et_j` her tur sonunda biriken hata bitidir. Son kandidat c için:
+
+`Z_c(y) = sum_{e1,e2} product_j Pr(e1_j) Pr(e2_j xor e1_j) Pr(E3_j^(c) xor e2_j)`
+
+`                         × product_{t=1,2} Pr(y_t,j | e_t,j xor e_t,j+1)`.
+
+Bağlı tek boyutlu çevrim nedeniyle `Z_c(y)=Tr(M_0^(c) M_1^(c)...M_16^(c))` biçiminde 4×4 transfer matrislerinden hesaplanabilir. Soft-likelihood tablosu ikili, 3 seviye, 4 seviye ve analog için farklıdır; geri kalan fiziksel model ve gürültü geçmişi aynıdır. Mantıksal karar `argmax_c Z_c`'dir.
+
+### G.3. Sonuç (100.000 deneme)
+
+| Sendrom gözlemi | Mantıksal hata sayısı | Hata oranı | İkiliye göre göreli risk azalması |
+|---|---:|---:|---:|
+| İkili (sadece işaret) | 4.399 | 4.399% | — |
+| ONL üç seviyeli | 4.016 | 4.016% | 8.7065% |
+| Dört seviyeli | 3.996 | 3.996% | 9.1612% |
+| Analog Bayes | 3.628 | 3.628% | 17.5267% |
+
+**Not:** Yukarıdaki hata *sayısı* sütununda Türkiye sayı ayıracı kullanılmıştır: örneğin `4.399` = dört bin üç yüz doksan dokuz adet hata. Karşılaştırma sütunu sentetik hata oranını gösterir.
+
+Eşli karşılaştırmada üçlü–ikili risk azalması `0.383` yüzde puan, yüzde 95 normal yaklaşım güven aralığı `[0.29606,0.46994]` yüzde puan; analog–ikili farkı `0.771` yüzde puan ve aralığı `[0.67743,0.86457]` yüzde puan. Bu güven aralıkları yalnız tanımlı sentetik veri üretim modeli altındaki Monte Carlo belirsizliğini ölçer; model yanlışlığı veya kuantum donanımı sistematiklerini kapsamaz.
+
+Aynı 100.000 deney gerçek harmonik p_j profili yerine **yanlış homojen p** varsayımıyla çözüldüğünde mantıksal hata oranları ikili `%6.403`, üçlü `%5.738`, dört seviyeli `%5.669`, analog `%5.198` çıkmıştır. Bu fark, doğru bilgiye dayalı gürültü önseli ve analitik çok seviyeli olasılıkların birlikte kullanımının potansiyel etkisini gösterir. Ancak doğru kalibrasyon olmadan harmonik-önsel çok daha kötü sonuç da verebilir.
+
+### G.4. Ne matematiksel olarak yenidir, ne değildir?
+
+Yeni sayısal *birleşik demonstrasyon*: Rayan'ın ölçüm–hata izleri, UST'nin 17 konumlu k1/k2 ağırlıklı sentetik gürültü profili ve ONL'nin üç işaretli klasik gözlemi ilk kez burada **aynı simülasyon zincirinde** koşullu olarak birlikte kullanılmıştır. Alt problemlerin çoğu (Gaussian quantization, MAP, tensor/transfer-matrix, stabilizer decoders) bilinen yöntemlerdir. Dolayısıyla değer, nesnelerin doğru sınırlarda hesaplanabilir beraber çalıştırılmasıdır; yeni fizik yasası, eşik veya benzersiz matematiksel üstünlük ispatı değildir.
+
+Yeni 17-mod **tam cebirsel kodlama örneği**: `E` için KL'nin sağlanması ve `Eprime` için bozulması UST ring Fourier bazında bağımsız olarak hesaplanmıştır. Bu da UST'nin mevcut sayısal parametreleriyle gerçek bir QEC testinin kurulabileceğini, ancak otomatik QEC garantisi olmadığını gösterir.
+
+## H. Isı yükü, gerçek donanım ve ölçülebilir ilerleme
+
+### H.1. Kayıt için Landauer alt sınırı (fiziksel ölçüm değil)
+
+4 K sıcaklıktaki ideal, mantıksal olarak geri döndürülemez kayıt silme işlemi için eş olasılıklı tek ikili sembolün alt sınırı `k_B T ln2=3.82797184677×10^-23 J`; üçlü sembolün alt sınırı `k_B T ln3=6.06719183095×10^-23 J`'dur. Üçlü/eş-binary oranı `log2(3)=1.5849625`. Verim kazancı için üç etiketin daha fazla bilgi taşıması ile ölçüm ve elektronik maliyetlerinin birlikte hesaba katılması gerekir. Bu **soğutma gücü tasarrufu ispatı değildir**; yalnız ideal bilgi silme termodinamiği karşılaştırmasıdır. Fiziksel QEC döngü ısısı, amplifikatör, reset, kablo ve kriyostat maliyetleri üzerinden hesaplanmalıdır.
+
+### H.2. Gerçek dünyaya eklenebilecek koşullu, somut ilerleme
+
+Gerçek platformda ham analog parity ölçüm kayıtları bulunursa ONL benzeri üç seviyeli okuma, hard sign yerine ek güven kategorisini taşıyan daha az bitli bir arayüz sağlayabilir. Bu, klasik soft-decoding uygulamasının mühendislik biçimidir. Geometriye bağlı hata olasılıkları biliniyorsa Rayan'ın ağ/footprint mantığına ek olarak 17 Fourier ağırlıkları kullanılabilir; ancak yerel donanım gürültüsünün gerçekten 17 periyoda uyduğu ayrıca ölçülmelidir. Özellikle profil kayması örneğimiz, yanlış önselin fayda yerine büyük zarar doğurabileceğini gösteriyor.
+
+Faydanın kabul ölçütü aynı kod, aynı donanım, aynı iş yükü, aynı sıcaklık, aynı kalibrasyon bütçesi ve eşdeğer decoder CPU/FPGA maliyetinde **mantıksal hata/çevrim, hata korelasyonları, yüksek frekans okumaları, işlemci gecikmesi, enerji/bit ve total cryogenic watt** karşılaştırmasıdır. Bu raporda bu gerçek donanım verileri yoktur. Ham ONL etiketleri ölçümün fiziksel kuantum durumunda yeni koruma mekanizması yaratmaz.
+
+### H.3. Net bilimsel hüküm
+
+**Evet, hesaplanabilir bir QEC ilerlemesi vardır:** ONL'nin klasik ölçüm çok seviyeli nicemlemesi, matematiksel olarak doğru sendrom/footprint koşulları ve UST 17 Fourier örüntülerinden türetilmiş *kalibre gürültü önseli* kullanıldığında bu raporun tanımlı sentetik modelinde mantıksal hata olasılığı düşmektedir. Bu, 100.000 deneylik eşli çalışmayla sayısallaştırılmıştır. UST'nin 17-modlu modeli ayrıca sendrom güvenliğini/KL'yi denetlemek için yapıcı Hilbert-uzayı örnekleri sağlamaktadır.
+
+**Hayır, şu sonuçlar henüz çıkmıyor:** UST'nin QFT/GR birleşiminin QEC'yi doğrudan iyileştirdiği, `TOm` tünellemesinin fiziksel qubit decoherence'ı durdurduğu, tek O1 modunun bütün mantıksal qubiti kurtardığı, QEC threshold'unun `1/17` veya `%5.88` olduğu, gerçek donanımda fiziksel kübit/ısı/enerji azalması ölçüldüğü, analog optimal decoding'e özgün üstünlük sağlandığı veya 17-mode topolojinin Ising anyon kategorisiyle otomatik izomorfik olduğu.
+
+**Araştırmanın mevcut somut düzeyi:** Matematiksel eşleme, doğrulanmış iç numerik, tam sentetik Bayes decoder kıyası. Gerçek dünya teknoloji hazır oluşu, deneysel platform ve donanım verisi mevcut olmadan kanıtlanamaz.
+
+## I. İlgili makale bölüm/teorem dizini
+
+- Rayan, §2, denklem (2), sayfa 5: Knill–Laflamme.
+- Rayan, §3, tanım 3.1, s.7; teorem 3.4, s.10; tanım 3.6, s.11; lemma 3.8, s.12; teorem 3.12, s.14–15; önerme 3.14, s.15–16.
+- Rayan, §4, önerme 4.1 s.20–21; önerme 4.3 s.22: lokal skalerlik ve multiplicity sorunları.
+- Rayan, §5, önerme 5.1 s.23–24: Ising F=H ve Clifford gölgesi.
+- Rayan, §6, tanım 6.1 s.27 ve önerme 6.2 s.28; §7.3 s.40–41: konformal likelihood.
+- Rayan, §7.1 s.34–36: dört sigma Z/X; §7.2 s.36–39: altı sigma `{I,T,Eprime}`; §7.3 s.40–42: x ile ağırlık.
+- Rayan, §8.2 s.45–48: yerel stochastic, teorem 8.6, önerme 8.8; §8.3 s.48–49: 2m sigma boyutları.
+- Rayan, §8.4–8.12 s.50–56: ölçüm çevrimi, spacetime, decoder ve mimari öneriler.
+- Rayan, §9–10 s.56–64: Hopf/tube/Yangian ve Higgs/Jacobian/Stokes yönleri (makalede büyük ölçüde araştırma programı).
+- Rayan, §11 s.64–65: açıklanan açık problemler ve kapsam sınırları.
+- ONL, *ONL_Research_TR.pdf*, §36–40, PDF s.24–28; §42–45, PDF s.29–30: entropy/data-processing/benchmark ve sonuç sınırları.
+- UST, `UST_MASTER17_REFERANS_2026_11_27/REFERENCE.md`: `L17`, `B17`, `M17²`, tek Lorentzian EFT.
+- UST, `UST_MASTER17_ALTIN_ORANSIZ_TEKNIK_RAPOR.md`, 30 Kasım 2026: beş-mod kapanışı, spektral sayılar ve olasılık karşılaştırması.
+
+## J. Yeniden üretilebilir araştırma dosyaları
+
+1. `QEC_UST_ONL_reproducible.py` — 17 Fourier/linear algebra, KL, Ising F, ONL mutual information, 131072 gerçek hata örüntüsünün tam sayımı, 4 K Landauer hesabı.
+2. `QEC_UST_ONL_calculations.json` — temel cebir ve ilk tam örüntü sonuçları.
+3. `QEC_UST_ONL_17_ring.csv` — heterojen 17-konumlu sentetik QEC karşılaştırması.
+4. `QEC_UST_ONL_joint_temporal_fast.py` — 17 konumlu 3-çevrimli soft-syndrome modeli, her denemede gizli 2^34 durumun 4×4 transfer matrisiyle tam marjinalizasyonu; Numba hızlandırma.
+5. `QEC_UST_ONL_joint_temporal_fast.json` — eşli 100000 Monte Carlo sonucunun ham sayıları ve güven aralığı.
+6. `QEC_UST_ONL_satir_envanteri.csv` — PDF'nin 69 sayfasında bulunan 3098 boş olmayan metin satırı, sınıf/öncelik ve temas alanı. PDF okuyucusundaki satır sayımı 3573 satır olabilir; fark PDF çıkarım düzeninin satır bölme kuralından kaynaklanır. Bu envanter otomatik indeks, insan tarafından her satır için ayrı bağımsız teorem ispatı değildir.
+
+### Özgünlük ve dürüst bilimsel raporlama notu
+
+Makaleye ait asıl teorik sonuçların yazarı Steven Rayan'dır; ONL'nin 2 Aralık'ta raporlanan üç-kubit sentetik QEC değerleri Niyazi Öcal'ın önceden geliştirdiği çalışmadır. Bu raporun yeni içerikleri 17-mode KL gerçekleştirim/engeli, 17 harmoniklerle şartlı hata oranları ve ikisini üç seviyeli ölçümle bütünleştiren 100000 denemelik aktarım matrisi hesabıdır. Burada sayısallaştırılmış QEC yönteminin bilinen soft-decoding/Bayesian-decoding teknikleriyle örtüşen kısmı açıkça ayrılmıştır. Bağımsız literatür düzeyinde yeni bir QEC teoremi veya gözlemsel fizik buluşu iddia edilmemektedir.
+
+## K. Kontrol deneyi: 17 Fourier örüntüsü kaldırılırsa ONL okuyucusu ne yapıyor?
+
+Aynı 100.000 tekrar, aynı fiziksel kod, aynı üç çevrim, aynı Gauss dedektör gürültüsü ve aynı seed korunup yalnız harmonik kontrast `eta=0` yapıldı; bu durumda her konumda hata olasılığı `p_j=0.18` olur ve UST Fourier örüntüsü ortadan kalkar.
+
+| Kontrol deneyi | İkili | ONL üçlü | Dört seviye | Analog |
+|---|---:|---:|---:|---:|
+| Homojen p_j=0.18 | %8.785 | %7.890 | %7.874 | %7.171 |
+
+Bu kontrol önemli: **ONL üçlü okumanın ikili okumaya göre kazanımı, UST harmonik önseli yokken de devam eder**. Dolayısıyla çok seviyeli okuma kazanımının UST'nin yeni fiziksel etkisinin kanıtı olduğu sonucu çıkmaz. Buna karşılık heterojen gürültü biliniyorsa onun doğru kullanılması ek model-uyum avantajı getirebilir. Heterojen ile homojen modelin ham hata oranları doğrudan fiziksel performans üstünlüğü olarak karşılaştırılamaz; bunlar farklı gürültü dağılımlarıdır. Kontrolün makine-okunur sonucu `QEC_UST_ONL_joint_temporal_uniform_control.json` dosyasında kayıtlıdır.
+
+## L. Reprodüksiyon ve bağımsız denetim kontrol listesi
+
+- Makale 69 PDF sayfası için sayfa/satır indeksi: `QEC_UST_ONL_satir_envanteri.csv`.
+- 17 çevrim rank/özdeğer: NumPy `eigvalsh`, sıfır mod, sin/cos baz normları.
+- QEC KL: `||E²−I||`, `P E P`, `P E† E P`, `P E†Eprime P`, 2×2 Gram rank.
+- OMNIUM BFS/DFS: `o` tek modu, karanlık-parlak λ ayrılığı, `e^{-i B u}` ile sızıntı.
+- ONL Gauss MI: normal CDF entropi, üç karşılaştırma sayısının kaynak makaleyle birebir eşleşmesi.
+- 17 bitli tekrar kodu: `2^17=131072` desenin tam olasılık toplamı 1 olacak şekilde sayılması; uniform, doğru harmonik ve yanlış faz önselleri.
+- Zamanlı ortak model: 4×4 transfer matrisleri, 100000 eşleştirilmiş deney, tekrarlanabilir seed, 95% eşli normal yaklaşık GA.
+- Uniform önsel karşılaştırması ve `eta=0` kontrolü.
+- QEC'de eksik fiziksel veriler: gerçek anyon/fusion kategorisi için UST realizasyonu, kalibre donanım p_j, ölçüm kanalı ve tam CPTP/hardware decoder.
+
+**Teknik sonuç:** Bir matematiksel olarak geçerli UST 17-mod/QEC sendrom gerçekleştirimini ve bir sentetik ONL soft-decoding performans kazanımını birlikte belgeledik. Bu iki somut sonucun varlığı, ne tek başına termodinamik ısı çözümü, ne tam ölçüm problemi çözümü, ne de deneysel kuantum kütleçekimi doğrulamasıdır.

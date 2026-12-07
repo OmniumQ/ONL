@@ -1,0 +1,151 @@
+# UST-MASTER-17 — Ana Zincir Birleşik Türetim ve Sayısal Denetim
+
+**Kapsam:** UST'nin önceden kullanılan postulatları ve önceki raporlardaki matematiksel modeller yeniden düzenlenmiştir; yeni bir fizik postulatı, serbest sayısal sabit, yeni parçacık ya da bağımsız deneysel sonuç eklenmemiştir.
+
+**Ana omurga:** U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR + QFT → (w0, wa, S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle.
+
+**Etiketler:** **P** kurucu postulat; **M** önceki çalışmalarda seçilmiş model; **K** belirtilen model altında kesin hesap/özdeşlik; **A** fiziksel türetimi veya deneysel geçerliliği açık bağlantı.
+
+## 1. ONL, 0. Element ve 17 bileşenin ayrımı
+
+- **P:** Ω0 ontolojik kaynak/0. Element; ONL'de −0, Ω0, +0 geleneksel reel sıfırdan farklı **etiketli** sınır durumlarıdır. F17 iç durum uzayını temsil eder. Ω0 ontolojik nesnesi, |Ω⟩ üç kanallı kuantum baz vektörü, ΦΩ(x) etkin skaler alanı ve Omnium uzay-zaman gridi aynı matematiksel nesne değildir. Bunları birbirine bağlamak için temsil haritaları gerekir.
+- **M:** H17=C16 ⊕ C_O. Bunun 16 aktif ve bir ayrı Omnium durumu vardır. Ayrı bir gösterimde 16=4 faz ×4 kasa kayıt sayısı olabilir; bu 4 fiziksel zaman ölçeğinin gerçekten dört bağımsız Hilbert vektörü olduğunu kanıtlamaz. Spin(10)'un 16 yarı-spinörü de olası temsildir; aynı boyutlu olması temsilin özdeşliği değildir. M17'nin 17 fiziksel uzay-zaman boyutu olduğu bu sayımdan çıkmaz.
+- **P/M:** Fiziksel uzay-zamanın Omnium üzerinden ayrıklandığı özel model, 17 adet iç serbestlik derecesinin ayrık olmasıyla özdeş değildir.
+
+## 2. Ortak sayısal temel
+
+α=0.0072973525693; Nb=(3−√3)/2−α/17=0.6335453401820732; Ccb=1−Nb=0.3664546598179268; Δ=Nb−Ccb=0.2670906803641464; TOm=exp(−2πNbCcb)=0.2325291346755397; TOm²=0.0540697984729553; κ1=πNb=1.9903413864320476 rad/tık; κ2=2κ1=3.980682772864095 rad/tık; Vb=(1+Nb)/(2−Nb)=1.195462526652538; ΩDM=Δ/(1+α)=0.2651557454041567 (**fenomenolojik tanım**). Geçiş genliği TOm, geçiş olasılığı TOm²'den ayrılır. Δ=ΩDM eşitliği kurulmaz.
+
+## 3. 17 iç düğümden spektruma: F17 → grid → HΩ
+
+**M:** Eşit aralıklı 17'li iç çemberde θ_j=2πj/17 ve iç ayrık Laplasyen `(L17 f)_j=(2f_j−f_{j+1}−f_{j−1})/ℓ_O²`, j mod17. Fourier özmodları `v_j^(n)=17^(−1/2)exp(2πinj/17)` ve özdeğerler `λ_n=4/ℓ_O² sin²(π n/17)`. **K:** Bir sıfır mod ve 8 ikili eşlenik mod, yalnızca üniform halka için. `K17(s)=1/17 Σ_n exp(−sλ_n)`, `K17(0)=1`, `K17(∞)=1/17`; `s/ℓ_O²=1` için 0.3085083225537, `s/ℓ_O²=100` için 0.0588236898077. Omnium düğümünü tekilleştiren farklı ağırlıklar eklenirse üniform halka özdeğerleri değişir. İç 17 mod tek başına dış 4B UV momentumunu kesmez.
+
+**M:** Dış fiziksel uzamsal örgü için ℓ_O=ℓ_P/Nb=2.551127594965039×10^−35m. Bir boyutta k'da `ω²=4c² sin²(kℓ_O/2)/ℓ_O²` ve `|v_g|=c|cos(kℓ_O/2)|≤c`. Bu, seçilen yerel kafes dalga denklemi altında **K**; kozmik yayılımın bütün sektörler için bu dispersiyona uyduğu henüz **A**. `ℓ_O/c=8.5096456795×10^−44s`. 4B Öklidyen regulator kullanıldığında `hat p²=(4/ℓ_O²)Σ_{μ=1}^4 sin²(p_μℓ_O/2)` ve `p_μ∈[−π/ℓ_O,π/ℓ_O]`; sabit aralıklı standart pozitif-kütleli momentum integralleri sonludur. Sürekli difeomorfizm/Lorentzian üniterlik ve kuantum kütleçekimi UV tamamlanması bu sonuçtan otomatik çıkmaz.
+
+**M (önceden kurulmuş eylem):** `S_E=ℓ_O⁴ Σ_{x,j}{ ½Σ_μ|U_{xμ}Φ_{x+ℓ_O μ,j}−Φ_{x,j}|²/ℓ_O² + ζ|Φ_{x,j+1}−Φ_{x,j}|²/(2ℓ_O²)+m²|Φ_{x,j}|²/2+λ|Φ_{x,j}|⁴/4 }+ S_Wilson + S_Regge`. Bu yapı 4B kafes, 17 iç modu, ayar bağlantıları ve ayrık geometriyi aynı eylem sınıfında tanımlar. ζ, m², λ ve geometrik ayrık bağlantıların sayısal değerleri 17 postulatından henüz türetilmemiştir.
+
+## 4. Q ↔ Omnium ↔ C: HΩ'nin kesin özçözümü
+
+**M:** Q, Ω, C üç durumlu önceki etkin modelde `u=t/τ`, `τ=0.6s`, `i dψ/du=κ_j K ψ`,
+
+`K=[[0,b,0],[b,0,a],[0,a,0]]`, `a=Nb`, `b=Ccb`.
+
+**K:** `λ0=√(a²+b²)=0.7318939238500968`, `spec(K)={−λ0,0,+λ0}`.
+
+`|B⟩=(b|Q⟩+a|C⟩)/λ0`, `|D⟩=(a|Q⟩−b|C⟩)/λ0` ile `K|B⟩=λ0|Ω⟩`, `K|Ω⟩=λ0|B⟩`, `K|D⟩=0`. Bu, **Omnium aracılı bir etkin geçiş kanalı ve Hamiltonyenden ayrışan bir özdurum** olduğunu ispatlar; D özdurumunun kozmolojik karanlık madde olduğu sonucu çıkmaz.
+
+Başlangıç ψ(0)=|Q⟩:
+
+- `q(u)=(a²+b² cos(κ λ0u))/λ0²`;
+- `o(u)=−i (b/λ0)sin(κ λ0u)`;
+- `c(u)=ab[cos(κ λ0u)−1]/λ0²`.
+
+`P_Q+P_Ω+P_C=1` özdeşliği vardır. Bir tıkta Vites1 `(0.6050388478, 0.2474458298, 0.1475153224)`; Vites2 `(0.2551344356, 0.0128249545, 0.7320406099)`; `P_Q→C,max=4a²b²/(a²+b²)²=0.7513863887`.
+
+**İlk kez tek hat üzerinde açık bağlantı:** `o(0)=0` ise `i o'=κ(bq+ac)` integralinden `o(u)=−iκ∫₀ᵘ [bq(v)+ac(v)]dv`. Buradan tam olarak
+
+`q'(u)=−κ²b ∫₀ᵘ[bq(v)+ac(v)]dv`,
+`c'(u)=−κ²a ∫₀ᵘ[bq(v)+ac(v)]dv`.
+
+**K:** Ω ara durumu elimine edildiğinde Q ve C, aynı geçmişe bağlı integral aracılığıyla birlikte evrilir. Bu matematiksel bir bellek çekirdeğidir; fiziksel gravitasyonel hafızanın otomatik ispatı değildir.
+
+Özdeğer problemi için `(K−εI)v=0`, `ε≠0`, Ω bileşenini elimine edersek
+
+`ε (q,c)^T=[1/ε]*[[b²,ab],[ab,a²]] (q,c)^T`.
+
+Etkin Q–C çapraz elemanı `ab/ε` gelir; enerjiye bağımlıdır ve ε=0'daki karanlık özdurum ayrı ele alınır. Bu sonuç ek katsayı eklemeden **HΩ → Q↔C** matematiksel bağlantısını kurar.
+
+**Genel 17→3 ilişkisi:** Her bir 17×17 Hermisyen Hamiltonyende P, üç seçili etkin duruma projektör olsun. Qr=I−P ile `H_eff(E)=PHP+PHQr(E−QrHQr)^−1QrHP` Schur tamamlayanı kesin bağıntıdır (ters bulunduğu enerjilerde). Önceki 3×3 K matrisi bu etkin Hamiltonyenin belirli bir düşük boyutlu modeli olarak kullanılabilir; 17'li girdiden a,b'nin zorunlu çıktığı henüz gösterilmiş değildir.
+
+## 5. Zamana bağlama: Dört faz ve dört Kasa
+
+**P:** 1 UST tık=60 salise=0.6 SI s=5,515,579,062 sezyum-133 hiperince geçiş dönemi. Dört eşit faz kayıt süresi (seçilirse) NEFİ→RA→GÖK→Nİ için 0.15 s'dir. `X4|n⟩=|n+1 mod4⟩`, `X4⁴=I`; üç sektörlü dalga fonksiyonunun genel kapı çevriminin aynısı değildir. Önceki kontrol kapısı örneğinde bir tık sonunda |Q⟩'ya dönüş olasılığı Vites1 0.9015836026, Vites2 0.5000469482; tam çevrim tüm durumlar için özdeşlik sağlamaz.
+
+- **Kasa 1:** Planck `t_P=5.391247×10⁻⁴⁴ s`; alternatif `t_P/TOm=2.3185253786×10⁻⁴³ s`, uzay örgüsü ışık-geçiş süresi `ℓ_O/c=8.5096456795×10⁻⁴⁴ s` birbirinden farklı model tanımlarıdır. Henüz eşitlenmez.
+- **Kasa 2:** `τ=0.6s`; `τ/t_P≈1.1129150640×10⁴³`; `τ/(ℓ_O/c)≈7.0508223562×10⁴²`. Bunlar ölçek oranlarıdır, fiziksel işlem sayısı ölçümü değildir.
+- **Kasa 3:** FLRW zamanı `H=ȧ/a`; koşullu döngü `T_cycle=t0/Nb²`; `t0=13.8 Gyr` dış girdi kullanılırsa `T_cycle=34.3814100875 Gyr`, `χ(t0)=2πNb²=144.4966913°`. Bunlar bağımsız öngörü değildir.
+- **Kasa 4:** Saat, faz ve kozmik bütçe arasında Z/senkronizasyon denetimi; dördüncü temel zaman yönü değildir.
+
+**M:** Kuramoto birinci dereceden etkin Q−C faz modeli `δ'=πΔ−2 TOm sinδ` (tık başına); `πΔ=0.8390901193 >2TOm=0.4650582694`. **K:** Bağıl fazda denge yok; faz sürüklenmesi `2π/√[(πΔ)²−(2TOm)²]=8.9962615068` tık=`5.3977569041s`. Bu fenomenolojik akış, aşağıdaki kapalı kuantum/kovaryant eylemden kendiliğinden türemiyor.
+
+**M:** Kasa4 `x=Nb Ccb²=0.0850781814029`, `F4=1+x=1.085078181403`; önceden önerilen statik metrik `g00=−(1+2x)` için `A=√(1+2x)=1.081737658957`; 0.6s koordinat aralığında 0.6490425954s ve 0.6510469088s; aradaki fark 0.0020043135s. `g00_eff=−(1+x)²` ayrıca seçilirse F4 **tam** çıkar: ek metrik terimi `−x²`. Bu ek terimin fiziksel FLRW kökeni henüz gösterilmedi; bir saat için 0.6s koordinat mı, öz-zaman mı olduğu açıkça tanımlanmalıdır.
+
+## 6. ΦΩ → GR+QFT: Önceden kurulan ortak etkin eylem ve tam varyasyonları
+
+İşaretler için `(-,+,+,+)` metrik ve `ℏ=c=1` kullanılmıştır. Ricci skaleri `R_g`, faz kombinasyonu `r_θ=θ_Q+θ_C−2θ_Ω`'dan ayrıdır. Önceki kaynaklarda yer alan sembolik, henüz tüm katsayıları sabitlenmemiş 4B etkin eylem:
+
+```
+S_eff=∫d⁴x√−g [
+  (M_Pl²/2)F(ΦΩ)R_g + β R_g²
+  − ½(∇ΦΩ)² − VΩ(ΦΩ)
+  − (f²/2)Σ_{i=Q,C,Ω}(∇θ_i)² − ε(1−cos r_θ)
+  − (D X)†(D X) − X† M_X²(ΦΩ) X
+  − (λ/2)(X†X)² + L_SM + L_portal
+]
+```
+
+Bu, hazır daha önce kullanılan **etkin eylem adayıdır**; burada yeni katsayı atanmadı. X=(X_Q,X_Ω,X_C) etkin nötr kolektif alanlarını ifade eder; standart model alanlarıyla özdeşliği ayrıca gerekçelendirilmelidir. F fonksiyonu, β, potansiyel ve Portal kuplajları henüz bütünsel şekilde 17 spektrumundan hesaplanmış değildir. Dört faz için önceki saat operatörü veya önceden kullanılan `−Λ4⁴[1−cos(4ϑ)]` kontrol sektörü ayrı tutulmalıdır; dört işlem fazı, üç Q/Ω/C sektöründen farklıdır.
+
+**Metrik varyasyonu — K (bu eyleme bağlı):**
+
+`M_Pl² [F G_{μν}+(g_{μν}□−∇_μ∇_ν)F] + 2β H^{R²}_{μν}= T_{μν}^{all}`,
+
+`H^{R²}_{μν}=2R_g R_{μν}−½g_{μν}R_g²+2(g_{μν}□−∇_μ∇_ν)R_g`,
+
+`T_{μν}^{all}=−2/√−g δS_non_grav/δg^{μν}`.
+
+**Omnium skaler varyasyonu — K:**
+
+`□ΦΩ − VΩ'(ΦΩ) +(M_Pl²/2)F'(ΦΩ)R_g + ∂L_X/∂ΦΩ + ∂L_portal/∂ΦΩ=0`, varsayılan Φ'ye bağımlı türev kuplajları yoksa. Bu denklemde ∂L_X/∂ΦΩ, X için kütle karışım matrisinin Φ'ye bağımlılığını içerir.
+
+**Faz varyasyonları — K:**
+
+`f²(θ̈_Q+3Hθ̇_Q)+ε sin r_θ=0`,
+`f²(θ̈_C+3Hθ̇_C)+ε sin r_θ=0`,
+`f²(θ̈_Ω+3Hθ̇_Ω)−2ε sin r_θ=0`.
+
+Toplayıp çıkarınca:
+
+`r̈_θ+3H ṙ_θ+(6ε/f²)sin r_θ=0`,
+`δ̈+3Hδ̇=0`, δ=θ_Q−θ_C.
+
+**K:** Buradaki kapalı etkin alan eylemi Q−C fark fazı için `δ̇∝a_cosmic⁻³` üretir. Birinci dereceden Kuramoto sürekli sürüklenmesiyle **aynı denklem değildir**. İki ayrı tanımlanmış etkin rejimin eşleştirilmesi açık bir fiziksel bağlantıdır.
+
+Faz enerji yoğunluğu ve basıncı (`N=1`, c=1):
+
+`ρ_phase=(f²/2) Σ θ̇_i² + ε(1−cos r_θ)`,
+`p_phase=(f²/2) Σ θ̇_i² − ε(1−cos r_θ)`.
+
+**K:** Yukarıdaki faz denklemlerinden `ρ̇_phase+3H(ρ_phase+p_phase)=0` (başka portallar yoksa); Einstein Bianchi özdeşliği toplam kovaryant korunumla tutarlıdır. Eğer Q/C/Ω sektörleri enerji alışverişi yapıyorsa sadece toplam diverjans sıfır kalır, sektörel kaynaklar birbirini götürmelidir.
+
+**Düz FLRW 00 denklemi (K):**
+
+`3[M_Pl² F(ΦΩ)+4βR_g]H²=ρ_all +β R_g²−3M_Pl² H Ḟ −12β H Ṙ_g`,
+
+`R_g=6(Ḣ+2H²)`. Burada `ρ_all`, gravite terimi hariç etkin alanların ve madde alanlarının T00 toplamıdır. Düşük eğrilikte `F→1, βR_g→0, Ḟ→0`, standart `3M_Pl² H²=ρ_all` sonucuna iner. Bu denklemin elde edilmesi, F ve β'nin sayısal fiziksel yasadan türediğini ispat etmez.
+
+**QFT bağı:** Kafes eyleminin kuadratik sınırında `G_n(p)=[hat p²+m²+4ζ sin²(πn/17)/ℓ_O²]⁻¹`. Bu yayıcılarla düzenlenmiş fonksiyonel integralin bir-ilmek katkıları `Γ^(1)=(iℏ/2)Tr ln D_B−iℏ Tr ln D_F+...` biçimindedir. Aynı etkin eylemdeki g üzerinden varyasyon, enerji-momentum kaynaklarını verir. Dış 4B momentumunun sabit kafeste sınırlı olması, tam Lorentzian üniterlik veya kuantum gravitasyonunun UV tamamlanması için tek başına yeterli değildir.
+
+## 7. Q/C/Ω → kozmoloji ve diğer ana zincir düğümleri
+
+**Önceden tanımlanmış fenomenolojik yoğunluk modeli:** `Ω_DM=Δ/(1+α)=0.2651557454`, `Ω_b=Ccb Ω_DM/2=0.04858377924`, dış girdi `Ω_r=0.000092`, `Ω_Ω=1−Ω_DM−Ω_b−Ω_r=0.68616847536`. Bunlar hesaplanan **koşullu bütçe**, temel eylemden çıkan özgün gözlemsel öngörü değildir. Düz FLRW için `Σ Ω_i=1`, sektörlerde Q↔C ve O↔C akımları varsa `Σ J_i=0` ve `∇_μT^{μν}_{total}=0` zorunludur. Eski kaynakta örnekleme amaçlı seçilen ξ_XC ve ξ_OC katsayıları burada yeni fiziksel parametre olarak kabul edilmedi.
+
+**Kasa 2–3 sayısal eşleme:** Dış referans olarak `H0=67.4 km s⁻¹ Mpc⁻¹` seçildiğinde `H0×0.6s=1.31057114465×10⁻¹⁸`. Bu, kozmik genişlemenin tek bir UST tıkına oranıdır; `F4−A≈0.00334` farkının Hubble kaynaklı olarak zorunlu çıkışı değildir.
+
+**CMB / (w0,wa,S8):** `w(a)=w0+wa(1−a)` fenomenolojik form ve perturbasyon denklemleri; özgün Ω/kanal dinamiğinden türetim gerektirir. **Black Holes:** Aynı eylemin eğri/yoğun madde çözümü ve kuantum korelasyonları kullanılmalı; yalnızca 17-kafes UV düzenleyicisinden kara delik tekilliği çözülmüş olmaz. **Cosmic Calendar/New Cycle:** Seçilen `T_cycle=t0/Nb²` örnek zaman modelidir; bir yeniden doğuş geçişi henüz eylemden çıkarılmadı.
+
+## 8. Sonuç: tek hatta ne kesin kuruldu?
+
+1. **17 iç mod → matematiksel spektrum (K);** dış 4B kafes UV kesmesi, UST'nin seçilmiş ayrık dış geometri postulatına bağlı (M).
+2. **Q↔Ω↔C → Q↔C etkin kuplaj (K)**, açık Hamiltonyen, özdurumlar, kısa-zaman popülasyon akışı, bellek çekirdeği ve sayısal geçişler.
+3. **HΩ ↔ Dört faz / iki vites / Kasa2 (K)**: belirli saat operatörü ve açık zaman ölçekleme; dört fiziksel zaman kasasını birbirine eşitlemek doğru değildir.
+4. **ΦΩ / faz alanları ↔ etkin uzay-zaman geometrisi (K|M):** Önceden tanımlanmış ortak alan eylemi seçildiğinde skaler, faz ve Einstein denklemleri tam varyasyonla çıkar.
+5. **GR + QFT ↔ kozmolojik enerji bilançosu (K|M):** Kovaryant toplam korunum zorunlu; yoğunlukların UST sabitleriyle fonksiyonel eşlemesi şu anda seçilmiş fenomenolojik bağıntıdır.
+
+**Bağlantının hâlâ açık olan tek temel dinamiki:** F17 üzerinde seçilmiş tam ayrık eylemin 17 iç durumunu, 3×3 Q/C/Ω Hamiltonyenini, dört faz kontrolünü, ΦΩ ve metrik sektörünü **tek ve fiziksel olarak geçerli Lorentzian/üniter kuantum kurama zorunlu olarak indirgemesi**. Bu rapor bu indirgemeyi uydurmaz; mevcut modeller arasında hesaplanabilen bütün eşitlikleri bir araya getirir ve eksik matematiksel eşleştirmeyi açıkça tanımlar.
+
+## Reprodüksiyon
+
+- Hesap kodu: `ust_master17_birlesik_hesap.py`
+- Sayısal çıktı: `UST_MASTER17_BIRLESIK_SAYISAL_SONUCLAR_2026-11-24.json`
+- Bu rapor: `UST_MASTER17_ANA_ZINCIR_BIRLESIK_TURETIM_2026-11-24.md`

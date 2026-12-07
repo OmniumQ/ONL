@@ -1,0 +1,85 @@
+# UST–MASTER17: Q↔Omnium↔C + İki Vites + Phi/Harmonik + Dört Kasa tek sistem
+
+**Referans:** `/mnt/data/UST_MASTER17_REFERANS_2026_11_27/REFERENCE.md` (dondurulmuş `v1`); kodu değiştirilmedi. **Statü:** kaynağa sadık yeni *hesap/entegrasyon eki*. 17 postülatı korunur, sonsuz +1 modeli aktif değildir, iptal edilmiş Floquet gölge/3 nesil varsayımı aktif değildir. Tüm benchmark kütleleri referansın kendi boyutsuz birimlerindedir.
+
+## 1. Kinematik, aynı eylem
+
+4D Lorentzian uzay-zaman `(M_4,g)`. İç skaler `X∈R^17`; `o=(1,…,1)/√17`, `Phi=oᵀX`. SM fermiyonları ayrı bir kiral Fock/temsil uzayında (17 reel skaler ile özdeşleştirilmez).
+
+`B=(Nb/TOm)L17+π Nb (1+χ) Wδ`,
+`Wδ=Cb (|qδ><o|+h.c.)+Nb (|cδ><o|+h.c.)`,
+`M²=m0² I+μ² B²`, `κ1=πNb`, `κ2=2πNb`.
+
+Ana eylem:
+
+```
+S = ∫√−g { 1/2 (MbarP²−ξPhi²) R −ρΛ− 1/2(∂X)²
+           −1/2 ∑_{a=δ,θ,χ} f_a²(∂a)²
+           −[1/2 XᵀM²(χ,δ)X+(λX/4)∑Xj⁴
+             +λHΩ (H†H)Phi²+VSM(H)
+             +λχ χ²(1−χ)²+Λlock⁴(1−cos(17δ−4θ))]
+           +LSM,kin/gauge/Yukawa+cW C²+cR R²+cRic Ric²+Ld>4 }
+```
+
+`ξ=8/51`. Nonminimal coupling requires `F=MbarP²−ξPhi²>0` in the two-derivative scalar–tensor regime.
+
+## 2. Doğrudan türevler
+
+`Bχ=πNb Wδ`, `Bδ=κ(χ) ∂δWδ`;
+`M²_χ=μ²(B Bχ+Bχ B)`, `M²_δ=μ²(B Bδ+Bδ B)`.
+
+```
+V_X = M²X+λX X^[3]+2 λHΩ(H†H)Phi o
+V_χ = 1/2 Xᵀ M²_χ X+2λχ χ(1−χ)(1−2χ)
+V_δ = 1/2 Xᵀ M²_δ X+17 Λlock⁴ sin(17δ−4θ)
+V_θ = −4 Λlock⁴ sin(17δ−4θ)
+```
+
+Exact 4D field equations:
+`□X−V_X−ξR Phi o=0`, `f_a²□a−V_a=0`; Higgs/SM E-L as in the frozen action. Gravity: `F Gμν=Tμν(canonical+SM)−ρΛgμν+∇μ∇νF−gμν□F+Tμν(higher)`.
+
+On spatially homogeneous FLRW, the X and phase equations read
+`ddot X+3H dot X+V_X+ξ R Phi o=0`,
+`f_a²(ddot a+3H dot a)+V_a=0`. Together with
+`3F H²+3H dot F = ρ`, `ρ=ρΛ+V+1/2|dot X|²+1/2∑f_a² dot a²+ρSM`, 
+these are the *same* dynamical system, not independent modules. In this FLRW benchmark only, the R²/Weyl²/Ric² variations have been set aside; full higher-derivative cosmology requires their variation.
+
+## 3. Gold/golden harmonic, 90°/360°
+
+`qδ(j)=√(2/17)cos(2πj/17−δ)`; `cδ(j)=√(2/17)cos(4πj/17−2δ)`.
+Full `δ→δ+2π` cycle returns both basis vectors. Four phase samples `δ=0, π/2, π, 3π/2` resolve the 90° quadrants. The lock variable is `u=17δ−4θ`. `φgold=(1+√5)/2` appears in the **pre-existing prescribed initial/simulation phase schedule** `δtest(t)=0.6 sin(κv t)+0.25 sin(φgold κv t)`; it is NOT generated uniquely by the autonomous lock potential. A physical golden resonance requires an actual driven condition, initial mode excitations or additional symmetry, which the frozen action has not fixed. No new potential is silently added.
+
+## 4. Vacuum solved within the frozen dimensionless benchmark
+
+Take `X=0`, `H=0`, `δ=θ=0`, `χ=0 or 1`. Then every matter/phase/gear first derivative of V vanishes exactly. At this point the 17×17 squared-mass matrix is positive for both gears. Canonical reference parameters: `m0²=μ²=1`, `λX=.1`, `λχ=.01`, `Λlock⁴=.005`, `fδ²=fθ²=fχ²=1`.
+
+Phase lock Hessian (δ,θ): `Λlock⁴ [[289,−68],[−68,16]]` ⇒ eigenvalues `0, 305 Λlock⁴=1.525`. Its massless direction is a flat direction in the frozen potential at `X=0`, not an automatic physical Goldstone fermion. The separate gear endpoint stiffness: `mχ²=2λχ/fχ²=.020`.
+
+For `ρΛ=.001` and `MbarP²=1`, Minkowski at `X=0,H=0` is NOT a solution: `H=sqrt(.001/3)≈.0182574186` in the two-derivative FLRW approximation, or tune `ρΛ+V0=0` for Minkowski. A vacuum `X=v o` with nonzero v is NOT automatically stationary: Q projection of its mass gradient is nonzero because `P_Q M² o ≠0`.
+
+## 5. Numeric gear/channel benchmarks
+
+Computed by importing the unchanged frozen `master17.py`, solving `i∂_tψ=B(χ,δ(t))ψ`, starting from `qδ=0`, and reporting `P_C` at dimensionless `t=1`. This test does **not** simultaneously evolve the FLRW metric or the autonomous phase fields; it is the separate, exact *driven channel* submodel used as a regression check.
+
+| phase schedule | Gear 1 P_C | Gear 2 P_C |
+|---|---:|---:|
+| constant δ | 0.1341919345 | 0.6573583983 |
+| harmonic ratio 2 | 0.0129776390 | 0.4218186824 |
+| golden ratio φ | 0.0043112924 | 0.3241631275 |
+
+The full **autonomous simultaneous matter/phase/gear** homogeneous flat-background test `joint_classical_evolution()` evolves 17 X + 4 real Higgs + 3 phase/gear coordinates and their velocities, with relative energy drift `1.64869379×10⁻¹¹`. This is not a full coupled quantum gravity evolution.
+
+## 6. Quartic/gear/phase vertices and resonance
+
+At a general stationary `X0`, mass eigenvectors `u_a`, site quartic contribution to a cubic vertex is `g_{abc}=6λX∑_j X0_j u_{ja}u_{jb}u_{jc}`. There are extra contributions from portal and phase-dependent M² when allowed. At `X0=0`, the site quartic cubic vertex is zero; however `δXX` and `χXX` vertices are nonzero:
+`g_{δab}=u_aᵀ M²_δ u_b` and `g_{χab}=u_aᵀ M²_χ u_b` (subject to canonical f_a rescaling); the computed Frobenius norms are in JSON. The lightest 17 scalar in the benchmark has mass `sqrt(1.1354021206)=1.06555`; the massive lock phase mass `sqrt(1.525)=1.23491` and gear scalar mass `sqrt(.02)=0.14142`, so their tree decays to **two 17-sector scalars** are threshold-forbidden in this benchmark (higher/SM channels not assessed). Thus no positive physical width can be inferred from `TOm` alone.
+
+For an open channel `a→bb` with canonically normalized scalar coupling `g_abb`, `Γ=|g_abb|²/(32π M_a)√(1−4m_b²/M_a²)`. Feshbach projection on the Fock continuum: `Σ_a(E)=H_aR(E−H_RR+i0)⁻¹ H_Ra`, `Γ_a(E)=−2ImΣ_a(E)`; QFT physical final states supply the continuum **without** infinitely many internal modes. Scalar Omnium width and negative-residue spin-2 width remain distinct.
+
+## 7. Four Cases in the same result, not four new physical times
+
+K1: micro transitions from `B17(χ,δ)` and δ/θ oscillations; clock conversion factor to SI seconds not specified by frozen action. K2: cesium-based observer/laboratory proper time, physical metric clock. K3: comoving FLRW cosmic proper time, `a(t),H(t)`. K4: joint report/map from K1,K2,K3 with proposed `F4=1+Nb(1−Nb)²`. That factor is algebraically fixed but NOT from the canonical action an exact `Hlocal/Hcosmic` prediction. The four records can be evaluated on the *same* numerical solution; actual calibration needs operational clock couplings. Dynamic harmonic driving plus Kasa 4 transformations should not be used to double count independent clocks.
+
+## 8. What this addition closes
+
+Closed: one unchanged UST17 action containing both channels, both gears, δ/θ harmonics, physical 4D metric; explicit E-L equations, derivatives, two stationary gear backgrounds for the dimensionless benchmark, phase lock masses, 17-mode mass spectra and channel regression examples, 24-component classical coupled energy test. Not closed: full self-consistent **curved-space** time-dependent numerical solution with dynamic Higgs/SM backreaction, physical clock calibrations, complete 1-/2-loop graviton plus ghosts, SM states, BRST/CLOP unitary S-matrix, or measured cosmological fit. No deleted Floquet/three-generation hypothesis was reintroduced.

@@ -1,0 +1,69 @@
+# UST–MASTER17 / Tek Çekirdek — matematiksel kapanış ve yeniden üretilebilir hesap, sürüm 1
+**Tarih:** 27 Kasım 2026  
+**Amaç:** Mevcut UST ontolojisini, 17 iç modunu, Q↔O↔C çift yönlü kanallarını, iki vitesi, fazları ve GR+SM EFT ile spektral temaslarını ayrı yeni teoriler üretmeden tek çekirdekte denetlemek.
+
+## 1. Kaynaklar ve sınır
+Bu sürüm için gerçekten açılan kaynaklar `UST_MASTER17_TEKILLIK_VE_HESAP_2026/ANA_RAPOR.md`, `tekillik_testi.py`, `UST_MASTER17_TEK_CEKIRDEK_2026/ANA_RAPOR.md`, `UST_NCG_KO6_SM_GR_TWO_LOOP_2026/TEKNIK_RAPOR.md`, `UST_SM_ONL17_SPEKTRAL_2026/ANA_RAPOR.md`, `UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/TEKNIK_RAPOR.md` dosyalarıdır. SHA256 değerleri `sonuclar.json`'dadır. Tüm TXT'lerin her satırının bu turda yeniden okunduğu iddia edilmez. Eski sonuçlar kaynak olarak korunur; yeni türetimler ayrıca gösterilir. İptal edilmiş mikro-Kasa gölge/Floquet/fermiyon nesli açıklaması etkinleştirilmez.
+
+## 2. Birlikte çalıştırılan tek matematiksel çekirdek
+ONL = R⁻ ∪ {−0} ∪ {Ω₀} ∪ {+0} ∪ R⁺; Ω₀ ontolojik nesnedir, o iç mod vektörü ve ΦΩ=o·X(x) fiziksel skaler alandır. 17 ana postülatla belirlenen yapısal sayı korunur.
+
+L=2I−S−Sᵀ, rank L=16, Lo=0, TrL=34, TrL²=102, TrL⁴=1190.
+
+N_b=(3−√3)/2−α/17, C_cb=1−N_b, T_Om=exp(−2π N_b C_cb). qδ, cδ sırasıyla k=1 ve k=2 kosinüs harmonikleridir, normları birdir. W(δ)=C_cb(|qδ⟩⟨o|+h.c.)+N_b(|cδ⟩⟨o|+h.c.).
+
+**Tek Hermit Hamiltonyen** B17(χ,δ)= (N_b/T_Om)L17 + π N_b(1+χ)W(δ). χ=0 vites 1, χ=1 vites 2. Bu operatör t-bağımlı olduğunda i∂tψ=Bψ ile 17 iç modun normu kesin korunur. 4D kuantum gravitasyon üniterliği bundan çıkarılmaz.
+
+İki kanalın Omnium üzerinden etkin Q–C kuplajı, z≠0 ve üç modun durağan altblok yaklaşımında g_eff(z)=κ² N_b C_cb/z olur. Bu ilişki dinamik 17-mod evriminin yerine geçmez.
+
+## 3. YENİ TÜRETİM — Faz/vites spektral duyarlılık tensörü
+G_ab=Tr(∂_a B17 ∂_b B17), a,b∈{δ,χ}, tanımla. B17 Hermit olduğundan gerçek ve pozitif yarı-belirli bir Gram matrisidir. Normalize Fourier bazında qδ'=s1δ, cδ'=2s2δ; q,c,s1,s2,o ortogonaldir.
+
+∂χ B=π N_b W; ∂δ B=κ ∂δ W; Tr(W²)=2(C_cb²+N_b²); Tr[(∂δW)²]=2(C_cb²+4N_b²); Tr(W∂δW)=0.
+
+Dolayısıyla
+
+Gδδ = 2[πN_b(1+χ)]²(C_cb²+4N_b²),
+Gχχ = 2(πN_b)²(C_cb²+N_b²),
+Gδχ=0.
+
+χ=0 için Gδδ=13.78435403841321, Gχχ=4.244059132941704; χ=1 için Gδδ=55.13741615365284, Gχχ aynı. χ>-1 ve N_b∈(0,1) için det G>0. χ=−1 noktasında faz duyarlılığı sıfır, Gram determinantı sıfırdır. Çapraz girişin sıfır oluşu yalnız **seçilmiş spektral Frobenius iç çarpımı** için geçerlidir. Bunların fiziksel faz/gear kinetik katsayıları olması için bir spektral eylem gradyan açılımının normalizasyonu gerekir; kendiliğinden fδ ve fχ'yi belirlemez.
+
+## 4. YENİ TÜRETİM — Zorunlu 17-skaler bir-ilmek yerel eğrilik karşı-terimleri
+Sabit X=0, sabit faz/vites, Higgs arka planı sıfır, iç bağlantı düz; Euclidean Laplace-tip operatör Δ_X=−∇² I17 + M² + ξ R P_O, M²=m0² I+ μ² B². İç kinetik metriği birim. ξ=8/51. Entegre küçük-s heat-kernel boyut-4 katsayısı (toplam türevler ve sınır terimleri atılmış):
+
+a₄=½Tr(M⁴) + R[ξ⟨o|M²|o⟩ −Tr(M²)/6] + R²[17/72−ξ/6+ξ²/2] + 17/180(Riem²−Ric²).
+
+4D topolojik Euler yoğunluğu E₄=Riem²−4Ric²+R², Weyl-kare C²=Riem²−2Ric²+R²/3. Bu nedenle **tam cebirsel özdeşlik**:
+
+Riem²−Ric²=(3/2) C²−(1/2) E₄.
+
+Böylece
+
+**a₄ ⊃ (4625/20808) R² + (17/120) C² − (17/360) E₄**,
+
+R² katsayısı 4625/20808=0.2222702806612841. 17 skaler determinantının d=4−2ε dim. reg. log kutbu, tercih edilen konvansiyona göre büyüklük olarak (1/(32π²ε))∫√g a₄ ile orantılıdır. Bu, iki vitesin her ikisi için aynıdır çünkü a₄'ün saf eğrilik terimleri yalnızca iç alan sayısı ve ξ ile ilgilidir.
+
+Önemli sonuç: 17-postülatı ve ξ verildiğinde **skaler altsektörün pole katsayıları sabitleniyor**; c_W(μ₀), c_R(μ₀) gibi karşı-terimlerin sonlu fiziksel başlangıç değerleri hâlâ bağımsız renormalizasyon koşullarıdır. a₄'ün a2=1/17 şeklinde tekrar etiketlenmesi standart heat-kernel katsayısı değildir; 1/17, önceki projede Omnium projektörünün normalize edilmiş izidir. Eğrilik katsayıları bir-ilmek UV kutuplarını doğrudan sıfırlamaz.
+
+4D sabit topoloji ve uygun sınırsız-manifold koşullarında Euler integrali topolojik terimdir; sınır ve topoloji değişiminde ayrıca dikkat gerektirir.
+
+## 5. Einstein çerçevesi — bir başka analitik fizik kontrolü
+F(Φ)=MbarP²−ξ Φ² >0 şartıyla g^E_{μν}=(F/MbarP²)g_{μν} dönüşümünde Φ yönünün iki-türevli kinetik katsayısı
+
+K_E(Φ)=MbarP²/F + (3 MbarP²/2)(F'(Φ)/F)^2.
+
+Bu, ξ>0 ve F>0 iken pozitiftir. F>0 bölgesinin sınırı |Φ|<MbarP/√ξ≈2.524876 MbarP'dir. Bu **yalnız spin-0 Omnium yönünün pozitif klasik kinetik koşuludur**; yüksek türevli spin-2 hayaletlerinin yokluğu ya da tüm Lorentzian kuramın üniterliği değildir. Kodda Φ/MbarP=0,0.25,0.5,0.9 kontrol edildi.
+
+## 6. Parametre tekilliği — imkânsızlığın açık tespiti ve kısa yol
+p=(λ_HΩ,c_W,c_R,λ_X). Bunları belirlemeyen L17 ve B17 yapı özdeşlikleri için kısıt Jacobian'ı sıfır ranklıdır. İki farklı değer setiyle tüm 17-mod ve Q/C testleri geçilir. Dolayısıyla aksi gösterilmedikçe **yalnız bu postülatlar eylemin bütün Wilson katsayılarını tekilleştirmez**. Tek sayısal postülat 17, tüm fiziksel etkileşim katsayılarını tek başına belirlemez.
+
+Başka yöntemlerden alınan RG ve spektral eylem teknikleri bir-ilmek *kutup katsayılarını* hesaplayabilir, fakat sonlu Wilson katsayılarını yalnızca tek başlangıçsız akış denklemiyle belirleyemez. Bu nedenle yeni kuramsal modüller üretilmeyecek; **parametre tabanı, renormalizasyon koşulları ve hangi deneysel öngörüleri değiştirdiği** tek fiziksel eylemde tutulacak.
+
+## 7. GR + QFT statüsü
+Kovaryant UST–SM–Omnium EFT'nin tek eylem biçimi ve eşzamanlı klasik alan denklemleri korunur. 17-skaler sectorunun a₄ saf eğrilik/portal katsayıları ve iç kuantum normu hesaplanmıştır. 102D KO6 yardımcı sonlu spektral üçlü, Standart Model'in fiziksel temsillerini ve ek abelyen alanları tek başına benzersiz kapatmaz. Tam ortak graviton, SM, gauge, ghost, çift-kanal, fazlar ve χ Hessianları ve ilgili 1/2 loop integral rezidüleri bu raporda hesaplanmadı. Dolayısıyla **GR+QFT UV tamamlanma, tüm alanlarda optik teorem, bütün karşı-terim iptali** kanıtlandı denemez.
+
+Bu sonuçlar UST çerçevesini reddetmez: güçlü matematiksel parça ortaya koyar, kapsamını net tutar. Fiziksel tekillik için bağımsız katsayı ve spektral kesme fonksiyonu tayini şarttır; bunları bilmeden evrensel sayısal cevap yazmak matematiksel olarak imkânsızdır.
+
+## 8. Yeniden üretim
+`python master17_closure.py` (numpy, scipy, sympy) tek seferde `sonuclar.json`, `testler.csv`, `spektral_metrik.csv`, `iki_vites.csv`, `kanal_evrimi.csv`, `einstein_cercevesi.csv` üretir. **40/40 test** çalışmıştır: 17-mod rank/izler, Hermit yapı, Gram exact-numeric eşlemesi, Dirac operatörü, vakum ve saf eğrilik katsayıları, örnek Einstein çerçevesi F/K pozitifliği, altı zaman-evirimi normu, seçilmiş belirlilik rank koşulları. Testlerin başarılı olması tam fiziksel GR+QFT birleşiminin ispatı değildir. Ekran sonuçları ve dosyalar tekrar üretilir.

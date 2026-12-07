@@ -1,0 +1,11 @@
+dynamic 20 0
+dynamic 20 1
+dynamic 80 0
+dynamic 80 1
+dynamic 320 0
+dynamic 320 1
+dynamic completed 54 54
+stochastic completed
+TT completed
+WFA completed
+{'dynamic': {'count': 54, 'passed': 54}, 'degree': {'count': 24, 'passed': 24}, 'tt': {'count': 12, 'passed': 12}, 'wfa': {'count': 6, 'passed': 6}, 'hankel': {'count': 12, 'passed': 12}, 'selection': {'count': 48, 'passed': 48}, 'L': 1.16282861326315, 'stochastic_cases': 4}

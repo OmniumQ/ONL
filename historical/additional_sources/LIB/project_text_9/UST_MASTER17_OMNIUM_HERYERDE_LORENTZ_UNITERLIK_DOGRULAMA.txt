@@ -1,0 +1,74 @@
+"""UST-MASTER-17, 24 Nov 2026: an explicit, conditional 17->3->QFT link.
+No proof of UV-complete quantum gravity is claimed.
+Uses only prior UST numerical constants; Fourier Q/C mode choice is explicit.
+"""
+import numpy as np
+from scipy.linalg import expm
+
+N=17
+alpha=0.0072973525693
+a=(3-np.sqrt(3))/2-alpha/N
+b=1-a
+T=np.exp(-2*np.pi*a*b)
+kappa=np.pi*a
+mu=a/T
+xi=8/51
+tP=5.391247e-44
+tau1=tP/T
+j=np.arange(N)
+L=2*np.eye(N)
+for r in range(N):
+    L[r,(r-1)%N]-=1
+    L[r,(r+1)%N]-=1
+# Universal internal zero mode, plus two chosen orthogonal nonzero modes.
+o=np.ones(N)/np.sqrt(N)
+q=np.sqrt(2/N)*np.cos(2*np.pi*j/N)
+c=np.sqrt(2/N)*np.cos(4*np.pi*j/N)
+B=np.column_stack([q,o,c])
+PO=np.outer(o,o)
+assert np.linalg.norm(B.T@B-np.eye(3))<1e-13
+assert np.linalg.norm(L@o)<1e-13
+assert np.linalg.norm(L@PO-PO@L)<1e-13
+assert np.linalg.matrix_rank(L,tol=1e-9)==16
+assert np.linalg.norm(PO@PO-PO)<1e-13
+# Original Q-O-C UST coupling, embedded in 17 dimensions.
+W=b*(np.outer(q,o)+np.outer(o,q))+a*(np.outer(c,o)+np.outer(o,c))
+A=mu*L+kappa*W
+A3=B.T@A@B
+assert np.linalg.norm(A@B-B@A3)<1e-12
+# Finite-dimensional Hermiticity and unitarity.
+assert np.linalg.norm(A-A.T)<1e-13
+print('CONST a, b, T, kappa, mu, tau1 =',a,b,T,kappa,mu,tau1)
+print('PROJECTOR: ||[L, P_O]|| =',np.linalg.norm(L@PO-PO@L))
+print('RANK: L17 =',np.linalg.matrix_rank(L,tol=1e-9))
+print('COMBINED MICRO H3, dimensionless:')
+print(A3)
+print('EXACT-INVARIANT-EMBEDDING ERROR:',np.linalg.norm(A@B-B@A3))
+for u in (0.25,0.5,0.75,1.0):
+    U17=expm(-1j*u*A)
+    U3=expm(-1j*u*A3)
+    v=U3@np.array([1.,0.,0.])
+    print('t/tau1:',u, 'P(Q,O,C):', np.abs(v)**2,
+          '17-to-3 error:',np.linalg.norm(U17@q-B@v),
+          'unitarity residual:',np.linalg.norm(U17.conj().T@U17-np.eye(N)))
+# A nonnegative scalar field mass matrix, realizing full one-particle generator
+# at zero spatial momentum up to its physically irrelevant common energy shift.
+eigs=np.linalg.eigvalsh(A)
+lam_min=float(eigs[0])
+Apositive=A-lam_min*np.eye(N)
+M2micro=Apositive@Apositive # physical M^2 = this / tau1^2, natural units
+mass_eigs=np.linalg.eigvalsh(M2micro)
+assert mass_eigs.min()>-1e-12
+print('MIN eigenvalue A =',lam_min)
+print('MIN eigenvalue dimensionless scalar mass^2 =',mass_eigs.min())
+print('ALL 17 normal-mode frequencies* tau1:',np.linalg.eigvalsh(Apositive))
+# Positive tensor and scalar Einstein-frame two-derivative kinetic tests
+Fbar=1-xi*a  # Phi_0 = Mbar_P sqrt(a), convention fixed
+KEinstein=1/Fbar+1.5*(2*xi*np.sqrt(a)/Fbar)**2
+print('F(Phi0)/MbarP^2 =',Fbar)
+print('Einstein-frame scalar kinetic factor =',KEinstein)
+print('effective tensor G/G_bare =',1/Fbar)
+print('single-17-level information bits =',np.log2(17))
+print('RESULT: Exact finite-dimensional embedded evolution and positive quadratic')
+print('scalar/tensor kinetic candidates only; Lorentzian quantum-gravity')
+print('constraint algebra and full physical unitarity are not proved.')

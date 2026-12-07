@@ -1,0 +1,9 @@
+test_purity_example (test_core.CoreTests.test_purity_example) ... ok
+test_schedule (test_core.CoreTests.test_schedule) ... ok
+test_square_zero (test_core.CoreTests.test_square_zero) ... ok
+test_triple (test_core.CoreTests.test_triple) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.358s
+
+OK

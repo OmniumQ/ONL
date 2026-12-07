@@ -1,0 +1,196 @@
+# UST — Bağımsız GR + QFT Araştırmalarıyla Matematiksel–Fiziksel Karşılaştırma
+
+**Tarih:** 24 Kasım 2026. **Statü:** Bağımsız kaynak taraması, doğrulanabilir matematiksel karşılaştırma ve kontrollü sayısal hesap. **Kapsam dışı:** UST'nin internette yayımlanmış ilk dönem anayasa / Core Mathematics metinleri; bunlar referans veya kanıt olarak kullanılmadı. **UST'den kullanılan başlangıç verisi:** Güncel proje içi 17 postülatı, 17 halkalı iç Hamiltonyen, Nb, Ccb, TOm, ξ, önceki kovaryant eylem ve Kasa saat tanımları. Proje verileri bağımsız dış bilimsel doğrulama olarak sunulmaz.
+
+## 1. Bilimsel literatürden alınabilecek on matematiksel mekanizma
+
+| No | Bağımsız araştırma programı | Kurucu eylem / denklem | UST'ye aktarılabilecek doğrulanabilir araç | Sınır |
+|---|---|---|---|---|
+| 1 | Connes–Chamseddine spektral eylem | `Tr f(D_A/Λ)+<ψ,D_Aψ>` | D, iç spektrum, iz, ısı çekirdeği, gauge terimlerinin birlikte türetimi | 17 iç durum tek başına SM ve Dirac cebiri vermez |
+| 2 | Spin(10) / SU(5) büyük birleşimi | Fermiyon `16 -> 10 + 5bar + 1` | 16 kiral fermiyon için yük izleri ve ayar normu | Fermiyon spinoruyla 17 reel skaler X farklıdır; 3 nesil çıkmaz |
+| 3 | Donoghue GR-etkin alan teorisi | `M_P² R/2 + a R² + b RμνRμν + ...` | güç sayımı, koordinat değişmez karşı-terimler, düşük enerji eşlemesi | Sonsuz enerjiye UV tamamlanma ispatı değil |
+| 4 | Hu–Verdaguer yarı-klasik / stokastik gravitasyon | `Gμν+Λgμν+αHμν+βIμν = M_P^-2 <Tμν>ren` | kuantum stres, nedensel geri etki, Hadamard renormalizasyonu, noise kernel | Yarı-klasik ≠ kuantize tam graviton |
+| 5 | Berges 2PI / Schwinger–Keldysh | `Γ[g,φ,G]`, `δΓ/δG=0` | 17 alanın iki nokta fonksiyonu, nedensel Schwinger–Dyson | yakınsama ve kesme mertebesi doğrulanmalı |
+| 6 | Brans–Dicke / Horndeski | `F(φ)R/2`, `G2,G3,G4,G5` | Omnium–geometri dinamiği, PPN, spin-2 kinetik pozitifliği | Horndeski dördüncü türevli LW terimini otomatik kapsamaz |
+| 7 | Higgs enflasyonu | `(M_P²+2ξ_H H†H)R/2` | Einstein frame, e-fold, ns,r ve genlik koşulu | ξ_Ω=8/51 ile Higgs ξ_H özdeşliği gerekçesizdir |
+| 8 | Starobinsky / Stelle | `M_P² R/2 + α R²+ β Rμν²` | scalaron, kuvvet yasası, 4D eğrilik karşı-terimleri | β terimi ghost kipi üretebilir; renormalize ≠ sonlu |
+| 9 | Asymptotic safety / FRG | `∂_t Γ_k=1/2 STr[(Γ_k^(2)+R_k)^-1 ∂_t R_k]` | 17 iç spektrumun RG izine katkısı | UV sabit noktasını çözmeden ispat yapılamaz |
+| 10 | CDT / LQG / string | nedensel ayrık geometri; kanonik kuantum kısıtları; dünya-yüzeyi eylemi | Lorentzian limit / kuantum kısıtlar / UV karşılaştırma testi | bu yaklaşımların tümünü tek eyleme eklemek tutarlı değil |
+
+Kaynaklar: [Chamseddine–Connes 1997](https://doi.org/10.1007/s002200050126), [Spin(10) yük ayrışması](https://academic.oup.com/ptep/article/2021/3/033B01/6105209), [Donoghue 1994](https://doi.org/10.1103/PhysRevD.50.3874), [Hu–Verdaguer 2008](https://doi.org/10.12942/lrr-2008-3), [2PI notları](https://www.ictp-saifr.org/wp-content/uploads/2024/07/ICTP-SAIFR_notes-_2PI_Dicke.pdf), [Horndeski derleme](https://arxiv.org/abs/1901.07183), [Higgs enflasyon özgün makale](https://core.ac.uk/download/pdf/82614203.pdf), [Stelle 1977](https://doi.org/10.1103/PhysRevD.16.953), [asymptotic safety](https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2018.00047/full), [CDT](https://doi.org/10.1103/PhysRevD.72.064014).
+
+## 2. UST 17'nin kesin iç spektrumu
+
+17 iç düğüm `j ∈ Z_17` ve halkada kaydırma `S` için:
+
+```
+L17 = 2 I17 - S - S†,
+λ_n = 2 - 2 cos(2π n /17) = 4 sin²(π n /17), n=0,...,16.
+```
+
+Bütün özdeğerler sıfır ve sekiz **iki katlı pozitif özdeğer** olarak ayrışır. Tek sıfır mod `o_j=1/sqrt(17)`, pozitif alt uzay boyutu 16'dır. Bu matematik, 16 parçacığın kiral fermiyon olduğunu kanıtlamaz; burada *iç laplasyenin* 16 gerçek pozitif Fourier özmodu elde edilmiştir. Pozitif özmodların her biri iki kat dejenere olduğu için fiziksel fermiyon aile sayısı buradan çıkmaz.
+
+Kapalı biçimli izler:
+
+```
+Tr(L17)=34; Tr(L17²)=102; Tr(L17³)=340; Tr(L17⁴)=1190.
+∏_(n=1..16) λ_n = 17² = 289.
+λ_min(nonzero)=0.135055541191288; λ_max=3.965946199367803.
+```
+
+Ürün, matris-ağaç teoremiyle de tutarlı: bir 17-halkasının spanning tree sayısı 17 ve `pseudodet(L)=N × τ(C_N)=17²`. Bu, ayrı geometrik bir doğrulamadır. Spektral ısı izi: `K(t)=Σ_n exp(-t λ_n)` ve `K(0.01)=16.6650438256184`, `K(0.1)=14.0579553777836`, `K(1)=5.24464148341242`, `K(10)=1.52903991855225`. Dört boyutlu uzay-zaman Dirac operatörüyle birleştirilmeden yalnızca bu sonlu iç ısı izinden 4B Einstein–Hilbert ve SM kuplajları türemez.
+
+**Önemli Seeley–DeWitt testi:** Laplace-tipli `D=-(∇²+E)` operatörü için 4B ısı çekirdeğinde yerel `a_2(x)=(4π)^-2 tr(E+R/6)` (adlandırma konvansiyonuna bağlı olarak bu `a_2` veya `a_1` olarak etiketlenebilir). `1/17` 17 boyutlu normalize bir **iç iz** için seçilebilecek katsayıdır; eğrilik katsayısının evrensel bir Seeley–DeWitt teoremi değildir. Bu nedenle `ξ=(1-1/17)/6` mevcut UST parametre önerisi olarak kullanılabilir, ancak yalnızca iç izden zorunlu sonuç ilan edilemez. [Vassilevich 2003](https://doi.org/10.1016/j.physrep.2003.09.002).
+
+## 3. Spin(10) ile ilk gerçek kesişim: ayar izleri
+
+Bir sol-elli fermiyon neslinin `16 = 10 ⊕ 5bar ⊕ 1` ayrışımı: `Q_L(6),u^c(3),d^c(3),L_L(2),e^c(1),ν^c(1)`. Standart `Y` konvansiyonuyla:
+
+```
+Tr_16(Y²)=6(1/6)²+3(2/3)²+3(1/3)²+2(1/2)²+1²=10/3.
+Tr_16((sqrt(3/5) Y)²)=(3/5)(10/3)=2.
+Tr_16(T_SU2²)=(3+1)/2=2.
+Tr_16(T_SU3²)=(2+1+1)/2=2.
+```
+
+Bu nedenle **eşit normalize edilmiş jeneratör izleri** `Tr(T1²)=Tr(T2²)=Tr(T3²)=2` olur. Eğer kuplajların aynı yüksek enerji ölçeğinde birleşmesi *ayrıca varsayılırsa* `g3²=g2²=(5/3)gY²` ve `sin²θW=3/8` çıkar. Bu, UST'ye entegre edilebilecek **gerçek bir grup kuramı özdeşliğidir**, ancak özgün UST tahmini değildir ve elektrozayıf ölçekteki θW değeri değildir.
+
+**Önemli temsil engeli:** `16` boyutlu Spin(10) **Weyl fermiyon temsili**, `X_j` gibi 17 tane **reel skaler alan** ile özdeş değildir. Fermiyonlar ve skaler iç amplitüdler ayrı alan temsilleri/istatistiklerine sahip olmalıdır. `16 ⊕ 1` Spin(10) altında bir 16 spinörü ve bir ayar-singlet Omnium verebilir. Tam Spin(10) değişmezliğinde 16'dan singlete doğrudan sabit lineer `W` karışımı olmaz; açık Higgs/spurion veya kırılmış simetri gerekir. SU(5) altgrubunda 16'nın içinde yalnızca bir singlet vardır; ikinci bağımsız Q/C yönünü aynı anda iki singlet saymak da geçersiz. Önerilen `A17` halka harmoniklerinin SU(5)/Spin(10) yükleri **tanımlanmadıkça** `A17` ile fermiyon Hamiltonyenini özdeşleştiremeyiz.
+
+## 4. Önceki UST iki vites için 17 Hamiltonyenin tekrar hesabı
+
+```
+a=Nb=0.6335453401820732; b=Ccb=0.3664546598179268
+T=exp(-2πab)=0.2325291346755397
+κ1=πa; κ2=2πa
+A17^(v)=a/T L17 + κ_v[b(|Q><O|+h.c.)+a(|C><O|+h.c.)]
+q_j=sqrt(2/17)cos(2πj/17), c_j=sqrt(2/17)cos(4πj/17)
+```
+
+Seçilmiş Q/O/C bazında tam indirgenmiş matrisler:
+
+```
+A3^(1) ≈ [[0.3679702714,0.7293698757,0],
+          [0.7293698757,0,1.2609715107],
+          [0,1.2609715107,1.4221846613]]
+A3^(2) ≈ [[0.3679702714,1.4587397514,0],
+          [1.4587397514,0,2.5219430215],
+          [0,2.5219430215,1.4221846613]]
+```
+
+İndirgeme artığı (`||A17 B - B A3||_F`) vites 1 için `5.26e-15`, vites 2 için `5.15e-15`. Başlangıç `|C>` ve `s=1` için `exp(-i A17 s)`:
+
+```
+vites 1: (P_Q,P_O,P_C)=(0.1341919345,0.6068485288,0.2589595367).
+vites 2: (P_Q,P_O,P_C)=(0.6573583983,0.0317525489,0.3108890528).
+```
+
+Toplam 1, dış 14 moda geçiş ~0. İç Hamiltonyenin tek parça üniterliği ispatlanır. Bu olasılıklar **kozmolojik enerji yoğunluk payları değildir**. Fiziksel geçiş süreleri vitesin mikro `τ1` veya makro `τ2` üzerinde nasıl tanımlandığına göre değişir; aynı faz akışını iki saatle eşitlemek geçersizdir.
+
+## 5. Brans–Dicke testinden çıkan yeni kısıt
+
+UST'nin önceki skaler-tensör gerçekleştirimindeki `F(Φ)=M_P²-ξΦ²`, `ξ=8/51`; seçilmiş `Φ0=M_P sqrt(Nb)` için:
+
+```
+F0/M_P² = 1-ξ Nb = 0.9006203387949689 > 0.
+Φ0/M_P = 0.7959556144547717.
+Φcrit/M_P = sqrt(1/ξ)=2.5248762345905194.
+M_P²/F0 = 1.1103457882574594.
+```
+
+`χ=F(Φ)` yeniden tanımlaması (Φ sabit işaretli bir dalda) ile kanonik kinetik `-1/2(∂Φ)²`, Brans–Dicke biçimi `-ω(χ)(∂χ)²/(2χ)` olur ve
+
+```
+ω_BD(Φ)=F(Φ)/[F'(Φ)]² = (M_P²-ξΦ²)/(4ξ²Φ²).
+ω_BD(Φ0)=14.443233631005944.
+```
+
+Omnium alanının **ışık kütleli, uzun menzilli, evrensel ve taranmamış** olduğu standart Jordan-frame sınırlı durumunda `γ_PPN=(ω+1)/(ω+2)=0.9391847113`, yani `γ-1=-0.0608152887`. Cassini deneyi `γ-1=(2.1±2.3)e-5` bulmuştur [Bertotti–Iess–Tortora 2003](https://doi.org/10.1038/nature01997). Bu özel **uzun menzil varsayımı altında** model güçlü şekilde dışlanır. Bu, bütün UST'nin dışlanması değildir: büyük `m_Φ`, portal karışımı, lokal kondensat değeri ve/veya tarama farklı yerel sınır oluşturabilir. Dolayısıyla kullanılacak yeni zorunlu koşul: yerel düşük enerji efektif skaler kütle veya kuplaj, PPN testiyle birlikte çözülecektir. Ayrıca `G_eff` sadece `1/F` değildir; skaler değişimi de içerir.
+
+## 6. Higgs enflasyonu ile nicel kıyas
+
+Higgs potansiyeli yüksek alanlarda `V≈λ h⁴/4` ve pozitif kuplaj `F_H=M_P²+ξ_H h²` için geniş alan plato sınırında:
+
+```
+n_s≈1-2/N_e, r≈12/N_e²,
+A_s≈λ N_e²/(72π² ξ_H²).
+```
+
+`N_e=55`, örnek `λ=0.01`, referans `A_s≈2.1e-9` alınırsa `ξ_H≈4502.33`. Eğer `ξ_H=ξ_Ω=8/51` diye ek bir özdeşlik kabul edilseydi aynı plato genliğinin bu ideal koşulda sağlanması için `λ≈1.21385e-11` gerekirdi. UST'nin `ξ_Ω` değeri ile **Higgs enflasyonunun** `ξ_H` değeri gerekçesiz özdeşlenmemeli. Plato öncülünde `N=50,55,60` için (`n_s,r`) sırasıyla `(0.9600,0.0048)`, `(0.963636,0.00396694)`, `(0.966667,0.00333333)`. Önceden UST içinde yazılmış `r=2/(Nb Ne²)` formülü `N=60` için `0.0008768994`; bu başka bir ansatz olup plato `12/N²` ile aynı değildir. İki farklı potansiyelin sonuçları özdeşmiş gibi kullanılmamalıdır. [Higgs enflasyon](https://core.ac.uk/download/pdf/82614203.pdf), [Plato yaklaşımları](https://academic.oup.com/ptep/article/2024/6/063E02/7692016).
+
+## 7. Starobinsky–Stelle yüksek eğrilik adaptasyonu
+
+`S=∫sqrt(-g)[F(Φ)R/2+α_R R²+β_R RμνRμν+...]`. Önce yalnız R²:
+
+```
+α_R R² ↔ 2α_R σ R - α_R σ²,
+F_total = F(Φ)+4α_R σ.
+```
+
+Bu, UST'nin Omnium alanının yanına geometri kaynaklı scalaron kipi koyar; çift sayım olmaması için iki skalerin kütle-karışım matrisi hesaplanır. Sabit F0 ve Ω=0 arka planında scalaronun yaklaşık `m_s²=F0/(12 α_R)`. Fiziksel karışım ve potansiyel varsa bu basit kütle formülü değişir. `β_R Rμν²` genel olarak ek masif spin-2 kutbu üretir ve norm/üniterlik kontrolü gerektirir. UST'de yalnız `Φ D_g Φ` yazılması, *graviton* propagatörünü doğrudan `1/p^4` yapmaz; Stelle'in gravitasyonel `R²,Rμν²` operatörleri fiziksel olarak farklıdır. [Stelle 1977](https://doi.org/10.1103/PhysRevD.16.953), [Starobinsky scalaron](https://www.mdpi.com/2218-1997/8/7/351).
+
+## 8. İlk örnek renormalize kuantum 17 iz hesabı
+
+Düz Öklidyen arka plan, **yalnızca kontrol amaçlı** `m_n²=1+λ_n`, `μ²=1`, tüm 17 mod reel skaler ve MS-bar konvansiyonunda:
+
+```
+V_1^ren = [1/(64π²)] Σ_(n=0..16) m_n^4[ln(m_n²/μ²)-3/2]
+      ≈ -0.039714702417852014 (seçili kütle birimi)^4.
+```
+
+Bu sonlu **renormalize edilmiş** bir-ilmek potansiyelidir; 17 iç modun sayısı sonlu olduğundan 4D momentum integrali UV sonlu hale gelmez. Karşı-terimler ve renormalizasyon koşulu gerekliydi. `μ` ve `m0²,ζ` örnek model seçimleridir; sayı Omnium'un fiziksel vakum enerjisi, `Ω_Λ` veya gözlenen kozmolojik sabit değildir.
+
+## 9. Gerçek zamanlı kuantum geri etkisi için literatürden eksik operatörün formu
+
+En hesaplanabilir aktarım Schwinger–Keldysh/2PI eylemidir:
+
+```
+Γ[g, Xbar, G] = S_grav[g] + S_matter[g,Xbar]
+ + (i/2) Tr_C ln G^{-1}
+ + (i/2) Tr_C[D^{-1}(g,Xbar)G - I]
+ + Γ_2[g,Xbar,G] + Γ_counterterms.
+```
+
+`D^{-1}` seçilmiş UST'nin 17×17 ikinci varyasyonunu, `G_AB(x,y)` 17 kuantum alan korelasyonlarını temsil eder. `Tr_C` kapalı zaman yolunda (in-in) iz demektir. Aynı fonksiyonelin durağanlığı:
+
+```
+δΓ/δg^{μν}=0,   δΓ/δXbar_A=0,   δΓ/δG_AB=0.
+```
+
+Buradan kuantum enerji-momentum kaynaklı Einstein denklemi, ortalama alan denklemi ve Dyson–Schwinger (gap) denklemi birlikte elde edilir. `Γ_counterterms` en azından `Λ,R,R²,Rμν²` ve madde yeniden normalizasyonlarını içermelidir. **Bu aşamada 4B tam `G_AB(x,y)` çözülmedi**; gerçekleştirilen sayısal hesap iç spektrum, iç Hamiltonyen geçişleri ve düz arka plan tek-ilmek örneğidir. 2PI/eğri-uzay kuantum denklemleri ve bütün Kasa zamanları için fiziksel durum/başlangıç koşulu ve aktarım haritaları hâlâ gerekli. [Hu–Verdaguer](https://doi.org/10.12942/lrr-2008-3), [2PI kaynak](https://pure.mpg.de/rest/items/item_3175839_1/component/file_3175841/content), [renormalize stres](https://pmc.ncbi.nlm.nih.gov/articles/PMC5660882/).
+
+## 10. Asimptotik güvenlik ve 17 iç spektrumu
+
+Wetterich denklemi:
+
+```
+∂_t Γ_k=1/2 STr{[Γ_k^(2)+R_k]^-1 ∂_t R_k}, t=ln k.
+```
+
+UST 17 modunun kuadratik ansatzıyla iç iz `Σ_{n=0}^{16} F(k,λ_n)` olur; bu kısım hesaplanabilir. Ancak gravitasyonel, gauge, fermiyon ve 17 skaler alan dahil edilip operatör ve düzenleyici seçilmeden `β_g,β_λ,β_ξ` sabit nokta değeri hesaplanamaz. Bu sebeple UST için `0 serbest parametre`, `tüm ilmekler sonlu`, `S†S=1` teoremleri bu hesaplardan çıkmaz. [Eichhorn 2018](https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2018.00047/full), [Reuter derleme](https://link.springer.com/article/10.12942/lrr-2006-5).
+
+## 11. UST ana zinciriyle uyum ve teknik denetim
+
+`U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR + QFT → (w0,wa,S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle` korunur. **Sadece hesapla tanımlanan geçişler kanıt sayılır**; saf ontolojik simgelerden doğrudan CMB / kara delik metrik tahmini ilan edilmez.
+
+- `17` kurucu postülat sabit; 4B manifold, 17 iç uzay: boyutlar karıştırılmaz.
+- `Ω0` ontolojik unsur, `|O>` normalleştirilmiş sıfır mod, `ΦΩ` alan ve `G_AB` iki nokta fonksiyonu aynı nesne değil.
+- `N_b,Ccb,TOm,κ_v,ξ,F4` yukarıda hesaplanmış model girdileri. `F4*67.4=73.134...` aritmetik doğru; gerçek Hubble gerilimini çözdüğünü göstermek ayrıca dinamik kozmolojik çıkarım gerektirir.
+- Dört Kasa'nın fiziksel zamanları başka ölçeklerde aynı açısal hız sayılarını kullanmaz: `τ1/τ2=3.8642089643e-43`; Kasa 3 dinamik proper time, Kasa 4 lapse/geometri karşılaştırmasıdır.
+- `17^{-100}=9.01795081272616e-124` hesaplanabilir; üssün 100 olmasının eylemden zorunlu çıktığına dair bir ispat yok; vakum enerjisi ölçüsüyle boyutsal eşleme yapılmadıkça `ΩΛ` çıkarılamaz.
+- Higgs portalı, Standart Model'in gauge sektöründe aktif fermiyon temsillerini ve gauge kimliklerini korumalıdır; yeni parametreler (`λ_HΦ,α_R,β_R,m²`) keyfî değil ölçümlerle veya türetimle belirlenmelidir.
+- Eski iptal edilmiş 3 nesil “gölge/Floquet” mekanizması dahil edilmedi.
+
+## 12. Matematiksel sonuçların derecelendirilmesi
+
+**İspatlanmış sayısal ve cebirsel önermeler:** 17 halkaan Laplace spektrumu, 17 izleri, pseudodet=289, q/o/c altuzayının seçilmiş A17 ile tam değişmezliği, yukarıdaki iki vites geçişleri, Spin10 16 fermiyon için uygun yük atamaları altında normalize gauge izlerinin 2 olması, Omnium seçilmiş F pozitifliği, Brans–Dicke eşlemesi ve *belirli koşullar altındaki* Cassini gerilimi, seçilmiş düz arka plan bir-ilmek sayısı, enflasyon plato formüllerinin sayısal değerlendirmesi.
+
+**Kuramsal benzerlik olup yeni UST teoremi olmayanlar:** 17 ve Spin10 16 yakınlığı; 17-grid izinden dört boyutlu fiziksel spektral eylem; 17-durumdan 3 fermiyon nesli; Higgs ve Omnium kuplajlarının eşitliği; Starobinsky scalaronun Omnium'la özdeşliği.
+
+**Henüz hesaplanmamış kapsam:** 4B renormalize stresin tüm uzaysal momentumu, gerçek zamanlı 2PI + dinamik Einstein çözümleri, ADM kuantum cebrinin kapanışı, UV hayaletsizliği, kozmolojik `(w0,wa,S8)` ve CMB, kara delik tekilliğini gideren metrik, gerçek fiziksel dört Kasa eşlemesi.
+
+## 13. Yeniden üretim ve dosyalar
+
+`ust_crosscheck.py`: 17×17 iç operatör, yüksek mertebe izler, gauge izleri, iki vites propagasyonu ve sayısal testler. `ust_numeric_results.json`: tüm hesapların tam hassasiyetli makine sonucu. `ust_17_eigenmodes.csv`: bütün 17 iç özdeğer. Bu dosyalar aynı klasördedir.
+
+**Araştırma hükmü:** UST'yi en hızlı matematiksel olarak güçlendirecek yeni bileşen, *birleştirilmiş spektral 17 temsilinin gauge-covariant Dirac operatörü* ve *nedensel 2PI–semiclassical gravitasyonun* sistematik birlikte kurulmasıdır. Bu hem mevcut verileri korur hem hangi denklemlerden hangi fiziksel öngörülerin gerçekten çıktığını görünür kılar.

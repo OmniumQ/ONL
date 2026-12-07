@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""UST/ONL 17-mode, all-prime-powers weighted transfer and inequality diagnostics.
+Research construction, not an RH proof; depends on externally supplied arithmetic primes.
+"""
+from pathlib import Path
+import math, json, csv
+import numpy as np
+from scipy.linalg import eigh
+from scipy.integrate import solve_ivp
+import mpmath as mp
+O=Path(__file__).parent
+N=1_000_000
+alpha=0.0072973525693
+Nb=(3-math.sqrt(3))/2-alpha/17
+Cb=1-Nb
+TOm=math.exp(-2*math.pi*Nb*Cb)
+# 17 internal modes: Q0..Q7, C0..C7, O; this is one test decomposition of 16+1.
+B=np.zeros((17,17),float)
+for j in range(8):
+    B[j,16]=B[16,j]=Nb/math.sqrt(8)
+    B[8+j,16]=B[16,8+j]=Cb/math.sqrt(8)
+    B[j,8+j]=B[8+j,j]=TOm/8
+    # nontrivial 8-node periodic intermode couplings, all 16 active
+    B[j,(j+1)%8]=B[(j+1)%8,j]=.11
+    B[8+j,8+(j+1)%8]=B[8+(j+1)%8,8+j]=.07
+assert np.linalg.norm(B-B.T)<1e-14
+w,V=eigh(B)
+tau=1.45
+U=(V*np.exp(-1j*tau*w))@V.T
+unit_err=np.linalg.norm(U.conj().T@U-np.eye(17))
+assert unit_err<5e-13
+initial=np.zeros(17,complex);initial[0]=1.
+max_k=int(math.log(N,2))+1
+pops={}
+for k in range(1,max_k+1):
+  psi=(V*np.exp(-1j*k*tau*w))@(V.T@initial)
+  pp=np.abs(psi)**2
+  pops[k]=(float(pp[:8].sum()),float(pp[8:16].sum()),float(pp[16]))
+  assert abs(sum(pops[k])-1)<1e-12
+# compact prime power sieve: Lambda(n) and k-index
+lam=np.zeros(N+1,float)
+kap=np.zeros(N+1,dtype=np.int16)
+sieve=bytearray(b'\x01')*(N+1);sieve[:2]=b'\x00\x00'
+for p in range(2,math.isqrt(N)+1):
+ if sieve[p]:
+  sieve[p*p:N+1:p]=b'\x00'*((N-p*p)//p+1)
+for p in range(2,N+1):
+ if sieve[p]:
+  k=1; power=p;v=math.log(p)
+  while power<=N:
+   lam[power]=v;kap[power]=k
+   power*=p;k+=1
+# global and channel-resolved Dirichlet sums, using full population (not single amplitude)
+ns=np.nonzero(lam)[0]
+rows=[]
+for s in [1.1,1.25,1.5,2.,3.]:
+  weights=lam[ns]*np.exp(-s*np.log(ns))
+  full=float(math.fsum(weights.tolist()))
+  Q=float(math.fsum((weights*np.array([pops[int(k)][0] for k in kap[ns]])).tolist()))
+  C=float(math.fsum((weights*np.array([pops[int(k)][1] for k in kap[ns]])).tolist()))
+  Om=float(math.fsum((weights*np.array([pops[int(k)][2] for k in kap[ns]])).tolist()))
+  row={'sigma':s,'prime_power_trace':full,'Q_trace':Q,'C_trace':C,'Om_trace':Om,'trace_residual':Q+C+Om-full}
+  if s>=1.5:
+   mp.mp.dps=40
+   exact=-mp.diff(mp.zeta,mp.mpf(str(s)))/mp.zeta(mp.mpf(str(s)))
+   row['full_infinite_dirichlet']=float(exact)
+   row['truncation_missing']=float(exact)-full
+  rows.append(row)
+# positive definite Gram function: h(t) = Σ Λ(n)n^(-σ)exp(-it log n), σ=2.
+sigma=2.
+times=np.array([0.,.7,1.6,3.1,6.2])
+a=lam[ns]*np.exp(-sigma*np.log(ns))
+G=np.array([[np.sum(a*np.exp(-1j*(u-v)*np.log(ns))) for v in times] for u in times])
+eigen=np.linalg.eigvalsh((G+G.conj().T)/2)
+# positivity/log convexity on finite spectral measure
+ln=np.log(ns)
+F=float(np.sum(a));Fp=float(-np.sum(a*ln));Fpp=float(np.sum(a*ln**2))
+variance=F*Fpp-Fp*Fp
+# finite prime-power ramp G(x). Cancellation versus O(x), O(sqrt x) illustrative only
+X=[100,1000,10000,100000,250000,500000,1000000]
+rr=[]
+cumlam=np.cumsum(lam)
+cumlam_over_n=np.cumsum(np.divide(lam,np.maximum(np.arange(N+1),1)))
+for x in X:
+ prime_ramp=x*cumlam_over_n[x]-cumlam[x]
+ Gx=prime_ramp-x*math.log(x)+(1+float(mp.euler))*x
+ rr.append({'x':x,'G_x':float(Gx),'G_over_sqrt_x':float(Gx/math.sqrt(x)),'G_over_x':float(Gx/x), 'abs_G_over_sqrt_x':abs(float(Gx/math.sqrt(x)))})
+# Coherent single-amplitude weighting is not valid: norm sum vs specific <C|U^k|Q>
+kcompare=[]
+for k in range(1,7):
+ pQ,pC,pO=pops[k]
+ amp=(U if k==1 else (V*np.exp(-1j*k*tau*w))@V.T)[8,0]
+ kcompare.append({'k':k,'Lambda_2_power':math.log(2),'Q_population':pQ,'C_population':pC,'Om_population':pO,'single_C0_amplitude_real':float(amp.real),'single_C0_amplitude_imag':float(amp.imag)})
+# state-dependent cubic Hamiltonian test: norm preserved, arithmetic weights remain unchanged
+chi=.7
+nonlinear=[]
+def rhs(t,y):
+    zz=y[:17]+1j*y[17:]
+    dz=-1j*(B@zz+chi*(np.abs(zz)**2)*zz)
+    return np.r_[dz.real,dz.imag]
+for k in range(1,7):
+    y0=np.r_[initial.real,initial.imag]
+    sol=solve_ivp(rhs,(0,tau*k),y0,rtol=2e-10,atol=2e-12)
+    zz=sol.y[:17,-1]+1j*sol.y[17:,-1]
+    pp=np.abs(zz)**2
+    nonlinear.append({'k':k,'Q':float(np.sum(pp[:8])),'C':float(np.sum(pp[8:16])),'Om':float(pp[16]),'norm_error':float(abs(np.sum(pp)-1))})
+result={'nonlinear_kerr_test':{'chi':chi,'rows':nonlinear},'internal_17':{'Nb':Nb,'Ccb':Cb,'TOm':TOm,'tau':tau,'unitarity_error_fro':unit_err,'Q_modes':8,'C_modes':8,'Omnium_modes':1},'nmax':N,'prime_powers':len(ns),'spectral_traces':rows,'gram_eigenvalues':eigen.tolist(),'gram_min_eigenvalue':float(eigen[0]),'F':F,'F_prime':Fp,'F_double_prime':Fpp,'logconvex_margin':variance,'ramps':rr,'two_prime_channel_steps':kcompare}
+(O/'results.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+for name,data in [('spectral_traces.csv',rows),('prime_ramp.csv',rr),('prime2_channel_steps.csv',kcompare)]:
+ with (O/name).open('w',newline='',encoding='utf-8') as f:
+  fields=list(dict.fromkeys(key for row in data for key in row));wri=csv.DictWriter(f,fieldnames=fields);wri.writeheader();wri.writerows(data)
+print(json.dumps(result,ensure_ascii=False,indent=2))

@@ -1,0 +1,20 @@
+             count  sum
+group                  
+Fock            60   60
+GR              59   59
+Lie              8    8
+NCG              8    8
+algebra          8    8
+category         8    8
+dynamics       324  324
+geometry        27   27
+jet            155  155
+limits          21   21
+operator        24   24
+probability    108  108
+spectral       468  467
+symplectic       8    8
+tensor           8    8
+failed    group                      test        error    tolerance  passed
+spectral positive spectral formula 1.036537e-12 1.000000e-12   False
+total 1294 1293

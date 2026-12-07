@@ -1,0 +1,139 @@
+checks 40
+[
+  {
+    "kappa": 0,
+    "lambda4": 0,
+    "phi0": 0.15,
+    "initial_rho": 0.01125,
+    "a_final": 1.5475510730596482,
+    "rho_ratio": 0.28350860451247234,
+    "source_free_energy_fraction": 0.0,
+    "constraint": 1.98916109545946e-10
+  },
+  {
+    "kappa": 0,
+    "lambda4": 1,
+    "phi0": 0.14917243382422785,
+    "initial_rho": 0.01125,
+    "a_final": 1.5470199946930348,
+    "rho_ratio": 0.2834709687721835,
+    "source_free_energy_fraction": 0.00019826079473708556,
+    "constraint": 1.5798480612586078e-10
+  },
+  {
+    "kappa": 0.2,
+    "lambda4": 0,
+    "phi0": 0.13693063937629152,
+    "initial_rho": 0.01125,
+    "a_final": 1.5476396312053238,
+    "rho_ratio": 0.2779922744223945,
+    "source_free_energy_fraction": 0.04208238852842322,
+    "constraint": 8.557306010831377e-11
+  },
+  {
+    "kappa": 0.2,
+    "lambda4": 1,
+    "phi0": 0.13640293506883952,
+    "initial_rho": 0.01125,
+    "a_final": 1.5473538076968552,
+    "rho_ratio": 0.27739440573346724,
+    "source_free_energy_fraction": 0.043017459181292204,
+    "constraint": 8.638646871441685e-11
+  },
+  {
+    "kappa": 1,
+    "lambda4": 0,
+    "phi0": 0.10606601717798213,
+    "initial_rho": 0.01125,
+    "a_final": 1.545826660964215,
+    "rho_ratio": 0.26922307798409023,
+    "source_free_energy_fraction": 0.2979632447939209,
+    "constraint": 2.3920693947199806e-10
+  },
+  {
+    "kappa": 1,
+    "lambda4": 1,
+    "phi0": 0.10591759113516805,
+    "initial_rho": 0.01125,
+    "a_final": 1.5457547024131846,
+    "rho_ratio": 0.26922591006164626,
+    "source_free_energy_fraction": 0.30543447710173377,
+    "constraint": 2.398489530587769e-10
+  },
+  {
+    "kappa": 4,
+    "lambda4": 0,
+    "phi0": 0.0670820393249937,
+    "initial_rho": 0.01125,
+    "a_final": 1.5446659806627665,
+    "rho_ratio": 0.26942552902999317,
+    "source_free_energy_fraction": 0.04482280540540987,
+    "constraint": 5.349948020542363e-10
+  },
+  {
+    "kappa": 4,
+    "lambda4": 1,
+    "phi0": 0.067066957739652,
+    "initial_rho": 0.01125,
+    "a_final": 1.544650382353731,
+    "rho_ratio": 0.26943525438650506,
+    "source_free_energy_fraction": 0.043506167913340076,
+    "constraint": 5.347945015416507e-10
+  }
+]
+[
+  {
+    "omega": 1,
+    "base": 0.8,
+    "mu": 0.04994157019743791,
+    "symplectic_residual": 6.195821633525611e-12
+  },
+  {
+    "omega": 1,
+    "base": 3.8,
+    "mu": 0.00046583612872346707,
+    "symplectic_residual": 1.502320490232023e-11
+  },
+  {
+    "omega": 1,
+    "base": 4.0,
+    "mu": 0.0,
+    "symplectic_residual": 1.509503633201348e-11
+  },
+  {
+    "omega": 2,
+    "base": 0.8,
+    "mu": 0.0,
+    "symplectic_residual": 1.819766559663094e-12
+  },
+  {
+    "omega": 2,
+    "base": 3.8,
+    "mu": 0.024998169264329313,
+    "symplectic_residual": 7.383205158362216e-12
+  },
+  {
+    "omega": 2,
+    "base": 4.0,
+    "mu": 0.0,
+    "symplectic_residual": 7.423062164946259e-12
+  },
+  {
+    "omega": 10,
+    "base": 0.8,
+    "mu": 0.0,
+    "symplectic_residual": 3.774758283725532e-15
+  },
+  {
+    "omega": 10,
+    "base": 3.8,
+    "mu": 0.0,
+    "symplectic_residual": 3.071987109137808e-13
+  },
+  {
+    "omega": 10,
+    "base": 4.0,
+    "mu": 0.0,
+    "symplectic_residual": 3.632649736573512e-13
+  }
+]

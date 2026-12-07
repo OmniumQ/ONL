@@ -1,0 +1,98 @@
+# UST–ONL–17: Asal kuvvet ağırlığını koruyan sonsuz boyutlu kanal geçiş sistemi
+
+**Tarih:** 27 Kasım 2026. **Statü:** Denetlenebilir aday matematiksel kuruluş; Riemann Hipotezi veya Alpöge–Claude (M) için yeni ispat bulunmadı.
+
+## 1. Kaynak temeli ve ontolojik ayrım
+`UST_Core_Mathematics_tex.pdf` §§2.2–2.8 ve 3.10: `ONL=R^-∪{-0}∪{Ω0}∪{+0}∪R^+`; -0, +0 yönlü sınır tohumları; Ω0 reel sıfır değildir; Q–Ω–C Hamiltonyeni komşu kanalları kuplar. `Yapıştırılan metin(20261124-135006).txt`: 16 iç sektör + bir Omnium iç modu. Önceki `UST_ONL_ASAL_OPERATOR_DENETIM_RAPORU.md`: sabit tek kanal genliğini k kez üste almak von Mangoldt katsayısını bozuyor. Bu raporda **ölçü/iz korunur**, kanal iç dağılımı k'ye göre değişebilir.
+
+Çalışma temsili olarak 16 iç modu 8 Q ve 8 C ölçüm kanalı şeklinde etiketledik ve bir Omnium modu ekledik. Bu ayrışım 17=16+1'i korur ancak 8+8 bölümü kurucu UST postülatı değildir; UST'nin 16 aktif modunun fiziki rolleri henüz türetilmemiştir. Ω0 ontolojisi ile Hilbert durum vektörü |O> özdeş değildir.
+
+## 2. Aritmetik lif ve temel operatörler
+P asal kümesi olsun. `K=ℓ²(P×N_{≥1})` uzayında |p,k> bazı ile:
+
+A|p,k> = k log(p)|p,k>,   W|p,k> = log(p)|p,k>.
+
+A ve W doğal çarpma operatörlerinin maksimal tanım bölgelerinde kendine eşleniktir; A≥log 2. Her gerçek σ>1 için W exp(-σ A) pozitif iz sınıfındadır ve
+
+Tr_K(W exp(-s A))=Σ_p Σ_{k≥1}(log p)p^{-ks}= -ζ'(s)/ζ(s), Re(s)>1.
+
+Kompleks s'de `W exp(-sA)` pozitif değil ama iz sınıfı; pozitiflik yalnız gerçek σ>1 için iddia edilir.
+
+**Önemli:** Bu adımda asal sayılar veri olarak *önceden* sağlandı. UST asal kümesini üretmiş değildir; elde edilen özdeşlik Euler çarpımının operatör yazımıdır.
+
+## 3. ONL'nin iki yönlü sınırları ve 17 modlu bağımsız üniter aktarım
+Küresel uzay: `H=L²(R_-;K⊗C^17) ⊕ L²(R_+;K⊗C^17)`.
+
+Q/C çift yönlü sınır `u=0^±` olarak korunur, Ω0'nin temsil kuplajı her 17 lifte tek |O> modunda bulunur. Kaynak `UST_Core_Mathematics`teki `N_b=(3-√3)/2-α/17`, `C_cb=1-N_b`, `T_Om=exp(-2πN_b C_cb)` sayıları ile B17=B17† tanımlandı. B17 tüm 17 modu içerir: her Q/C modunun O'ya kuplajı, 8 eşlenik Q-C kuplajı ve her sektörde halka komşuluk etkileşimi var. Bunların ayrıntılı ağırlıkları örnek/özgün olmayan model seçimidir.
+
+U17=exp(-i τ B17), τ=1.45. Her asal kuvvet için sınır üniteri `𝒰 = ⊕_{p,k} U17^k` tanımlanır. `𝒰†𝒰=I` çünkü her blok üniter ve norm 1'dir. İki yönlü türev için `D=-i d/du` ve
+
+`D(D_𝒰)={ψ∈H¹(R_-)⊕H¹(R_+): ψ(0+) = 𝒰 ψ(0-)}`.
+
+D_𝒰 kendine eşleniktir: parçalı sabit üniter gauge dönüşümü onu bütün doğru üzerindeki olağan momentum operatörüne indirger. `A⊗I17` bütün sınır bloklarında k,p diyagonal olduğundan bu gauge dönüşümüyle komüte eder; `D_𝒰+A` uygun ortak bölgede öz-eşlenik toplamdır ve yine tüm R sürekli spektrumunu barındırır. Bu durum zeta sıfırları için ayrık spektrum üretmez.
+
+## 4. Her asal kuvvetin ağırlığı aynen korunuyor
+Başlangıç iç durumu |q₀> olsun. `ρ_{p,k}=U17^k |q₀><q₀| U17^{-k}` iz 1, pozitif ve k'ye bağlıdır. `P_Q+P_C+P_O=I17`. Her p,k için:
+
+`Σ_{r∈{Q,C,O}} (log p) Tr(P_r ρ_{p,k}) = log p = Λ(p^k)`.
+
+Kesilmiş veya sonsuz `σ>1` toplamları:
+
+`F_r(σ) = Σ_{p,k} log p p^{-kσ} Tr(P_r ρ_{p,k}) ≥0`,
+`F_Q+F_C+F_O = -ζ'(σ)/ζ(σ)`.
+
+Bu düzeltme, önceki k=2 kanal genliğinin sıfırlanması sorununu tam giderir: tek bir <C|U^k|Q> genliğiyle *çarpılmaz*, tam iç iz alınır. Sınırda `𝒰` yerine genel asal kuvvet koşullu üniterler seçilse de toplam iz korunur. Fiziksel kanal dağılımının aritmetik ağırlığı değiştirmemesi bu tasarımda yapısal bir koşuldur.
+
+## 5. Kanıtlanan pozitiflik ve sınırlılık
+Gerçek σ>1 için `F(σ)=Σ_{p,k} w_{p,k}`, `w=(log p)p^{-kσ}>0`.
+
+(1) `(-1)^m F^{(m)}(σ)=Σ_{p,k} (k log p)^m w_{p,k}≥0` (tam monotonluk).
+
+(2) `F F''-(F')²=F² Var_σ(k log p)≥0` (log-konvekslik). Bu eski genel Laplace-pozitif-ölçü sonucudur, yeni RH teoremi değildir.
+
+(3) `K_σ(t_i,t_j)=Σ w_{p,k}exp(-i(t_i-t_j)k log p)` pozitif yarı tanımlı: `c†Kc=Σw|Σ c_i e^{it_i klog p}|²≥0`.
+
+(4) `|Σw <v,U^k q₀>|²≤F(σ) Σw |<v,U^k q₀>|²≤F(σ)²` (Cauchy–Schwarz). Kanal pozitifliği yalnız iz ve olasılıklarla ilgili, RH'nin işaret değişimli asal hata terimine ilişkin değil.
+
+**Yetersizlik karşı örneği:** Pozitif `b_n=Λ(n)+1` alınırsa, onunla kurulan Gram ve log-konvekslik eşitsizlikleri aynı biçimde geçerlidir. Ancak aşırı ekli ramp terimi:
+
+`Σ_{n≤x}(x/n-1)=x H_{⌊x⌋}-⌊x⌋=x log x+(γ-1)x+O(1)`.
+
+Bu, `O(x^{1/2+ε})` türü hiçbir ek iptal sınırını pozitiflikten tek başına çıkaramayacağımızı somut olarak gösterir.
+
+## 6. Sayısal deney — 1 milyon sınırı
+`ust_onl17_prime_transfer.py`, `results.json`, üç CSV. `n≤10^6` için tüm `Λ(p^k)` terimleri (`78 734` adet asal kuvvet) dış aritmetik lifi oluşturdu. `B17` tam Hermisyen, `U17` norm hatası Frobenius ~1.49×10^-14. `Q+C+Om` ağırlıkların toplamında en büyük hata ~1.42×10^-14.
+
+| σ | Tr bütün | Q | C | Om | sonsuz - kesilmiş |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1.5 | 1.5032349584 | 1.3757608241 | .0251082420 | .1023658923 | .0020003974 |
+| 2.0 | .5699599927 | .5217039947 | .0092505321 | .0390054659 | .0000010004 |
+| 3.0 | .1648226822 | .1512174787 | .0021377065 | .0114674969 | 5.00×10^-13 |
+
+Frekans testinde σ=2 ve `t=[0,.7,1.6,3.1,6.2]` için Gram matrisinin özdeğerleri `[.03726,.17214,.40555,.68483,1.55001]`: seçilen sonlu boyutlu test pozitif. `F F''-(F')²≈.3290917892>0` (kesilmiş ağırlıklar).
+
+Asal p=2 için k=1..4 iç Q-C-Om dağılımı değişmesine rağmen her k için `log 2=0.69314718056` toplam ağırlığı kalır. Ayrıca kübik durum-bağımlı `i ψ̇=B17 ψ+χ diag(|ψ_j|²)ψ` (χ=.7) modeli ayrı test edildi; `k=1..6` için norm hatası <1.6×10^-10. Durum-bağımlı üniter olmayan **lineer** akış kavramıyla karıştırılmamalıdır; nonlinear akış Hilbert iç-çarpımlarını genel olarak korumaz, fakat tek vektörün normunu koruduğundan iz-ağırlık muhafazası işlevsel olarak sürdürülebilir.
+
+## 7. Asal toplamlarındaki iptal testleri
+`G(x)=Σ_{n≤x}Λ(n)(x/n-1)-x log x+(1+γ)x`.
+
+| x | G(x) | G(x)/√x |
+| ---: | ---: | ---: |
+| 10,000 | 1.749315 | .017493 |
+| 100,000 | 3.671462 | .011610 |
+| 500,000 | -4.584627 | -.006484 |
+| 1,000,000 | 11.040436 | .011040 |
+
+Bu kesitte küçük normalize artıklar görülüyor. Ancak bu, her `x` ve `ε` için `G(x)=O_ε(x^{1/2+ε})` ispatı değildir. Sistemde ortalama terimlerle asal terimlerin **evrensel iptalini zorlayan yeni bir özdeşlik veya eşitsizlik** türemedi. İz-pozitifliği `G` için işaret sabitlemez; asıl aritmetik güçlük çözülemedi.
+
+## 8. Fizik/matematik rol denetimi
+**Fizik:** Q–O–C Hamiltonyeni üniter ve tam kuplajlı; kullanıcı ontolojisindeki 16+1 iç yapı korunuyor. Prime-power indexli sınır operatörü bir matematiksel modeldir; Omnium'un gerçek fiziksel alan eyleminden çıkmadı, enerji/momentum, 4 Kasa ve GR+QFT'yi tamamlamaz.
+
+**Matematik:** Öz-eşleniklik ve von Mangoldt ağırlık kimliği kanıtlandı. Gram pozitifliği, log-konvekslik kesin fakat mevcut klasik pozitif ölçü teorisinin sonucudur. Asal dağılımına yeni kök sınır eklenmedi. Riemann hipotezinin mevcut ispat iddiasından yeni bir sonuç bağımsız şekilde elde edilmiş değildir.
+
+**Karar:** Gerçek ve kullanışlı çıktı, 17 modu + ONL yönlü sınırlarını bozmadan her asal kuvvetin ağırlığını tam koruyan matematiksel transfer sisteminin kuruluşudur. Araştırma darboğazı yeni bir koşulsuz *imzalı* spektral/iz pozitifliği veya `G(x)` üzerinde iptal mekanizması bulmaktır. Pozitif çekirdek bu ihtiyacı karşılamaz.
+
+## Dış kaynaklar
+- NIST DLMF §27.4 (Euler çarpımı, Mangoldt ve zeta logaritmik türevi): https://dlmf.nist.gov/27.4
+- Rubinstein, Alpöge/Claude GRH kanıtı ve açıklamaları (2026): https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+- Weil'in RH eşdeğer pozitiflik kriterinin genel bakışı: https://openmaths.org/courses/NT-EXPF/NT-EXPF-04.html

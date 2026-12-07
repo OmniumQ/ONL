@@ -1,0 +1,84 @@
+"""ONL/Omnium proposal: reproducible three-level Lambda + Lindblad audit.
+NOT a derivation of an ONL physical Hamiltonian and NOT a qubit-level QEC proof.
+Units: hbar=omega=1. Gamma, delta, gamma_phi are dimensionless rates/frequencies.
+"""
+import json
+import numpy as np
+from scipy.linalg import expm, eigvals
+from scipy.optimize import minimize_scalar
+
+NB = 0.6335453401820732   # prior UST internal benchmark, used as an OPTIONAL example
+GC, GQ = NB, 1-NB
+basis = np.eye(3, dtype=complex)
+C, O, Q = basis[:, 0], basis[:, 1], basis[:, 2]
+G = float(np.hypot(GC, GQ))
+D = (GQ*C - GC*Q)/G
+B = (GC*C + GQ*Q)/G
+H = np.array([[0, GC, 0],[GC, 0, GQ],[0,GQ,0]], dtype=complex)
+Z = np.diag([1., 0., -1.])
+
+
+def liouvillian(hamiltonian, jumps):
+    n = hamiltonian.shape[0]
+    ident = np.eye(n, dtype=complex)
+    M = -1j*(np.kron(ident, hamiltonian)-np.kron(hamiltonian.T, ident))
+    for L in jumps:
+        A = L.conj().T @ L
+        M += np.kron(L.conj(), L) -.5*(np.kron(ident, A)+np.kron(A.T, ident))
+    return M
+
+
+def compute(gamma=1.0, delta=0.0, gamma_phi=0.0, times=(0,1,2,5,10,20,50,100)):
+    Hpert=H+delta/2*Z
+    jumps=[np.sqrt(gamma)*np.outer(C,O)]
+    if gamma_phi:
+        jumps.append(np.sqrt(gamma_phi)*Z)
+    L=liouvillian(Hpert, jumps)
+    vals=eigvals(L)
+    real_negative=[float(x.real) for x in vals if x.real < -1e-8]
+    gap=-max(real_negative) if real_negative else 0.
+    mat=np.vstack([L, np.eye(3).reshape(1,9,order='F')])
+    y=np.zeros(10,dtype=complex);y[-1]=1
+    steady=np.linalg.lstsq(mat,y,rcond=None)[0].reshape((3,3),order='F')
+    initial=np.outer(B,B.conj()).reshape(-1,order='F')
+    trajectory={str(t):float(np.real(np.vdot(D, (expm(L*t)@initial).reshape(3,3,order='F')@D))) for t in times}
+    return {'gamma':gamma, 'detuning':delta, 'gamma_phi':gamma_phi,
+        'slowest_Liouvillian_decay_rate':float(gap),
+        'steady_dark_fidelity':float(np.real(np.vdot(D,steady@D))),
+        'steady_equation_max_residual':float(np.max(np.abs(L@steady.reshape(-1,order='F')))),
+        'p_dark_given_initial_bright':trajectory}
+
+
+def main():
+    assert np.linalg.norm(H@D) < 1e-14
+    assert abs(np.linalg.norm(D)-1) < 1e-14
+    assert abs(np.vdot(D,B)) < 1e-14
+    vals=np.linalg.eigvalsh(H)
+    assert np.max(np.abs(vals-np.array([-G,0.,G]))) < 1e-14
+    ideal=compute()
+    assert abs(ideal['steady_dark_fidelity']-1) < 1e-12
+    assert abs(ideal['p_dark_given_initial_bright']['100']-1) < 1e-3
+    opt=minimize_scalar(lambda g: -compute(gamma=g,times=(0,))['slowest_Liouvillian_decay_rate'], bounds=(0.2,10.), method='bounded', options={'xatol':1e-8})
+    data={'g_C':GC,'g_Q':GQ,'omega':'unit frequency; free physical calibration',
+          'dark_state_amplitudes_C_O_Q':[float(z.real) for z in D],
+          'Hamiltonian_eigenvalues_dimensionless':[float(z) for z in vals],
+          'dark_ground_population_when_initial_Q':float(abs(np.vdot(D,Q))**2),
+          'ideal':ideal,
+          'detuning_cases':[compute(delta=delta,times=(0,)) for delta in [0.01,0.05,0.1,0.2,0.5]],
+          'pure_dephasing_cases':[compute(gamma_phi=rate,times=(0,)) for rate in [0.001,0.01,0.05,0.1,0.2]],
+          'pump_rate_cases':[compute(gamma=rate,times=(0,20)) for rate in [0.1,1,2,3,5,10,20]],
+          'pump_optimum_spectral_gap':{'gamma_over_omega':float(opt.x),'gap_over_omega':float(-opt.fun)},
+          'initial_purity_loss_per_gamma_phi':float(4*GC**2*GQ**2/G**4),
+          'thermal_C_to_O_loss_per_gamma_up':float(GQ**2/G**2),
+          'warning':'The 3-level dark state is one dimensional, not a logical qubit code. ONL labels to Hilbert basis and Lindblad jump are extra physical model assumptions. No experimental calibration.'}
+    filename='/mnt/data/ONL_Omnium_Lambda_QEC_dogrulama.json'
+    with open(filename,'w',encoding='utf-8') as f:json.dump(data,f,ensure_ascii=False,indent=2)
+    print('VALIDATED: H|D>=0; unique stationary state in ideal case; 9x9 Lindblad evolution; output='+filename)
+    print('D:',data['dark_state_amplitudes_C_O_Q'])
+    print('ideal spectral gap',ideal['slowest_Liouvillian_decay_rate'])
+    print('pump optimum',data['pump_optimum_spectral_gap'])
+    print('deph:', [(e['gamma_phi'],e['steady_dark_fidelity']) for e in data['pure_dephasing_cases']])
+    print('det:',[(e['detuning'],e['steady_dark_fidelity']) for e in data['detuning_cases']])
+
+if __name__=='__main__':
+    main()

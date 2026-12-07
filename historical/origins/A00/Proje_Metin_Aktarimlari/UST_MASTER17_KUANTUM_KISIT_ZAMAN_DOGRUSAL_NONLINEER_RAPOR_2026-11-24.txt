@@ -1,0 +1,219 @@
+# UST-MASTER-17 — Kısıt Cebiri, Pozitif İç Çarpım, Döngüsel Zaman ve Yüksek Enerji Üniterliği
+
+**Tarih:** 24 Kasım 2026. **Statü:** Önceki UST kaynaklarına dayalı bağımsız matematiksel kontrol ve açık koşullu gerçekleştirim; henüz tam UV-tamamlanmış kuantum kütleçekim teoremi değil.
+
+**İncelenen önceki kaynaklar:** `UST_Core_Mathematics_tex.txt`, `UST_Constitution_v1_tex.txt`, `UST_MASTER17_0_ELEMENT_HERYERDE_GRQFT_LORENTZ_UNITERLIK_2026-11-24.md`, `UST_MASTER17_ONL_GRID_KASA_GRQFT_TEK_SISTEM_RAPORU_2026-11-24.md`, `UST_MASTER17_ORUNTU_INTEGRASYON_RAPORU_2026-11-23.md`, önceki dört-faz, iki-vites ve 360° sayısal kodları. İptal edilmiş üç fermiyon nesli–girişim modeli dahil değildir.
+
+## 1. Kurucu nicelikler ve matematiksel durum
+
+UST'nin 17 ön kabulünü, ONL'deki `−0, Ω0, +0` yönlü ayrımını, Kaynak Sayı'yı, 0. Element'i, Q ve C kanallarını ve dört Kasa'yı değiştirmiyoruz. Bunların geometrik/ontolojik yorumundan fiziksel doğrulama sonucu çıkarmıyoruz.
+
+\[
+ a=N_b=\frac{3-\sqrt3}{2}-\frac{\alpha}{17}=0.6335453401820732,\quad
+ b=C_{cb}=1-a=0.3664546598179268,
+\]
+\[
+ \Delta=2a-1=0.2670906803641464,\quad T=e^{-2\pi ab}=0.2325291346755397,
+\]
+\[
+ \kappa_1=\pi a=1.9903413864320476,\quad \kappa_2=2\kappa_1,
+\]
+\[
+ \tau_1=t_P/T\approx2.31852537856\times10^{-43}\mathrm{s},\qquad\tau_2=0.6\mathrm{s}.
+\]
+
+`T` tünelleme genliği olarak yorumlanırsa olasılık `T²=0.05406979847` olur; amplitüd ve olasılık birbirine karıştırılmamalıdır. Tüm açısal viteslerin birimi, tanımlanan UST tıkı cinsinden radyandır; Kasa 1'e enerji olarak çevrilmeleri ilave eşleme gerektirir.
+
+## 2. İç gridden tekil Omnium ve çift yönlü kanallar
+
+17 çevrimsel düğüm, kaydırma `S` ve halka Laplasyeni `L=2I−S−S†`. Tek normalize sıfır özmod:
+
+\[
+ |O\rangle=17^{-1/2}\sum_{j=0}^{16}|j\rangle,\quad L|O\rangle=0,
+\quad \mathbb C^{17}=\ker L\oplus(\ker L)^\perp=O_1\oplus Q_{16}.
+\]
+
+`|Q⟩=√(2/17)Σ_j cos(2πj/17)|j⟩`, `|C⟩=√(2/17)Σ_j cos(4πj/17)|j⟩` örnek ortonormal mode seçimleriyle:
+
+\[
+ W=b(|Q\rangle\langle O|+|O\rangle\langle Q|)+a(|C\rangle\langle O|+|O\rangle\langle C|),
+\]
+\[
+ A_{17}:=\frac{\tau_1H_{17}}\hbar=\frac aT L+\kappa_1W.
+\]
+
+`B=(|Q⟩,|O⟩,|C⟩)` için `||A17 B−B(B†A17B)||_F=5.36×10^-15`, dolayısıyla seçilen üç boyutlu altuzay tam değişmezdir. 17 durumlu tam evrimin norm hatası `5.06×10^-15` düzeyinde. Bu **seçilmiş operatörün** özelliğidir; 17 postulatının `W` operatörünü zorunlu kıldığı gösterilmemiştir.
+
+**Eşzamanlı simetri sınırı:** `||[L,P_O]||=0`, ama `||[W,P_O]||=1.0350543` ve `||[S,W]||=0.6747585`. Yani sıfır-mod tekil durum halkanın simetrik durumudur, fakat Q↔Omnium aktarımı açıldığında bütün Hamiltonyen tam `Z17` kaydırma simetrisini korumaz. "Her yerde Omnium" ile "her anda değişmez saf sıfır özdurum" aynı şey değildir.
+
+## 3. 17'li faz ve 90°/360° yapısı
+
+`Z=diag(e^{2πij/17})`, `S|j⟩=|j+1⟩` için:
+
+\[
+ ZS=e^{2\pi i/17}SZ,
+\]
+
+sayısal hata `1.84×10^-15`. Bu sonlu Weyl faz cebiri doğrudur. `S`'nin hiçbir sıfırdan farklı kuvveti tam 90°'lik halkanın dönüşü değildir; çünkü `17` ile `4` aralarında asaldır. En yakın 17-grid noktası 90°'den `5.29411765°` sapar. Dört faz ayrı bir `Z4` işlem operatörüyle tanımlanabilir; `EKOK(17,4)=68` yalnızca birlikte örnekleme periyodudur, doğrudan 68 mikroskobik UST temel durumu değildir.
+
+## 4. Doğrusal olmayan Kuramoto akışı ve tam periyodik zaman ölçüsü
+
+Boyutsuz tık zamanı `u=t/τ2` olmak üzere:
+
+\[
+ \delta'(u)=v(\delta)=A-B\sin\delta,\quad
+ A=\pi\Delta=0.839090119274302,\quad B=2T=0.4650582693510794.
+\]
+
+`A>B>0`, dolayısıyla `v>0`. Bir turun süresi ve normalize değişmez ölçüsü:
+
+\[
+ T_\delta=\oint\frac{d\delta}{v(\delta)}=\frac{2\pi}{\sqrt{A^2-B^2}}=8.996261506757753\;\mathrm{tık}
+ =5.397756904054652\;\mathrm{s},
+\]
+\[
+ d\mu(\delta)=\frac{d\delta}{T_\delta v(\delta)}.
+\]
+
+`δ=0` başlangıcında dört eşit 90° aralığının saat süreleri (s): `1.85410644665`, `1.85410644665`, `0.84477200538`, `0.84477200538`. Buna karşılık dört Kasa-2 işlem dilimi `0.15s` ise dört eşit zaman aralığıdır, aynı 90° akışı değildir. Bir tıkta nonlinear açı `δ(1)=0.6770917317 rad=38.7945°`; doğrusal yaklaşık `δ_lin(1)=0.6710102586 rad`, fark `0.0060814731 rad`.
+
+**Pozitif iç çarpımlı Koopman gerçekleştirim:**
+
+\[
+ \mathscr H_\delta=L^2(S^1,d\mu),\quad
+ \widehat H_\delta=-i\hbar v(\delta)\partial_\delta.
+\]
+
+Periyodik uygun tanım kümesinde `v dμ=dδ/Tδ`, bu nedenle `Hδ` simetrik ve standart `y(δ)=(2π/Tδ)∫_0^δ dφ/v(φ)` düzleştirme haritası üzerinden öz-eşleniktir. `dy/du=2π/Tδ`. Özmodlar `exp(iny)` ve boyutsuz zaman jeneratörünün özdeğerleri `2πn/Tδ`, `n∈Z`. Norm korunur, ancak enerji spektrumu her iki yönde sınırsızdır: bu Koopman jeneratörü **kendiliğinden alt sınırla kararlı bir madde Hamiltonyeni değildir**.
+
+**Önemli kapalı eylem sınırı:** Salt birinci dereceden gradient akışı `δ'=-U'(δ)` ile temsil edilirse `U(δ)=-Aδ-B cosδ + const` olur. `U(δ+2π)-U(δ)=-2πA=-5.2721587088≠0`. O nedenle bu Adler sürüklemesi salt tek değerli periyodik konservatif skaler potansiyelden türemez. Önceki Q–C çevresel etkileşim, saat veya açık-sistem indirgemesi içeren bir mekanizma belirtilmeden tam yerel korunumlu kovaryant eylemle özdeşlenmemelidir.
+
+## 5. Doğrusal ve doğrusal olmayan Q–Omnium–C süperpozisyon hesabı
+
+Önceki 3-durumlu Hermit operatör:
+
+\[
+ K=\begin{pmatrix}0&b&0\\b&0&a\\0&a&0\end{pmatrix},\qquad i\psi'=\kappa_jK\psi.
+\]
+
+Doğrusal durumda `U=exp(-i κ K)`. Nonlinear faz sürücüsünün özel bir **test gerçekleştiriminde** Q–O çapraz kuplaj `b→b e^{iδ(u)}` ve eşleniği `b→b e^{-iδ(u)}` alınır. Bu, ek sayı getirmez ancak seçilmiş **faz-kuplaj operatörü** biçimidir, temel eylemden türetildiği iddia edilmez. Her `u` için `K(δ)†=K(δ)` ve norm korunur.
+
+| Mod | Doğrusal P(Q/O/C) | Faz sürücülü P(Q/O/C) | Faz sürücülü toplam norm hatası |
+|---|---|---|---|
+| Vites 1 | `0.605039 / 0.247446 / 0.147515` | `0.617165 / 0.239445 / 0.143390` | `1.05×10^-13` |
+| Vites 2 | `0.255134 / 0.012825 / 0.732041` | `0.255627 / 0.033288 / 0.711085` | `5.78×10^-13` |
+
+Önceki dört-kapılı protokolde Q'ya dönüş olasılıkları sırasıyla `0.901583603` ve `0.500046948` olur; bunlar aynı Hamiltonyenin kesintisiz evrimine eşit değildir, ancak tüm kapılar üniterdir. Bu farklılık NEFİ–RA–GÖK–Nİ etkileşim sıralamasının fiziksel anlamını açıkça tanımlamak gerektiğini gösterir.
+
+**Süperpozisyon ve dolanıklılık:** Tek-parçacık `Q⊕O⊕C` doğrudan toplamındaki bir süperpozisyon otomatik olarak iki sistem dolanıklılığı değildir. Bir tek uyarılma Fock-mod bölmesinde `Q | (O,C)` alt sistemleri açıkça tanımlanırsa saf toplam durumun entropisi sıfır kalırken indirgenmiş mod entropisi `h2(P_Q)` olur: Vites 1 için `0.960020 bit`, Vites 2 için `0.820075 bit`. Ayrı iki 17 seviyeli sistemin seçilmiş maksimal dolanık durumunda `S_A=log2(17)=4.08746284 bit`; bu bir **mümkün durum** örneğidir, mikrodinamiğin zorunlu ürünü değildir.
+
+## 5A. Kasa 1, 2, 3, 4 birlikte: enerji, saat ve metrik kontrolü
+
+Kasa 1'in mevcut mikro-zaman adayı `τ1=tP/T=2.31852537856×10^-43 s`, Kasa 2'nin ölçüm tik süresi `τ2=0.6s`; oranları `τ2/τ1=2.58785176797×10^42`. **Bu, aynı κ için fiziksel enerji ölçeğinin iki seçeneğe göre çok farklı çıkması demektir:** üç durumlu `λ=√(a²+b²)` modunun Vites 1 enerjisi `E_micro=ℏκ1λ/τ1≈4.1355153×10^27 eV`, `E_tick=ℏκ1λ/τ2≈1.5980495×10^-15 eV`. Aynı kuantumun tek fiziksel enerjisi oldukları henüz gösterilemez. Kasa 1 → Kasa 2 haritası salt birim değiştirme değil, gerçek etkin dinamik/coarse-graining kuralı gerektirir.
+
+Aynı zaman aralığı boyunca nonlinear fazın 0.15s aralıkları sonunda ilerlemesi: `0°, 11.34887°, 21.47764°, 30.56891°, 38.79450°`. Dört ayrı 90° kapı bu saat akışıyla karıştırılmamalıdır.
+
+Kasa 3'te geç dönem örnek `H0=67.4 km/s/Mpc` alınırsa `H0×0.6s≈1.31057×10^-18`. Kasa 4'ün iki önceki zaman katsayısı `A4=√(1+2ab²)=1.081737658957` ve `F4=1+ab²=1.085078181403` aynı tek metrik lapse değeri değildir. `0.6s` için karşılıkları `0.6490425954s` ve `0.6510469088s`; fark `0.0020043135s`. Eğer zaman-bağımsız Hamiltonyenin bir koordinat zaman aralığına fiziksel integrasyonu için `N` lapse kullanılırsa Vites 1 `P_C` değerleri `N=1` için `0.1475153`, `N=A4` için `0.1897264`, `N=F4` için `0.1915682` olur. **Bu üç sayı, farklı zaman/metrik eşlemelerinin model sonuçlarıdır; deneysel olgular değil.** Aynı saat ve metrikte ikisini birlikte gerçek ilan edemeyiz.
+
+## 6. Lorentzian skaler–tensör eylem ve klasik kısıt cebiri
+
+Önceki etkin eylemin iki-türevli bölümü (doğal birimler):
+
+\[
+ S=\int d^4x\sqrt{-g}\left[\frac12F(\Phi)R-\frac12\sum_{A=0}^{16}(\nabla X_A)^2-V(X)+\mathcal L_{SM}\right],
+\quad F(\Phi)=\bar M_P^2-\xi\Phi^2,\quad\xi=\frac8{51}.
+\]
+
+Burada `V(X)` içine önceki 17 mod kütle matrisinin potansiyeli ve önceki dört-faz/kanal potansiyeli, **eğer aynı alanları iki kez saymıyorsa**, konulabilir. `g_μν` bağımsız Lorentzian metrik alanıdır. Eylemin genel kovaryansı, düzgün alanlar ve uygun sınır terimleri altında standart ADM klasik kısıtlarının kapalı birinci-sınıf cebir vermesini sağlar:
+
+\[
+ \{D[\vec N],D[\vec M]\}=D[[\vec N,\vec M]],
+\]
+\[
+ \{D[\vec N],H[M]\}=H[\mathcal L_{\vec N}M],
+\]
+\[
+ \{H[N],H[M]\}=D[h^{ij}(N\partial_jM-M\partial_jN)].
+\]
+
+Burada `h^ij` yapı fonksiyonudur; bu bir Lie cebiri değil, hiperyüzey-deformasyon algebroididir. `F>0`, tersinmez metrik ve düzgün Legendre dönüşümü gereken geçerlilik koşullarıdır. Bu klasik kapanış, **kuantum operatörlerinin anomaliden arınmış olması** demek değildir.
+
+**Doğrudan homojen FLRW Hessian kontrolü.** `a(t)` ölçek faktörü (UST `a=N_b` ile karıştırılmamalıdır). Sınır terimleri atıldığında:
+
+\[
+ L_{kin}=\frac1N\left[-3Fa\dot a^2-3a^2\dot a\dot F+\frac{a^3}{2}\dot\Phi^2\right].
+\]
+
+`a=1`, `\bar M_P=1`, `Φ0=√N_b` noktasında:
+
+\[
+ \mathbb G_{(a,\Phi)}=\begin{pmatrix}-5.40372203&0.74913470\\0.74913470&1\end{pmatrix},
+\quad\operatorname{spec}\mathbb G=\{-5.49019141,1.08646937\}.
+\]
+
+Negatif özdeğer ölçek-faktörü yönündeki kütleçekimsel kanonik kısıtlı konformal yönle ilişkilidir; tek başına bir fiziksel hayalet ispatı değildir. Skaler Schur tamamlayanı `1.10385486>0`. Einstein çerçevesinde `F/\bar M_P²=0.9006203388>0`; 16 dik skaler yönün normalize kinetik katsayısı `1.1103457883`, Omnium yönünün katsayısı `1.2256605941`, hepsi pozitiftir. Bu arka plan düzeyindeki iki-türevli doğrulama, bütün durum uzayının veya yüksek türevlerin tam üniterliği değildir.
+
+`F>0` için `|Φ|<√(51/8) \bar M_P≈2.524876235 \bar M_P` gereklidir. "Sınırsız kaynak" kurucu yorumundan, yerel Omnium alanının keyfi genlikte bile bu kinetik koşulu koruyacağı çıkmaz.
+
+## 7. Pozitif fiziksel Hilbert uzayının kanıtlanabilir alt modeli
+
+`\mathscr H_{int}=L²(S¹,dμ)\otimes\mathbb C^{17}` üzerinde hermit faz-bağımlı 17-matris `A17(δ)` ve yukarıda öz-eşlenik `Hδ` için `Hjoint=Hδ+ℏ A17(δ)` (boyutsuz zaman birimi; fiziksel enerji için τ bölmesi) öz-eşlenik kurulabilir. Böylece `Ujoint†Ujoint=I`, iç çarpım pozitiftir. Bu, faz+Omnium/kanal sisteminin üniter bileşik alt modelidir.
+
+Önceden mevcut Kasa zaman koordinatını bir **ilişkisel saat seçimi** olarak alan koşullu deparametrik kısıt:
+
+\[
+ \widehat C=\widehat P_T+\widehat H_{joint},\qquad
+ \widehat C\Psi(T)=0,\qquad
+ \Psi(T)=e^{-i\widehat H_{joint}(T-T_0)/\hbar}\psi_0
+\]
+
+olduğunda:
+
+\[
+ \langle\Psi,\Xi\rangle_{phys}:=\langle\Psi(T_0),\Xi(T_0)\rangle_{int}\geq0.
+\]
+
+Bu tam çözümlü **tek-saat-kısıtlı** alt modelde norm saat seçiminden bağımsızdır ve `[{C},{C}]=0`. Ancak `C=P_T+Hjoint`, dört-boyutlu Einstein `H_⊥(x),H_i(x)` kısıtlarının kuantumlaştırılması sonucu elde edilmemiştir. Bu yüzden bu alt model **tam kuantum ADM kısıt cebiri teoremi yerine geçirilemez**.
+
+Genel kuantum kısıt cebrinde kapanış denetimi:
+
+\[
+ \mathcal A[N,M]:=\frac1{i\hbar}[\widehat H[N],\widehat H[M]]-\widehat D[h^{ij}(N\partial_jM-M\partial_jN)]\stackrel{?}=0.
+\]
+
+`\widehat H[N]` için seçilmiş düzenleme, sıralama, pozitif fiziksel iç çarpım ve düzenlemeden bağımsız süreklilik limiti verilmediği için bu hesap tam UST üzerinde henüz yapılamıyor. Grup ortalaması/refined algebraic quantization bir araştırma aracıdır; dört-boyutlu hiperyüzey-deformasyon algebroidine uygulanması otomatik değildir.
+
+## 8. Yüksek enerji üniterliği: kanıtlanan ile kanıtlanmayan
+
+17×17 `A17` Hermisyen; tam mikroskobik `U=exp(-iA17)` için norm hatası `5.059×10^-15`. `U=I+i\mathcal T` tanımıyla:
+
+\[
+  -i(\mathcal T-\mathcal T^\dagger)=\mathcal T^\dagger\mathcal T
+\]
+
+özdeşliği sayısal `5.287×10^-15` hata ile sağlanır. Başlangıç `|Q⟩` için:
+
+\[
+  2\operatorname{Im}\langle Q|\mathcal T|Q\rangle=0.5681011068573731,
+\quad \sum_f|\langle f|\mathcal T|Q\rangle|^2=0.5681011068573733.
+\]
+
+Bu **sonlu zamanda üniter matrisin optik-teorem biçimli cebirsel özdeşliği**dir; gravitonların asimptotik saçılma `S`-matrisi değildir. Yalnızca tek-parçacık iç dinamiği düzeyindeki norm korunumunu gösterir.
+
+Önceki sabit uzay-zaman kafesinin yaklaşık enerji kesmesi `E_cut≈πN_b E_P=1.9903413864 E_P`; eski yüksek-türev `M_LW=√(17/α)N_b E_P≈30.5787337037 E_P`. Oran `15.363562207`. Bu iki UV mekanizması farklı ölçeklerde tanımlanıyor. Reel masif ters kalıntılı yüksek-türev kutbu, sadece Kanal C'ye isim vererek fiziksel spektrumdan yok edilemez. Dört-boyutlu difeomorfizm, kuantum kısıt cebri, pozitif norm, süreçler arası optik teorem ve regülatör bağımsızlığı ayrıca gerekli.
+
+## 9. Net ayrım ve ana zincir
+
+**Kesin (tanımlanan modeller içinde):** `17→16+1` tekil sıfır modu; sonlu Weyl cebiri; doğrusal Q–C–Omnium üniterliği; döngüsel nonlineer akışın invariant ölçüsü ve öz-eşlenik Koopman operatörü; birlikte sürülen 3 modda norm korunumu; 2-türevli skaler–tensör sektörün klasik ADM hiperyüzey cebri; `F>0` arka planda pozitif fiziksel tensör ve skaler kinetik; tek deparametrik saat kısıtında pozitif fiziksel norm; 17×17 sonlu `U` optik-benzeri özdeşliği.
+
+**Henüz türetilmemiş:** `W` seçiminin 17 postulatından zorunlu olması; 90° kapıları ile 0.15s sürelerin dinamik özdeşliği; dairesel Adler akışının kapalı Lorentzian alan eyleminden doğması; Kasa1–Kasa2 gerçek renormalizasyon/ölçek eşlemesi; tam kuantum ADM anomalilerinin sıfır olması; metrik Hilbert uzayında pozitif fiziksel iç çarpımın ve graviton saçılmasının bütün enerjilerde üniterliğinin ispatı.
+
+\[
+ U_\infty\to\Omega_0\to ONL\to Q_{16}\oplus O_1
+ \to F_{17}\to H_\Omega\to(\Delta,T_{Om})\to\Phi_\Omega
+ \to(g_{\mu\nu},\text{alanlar})\to GR+QFT.
+\]
+
+**Bilimsel hüküm:** Kullanıcı tarafından beklenen tam birleştirme, mikroskobik/evre-zaman/sektörlerin aynı anda tutarlı yönetilebildiği **somut bir üniter kuantum alt model** ve **klasik kovaryant kütleçekim alt modeli** olarak kurulabiliyor. Bu iki alt modelin birleşiminin **tam UV-tamamlanmış ve anomaliden arınmış kuantum kütleçekimi** olduğu mevcut aksiyomlar/eylemlerden çıkmıyor. Eksik bağlantı tek başına sayısal benzerlik değil, kuantum `H⊥,H_i` operatörlerinin tanımlı ortak tanım kümesinde kapanışı ve fiziksel kütleçekimsel pozitif iç çarpımın inşasıdır.
+
+**Yeniden üretim:** `ust_master17_kisit_kuantum_birlesik_test.py` ve `UST_MASTER17_KISIT_DOGRUSAL_DOGRUSAL_OLMAYAN_2026-11-24.json`.

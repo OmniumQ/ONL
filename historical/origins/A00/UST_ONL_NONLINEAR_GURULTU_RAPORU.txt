@@ -1,0 +1,80 @@
+# UST–ONL–17: lineer ve nonlineer çapraz gürültü spektrumu
+
+Tarih: 24 Kasım 2026. **Durum:** koşullu sayısal model; deneysel doğrulama veya tam GR+QFT türetimi değil.
+
+## 1. Kaynak tanımı ve temsil sınırları
+
+UST_Core_Mathematics_tex.pdf, ONL: `R^- ∪ {-0} ∪ {Ω0} ∪ {+0} ∪ R^+`. -0 Kanal C yönlü germ, +0 Kanal Q yönlü germ; Ω0 reel sayı değil. Çalışmadaki `q,o,c` 17 boyutlu iç uzayda seçilmiş ortonormal **temsiller** olup ontolojik Ω0 ile aynı matematiksel nesne değildir. Ayrıca 17 çevrim grafı açık bir ilave topoloji varsayımıdır. Kasa 1 mikro; Kasa 2 sezyum/laboratuvar; Kasa 3 kozmolojik; Kasa 4 bütün sistemin eşzamanlı denetimi. Dört Kasa için farklı enerji bütçelerini dört kez toplamak yasaktır.
+
+Önceki spektral_test.py modelinde çapraz katsayı r=-0.8 dışarıdan seçiliyordu; bu çalışmada doğrudan bağımsız bir `r` seçilmiyor. Karşı korelasyon, sürülen sistemin ortak stokastik girdi altında yanıtından **koşullu olarak** hesaplanıyor. Fakat etkileşim kuplajları, başlangıç gürültüsü ve ölçüm kombinasyonu yine bağımsız model varsayımlarıdır.
+
+## 2. 17'li ve doğrusal olmayan dinamik
+
+İç modlar `x∈R^17`, `v=dx/dt`. `o=(1,...,1)/√17`, `q_j=√(2/17)cos(2πj/17)`, `c_j=√(2/17)cos(4πj/17)` ve `L17=2I-S-S^T`. `K0=(1.5)^2 I+0.35L17-0.65(qo^T+oq^T)-0.55(co^T+oc^T)`.
+
+Her vites için `v=1,2`; kaynakta alternatif vites tanımları bulunduğundan burada vitesin `K0` katsayısına uygulanması bir ek deney seçeneğidir. Çift yönlü Q↔C terimi `-dQC(t)(qc^T+cq^T)`; `dQC=0.23 v T_Om f_stage(t) cos(phi(t))` ve `f_stage` dört NEFİ, RA, GÖK, Nİ penceresinde değişir. Bunlar tam kaynak kapı matrislerinin yerine geçmez, bütün kuplajları açık tutan süreklilik zarfıdır.
+
+Alan denklemi:
+
+```
+d²x/dt² + γ dx/dt + [v K0-dQC(t)(qcᵀ+cqᵀ)]x
+  + λ 17 (x∘x∘x) + η1 h o + η2 h(oᵀx)o = (.95q+.25o) B(t)
+```
+
+Nonlineer koşul `λ=2.8`; lineer referans `λ=0`. Geometri vekili `h` için:
+
+```
+d²h/dt²+0.85 dh/dt+(1.05)^2 h= -η1(oᵀx) -(η2/2)(oᵀx)²,
+```
+
+geometri açıkken `η1=0.18`, `η2=0.10` ve kapalıyken sıfırdır. `h`, **dinamik GR metriği değil**, ortak geri etkinin sınırlı skaler vekilidir. Kuplaj terimleri potansiyelden `V_int=η1 h(oᵀx)+(η2/2)h(oᵀx)^2` gelir. Alanın `λ` öz-etkileşimi ise `V_4=(λ17/4)Σ x_j^4` potansiyelinden türetilir. Gürültü B(t) Ornstein–Uhlenbeck sürecidir; bu hesap klasik stokastik yakınsama olduğundan tam kuantum, vakum veya graviton gürültüsü değildir.
+
+Faz açıkken `dφ/dt=π(2Nb−1)−2T_Om sin φ+0.16 (qᵀx)^2` nonlineer durumda; lineer sınırda `sin φ→φ`, durum geri beslemesi sıfır. Ek `0.3 sin(1.7t)` harmonik bileşeni eklenir. Faz kapalı olduğunda `φ=0`. 90°/360° zorunlu değildir.
+
+## 3. Çapraz spektral matris
+
+B=mevcut donanım gürültüsü, O=oᵀx, G=h. Bütün sinyaller aynı stokastik koşuda elde edilir. Welch/CSD aracılığıyla `S_ab(f)=⟨X_a(f)* X_b(f)⟩` hesaplanır. Kontrol/okuma kombinasyonu (dışarıdan seçilen, *UST'den türetilmemiş* ağırlıklar):
+
+`β(t)=B(t)−2.2 O(t)+1.5 G(t)`.
+
+Buna göre:
+
+```
+S_total=S_BB+4.84 S_OO+2.25 S_GG−4.4 Re S_BO
+        +3 Re S_BG−6.6 Re S_OG.
+```
+
+`R(f)=S_total/S_BB`; `R<0.9` azaltım, `R>1.1` yükseltim bandı olarak işaretlendi. Frekans birimi fiziksel Hz **değil**, simülasyonun boyutsuz zamanına göre çevrim/birimdir. Bantlar yalnız `S_BB > 0.02 max(S_BB)` ve en az iki Welch frekans bininde tanımlandı; frekans çözünürlüğü `Δf=40/2048≈0.01953`.
+
+Her frekans için `S(f)` Hermisyen ve pozitif-yarı tanımlı olarak elde edildi (küçük negatif olasılıklar sayısal yuvarlama sınırındadır); tüm 16 senaryonun 3×3 matris elemanları CSV'dedir.
+
+## 4. Asıl nonlineer + harmonik + geometri sonuçları
+
+| Model | Azaltım bandı (`R<0.9`) | Artış bandı (`R>1.1`) | R(0.09766) | R(0.29297) | R(0.39063) |
+|---|---|---|---:|---:|---:|
+| V1 nonlineer + faz + geometri | 0–0.2539 | 0.2734–0.5273 | 0.58982 | 1.69413 | 1.21385 |
+| V2 nonlineer + faz + geometri | 0–0.2930 | 0.3125–0.4688 | 0.61113 | 0.80586 | 2.11660 |
+
+Yani V1 için f≈0.0977 noktasında başlangıca göre yaklaşık %41.0 azalma, f≈0.2930 noktasında %69.4 artış; V2 için f≈0.0977 noktasında %38.9 azalma ve f≈0.3906 noktasında %111.7 artış var.
+
+## 5. Lineer karşılaştırma
+
+V1 lineer, faz+geometri: azaltım bandı 0–0.1367, artış bandı 0.1562–0.4883; `R(0.1953)=3.9385`. Aynı durumda nonlineerlik eklenince `R(0.1953)=0.6589` oldu. Bu **koşullu modelde** kübik terim rezonansı kaydırıp şiddetini değiştiriyor; bütün gerçek kuantum alanlarında veya cihazlarda aynı şeyin gerçekleştiğini göstermez.
+
+V2 lineer, faz+geometri: azaltım 0–0.2344 ve artış 0.2539–0.4297; `R(0.2930)=2.954`. V2 nonlineer aynı frekansta `R(0.2930)=0.80586`, ama `f=0.3906` için `R=2.11660`.
+
+Fazın açık/kapalı olması seçili küçük sürüşte sonuçları genellikle yüzde birler düzeyinde etkiledi. Bu nedenle harmonik faz mekanizmasının önemini önceden varsaymak yerine kuplaja ve fazın ölçülebilir kalibrasyonuna bağlamak gerekir.
+
+## 6. Fiziksel yorum, sınırlamalar ve devam eden boşluklar
+
+- Düşük frekansta `Re S_BO>0` iken `β=B−2.2 O+1.5 G` kombinasyonundaki eksi işaret çapraz gürültüyü azaltır. Re S_BO'nun rezonans yakınında işaret değiştirmesi gürültü yükseltmesini destekler. Bu, *seçilmiş negatif geri besleme/okuma kuplajına* bağlıdır; doğal UST fenomeni kanıtlanmış değildir.
+- Nonlineer klasik stokastik denklem kuantum 2PI/CTP'nin yerini tutmaz. Tam kuantum ve dolanıklık için `G^K_AB`, gürültü çekirdeği, pozitife uygun açık sistem jeneratörü ve kuantum bilgi sadakati ayrıca gerekir.
+- `h` GR geometrisi değildir. `g_μν` için Einstein–Langevin çözümü ve tutarlı `T_μν` olmadan sonuçlara graviton gürültüsü denemez.
+- Gözlenen spektral bastırma net ısı azalması değildir. Sıcaklık, enerji aralığı, iş girdisi, geri akış ve soğutucu elektrik tüketimi belirlenmedi.
+- ONL'nin ±0 sınır germleri / Ω0 temsillerinin Hilbert-uzayı geçişleri ve fiziksel ara yüz koşulları matematiksel olarak tamamlanmadı; burada yalnız ONL'ye sadık etiketlenmiş bir **etkin temsil** kullanıldı.
+- Dört Kasa için tüm fiziksel sektörlerin eşlenmesi ve birlikte enerji-momentum korunumu sonraki tam GR+QFT çözümünün kısıtlarıdır. Bu hesap kozmolojik enflasyon/karanlık enerji veya dört ayrı fiziksel zaman rejimini numerik olarak çözmüyor.
+- Welch pencereleri kısmen korelasyonlu ve örnek boyutu sınırlı. Bu nedenle tablodaki bantlar istatistiksel güven aralıklı deneysel ölçüm değildir.
+
+## 7. Kaynak
+
+UST_Core_Mathematics_tex.pdf, Bölüm 2.2–2.8; UST'nin NEFİ–RA–GÖK–Nİ tanımları için `Yapıştırılan metin (2)(1).txt`, 23 Kasım tarihli dört faz Hamiltonyen TXT dosyaları; Hu & Verdaguer, *Stochastic Gravity: Theory and Applications*, arXiv:0802.0658, geometrik gürültü çekirdeği yöntemi.

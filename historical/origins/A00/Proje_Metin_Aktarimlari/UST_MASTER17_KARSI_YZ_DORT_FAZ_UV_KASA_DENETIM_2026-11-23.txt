@@ -1,0 +1,159 @@
+# UST-MASTER-17 — Karşı YZ'nin Dört Faz, UV ve Dört Kasa Yanıtının Bağımsız Denetimi
+
+**Tarih:** 23 Kasım 2026  
+**İncelenen kaynak:** `Yapıştırılan metin(20261123-195414).txt`, 185 satır.  
+**Yöntem:** Verilen Hamiltonyenlerin matris üstelini bağımsız hesaplama; karmaşık kutup/spektral analiz; 17 kök toplamı; üstel integral; boyut analizi ve saat standardı. Kaynaktaki öneriler UST hipotezidir, gözlemsel kanıt değildir.
+
+## 1. Doğrudan kullanılan sayılar
+
+\[
+N_b=(3-\sqrt3)/2-\alpha/17=0.6335453401820732,\quad C_{cb}=1-N_b=0.3664546598179268
+\]
+\[
+T_{Om}=e^{-2\pi N_b C_{cb}}=0.2325291346755397,\quad |T_{Om}|^2=0.05406979847295528.
+\]
+\[
+V_b=(1+N_b)/(2-N_b)=1.195462526652538,\quad F_4=1+N_b C_{cb}^2=1.085078181402903.
+\]
+
+Kasa 2 referansı \(0.6\,\mathrm{s}\) ve her faza eşit zaman verilmesi halinde \(\Delta t=0.15\,\mathrm{s}\). Faz sürücü frekansı \(\omega=\pi/(2\Delta t)=10.471975511965978\,\mathrm{s^{-1}}\) olur. Seçilen GÖK kuplajı \(g_{QC}=\omega T_{Om}=2.435039404140891\,\mathrm{s^{-1}}\), \(g_{QC}/\omega=0.232529\)'dur; bu oranı sıfır saymak kontrollü bir yaklaşım değildir.
+
+## 2. Dört kapı ve tam matris çarpımı (kaynak satır 15–70)
+
+Basis \((Q,\Omega,C)\) ve birim \(\hbar\) başına verilen kapılar:
+
+\[
+U_N=\begin{pmatrix}0&-1&0\\1&0&0\\0&0&1\end{pmatrix},\quad
+U_R=\begin{pmatrix}1&0&0\\0&0&-1\\0&1&0\end{pmatrix},\quad
+U_G^{(0)}=\operatorname{diag}(1,1,-i),\quad
+U_I=\begin{pmatrix}0&0&1\\0&1&0\\-1&0&0\end{pmatrix}.
+\]
+
+\[
+U_I U_G^{(0)} U_R U_N=\begin{pmatrix}-i&0&0\\0&0&-1\\0&1&0\end{pmatrix}\neq e^{-i\pi/2}I_3.
+\]
+
+Yalnız \(|Q\rangle\) başlangıç durumu \(-i|Q\rangle\)'ye döner. Genel başlangıç durumu için çevrim kapanmaz. Üniterlik ve \(U=I\) birbirinden farklıdır.
+
+**Geometrik faz düzeltmesi:** Bu ideal \(|Q\rangle\) yolunda toplam faz \(-\pi/2\), dinamik faz da GÖK'ün \(\omega\Delta t=\pi/2\) teriminden \(-\pi/2\)'dir. Dolayısıyla Aharonov–Anandan geometrik fazı \(\gamma_{AA}=\phi_{\mathrm{tot}}-\phi_{\mathrm{dyn}}=0\). Kaynaktaki “kesin Berry fazı \(-\pi/2\)” iddiası bu Hamiltonyenlerle ispatlanmıyor.
+
+**Tam GÖK Hamiltonyeni:**
+
+\[
+\frac{H_G}{\hbar}=\begin{pmatrix}0&0&g\\0&0&0\\g&0&\omega\end{pmatrix},\qquad
+U_G=e^{-iH_G\Delta t/\hbar}.
+\]
+
+\(C\to Q\) geçişi:
+
+\[
+P_{C\to Q}=\frac{4g^2}{\omega^2+4g^2}\sin^2\!\left(\frac{\Delta t}{2}\sqrt{\omega^2+4g^2}\right).
+\]
+
+Sayısal olarak \(P_{C\to Q}=0.103211847802181\) ve verilen Nİ kapısı kullanıldıktan sonra nihai \(P_Q=0.896788152197819\), \(P_C=0.103211847802181\). Üniterlik hatası yaklaşık \(3\times10^{-16}\); tam Q geri dönüşü gerçekleşmiyor. İdeal diyagonal GÖK'e göre operatör Frobenius farkı \(0.46260443\).
+
+**İki vitesin kaynaktaki eksiği:** Kaynaktaki kapı Hamiltonyenlerinde \(\kappa_1=\pi N_b\), \(\kappa_2=2\pi N_b\) ve \(V_b\) yer almıyor; açıklamada adları geçiyor. Yeni, ayrı bir vites modeli olarak yalnızca \(g^{(2)}=2g^{(1)}\) varsayılırsa Q dönüş olasılığı Vites 1 için %89.6788, Vites 2 için %64.2065 olur; tamamlayıcı C payları %10.3212 ve %35.7935'tir. Bu seçimin UST'den ilk-ilke türetimi yoktur.
+
+**Tam kapanma için matematiksel alternatif:** Verilen \(U_N,U_R,U_G\) üniter ise
+
+\[
+U_I^{\mathrm{echo}}=(U_G U_R U_N)^\dagger,\qquad
+H_I^{\mathrm{echo}}=\frac{i\hbar}{\Delta t}\log U_I^{\mathrm{echo}}.
+\]
+
+Bu durumda \(U_I^{\mathrm{echo}}U_GU_RU_N=I_3\) tamdır. Bir Hermit logaritma dalı seçilebilir. Ancak bu NI kapısı eski basit \(C\to Q\) dönmesinden farklıdır; tüm alt sektörleri kontrol etmeyi gerektirir. Dolayısıyla **varlığı matematiksel olarak gösterilmiş kontrol protokolü**, Omnium'un doğa yasası olarak türetilmiş bir operatör değildir. “Her fazda C–Q sürekli doğrudan kuplaj” da mevcut NEFİ/RA Hamiltonyenlerinde sağlanmıyor.
+
+## 3. RA ve WKB'nin fiziki yorumuna ilişkin boşluk
+
+Kaynakta RA kapısı \(\Omega\to C\) geçişini %100 gerçekleştirir. Metnin \(T_{Om}\) ve \(V_b\) katsayılarının RA geçiş olasılığını belirlediği söylemi **verilen RA Hamiltonyeninden çıkmaz**. \(T_{Om}\) genlikse doğal olasılık \(T_{Om}^2=5.40698\%\)'tir, \(23.2529\%\) değildir. Tam %100 SWAP ile kısmi WKB geçişi farklı fiziksel model seçimleridir.
+
+## 4. UV / 17 mod denetimi (kaynak satır 74–115)
+
+Önerilen yüksek türevli yayıcı
+
+\[
+D(k)=\frac{1}{k^2-m^2-k^4/M_O^2+i\epsilon}
+\]
+
+kütle ihmalinde \(1/k^4\) düşer, fakat örneğin dört boyutlu tadpole hesabı:
+
+\[
+I(\Lambda)=\frac{M_O^2}{16\pi^2}\ln(1+\Lambda^2/M_O^2)
+\]
+
+\(\Lambda\to\infty\) iken logaritmik ıraksar. Kaynağın sonlu biçim faktörü:
+
+\[
+\mathcal F(p)=\exp\left[-\frac{2}{17}\tanh(p^2/M_O^2)
+\sum_{j=1}^{17}\cos(2\pi j/17)\right]\equiv1,
+\]
+
+çünkü \(\sum\cos=0\). Bu nedenle sonraki \(e^{-u/(17M_O^2)}\) kesmesi bu biçim faktöründen türemiyor.
+
+Ayrıca 17 *iç* modu saymak, dört uzay-zaman momentum bileşeninin sürekli ve sınırsız integralini kendiliğinden kompakt Brillouin bölgesine dönüştürmez. Bunun için **fiziksel uzay-zaman üzerinde ayrık bir operatör** ve onun momentum spektrumu verilmelidir.
+
+Eklenen üstel kesme **ayrı bir ansatz** kabul edilirse:
+
+\[
+I_{\rm exp}=\frac{M_O^2}{16\pi^2}e^{1/17} E_1(1/17)
+=0.015541188614920\,M_O^2.
+\]
+
+Bu integral gerçekten sonludur; kaynakta verilen \(0.015978 M_O^2\) katsayısı sayısal olarak yanlıştır. Buradaki düzenleyici için yeterli mikroskobik türetim, Källén–Lehmann pozitifliği, Cutkosky kuralları ve Lorentz/nedensellik kontrolü tamamlanmamıştır.
+
+**Ghost/Lee–Wick:**
+\[
+M_O=\sqrt{17/\alpha}\,N_b\,\ell_P^{-1}=30.57873\,\ell_P^{-1}.
+\]
+
+Eğer eyleme Lee–Wick genişliği \(\Gamma_O=T_{Om}M_O\) eklenirse, \(\Gamma_O/M_O=0.232529\) ve \(\Gamma_O\approx7.11045\ell_P^{-1}\) olur. Genişliğin bu formu kaynakta hesaplanmış bir öz-enerji değil, önerilmiş parametredir. Karmaşık kutup tek başına pozitif Hilbert normu ve optik teorem ispatı değildir; seçilen contour/prescription ve etkileşim köşeleri gerekir. \(\Box\to D^2\) ayar kovaryansı için yararlı olmakla birlikte, Ward–Takahashi denklemlerinin hangi düzende korunduğu ayrıca gösterilmelidir.
+
+## 5. Saatler / Dört Kasa / enerji (kaynak satır 119–173)
+
+- **Kasa 1:** \(t_P/T_{Om}=2.31852538\times10^{-43}\) s cebirsel olarak doğru; \(T_{Om}\) genlikse ortalama geçiş bekleme süresi için \(t_P/T_{Om}^2\) gibi farklı bir model olabilir. Bunun gerçek olay zamanı olduğu gösterilmemiştir.
+- **Kasa 2:** 1 UST tıkı = 0.6 s = 5,515,579,062 Cs-133 periyodu, kullanıcının zaman tanımı olarak tutarlıdır. Faz başına 0.15 s ayrıca seçilmiş işlem zamanlamasıdır.
+- **Kasa 3:** \(T_{\rm cosmic}=13.8\,\mathrm{Gyr}/N_b^2\approx34.3814\,\mathrm{Gyr}\), seçilmiş çevrim postülatının koşullu sonucudur; FLRW alan denklemleri tek başına bu süreyi vermez.
+- **Kasa 4:** Fiziksel saat senkronizasyonu uygun metrikle \(d\tau_i=\sqrt{-g_{\mu\nu}dx_i^\mu dx_i^\nu}/c\) üzerinden yürütülmeli; bir oran tüm gözlemcilere doğrudan uygulanmamalıdır.
+
+\[
+V_b=1.195462526653,\quad F_4=1.085078181403.
+\]
+
+Bu sayılar tam olarak \(N_b\) tanımından **aritmetik** çıkar. Kaynakta \(V_b\)'nin bu değerini elde etmek için \(R_A\) düzeltmesi eklendiği iddiası gereksiz ve yanlıştır. Eski manifest \(N_m=0.63353522\) konulursa \(V_b(N_m)=1.195446266826\), fark \(1.62598\times10^{-5}\) olur.
+
+\(F_4\) ile bir tıkın çarpımı 0.651046908842 s'dir; buna “gerçek gravitasyonel zaman genişlemesi” diyebilmek için uzay-zaman metriğindeki lapse veya ölçülebilir potansiyel farkı türetilmeli. Kaynaktaki \(H_{\rm yerel}/H_{\rm erken}=F_4\) bağıntısı **modifiye Friedmann denkleminden gösterilmedi**. Erken evrenin gerçek Hubble hızıyla günümüzde çıkarılan yerel \(H_0\) değerini karıştırmamak gerekir.
+
+## 6. Matematiksel olarak geçerli sonraki inşa önerisi (YENİ ANSATZ)
+
+UST'nin 17 iç durumunu koruyup \(\ell_O=\ell_P/N_b\) ile **üç uzamsal yönde ayrıca fiziksel lattice** varsayılırsa:
+
+\[
+\Delta_{\ell_O}\Phi(\mathbf x)=\ell_O^{-2}\sum_{a=1}^3[\Phi(\mathbf x+\ell_O e_a)-2\Phi(\mathbf x)+\Phi(\mathbf x-\ell_O e_a)].
+\]
+
+\[
+\partial_t^2\Phi-c^2\Delta_{\ell_O}\Phi-c^2\zeta\Delta_{17}\Phi=0.
+\]
+
+\[
+\omega_n^2(\mathbf k)=c^2\left[\frac4{\ell_O^2}\sum_{a=1}^3\sin^2(k_a\ell_O/2)+\frac{4\zeta}{\ell_{\rm int}^2}\sin^2(\pi n/17)\right].
+\]
+
+Bu modeli önceki DISP-17-L çalışmasında inşa ettik: fiziksel uzaysal momentum BZ'de sınırlı olduğunda serbest alan enerjisi için *tanımlı* bir sonlu integral elde ediliyor. İkinci dereceden zaman türevi kullandığından yukarıdaki dördüncü mertebe **zaman** türevli hareket denklemindeki ek propagator kutbu otomatik olarak oluşmaz. Ancak Lorentz simetrisinin devamlılığı, gauge alanları, GR metriğinin türetimi ve tüm ilmeklerin kontrolü hâlâ açık.
+
+## 7. Sonuç / kaynak iddiası durumu
+
+| Kaynaktaki iddia | Denetim |
+|---|---|
+| Dört fazın Hermit Hamiltonyenleri üniter kapılar üretir | EVET |
+| Dört faz \(U=-iI\) olarak kapanır | HAYIR; yalnız kaynakta seçilen \(|Q\rangle\) için ideal dönüş |
+| GÖK'te sürekli kuplaj altında tam Q geri dönüşü | HAYIR; %89.6788 |
+| \(-\pi/2\) kesin Berry fazıdır | HAYIR; verilen protokolde geometrik faz 0 |
+| RA, WKB genliği ile kısmi geçiş üretir | HAYIR; mevcut RA %100 swap |
+| 17 kök toplamı üstel UV sönümü üretir | HAYIR; biçim faktörü tam olarak 1 |
+| Elle eklenen üstel kuyruk integralini sonlu yapar | EVET, KOŞULLU; katsayı 0.01554119 |
+| Lee–Wick ile hayalet sorunu çözüldü | KANITLANMADI |
+| Dört Kasa ve \(V_b,F_4\) tek eylemden türetildi | KANITLANMADI |
+| Tam GR+QFT birleşmesi ve UV tamamlanması | AÇIK |
+
+**İlerleme:** Geçerli olan dört fazlı Hamiltonyen blokları, tam matris hesabı, kontrollü geri döndürme (echo) seçeneği, 17 iç moda eklenmiş fiziksel spatial grid adayı ve mikroskobik/kosmolojik saatlerin ölçülebilir ayrımıdır. Bu yeni sonuçlar UST-MASTER-17'nin bir parçası olarak kullanılabilir; hatalı UV ve fiziksel kapanma iddiaları kanıt olarak kullanılmamalıdır.

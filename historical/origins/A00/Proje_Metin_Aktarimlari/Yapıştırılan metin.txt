@@ -1,0 +1,181 @@
+### 1. Source Number ve \\(U_\infty\\) (veya \\(S\\))
+
+* **Source Number ile \\(U_\infty\\) (Kaynak Durum / \\(S\\)) Aynı Kavramı mı Temsil Ediyor?**  
+  Tam olarak aynı ontolojik düzeyi temsil etmezler; aynı kök gerçekliğin iki farklı formalizmdeki adlandırmalarıdır [cite: 93, 186, 187]. 
+  * `UST_Constitution_v1_tex.pdf` Bölüm 1.3, 2.2 ve 3.3’te **Source Number (Kaynak Sayı)**, aritmetik işlemlerin ve sayısal yapıların kendisinden türediği varsayımsal matematiksel köken (*numerical potential*) olarak tanımlanır [cite: 86, 93, 104].
+  * Buna karşılık `UST_Constitution_v1` Bölüm 23.3 ve `UST_v6_Guncel_Durum_Makalesi` Bölüm 3.1'de **Source State (\\(S\\) veya \\(U_\infty\\))**, ne bir sayı ne de bir manifold olan, biçim ve kısıttan arındırılmış saf ontolojik potansiyel (*Pure Potential*) olarak tanımlanır [cite: 187, 310].  
+  Dolayısıyla Source Number, \\(U_\infty\\) / \\(S\\) durumunun **sayılar teorisi ve matematik katmanındaki izdüşümüdür** [cite: 93, 187].
+
+* **Source Number Matematiksel Sıfırdan Hangi Yönüyle Ayrılıyor?**  
+  Standart analizde \\(0 \in \mathbb{R}\\), toplama işleminin yutan/etkisiz elemanı ve negatif/pozitif reel sayılar arasındaki tekil koordinat noktasıdır [cite: 92, 101, 215].  
+  `UST_Constitution_v1` Bölüm 2.2 ve 3.3 açıkça belirtir: Source Number sıradan bir sayı değildir; toplanamaz, çarpılamaz, pozitif, negatif, sonlu ya da sonsuz değildir [cite: 93, 104]. Matematiksel sıfır sistem içindeki bir sınır değeri iken, Source Number sayı sisteminin ve sürekliliğin bizzat ortaya çıktığı kurucu zemindir (*origin of numerical potential*) [cite: 92, 93, 104].
+
+* **Kaynak Sayı'nın ONL'den Önce Bulunmasının Anlamı Nedir?**  
+  `UST_Constitution_v1` Bölüm 3.8 ve 3.13 hiyerarşiyi şöyle kurar:  
+  \\[\text{Source Number} \longrightarrow \text{ONL} \longrightarrow \text{Omnium}\\] [cite: 109, 112]  
+  Bunun mantıksal anlamı şudur: Geometrik veya fiziksel bir uzay/doğru (ONL) tanımlanabilmesi için, öncelikle yönelim ve büyüklük barındırmayan saf bir potansiyel kökün (Source Number) varsayılması gerekir [cite: 104, 105, 109]. Kaynak Sayı "nereden" sorusunun, ONL ise bu potansiyelin "hangi yapıda dizildiği" sorusunun cevabıdır [cite: 104, 109].
+
+* **Kaynak Sayı, Omnium'un Kendisi midir, Yoksa Onun Matematiksel Öncülü müdür?**  
+  `UST_Constitution_v1` Bölüm 2.2 ve 4.6 bu ayrımı netleştirir:  
+  * *Source Number*, UST'nin matematiksel katmanına aittir [cite: 93, 117].  
+  * *Omnium*, UST'nin ontolojik ve fiziksel katmanına aittir [cite: 93, 117].  
+  Belgede açıkça ifade edildiği üzere: **"The Source Number should not be confused with Omnium. Source Number belongs to the mathematical level, whereas Omnium belongs to the ontological and physical level"** [cite: 93, 94, 117]. Dolayısıyla Kaynak Sayı, Omnium'un matematiksel öncülüdür [cite: 93, 109, 117].
+
+---
+
+### 2. Omnium Number Line (ONL)
+
+`UST_Core_Mathematics_tex.pdf` Bölüm 3.2 ve Denklem (3.3)'te formüle edilen yapı [cite: 216]:
+\\[\text{ONL} = \mathbb{R}^- \cup \{-0\} \cup \{\Omega_0\} \cup \{+0\} \cup \mathbb{R}^+\\] [cite: 216]
+
+* **ONL'nin UST Açısından Tam Ontolojik ve Matematiksel Anlamı:**  
+  Klasik fizikte ve analizde reel sayı doğrusu (\\(\mathbb{R}\\)), tekil ve iç yapısız bir \\(0\\) noktasından ibarettir [cite: 210, 215]. UST açısından ONL; bilginin yok olmadan saklandığı donmuş sektör (Kanal C) ile fiziksel gözlemlerin gerçekleştiği dinamik sektör (Kanal Q) arasında yönlü geçişi mümkün kılan katmanlı/çatallanmış bir boyutlu bir manifolddur (*stratified / branched 1D manifold*, `UST_Core_Mathematics` Bölüm 3.7) [cite: 218, 220, 221].
+
+* **\\(-0\\) ve \\(+0\\) Neden Ayrı Semboller Olarak Kullanılıyor?**  
+  `UST_Core_Mathematics` Bölüm 3.3 ve Denklem (3.6)–(3.7)'de bunlar sayısal büyüklük olarak değil, **yönlü sınır tohumları (directional boundary germs)** olarak tanımlanmıştır [cite: 216, 217]:
+  \\[-0 \equiv \lim_{\epsilon \to 0^-} \epsilon \quad \text{ve} \quad +0 \equiv \lim_{\epsilon \to 0^+} \epsilon\\] [cite: 217]
+  Klasik analizde \\(\lim_{\epsilon \to 0^-} \epsilon = \lim_{\epsilon \to 0^+} \epsilon = 0\\) denilerek yön bilgisi silinir [cite: 217]. UST'de ise yön bilgisi enformasyon korunumunun esasıdır: \\(-0\\) arka plan/donmuş sektöre (Kanal C) bakan sınırı, \\(+0\\) ise tezahür eden fiziksel sektöre (Kanal Q) bakan sınırı temsil eder [cite: 45, 107, 218].
+
+* **\\(\Omega_0\\) Matematiksel Sıfırdan Nasıl Ayrılıyor?**  
+  `UST_Core_Mathematics` Bölüm 3.4, 4.2 ve `UST_v6_Guncel_Durum_Makalesi` Bölüm 3.3 uyarınca [cite: 217, 224, 311]:  
+  \\[\Omega_0 \notin \mathbb{R} \quad \text{ve} \quad \Omega_0 \neq 0_A\\] [cite: 224, 311]  
+  Matematiksel sıfır (\\(0_A\\)), reel eksen üzerindeki bir koordinattır [cite: 87, 311]. \\(\Omega_0\\) ise bir koordinat değeri değil; \\(-0\\) ile \\(+0\\) arasına yerleşmiş, iki yönlü bilgi akışını ve tünellemeyi yöneten **bağımsız bir kaynak/geçiş elemanıdır (distinguished source element)** [cite: 217, 218, 311].
+
+* **\\(\Omega_0\\), ONL'nin Bir Elemanı mı, Yoksa Oluşmasını Sağlayan Kaynak mı?**  
+  Her iki rolü de üstlenir:  
+  1. Küme-teorik olarak ONL tanımının merkezindeki tekil bir ayrık elemandır (\\(\{\Omega_0\} \subset \text{ONL}\\)) [cite: 216].  
+  2. Fonksiyonel/fiziksel olarak ise `UST_Core_Mathematics` Bölüm 4.3'te belirtildiği üzere, tüm bilgi durumlarının izdüşürüldüğü bir kaynak çekirdektir (\\(\Omega_0 \to S\\)) [cite: 224, 225].
+
+* **ONL'nin Hangi Özellikleri Gerçekten Matematiksel Olarak Tanımlanmıştır?**  
+  * **Tanımlanmış Olanlar:** Yönlü sınır germleri (tek taraflı limitler: \\(\lim_{\epsilon \to 0^\pm}\\)) [cite: 217], ortogonal 3-durumlu Hilbert uzayı ayrışımı (\\(\mathcal{H}_{\text{ONL}} = \mathcal{H}_C \oplus \mathcal{H}_\Omega \oplus \mathcal{H}_Q\\)) [cite: 212, 243] ve durum transfer matrisi (\\(H_\Omega\\)) [cite: 228, 249].  
+  * **Eksik / Açık Kalanlar:** ONL üzerindeki genel topolojik açık kümeler bazı, diferansiyellenebilir manifold atlasi ve katı sıra bağıntısı (örneğin \\(x < \Omega_0 < y\\) eşitsizliğinin standart metrik topolojideki kesin ispatı) metinlerde henüz inşa edilmemiştir [cite: 213, 220].
+
+---
+
+### 3. Omnium ve Element Zero
+
+* **Omnium Neden 0. Element Olarak Tanımlanmıştır?**  
+  `UST_Constitution_v1` Bölüm 1.5, 4.2 ve `UST.pdf` Bölüm 1.1 uyarınca periyodik tablo Hidrojen (\\(Z=1\\)) ile başlar [cite: 36, 88, 114]. UST, baryonik maddenin ortaya çıkışından önce var olan "madde-öncesi kök durumun" kurumsal tabloda bir yeri olması gerektiğini savunarak onu **Element 0** olarak adlandırır [cite: 36, 88, 114]. Bu kimyasal bir element değil, ontolojik bir adlandırmadır [cite: 95, 114].
+
+* **Sıfır Değerleri Ne Anlama Geliyor?**  
+  `UST_Constitution_v1` Bölüm 4.3'te listelenen değerler [cite: 115]:  
+  *Atom Numarası = 0, Proton = 0, Nötron = 0, Elektron = 0, Gözlemlenebilir Kütle = 0, Yük = 0, Gözlemlenebilir Uzay = 0, Gözlemlenebilir Zaman = 0* [cite: 115].  
+  Bu değerler deneysel ölçüm sonucu sıfır çıkmış parametreler değildir; **Omnium'un klasik uzay-zaman ve baryonik parçacık formunda tezahür etmediğini (unmanifested / non-baryonic)** gösteren ontolojik kısıtlardır [cite: 36, 95, 115].
+
+* **Omnium ile Mutlak Yokluk Arasındaki Fark:**  
+  `UST_Constitution_v1` Bölüm 4.4 başlığı doğrudan şudur: **"Omnium Is Not Nothing"** [cite: 116].  
+  * *Mutlak Yokluk (Nothingness):* Ne madde vardır ne de potansiyel/enformasyon.  
+  * *Omnium (Potansiyel):* Gözlemlenebilir madde veya enerji yoktur; ancak maddeye, kütleye ve yüke dönüşebilecek tüm kuralların potansiyeli ve enformasyon matriksi (*latent potential / blueprint*) mevcuttur [cite: 63, 116].
+
+* **Omnium Bir Nesne mi, Bir Durum mu, Yoksa Bir Temsil midir?**  
+  `UST_Core_Mathematics` Bölüm 4.11'de şu sonuca varılır: Omnium tek bir fiziksel nesne değildir; teorinin farklı düzeylerinde şu 7 farklı rolü oynayan **birleştirici bir soyutlama yapısıdır** [cite: 223, 229]:  
+  1. Kaynak eleman (*source element*) [cite: 229],  
+  2. Sınır durumu (*boundary state*) [cite: 229],  
+  3. Enformasyon arayüzü (*information interface*) [cite: 229],  
+  4. Vakum referans durumu (*vacuum reference state*) [cite: 229],  
+  5. Hilbert uzayı baz vektörü (\\(|\Omega\rangle\\)) [cite: 227, 229],  
+  6. Efektif alan jeneratörü (\\(\Phi_O\\)) [cite: 227, 229],  
+  7. Dinamik geçiş arabulucusu (*transition mediator*) [cite: 229].
+
+* **Ontolojik Omnium ile Matematiksel \\(\Omega_0\\) Arasındaki İlişki:**  
+  Ontolojik Omnium, evrenin madde-öncesi potansiyel alanıdır (Aristoteles'in *Dynamis*'i) [cite: 57, 58]. Matematiksel \\(\Omega_0\\) ise bu ontolojinin cebirsel ONL üzerindeki sınır elemanı ve \\(\mathcal{H}_{\text{ONL}}\\) Hilbert uzayındaki \\(|\Omega\rangle = \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}\\) izdüşüm bazıdır (`UST_Core_Mathematics` Denklem 8.10) [cite: 227, 243].
+
+---
+
+### 4. Omnium ve İki Kanal
+
+`UST_Constitution_v1` Bölüm 4.10:  
+\\[C \longleftarrow \text{Omnium} \longrightarrow Q\\] [cite: 121]
+
+`UST_Core_Mathematics` Bölüm 8.3:  
+\\[\mathcal{H}_{\text{ONL}} = \mathcal{H}_C \oplus \mathcal{H}_\Omega \oplus \mathcal{H}_Q\\] [cite: 243]
+
+* **Bu İki Gösterim Birbirini Nasıl Tamamlıyor?**  
+  Anayasa'daki \\(C \leftarrow \text{Omnium} \rightarrow Q\\) şeması **ontolojik yönelim ve köken ilişkisini** (Omnium'un her iki sektörü besleyen ve aralarındaki geçişi sağlayan çekirdek olduğunu) betimler [cite: 120, 121].  
+  `UST_Core_Mathematics`'teki doğrudan toplam (\\(\oplus\\)) ise bu yapıyı kuantum durum uzayına taşır: Sistem bu üç bağımsız sektörün durum vektörlerinin süperpozisyonu olarak yazılabilir [cite: 243, 244]:
+  \\[|\Psi_U\rangle = a_C |C\rangle + a_\Omega |\Omega\rangle + a_Q |Q\rangle, \quad |a_C|^2 + |a_\Omega|^2 + |a_Q|^2 = 1\\] [cite: 244, 245]
+
+* **Channel C ve Channel Q, Omnium'dan Nasıl Ayrışıyor?**  
+  `UST_Constitution_v1` Bölüm 2.5–2.6 ve 5.3–5.7'ye göre [cite: 96, 97, 126, 128]:  
+  * **Channel Q (Manifest Sektör):** Gözlemlenebilir parçacıklar, aktif kuantum durumları, termodinamik evrim ve ölçümün gerçekleştiği uzay-zamandır [cite: 96, 97, 126, 127].  
+  * **Channel C (Korunum Sektörü):** Doğrudan gözlemlenemeyen, zamanın akmadığı (-0 vakumu), bilginin dondurularak statik bir iz halinde arşivlendiği alandır (Karanlık Madde etkisi) [cite: 45, 97, 98, 128].  
+  * **Omnium:** Ne Q ne de C'dir; ikisinin sınır eşiğidir [cite: 121, 130].
+
+* **Omnium Kanalların Dışında mı, Merkezinde mi, Yoksa Ortak Kaynağı mı?**  
+  `UST_Constitution_v1` Bölüm 4.10 ve 5.9 açıkça belirtir: **"Omnium serves as the central point of interaction. It is neither Q nor C. Instead, it represents the origin from which both sectors derive"** [cite: 121, 130]. Yani Omnium hem topolojik olarak **merkezindedir** hem de ontolojik olarak **ortak kaynağıdır** [cite: 121, 130].
+
+* **\\(\mathcal{H}_{\text{ONL}}\\) (3 Parça) ile ONL (5 Parça) Arasındaki Matematiksel İlişki:**  
+  ONL kümesi 5 elemandan oluşur: \\(\mathbb{R}^-, \{-0\}, \{\Omega_0\}, \{+0\}, \mathbb{R}^+\\) [cite: 216]. Hilbert uzayı ise 3 boyuttur: \\(\mathcal{H}_C, \mathcal{H}_\Omega, \mathcal{H}_Q\\) [cite: 243].  
+  Bu iki gösterim arasındaki kesin fonksiyonel eşleme şöyledir (`UST_Core_Mathematics` Bölüm 3.5 ve 8.8) [cite: 218, 245]:  
+  * \\(\mathbb{R}^- \cup \{-0\} \longleftrightarrow \mathcal{H}_C\\) (Donmuş sektör durumları) [cite: 216, 218, 243]  
+  * \\(\{\Omega_0\} \longleftrightarrow \mathcal{H}_\Omega\\) (Geçiş ve sınır durumu \\(|\Omega\rangle\\)) [cite: 216, 243]  
+  * \\(\{+0\} \cup \mathbb{R}^+ \longleftrightarrow \mathcal{H}_Q\\) (Tezahür etmiş aktif sektör durumları) [cite: 216, 218, 243]
+
+* **Bilgi Korunumu Bu Mimaride Nasıl Tanımlanıyor?**  
+  `UST_Constitution_v1` Bölüm 7.3 ve Denklem (7.3)'te formüle edilmiştir [cite: 144]:
+  \\[\int S = (E + g) \cdot N_s [-0, +0] \, d\lambda = 0 \iff \Delta I_{\text{total}} = 0\\] [cite: 144, 188]  
+  Kanal Q'da lokal olarak entropi artsa veya bir kuantum durumu silinse dahi; bilgi, \\(T_{Om} = e^{-2\pi N_{s,q} C_{cb}} \approx 0.2325\\) tünelleme genliğiyle \\([-0, +0]\\) arayüzünden Kanal C'ye akar ve dondurulur [cite: 45, 59, 144, 236]. Böylece kapalı evren döngüsünde toplam bilgi kaybı sıfırdır (\\(S_{\text{Evren}} = 0\\)) [cite: 1, 59, 145].
+
+---
+
+### 5. UST'nin Başlangıç Hiyerarşisi
+
+* **Anayasa'daki Sıralama:**  
+  \\[\text{Source Number} \longrightarrow \text{ONL} \longrightarrow \text{Omnium} \quad (\text{Bölüm } 3.8, 4.6, 22.19)\\] [cite: 109, 117, 183]
+* **Güncel / Matematiksel Sıralama:**  
+  \\[S \ (U_\infty) \longrightarrow O \ (\Omega_0) \longrightarrow Q \oplus C \ (\text{veya ONL}) \quad (\text{Bölüm } 23.2 \text{ ve } \text{v6 Makalesi})\\] [cite: 186, 310]
+
+* **Bu İki Sıralama Arasında Gerçek Bir Çelişki Var mıdır?**  
+  **Hayır, formel bir çelişki yoktur; epistemolojik (keşif) sıra ile aksiyomatik (türetim) sıra arasındaki bakış açısı farkı vardır [cite: 109, 186]:**  
+  1. **Anayasa'daki Sıra (Aşağıdan Yukarıya / Matematikten Fiziğe İnşa):**  
+     Bölüm 1.1–1.5'te kurucunun motivasyonu anlatılırken; zihinsel sürecin bilgisayar yazılımındaki "0'a bölünme hatasından" (Source Number) başladığı, oradan çift yönlü sayı doğrusuna (ONL) ve en son fiziksel potansiyele (Omnium) ulaşıldığı belirtilir [cite: 84, 85, 87, 88]. Bu, kavramların **insan zihnindeki inşa ve soyutlama sırasıdır** [cite: 109, 117].  
+  2. **Core Mathematics ve v6'daki Sıra (Yukarıdan Aşağıya / Ontolojik Akış):**  
+     Bölüm 23.2 ve Core Mathematics Chapter 10'da ise evrenin nesnel varoluş hiyerarşisi verilir: En temelde Saf Potansiyel (\\(S / U_\infty\\)) vardır [cite: 186, 187]; bu potansiyel organize olarak ilk çekirdeğe (\\(\Omega_0 = f(S)\\)) dönüşür [cite: 187]; bu çekirdeğin iki kanala açılmasıyla da matematiksel ve fiziksel yapı (\\(\text{ONL} \to Q \oplus C\\)) tezahür eder [cite: 186, 243].
+
+---
+
+### 6. Kavramsal Ayrımlar Matrisi ve Temel Soruya Kesin Hüküm
+
+Tüm metinler (`UST_Constitution_v1`, `UST_Core_Mathematics`, `UST_v6`, `UST.pdf`) tarandığında kavramların epistemolojik statüsü şu 5 kategoriye ayrılır:
+
+#### 1. Belgelerde Açıkça Tanımlanmış Kavramlar
+* **Channel Q & Channel C:** Biri aktif/gözlemlenebilir, diğeri dondurulmuş/arşiv sektörü (`Constitution` Bölüm 2.5–2.6) [cite: 96, 97].
+* **Directional Boundary Germs (\\(-0, +0\\)):** \\(\lim_{\epsilon \to 0^\pm} \epsilon\\) tek taraflı limit tohumları (`Core Math` Bölüm 3.3) [cite: 216, 217].
+* **ONL Hilbert Uzayı:** \\(\mathcal{H}_{\text{ONL}} = \mathcal{H}_C \oplus \mathcal{H}_\Omega \oplus \mathcal{H}_Q\\) doğrudan toplamı (`Core Math` Bölüm 8.3) [cite: 243].
+* **Kanal Katsayıları:** \\(N_{s,q} \approx 0.6335\\), \\(C_{cb} = 1 - N_{s,q} \approx 0.3665\\) ve \\(T_{Om} = e^{-2\pi N_{s,q} C_{cb}} \approx 0.2325\\) (`Constitution` Bölüm 24) [cite: 195, 197].
+
+#### 2. UST'nin Ontolojik Postulatları
+* **Enformasyon Korunumu (Axiom 2 / AX-2):** \\(S_{\text{Evren}} = 0\\), bilginin hiçbir dönüşümde yok edilemeyeceği postulatı (`Constitution` Bölüm 22.4) [cite: 179].
+* **Kozmik Kök Hücre (Axiom 4):** Omnium'un kütlesiz, yüksüz, maddeden ve zamandan önce gelen mutlak potansiyel zemin olduğu kabulü (`Constitution` Bölüm 22.6) [cite: 180].
+* **Çift Kanallı Gerçeklik (Axiom 5):** Gerçekliğin tek bir gözlemlenebilir evrenden değil, \\(Q + C\\) tamamlayıcılığından oluştuğu ilkesi (`Constitution` Bölüm 22.7) [cite: 181].
+
+#### 3. Matematiksel Olarak Kurulmuş Yapılar
+* **Einstein Tensörü Maksimizasyonu:** \\(G_{tt} = A(1-A) \implies G_{tt}^{\max} = 1/4\\) ve \\(A=(1-N)(2-N)\\) üzerinden \\(N_{\text{geom}} = (3-\sqrt{3})/2\\) kökünün türetimi (`Core Math` Bölüm 5.2) [cite: 230, 231, 233].
+* **Omnium Hamiltonyeni:** \\(H_\Omega = \hbar \begin{pmatrix} 0 & N_{s,q} & 0 \\ N_{s,q} & 0 & C_{cb} \\ 0 & C_{cb} & 0 \end{pmatrix}\\) Hermisyen matrisi ve üniter zaman evrimi (`Core Math` Bölüm 9.3) [cite: 249, 250].
+* **Evrensel Yoğunluk Matrisi:** \\(\rho_{\text{ONL}} = |\Psi_U\rangle\langle\Psi_U|\\) operatörü (`Core Math` Bölüm 8.10) [cite: 246].
+
+#### 4. Henüz Matematiksel Karşılığı Tamamlanmamış İlişkiler
+* **17 Yapısının Kök Türetimi (OP-03):** \\(16 + 1 \to 17\\) yapısı ve \\(a_2 = 1/17\\) katsayısının birinci prensiplerden kapalı analitik ispatı (`Core Math` Bölüm 1.7, 6.12, 10.12) [cite: 213, 237, 257].
+* **Kuantum Düzeltme Tensörü (OP-04):** \\(\nabla_\mu (G^{\mu\nu} + \Lambda g^{\mu\nu} + \hbar Q^{\mu\nu}) = 0\\) denklemindeki \\(Q^{\mu\nu}\\) tensörünün açık matematiksel formu (`Core Math` Bölüm 7.10, 10.12) [cite: 239, 240, 258].
+* **Metrik Türetimi (OP-05):** \\(g_{\mu\nu} = \mathcal{G}(\Psi_U)\\) izdüşümünün diferansiyel geometrik tam bağıntısı (`Core Math` Bölüm 10.12) [cite: 258].
+
+#### 5. Belgeler Arasında Farklı Kullanılan / Çelişen Tanımlar
+* **Hiyerarşi Yönü:** Anayasa'nın sözel kısımlarında \\(\text{Source Number} \to \text{ONL} \to \text{Omnium}\\) denirken [cite: 109, 117], formel matematik bölümlerinde \\(S \to \Omega_0 \to \text{ONL}\\) sıralamasının kullanılması [cite: 186, 310].
+* **Omnium'un Değeri:** `UST_Kisaca.pdf` sayfa 5'te \\(\text{Omnium} = N_b - T_{Om} \approx 0.4010\\) gibi bir sayısal skaler büyüklük olarak tanımlanmışken; `Constitution` ve `Core Math` belgelerinde kesin bir dille \\(\Omega_0 \notin \mathbb{R}\\) ve bir sayı olmadığı, bir baz durumu veya kaynak eleman olduğu belirtilmektedir [cite: 224, 227, 290].
+
+---
+
+### Temel Meseleye Kesin Cevap:
+
+> **UST'de Source Number, ONL ve Omnium birbirinden bağımsız üç varlık mıdır, yoksa tek bir kaynak yapısının matematiksel, ontolojik ve fiziksel düzeylerdeki farklı temsilleri midir?**
+
+Belgelerdeki kanıtlara (`UST_Constitution_v1` Bölüm 2.2, 3.8, 4.6, 23.2 ve `UST_Core_Mathematics` Bölüm 4.11) dayanarak kesin cevap şudur [cite: 93, 109, 117, 186, 229]:
+
+**Bu üç kavram kesinlikle birbirinden bağımsız üç ayrı varlık değildir.**  
+Bunlar, **tek bir "Kaynak Gerçekliğin" (\\(U_\infty\\) / Saf Potansiyel \\(S\\)) farklı epistemolojik ve formal düzeylerdeki izdüşümleridir [cite: 93, 117, 186]:**
+
+1. **Matematiksel Düzey (Source Number):** Kaynak gerçekliğin sayılar teorisi ve aritmetik öncesi potansiyel olarak kavranmasıdır (*origin of numerical continuum*) [cite: 93, 104].
+2. **Topolojik / Yapısal Düzey (ONL):** Kaynak gerçekliğin pozitif ve negatif yönelimleri dışlamadan, yönlü sınır germleriyle (\\(-0, +0\\)) bir süreklilik ve geçiş eksenine dökülmesidir (*relational architecture*) [cite: 109, 216, 217].
+3. **Ontolojik ve Fiziksel Düzey (Omnium / \\(\Omega_0\\)):** Kaynak gerçekliğin fiziksel evrene, kuantum durum uzayına (\\(|\Omega\rangle\\)) ve iki kanallı kozmolojik dinamiklere (Kanal Q ve Kanal C) bağlandığı kurucu çekirdek durumudur [cite: 93, 117, 227, 243].
+
+Özetle; **Source Number kökenin zihinsel/matematiksel ilkesi, ONL bu ilkenin kurduğu topolojik yol, Omnium ise o yolun merkezinde duran ve tüm fiziksel evreni doğuran ontolojik arayüzdür [cite: 109, 117, 221].**

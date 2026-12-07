@@ -1,0 +1,169 @@
+# UST — AŞAMA 1: Ontolojik Temel, ONL, Omnium (Element Zero) ve Korunum İlkelerinin Akademik İncelemesi
+
+Bu çalışma; `UST — AŞAMA 1.txt` belgesinde tanımlanan araştırma protokolü doğrultusunda, **17 postülatı** ve teorinin kurucu ontolojik kabulleri dokunulmaz tutularak, doğrudan `UST_Constitution_v1_tex.pdf`, `UST_Core_Mathematics_tex.pdf` ve ilgili `v0–v6` kuramsal külliyatı üzerinden doktora düzeyinde akademik hakem standartlarıyla gerçekleştirilmiştir [cite: 58, 59, 66, 172, 240].
+
+---
+
+### BÖLÜM 3: Birinci Problem — Kaynak Yapısı
+\\[\mathbf{U_\infty, \quad S, \quad \text{Source Number}, \quad \text{ONL}, \quad \Omega_0}\\] [cite: 58]
+
+1. **Source Number ile \\(U_\infty\\) Arasındaki İlişki:**  
+   Metinlerde `Source Number = U_\infty` şeklinde doğrudan bir özdeşlik eşitliği **yoktur** [cite: 178, 186, 307]. `Constitution` Bölüm 2.2 ve 3.3’te *Source Number*, sayısal sürekliliğin ve aritmetik potansiyelin matematiksel kökeni (*origin of numerical potential*) olarak tanımlanır [cite: 178, 186]. `Constitution` Bölüm 23.3 ve `UST_v6` Bölüm 3.1’de ise *\\(S\\)* veya *\\(U_\infty\\)*, biçim ve kısıttan bağımsız saf ontolojik potansiyel (*Pure Potential*) olarak tanımlanır [cite: 236, 307]. Dolayısıyla Source Number, ontolojik \\(U_\infty\\) potansiyelinin **matematik ve sayılar teorisi düzeyindeki temsilidir** [cite: 179, 186, 236].
+2. **Kaynağın Değişmesi ile Ontolojik Kimliğin Korunması:**  
+   `Constitution` Bölüm 4.13 ve 22.10 uyarınca gerçeklik süreçsel bir dönüşümdür (*continuous transformation*) [cite: 206, 207]. Kaynağın kendisinin değişmesi veya başka bir sayının yerel referans durumuna geçmesi, ontolojik kök hücresinin yok olması demek değildir; enformasyonel potansiyelin farklı koordinat sistemlerine veya dinamik fazlara transferidir [cite: 176, 206].
+3. **Kaynak Sayı'nın Her Sayı İçin Referans Olabilmesi:**  
+   Mevcut `Core Mathematics` Bölüm 3.2'deki ONL tanımında bu özellik **henüz formel bir dinamik koordinat kaydırma operatörü ile kurulmamıştır** [cite: 247, 248]. ONL, \\(\Omega_0\\) noktasını sabit bir merkez olarak ele alır; her sayının dinamik bir kaynağa dönüşebilme esnekliği metinde yalnızca sözel bir postülat olarak kalmaktadır [cite: 174, 248, 250].
+4. **Kaynak Sayı'nın Çok Yönlülüğü vs. Tek Boyutlu ONL:**  
+   Kaynak Sayı kavramsal olarak çok boyutlu bir potansiyel taşırken, ONL küme düzeyinde tek boyutlu bir eksen görünümündedir [cite: 180, 248]. Ancak `Core Mathematics` Bölüm 3.7 ve 8.3'te ONL pürüzsüz bir 1D çizgi değil; \\(\Omega_0\\) merkezli, \\(\mathcal{H}_{\text{ONL}} = \mathcal{H}_C \oplus \mathcal{H}_\Omega \oplus \mathcal{H}_Q\\) şeklinde 3-boyutlu kuantum durum uzayına açılan **çatallanmış/katmanlı bir manifold (stratified/branched manifold)** olarak tanımlanarak bu boyutsal çelişki kısmen aşılmıştır [cite: 252, 266].
+5. **\\(S\\) Sembolünün Çift Anlamı:**  
+   Metinlerde \\(S\\) sembolü hem Bölüm 23.3'te *Source State* (Kaynak Durumu) [cite: 236], hem de Bölüm 7.3 ve Denklem (7.3)'te *Total Informational Imbalance / Entropy* (\\(S=0\\)) anlamında kullanılmıştır [cite: 215, 216]. Bu durum ciddi bir notasyonel çakışmadır; formalizmde Kaynak Durumu **\\(S_{\text{src}}\\) veya \\(U_\infty\\)**, korunan bilgi/dengesizlik ise **\\(\mathcal{I}_{\text{total}}\\) veya \\(S_{\text{vN}}\\)** olarak kesinlikle ayrılmalıdır [cite: 215, 236, 307].
+
+---
+
+### BÖLÜM 4: İkinci Problem — ONL'nin Matematiksel Yapısı
+\\[\mathbf{ONL = \mathbb{R}^- \cup \{-0\} \cup \{\Omega_0\} \cup \{+0\} \cup \mathbb{R}^+}\\] [cite: 248]
+
+* **Matematiksel Statü:** `Core Mathematics` Bölüm 3.2 Denklem (3.3)'te tanımlı 5 birleşim bileşenli bir kümedir [cite: 248]. İki sonsuz kardinaliteli açık aralık (\\(\mathbb{R}^-, \mathbb{R}^+\\)) ile üç tekil sınır elemanından (\\(\{-0\}, \{\Omega_0\}, \{+0\}\\)) oluşur [cite: 248].
+* **\\(-0\\) ve \\(+0\\) Yönlü Sınırlarının Anlamı:** `Core Mathematics` Bölüm 3.3 Denklem (3.6)–(3.7)'de yönlü sınır tohumları (*directional boundary germs*) olarak tanımlanmıştır:  
+  \\[-0 \equiv \lim_{\epsilon \to 0^-} \epsilon \quad (\text{Kanal C Sınırı}), \qquad +0 \equiv \lim_{\epsilon \to 0^+} \epsilon \quad (\text{Kanal Q Sınırı})\\] [cite: 248, 249]  
+  Standart analizde bu limitler sayısal olarak \\(0\\)'a eşitlenir ve yön bilgisi kaybolur [cite: 247, 249]. UST'de ise sistemin hangi sektörden (donmuş arka plan mı, yoksa aktif fizik mi) yaklaştığı bilgisini saklayan hafıza tohumlarıdır [cite: 248, 249].
+* **\\(\Omega_0\\)'ın Reel Sayılardan Ayrılması:** `Core Mathematics` Bölüm 3.4 ve 4.2'de kesin bir dille \\(\Omega_0 \notin \mathbb{R}\\) ve \\(\Omega_0 \neq 0_A\\) olarak belirtilmiştir [cite: 249, 256, 308]. Standart toplamaya/çarpmaya girmez; iki yönlü sonsuzluğu bağlayan ontolojik geçiş arayüzüdür [cite: 179, 249, 251].
+* **Topolojik Tanım Düzeyi:** `Core Mathematics` Bölüm 3.7'de çatallanmış manifold ifadesi geçmekle birlikte; **açık kümeler bazı, manifold atlası ve teğet uzayı inşa edilmemiştir (Eksik Yapı)** [cite: 252].
+* **Hilbert Uzayına Aktarım:** `Core Mathematics` Bölüm 8.3–8.6 uyarınca:
+  \\[\mathcal{H}_{\text{ONL}} = \mathcal{H}_C \oplus \mathcal{H}_\Omega \oplus \mathcal{H}_Q, \quad |C\rangle = \begin{pmatrix}1\\0\\0\end{pmatrix}, \ |\Omega\rangle = \begin{pmatrix}0\\1\\0\end{pmatrix}, \ |Q\rangle = \begin{pmatrix}0\\0\\1\end{pmatrix}\\] [cite: 266, 267]
+  Evrensel durum vektörü \\(|\Psi_U\rangle = a_C |C\rangle + a_\Omega |\Omega\rangle + a_Q |Q\rangle\\) olarak tam ortonormal bazda temsil edilmiştir [cite: 267].
+* **Kanal C ve Q Temsili:** Kanal C dondurulmuş hafıza ve karanlık madde tabanını (\\(\mathcal{H}_C\\)), Kanal Q ise aktif kuantum ve gözlemlenebilir madde alanını (\\(\mathcal{H}_Q\\)) temsil eder [cite: 250, 251, 266].
+
+---
+
+### BÖLÜM 5: Üçüncü Problem — Omnium ve 0. Element'in Temel Konumu
+
+1. **Uzay-Zamandan Önce Olma vs. Grid Altyapısı Olma:**  
+   `Constitution` Bölüm 4.3'te Omnium uzay ve zamandan önce gelen saf potansiyel olarak tanımlanırken [cite: 176, 198]; güncel açıklamalarda uzay-zaman gridi olarak adlandırılması bir çelişki değil, **faz aşaması farkıdır** [cite: 58]. Tezahür öncesi (unmanifest) aşamada uzay-zaman dışıdır; ancak \\(N_{s,q}\\) operatörü üzerinden aktif evrene açıldığında (manifest), uzay-zaman dokusunun sürekliliğini ve enformasyonel iletimini sağlayan temel arka plan şebekesine (grid) dönüşür [cite: 141, 148, 198]. Ancak bu geometrik grid yapısı 3 durumlu matris modelinden henüz türetilmemiştir.
+2. **Ontolojik Omnium ile Matematiksel \\(\Omega_0\\) İlişkisi:**  
+   Ontolojik Omnium, evrenin tüm fiziksel potansiyelini barındıran kozmik kök durumdur [cite: 181]. Matematiksel \\(\Omega_0\\) ise bu potansiyelin ONL sayısal çatısındaki tekil sınır elemanı ve \\(\mathcal{H}_{\text{ONL}}\\) uzayındaki \\(|\Omega\rangle\\) izdüşüm vektörüdür [cite: 249, 256, 266].
+3. **Element Zero'nun Sıfır Değerleri:**  
+   `Constitution` Bölüm 4.3'te listelenen sıfırlar (*Atom No = 0, Kütle = 0, Yük = 0, Zaman = 0*) deneysel bir fiziksel ölçüm sonucu değil; **Omnium'un baryonik madde formunda tezahür etmediğini belirten ontolojik kabullerdir** [cite: 176, 198].
+4. **Yedi Farklı Rolün Temsili:**  
+   `Core Mathematics` Bölüm 4.11'de Omnium'a verilen 7 rol (Kaynak, Sınır, Arayüz, Vakum, Hilbert Bazı, Alan Jeneratörü, Geçiş Arabulucusu); `Core Mathematics` Bölüm 4.3–4.10, Bölüm 8.4 ve Bölüm 9.3'te sırasıyla tekil sınır şartları, \\(|\Omega\rangle\\) bazı ve \\(H_\Omega\\) matrisi ile matematiksel karşılık bulmuştur [cite: 256, 257, 258, 259, 260, 266, 270].
+5. **Omnium ile \\(O_1\\) Bağlantısı:**  
+   `UST_Book_TUR` Bölüm 4.3 ve `UST_v6` Bölüm 5'te 17-boyutlu yapının \\(16 + 1\\) ayrışımında, +1 boyutunun doğrudan Omnium sınır normali (\\(O_1\\)) olduğu açıkça belirtilmiştir [cite: 145, 154, 301].
+6. **Kanal Q–C İlişkisinin Postulat ve Model Ayrımı:**  
+   * *Postulat Olan Kısım:* Evrenin \\(Q\\) ve \\(C\\) olarak iki tamamlayıcı sektörden oluştuğu ve bilginin yok olmadığı kabulü (`Constitution` Axiom 2 ve Axiom 5) [cite: 138, 183, 232].  
+   * *Matematiksel Model Olan Kısım:* Bu geçişin \\(T_{Om} = e^{-2\pi N_{s,q} C_{cb}} \approx 0.2325\\) WKB tünelleme genliği ve \\(H_\Omega\\) Hamiltonyeni ile formüle edilmesi (`Core Math` Bölüm 3.8, 9.3) [cite: 252, 270].
+
+---
+
+### BÖLÜM 6: Dördüncü Problem — \\(S=0\\) ve Korunum
+Özgün metindeki yazımı (`Constitution` Bölüm 7.3, Denklem 7.3) [cite: 215]:
+\\[\mathbf{\int S = (E + g) \cdot N_s [-0, 0^+] \, d\lambda = 0 \iff S = 0}\\] [cite: 215]
+
+1. **Terimlerin Temsili:**  
+   \\(S\\): Toplam enformasyonel dengesizlik veya korunum koşulu [cite: 216]. \\(E\\): Enerjetik tezahür (aktif sektör enerjisi) [cite: 216]. \\(g\\): Kütleçekimsel etki / geometrik alan [cite: 216]. \\(N_s\\): Kanallar arası dengeleyici operatör [cite: 211, 216]. \\([-0, 0^+]\\): ONL üzerindeki geçiş aralığı [cite: 216]. \\(d\lambda\\): Diferansiyel dönüşüm parametresi [cite: 216].
+2. **Denklemin Niteliği:**  
+   Denklem doğrudan **bilgi korunumunu (enformasyonel üniterliği)** ifade eder [cite: 214, 215]. Termodinamik Boltzmann entropisi yerel olarak artsa dahi (\\(\Delta S_Q > 0\\)), sistemin toplam von Neumann bilgi kaybı sıfırdır [cite: 138, 202, 220].
+3. **Kapalı Çevrimin Uzayı:**  
+   Döngü standart 4D uzay-zamanda değil; ONL'nin çift yönlü faz uzayında ve \\(\mathcal{H}_{\text{ONL}}\\) durum uzayında tanımlıdır [cite: 175, 215, 266].
+4. **Değişim Sürerken Bilginin Korunma Koşulu:**  
+   Kanal Q'da biçim değiştiren veya "silinen" her kuantum durumunun, eşzamanlı olarak Limit Simetrisi (\\(\lim_{\epsilon \to 0^-} \Psi = \lim_{\epsilon \to 0^+} \Psi\\)) ile Kanal C'ye dondurulmuş iz olarak aktarılması koşuluna dayanır [cite: 138, 301].
+5. **Omnium'un Konumu:**  
+   Omnium bu denklemde integralin sınır arayüzü olan \\([-0, 0^+]\\) çekirdeğinde yer alır; bilgi akışının yönünü ve tünellemesini yöneten eşiktir [cite: 215, 217].
+6. **Kanal Katkılarının Hesabı:**  
+   Kanal Q katkısı \\(1 - T_{Om} \approx 0.767\\), Kanal C katkısı ise WKB tünelleme genliği \\(T_{Om} \approx 0.233\\) üzerinden ağırlıklandırılarak hesaplanır [cite: 252].
+7. **Boyutsal ve Matematiksel Tutarlılık Analizi:**  
+   **Denklem bu haliyle standart fiziksel boyutsal analize kapalıdır.** \\(E\\) enerji boyutunda, \\(g\\) ise ya boyutsuz metrik ya da ivme boyutundadır; \\((E+g)\\) toplamı açık boyutsal katsayılar (örneğin \\(c^4/8\pi G\\) dönüşüm çarpanı) eklenmeden boyutsal olarak toplanamaz [cite: 215, 216]. Bu ifade kurucu belgelerde katı bir kalkülüs integrali olmaktan ziyade **sembolik bir korunum aksiyomu** olarak yer almaktadır [cite: 215].
+
+---
+
+### BÖLÜM 7: Beşinci Problem — İki Kanallı ve Döngüsel Evren
+
+* **Kanal Q ve C Rolleri:** Kanal Q aktif fiziksel tezahür, ölçüm ve termodinamik evrim alanıdır [cite: 182, 250]. Kanal C ise zamanın bağımsız akmadığı, kuantum faz izlerinin dondurularak arşivlendiği kütleçekimsel arka plandır (Karanlık Madde etkisi) [cite: 183, 250].
+* **Omnium'un Merkezi Konumu:** \\(C \longleftarrow \text{Omnium} \longrightarrow Q\\) mimarisinde Omnium iki kanalın da dışında veya sadece birine ait değildir; her iki sektörün kendisinden simetrik olarak türediği ortak merkezdir [cite: 121, 130].
+* **Sonsuz/Sınırsız Evren ile Döngüsellik:** Evren dışsal bir hacim sınırına sahip olmaması anlamında sonsuz ve sınırsızdır; ancak dinamik durum uzayında kapalı bir devre gibi çalıştığı için evrimi döngüseldir [cite: 222].
+* **Döngü Sonu ve Yeni Döngü:** Bir kozmik faz tamamlandığında aktif sektördeki entropi ve formlar Kanal C arşivine çöker (Big Crunch / dondurma); yeni döngü, bilginin kaybolmadan Omnium çekirdeğinden \\(10^{61}\\) genleşme çarpanıyla yeniden açılmasıyla (Big Bang / Nİ Fazı) başlar [cite: 70, 94]. Yeni döngü önceki döngünün enformasyonel mirasını taşır [cite: 70, 94].
+
+---
+
+### BÖLÜM 8: Güncel UST Hiyerarşisi
+
+Metinlerdeki resmi akış hiyerarşisi [cite: 58, 186, 235, 265, 270, 310]:
+\\[\mathbf{U_\infty \longrightarrow \Omega_0 \longrightarrow ONL \longrightarrow Q_{16} \oplus O_1 \longrightarrow F_{17} \longrightarrow M_{17} \longrightarrow H_\Omega \longrightarrow \Delta \longrightarrow T_{Om} \longrightarrow \Phi_\Omega \longrightarrow GR+QFT \longrightarrow (w_0, w_a, S_8) \longrightarrow CMB \longrightarrow Black\ Holes \longrightarrow Four\ Cases \longrightarrow Cosmic\ Calendar \longrightarrow New\ Cycle}\\] [cite: 58]
+
+* **Hiyerarşik Anlam:** Bu zincir bir zaman sıralaması değil; **ontolojiden (saf potansiyel) matematiksel çatıya, oradan geometrik manifolde, dinamik operatörlere, gözlemlenebilir kozmolojiye ve nihayetinde döngüsel evrime uzanan kuramsal türeyiş mimarisidir** [cite: 58, 186, 235, 270, 310].
+
+---
+
+### BÖLÜM 9: Analitik Çıktı Tabloları
+
+#### Tablo A — Kavram Sözlüğü
+| Kavram | UST Tanımı | Kaynak Belge ve Bölüm | Matematiksel Statü | Açıklık Düzeyi |
+| :--- | :--- | :--- | :--- | :--- |
+| **Source Number** | Sayısal sürekliliğin varsayımsal kökeni, aritmetik öncesi potansiyel [cite: 178, 186]. | `Constitution` Bölüm 2.2, 3.3 [cite: 178, 186] | Postülat / İlke [cite: 178, 186] | Kavramsal net, formel denklem yok [cite: 178, 186] |
+| **\\(U_\infty\\) / \\(S\\)** | Şekilsiz, sınırsız saf ontolojik potansiyel (*Pure Potential*) [cite: 236, 307]. | `Constitution` Bölüm 23.3, `v6` Bölüm 3.1 [cite: 236, 307] | Aksiyom (AX-1) [cite: 307] | Ontolojik olarak net [cite: 236, 307] |
+| **\\(\Omega_0\\)** | ONL merkezindeki ayrık kaynak/geçiş elemanı (\\(\Omega_0 \notin \mathbb{R}\\)) [cite: 249, 256]. | `Core Math` Bölüm 3.4, 4.2 [cite: 249, 256] | Tanımlı Küme Elemanı [cite: 248, 256] | Matematiksel olarak açık [cite: 248, 256] |
+| **ONL** | Çift yönlü, 5 bileşenli katmanlı sayısal çatı alanı [cite: 248, 252]. | `Core Math` Bölüm 3.2, `Constitution` Bölüm 2.3 [cite: 180, 248] | Tanımlı Küme / Çatallanmış Manifold [cite: 248, 252] | Küme açık, topoloji eksik [cite: 248, 252] |
+| **Omnium (Element 0)**| Maddeden ve uzay-zamandan önce gelen kozmik kök hücre [cite: 181]. | `Constitution` Bölüm 4.2–4.4 [cite: 197, 198, 199] | Ontolojik Aksiyom (AX-4) [cite: 233] | Fiziksel model değil, ontolojik zemin [cite: 198, 207] |
+| **Kanal Q** | Aktif kuantum durumlarının ve gözlemlerin sektörü [cite: 182, 250]. | `Constitution` Bölüm 2.5, `Core Math` Bölüm 3.5 [cite: 182, 250] | Hilbert Alt Uzayı (\\(\mathcal{H}_Q\\)) [cite: 251, 266] | Matematiksel olarak tam tanımlı [cite: 251, 266] |
+| **Kanal C** | Zamanın akmadığı dondurulmuş bilgi ve hafıza arşivi [cite: 183, 250]. | `Constitution` Bölüm 2.6, `Core Math` Bölüm 3.5 [cite: 183, 250] | Hilbert Alt Uzayı (\\(\mathcal{H}_C\\)) [cite: 250, 266] | Matematiksel olarak tam tanımlı [cite: 250, 266] |
+| **\\(N_{s,q}\\)** | Evrensel mühür katsayısı (\\(\approx 0.63354460\\)) [cite: 66, 148]. | `Core Math` Bölüm 5–6, `Constitution` Bölüm 23.7 [cite: 237, 262] | Türetilmiş Sabit (DER) [cite: 66, 148, 314] | Matematiksel türetimi eksiksiz [cite: 64, 65, 66] |
+| **\\(T_{Om}\\)** | WKB tünelleme ve kanallar arası geçiş genliği (\\(\approx 0.2325\\)) [cite: 252, 277]. | `Core Math` Bölüm 3.8, `Constitution` Bölüm 24.13 [cite: 173, 252] | Türetilmiş Dinamik Katsayı [cite: 252] | Matematiksel olarak açık [cite: 252] |
+
+---
+
+#### Tablo B — Çelişki ve Tutarsızlıklar
+| Sorun | Belge 1'deki Tanım | Belge 2'deki Tanım | Çelişki Türü | Gerekli Doğrulama / Çözüm |
+| :--- | :--- | :--- | :--- | :--- |
+| **Hiyerarşik Sıralama** | `Constitution` Bölüm 3.8: \\(\text{Source Number} \to \text{ONL} \to \text{Omnium}\\) [cite: 191] | `Constitution` Bölüm 23.2: \\(S \to \Omega_0 \to \text{ONL}\\) [cite: 235] | Kavramsal Öncelik Çakışması | Biri "Cebirsel İnşa", diğeri "Ontolojik Akış" olarak resmiye kavuşturulmalıdır [cite: 191, 235]. |
+| **Omnium'un Değeri** | `UST_Kisaca` Sayfa 5: \\(\text{Omnium} = N_b - T_{Om} \approx 0.4010\\) skaler sayısı [cite: 284] | `Core Math` Bölüm 4.2: \\(\Omega_0 \notin \mathbb{R}\\), kesinlikle sayı değildir [cite: 256] | Matematiksel Tanım Çelişkisi | \\(0.4010\\) değeri tampon bölge genliği olarak etiketlenmeli, ontolojik \\(\Omega_0\\) ile karıştırılmamalıdır [cite: 256, 284]. |
+| **\\(S\\) Notasyonu** | `Constitution` Bölüm 23.3: \\(S = \text{Pure Potential}\\) (Kaynak Durumu) [cite: 236] | `Constitution` Bölüm 7.3: \\(S = \int ... = 0\\) (Enformasyonel İmbilans) [cite: 215] | Notasyonel Çakışma | Kaynak durumuna \\(S_{\text{src}}\\) veya \\(U_\infty\\), korunuma \\(\mathcal{I}\\) denmelidir [cite: 215, 236, 307]. |
+| **\\(T_{Om}\\) Tanımı** | `Constitution` Bölüm 24.12: \\(T_{Om} = N_b / C_{cb} \approx 1.7288\\) [cite: 238] | `Core Math` Bölüm 3.8: \\(T_{Om} = e^{-2\pi N_b C_{cb}} \approx 0.2325\\) [cite: 252] | Sayısal ve Kavramsal Tutarsızlık | \\(1.7288\\) değeri harmonik oran (\\(R_{Om}\\)), \\(0.2325\\) ise WKB tünelleme genliği olarak ayrılmalıdır [cite: 238, 252]. |
+| **Özdeğer Değeri** | `Core Math` Denklem (9.24): \\(\omega \approx 0.731743\\) [cite: 271] | Analitik Hesap: \\(\sqrt{N_{s,q}^2 + C_{cb}^2} = \mathbf{0.731893924}\\) [cite: 271] | Sayısal Yuvarlama / Hesap Hatası | \\(0.731743\\) değeri düzeltilerek \\(0.731894\\) olarak güncellenmelidir. |
+| **Limit Tohumları** | `Core Math` Bölüm 3.3: \\(-0 \equiv \lim_{\epsilon \to 0^-} \epsilon\\) ve \\(+0 \equiv \lim_{\epsilon \to 0^+} \epsilon\\) [cite: 249] | Standart Analiz: İki limit de reel sayı \\(0\\)'a özdeştir [cite: 247, 249]. | Matematiksel Temsil Yetersizliği | Standart Olmayan Analiz (sürreel/sonsuzküçük tohumlar) veya yönlü sıra topolojisi temeline oturtulmalıdır. |
+
+---
+
+#### Tablo C — Matematiksel Açık Problemler
+| Problem | Mevcut Denklem | Eksik Matematik | Çözüm İçin Gereken Koşul | Öncelik |
+| :--- | :--- | :--- | :--- | :--- |
+| **ONL Manifold Topolojisi** | \\(\text{ONL} = \mathbb{R}^- \cup \{-0\} \cup \{\Omega_0\} \cup \{+0\} \cup \mathbb{R}^+\\) [cite: 248] | Açık kümeler bazı, manifold atlası ve teğet uzayı tanımsızdır [cite: 252]. | Çatallanmış tekil manifold topolojisinin inşa edilmesi [cite: 252]. | **Kritik** |
+| **Bilgi Korunumu İntegrali** | \\(\int (E+g) \cdot N_s [-0, 0^+] \, d\lambda = 0\\) [cite: 215] | Boyutsal katsayılar ve açık integral ölçüsü eksiktir [cite: 215, 216]. | Kovaryant eylem integrali formuna getirilmesi [cite: 215, 310]. | **Kritik** |
+| **Omnium Hamiltonyeni Ölçeği** | \\(H_\Omega = \hbar \begin{pmatrix}0 & N_{s,q} & 0 \\ N_{s,q} & 0 & C_{cb} \\ 0 & C_{cb} & 0\end{pmatrix}\\) [cite: 270] | Boyutsuz matrisi enerjiye çevirecek frekans ölçeği (\\(\omega\\)) eksiktir [cite: 270]. | \\(\omega_{\text{UST}} \equiv \kappa/dt\\) frekans çarpanının eklenmesi [cite: 81, 159]. | **Yüksek** |
+| **Kanal C Dinamik Dondurma** | \\(H_\Omega = H_\Omega^\dagger\\) (Üniter 3-durum) [cite: 270] | Bilginin Kanal C'de periyodik salınıma girmeden kalıcı arşivlenmesi tanımsızdır [cite: 270, 272]. | Açık sistem dağıtıcısı (dissipator) veya topolojik faz kilidinin türetilmesi. | **Kritik** |
+| **\\(Q_{\mu\nu}\\) Kuantum Tensörü** | \\(\nabla_\mu (G^{\mu\nu} + \Lambda g^{\mu\nu} + \hbar Q^{\mu\nu}) = 0\\) [cite: 161, 265] | \\(Q_{\mu\nu}\\) tensörünün kapalı diferansiyel formu verilmemiştir (OP-04) [cite: 265]. | 1-loop eğrilik kareleri ve enerji-momentum beklenen değerinden türetilmesi [cite: 82, 161]. | **Kritik** |
+
+---
+
+#### Tablo D — Çözülmüş ve Çözülmemiş Konular
+| Konu | Tamamlanan / Kurulmuş Kısım | Açık Kalan / Eksik Kısım | Kuramsal Durum |
+| :--- | :--- | :--- | :--- |
+| **Geometrik Kök (\\(N_{s,q}\\))** | Einstein tensör maksimizasyonu (\\(G_{tt}=1/4\\)) ile \\((3-\sqrt{3})/2\\) kökü kusursuz türetilmiştir [cite: 64, 65, 80, 81]. | \\(-\alpha/17\\) QED düzeltmesinin 1-loop Feynman integrali metinlerde açık adımlarla yer almamaktadır [cite: 65, 81, 82]. | **%90 Tamamlandı (Sağlam)** [cite: 64, 65, 81] |
+| **Durum Uzayı (\\(\mathcal{H}_{\text{ONL}}\\))** | 3-durumlu Hilbert uzayı, ortonormallik ve yoğunluk matrisi formalizmi eksiksizdir [cite: 266, 267]. | 5 parçalı ONL kümesinden 3 boyutlu Hilbert uzayına geçişin ölçü-teorik integrali tanımlanmamıştır [cite: 248, 266]. | **%80 Tamamlandı (Kullanılabilir)** [cite: 248, 266] |
+| **Hamiltonyen Dinamiği** | \\(H_\Omega\\) matrisinin özdurumları, üniter zaman evrimi ve olasılık korunumu çözülmüştür [cite: 270, 271, 272]. | Boyutsal frekans eksikliği ve Kanal Q/C ayrışımının dinamik operatör seviyesindeki eşleşmesi açıktır [cite: 270]. | **%75 Tamamlandı** [cite: 270] |
+| **Kanal C & Kozmik Bütçe** | WKB tünelleme genliği (\\(T_{Om} \approx 0.233\\)) ve \\(\Omega_\Lambda \approx 0.6857\\) öngörüsü Planck verisiyle tutarlıdır [cite: 68, 69, 85, 88]. | \\(\phi \cdot \pi \approx 5.0832\\) logaritmik sarmal çarpanının analitik varyasyonel türetimi eksiktir [cite: 68, 69, 88]. | **%70 Tamamlandı** [cite: 68, 69, 85] |
+| **ONL Topolojisi** | Küme ayrışımı ve yönlü limit kavramı tanımlanmıştır [cite: 248, 249]. | Topolojik manifold atlası ve sıralama bağıntısının aksiyomları açıkta durmaktadır [cite: 248, 252]. | **%30 Tamamlandı (Geliştirilmeli)** [cite: 248, 252] |
+
+---
+
+### Son Soruya Kesin Hakem Hükmü
+
+> **UST'nin Source Number, ONL, Omnium (0. Element), Kanal Q–C, koşullu evrensel dönüşüm ve (S=0) kavramları mevcut belgelerde kendi içinde tutarlı bir ontolojik ve matematiksel başlangıç sistemi oluşturuyor mu?**
+
+Metinlerin analitik denetimi sonucunda varılan nihai karar üç kategoride özetlenmiştir [cite: 184, 214, 234, 253, 260]:
+
+1. **Kesin Olarak Tanımlanmış ve Tutarlı Olanlar:**
+   * **Kanal Q ve Kanal C'nin fonksiyonel ayrışımı:** Aktif tezahür ile dondurulmuş hafıza sektörlerinin mantıksal zıtlığı ve tamamlayıcılığı eksiksizdir [cite: 183, 250].
+   * **\\(\mathcal{H}_{\text{ONL}}\\) Hilbert uzayı inşası:** \\(|C\rangle, |\Omega\rangle, |Q\rangle\\) baz vektörleri, ortonormallik koşulları ve \\(|\Psi_U\rangle\\) evrensel durum vektörü matematiksel olarak kusursuz kurulmuştur [cite: 266, 267].
+   * **Geometrik Kök türetimi:** \\(G_{tt} = 1/4\\) maksimizasyonundan \\(N_{\text{geom}} = (3-\sqrt{3})/2\\) kökünün cebirsel çıkarımı analitik olarak kesin ve sağlamdır [cite: 64, 65, 80, 81].
+   * **Omnium'un madde-dışı ontolojik statüsü:** Omnium'un sıradan kimyasal bir element veya mutlak yokluk olmayıp, saf potansiyel (kozmik kök hücre) olduğu tanımı tüm metinlerde yüksek tutarlılıkla korunmuştur [cite: 181, 198, 199].
+
+2. **Eksik Tanımlanmış Fakat Mevcut Yapıyla Uyumlu Olanlar:**
+   * **Source Number – \\(U_\infty\\) ilişkisi:** Her ikisi de kaynak potansiyeli temsil etmekle birlikte; biri matematiksel kategoriye, diğeri ontolojik kategoriye ait olup birbiriyle uyumludur, ancak formel morfizmleri yazılmalıdır [cite: 179, 186, 236].
+   * **ONL'nin 5 bileşeninden 3 Hilbert bazına geçiş:** Mantıksal gruplama doğru yapılmış (\\(\mathbb{R}^- \cup \{-0\} \to |C\rangle\\), vb.), fakat aradaki ölçü-teorik projeksiyon fonksiyonu tamamlanmamıştır [cite: 248, 266].
+   * **Omnium Hamiltonyeni'nin frekans ölçeği:** \\(H_\Omega\\) boyutsuz oranlar barındırsa da, \\(\kappa/dt\\) rezonans sabitiyle boyutlandırılmaya tamamen elverişlidir [cite: 81, 159, 270].
+   * **WKB tünelleme aktarımı:** \\(T_{Om} \approx 0.2325\\) dinamik bir olasılık genliği olarak teorinin korunum mimarisiyle tam bir uyum içindedir [cite: 252].
+
+3. **Gerçek Çelişki veya Matematiksel Geçersizlik İçerenler:**
+   * **\\(-0\\) ve \\(+0\\) limitlerinin standart analizdeki çöküşü:** Standart analizde \\(\lim_{\epsilon \to 0^-} \epsilon = \lim_{\epsilon \to 0^+} \epsilon = 0\\) olduğundan, standart reel sayılar üzerinde yönlü sıfırlar bağımsız iki eleman üretemez [cite: 247, 249]. Teori, standart analiz diliyle yazılıp standart olmayan nesneler varsaydığı için matematiksel kuruluş düzeyinde açık bir geçersizlik taşımaktadır; acilen *Non-Standard Analysis* veya *Germ Topology* formalizmine geçirilmelidir.
+   * **\\(\int S = (E+g) N_s [-0, 0^+] d\lambda = 0\\) integralinin boyutsal uyumsuzluğu:** Farklı fiziksel boyutlardaki \\(E\\) (enerji) ve \\(g\\) (geometri/ivme) niceliklerinin boyutsal dönüştürücüler olmadan doğrudan toplanması fiziksel kalkülüs açısından geçersizdir; bu ifade mevcut haliyle bir fizik denklemi değil, sembolik bir metafordur [cite: 215, 216].
+   * **Omnium'un bazı metinlerde skaler bir sayıya (0.4010) indirgenmesi:** `UST_Kisaca`'da Omnium'a sayısal değer atanması, Anayasa ve Core Mathematics'teki "\\(\Omega_0 \notin \mathbb{R}\\), Omnium bir sayı değildir" aksiyomuyla doğrudan ve açık bir çelişki içindedir [cite: 179, 256, 284].
+   * **Core Math Bölüm 9.7 Özdeğer Hatası:** \\(\sqrt{N_{s,q}^2 + C_{cb}^2}\\) değeri analitik olarak \\(\mathbf{0.731894}\\) iken belgede \\(0.731743\\) yazılmıştır [cite: 271].

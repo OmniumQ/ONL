@@ -1,0 +1,155 @@
+# UST-MASTER-17 — Dört Faz, İki Vites, Dört Kasa, Omnium Dispersiyonu ve Kozmoloji
+
+**Tarih:** 23 Kasım 2026. **Model:** UST-PROTOCOL-17/04. **Bilimsel statü:** matematiksel hesap denetimi ve yeni, koşullu etkin model; kurucu UST ontolojisinin fiziksel ispatı veya UV-tamamlanmış GR+QFT değildir.
+
+## 0. Kaynaklar ve kurucu ilkeler
+
+Bu rapor kullanıcının 23 Kasım 2026 tarihli son gönderisindeki üç alt başlığı, önceki UST-MASTER-17 raporlarını ve Omnium-DISP-17-L modelini birleştirir. Korunan ontolojik referanslar: 17 postulatı; ONL'nin yönlü -0/Ω0/+0 nesneleri; Omnium 0. Element ve uzay-zamanın kurucu grid kabulü; Kanal Q ile C arasında her an **yerel** kuplaj; duruma göre lineer/nonlineer dinamik; NEFİ–RA–GÖK–Nİ; iki vites; Dört Kasa (1 mikro, 2 sezyum gözlemci, 3 makro, 4 bütünsel Z-denetimi); evrenin sonsuz, sınırsız, dış bir uzayda şekli olmayan ama içsel geometrisi olan uzay kabulü. `1 tık = 60 kronometre salisesi = 0.6 SI s` kullanılmıştır.
+
+### Statü etiketleri
+- **K (kesin):** Tanımlardan, belirtilen model ve varsayımlar altında cebirsel/analitik sonuç.
+- **M (model):** UST kaynaklarında zorunlu olarak türetilmemiş yeni veya önceki ansatz.
+- **A (açık):** Bilimsel/ampirik ispatı eksik.
+
+## 1. Sayısal sabitler ve çember örüntüleri
+
+\[
+N_b=\frac{3-\sqrt3}{2}-\frac{\alpha}{17}=0.6335453401820732,\quad
+C_{cb}=1-N_b=0.3664546598179268,
+\]
+\[
+\Delta=2N_b-1=0.2670906803641464,\quad
+T_{Om}=e^{-2\pi N_b C_{cb}}=0.2325291346755397,
+\quad T_{Om}^2=0.05406979847295528.
+\]
+
+İki vites (K): `κ1=π Nb=1.99034138643205 rad/tık`, `κ2=2κ1=3.98068277286410 rad/tık`.
+
+\[
+\frac{\kappa_1-\pi/2}{\pi/2}=2N_b-1=\Delta.
+\]
+
+Bu tam cebirsel eşitlik, gözlemsel kozmolojik `Ω_DM` parametresini türetmez. Eski UST fenomenolojik bağıntısı `Ω_DM=Δ/(1+α)=0.265155745404` vermektedir. Bunları `Ω_DM=Δ` diye özdeşleştirmek yaklaşık 0.001935 mutlak fark yaratır.
+
+`V_b=(1+Nb)/(2−Nb)=1.195462526652538`. Önerilen `F4=1+Nb Ccb²=1.085078181402903`; birbirinden farklıdır.
+
+`F4 × 0.6 s = 0.651046908842 s` ve fark `0.051046908842 s`. Bu, **saatler arası gerçek gravite/kinematik fark ölçümü değildir**, katsayının bir hesap sonucudur. Fiziksel saat karşılaştırması yerel metrikten türetilmelidir.
+
+Koşullu kozmik çemberde `θ0=2π Nb²=144.4966913039°`. II. kadranın orta noktası 135° olduğundan tam ortada değildir. Kullanıcının açıdan türettiği `w_Q=cos²(θ0/2)=0.09295900861`, `w_C=sin²(θ0/2)=0.90704099139`; önceki %21.8/%78.2 hesap hatasıdır. Bunlar kozmolojik madde oranları değildir.
+
+### 17×4 harmonik modeli
+17 eşit aralıklı açısal mod ve 4 eşit faz yalnızca **model seçimleri** olarak birlikte alındığında Fourier toplamı `∑_{j=0}³∑_{k=0}¹⁶ exp[2πim(j/4+k/17)]=68` iff `68|m`, aksi halde 0. Bu, cebirsel örüntüdür; fiziksel rezonans ölçülmemiştir. `17=4×4+1` ile 16 adet faz×kasa kaydı ve bir kaynak durumu tanımlanabilir, fakat 17 fiziksel boyut, 17 iç faz ve 17 bileşenli Hilbert kaydı özdeş değildir.
+
+## 2. Ayrık Omnium gridi, ∇⁴ ve yayıcı
+
+**M:** Uzamsal 1D/3D komşu-ağ operatörü `Δ_ℓ` için 1D: `ω²=(4c²/ℓ²)sin²(kℓ/2)`, `ℓ=ℓ_P/Nb`. IR açılımı:
+
+\[
+\omega^2=c^2 k^2-\frac{c^2\ell^2 k^4}{12}+O(k^6\ell^4).
+\]
+
+Bu nedenle doğal yerel 4-türev katsayısı **lattice** modelinde `ℓ²/12=5.423543338×10^{-71} m²`. Gönderilen alternatif `α ℓ²/17=2.793706441×10^{-73} m²` olup bu ikisinin oranı tam olarak `17/(12α)=194.134332`. İkinci katsayı ilkinden zorunlu çıkmaz. Dördüncü mertebeye kesilmiş denklemi yüksek k'de kullanmak kararlılık ihlaline yol açabilir; tam sinüzoidal ayrık spektrum kullanılmalı.
+
+Dört türevli Öklid yayıcısı `D_E(p)=1/[p²(1+p²/M²)]` için 4D tadpole:
+
+\[
+I(\Lambda)=\frac{M^2}{16\pi^2}\ln\left(1+\frac{\Lambda^2}{M^2}\right)\to\infty.
+\]
+
+Yani `1/p⁴` kuvveti **bütün** ilmek integrallerini sonlu yapmaz. Yerel yüksek zaman türevli teori negatif kalıntılı ek kutup içerebilir; buna Kanal C demek pozitif norm/üniterliği kanıtlamaz. Standart Seeley–DeWitt `a_2`, normalize `Tr(P_O)/Tr I_17=1/17` ile aynı değildir. `17^-100` sayısal katsayısı matematiksel olarak mevcut, fiziksel renormalizasyon akışı kanıtlanmış değil.
+
+## 3. Dört fazlı işlem saatini üç fiziksel sektörden ayırma
+
+İşlem saat uzayı `H_phase=C⁴`, kaydırma `X4|j⟩=|j+1 mod4⟩`, faz `Z4|j⟩=i^j|j⟩`. Tam olarak: `X4^4=I`, `X4†X4=I`, `Z4 X4=i X4 Z4`. Dört fazın saat gösterimini bu operator sağlar; fiziksel `Q–Ω–C` hareketine **ayrı** üniter kapılar gerekir. `H_sector=C³` ve `H_phase⊗H_sector=C¹²` bir geçerli temsildir.
+
+Q, Ω, C baza göre:
+
+\[
+X_{QΩ}=|Q\rangle\langle Ω|+|Ω\rangle\langle Q|,\quad
+X_{ΩC}=|Ω\rangle\langle C|+|C\rangle\langle Ω|.
+\]
+
+Dört eşit evre (her biri `δt=0.6/4=0.15 s`) için yeni, **açıkça koşullu** kapı modeli:
+
+- NEFİ: `U_N=e^{-i θ X_{QΩ}}`;
+- RA: `U_R=e^{-i θ X_{ΩC}}`;
+- GÖK: yerel hafıza fazı `U_G=e^{i φ P_C}` (mekânsal GÖK aktarması **değildir**);
+- Nİ: `U_I=(U_R U_N)†` (iki alt ters kapı tek işlem evresi içinde).
+
+Toplam `W=U_I U_G U_R U_N` daima üniterdir. Ancak `U_G≠I` için genel olarak `W≠I`: **küresel üniterlik otomatik çevrim kapanışı değildir.** Başlangıç |Q> için RA sonrasındaki üç olasılık:
+
+\[
+P_Q=\cos^2\theta,\quad P_Ω=\sin^2\theta\cos^2\theta,\quad P_C=\sin^4\theta,
+\]
+
+ve GÖK fazından sonra ters kapı uygulandığında:
+
+\[
+P_{Q,\mathrm{return}}=1-4P_C(1-P_C)\sin^2(φ/2).
+\]
+
+`θ_j=κ_j δt/0.6=κ_j/4`, `φ=π/2` için sonuç:
+
+| Vites | θ | RA sonrası Q | RA sonrası Ω | RA sonrası C | Dört faz sonrası Q'ya dönüş |
+|---|---:|---:|---:|---:|---:|
+| 1 | 0.497585347 | 0.772179856 | 0.175918126 | 0.051902018 | 0.901583603 |
+| 2 | 0.995170693 | 0.296327495 | 0.208517511 | 0.495154994 | 0.500046948 |
+
+Tüm hesaplarda norm 1'dir; matris üniterlik hata normu bilgisayar hassasiyetindedir. Bu sayılar belirli seçilen kapı/mesafe/süre modelinindir, deney değildir. WKB `T_Om` aynı örnekte kullanılmış bir kapı katsayısı değildir. Ayrı modelde T_Om bir **amplitüd** ise geçiş olasılığı `T_Om²≈0.05407`, enerji aktarım yüzdesi otomatik olarak `%23.25` değildir.
+
+Mekânsal GÖK aktarımında `C_x→C_y`, `x≠y` için fiziksel işlem Q_x'yi Q_y'ye taşıyabilir; o durumda `W=I` beklenmez. Yerel ve nedensel aktarım için sinyal süresi `t≥d/c` gereklidir. Bir tıkta `c×0.6=179875474.8 m`; yalnız bir 0.15 s GÖK evresinde `c×0.15=44968868.7 m` (diğer gecikmeler sıfır varsayılarak üst uzaklık). Kanal C'nin donmuş/korumalı olması uzaktan sıfır gecikmeli mesaj taşıdığını ispatlamaz.
+
+Tam SWAP'ı tek bir 0.15 s fazda gerçekleştirmek için `g δt=π/2` ve `g=10.471975512 rad/s` gerekir. Kaynak iki vitesin tanımlanan basit nabızları `κ_j/0.6=3.317235644` ve `6.634471288 rad/s` olup tek fazda tam SWAP sağlamaz. Enerji kontrolör işlevi `d⟨H⟩/dt=⟨∂H/∂t⟩` ile muhasebeleştirilmelidir.
+
+## 4. S=0 ve entropilerin doğru ayrımı
+
+Şu durumun matematiği açıkça hesaplanmıştır:
+
+\[
+|Ψ\rangle=\sqrt{1-p}|0_Q0_C\rangle+\sqrt p|1_Q1_C\rangle,\qquad p=T_{Om}^2.
+\]
+
+Toplam saf durum entropisi `S(QC)=0` iken `S(Q)=S(C)=h(p)`; `h(p)=−p ln p−(1−p)ln(1−p)=0.21032847355 nat =0.30343984575 bit`. `I(Q:C)=2h(p)=0.42065694710 nat`; kuantum koşullu entropi `S(Q|C)=−h(p)`. Sonuç:
+
+\[
+S(QC)=S(Q)+S(C)-I(Q:C)=0.
+\]
+
+**Bu UST S=0 ilkesinin olası özel bir üniter gerçekleşimidir**; `S_Q+S_C=0` değildir. `S_C` negatif değildir; negatif olan koşullu kuantum entropisidir. Küresel üniterlik **termodinamik entropinin her gözlemcide sıfır olması** anlamına gelmez.
+
+Özel bir korumalı altuzayda dekoheranssız kodlama teorik olarak mümkündür. Ancak **tüm bilinmeyen kuantum durumlarını**, hiç ek serbestlik derecesi/çevresel kayıt olmadan, keyfi gürültüye karşı sonsuza kadar mükemmel saklayan evrensel mekanizma bu döngüyle ispatlanmış değildir. Örneğin tam dephasing, |+> ve |-> durumlarını aynı I/2 durumuna götürür; aynı çıktıdan her iki bilinmeyen durumu tek bir fiziksel CPTP kurtarma haritasıyla geri kazanmak mümkün değildir.
+
+## 5. Dört Kasa, iki vites ve kozmoloji
+
+**Kasa 1:** Mikro Planck referansı `tP≈5.391247e−44 s`, WKB genliği parametresi `T_Om`. Aday mikro zaman `tP/T_Om≈2.318525379e−43 s` bir tanımdır, kanıtlanmış en küçük aktarım süresi değil.
+
+**Kasa 2:** Kullanıcının 0.6 s tıkı = 5,515,579,062 Cs-133 periyodu; NIST SI tanımıyla tam hesap. Kasa 4'ün F4 çarpanının zamanı raporlaması, gerçek saate ait bir öz-zaman değişimi değildir.
+
+**Kasa 3:** Kozmik FLRW zaman, `H=ȧ/a`, proper time ve kırmızıya kayma. Referans `Ω_C=Δ/(1+α)=0.2651557454`, `Ω_b=Ccb Ω_C/2=0.0485837792`, `Ω_r=0.000092`, `Ω_O=1−Ω_C−Ω_b−Ω_r=0.6861684754`. Bunlar seçilen UST fenomenolojik **model ansatzları ve dış gözlem girdi**sidir. Düz FLRW, basınçsız madde + w=-1 durumunda `q0=0.5(Ω_b+Ω_C)+Ω_r−Ω_O=−0.529206713`; `H0=67.4 km/s/Mpc` kullanılırsa bir 0.6 s tıkta `Δa/a≈1.310571145×10^-18`.
+
+**Kasa 4:** Üç yerel ölçüm `Δτ_i=∫√(−g_μν dx_i^μ dx_i^ν)/c` ile ortak kozmik t'ye getirilerek `Z_i=(Δτ_i^ölçülen−Δτ_i^model)/σ_i` artıklar hesaplanabilir. Ölçüm verileri olmadan Z testi deneysel olarak çalıştırılmış sayılamaz. Fiziksel kosmik saat ve 4 fazın ayrık sayacı aynı değişken değildir.
+
+**Enflasyon:** Ayrı etkin `R²` modeline 55 e-katlanma seçilirse `e^55=7.694785265×10^23`, leading `n_s≈1−2/55=0.96363636`, `r≈12/55²=0.00396694`. Bu türetimler UST 17'den çıkmıyor. `17^-100` sabitinin vakum enerji skalasıyla eşleşmesi, 100 kademeli fiziksel RG dinamiği kanıtlanmış değildir.
+
+**Kuramoto:** `δ'=πΔ−2T_Om sinδ` için tek çevrim `8.996261507 tık =5.397756904 s`, zaman ortalamalı `⟨sinδ⟩=0.302474575`. Pozitif sin yönünde geçen pay `0.686991459`, negatif yön `0.313008541`; bu **faz etkileşim yönlerinin zaman yüzdesi**dir, doğrudan kozmik enerji transfer yüzdeleri değil.
+
+## 6. GR+QFT'ye tutarlı ama tamamlanmamış bağ
+
+Örnek 4D etkin eylem:
+
+\[
+S_{4,\rm EFT}=\int d^4x\sqrt{-g}\left[\frac{M_{Pl}^2}2 F(Φ_O)R+\beta R^2-\frac12(∇Φ_O)^2-V(Φ_O)+\mathcal L_{SM}+\mathcal L_{Q,C,Ω}+\mathcal L_{\rm portal}\right].
+\]
+
+Burada 17 iç modlu ayrık gridin *uygun* 4D etkin sınırı alınıp QFT alanları `Γ_1loop=(i/2)Tr ln O_boson−iTr ln O_fermion+...` biçiminde hesaba katılabilir. Üretilen enerji-momentum tensörü `T_μν=−2/√−g δΓ_matter/δg^{μν}` olup toplam kovaryant korunum alan denklemlerinin/simetrilerin koşullarında sağlanır. **Açık:** Bu eylem katsayılarının 17 mikroskobik gridden zorunlu çıkışı; GR'nin emergent Lorentz metriği; tam ghost/BRST/gauge-Ward tutarlılığı; yüksek enerji üniterliği; gözlenen madde ve enflasyon spektrumunun türetilmesi.
+
+### Önerilen kuramsal veri bağımlılığı
+
+`U∞ → Ω0 → ONL → Q16⊕O1 → F17 → M17 → HΩ → Δ → T_Om → ΦΩ → GR+QFT → (w0,wa,S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle`.
+
+**Son hüküm:** Gerçek matematiksel ilerleme: saat ve fiziksel kanal operatörlerinin ayrılması, iki vites için kapı olasılıklarının hesaplanması, faz-kapanışı ile üniterliğin ayrılması, 17/90° oranının doğru tanımlanması, `∇⁴` katsayılarının karşılaştırılması, kozmik hızlanmanın koşullu hesaplanması ve entropilerin tutarlı ayrımı. **Tam GR+QFT ve evrensel sıfır entropili çevrim çözülmüş değildir.**
+
+### Bağımsız bilimsel bağlam
+- NIST, SI second: https://www.nist.gov/si-redefinition/definitions-si-base-units
+- Yüksek türevli teorilerde hayalet ve üniterlik: https://academic.oup.com/ptep/article/2019/8/083B06/5553574
+- AMS, kuantum kanalları ve Stinespring temsilinin matematik temeli: https://www.ams.org/bookstore/pspdf/surv-223-prev.pdf

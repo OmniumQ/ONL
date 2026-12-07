@@ -1,0 +1,55 @@
+# UST GR+QFT — arXiv Kaynak Haritası
+
+Tarih: 24 Kasım 2026. Bu dosya bağımsız literatürün başlangıç taraması olup arXiv'in tüm makalelerinin tüketici bir incelemesi değildir. Önceden kapsam dışına alınmış materyaller kullanılmamıştır.
+
+## Öncelik 1: Kuramsal tutarlılık ve geri etki
+
+| ID | Kaynak | UST entegrasyon görevi |
+|---|---|---|
+| gr-qc/9405057 | Donoghue, General relativity as an effective field theory | EFT operatör tabanı, güç sayımı ve düşük enerjili GR limitleri |
+| 1401.2026 | Hollands & Wald, Quantum fields in curved spacetime | Hadamard durum, renormalize stres tensörü, mikrolokal koşullar |
+| 0802.0658 | Hu & Verdaguer, Stochastic Gravity | Gürültü çekirdeği ve Einstein–Langevin geri etkisi |
+| gr-qc/0611051 | Verdaguer, Stochastic Gravity Beyond Semiclassical Gravity | Sonlu-N korelasyonları ve metrik dalgalanmaları |
+| 1810.07615 | Eichhorn, Asymptotically Safe Guide | RG ölçek akışı, yüksek-türev kuplajları |
+| 2212.07456 | Eichhorn & Schiffer, Asymptotic safety of gravity with matter | GR–QFT ortak RG sınırları |
+
+## Enflasyon, geometri ve kozmolojik gözlemler
+
+| ID | Kaynak | UST entegrasyon görevi |
+|---|---|---|
+| 0907.5424 | Baumann, TASI Lectures on Inflation | FLRW/ufuk, slow-roll, pertürbasyon spektrumları |
+| 0709.0293 | Cheung et al., EFT of Inflation | Arka plan bağımsız olmayan etkin operatör genişlemesi; sound speed |
+| 1807.06209 | Planck 2018 VI Cosmological Parameters | H0, Omega_m, sigma8 gözlemsel karşılaştırma |
+| 1807.06211 | Planck 2018 X Inflation | ns/r kısıtları |
+| 2503.14738 | DESI DR2 II Cosmological Constraints | BAO ve w0,wa veri analizi |
+| 2504.06118 | Dynamical Dark Energy in light of DESI DR2 | w(z) karşılaştırması (koşullu, veriye bağımlı) |
+| 1906.02552 | Planck 2018 VII Isotropy and Statistics | CMB multipol istatistiği |
+| 2506.22795 | Low multipole isotropy Planck PR4 | Quadrupole/octopole hizalanması; anomali testi |
+| 1502.01593 | Planck 2015 XVIII Background Geometry and Topology | Küresel topoloji, Bianchi, matched circles |
+| 1303.5090 | Planck Intermediate XIII Peculiar Velocities | Dark flow / kSZ karşılaştırması |
+| 0802.2962 | Davidson–Nardi–Nir, Leptogenesis | Baryon asimetrisi kinetik denklemleri |
+| 0903.4849 | Bergström, Dark Matter Candidates | Etkin parçacık karanlık madde modelleri |
+| 1502.05296 | Padilla, Cosmological Constant Problem | Vakum radyatif kararlılık / sequestering karşılaştırması |
+
+## Kütleçekim dalgaları ve kara delik
+
+| ID | Kaynak | UST entegrasyon görevi |
+|---|---|---|
+| 2212.06677 | Goldberger, EFT for Compact Binary Dynamics | İkili cisim ve dalgaformu EFT |
+| 1905.08255 | Penington, Entanglement Wedge Reconstruction | Kara delik bilgi paradoksu |
+| 1908.10996 | Almheiri et al., Page Curve | Island entropisi ve Page eğrisi |
+| 1911.12333 | Almheiri et al., Replica Wormholes | Replica kuantum entropisi |
+| 1408.3203 | Engelhardt & Wall, Quantum Extremal Surfaces | Genelleştirilmiş entropi, ufuk ve QES |
+
+## Denklem ve doğrulama planı
+
+1. Kaynak kimliği, yayın sürümü, DOI, metin ve türetim koşullarını sabitle.
+2. Her denklemin özgün alan, işaret, birim, sınırlama varsayımlarını çıkar.
+3. UST kovaryant eyleminde varsa karşılık terimini belirle; yoksa yeni ansatz diye etiketle, temel eyleme otomatik katma.
+4. 17-mod sayısal spektrumunu ve 4B momentum integrallerini ayrı ayrı hesapla.
+5. Bianchi kimliği, Ward/BRST, üniterlik, enerjinin boyutu, renormalizasyon ve PPN kısıtlarını test et.
+6. Ölçümden önce kestirim oluştur; Planck/DESI/GW/CMB/BH verisiyle bağıl hata ve olasılık testi uygula.
+
+## UST modelinin çalışma çekirdeği
+
+S = ∫ d⁴x √−g [ 1/2 F(Φ) R − M_P² Λ₀ + L_SM + L_17 + L_portal + L_HD + ... ]; F(Φ)=M_P² − (8/51) Φ²; Φ = Σ_A X_A/√17. 2PI/CTP etkin eylem Γ[g, X̄, G] üzerinden δΓ/δg=0, δΓ/δX̄=0, δΓ/δG=0 denklemleri, tanımlanan uygun renormalizasyon/ sınır şartları altında birlikte çözülecektir. Bu formül çalışma programı olup tüm-ölçek GR+QFT birleşim teoremi değildir.

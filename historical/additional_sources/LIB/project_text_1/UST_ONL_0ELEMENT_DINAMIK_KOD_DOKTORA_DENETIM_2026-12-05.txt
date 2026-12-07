@@ -1,0 +1,437 @@
+<PARSED TEXT FOR PAGE: 1 / 9>
+       UST–ONL–0.Element: Duruma Bağlı Kuantum
+        Koruma için Birleşik Matematiksel Denetim
+   Kaynak MASTER17, doğrusal olmayan Omnium integrali, değişken etkin
+                boyut ve gürültüye uyumlu kod seçimi
+
+                 Bağımsız matematiksel ve fiziksel model denetimi
+
+                                        5 Aralık 2026
+
+
+Araştırmanın gerçek kapsamı
+Bu çalışma önceki UST, ONL ve 0.Element kaynaklarının matematiksel yapılarıyla QEC literatü-
+ründe kullanılan CPTP kanallar, Knill–Laflamme, DFS, OQEC, AQEC/PQEC, Gaussian gürültü ve
+kontrol maliyeti kavramlarını birlikte test eder. 17 sayısı UST iç kaynak kuramında postülat
+olarak saklıdır; fiziksel kübit sayısı veya anlık çevre etkin boyutu 17’ye sabitlenmemiştir. Altın
+oran kullanılmaz. Daha önce iptal edilen spekülatif Floquet/gölge/üç nesil açıklaması yeniden
+eklenmez. UST tam 4B kütleçekim–QFT birleşiminin ispatı burada yapılmaz.
+Kaynak doğrulama durumu: Altın-oransız MASTER17 teknik raporu ve Python referansı;
+ONL/0.Element kaynak PDF ve LaTeX dosyaları; önceki 17-kübit 2.704 KL yeniden test
+programı; 11 akademik QEC PDF’i; 615 arXiv kayıt dizini ve önceki karşılaştırma raporları
+incelendi. 615 yayının tamamının teoremleri baştan ispatlanmış değildir; 615 kayıt,
+bibliyografik dizindir. Bu araştırmadaki yeni sayısal sonuçlar compute.py, adaptive_select.py,
+nonlinear_exact.py ile yeniden üretilebilir.
+
+
+Hesapların doğrulama özeti
+  • UST kaynak beş-mod kapanış kalanı: 6.902e-15.
+  • Yerel 𝑋𝑗4 teriminden gelen ilk Fourier modunun kübik kuvvetinde beş-mod dışı kareli norm
+    oranı: 0.100000.
+  • 17 kaynak kübit kodunun yeniden doğrulanan 52×52 Knill–Laflamme en büyük artığı:
+    1.9984014443×10⁻¹⁵.
+  • 17 modlu sıkıştırılmış ilk durumda anlık katılım boyutu: 3.056–11.325, termal denge kar-
+    şılığı 8.311.
+  • Doğrusal olmayan Omnium’un tam tek-değişkenli klasik altmodelinde 𝜆Ω = 10: var-
+    yans 0.121361, başlangıca göre azalma 54.83%.
+  • Aynı 𝑡 = 2.5, 𝜆Ω = 0 ve 25 çevre koşulunda bir fiziksel kübitli en iyi sabit politika puanı
+    0.784684, 20 kalibrasyonla üç eylemli değişken seçim (kalibrasyon maliyeti öncesinde)
+    0.813862.
+
+
+I. UST çekirdeği ve 17’nin üç farklı anlamı
+Kaynak matematiksel yapı:
+
+
+                         𝐿𝑁 = 2𝐼 − 𝑆 − 𝑆 𝑇 , 𝑜𝑁 = 𝑁 −1/2 (1, … , 1)𝑇 ,
+                                𝑁𝑏                                  2
+                       𝐵17 =       𝐿 + 𝜋𝑁𝑏 𝑊 ,         𝐾17 = 𝐼17 + 𝐵17 ,
+                               𝑇𝑂𝑚 17
+         √
+     3 − 3 0.0072973525693
+𝑁𝑏 =       −               = 0.633545340182, 𝑇𝑂𝑚 = 𝑒−2𝜋𝑁𝑏 (1−𝑁𝑏 ) = 0.232529134676.
+        2         17
+
+                                                1
+<PARSED TEXT FOR PAGE: 2 / 9>
+Bu bağıntılar bu çalışmada UST kaynak modelinin parametreleri, doğrulanmış evrensel
+doğa yasaları değil. 𝑊 ve birinci/ikinci harmonikler için tam tanım Python’da kaynak kodla
+eşleşir.
+Üç kavram kesinlikle ayrıdır:
+  1. 𝑁𝑈𝑆𝑇 = 17: kaynak iç kinematik alan/mod sayısı (model postülatı).
+  2. 𝑛𝑝ℎ𝑦𝑠 ∈ {1, 2, 3, 5, 17, …}: kuantum hesaplayıcının fiziksel kübit sayısı (mühendislik se-
+     çimi).
+  3. 𝐷𝑒𝑓𝑓 (𝑡): pozitif kovaryansın katılım boyutu; gerçek sayıdır, tamsayı olması gerekmez.
+Bu deneyde 𝑛𝑝ℎ𝑦𝑠 = 1 veya 2 seçilirken kaynak banyo 𝑁𝑈𝑆𝑇 = 17 tutulmuştur. 17-kübit kod
+geçmişte bağımsız olarak doğrulanmıştır ama güncel fiziksel stratejiye zorunlu koşul olarak
+alınmaz.
+
+
+II. Doğrusal ve doğrusal olmayan mod bağlanması
+Kaynağa göre 𝒦5 = span{𝑜, 𝑞1 , 𝑠1 , 𝑐2 , 𝑠2 } doğrusal 𝐵17 altında invarianttır:
+
+                                   ‖(𝐼 − 𝑃5 )𝐵17 𝑃5 ‖𝐹 = 6.9025𝑒 − 15.
+
+Ancak kaynaktaki 𝑉𝑋 = 𝜆𝑋 ∑𝑗 𝑋𝑗4 /4 terimi 𝑋𝑗3 kuvveti verir. İlk cos-harmoniğine ait 𝑞 için:
+
+
+                             3        3 cos 𝑥 + cos 3𝑥         ‖(𝐼 − 𝑃5 )𝑞 ∘3 ‖2   1
+                       cos       𝑥=                    ,             ∘3 2
+                                                                                 = .
+                                              4                    ‖𝑞 ‖           10
+0, ±1, ±2 Fourier mod kümesinin üçlü indeks konvolüsyonuyla kapanışında, birinci yinelemede
+13, ikinci yinelemede 17 Fourier indeksi erişilebilir hale gelir. Bu erişilebilirlik sonucudur;
+bütün modların aynı anda veya eşit güçle fiziksel uyarıldığını kanıtlamaz. Önceki beş-modlu
+doğrusal kapanışın doğrusal olmayan tam modele otomatik aktarılması hatalıdır.
+
+
+III. Doğrusal olmayan alanın varyasyonel ve termal çözümü
+Omnium aynı alanın izdüşümüdür; ikinci bir bağımsız alan sayılmaz:
+
+                                    1        𝜆         𝜆
+                   Ω = 𝑜𝑇 𝑋, 𝑉 (𝑋) = 𝑋 𝑇 𝐾𝑋 + 𝑋 ∑ 𝑋𝑗4 + Ω (𝑜𝑇 𝑋)4 .
+                                    2         4 𝑗       4
+
+                                 𝑋̈ + 𝐾𝑋 + 𝜆𝑋 𝑋 ∘3 + 𝜆Ω (𝑜𝑇 𝑋)3 𝑜 = 0.
+Birleşik Hartree–Gaussian test: 𝜆𝑋 = 0.1, 𝑇 = 0.65 (boyutsuz),
+
+
+                         𝐾𝑒𝑓𝑓 = 𝐾 + 3𝜆𝑋 diag(𝑄𝑗𝑗 ) + 3𝜆Ω (𝑜𝑇 𝑄𝑜)𝑜𝑜𝑇 ,
+                                      coth(𝜔𝑗 /2𝑇 )
+                   𝑄 = 𝑈 diag [                       ] 𝑈𝑇 ,       𝐾𝑒𝑓𝑓 𝑈 = 𝑈 diag(𝜔𝑗2 ).
+                                          2𝜔𝑗
+
+Öz-tutarlılık artığı en fazla 6 × 10−13 . Bu Gaussian yaklaşımıdır, tam kuartik kuantum alan
+çözümü değil.
+
+             lambda_Om           Hartree Var(Omega)            Etkin rank (termal)   İterasyon
+             0.0                 0.376245                      8.311                 44
+             1.0                 0.303246                      8.336                 43
+             3.0                 0.245997                      8.292                 44
+
+
+                                                        2
+<PARSED TEXT FOR PAGE: 3 / 9>
+            lambda_Om      Hartree Var(Omega)          Etkin rank (termal)      İterasyon
+            10.0           0.181121                    8.167                    44
+            30.0           0.131875                    8.018                    45
+
+
+Ek kesin doğrusal olmayan altproblem: Yerel 𝜆𝑋 terimi geçici olarak sıfıra konulduğunda,
+diğer 16 Gauss koordinatı analitik olarak elenir. 𝑣0 = 𝑇 𝑜𝑇 𝐾 −1 𝑜 ile:
+
+                                           1        𝑧2   𝜆 𝑧4
+                               𝑝𝜆 (𝑧) =      exp [−     − Ω ].
+                                          𝑍𝜆        2𝑣0   4𝑇
+                                            ∞         (unnorm)
+                                   2
+                                           ∫−∞ 𝑧 2 𝑝𝜆            (𝑧)𝑑𝑧
+                                ⟨Ω ⟩𝜆 =      ∞       (unnorm)
+                                                                         .
+                                            ∫−∞ 𝑝𝜆              (𝑧)𝑑𝑧
+
+Bu tam klasik Gibbs altmodeli için sayısal kuadraturdur, Hartree yaklaşımı değildir; GR+QFT
+alanının tam çözümü değildir.
+
+                    lambda_Om       Tam varyans         Azalma      Aşırı basıklık
+                    0               0.268656            0.00%       -0.0000
+                    1               0.216203            19.52%      -0.2850
+                    3               0.173292            35.50%      -0.4389
+                    10              0.121361            54.83%      -0.5804
+                    30              0.080663            69.98%      -0.6698
+
+
+
+
+                         Şekil 1: Doğrudan kuartik Omnium integrali
+
+Varyans azalması QEC mantıksal hatasına aynı yüzdeyle dönüşmez. Örneğin tam altmodelde
+𝜆Ω = 0 → 10 için tek-kübit ortalama sadakati 0.935607→0.945843 değişti; son değer labora-
+tuvar ölçümü değildir. Aynı altmodelde kuartik dağılımın basıklığı Gaussian’dan sapar; yalnız
+iki noktalı kovaryans, tüm yüksek momentli hata kanallarını tam temsil etmez.
+
+
+IV. Zamanla etkin mod sayısı ve kuantum durum bilgisi
+Pozitif konum kovaryansıyla:
+
+
+
+
+                                                 3
+<PARSED TEXT FOR PAGE: 4 / 9>
+                                         [Tr 𝑄𝑋 (𝑡)]2
+                            𝐷𝑒𝑓𝑓 (𝑡) =                , 1 ≤ 𝐷𝑒𝑓𝑓 ≤ 17.
+                                         Tr[𝑄𝑋 (𝑡)2 ]
+
+Denge durumunda 𝑄𝑋 zamana göre değişmez. Bunun yerine fiziksel Gauss belirsiz-
+lik bağıntısı 𝑄𝑗 𝑃𝑗 ≥ 1/4 sağlanmış başlangıç sıkıştırmasını 𝑟𝑗 = 0.90 cos(2𝜋𝑗/17) +
+0.20 sin(4𝜋𝑗/17) seçtik. Her özmod için
+
+                       𝜈𝑗 −2𝑟
+            𝑄𝑗 (𝑡) =      [𝑒 𝑗 cos2 (𝜔𝑗 𝑡) + 𝑒2𝑟𝑗 sin2 (𝜔𝑗 𝑡)] , 𝜈𝑗 = 12 coth(𝜔𝑗 /2𝑇 ).
+                       𝜔𝑗
+
+               lambda_Om        En düşük D_eff    En yüksek D_eff     Denge D_eff
+               0.0              3.056             11.325              8.311
+               10.0             2.723             11.164              8.167
+
+
+
+
+                           Şekil 2: Zamana bağlı etkin banyo boyutu
+
+Burada etkin rank banyo konum kovaryansına aittir; korunacak bilinmeyen mantıksal süperpo-
+zisyonun ölçülmesi anlamına gelmez. Başka bir dolanıklık ölçütü exp 𝑆(𝜌𝐴 ) ile karıştırılmaz.
+Bu örnek UST’nin sabit 17 iç modunu koruyarak değişken etkin boyut üretmektedir.
+
+
+V. UST banyosundan kuantum gürültü kanalına
+Önceki kaynaklarda belirlenmemiş açık test varsayımı:
+
+
+              ℏ 2
+        𝐻𝑖𝑛𝑡 = ∑ 𝑍𝑖 𝑔 𝑣𝑖 (𝜃)𝑇 𝑋, 𝑣1 ∝ 𝑒0 + 0.2𝑜, 𝑣2 ∝ cos 𝜃𝑒0 + sin 𝜃𝑒5 + 0.2𝑜.
+              2 𝑖=1
+
+Vektörler birim normlu. Çevrenin kuplaj açısının 𝜃 değişmesi UST’den zorunlu türetilen
+doğa hareketi değil, farklı mikroskobik kontrol/çevre koşullarının modellemesidir. 𝑔 = 1.15,
+𝑇 = 0.65 boyutsuz.
+Harmonik modların faz integralleri için:
+
+                                             𝑡
+                           𝜑𝑖 (𝑡) = 𝑔 ∫ 𝑣𝑖𝑇 𝑋(𝑠)𝑑𝑠,       Σ𝑖𝑗 = ⟨𝜑𝑖 𝜑𝑗 ⟩.
+                                         0
+
+                                                 4
+<PARSED TEXT FOR PAGE: 5 / 9>
+İlk kuantum Gaussian kovaryanslarının simetrize edilmiş kısmından hesaplanan klasik Gaus-
+sian faz-kanalı temsili:
+
+
+                                  𝜈𝑗 −2𝑟
+              Σ = 𝑔2 𝑉 𝑈 diag [       (𝑒 𝑗 sin2 𝜔𝑗 𝑡 + 𝑒2𝑟𝑗 (1 − cos 𝜔𝑗 𝑡)2 )] 𝑈 𝑇 𝑉 𝑇 .
+                                  𝜔𝑗3
+
+Bu kovaryans pozitiftir. Rastgele üniter ℰ(𝜌) = 𝔼𝜑 [𝑒−𝑖 ∑ 𝑍𝑖 𝜑𝑖 /2 𝜌 𝑒𝑖 ∑ 𝑍𝑖 𝜑𝑖 /2 ] CPTP’dir. Ancak
+tam kuantize edilmiş dinamik banyodan gelebilecek indüklenmiş koherent 𝑍𝑍 fazı ve ortam
+geri-etkisi ayrıca dahil edilmemiştir.
+
+
+VI. Süperpozisyonu ve referansla dolanıklığı birlikte ko-
+ruma
+Bilinmeyen mantıksal kübit iki farklı fiziksel 2-kübit koduna gömülebilir:
+
+
+                      𝒞𝑜𝑑𝑑 = span{|01⟩, |10⟩}, 𝒞𝑒𝑣𝑒𝑛 = span{|00⟩, |11⟩}.
+𝐴 = Σ11 + Σ22 , 𝑐 = Σ12 için aynı kanalda mantıksal entanglement fidelity:
+
+                                 1 + 𝑒−(𝐴−2𝑐)/2        1 + 𝑒−(𝐴+2𝑐)/2
+                          𝐹𝑜 =                  , 𝐹𝑒 =                .
+                                       2                     2
+
+                                                                  1 + 𝑒−𝐴/2+|𝑐|
+                      𝐹𝑜 − 𝐹𝑒 = 𝑒−𝐴/2 sinh 𝑐 ,          𝐹𝑏𝑒𝑠𝑡 =                 .
+                                                                        2
+
+Seçim kuralı: 𝑐 > 0 için odd, 𝑐 < 0 için even. Bu bilinen kolektif dephasing/DFS ge-
+ometrisinin hesaplanmış sonucu; ONL’ye ait bağımsız bir kuantum teoremi değildir. Aynı
+kanalın Choi matrisi pozitiftir; örnek kovaryans Σ = ( .4 .3
+                                                       .3 .4 ) için Choi en küçük özdeğeri sıfır,
+𝐹𝑜 = 0.9524187, 𝐹𝑒 = 0.7482927. Bunlar herhangi bir bilinmeyen mantıksal süperpozisyon ve
+referans dolanıklığının mantıksal kanal sadakatini sınar; ayrı bir kopya-yasa ihlali yoktur.
+Çevresel koşul 𝜃 farklılaşıp 𝑐 işaret değiştirdiğinde, sabit kodun optimumu da değişebilir. Tam
+cebirsel avantaj:
+
+                                                1
+            𝔼[max(𝐹𝑜 , 𝐹𝑒 )] − max(𝔼𝐹𝑜 , 𝔼𝐹𝑒 ) = (𝔼|𝐹𝑜 − 𝐹𝑒 | − |𝔼(𝐹𝑜 − 𝐹𝑒 )|) ≥ 0.
+                                                2
+Katı üstünlük, optimum kodun çevre koşulları arasında değişmesi ve değişim maliyetinin kü-
+çük olması halinde çıkar. Bilinmeyen mantıksal durumun doğrudan ölçülmesine gerek yoktur;
+yalnızca çevre/syndrome istatistiği gözlenir.
+
+                                  En iyi sabit        Uyarlanmış       Uyarlanmanın
+lambda_Om        Tek kübit F_e    2-kübit             2-kübit          kazancı      Etkin rank
+0                0.784684         0.685803            0.755381         0.069578            8.001
+1                0.815643         0.699296            0.784384         0.085088            6.872
+10               0.837526         0.713878            0.815963         0.102086            6.336
+
+
+Önemli karşı sonuç: Bu örneklerin bazılarında tek fiziksel kübit, en iyi iki-kübit kodun
+ortalama sadakatini aşar. Bu nedenle her koşulda daha fazla kübit kullanmak doğru değildir.
+
+
+
+
+                                                  5
+<PARSED TEXT FOR PAGE: 6 / 9>
+                      Şekil 3: Kodların çevresel kuplaj yönüne duyarlılığı
+
+VII. Kaynak maliyetiyle 1/2 kübit seçim kararı
+Çevre koşulundan önce veya yeni bir bellek periyodunun başlangıcında şu üç seçenekten biri
+seçilir: tek fiziksel kübit; odd iki-kübit; even iki-kübit. Bir kontrol eylemini sonradan değiştir-
+mek için fiziksel kapı hataları vardır; burada soyut cezalandırma 𝑐𝑔𝑎𝑡𝑒 = 0.002, ikinci kübit
+cezası 𝑐𝑝ℎ𝑦𝑠 = 0.020 olarak seçilmiştir. Bunlar donanım watt/joule değerleri değil, boyutsuz
+karşılaştırma maliyetleridir.
+
+
+              𝐽1 = 𝐹1 ,      𝐽𝑜 = 𝐹𝑜 − 𝑐𝑔𝑎𝑡𝑒 − 𝑐𝑝ℎ𝑦𝑠 , 𝐽𝑒 = 𝐹𝑒 − 𝑐𝑔𝑎𝑡𝑒 − 𝑐𝑝ℎ𝑦𝑠 .
+                                  𝑎∗ (Σ) = arg max 𝐽𝑎 (Σ).
+                                                𝑎∈{1,𝑜,𝑒}
+
+𝜆Ω = 0, 𝑡 = 2.5, 25 ortam koşulu:
+  • En iyi tek sabit mimarinin ortalama puanı 0.784684.
+  • Kusursuz çevre bilgisiyle üç seçenekten seçim 0.819066 (mutlak +0.034383).
+  • 25 koşulun %64’ünde tek kübit, %24’ünde odd iki-kübit, %12’sinde even iki-kübit
+    seçiliyor.
+Bir depolama periyodunun kalibrasyon ve veri saklama aşamalarında banyo kovaryansının sa-
+bit kalabildiği varsayılmıştır. Eş-bütçeli sensör kalibrasyonu, mantıksal durumu ölçmeden 𝑀
+bağımsız çevre örneğiyle kovaryans kestiriyor. Bağımsız sensör Gauss gürültüsünün standart
+sapması 0.18. ONL’nin (−0, Ω0 , +0) merkez etiketleri bu üç klasik karara atanabilir; bu atama
+fiziksel üç seviyeli qutrit değildir.
+
+Kalibrasyon M             Maliyet öncesi J          0.0004 M cezasıyla J   Tek-kübit seçimi
+5                         0.790795                  0.788795               55.2%
+10                        0.807130                  0.803130               60.6%
+20                        0.813862                  0.805862               62.6%
+50                        0.817236                  0.797236               63.5%
+100                       0.818127                  0.778127               63.7%
+
+
+
+
+                                                6
+<PARSED TEXT FOR PAGE: 7 / 9>
+VIII. 17 zorunlu fiziksel kübit değildir: boyut ablasyonu
+UST parametreleri 𝑁𝑏 , 𝐶𝑐𝑏 , 𝑇𝑂𝑚 17 referans değerlerinde sabit tutularak, yalnız ortamın
+karşı-olgusal düğüm sayısı 𝑁 değiştirildi. Bu işlem 𝑁 ≠ 17 için ‘UST postulatının doğrulanması’
+değil, karşılaştırmalı kontrol modelidir.
+
+                                                             En iyi iki-kübit
+N ortam             D_eff squeezed    D_eff thermal          F_e                Tek-kübit F_e
+5                   2.50              2.12                   0.8359             0.6229
+7                   3.96              3.35                   0.7976             0.7687
+11                  6.70              5.77                   0.8410             0.8728
+15                  9.21              7.46                   0.7868             0.7632
+16                  8.72              7.88                   0.7864             0.7727
+17                  8.00              8.31                   0.7857             0.7847
+18                  9.30              8.75                   0.7858             0.7984
+19                  10.16             9.20                   0.7873             0.8129
+23                  9.24              11.04                  0.7994             0.8569
+31                  14.88             14.85                  0.7500             0.8355
+
+
+
+
+                        Şekil 5: Kaynak ortam düğüm sayısı ablasyonu
+
+Seçilmiş koşullarda 𝑁 = 17 özel ve kararlı bir mühendislik maksimumu oluşturmuyor. Bu
+gözlem, 17’nin kuram içi postülatını reddetmez; donanım kübit sayısına otomatik eşlemenin
+gereksiz olduğunu gösterir.
+
+
+IX. Önceki QEC hesaplarıyla teknik uzlaştırma
+
+Önceki denetim                  Bugün geçerli kalan sonuç          Yeni hesapla bağlantısı
+
+17-kübit 2.704 KL               ‖𝑃 𝐸𝑎† 𝐸𝑏 𝑃 − 𝑐𝑎𝑏 𝑃 ‖𝑚𝑎𝑥 =          Fiziksel 𝑛 = 17 kodu geçerli
+                                1.9984 × 10−15                      bir özel seçenek; yeni
+                                                                    𝑛 = 1/2 seçeneklerine
+                                                                    zorunlu değil
+Blok-kolektif DFS               (∑ 𝑍𝑗 )𝑃 = 3𝑃                       Tam ortak kuplaj mantıksal
+                                                                    skaler; yeni korelasyonlu
+                                                                    gürültüye göre kod seçimi
+                                                                    aynı fikrin daha küçük özel
+                                                                    örneği
+
+
+                                              7
+<PARSED TEXT FOR PAGE: 8 / 9>
+Önceki denetim                     Bugün geçerli kalan sonuç          Yeni hesapla bağlantısı
+Fiziksel asimetri                  Düzeltilebilir altuzay dışı 𝑑4     DFS ile gerçek kuplajın
+                                   katkısı                            farklılaşması korunmayı
+                                                                      bozar
+Üç seviyeli Lambda karanlık        dim ℋ𝐷 = 1                         Tek karanlık durum
+durum                                                                 mantıksal kübit değil;
+                                                                      yardımcı reset olabilir
+ONL üçlü sendrom                   Uygun sensörle Bayes               Bu çalışmada kod seçimi,
+                                   düzeyinde karar yararı             ölçüm maliyeti ve kalibrasyon
+                                                                      sayısı eklendi
+PQEC iki kopya                     𝜌2 / Tr 𝜌2 sanal sonuç ile         Ayrı yöntem, birleşik kod
+                                   koşullu fiziksel SWAP çıktısı      seçimi sadakatine toplama
+                                   aynı değil                         yapılmamalı
+Kapı-hatalı önceki devre           Bazı çalışma noktalarında          Bu çalışmada ek kapı cezası
+                                   QEC devresi kodsuzdan daha         yalnız soyut kalem; kesin FT
+                                   kötü                               eşiği ispatlanmadı
+UST EFT / GR+QFT                   17-mod sonlu model                 𝑔, 𝑣𝑖 (𝜃) fiziksel kuplajları ilk
+                                   GR+QFT’nin kanıtlanmış             ilkelerden çıkarılmadı
+                                   evrensel birleştirmesi
+                                   değildir
+
+
+Bu tablo farklı önceki örneklerin yüzdelerini toplamaz; farklı fiziksel kanallardan gelen oran-
+ların toplanması yanlıştır.
+
+
+X. Sınanabilir tasarım koşulu, enerji ve yeni araştırma ka-
+rarı
+Bir kontrol algoritması için geçerli performans ölçütü örneğin:
+
+
+                     min [1 − 𝐹𝑒 (𝑇 ) + 𝜆𝑄 𝑄ℎ𝑒𝑎𝑡 + 𝜆𝐸 𝐸𝑐𝑜𝑛𝑡𝑟𝑜𝑙 + 𝜆𝐾 𝑛𝑝ℎ𝑦𝑠 ]
+                    𝒞,ℛ,𝜅
+
+olabilir. Burada 𝜆 katsayılarının birimi fiziksel büyüklüklere uygun olmalıdır. 20 mK’da tek
+klasik bit silme için termodinamik alt sınır 𝑘𝐵 𝑇 ln 2 = 1.91399𝑒 − 25 J/bit’tir. Gerçek kriyojenik
+kontrol gücü, yardımcı reset ısısı, sızıntı ve kapı hataları bu ideal alt sınırdan bulunamaz.
+Yeni olası mimari: Yalnız çevre kovaryansından yararlanıp kodu önceden seçen çok-ölçekli
+koruma katmanı. Kod uzayı değiştirilecekse birimsel kod taşıma 𝑈𝑒𝑛𝑐 (𝑡) ve zaman bağımlı pro-
+                               †
+jektör için 𝑃 (𝑡) = 𝑈𝑒𝑛𝑐 (𝑡)𝑃0 𝑈𝑒𝑛𝑐 (𝑡) tanımlanmalı. Mantıksal durumu bilinmiyor diye doğrudan
+ölçmek yasaktır. Ara zamanda Hamiltonyen, 𝐻𝑐𝑑 = 𝑖ℏ[𝑃 ̇ , 𝑃 ] gibi paralel-taşıma terimleriyle
+(tanım/kontrol koşullarına göre) ele alınabilir; bu terim de gerçek donanımda maliyetlidir.
+Yeniden ispatlanması gereken tek zincir:
+
+
+ 𝑆𝑈𝑆𝑇     ⟶      𝐻𝑖𝑛𝑡
+                  cihaz
+                           ⟶    𝐶𝑖𝑗 (𝑡, 𝑠)   ⟶     ℰ𝑡   ⟶       (𝒞(𝑡), ℛ𝑡 )   ⟶     𝐹𝑒 , 𝑄ℎ𝑒𝑎𝑡 , 𝑃𝐿 .
+
+Bilimsel sonuç: Bu turda yeni türetilen doğrusal olmayan Fourier-kuplajı, etkin boyutun deği-
+şimi, klasik kuartik Omnium integrali, korelasyon işaretine göre kod seçimi ve maliyet-optimal
+kalibrasyon matematiksel olarak destekleniyor. Bunlar varsayımsal ve boyutsuz bir kaynak
+çevre üzerinde çalışıyor; ONL–0.Element–UST kaynaklı evrensel, üstün veya deneysel bir QEC
+teknolojisi kanıtlanmış değildir. 17’nin fiziksel cihazda sabitlenmesine gerek olmadığı hipotezi
+bu altmodel içinde tutarlıdır.
+
+
+
+
+                                                  8
+<PARSED TEXT FOR PAGE: 9 / 9>
+XI. Kullanılan literatür ve kaynakların konumu
+Kaynak eserler: UST_MASTER17_ALTIN_ORANSIZ_TEKNIK_RAPOR.md ve paket içi ust17_altin_oransiz.py;
+ONL_Omnium_EN.pdf, ONL_Research_TR.pdf; UST_ONL_QEC_2026_12_05_EKLEMELER_BAGIMSIZ_DENETIM.py;
+11 PDF QEC korpusu (Leung–Nielsen–Chuang–Yamamoto yaklaşık QEC; Paz–Zurek sürekli
+QEC; Kribs–Laflamme–Poulin OQEC; Ekert–Macchiavello QEC; Cory ve arkadaşları deney;
+Terhal QEC bellek; Bény–Kempf–Kribs sınırsız boyutlar; Raghoonanan–Byrnes 2026 PQEC;
+Brun 2019 derlemesi; Rayan diyagramatik QEC; genel OQEC). ArXiv 615 kayıt taraması ise
+bibliyografik indeks düzeyindedir.
+Güncel bilimsel karşılaştırmalar (bağımsız literatür, modelin kaynağı değil):
+  • 2025, Quantum error correction of qudits beyond break-even, Nature, https://www.nature.com/articles
+    025-08899-y
+  • 2026, Reinforcement learning control of quantum error correction, Nature, https://www.nature.com/ar
+    026-10759-2
+  • 2026, Adaptive Estimation of Drifting Noise in Quantum Error Correction, PRX Quantum,
+    https://journals.aps.org/prxquantum/abstract/10.1103/z1hc-nqw5
+  • 2026, Optimizing continuous-time quantum error correction for Markovian and non-
+    Markovian noise models, arXiv:2506.21707v3, https://arxiv.org/abs/2506.21707
+Yeniden üretilebilirlik: compute.py kaynak-𝐵1 7, 𝐾1 7, Hartree ve dinamik kovaryans;
+adaptive_select.py ONL üç eylemli kalibrasyon ve maliyet; nonlinear_exact.py tam 1D kuartik
+Gibbs integrali; results.json, adaptive_resource_summary.json, quartic_exact_results.json
+bütün sayısal sonuçları içerir. Tam kaynak 17-kübit KL doğrulama programı önceki paketlerde
+saklıdır; bu turda tekrar çalıştırılarak artığı doğrulanmıştır.
+
+
+
+
+                                               9

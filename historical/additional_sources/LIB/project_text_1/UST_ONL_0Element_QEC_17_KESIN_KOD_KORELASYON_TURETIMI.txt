@@ -1,0 +1,154 @@
+# UST + ONL + 0.Element — 17 fiziksel kübitte tam hata koşulu ve fiziksel gürültü korelasyonu
+
+**Tarih:** 5 Aralık 2026  
+**Kapsam:** Yeni bir matematiksel kod inşası, kaynak UST 17-modlu spektrumu, 0.Element etkisel doğrusal ve kuartik alanı, ONL'nin üç eylemli gözlem politikası, kesin Knill–Laflamme doğrulaması. Sayılar **boyutsuz koşullu model** içindir.
+
+## Kesin sonuç
+
+17 fiziksel kübitin *tamamını* kullanan, beş alt bloğa dağılan ve tek mantıksal kübit taşıyan iki boyutlu bir kod kuruldu. Kod, tüm **tek fiziksel kübit Pauli hatalarını** tam düzeltebilir ve her alt blok içindeki **ortak Z-faz gürültüsüne** karşı **dekoheranssız altuzaydır**. Bu ikinci sonuç, çevrenin 17 UST modundan gelmesi, 0.Element alanının kübik olması ya da çevrenin zamansal hafıza taşımasıyla değişmez; korunan simetri koşuluna dayanır.
+
+### Kod inşası
+
+Dış kod: jeneratörleri `XZZXI, IXZZX, XIXZZ, ZXIXZ` olan standart `[[5,1,3]]` stabilizer kodu. Dış kodun her bir fiziksel konumu aşağıdaki iç blok isometrisi ile değiştirilir:
+
+- İlk üç blokta üçer fiziksel kübit, bir uyarılmalı iç kod:
+  \(|0\rangle_3=(|100\rangle+|010\rangle+|001\rangle)/\sqrt3\),
+  \(|1\rangle_3=(|100\rangle+|010\rangle-2|001\rangle)/\sqrt6\).
+- Son iki blokta dörder fiziksel kübit, iki uyarılmalı iç kod:
+  \(|0\rangle_4=(|1100\rangle+|0011\rangle)/\sqrt2\),
+  \(|1\rangle_4=(|1010\rangle+|0101\rangle)/\sqrt2\).
+
+Toplam `3+3+3+4+4 = 17`; her fiziksel bölgenin uyarılma olasılığı 0 ile 1 arasındadır. Toplam uyarılma sayısı **7**, dolayısıyla \(\sum_{j=1}^{17} Z_j\) özdeğeri **3**'tür. Tek mantıksal kübit taşır, 17 fiziksel kübitlik kodun donanım üstünlüğü iddia edilmez.
+
+### Fiziksel koruma teoremi
+
+\(A_b=\sum_{j\in b}Z_j\), \(b=1,\dots,5\) ve çevre operatörleri \(\mathcal B_b(t)\) olsun:
+
+\[
+H_{\mathrm{int}}(t)=\sum_{b=1}^5 A_b\otimes\mathcal B_b(t).
+\]
+
+Kod altuzayında \(A_bP=a_bP\) ve \((a_1,\ldots,a_5)=(1,1,1,0,0)\). Böylece
+
+\[
+H_{\mathrm{int}}(t)P=P\otimes\bigl(\mathcal B_1+\mathcal B_2+\mathcal B_3\bigr).
+\]
+
+Etkileşim kodlanmış mantıksal durumu ayırt edemez ve çevreye mantıksal durum hakkında bilgi aktaramaz. Kod koruma özelliği, **tüm bloklarda eşit gürültü gerektirmez**: her blok içinde ortak kuplaj yeterlidir. Genel çevre dinamiği ve 0.Element'in kuartik potansiyeli bu sonuçta serbesttir. Kod dışına taşıyan diğer kuplajlar dahil edilirse sonuç geçerli olmaz.
+
+### Knill–Laflamme denetimi
+
+52 operatör \(\mathcal E=\{I,X_j,Y_j,Z_j:j=1,\ldots,17\}\); bütün \(52^2=2704\) çift için
+
+\[
+\max_{a,b}\bigl\|PE_a^\dagger E_b P-c_{ab}P\bigr\|_{\max}
+=1.99840144\times10^{-15}.
+\]
+
+Tüm tek konumlu Pauli hataları seçilmiş ideal kod ve geri-kazanım çerçevesinde düzeltilebilirdir. Yerel hatanın **QEC çevrimlerinin ortasında**, devam eden bath–data etkileşimi altında oluştuğu ve hataya dayanıklı kapıların kullanıldığı daha güçlü devre-düzeyi iddia bu ispatın kapsamı değildir.
+
+## 17 UST modundan çevre modeli
+
+Kaynak UST 17 çevrimsel Laplasyeni \(L_{17}\) ve dondurulmuş iç mod matrisi:
+
+\[
+B_{17}=\frac{N_b}{T_{Om}}L_{17}+\pi N_bW_0,
+\quad N_b=0.63354534018,\quad T_{Om}=0.23252913468.
+\]
+
+\(K=I_{17}+B_{17}^2\), \(o=(1,\ldots,1)/\sqrt{17}\), \(\Omega=o^TX\). Tek fiziksel Omnium alanını iki kez saymadan örnek çevre enerjisi:
+
+\[
+H_E=\tfrac12\Pi^T\Pi+\tfrac12X^TKX+
+\tfrac{\lambda_X}{4}\sum X_j^4+
+\tfrac{\lambda_\Omega}{4}(o^TX)^4.
+\]
+
+Bu ikinci kuartik terim 0.Element'ten UST'ye eklenen **açık test kuplajıdır**; kaynaktan çıkan zorunlu gözlemsel sabit değildir.
+
+Pozitif kütle karesi özdeğer aralığı: \(\lambda(K)\in[1.1354021206,117.7600541920]\).
+
+Serbest, klasik termal Gaussian başlangıçlarda:
+
+\[
+\mathrm{Var}\bigl(\int_0^t\Omega(s)ds\bigr)=
+T\sum_a\frac{|o\cdot v_a|^2}{\omega_a^4}\,[2(1-\cos\omega_at)].
+\]
+
+\(T=0.3,t=3,g=0.8\) için \(\mathrm{Var}=0.1748905169\). Tek, korunmasız \(|+\rangle\) durumu için sadakat \(F=(1+e^{-2g^2\mathrm{Var}})/2=0.8997135785\). **İdeal 17-site blok-kolektif kod sadakati =1** (simetri teoremi).
+
+1800 başlangıç örneğiyle Verlet integrasyonu (\(\Delta t=0.001\)):
+
+| Çevre potansiyeli | Kodlanmamış süperpozisyon sadakati | İdeal DFS kodu | Maksimum göreli enerji farkı |
+|---|---:|---:|---:|
+| \(\lambda_X=0,\lambda_\Omega=0\) | \(0.899010\pm0.003068\) | 1 | \(1.344\times10^{-5}\) |
+| \(\lambda_X=0.1,\lambda_\Omega=10\) | \(0.979121\pm0.000685\) | 1 | \(1.344\times10^{-5}\) |
+
+Nonlineerlik korunmasız hali bu parametrelerde iyileştiriyor; fakat ideal DFS kodun koruma mekanizması kuartik katsayıdan bağımsızdır.
+
+## Korunmayı bozan fiziksel asimetri ve kesin integral
+
+Blok içinde kuplajlar aynı değilse \(J^b_z\) artık sadece skaler değildir. Dış kodda kalan eşdeğer rastgele mantıksal Z-rotasyonu için \(A=\int\Omega dt\sim N(0,v)\), \(v=0.1748905169\), asimetri \(d=\delta g\) alınır.
+
+Koşullu Pauli-twirled hata olasılığı \(q(A)=\sin^2(dA)\). Beş blok aynı \(A\) ile sürüldüğünde hata olayları **koşullu bağımsız ama marjinalde korelasyonludur**. İdeal **Z-only** sendrom için her hata deseni ve komplemanı aynı sendromu verir; tüm test edilen \(d\) değerlerinde optimal karar düşük ağırlıklı deseni seçer. Sonuç:
+
+\[
+P_L^{(Z)}=\int\frac{e^{-a^2/(2v)}}{\sqrt{2\pi v}}
+\left[10q(a)^3(1-q(a))^2+5q(a)^4(1-q(a))+q(a)^5\right]da.
+\]
+
+| Asimetri \(d\) | Gerçek korelasyonlu \(P_L^{(Z)}\) | Bağımsız varsayım | Gerçek / bağımsız |
+|---:|---:|---:|---:|
+| 0 | 0 | 0 | — |
+| 0.05 | 1.2442e-8 | 8.3419e-10 | 14.92× |
+| 0.10 | 7.7831e-7 | 5.3074e-8 | 14.66× |
+| 0.20 | 4.5524e-5 | 3.3177e-6 | 13.72× |
+| 0.40 | 2.0751e-3 | 1.9341e-4 | 10.73× |
+
+Bu sayılar **ideal Z-only, Pauli-twirled, kusursuz sendrom ölçümlü** altproblem içindir; genel Pauli ve devre düzeyine doğrudan taşınmaz. Tam kuantum kohorensli korelasyon ve cihaz gürültüsü ayrıca modellenmelidir.
+
+## ONL: Kaynak Sayısının karar eşiği olarak türetimi
+
+Hata olayı \(D=1\) için önsel, fiziksel \(d=0.2\) modelinden \(p=0.0069469094\). Varsayılan ikinci sensör \(Y|D=s\sim N((2s-1)\mu,1)\), \(\mu=1.5\); ek gözlem maliyeti \(c=0.0005\) (yanlış karar maliyeti=1).
+
+Gözlemden sonraki posterior odds:
+
+\[
+\operatorname{logit}p(Y)=\operatorname{logit}p+2\mu Y.
+\]
+
+Dolayısıyla ONL'nin koşula bağlı **Kaynak Sayısı / karar merkezi**:
+
+\[
+N_s=\frac{1}{2\mu}\ln\frac{1-p}{p}=1.654162419.
+\]
+
+Üç eylemli kural \(-0\): hata yok, \(\Omega_0\): ek ölçüm, \(+0\): hata var. Bir defa ikinci ölçüme izin verilen tam Bayes risk optimizasyonu:
+
+\[
+Q(Y)=\begin{cases}
+-0,&Y<-0.359728246,\\
+\Omega_0,&-0.359728246\le Y\le3.668053083,\\
++0,&Y>3.668053083.
+\end{cases}
+\]
+
+ONL merkez \((a+b)/2=N_s\) ve genişlik \((b-a)/2=2.013890665\). Tek ölçüm karar riski **0.004698223**; ek ölçüm maliyeti dahil uyarlanabilir üç-eylemli risk **0.001776155**; **%62.195 göreli karar-riski azalması**. Yalnız **%13.2827** örnekte ikinci ölçüm istenir, beklenen ölçüm sayısı **1.132827**.
+
+**Önemli:** Bu ayrı bir *hata olayını sınıflandırma* problemidir; doğrudan QEC mantıksal hata yüzdesi değildir. Üç eylemli politika klasik ardışık Bayes karar teorisinin kesin çözümüdür. ONL terminolojisi bu kararı yapılandırır, terminolojiye tek başına yeni fizik atfedilmez. Gözlem sinyalinin \(\mu\) değeri deneyle türetilmemiş test parametresidir.
+
+## Net hüküm
+
+1. **Tam matematiksel başarı:** 17 sitenin tamamını kullanan bir [[17,1,≥3]] kodu (alt aile), tüm tek-site Pauli hatalarına karşı KL ile doğrulandı; blokwise kolektif faz alanına karşı tam DFS özelliği ispatlandı.
+2. **Fiziksel başarısızlık koşulu bulundu:** Her blokta kuplaj simetrisi bozulduğunda hata oluşur. Bir ortak 17-modlu Gauss alanı, bağımsızlık varsayımına göre 13.72 kat fazla mantıksal hata üretebilir.
+3. **ONL uygulaması hesaplandı:** Hata sınıflandırmasında ikinci ölçüme koşullu karar, verilen maliyet ve gözlem varsayımları altında %62.2 Bayes risk azaltır.
+4. **Genel QEC veya donanım çözümü değil:** 17-modlu çevre modeli, 0.Element–kübit kuplajı, sensör duyarlılığı, kuantum kapıları ve çoklu QEC çevrimlerinin fiziksel doğrulaması eksik. Kodun blok kolektif kuplajlarını gerçekleştirmek ve hataya dayanıklı işlemler kanıtlamak ayrıca gereklidir. Kod, bilinen 5-qubit kod/DFS öğelerinden **yeni inşa** edildi; literatüre karşı yeniliği ayrıca ispatlanmadı.
+
+## Tekrar üretim
+
+- `UST_ONL_QEC_17_TAM_ETKIN_KOD.py`: 17-site tam KL matris testi.
+- `UST_ONL_QEC_17_DFS_KL.py`: referans 17-mode çevre spektrumu ve ilk 3-eylem Bayes denetimi.
+- `UST_ONL_QEC_17_OMNIUM_ALAN_DINAMIGI.py`: serbest ve doğrusal-olmayan alan ODE, örnekleme ve enerji kontrolü.
+- `UST_ONL_QEC_17_ASIMETRI_ONL.py`: korelasyonlu Z-only ideal kod hesabı ve ONL eşik türetimi.
+
+Bütün girişler boyutsuzdur. Kullanıcıdan yeni girdi istemeden yeniden üretilebilir; sayıların fiziksel ölçüm olmadığı ayrıca belirtilmiştir.

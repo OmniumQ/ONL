@@ -1,0 +1,74 @@
+# UST–ONL–0.Element–QEC: yeni adaptif pompalama metninin hesaplamalı denetimi
+Tarih: 5 Aralık 2026. Yeni girdi: `Yapıştırılan metin(20261205-100630).txt`. Önceki girdi: `Yapıştırılan metin(20261205-100307).txt`. Kaynaklar: ONL/0.Element, MASTER17, önceki 17-kübit ve 11 QEC makalesi. Hesap kodu: `qec_yeni_metnin_bagimsiz_deneti.py`; çıktılar: `QEC_BUTUNLESIK_BAGIMSIZ_YENI_HESAPLAR_2026-12-05.json`.
+
+## 1. Net değerlendirme
+- **Uygulanabilir yenilik adayı:** sendromla koşullu \(\kappa_t\), sıcaklık ve korelasyon kestirimi, seçilmiş hata kanalı için tam/approx recovery, enerji ve hız maliyeti altında optimal kontrol.
+- **Yenilik olarak henüz gösterilmeyen:** üçlü ONL etiketinin analog bilgiden daha yüksek bilgi üretmesi; 0.Element fiziksel alanının laboratuvarda varlığı; UST'nin 17 iç modunun fiziksel 17 qubit'e otomatik eşlenmesi; UST sabitinin evrensel süperiletken sürücü hızı oluşturması.
+- **Temel engel:** üç seviyeli karanlık mod tek boyutludur, tüm bilinmeyen mantıksal durumları tek başına koruyamaz. Dört-kübitli yalnız parity pumping genel kuantum recovery değildir. \([P,E_a^\dag E_b]=0\) tek başına kod için KL yerine geçmez.
+
+## 2. Analitik önkoşullar
+\(\mathcal E(\rho)=\sum_a E_a\rho E_a^\dagger\), \(\sum_a E_a^\dagger E_a=I\). DFS / OQEC için \(PE_a^\dagger E_bP=M_{ab}\otimes I_L\); tam altuzay kodunda \(PE_a^\dagger E_bP=c_{ab}P\). ONL üçlü karar \(Q(Y)\), ancak ham \(Y\) içindeki bilgiyi yeniden adlandırır: \(I(L;Q(Y))\le I(L;Y)\). Gerçek ölçüm ancak \(\{M_s\}\) ile ve \(\sum M_s^\dagger M_s=I\) şartında kurulur. Mantıksal bilgiyi gizlemek için \(PM_s^\dagger M_sP\propto P\) kontrol edilir.
+
+Karanlık yardımcı:\(H_\Omega=\hbar\omega\begin{pmatrix}0&g_C&0\\g_C&0&g_Q\\0&g_Q&0\end{pmatrix}\), \(|D\rangle=(g_Q|C\rangle-g_C|Q\rangle)/G\), \(G=\sqrt{g_C^2+g_Q^2}\). \(L=\sqrt\Gamma|C\rangle\langle\Omega|\) koşullu fiziksel rezervuar modelidir; bu operatör ONL aksiyomunun teoremi değildir.
+
+## 3. Yeni termal sayıların doğrudan hesabı
+Hesap örneği: \(f=5\,\mathrm{GHz}\), \(n_{th}=1/(\exp(hf/k_BT)-1)\). Kullanılan katsayılar exact SI \(h,k_B\). Sıcaklık 20,50,100,300 mK için sırasıyla:
+
+| T | \(\gamma_\uparrow/\gamma_\downarrow\) | \((\gamma_\uparrow+\gamma_\downarrow)/\gamma_0\) |
+|---|---:|---:|
+|0.02 K|0.00000615585|1.00001231|
+|0.05 K|0.008235979|1.01660875|
+|0.10 K|0.09075229|1.19962061|
+|0.30 K|0.44938565|2.63230637|
+
+\(\gamma_\mathrm{eff}=\gamma_0\coth(\beta\hbar\omega_0/2)+2\gamma_Z\) ifadesi ancak farklı hata mekanizmalarının seçilmiş birleşik *etkin hız* tanımıdır; evrensel tek bir QEC logical-decay yasası değildir.
+
+## 4. Üç-kübit sürekli hata düzeltme: tam 8-durumlu Markov hesabı
+Fiziksel Z hatalarının her konumda Poisson hızı \(\gamma\) ile geldiği, kodun iki stabilizatörünün kusursuz ölçüldüğü, her sendromun temsilci tek-Z düzeltmesinin \(\kappa\) hızıyla uygulandığı seçilmiş model. Elde edilen geçiş üreteci \(Q\) için \(p(t)=e^{Qt}p(0)\), final ideal recovery sonrası \(P_L=\sum_{\mathrm{wt}(e)\ge2}p_e(t)\). \(\gamma=0.01,t=10\):
+
+| \(\kappa\) | \(P_L\) |
+|---:|---:|
+|0|0.0231548442150|
+|0.1|0.0177210918878|
+|1|0.00502019104584|
+|10|0.000588992626146|
+
+Bu Markov modeli, koherent Lambda yardımcı sitemi içermediğinden, yüksek \(\kappa\)'nın her zaman Zeno'ya soktuğu sonucu çıkmaz. İki farklı pompalama mekanizmasını birleştirmek için ayrıca fiziksel Hamiltonyen gerekir.
+
+## 5. Adaptif politika için yeni karşı-örnek
+Tamamen aynı üç-kübit modelinde \(t\in[0,5]\) için \(\gamma=.01\), \(t\in(5,10]\) için \(\gamma=.012\), \(\int_0^{10}\kappa dt=10\) sabit. Final ideal düzeltme yapıldıktan sonra:
+
+| Politika | \(\kappa_{0:5}\) | \(\kappa_{5:10}\) | Final mantıksal hata |
+|---|---:|---:|---:|
+|sabit|1.0|1.0|0.006063472831|
+|sonradan yüksek|0.5|1.5|0.006555547129|
+|önceden yüksek|1.5|0.5|0.007284543718|
+|hiç düzeltme|0|0|0.027323735151|
+
+**Sonuç:** Bu koşullarda sıcaklık/gürültü arttı diye \(\kappa\)'yı geç zamanda artırmak, sabit \(\kappa\)'dan daha iyi mantıksal sonuç vermiyor. Bu, adaptif pompalamanın yanlış olduğu değil, **her adaptif kuralın otomatik üstün olduğu iddiasına karşı-örnek**. \(\int \kappa dt\) eşitliği gerçek ısı/iş maliyetinin eşitliğini de garanti etmez.
+
+## 6. Yalnız parite pompalamanın matematiksel engeli
+4-kübit tekrar kodu \(\mathrm{span}\{|0000\rangle,|1111\rangle\}\). İlk konumda X hatası \(|0000\rangle\mapsto|1000\rangle\). Tek-tek eşit hızla \(L_k=\sqrt\kappa X_kP_{odd}\) dört kanala ayrılırsa ancak \(k=1\) tam düzeltir, diğer k=2,3,4 çift pariteyi geri kazandırır ama kod uzayı dışında kalır. İlk sıçrama koşullu \(P_{correct}=1/4\). Yalnız parity = sendromun tamamı değildir.
+
+## 7. Korelasyon ve önceki 17-kübit kodu
+Önceki tam fiziksel kod: 17 qubit = 3+3+3+4+4, dış [[5,1,3]]. Bütün tek-qubit Pauli aileleri için 52×52=2704 KL testinde en büyük artık \(1.9984\times10^{-15}\) (ayrı mevcut kaynak programıyla doğrulandı). Blok başına \(\sum Z_j\) ortak fazı korur. Ancak blok içi eşitsizlik fiziksel kod dışına sızıntı yapar; önceki raporda belirlenen küçük-d davranış \(d^4\), yalnız beş etkili-qubit indirgemesindeki \(d^6\) değildir.
+
+Ayrıca yalnız *etkili* 5-blok Pauli-twirled modelinde, \(A\sim\mathcal N(0,v=.1748905169)\), \(q(A)=\sin^2(dA)\):
+\[P_L^{corr}=\mathbb E[10q^3(1-q)^2+5q^4(1-q)+q^5],\quad P_L^{ind}=10\bar q^3(1-\bar q)^2+5\bar q^4(1-\bar q)+\bar q^5.\]
+\(d=.2\) için sırasıyla \(4.5524324160\times10^{-5}\) ve \(3.3177095556\times10^{-6}\), oran 13.7216122742. \(d\to0\) limiti 15. Bu, 17 fiziksel kübitin koherent hatalarıyla aynı nicelik değildir.
+
+## 8. Lambda yardımcı sistemin spektral kontrolü
+Örnek \(g_C=g_Q=\omega=1\): \(\Gamma=2\) için Liouvillian gap \(0.4520717133\). Gap optimumu \(\Gamma\approx4.0997760608\), optimum gap \(0.6356744904\). Buradaki optimum yalnız yardımcı sistemin karanlık duruma yaklaşması içindir; sistemle birleştirilmiş mantıksal-fidelity optimumunu belirlemez. Önceki UST örnek parametreleri \(g_C\neq g_Q\) seçildiğinde optimum farklıdır.
+
+## 9. Matematik/fizik bakımından düzeltilmesi gereken iddialar
+1. "\(\kappa(\rho)\) her koşulda kuantum doğrusallığını ihlal eder" aşırı genellemedir. Gerçek fiziksel ölçüm kaydına bağlı koşullu state estimate ve geri-besleme CPTP toplamsal dinamikle uyumludur; bilinmeyen tek-kopya durumu doğrudan ölçüp okumak mümkün değildir.
+2. "Tek Lindblad denklem hem genel Markovian hem non-Markovian dinamiği kapsar" yanlıştır; hafızalı durumda ilave süreç tensörü veya bellek çekirdeği gerekir.
+3. "\(\kappa_\mathrm{opt}\) sıcaklıkla zorunlu artar" ispatlanmamış genellemedir; kontrol maliyeti ve Zeno'ya bağlıdır.
+4. "\(39.8\,\mathrm{MHz}\)" sayısının birimi açısal hız kullanılıyorsa \(39.8\,\mathrm{Mrad/s}\), \(f=6.335\,\mathrm{MHz}\) olur. Eşitlikteki sabit Lindblad sönümleme hızına otomatik uygulanamaz.
+5. "Pariteyi doğru altuzaya pompalama" = "tam logical recovery" değildir.
+6. "\(\rho^2/\mathrm{Tr}\rho^2\)" fiziksel her çıktı hali değildir; koşullu, sanal veya daha fazla kaynak gerektiren bir niceliktir.
+7. "\(S=0\) reservoir" = "sıfır termal maliyet" değildir.
+8. "1/17 Seeley–DeWitt" = "17'de bir gürültü otomatik gider" değildir. UST iç 17-mod fiziksel 17 kübit değildir.
+
+## 10. Tamamlanmış durum ve sonraki YZ'ye tam görev
+Bu denetim evrensel QEC'yi çözmemiştir. Sonuçlar: belirli gürültülerde KL-uyumlu kod, 3 seviyeli yardımcı durum hazırlama, sıcaklık/korelasyon etkisi ve ideal düzeltme denklemleri ayrı ayrı hesaplanabilir; **tek bir gerçekçi, sınırlı-enerjili, fault-tolerant ve rakiplerinden üstün QEC** ispatlanmış değildir. `KARSI_YZ_UST_ONL_0ELEMENT_QEC_EKSIKSIZ_TURETIM_PROMPT_2026-12-05.md` dosyası bu hedefin **65 tam türetim/test görevi ve teslimat standardını** ayrıntılandırır.

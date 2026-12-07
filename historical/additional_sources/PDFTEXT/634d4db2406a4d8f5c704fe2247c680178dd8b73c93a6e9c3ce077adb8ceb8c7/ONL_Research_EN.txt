@@ -1,0 +1,1987 @@
+  The Omnium Number Line (ONL): Axiomatic Foundations,
+     Algebraic and Geometric Bridges, Multidimensional
+    Mathematics, Advanced Analysis and Quantum Error
+                       Correction
+
+                                          Niyazi ÖCAL
+                          Computer Programmer and Independent Researcher
+                                         Ankara, Türkiye
+                                          ORCID: 0009-0003-6379-1479
+
+                                               2 December 2026
+
+
+                                                      Abstract
+
+           We formalize the Omnium Number Line (ONL) as an ordered observation space with three distinct
+      labels above zero, coupled to a real-closed Puiseux field and the ordinary real field. A fiber-cardinality
+      obstruction rules out a compatible additive group on the unchanged ONL set. A residue map recovers
+      classical arithmetic, while delayed observation retains directional and asymptotic data. We examine 16
+      analysis and 20 Hilbert geometry headings, derive multidimensional direction counts and stability spec-
+      tra for an explicit polynomial vector field, and apply weighted coordinates to limits, singular integrals
+      and differential operators. Reproducible numerical tests compare quadrature, finite-label arithmetic
+      and Bayesian decoding of synthetic repetition-code syndromes. In a three-qubit model, terminal risk-
+      adaptive ternary decoding gives a logical error probability of 3.90903 percent versus 4.64379 percent
+      for hard decoding, while calibrated four-level and analog decoders perform better. The results establish
+      a consistent realization and specified computational uses, not a new complete ordered field, a hardware
+      demonstration or proven superiority over existing mathematical methods.
+
+Keywords: ONL; Source Number; ordered observation space; valuation; Puiseux series; weighted blow-
+up; quadrature; Bayesian decoding; quantum error correction.
+Status. Research manuscript for author review. All numerical experiments described as reproduced below
+are accompanied by separate Python sources; no independent peer review or hardware validation is claimed.
+
+
+
+
+                                                          1
+Niyazi ÖCAL                                                                                             ONL – Mathematics
+
+
+Contents
+I     Introduction and scientific foundations                                                                               4
+      1    Abstract and research questions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        4
+      2    Introduction and preceding research . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          4
+      3    Literature and methodology . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         4
+II        Definition and axiomatic framework                                                                                4
+      4       The original ONL set . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      4
+      5       Thirty structural rules . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   5
+      6       Sixteen analysis headings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     5
+      7       Twenty Hilbert geometry headings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        6
+III     Algebraic, geometric and axiomatic bridges                                                                          6
+      8    Preservation architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        7
+      9    Algebraic bridge and obstruction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         7
+      10 Geometric bridge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           8
+      11 Axiomatic bridge: failure and recovery . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           9
+      12 Valuation and relative scale . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         9
+IV      Source and operators                                                                                                10
+      13 Dynamic Source Number . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              10
+      14 Linear operators . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         10
+      15 Nonlinear operators . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          10
+V      Forty mathematical applications                                                                                      11
+      16 Applications across mathematical disciplines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           11
+VI      Multidimensional geometry and patterns                                                                              12
+      17 One-dimensional ONL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              12
+      18 Two-dimensional ONL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              12
+      19 Three-dimensional ONL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              13
+      20 Four-dimensional ONL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             13
+      21 General dimension and projection fibers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            14
+VII Nonlinear dynamics and stability                                                                                        14
+  22 General polynomial vector field . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              14
+  23 Equilibrium count and tangent eigenvalues . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                15
+  24 Radial behavior . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              16
+VIII Advanced analysis and singularities                                                                                    16
+  25 Multivariate functions and limits . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              16
+  26 Weighted source coordinates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                17
+  27 Hidden higher-order limits and cancellation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                17
+  28 Singular integrals and critical scale dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . .               18
+  29 Degenerate nonlinear differential equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              19
+  30 Interface PDEs and high-order differential operators . . . . . . . . . . . . . . . . . . . . . . . . . .               20
+IX      Harmonics, graphs and spectra                                                                                       21
+      31 Fourier and distributional analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          21
+      32 Spherical harmonic spectra . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           22
+      33 Weighted ONL graph . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             23
+X      Numerical algorithms                                                                                                 23
+      34 Corrected trapezoidal quadrature . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           23
+      35 Numerical precision and computation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              24
+XI      Information theory and quantum error correction                                                                     25
+      36 Information capacity and loss . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          25
+      37 Mathematical foundations of QEC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              25
+      38 Three-state observation and adaptive source . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            25
+      39 Adaptive decoder and exact likelihood recursion . . . . . . . . . . . . . . . . . . . . . . . . . . . .            26
+      40 Reproduced QEC experiments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               27
+XII Theorems and proofs                                                                                                     29
+  41 Consolidated theorem and proposition ledger . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                29
+
+
+                                                                 2
+Niyazi ÖCAL                                                                                    ONL – Mathematics
+
+
+XIII Implications and scientific discussion                                                                       30
+  42 Implications for mathematics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     30
+  43 Potential technological applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   30
+  44 Novelty, baselines and limitations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   30
+  45 Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     31
+XIV Mathematical appendices and computation                                                                       31
+  46 Appendix inventory and notation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      31
+  47 Separate Python sources and reproducibility . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      32
+XV Figure and chart inventory                                                                                     32
+  48 Geometric figures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    33
+  49 Numerical charts and data coverage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     33
+XVI References and publication statements                                                                         33
+  50 References and research declarations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     33
+
+
+
+
+                                                         3
+Niyazi ÖCAL                                                                              ONL – Mathematics
+
+
+Part I
+
+Introduction and scientific foundations
+1     Abstract and research questions
+
+The objective is to preserve established mathematics and test what a refined origin representation can
+do. Three questions guide the study: Can the original set support ordinary arithmetic? Which algebraic
+and geometric properties can be recovered through a bridge? Does a direction-aware realization improve a
+specified computational task under a fair baseline? The first question has a negative answer for a compatible
+group; the second has a constructive answer; the third is benchmark-dependent.
+
+
+2     Introduction and preceding research
+
+The first ONL manuscript introduced the Source Number as a contextual origin and separated the left
+boundary, central transition label and right boundary. This sequel restricts itself to mathematics and clas-
+sical post-processing of quantum measurements. The physical interpretation of Element Zero and other
+physical models, as well as Millennium Prize Problems, are excluded. The original manuscript is cited as
+supplied by its author; its archive identifier has not been independently resolved in this preparation.
+[1]
+
+
+3     Literature and methodology
+
+We use established results in ordered fields, real algebraic geometry, topology, numerical analysis, geo-
+metric desingularization, information theory and QEC. The references include Hilbert, Rudin, Munkres,
+real algebraic geometry, IEEE signed zero, automatic differentiation, and a modern blow-up survey. The
+core procedure is: define the realization, derive identities symbolically, compare with established methods,
+and rerun numerical tests with fixed parameters. The choice of auxiliary field, metrics, vector fields and
+decoder thresholds is a modeling decision, not a deduction from the ONL set alone.
+[2, 3, 4, 5, 7, 8, 9]
+
+
+Part II
+
+Definition and axiomatic framework
+4     The original ONL set
+
+                                 O = R− ⊔ {−0} ⊔ {Ω0 } ⊔ {+0} ⊔ R+ .
+The three labels are distinct formal objects, not three distinct real numbers. Order the two real regions
+conventionally and place the central labels consecutively between them. The surjection π : O → R fixes
+each nonzero real and maps every central label to zero. The source may be relocated by translation; the
+global set itself is unchanged.
+
+
+
+
+                                                     4
+Niyazi ÖCAL                                                                                ONL – Mathematics
+
+
+
+
+                               −2    −1      −0      Ω0      +0       1       2
+
+                      Figure 1: Ordered ONL; central labels are not numerical distances.
+
+
+5    Thirty structural rules
+
+For auditability the historical numbering is retained. D denotes a definition or modeling choice, P a preser-
+vation requirement, and T a consequence established by the chosen realization. These are not thirty inde-
+pendent axioms.
+
+        No    Rule                                                                                Type
+          1   Existence of the observation set                                                    D
+          2   Three distinct central labels                                                       D
+          3   Preserved real regions                                                              D
+          4   Classical projection π                                                              D
+          5   Sign of infinitesimal residual                                                      D
+          6   Central order −0 ≺ Ω0 ≺ +0                                                          D
+          7   Total order                                                                         T
+          8   Order completeness of ONL                                                           T
+          9   Variable source                                                                     D
+         10   Invertible source transitions                                                       T
+         11   Auxiliary series algebra                                                            D
+         12   Coefficient and order representation                                                D
+         13   Delayed observation                                                                 P
+         14   Residue arithmetic compatibility                                                    T
+         15   Cartesian powers                                                                    D
+         16   Coordinate projection                                                               T
+         17   Real subfield inclusion                                                             T
+         18   Retention of intermediate data                                                      P
+         19   Source compatibility                                                                T
+         20   Geometry over the ordered field                                                     D
+         21   Relative continuity on the real layer                                               P
+         22   Lossless composition before observation                                             P
+         23   Residue quotient                                                                    T
+         24   Multiplicative valuation                                                            T
+         25   Inverse valuation                                                                   T
+         26   Geometric norm over the field                                                       D
+         27   Scale normalization                                                                 D
+         28   Volume order for fixed nondegenerate shape                                          T
+         29   Relative Archimedean criterion                                                      T
+         30   Classical Euclidean subgeometry                                                     T
+
+
+
+
+6    Sixteen analysis headings
+
+              No     Heading                                                 ONL     K      R
+                1    Addition closure                                        Yes     Yes    Yes
+                2    Commutativity of addition                               Yes     Yes    Yes
+                3    Associativity of addition                               No      Yes    Yes
+                4    Additive identity                                       Yes     Yes    Yes
+
+
+
+                                                      5
+Niyazi ÖCAL                                                                                 ONL – Mathematics
+
+
+
+              No    Heading                                                ONL        K      R
+                5   Additive inverse                                       Yes        Yes    Yes
+                6   Multiplication closure                                 Yes        Yes    Yes
+                7   Commutativity of multiplication                        Yes        Yes    Yes
+                8   Associativity of multiplication                        Yes        Yes    Yes
+                9   Multiplicative identity                                Yes        Yes    Yes
+               10   Multiplicative inverse (nonzero)                       No         Yes    Yes
+               11   Distributivity                                         No         Yes    Yes
+               12   Trichotomy                                             Yes        Yes    Yes
+               13   Transitivity                                           Yes        Yes    Yes
+               14   Strict translation monotonicity                        No         Yes    Yes
+               15   Strict positive multiplication                         No         Yes    Yes
+               16   Least upper bound                                      Yes        No     Yes
+
+
+
+
+The ONL column refers to a particular representative-and-observe arithmetic, defined in Section 9. It is
+not a field. The 16 headings follow the supplied checklist, with closure explicitly counted and 0 ̸= 1
+understood. The distinction between order completeness and ordered-field completeness is crucial.
+
+
+7    Twenty Hilbert geometry headings
+
+      No    Heading                                                              K3                R3
+        1   Unique line through two distinct points                              Yes               Yes
+        2   Line determined by two points                                        Yes               Yes
+        3   Points on/off a line                                                 Yes               Yes
+        4   Unique plane through noncollinear triple                             Yes               Yes
+        5   Plane determined by noncollinear triple                              Yes               Yes
+        6   Line contained in plane                                              Yes               Yes
+        7   Intersecting distinct planes share a line                            Yes               Yes
+        8   Four noncoplanar points                                              Yes               Yes
+        9   Symmetry of betweenness                                              Yes               Yes
+       10   Extension beyond a point                                             Yes               Yes
+       11   Uniqueness of middle point                                           Yes               Yes
+       12   Pasch axiom                                                          Yes               Yes
+       13   Unique segment transport on ray                                      Yes               Yes
+       14   Transitivity of congruence                                           Yes               Yes
+       15   Addition of segments                                                 Yes               Yes
+       16   Angle transport in specified half-plane                              Yes               Yes
+       17   Side-angle-side congruence                                           Yes               Yes
+       18   Playfair parallel axiom in a plane                                   Yes               Yes
+       19   Archimedean axiom                                                    No                Yes
+       20   Line completeness in Hilbert system                                  Not established   Yes
+
+
+
+
+Hilbert continuity formulations vary by edition. The last heading is not simply Dedekind completeness;
+the classical Hilbert package includes the Archimedean requirement. The bridge uses affine geometry over
+a real-closed field and preserves the classical model as a subgeometry. The raw observation geometry is
+not assigned a universal count: its incidence and metric depend on definitions, and projection may collapse
+distinct points.
+
+
+
+
+                                                        6
+Niyazi ÖCAL                                                                                  ONL – Mathematics
+
+
+Part III
+
+Algebraic, geometric and axiomatic bridges
+8    Preservation architecture
+                       [
+                 K=         R((ε1/m )),    F = {X : ν(X) ≥ 0},             m = {X : ν(X) > 0}.
+                      m≥1
+
+Here ε is a positive formal infinitesimal. A nonzero series has a least rational exponent, finitely many
+negative exponents, and bounded denominators of exponents. The order is given by the sign of the leading
+coefficient. Newton–Puiseux and the real closedness of the coefficient field give a real-closed ordered field;
+the model is non-Archimedean. Set ν(0) = +∞.
+[5, 6]                                                      
+                                                            
+                                                            
+                                                            a  a ̸= 0,
+                                                            
+                                                            −0 a = 0, δ < 0,
+                            st(a + δ) = a,       q(a + δ) =
+                                                            
+                                                            
+                                                            Ω0 a = 0, δ = 0,
+                                                            
+                                                            +0 a = 0, δ > 0.
+
+                                          π ◦ q = st,               F/m ∼
+                                                                        = R.
+The residue map is a surjective ring homomorphism: the product of finite values a+δ and b+η has residue
+ab, since the remaining three terms belong to the ideal. Its kernel is m. The first isomorphism theorem
+proves the quotient identity. The observation q is surjective but is not a ring homomorphism. It is defined
+only on finite values, not on divergent Laurent series.
+
+
+                                                    K⊃F
+
+                                                                q:F →O
+
+                               ι                            O
+
+                                                                π
+
+                                                            R
+
+                       Figure 2: Bridge: exact computation, observation and real residue.
+
+
+9    Algebraic bridge and obstruction
+
+                   (a, δ) + (b, η) = (a + b, δ + η),        (a, δ)(b, η) = (ab, aη + bδ + δη).
+                         (3 + 2ε + ε )(4 − 3ε + 2ε ) = 12 − ε + 4ε2 + ε3 + 2ε4 .
+                                     2                  2
+
+
+The residue is 12, and relative to the local source 12 the sign is negative. Inversion is performed in the field:
+(3ε2 )−1 = ε−2 /3. This is not division by real zero. The formal power series ring alone admits inverses
+only for units (nonzero constant term).
+Obstruction theorem. No group operation on the unchanged O can make π an additive group homomor-
+phism. If it were a homomorphism, each fiber would be a coset of the kernel; the fiber of zero has size
+three and the fiber of one size one, a contradiction. This proves that the bridge cannot be compressed into
+a compatible group on the original set.
+
+                                                            7
+Niyazi ÖCAL                                                                                        ONL – Mathematics
+
+
+For direct operations choose a section s with s(±0) = ±ε, s(Ω0 ) = 0 and s(a) = a otherwise. Define
+a ⊕ b = q(s(a) + s(b)) and a ⊗ b = q(s(a)s(b)). This is a closed but lossy arithmetic. The tables are
+exact for this section, not independent of representative choice.
+
+                                                ⊕        −0       Ω0   +0
+                                                −0       −0       −0   Ω0
+                                                Ω0       −0       Ω0   +0
+                                                +0       Ω0       +0   +0
+
+
+
+
+                                                ⊗        −0       Ω0   +0
+                                                −0       +0       Ω0   −0
+                                                Ω0       Ω0       Ω0   Ω0
+                                                +0       −0       Ω0   +0
+
+
+
+
+10    Geometric bridge
+                                                                              sX
+                                    n           n
+                        n       n q         n π      n
+                      K ,    F −→ O −→ R ,                        d(P, Q) =        (Pi − Qi )2 .
+                                                                               i
+
+A line is P + tv for v ̸= 0, a plane is P + sv + tw with independent directions. Distinct points determine
+one line; distinct noncollinear triples determine one plane. For A = 0, B = (ε, 0, 0), C = (0, ε, 0) and
+D = (0, 0, ε), the cross product is (0, 0, ε2 ) and the determinant ε3 ̸= 0. The points are noncoplanar
+although every residue is the origin. This verifies the essential incidence mechanisms.
+
+                 B = (1 − t)A + tC,          0 < t < 1;           Q = P + ℓv/∥v∥,     d(P, Q) = ℓ.
+Betweenness follows from the order of field parameters, extension from t > 1, and uniqueness from the
+total order. Pasch follows by applying an affine linear function to the three vertices: if its signs change
+across one edge and no vertex lies on the line, they change across exactly one other edge. Congruence is
+equality of norms; the triangle inequality and orthogonal transformations are algebraic over a real-closed
+field. Angle transport in a prescribed half-plane follows from a unit direction with given cosine and the
+positive square root for its perpendicular component. SAS follows from the inner-product identity. Parallel
+uniqueness is within a plane. These arguments, or first-order transfer for real-closed fields, cover headings
+1–18.
+
+                                                                               x=ε
+
+
+                                        2
+                                    5ε               3ε2
+
+
+
+                                    4ε2
+
+                    Figure 3: Infinitesimal right triangle and Pasch intersection (schematic).
+
+
+
+
+                                                              8
+Niyazi ÖCAL                                                                                  ONL – Mathematics
+
+
+A right triangle with sides 3ε2 , 4ε2 has hypotenuse 5ε2 and area 6ε4 . In the Pasch example the vertices are
+(0, 0), (2ε, 0), (0, 2ε) and the cutting line x = ε meets the first and second edges at (ε, 0), (ε, ε). Parallel
+lines y = 0 and y = ε have positive distance in the field but identical real residues.
+
+
+Why the raw projected geometry is insufficient. In O3 let P = (−0, Ω0 , Ω0 ) and Q = (+0, Ω0 , Ω0 ).
+Their projections coincide. If lines are defined as full inverse images of real lines, infinitely many lines
+through the origin contain both labels. The pullback dπ (P, Q) = ∥π 3 (P )−π 3 (Q)∥ is only a pseudometric.
+The representative points (−ε, 0, 0) and (+ε, 0, 0), in contrast, determine the unique x-axis, with distance
+2ε and midpoint (0, 0, 0). The bridge remedies this loss of incidence information only in its calculation
+layer.
+
+
+11     Axiomatic bridge: failure and recovery
+
+                         (1 ⊕ (−1)) ⊕ (+0) = +0,            1 ⊕ ((−1) ⊕ (+0)) = Ω0 .
+                    (+0) ⊗ (1 ⊕ (−1/2)) = +0 ̸= Ω0 = ((+0) ⊗ 1) ⊕ ((+0) ⊗ (−1/2)).
+In the field both associativity and distributivity hold before observation. The missing inverse of +0 has a
+representative ε−1 outside the finite ring; strict monotonicity survives in the field (1−ε < 1+ε, ε < 2ε), not
+in every observed label. Multiplication of nonzero constants or sign labels depends only on the product of
+their signs if a sign label is present; zero is absorbing. This proves associativity of the direct multiplication.
+The total order gives trichotomy and transitivity; direct addition and multiplication by positive values are
+weakly monotone because the chosen section and observation are nondecreasing.
+
+             Test                                                      Cases   Failures   K failures
+             Addition associativity                                     343         20            0
+             Multiplication associativity                               343          0            0
+             Distributivity                                             343         24            0
+             Strict addition                                            147         14            0
+             Strict positive multiplication                               63         6            0
+             Weak addition / multiplication                         147 / 63       0/0          0/0
+
+
+
+
+The direct finite test was rerun over {−2, −1, −0, Ω0 , +0, 1, 2} using exact symbolic arithmetic. Field
+success is guaranteed by the field identities, not inferred from the finite test. In the ordered ONL, a bounded
+nonempty set has a supremum: take the real supremum of its projected set; if nonzero it is unchanged, if
+zero take the largest present central label, or −0 if none is present. In particular, sup{−1/n} = −0 and
+inf{1/n} = +0. In K, the set {nε : n ≥ 1} is bounded above but if b is an upper bound then b − ε is
+another upper bound. Dedekind completeness therefore fails; a non-Archimedean ordered field cannot be
+Dedekind complete. The classical real layer satisfies the original completeness requirement.
+
+
+12     Valuation and relative scale
+
+           ν(XY ) = ν(X) + ν(Y ),         ν(X −1 ) = −ν(X),       ν(X + Y ) ≥ min(ν(X), ν(Y )).
+These follow from the least nonzero exponents: products multiply leading coefficients, whereas addition
+may cancel them. For positive a, b ∈ K, ∃n ∈ N : na > b if and only if ν(a) ≤ ν(b). Indeed if ν(a) > ν(b)
+the ratio b/a is infinite; otherwise the ratio is finite and bounded by an integer. Scale normalization is
+Rk (X) = ε−k X. A nondegenerate fixed real shape scaled by εk in all n directions has volume V εnk , so
+its volume valuation is nk; equal edge orders alone do not suffice if angles degenerate.
+
+                                                        9
+Niyazi ÖCAL                                                                                      ONL – Mathematics
+
+
+
+                                                        √
+                          ν((ε + ε3 ) − ε) = 3,       ν( ε3 ) = 3/2, Vn = (2εk )n .
+                                                                          √
+For a cube of side 2ε, area is 24ε2 , volume 8ε3 and body diagonal 2 3ε. All residues vanish, while
+appropriate normalization restores the coefficients. The bridge satisfies 15 of 16 analysis headings and the
+18 non-continuity geometry headings; all 36 classical headings remain in the embedded real model. These
+counts are not performance scores.
+
+
+Part IV
+
+Source and operators
+13    Dynamic Source Number
+
+                   Sn (x) = x − n,      Tn→m (u) = u + n − m,           Tm→k Tn→m = Tn→k .
+                               u(t) = x(t) − n(t),      u̇ = ẋ − ṅ,       ü = ẍ − n̈.
+For x(t) = 3t2 + 2t + 1 and n(t) = t2 + t, at t = 2 the values (x, ẋ, ẍ) = (17, 14, 6) become (u, u̇, ü) =
+(11, 9, 4). The first manuscript defines local integer sources; allowing real source coordinates is an explicit
+extension. The projective map 1/(x − n) sends n to the infinity point of RP1 , not to a real quotient by
+zero. The coordinate θ = 2 arctan x gives dθ/dx = 2/(1 + x2 ).
+
+                                                          1
+
+
+
+                                            ∞                           0
+
+
+
+                                                         −1
+
+        Figure 4: Projective circular coordinates; the central three labels require an additional refinement.
+
+
+14    Linear operators
+                                            
+                                   −1 0    1
+                           B=                  ,           B(−1, 0, 2)T = (3, 1/2)T .
+                                   1/2 −1 1/2
+                      BB T = diag(2, 3/2),         ker B = span(1, 1, 1),          rank B = 2.
+The
+√ firstp output is the jump and the second the mean trace minus the central value. The singular values are
+  2 and 3/2. Thus two independent contrasts are retained, but a common offset is lost; adding the mean
+restores all three components. This is a standard contrast matrix applied to ONL traces.
+
+
+15    Nonlinear operators
+                                         rp
+                          Nr (p) =              ,     r > 0,     Na (Nb (p)) = Nab (p).
+                                     1 − p + rp
+
+
+
+                                                         10
+Niyazi ÖCAL                                                                               ONL – Mathematics
+
+
+For 0 < p < 1 the odds become Nr (p)/(1 − Nr (p)) = rp/(1 − p), proving composition by multipli-
+cation. The endpoint values are fixed. At p = .1, the likelihood ratios .1, .5, 1, 2, 10 give respectively
+.010989, .052632, .1, .181818, .526316. This is standard Bayes updating in an ONL observation pipeline.
+
+
+Part V
+
+Forty mathematical applications
+16    Applications across mathematical disciplines
+
+The following forty entries retain the complete application inventory. They range from elementary exam-
+ples to proved propositions; the table does not assert forty independent new theories. Later sections give
+extended derivations for the more substantial examples.
+
+     No   Discipline                 Application / result
+      1   Arithmetic                 q((3 + ε) − 3) = +0; q(3 − 3) = Ω0 .
+      2   Set theory                 {−2, −1, 0, 1, 2} lifts to seven
+                                                                    labels; |O|= |R|.
+      3   Combinatorics              25 = 32 → 27 = 128, 52 = 10 → 72 = 21, 5! = 120 → 7! =
+                                     5040.
+      4   Abstract algebra           Compatible group impossible; F/m ∼      = R.
+      5   Number theory              T2 (3) = 1, T2 (5) = 1/3, T2 (7) = 1/5; primality is unchanged.
+      6   Modular arithmetic         84 = 2 · 30 + 24, 30 = 24 + 6, 24 = 4 · 6; gcd is 6. Exact remainder
+                                     label Ω0 .
+      7   Linear algebra             Central labels represented by three independent basis vectors in
+                                                                                                    √R .
+                                                                                                       3
+
+      8   Matrix theory              Contrast B has rank 2; graph matrix L has eigenvalues 0, 3 ± 3.
+      9   Real analysis              Traces f (−0) = −1, f (Ω0 ) = 0, f (+0) = 2 separate a jump and
+                                     point value.
+     10   Differential calculus      |x| has left and right derivatives −1, +1 at zero.
+                                     R1
+     11   Integration                  −1
+                                          f = 1 for the preceding step function.
+     12   Numerical analysis         Corrected trapezoid exactly integrates the step; smooth piecewise er-
+                                     ror is O(h2 ).
+     13   Trigonometry               x = tan(θ/2); x = ±1 gives θ = ±90◦ .
+     14   Projective geometry        Tn (n) = ∞ on the projective line, not ordinary division by zero.
+     15   Topology                   Disjoint union of two closed half-lines and an isolated point.
+     16   Algebraic topology         H0 (O) = Z3 ; Hj = 0 √   for j > 0 in the chosen topology.
+     17   Complex analysis           log(−1 ± i0) = ±iπ, −1 ± i0 = ±i as boundary limits.
+     18   Probability                (.2, .5, .3) sums to 1; projection merges the three states.
+     19   Statistics                 Bayes update N2 (.1) = 2/11; paired error comparisons in Section 40.
+     20   Information theory         H(.2, .5, .3) = 1.485475 bits, Hmax = log2 3.
+     21   Measure theory             dµ = dx + .2δ−0 + .5δΩ0 + .3δ+0 ; step integral on [−1, 1] is 1.4.
+     22   Functional analysis        L2 (µ) ∼ = L2 (R− ) ⊕ C3 ⊕ L2 (R+ ) for positive atoms.
+     23   ODEs                       u′ = −u, u(−1) = 1: interface-dependent u(1).
+     24   PDEs                       −(ku′ )′ = 0; standard flux magnitude 0.8.
+     25   Dynamical systems          3n − 1 equilibria on a selected rescaled sphere field.
+     26   Graph theory               Weighted three-vertex path, weights 1 and 2.
+     27   Spectral analysis          L spectrum and spherical eigenvalues ℓ(ℓ + n − 2).
+     28   Fourier analysis           Step periodic extension: odd sine coefficients 6/(πk).
+     29   Distributions              Df = 3δ0 on the real line for the nonperiodic step.
+     30   Convex analysis            ∂|x|(0) = [−1, 1].
+     31   Optimization               Minimum of |π(x)| attained at three central labels.
+     32   Logic                      a = b and π(a) = π(b) are distinct predicates; no change in classical
+                                     truth logic.
+     33   Category theory            π coequalizes the central-label equivalence relation in Set.
+
+
+                                                     11
+Niyazi ÖCAL                                                                               ONL – Mathematics
+
+
+
+     No    Discipline                  Application / result
+     34    Tensor algebra              dim(R3 ⊗ R3 ) = 9.
+     35    Stochastic processes        p(t) = e−tL p(0) preserves total probability.
+     36    Interpolation               Independent left and right nodal traces at a jump.
+     37    Differential geometry       dθ/dx = 2/(1 + x2 ) is the local scale of the circle coordinate.
+     38    Asymptotic analysis         ν(ε2 + ε3 ) = 2.
+     39    Singularity theory          Weighted paths y = x2 + cx3 expose a hidden cluster interval.
+     40    Algorithms                  Delayed projection and exact symbolic or calibrated numerical com-
+                                       putation.
+
+
+
+
+Dual-number arithmetic offers a separate first-order representation: (3 + 2e)(4 − e) = 12 + 5e for e2 = 0,
+and P (2 + e) = 5 + 10e for P (x) = x3 − 2x + 1. Thus P (2) = 5, P ′(2) = 10. This nilpotent algebra is
+distinct from the ordered Puiseux field, where a positive infinitesimal has nonzero square. The method is
+established automatic differentiation.
+[8, 7, 4, 11]
+
+
+Part VI
+
+Multidimensional geometry and patterns
+17     One-dimensional ONL
+
+                                     X = (−∞, 0]− ⊔ {Ω0 } ⊔ [0, ∞)+ .
+The order topology equals the disjoint-union topology: the adjacent labels isolate the center and make
+the two half-lines clopen. Each component is contractible, hence H0 = Z3 and higher homology is zero.
+Identifying the three central elements produces a space homeomorphic to the real line: the quotient map
+has the usual neighborhoods at zero. An optional metric is induced by the embedding j(x) = x − 1 on
+the left, j(Ω0 ) = 0, j(x) = x + 1 on the right, with the boundary labels interpreted as their respective
+endpoints. The image is closed in R, so the metric is complete and separable.
+
+
+18     Two-dimensional ONL
+
+                              O2 ,   Π = π2,      Π−1 (0, 0) = {−0, Ω0 , +0}2 .
+There are nine labels: four axial, four mixed sign and one exact center. Each mixed sign label represents a
+class of directions rather than a unique angle. Choosing equal magnitude coordinates gives eight represen-
+tative rays at multiples of 45 degrees. A separate continuous refinement replaces the punctured origin with
+S 1 , using x = a + r cos θ, y = b + r sin θ. The boundary r = 0 stores the direction. Adding an isolated
+exact-origin label is optional and does not identify this space with the Cartesian label product.
+
+
+
+
+                                                       12
+Niyazi ÖCAL                                                                                    ONL – Mathematics
+
+
+                                                    Y
+
+                                                   90◦
+                                         135◦                   45◦
+
+
+                                     180◦           Ω0                 0◦   X
+
+
+                                         225◦                   315◦
+                                                   270◦
+
+
+                        Figure 5: Nine-label center and continuous angular refinement.
+
+
+19    Three-dimensional ONL
+
+     33 = 27 = 1 + 6 + 12 + 8,          x = a + r sin θ cos ϕ, y = b + r sin θ sin ϕ, z = c + r cos θ.
+The 26 noncentral labels are represented by face centers, edge centers and vertices of a cube,
+                                                                                          √ while arbi-
+trary continuous directions form S . The normalized signed vectors are ui ∈ {−1, 0, 1}/ k for k active
+                                   2
+
+coordinates. These are representatives, not a restriction on possible angles.
+
+
+
+
+                                                          Ω0
+
+
+
+
+                      Figure 6: Three-dimensional center: 27 representative grid points.
+
+
+20    Four-dimensional ONL
+
+                                    34 = 81 = 1 + 8 + 24 + 32 + 16.
+                        x = a + r cos α,     y = b + r sin α cos β,
+                        z = c + r sin α sin β cos γ,         w = d + r sin α sin β sin γ.
+The fourth variable is a mathematical coordinate, not time. The angular boundary is S 3 . The 80 noncentral
+labels are centers of hypercube faces of all dimensions (excluding the interior center). The 16 vertices are
+only one class. A hypercube of side 2εk has four-dimensional volume 16ε4k .
+
+
+
+
+                                                          Ω0
+
+
+
+
+                    Figure 7: Tesseract skeleton projection; not a drawing of all 81 labels.
+
+                                                        13
+Niyazi ÖCAL                                                                                                  ONL – Mathematics
+
+
+21    General dimension and projection fibers
+                                           
+                                           n k
+                             n
+                      Cn = 3 ,     Cn,k =    2 ,          Dn = 3n − 1,              |Π−1 (a)| = 3#{i:ai =0} .
+                                           k
+Proof: each zero coordinate has three independent choices, each nonzero coordinate one;Pfor exactly k ac-
+tive sign coordinates, choose k positions and two signs each. The binomial theorem gives k nk 2k = 3n .
+                                                                                              
+                                                                                            n
+The product of disjoint-union topologies has 3n contractible components, so H0 (On ) = Z3 and higher
+homology vanishes. The distinct continuous radial refinement has boundary S n−1 , with Euler character-
+istic 1 + (−1)n−1 .
+
+                                       Dimension           Cn        Dn      Hmax (bit)
+                                       1                    3          2      1.584963
+                                       2                    9          8      3.169925
+                                       3                   27         26      4.754888
+                                       4                   81         80      6.339850
+                                       5                  243        242      7.924813
+                                       6                  729        728      9.509775
+
+
+
+
+              103
+
+
+              102
+      Count
+
+
+
+
+              101
+
+
+
+                0.5      1       1.5   2       2.5        3          3.5       4       4.5         5   5.5      6   6.5
+                                                                      n
+                                                     Center labels         Noncentral labels
+
+
+                                           Figure 8: Combinatorial growth.
+
+
+Part VII
+
+Nonlinear dynamics and stability
+22    General polynomial vector field
+
+                         ẋi = xi (2x2i − ∥x∥2 ),     r = ∥x∥, u = x/r, dτ = r2 dt.
+                                         X                dui              X
+                              ṙ = r3 (2    u4i − 1),         = 2ui (u2i −   u4j ).
+                                                           dτ
+                                           i                                                   j
+
+For r > 0, differentiation of x = ru and projection
+                                               P onto the tangent
+                                                            P space of thePsphere give
+                                                                                     Pthese identities.
+The angular field is the sphere gradient of 12 u4i ; thus d( u4i )/dτ = 8( u6i − ( u4i )2 ) ≥ 0 by
+Cauchy–Schwarz. This is a Lyapunov monotonicity identity for the selected system. It is not a universal
+ONL law.
+
+
+
+                                                                14
+Niyazi ÖCAL                                                                                            ONL – Mathematics
+
+
+
+
+                            2D: ṙ = r3 cos2 (2θ),                   dθ/dτ = − 12 sin 4θ.
+
+
+23    Equilibrium count and tangent eigenvalues
+
+At equilibrium, each nonzero component has squared magnitude equal to c = j u4j . With k nonzero
+                                                                               P
+components the √unit constraint gives kc = 1. Each sign vector therefore determines exactly one equilib-
+rium ui = ±1/ k on its active coordinates, and zero otherwise. Conversely such a vector satisfies the
+equilibrium equation. This proves En = 3n − 1.
+
+                                         Jij = δij (6u2i − 2c) − 8ui u3j .
+On the tangent space, the inactive-coordinate directions have eigenvalue −2/k (multiplicity n−k). Tangent
+variations on the active support satisfy u · v = 0; because u3j = uj /k, the rank-one term vanishes and the
+eigenvalue is 4/k (multiplicity k − 1). These exhaust the n − 1 tangent dimensions. For n ≥ 2 there are
+2n angular sinks, 2n sources, and 3n − 1 − 2n − 2n saddles.
+
+                                 n   Equilibria       Sinks      Saddles       Sources
+                                 2               8          4            0               4
+                                 3              26          6           12               8
+                                 4              80          8           56              16
+                                 5             242         10          200              32
+                                 6             728         12          652              64
+
+
+
+
+                                     n     k    Count            λ+                λ−
+                                     3     1          6           –      −2/1 (2)
+                                     3     2         12     4/2 (1)      −2/2 (1)
+                                     3     3          8     4/3 (2)             –
+                                     4     1          8           –      −2/1 (3)
+                                     4     2         24     4/2 (1)      −2/2 (2)
+                                     4     3         32     4/3 (2)      −2/3 (1)
+                                     4     4         16     4/4 (3)             –
+
+
+
+
+               600
+
+               400
+       Count
+
+
+
+
+               200
+
+                 0
+                      2       2.5         3          3.5         4           4.5             5   5.5      6
+                                                                 n
+                                                            Sinks        Saddles
+                                                           Sources
+
+
+                           Figure 9: Angular stability classes for the selected field.
+
+
+                                                           15
+Niyazi ÖCAL                                                                                             ONL – Mathematics
+
+
+24    Radial behavior
+                                                                         r0
+                                  ṙ = (2/k − 1)r3 ,       r(t) = p                    .
+                                                                   1 − 2(2/k − 1)r02 t
+Integrate d(r−2 )/dt = −2(2/k − 1). For k = 1 the radial solution grows and blows up at 1/(2r02 ); for
+k = 2 it is constant; for k ≥ 3 it decays to zero. This holds on exact invariant equilibrium rays, not
+arbitrary starting directions. In dimensions three and four, the radial approach directions number 8 and 48,
+respectively. Angular stability and radial stability must not be conflated.
+
+                 1
+
+                0.8
+       Radius
+
+
+
+
+                0.6
+
+                0.4
+
+                0.2
+                  −1      0        1        2      3      4         5           6   7     8         9    10    11
+                                                                    t
+                                                              k=2           k=3
+                                                              k=4           k=6
+
+
+                                    Figure 10: Radial solution on invariant rays, r0 = 1.
+
+
+Part VIII
+
+Advanced analysis and singularities
+25    Multivariate functions and limits
+                                    x2 − y 2 + xy
+                         f (x, y) =               ,     f (θ) = cos 2θ + 12 sin 2θ.
+                                       x2 + y 2
+                √      √
+The range is [− 5/2, 5/2]; maximum at 12 arctan(1/2) ≈ 13.2825◦ modulo 180 degrees. The mean is
+zero, RMS 5/8 = .790569. A quarter-turn changes sign, a half-turn preserves the value. The two-sided
+           p
+
+multivariate limit does not exist. For an equal-degree homogeneous quotient Pm /Qm its angular trace is
+Pm (u)/Qm (u) wherever the denominator is nonzero, by homogeneity.
+
+
+                      1
+
+
+
+                      0
+         f
+
+
+
+
+                 −1
+
+                              0        50        100          150       200         250       300       350
+                                                                        ◦
+                                                                    θ( )
+                                                                        f (θ)
+
+
+                                                Figure 11: Angular limit trace.
+
+                                                               16
+Niyazi ÖCAL                                                                                     ONL – Mathematics
+
+                                       
+                                  1 1/2
+                      A2 =                ,        A3 = A2 ⊕ (2),          A4 = A3 ⊕ (−2).
+                                 1/2 −1
+For the quadratic Rayleigh quotient xT An x/∥x∥2 , the extrema are extreme eigenvalues; the uniform spher-
+ical mean is tr(An )/n. The fourth moment identity of uniform sphere coordinates gives RMS squared
+((tr A)2 + 2 tr(A2 ))/(n(n + 2)). These standard identities produce the following verified values.
+
+                             n            Min            Max        Mean            RMS
+                             2     -1.118034     1.118034              0      0.790569
+                             3     -1.118034            2       0.666667      1.064581
+                             4            -2            2              0      0.935414
+
+
+
+
+26       Weighted source coordinates
+
+                                      xi = ai + rwi ui ,       wi > 0,     r ↓ 0.
+Let P, Q be polynomials expanded about a. For a fixed direction u, group monomials by weighted degree
+w · α. If the first nonzero coefficients along the chosen direction are Pp (u) and Qq (u), then P/Q =
+rp−q (Pp (u) + o(1))/(Qq (u) + o(1)). Therefore the limit is zero for p > q, the ratio for p = q, and signed
+divergence for p < q. When leading coefficients vanish, repeat with higher terms or refine the path. This
+is a weighted blow-up/valuation calculation, not a definition of 0/0.
+[9, 5]
+                                              x2 y                              k
+                              g(x, y) =              ,         g(x, kx2 ) =          .
+                                            x4 + y 2                          1 + k2
+All straight-line paths give zero, but parabolic paths attain every value in [−1/2, 1/2]. Thus directional
+angles are insufficient; the order and coefficient of the path must be retained.
+
+
+27       Hidden higher-order limits and cancellation
+
+                                          x3 (y − x2 )
+                         F (x, y) =                     ,         x = r, y = r2 + cr3 .
+                                        x6 + (y − x2 )2
+                             c                      1 − c2
+                     F =          ,     F ′(c) =              ,          L(F ) = [−1/2, 1/2].
+                           1 + c2                  (1 + c2 )2
+Every fixed straight or positive-power monomial approach y = kxm with x > 0 gives zero (including
+the exact cancellation m = 2, k = 1). The two-term path above gives the nonzero values. The inequality
+2|ab| ≤ a2 + b2 bounds the ratio by one half, and continuity of c/(1 + c2 ) shows the cluster interval is
+exhaustive. The full two-variable limit does not exist.
+
+
+
+
+                                                          17
+Niyazi ÖCAL                                                                                         ONL – Mathematics
+
+
+
+                0.5
+
+
+
+                    0
+       F
+
+
+
+
+              −0.5
+                        −4      −3        −2           −1           0            1          2   3       4
+                                                                    c
+                                                                  c/(1 + c2 )
+
+
+                                        Figure 12: Cluster-value function.
+
+                                  r             Direct binary64         Reformulated
+                                  10−6                   0.5                          0.5
+                                  10−12       0.499999998040                          0.5
+                                  10−15       0.499382685584                          0.5
+                                  10−16       0.476370510164                          0.5
+                                  10−17                    0                          0.5
+
+
+
+
+The reformulated expression avoids subtracting nearly equal numbers. The code verifies these values for
+c = 1; the same cancellation-resistant formula follows from classical algebra. This is a numerical use of
+retaining the path coefficient, not evidence that the ONL labels alone improve floating-point arithmetic.
+
+
+
+              0.4
+      Value
+
+
+
+
+              0.2
+
+
+               0
+               10−18 10−17 10−16 10−15 10−14 10−13 10−12 10−11 10−10 10−9 10−8 10−7 10−6 10−5
+                                                        r
+                                                       Direct       Reformulated
+
+
+                                 Figure 13: Cancellation example (binary64).
+
+
+28    Singular integrals and critical scale dimensions
+                                        n
+                                        X                         n
+                                                                  X
+                             Pn (x) =         x2m
+                                               i
+                                                 i
+                                                   ,       D=           1/mi ,       A = D/2.
+                                        i=1                       i=1
+                                                 2n
+                                                       Q
+                                                           i Γ(1 + 1/(2mi ))
+                                         V =                                 .
+                                                             Γ(1 + A)
+Use the substitutions ti = |xi |2mi on each orthant, and the Dirichlet simplex integral to obtain V = |{Pn <
+1}|. The scaling xi = s1/(2mi ) ui yields |{Pn < s}| = V sA . Hence integration against the distribution of
+Pn gives
+
+                                                             18
+Niyazi ÖCAL                                                                                                   ONL – Mathematics
+
+
+
+                                Z                            Z 1
+                                                                                        DV
+                     In (s) =                Pn−s dx = AV           tA−s−1 dt =               ,         s < D/2.
+                                Pn <1                           0                      D − 2s
+                                                      (
+                                                       (1 − δ A−s )/(A − s)                A ̸= s,
+                                        In,δ (s) = AV
+                                                       − log δ                             A = s.
+At and above the critical exponent the positive integral diverges. The cutoff here is explicitly Pn ≥ δ, not
+radial r ≥ δ. This convention corrects ambiguity in earlier tables. For mi = i and s = 1, dimensions
+two and three diverge; dimension four converges to 275.6660620934. The result follows from anisotropic
+scaling and is not a novel integral law established solely by ONL.
+
+                                    n             D                 V           D/2            In (1)
+                                    2             1.5     3.496077             .75               ∞
+                                    3       1.833333      6.161462        .916667                ∞
+                                    4       2.083333     11.026642       1.041667        275.666062
+
+
+
+
+                                        δ                  2D                 3D               4D
+                                        10−2      22.678466          31.705602          48.130141
+                                        10−4      94.394072          78.243062          87.856960
+                                        10−6     321.178731         146.550711         120.647643
+
+
+
+
+               300
+
+
+               200
+        In,δ
+
+
+
+
+               100
+
+
+                 0
+                        10−6                      10−5                   10−4                  10−3                10−2
+                                                                           δ
+                                                                         2D       3D
+                                                                         4D
+
+
+                                               Figure 14: Cutoff integrals for s = 1.
+
+
+29    Degenerate nonlinear differential equations
+                                                                                                
+                                                                                             0 1
+                                    ẍ = x2 ,      ẋ = y,      ẏ = x2 ,       J(0) =             .
+                                                                                             0 0
+                                    x = r2 , y = r3 v,        ṙ = 12 r2 v,      v̇ = r(1 − 23 v 2 ).
+                                            dτ = r dt,       r′ = 12 rv,        v′ = 1 − 32 v 2 .
+The positive-x chart of a weighted blow-up desingularizes the nilpotent origin. √At r = 0 the two equilibria
+v = ± 2/3 have radial eigenvalues v/2 and angular eigenvalues −3v = ∓ 6; both are saddles. Multi-
+       p
+
+plying the original equation by ẋ gives the first integral y 2 /2 − x3 /3 = C. The zero-energy separatrices
+
+
+                                                                    19
+Niyazi ÖCAL                                                                                            ONL – Mathematics
+
+
+are y = ± 2/3x3/2 . For x(0) = 1 on the incoming separatrix, direct integration yields the following
+            p
+
+exact solution.
+
+                                                   6                              −12
+                                  x(t) =           √         ,        y(t) =       √ .
+                                            (t +       6)2                     (t + 6)3
+
+                                       t                     x(t)               y(t)
+                                       0        1.000000000             -0.816496581
+                                       1        0.504244923             -0.292359138
+                                       2        0.303061543             -0.136223055
+                                       5        0.108118048             -0.029026967
+                                       10       0.038712226             -0.006219086
+
+
+
+
+                5
+
+
+                0
+        y
+
+
+
+
+               −5
+
+                       0         0.5        1          1.5            2        2.5        3      3.5      4
+                                                                      x
+                                                             Outgoing       Incoming
+
+
+                                       Figure 15: Zero-energy separatrices.
+
+
+30    Interface PDEs and high-order differential operators
+
+A piecewise ODE u′ = −u, u(−1) = 1, gives u(0− ) = e−1 . With no jump u(1) = e−2 ; with jump
+u(0+ ) = 2u(0− ) it is 2e−2 ; with u(0+ ) = u(0− )/(1 + u(0− )2 ) it is e−2 /(1 + e−2 ). These are different
+interface problems, not competing solutions of one equation with unchanged conditions.
+
+                    Interface                                                                      u(1)
+                    Continuous                                                             0.1353352832
+                    Linear                                                                 0.2706705665
+                    Nonlinear                                                              0.1192029220
+
+
+
+
+                       −(k(x)u′)′ = 0,          u(−1) = 0, u(1) = 1,                 k− = 1, k+ = 4.
+The flux magnitude J = ku′ is constant. The two intervals produce a bulk jump 1.25J. A continuous
+interface gives J = .8. With interface resistance .25, 1 = 1.5J and J = 2/3. Adding a cubic jump .5J 3
+gives 1 = 1.5J + .5J 3 , with the unique positive root J = .5960716379833 since the polynomial is strictly
+increasing. These are chosen boundary operators, comparable with established point-interface models.
+[10, 12, 11]
+                                  n−1      1
+                     ∆ = ∂r2 +        ∂r + 2 ∆S n−1 ,                 ∆S n−1 Yℓ = −ℓ(ℓ + n − 2)Yℓ .
+                                   r      r
+
+                                                                 20
+Niyazi ÖCAL                                                                               ONL – Mathematics
+
+
+                           ∆(rα Yℓ ) = rα−2 {α(α + n − 2) − ℓ(ℓ + n − 2)}Yℓ .
+The harmonic indicial roots are ℓ and −ℓ − n + 2; repeated roots require logarithmic solutions (e.g. n =
+2, ℓ = 0). Applying the same identity twice yields the biharmonic roots ℓ, −ℓ − n + 2, ℓ + 2, −ℓ − n + 4.
+More generally ∆m has indicial factors at shifts 2j, j = 0, . . . , m − 1. Repeated roots generate powers of
+log r.
+
+                          m−1
+                          Y
+                                 [(α − 2j)(α + n − 2 − 2j) − ℓ(ℓ + n − 2)] = 0.
+                           j=0
+
+
+                                        n   Biharmonic roots for ℓ = 0
+                                        2   0, 0, 2, 2
+                                        3   -1, 0, 1, 2
+                                        4   -2, 0, 0, 2
+                                        5   -3, -1, 0, 2
+                                        6   -4, -2, 0, 2
+
+
+
+
+                         n = 4, ℓ = 0 :       f (r) = A + B/r2 + Cr2 + D log r.
+
+
+Part IX
+
+Harmonics, graphs and spectra
+31    Fourier and distributional analysis
+                                               
+                                               −1
+                                                           −1 < x < 0,
+                                        f (x) = 0           x = 0,
+                                               
+                                                2           0 < x < 1.
+                                               
+
+                                                       ∞
+                                             1 6 X sin((2j + 1)πx)
+                                   fper (x) ∼ +                    .
+                                             2 π        2j + 1
+                                                      j=0
+
+For the period-two extension, direct integration against cosine and sine gives zero cosine coefficients and
+sine coefficients 6/(πk) for odd k. At the jump the Fourier series tends to the mean 1/2, independently
+of the assigned central point value. ONL stores the left trace −1, actual central value 0, and right trace
+2. For the nonperiodic step on the full line the distributional derivative is 3δ0 ; for the periodic extension
+additional jumps at odd integers contribute with negative sign.
+
+
+
+
+                                                       21
+Niyazi ÖCAL                                                                                                         ONL – Mathematics
+
+
+
+                       2
+
+                       1
+       fN
+
+
+                       0
+
+                      −1
+
+                      −1.2     −1   −0.8 −0.6 −0.4 −0.2                0       0.2     0.4         0.6       0.8      1    1.2
+                                                                       x
+                                                                N =3          N = 15
+
+
+                                     Figure 16: Fourier partial sums near the discontinuity.
+
+
+32    Spherical harmonic spectra
+                                                                                  
+                                                                      n+ℓ−1    n+ℓ−3
+                               λℓ = ℓ(ℓ + n − 2),             Mn,ℓ =         −        .
+                                                                        ℓ       ℓ−2
+The multiplicity follows by subtracting the dimension of degree ℓ − 2 homogeneous polynomials from that
+of degree ℓ (harmonic decomposition). The second binomial term is zero for ℓ < 2. On S 2 , multiplicities
+are 2ℓ + 1; on S 3 they are (ℓ + 1)2 . These are classical spherical harmonics on the chosen continuous
+refinement, not extra modes implied by the finite ONL labels.
+
+                                                      ℓ   λ3     M3      λ4    M4
+                                                      0    0       1      0      1
+                                                      1    2       3      3      4
+                                                      2    6       5      8      9
+                                                      3   12       7     15     16
+                                                      4   20       9     24     25
+                                                      5   30      11     35     36
+                                                      6   42      13     48     49
+
+
+
+
+                      40
+       Multiplicity
+
+
+
+
+                      20
+
+
+                       0
+                        −0.5   0    0.5    1    1.5       2     2.5      3    3.5      4     4.5         5    5.5     6   6.5
+                                                                         ℓ
+                                                                  M3,ℓ        M4,ℓ
+
+
+                                          Figure 17: Spherical harmonic multiplicities.
+
+
+
+
+                                                                  22
+Niyazi ÖCAL                                                                                            ONL – Mathematics
+
+
+33    Weighted ONL graph
+                                               
+                                         1 −1 0
+                                   L = −1 3 −2 ,                          p(t) = e−tL p(0).
+                                         0 −2 2
+Choose edge weights 1√and 2. The characteristic polynomial is λ(λ2 − 6λ + 6) for det(λI − L). Hence
+eigenvalues are 0, 3 ± 3, rank 2, trace 6 and determinant 0. The rows and columns sum to zero, so the
+diffusion conserves mass. The negative Laplacian has nonnegative off-diagonals and is a Markov generator;
+connectedness implies convergence to (1, 1, 1)T /3. Starting from (1, 0, 0)T gives the following reproduced
+values at t = 1.
+
+                                 p(1) = (0.50876495, 0.28496391, 0.20627114)T .
+
+                                                      1                        2
+                                       −0                        Ω0                     +0
+
+
+                                                Figure 18: Three-state path graph.
+
+
+                     1
+      Probability
+
+
+
+
+                    0.5
+
+
+
+                     0
+                     −0.5   0    0.5        1       1.5      2        2.5      3     3.5     4   4.5     5    5.5
+                                                                       t
+                                                                  −0         Ω0
+                                                                  +0
+
+
+                                 Figure 19: Graph diffusion from a left-boundary state.
+
+
+Part X
+
+Numerical algorithms
+34    Corrected trapezoidal quadrature
+                                                                             
+                                                                 N
+                                                                 X −1
+                            TN = h  12 (f (a) + f (b)) +               f (xj ) ,   h = (b − a)/N.
+                                                                 j=1
+
+Assume that zero is an interior grid node and the restrictions to the two sides are C 2 up to their respective
+endpoints. Splitting the composite trapezoid at zero replaces its weight hf (0) by h(f (0− ) + f (0+ ))/2.
+The exact correction is therefore
+
+                                                          h
+                                   TONL = TN +              {f (−0) + f (+0) − 2f (Ω0 )}.
+                                                          2
+
+
+                                                                 23
+Niyazi ÖCAL                                                                                          ONL – Mathematics
+
+
+Because the correction gives the split composite rule exactly, the classical C 2 trapezoidal error bound on
+both subintervals is O(h2 ). The uncorrected error contains an O(h) term unless the center value is the
+average trace. Algebraically ∂TONL /∂f (Ω0 ) = 0. The rule is not a new quadrature family distinct from
+split trapezoidal integration. Corrections for general discontinuities also exist in the numerical literature.
+[13, 14]
+                               
+                                  x
+                               e
+                                           x < 0,
+                        f (x) = 0           x = 0,    I = 4 − e−1 − cos 1 = 3.091818252960418 . . .
+                               
+                                2 + sin x   x > 0,
+                               
+
+
+                                      N        Uncorrected error          Corrected error
+                                      20       0.149856465915            0.000143534085
+                                      100      0.029994252814          5.7471862 × 10−6
+                                      1000     0.002999942526          5.7474264 × 10−8
+                                      10000    0.000299999425         5.7474288 × 10−10
+
+
+
+
+                       10−1
+      Absolute error
+
+
+
+
+                       10−4
+
+
+                       10−7
+
+
+                       10−10
+                                                102                            103                       104
+                                                                      N
+                                                        Uncorrected       Corrected / split
+
+
+                                      Figure 20: Quadrature convergence, log-log axes.
+
+
+              Method                                                                              Absolute error
+              Split Gauss–Legendre, 8 total nodes                                             6.1118666 × 10−10
+              Split Gauss–Legendre, 16 nodes                                                  4.4408921 × 10−16
+              Split adaptive SciPy quad                                                       4.4408921 × 10−16
+
+
+
+
+The split trapezoid has exactly the same error as the ONL rule. High-order Gaussian and adaptive integra-
+tion achieve greater accuracy in this smooth-piece example with far fewer nodes. No latency comparison
+was performed.
+
+
+35    Numerical precision and computation
+
+IEEE 754 signed zero represents sign information in floating-point values; it does not implement the three
+ONL labels or the Puiseux field. The delayed-observation principle prevents information loss caused by
+deliberate label reduction, not every roundoff error. Formal series operations may grow in coefficient
+count and degree. Exact rational or symbolic arithmetic, compensated summation, interval arithmetic
+
+
+                                                             24
+Niyazi ÖCAL                                                                                             ONL – Mathematics
+
+
+and automatic differentiation are relevant baselines. A claim of lower algorithmic complexity requires a
+specified input representation, cost model, error tolerance and proof or measured benchmark. The present
+work establishes correctness of chosen examples, not a general complexity improvement.
+
+
+Part XI
+
+Information theory and quantum error correction
+36    Information capacity and loss
+                X
+     H(p) = −           pi log2 pi ,      H(.2, .5, .3) = 1.4854752972,            Hmax (On central fiber) = n log2 3.
+                    i
+The three-state capacity is 1.5849625007 bits per symbol under a uniform distribution. The classical
+projection of the central fiber is constant, with entropy zero. This is an entropy of the assigned labels,
+not a physical storage capacity or evidence of new information creation. A binary fixed-length encoding
+of a ternary symbol needs two bits; efficient block coding may approach log2 3.
+
+                                 I(S; Q(Y )) ≤ I(S; Y ),                  R∗ (Y ) ≤ R∗ (Q(Y )).
+Data processing gives the first inequality. For the second, any decision based on Q(Y ) can also be com-
+puted from Y , so the optimal Bayes risk using Y cannot be worse. With a deterministic ternary quantizer,
+renaming the three bins ONL changes no risk or mutual information. The only possible gains are relative
+to a constrained baseline, altered decisions, additional data or different computational costs.
+[15, 16]
+
+
+37    Mathematical foundations of QEC
+
+                   |0L ⟩ = |0 · · · 0⟩,     |1L ⟩ = |1 · · · 1⟩,        Sj = Zj Zj+1 ,   P Ea† Eb P = cab P.
+The last identity is the Knill–Laflamme condition for correctable errors. A repetition code protects against
+bit flips only; it is not a full fault-tolerant quantum memory. If a simultaneous unitary change of basis trans-
+forms P and every Ea , the condition is unchanged. Consequently mere ONL relabeling cannot improve a
+quantum code. Here ONL acts on noisy classical stabilizer outcomes, not the physical Hilbert space.
+[17, 18] Experimental surface-code work reported a distance-seven memory using 101 physical qubits,
+logical error per cycle 0.143%±0.003% and suppression factor 2.14±0.02. Recent soft decoding research
+includes superconducting repetition codes up to distance 51 and resource-overhead studies; quantum LDPC
+codes are a further important baseline. These published results are context, not measurements of ONL and
+not numerically comparable with the synthetic model below.
+[19, 20, 21, 22]
+
+
+38    Three-state observation and adaptive source
+                                                                                     
+                                                                                     −0 Y < a,
+                                                                                     
+                     Y = 2S − 1 + σZ,             Z ∼ N (0, 1),           Qa,b (Y ) = Ω0 a ≤ Y ≤ b,
+                                                                                     
+                                                                                      +0 Y > b.
+                                                                                     
+
+
+
+
+                                                                   25
+Niyazi ÖCAL                                                                                                 ONL – Mathematics
+
+
+                                                                                             σ2      p
+                           Ns = (a + b)/2,       τ = (b − a)/2,                n(p, σ) = −      log     .
+                                                                                             2      1−p
+Here p = Pr(S = 1) in the last equation, which is the optimal binary Bayes boundary for symmetric unit
+means and equal decision costs. For each bin [l, u), conditional probability under S = s is Φ((u − (2s −
+1))/σ) − Φ((l − (2s − 1))/σ). Thus a finite-label observation preserves uncertainty information absent
+in a binary sign. The three labels are a classical quantizer, not three physical quantum states.
+
+                                       −0                                  Ω0                       +0
+
+                     0.4
+          p(y | S)
+
+
+
+
+                     0.2
+
+
+                      0
+                            −3         −2                −1                0            1              2         3
+                                                                           y
+                                                                  S=0            S=1
+
+                               Figure 21: Ternary quantization of Gaussian analog readout.
+
+
+39    Adaptive decoder and exact likelihood recursion
+                                            d (e,f )
+                                 Mef = pdH             (1 − pd )d−dH (e,f ) ,       e, f ∈ {0, 1}d .
+With independent bit-flip probability pd , wh is the joint probability of the hidden error and observed history.
+Propagate by w ← wM , then multiply each component by its conditional bin likelihood. In the final
+ideal syndrome, two complementary patterns e, ē remain. Maximum posterior decoding selects the more
+probable pattern. Summing the lesser mass over each pair and each history gives the exact Bayes risk.
+                                                   XX
+                                            PL =                  min(wh (e), wh (ē)).
+                                                       h {e,ē}
+
+                      (a, b)MI = arg max I(S; Qa,b (Y )),                  (a, b)risk = arg min PL (a, b | h).
+                                      a<b                                                     a<b
+
+The exact benchmark uses three qubits, pd = .04, three noisy rounds with σ = (.55, 1.25, .85), and one
+additional independent error transition before the ideal final syndrome. Six noisy stabilizer observations
+have 26 = 64, 36 = 729 or 46 = 4096 discrete histories. The MI search uses 1001 prior values and 9870
+threshold pairs from 141 grid points in [−3.5, 3.5]. At prior .2 the optimized thresholds are listed below.
+The risk-adaptive method uses calibrated symmetric LLR thresholds for the first five observations and
+searches the final threshold pair conditional on history. It is a terminal-stage optimization, not a globally
+optimal adaptive policy.
+
+                                                   σ              a        b     Ns
+                                                   .55      -.15        .35       .10
+                                                   1.25     -.45       1.00     .275
+                                                   .85      -.25        .65       .20
+
+
+
+
+                                                                      26
+Niyazi ÖCAL                                                                              ONL – Mathematics
+
+
+
+                                                w ← wM
+
+
+                                            p = Pr(S = 1 | h)
+
+
+                                    (a, b) ← arg max I or arg min PL
+
+
+                                        Qa,b (Y ) ∈ {−0, Ω0 , +0}
+
+
+                                           we ← we Pr(Q | e)
+
+
+                                            arg max(we , wē )
+
+                          Figure 22: Observation and Bayesian decoding pipeline.
+
+At p = .2 and σ = 1.25, the entropy calculation I(S; Q) = H((1 − p)A + pB) − (1 − p)H(A) −
+pH(B), where A, B are the conditional bin probability vectors, yields 0.166935425 bits for hard threshold
+0, 0.204606229 bits for symmetric ternary thresholds ±.7, and 0.206533855 bits for optimized thresholds
+(−.45, 1). The last two differ by approximately 0.94 percent relative to the symmetric ternary result.
+Maximizing mutual information is not equivalent in general to minimizing terminal logical risk.
+
+
+40     Reproduced QEC experiments
+
+40.1   Exact discrete benchmark and analog Monte Carlo
+
+        Decoder                                                     PL (%)    Relative reduction (%)
+        Hard                                                     4.64379231                  0.0000
+        Fixed raw ternary                                        4.05836404                 12.6067
+        MI-adaptive ternary                                      4.01523613                 13.5354
+        Calibrated LLR ternary                                   3.92359279                 15.5089
+        Terminal risk-adaptive                                   3.90903088                 15.8224
+        Four levels                                              3.87280141                 16.6026
+        Analog                                                   3.72274840                 19.8339
+
+
+
+
+All discrete risks were recomputed by the supplied exact benchmark. Optimized raw symmetric
+threshold is .4746206833; optimized calibrated LLR half-width is 2.9453854574; four-level LLR
+half-width is 2.9182138748. These are numerical optima within the searched parameterization, not
+universal optima. The analog result is a Rao–Blackwellized Monte Carlo estimate over 300,000 syn-
+thetic trials (seed 20261202), standard error .0001277778 as a probability; 95 percent normal interval
+[3.697704, 3.747793]%. Discrete probability masses sum to one to floating-point precision.
+
+
+
+
+                                                   27
+Niyazi ÖCAL                                                                                                     ONL – Mathematics
+
+
+
+                       4.644
+
+                                        4.058        4.015             3.924         3.909           3.873
+                 4                                                                                                 3.723
+        PL (%)
+
+
+                 2
+
+
+
+                 0
+                         d             3                3           R3              k3               R4             g
+                     Har           Raw             MI                          Ris                               alo
+                                                                  LL                            LL             An
+
+
+                                      Figure 23: Exact discrete risks and analog estimate.
+
+The terminal risk-adaptive method reduces error relative to hard decoding by 15.82 percent, and relative
+to calibrated fixed ternary decoding by 0.371 percent. The four-level and analog methods remain better.
+A standard ternary decoder using the same bins and Bayes update produces identical results. The original
+ONL set has no intrinsic effect on the noise.
+
+
+40.2   Independent 450,000-trial repetition-code benchmark
+
+A separate fresh simulation replaces earlier unarchived Monte Carlo values. It uses d = 3, 5, 7, respectively
+3, 4, 5 noisy rounds, 150,000 trials each, pd = .03, and σ = 1/Φ−1 (.9) = .780304146072, giving a 10
+percent hard readout error for each isolated syndrome measurement. The final syndrome is ideal, with no
+additional physical error transition after the last noisy round. All decoders receive the same histories. The
+ternary thresholds are ±.5, four-level thresholds −.5, 0, .5; analog likelihood is the Gaussian density. This
+protocol is explicitly different from the exact benchmark.
+
+                                  d     Hard (%)    Ternary (%)          Four (%)        Analog (%)
+                                  3     1.874000            1.772667     1.739333          1.503333
+                                  5     0.717333            0.622000     0.582000          0.493333
+                                  7     0.280667            0.210000     0.192667          0.159333
+
+
+
+
+                        d      Hard minus ternary (pp)         95% paired CI              Relative reduction
+                        3                       .101333        [.071427,.131240]                      5.407%
+                        5                       .095333        [.063679,.126988]                     13.290%
+                        7                       .070667        [.047222,.094111]                     25.178%
+
+
+
+
+                                                                  28
+Niyazi ÖCAL                                                                                           ONL – Mathematics
+
+
+
+
+      Failure (%)     100
+
+
+
+                    10−0.5
+
+
+
+                                 3       3.5       4        4.5        5      5.5       6       6.5          7
+                                                                       d
+                                                                Hard        Ternary
+                                                              Four levels   Analog
+
+
+                         Figure 24: New 450,000-trial benchmark (logical failure per simulated history).
+
+Paired confidence intervals use the sample variance of the difference of the two binary error indicators,
+with a normal approximation. These are not per-cycle hardware logical error rates, thresholds, or results
+for general Pauli errors. Both simulations show a gain over hard decoding but not over equal-data optimal
+analog decoding. The three-state method is equivalent to an ordinary ternary quantizer with the same
+thresholds.
+
+
+Part XII
+
+Theorems and proofs
+41     Consolidated theorem and proposition ledger
+
+The following is the cross-reference ledger for all 34 mathematical results in the research plan. C denotes
+a classical identity used in the realization; M denotes a result about the explicitly specified ONL model
+(which may itself follow from classical results). M is not a claim of novelty in world literature. Proofs and
+calculations are given in the referenced sections.
+
+         No           Result                                                                          Sec.       Type
+            1         Additive group obstruction                                                        9        M
+            2         Fiber cardinality of a homomorphism                                               9        C
+            3         Order completeness                                                               11        M
+            4         Classical preservation                                                            8        M
+            5         Residue quotient                                                                  8        C
+            6         Lossless composition in field                                                     9        C
+            7         Necessity of delayed observation                                                  9        M
+            8         Invertible source transition                                                     13        C
+            9         Source-transport isometry                                                        17        M
+           10         Valuation identities                                                             12        C
+           11         Relative Archimedean criterion                                                   12        C
+           12         Central count                                                                    21        M
+           13         Active-coordinate distribution                                                   21        M
+           14         Projection fiber theorem                                                         21        M
+           15         Volume valuation under homothety                                                 12        C
+           16         Angular trace                                                                    25        C
+           17         Weighted limit criterion                                                         26        C
+           18         Higher-order cluster interval                                                    27        C
+
+
+                                                                  29
+Niyazi ÖCAL                                                                               ONL – Mathematics
+
+
+
+       No    Result                                                                       Sec.   Type
+       19    Equilibrium enumeration                                                        23   M
+       20    Tangent spectrum                                                               23   M
+       21    Sink/source counts                                                             23   M
+       22    Saddle count                                                                   23   M
+       23    Radial dynamics                                                                24   M
+       24    Singular integral convergence                                                  28   C
+       25    Gamma integral formula                                                         28   C
+       26    Harmonic indicial roots                                                        30   C
+       27    Biharmonic indicial roots                                                      30   C
+       28    Spherical harmonic multiplicities                                              32   C
+       29    Contrast rank and kernel                                                       14   C
+       30    Trapezoid convergence                                                          34   M
+       31    Center-value invariance                                                        34   M
+       32    Bayes composition                                                              15   C
+       33    Maximum central entropy                                                        36   M
+       34    Data processing and Bayes bound                                                36   C
+
+
+
+
+For the delayed-observation necessity, q(ε) = q(2ε) = +0 yet subtraction of the same ε gives distinct
+observations. Thus the equivalence induced by q is not an additive congruence. For the source-transport
+isometry, define ja (x) = x − a ∓ 1 on the left/right branches with the respective offsets −1, +1, and zero
+at the center. Translating the physical source from a to b and all branch coordinates by b − a preserves j,
+so it preserves |j(x) − j(y)|. These arguments supplement the section proofs.
+
+
+Part XIII
+
+Implications and scientific discussion
+42    Implications for mathematics
+
+The proven distinction is between a refined observation space and a field. The bridge preserves the real
+subfield and adds formal asymptotic data; the central labels do not carry all of these data by themselves. The
+most coherent mathematical use is to index traces, directions and formal residuals in singularity analysis.
+The angular and weighted refinements are separate models, so their continuous information must not be
+inferred solely from the finite 3n labels.
+
+
+43    Potential technological applications
+
+Computational science, engineering and robotics can use distinct left/right traces and singularity charts.
+Classical or quantum-control electronics can use multilevel confidence quantization. Symbolic or
+automatic-differentiation systems can retain residual coefficients before projection. These are potential
+application routes with established analogues. The current manuscript contains no benchmark on
+industrial hardware, AI models, cryogenic loads, physical decoherence, or large-scale quantum codes. It
+cannot establish physical power savings or a reduction in physical qubit requirements.
+
+
+44    Novelty, baselines and limitations
+
+
+                                                     30
+Niyazi ÖCAL                                                                                          ONL – Mathematics
+
+
+
+     Result                                                       Interpretation
+     Three distinct labels with real projection                   ONL conceptual definition
+     Additive-group obstruction                                   Direct consequence of fiber cardinality
+     Puiseux bridge                                               Known ordered field and residue algebra
+     Angular and weighted refinements                             Related to established blow-up methods
+     Equilibrium counts                                           Proven for selected cubic vector field
+     Quadrature gain                                              Equal to split trapezoid
+     QEC gain over hard decoding                                  Equal to ordinary calibrated ternary decoding
+     Independent mathematical superiority                         Not established
+
+
+
+
+Literature was checked for the main closely related mathematical and QEC methods; this is not a system-
+atic exhaustive novelty search. The observation geometry, auxiliary field and decoder choice must remain
+explicit. The 36-heading checklist establishes coexistence of classical and extended structures, not satis-
+faction of all 36 axioms by a single new complete ordered field. The 30-rule list contains derived facts,
+and no independence or minimality claim is made.
+
+
+45      Conclusion
+
+The unchanged ONL set can be consistently ordered and linked to a real-closed calculation field. This
+recovers classical results through the residue map, while delayed observation distinguishes signs and orders
+of vanishing. For the selected cubic vector field, sign-support patterns correspond exactly to its angular
+equilibria, with closed-form tangent spectra. Weighted coordinates give tractable limits, singular integral
+criteria and degenerate ODE solutions. Numerical studies confirm the stated examples and quantify a
+benefit of three-state measurement information over hard decoding; four-level and analog baselines remain
+stronger. This manuscript records a coherent mathematical realization and a reproducible research basis,
+not a proof that ONL is intrinsically superior to established mathematics.
+
+
+Part XIV
+
+Mathematical appendices and computation
+46      Appendix inventory and notation
+
+              Symbol       Meaning
+              O            Original ONL observation set
+              K            Real Puiseux field
+              F, m         Finite valuation ring and infinitesimal ideal
+              q, π, st     Observation, projection, residue
+              ν            Least nonzero exponent
+              Ns           Local source coordinate
+              u, r, wi     Direction, radius, weight
+              pd , σ, PL   Data error, readout scale, logical error risk
+
+
+
+
+                                                             31
+Niyazi ÖCAL                                                                               ONL – Mathematics
+
+
+
+      Appendix   Content                                                       Location
+      A          Notation                                                      46
+      B          30 rules                                                      5
+      C          16 analysis headings and proof                                6, 9, 11, 12
+      D          20 geometry headings                                          7, 10, 12
+      E          Operation tables                                              9
+      F          Puiseux and Laurent arithmetic                                8, 9, 12
+      G          Combinatorial derivations                                     21
+      H          Jacobian and eigenvalues                                      23
+      I          ODE solutions                                                 24, 29, 30
+      J          Singular integrals                                            28
+      K          Harmonic and spectral results                                 31–33
+      L          Numerical error                                               27, 34–35
+      M          QEC transition model                                          39–40
+      N          Python files                                                  47
+      O          Raw numerical summaries                                       results/
+      P          Reproducibility                                               47
+      Q          Parameters and seeds                                          40, 47
+      R          Literature comparison                                         44, 50
+
+
+
+
+47      Separate Python sources and reproducibility
+
+The planned twenty narrowly named modules are consolidated into three independently executable Python
+files. The manuscript contains mathematical algorithms and equations but no embedded source code. The
+files in the accompanying code directory are language-independent; comments and output identifiers use
+English, and the two articles explain all parameters and results in their respective languages. All three
+files were executed for this manuscript. Outputs are stored in the results directory. The earlier unarchived
+simulation values are superseded by the new 450,000-trial run.
+
+     File                                                 Function
+     onl_math_validation.py                               Symbolic axioms, integrals, eigenvalues, numer-
+                                                          ical limits and ODEs
+     onl_qec_exact_benchmark.py                           Exact discrete risks, threshold grid and 300,000
+                                                          analog trials
+     onl_qec_simulation.py                                450,000 paired synthetic trials
+
+
+
+
+Dependencies: Python 3, NumPy, SciPy, SymPy, mpmath. The QEC seed is 20261202. See the accompa-
+nying requirements and README files for execution commands. Exact discrete risks use floating-point
+probability evaluation; exact arithmetic in the axiom test uses symbolic polynomials. Numerical tables are
+rounded for readability, with raw outputs provided separately. The two LaTeX files compile with pdfLaTeX
+and include their figures directly; no external graphics are required.
+
+
+
+
+                                                    32
+Niyazi ÖCAL                                                                              ONL – Mathematics
+
+
+Part XV
+
+Figure and chart inventory
+48    Geometric figures
+
+The diagrams included in the manuscript cover the original ONL, bridge architecture, infinitesimal trian-
+gle and Pasch example, projective circle, two-dimensional direction labels, three-dimensional grid, tesser-
+act skeleton, graph and QEC observation/decoder. The remaining proposed diagrams are expressed by
+equations or grouped into these figures. Thus the earlier 26-figure inventory is consolidated rather than
+duplicated into 26 independent illustrations.
+
+
+49    Numerical charts and data coverage
+
+The numerical figures show combinatorial growth, stability classes, radial solutions, angular limits, cluster
+functions, cancellation, cutoff integrals, separatrices, Fourier partial sums, harmonic multiplicities, graph
+diffusion, quadrature convergence and the two QEC experiments. The remaining planned plots are repre-
+sented by tables or formulas; no timing or energy-efficiency chart is fabricated where measurements are
+absent. The figures are original computational illustrations based on the given formulas and reproduced
+experiments.
+
+
+Part XVI
+
+References and publication statements
+50    References and research declarations
+
+Data and code. All simulations are synthetic; no personal or proprietary hardware data were used. The
+separate code files and numerical output summaries accompany this manuscript.
+AI assistance. The Source Number and ONL concepts were supplied by the author. ChatGPT (OpenAI)
+assisted with formal modeling, mathematical derivation, literature exploration, calculations, Python code,
+figures, drafting, translation and LaTeX preparation. This draft requires the author's review and approval
+before submission; AI is not a coauthor.
+Funding and competing interests. To be confirmed by the author before submission.
+
+
+References
+ [1] N. Öcal, How Far Can We Advance in Mathematics and Physics with a New Number Line and a New Element
+     While Preserving Established Scientific Knowledge? (2026), author-supplied manuscript; reported archive
+     identifier https://doi.org/10.5281/zenodo.24746131 (not independently resolved in this preparation).
+ [2] D. Hilbert, Foundations of Geometry, translated by E. J. Townsend, Open Court (1902); https://www.gute
+     nberg.org/ebooks/17384.
+ [3] W. Rudin, Principles of Mathematical Analysis, 3rd ed., McGraw-Hill (1976).
+ [4] J. R. Munkres, Topology, 2nd ed., Prentice Hall (2000).
+ [5] J. Bochnak, M. Coste and M.-F. Roy, Real Algebraic Geometry, Springer (1998), https://doi.org/10.100
+     7/978-3-662-03718-8.
+
+
+                                                     33
+Niyazi ÖCAL                                                                                   ONL – Mathematics
+
+
+ [6] E. Artin, Algebraic Numbers and Algebraic Functions, Gordon and Breach (1967); Newton–Puiseux series
+     background.
+ [7] IEEE, IEEE Standard for Floating-Point Arithmetic, IEEE Std 754-2019 (2019), https://doi.org/10.110
+     9/IEEESTD.2019.8766229.
+ [8] A. G. Baydin, B. A. Pearlmutter, A. A. Radul and J. M. Siskind, Automatic differentiation in machine learning:
+     a survey, JMLR 18 (2018), 1–43. https://arxiv.org/abs/1502.05767.
+ [9] H. Jardón-Kojakhmetov and C. Kuehn, A survey on the blow-up method for fast-slow systems, (2021), https:
+     //arxiv.org/abs/1901.01402.
+[10] L. C. Evans, Partial Differential Equations, 2nd ed., AMS (2010).
+[11] P. Kuchment, Quantum graphs: an introduction and a brief survey (2008), https://arxiv.org/abs/0802
+     .3442.
+[12] A. Mostafazadeh, Nonlinear scattering and its transfer matrix formulation in one dimension, Eur. Phys. J. Plus
+     134 (2019), https://arxiv.org/abs/1806.02610.
+[13] S. Mahata, S. Rathan, J. Ruiz-Álvarez and D. F. Yáñez, A general correction for numerical integration rules
+     over piece-wise continuous functions (2025), https://arxiv.org/abs/2501.14608.
+[14] R. L. Burden and J. D. Faires, Numerical Analysis, 9th ed., Brooks/Cole (2011).
+[15] C. E. Shannon, A mathematical theory of communication, Bell Syst. Tech. J. 27 (1948), 379–423, 623–656.
+[16] T. M. Cover and J. A. Thomas, Elements of Information Theory, 2nd ed., Wiley (2006).
+[17] E. Knill and R. Laflamme, Theory of quantum error-correcting codes, Phys. Rev. A 55 (1997), 900, https:
+     //doi.org/10.1103/PhysRevA.55.900.
+[18] M. A. Nielsen and I. L. Chuang, Quantum Computation and Quantum Information, 10th anniversary ed., Cam-
+     bridge University Press (2010).
+[19] R. Acharya et al., Quantum error correction below the surface code threshold, Nature 638 (2025), 920–926,
+     https://doi.org/10.1038/s41586-024-08449-y.
+[20] M. D. Hanisch, B. Hetényi and J. R. Wootton, Soft information decoding with superconducting qubits (2026),
+     https://doi.org/10.1103/y9fh-4x6n; https://arxiv.org/abs/2411.16228.
+[21] Reducing quantum error correction overhead using soft information (2026), https://doi.org/10.1088/20
+     58-9565/ae4e55; https://arxiv.org/abs/2504.03504.
+[22] S. Bravyi et al., High-threshold and low-overhead fault-tolerant quantum memory, Nature 627 (2024), 778–782,
+     https://doi.org/10.1038/s41586-024-07107-7.
+[23] P. Virtanen et al., SciPy 1.0: fundamental algorithms for scientific computing in Python, Nature Methods 17
+     (2020), 261–272, https://doi.org/10.1038/s41592-019-0686-2.
+[24] C. R. Harris et al., Array programming with NumPy, Nature 585 (2020), 357–362, https://doi.org/10.1
+     038/s41586-020-2649-2.
+
+
+
+
+                                                        34
+

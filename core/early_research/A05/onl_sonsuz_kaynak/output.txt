@@ -1,0 +1,134 @@
+{
+  "tracking": {
+    "0.1": {
+      "amplitude": 0.4472135954999579,
+      "phase_deg": 63.43494882292201,
+      "rms_tracking_error": 0.6324555320336758
+    },
+    "0.05": {
+      "amplitude": 0.7071067811865475,
+      "phase_deg": 45.0,
+      "rms_tracking_error": 0.49999999999999994
+    },
+    "0.01": {
+      "amplitude": 0.9805806756909201,
+      "phase_deg": 11.309932474020215,
+      "rms_tracking_error": 0.1386750490563073
+    },
+    "0.001": {
+      "amplitude": 0.9998000599800071,
+      "phase_deg": 1.1457628381751035,
+      "rms_tracking_error": 0.014139308044851598
+    }
+  },
+  "feedback": [
+    {
+      "k": 0,
+      "equilibria": [
+        [
+          0.0,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "k": 0.5,
+      "equilibria": [
+        [
+          0.0,
+          -0.5
+        ]
+      ]
+    },
+    {
+      "k": 1,
+      "equilibria": [
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "k": 1.5,
+      "equilibria": [
+        [
+          -0.7071067811865476,
+          -1.0000000000000002
+        ],
+        [
+          0.0,
+          0.5
+        ],
+        [
+          0.7071067811865476,
+          -1.0000000000000002
+        ]
+      ]
+    },
+    {
+      "k": 2,
+      "equilibria": [
+        [
+          -1.0,
+          -2.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          -2.0
+        ]
+      ]
+    }
+  ],
+  "qec_coherent_control": [
+    {
+      "tau": null,
+      "residual_amplitude": 1,
+      "infidelity": 1.5829346663388242e-05,
+      "numerical_infidelity": 1.5829346663486034e-05,
+      "unitarity_residual": 5.260395560409519e-15
+    },
+    {
+      "tau": 0.1,
+      "residual_amplitude": 0.9875704921513918,
+      "infidelity": 1.5056945587169927e-05,
+      "numerical_infidelity": 1.5056945587263622e-05,
+      "unitarity_residual": 1.3368855555780247e-15
+    },
+    {
+      "tau": 0.01,
+      "residual_amplitude": 0.532018044501408,
+      "infidelity": 1.2682649171195971e-06,
+      "numerical_infidelity": 1.2682649171316587e-06,
+      "unitarity_residual": 9.420554832748748e-16
+    },
+    {
+      "tau": 0.001,
+      "residual_amplitude": 0.06270819398473762,
+      "infidelity": 2.448032825082588e-10,
+      "numerical_infidelity": 2.448032825275144e-10,
+      "unitarity_residual": 3.1401849173994775e-16
+    },
+    {
+      "tau": 0.0001,
+      "residual_amplitude": 0.006283061285744981,
+      "infidelity": 2.4672062812907713e-14
+    }
+  ],
+  "bayes": {
+    "threshold": 1.1487799625336474,
+    "fixed_risk": 0.022750131948179195,
+    "adaptive_risk": 0.002784805961667904
+  },
+  "graph_commutator_norm": 7.3484692283495345,
+  "counts": {
+    "Değişmez": 21,
+    "Temsil / ek bilgi": 9,
+    "Yeni dinamik / koşul": 10
+  }
+}
+rows 40

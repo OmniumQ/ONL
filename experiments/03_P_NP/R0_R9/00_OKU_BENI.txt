@@ -1,0 +1,1 @@
+Deney 3 R0–R9 kapanış arşivi. 6 Aralık 2026. Altı özgün ZIP SHA-256/CRC doğrulandı. R7–R9 kod aktarımı, özgün çıktı değil; yeniden çalıştırılmadı. Ham veri ve hesap kayıtları önceki MASTER dosyasında ve özgün ZIP üyelerinde tam olarak korunur. Deney 3 kapalı, ONL-X2 planlandı ancak başlanmadı. Yeni çalışma yalnız açık kullanıcı talebiyle.

@@ -1,0 +1,191 @@
+# UST-MASTER-17 — Madde, Enerji, Karanlık Madde, Karanlık Enerji, Dört Kasa, Enflasyon ve C/Q/Omnium Birleşik Hesabı
+**Tarih:** 23 Kasım 2026  
+**Statü:** Gözlemsel Planck-benzeri kalibrasyon + UST'nin eski kaynaktan alınan ansatzları + yeni koşullu 4D etkin kozmoloji. Bu sonuçlar UST'nin deneysel doğrulaması veya UV-tamamlanmış GR+QFT kanıtı değildir.
+
+## 1. Önceki kaynaklardan alınan kabuller
+- UST hiyerarşisi değişmez: `U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR+QFT → (w0,wa,S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle`.
+- 17 kurucu postulat; Omnium (0. Element) dışsal bir hacim değil, geometrinin kurucu altyapısı; kanal Q gözlemlenebilir/aktif, C saklı; S=0 toplam bilgi dengesi postulattır.
+- Sürekli *yerel* Q–Ω–C kuplajı; uzak konumlar arasında ışıktan hızlı sinyal varsayılmıyor.
+- Kasa 1=mikro, 2=sezyum referanslı günlük gerçeklik, 3=makro ve gravitasyonel zaman, 4=kozmik/çevrim zamanı ve Z-denetimi.
+- **1 UST tıkı = 60 dijital kronometre salisesi = 0,6 SI saniyesi**. Bu kullanıcının son açık birim seçimi olup Türkçe sözlükteki 1/60 s salise kullanımıyla karıştırılmamalıdır. BIPM: 1 SI saniyesi=9.192.631.770 Cs-133 periyodu, dolayısıyla 1 tık=5.515.579.062 Cs periyodu.
+- `/mnt/data/ust.txt` kaynak kodundaki **eski** bütçe: Ωb=0,0486, ΩDM=0,2717, ΩΛ=0,6857; toplam 1,006. Eski girdiler silinmemiştir; aşağıdaki kapalı örnek bütçeyle karıştırılmaz.
+
+## 2. Birlikte kullanılan UST parametreleri
+\[
+N_b=\frac{3-\sqrt3}{2}-\frac\alpha{17}=0.633545340182,\quad C_{cb}=1-N_b=0.366454659818,
+\]
+\[
+T_{Om}=e^{-2\pi N_b C_{cb}}=0.232529134676,\quad \phi_g=\frac{1+\sqrt5}{2}=1.618033988750,
+\]
+\[
+N_m=0.63353522,\quad RA=N_b-N_m=1.0120182073\times10^{-5},
+\quad \kappa_1=\pi N_b=1.9903413864,\quad\kappa_2=2\pi N_b=3.9806827729.
+\]
+Bu katsayılar *enerji yoğunluğu yüzdeleri değildir*. `N_b`, `T_Om`, `phi`, `Omega_DM` arasında sayısal yakınlık oluşması otomatik fiziksel eşitlik değildir. `1/17` normalleştirilmiş izdüşüm ağırlığı olabilir; gerçek Seeley–DeWitt a2 katsayısı olduğunun ispatı değildir.
+
+## 3. Fiziksel referans bütçe ve kritik enerji yoğunluğu
+Planck 2018 düz ΛCDM modelinden esinlenen, toplamı tam 1 olan referans seçimi (model doğrulaması değildir):
+
+| Bileşen | UST'deki etkin karşılık | Ω0 | Yüzde |
+|---|---|---:|---:|
+| Baryonik madde | Q, görünür madde | 0.049300 | 4.9300 |
+| Soğuk karanlık madde | C, kütleçekimsel gizli sektör | 0.265000 | 26.5000 |
+| Radyasyon (foton + etkin relativistik katkı) | Q, ışınım | 0.000092 | 0.0092 |
+| Etkin karanlık enerji | Omnium/geometri O | 0.685608 | 68.5608 |
+| **Toplam** | | **1.000000** | **100.0000** |
+
+Kaynak: Planck 2018 Ωm≈0,315, Ωb≈0,0493, Ωc≈0,265 ve H0≈67,4 km s^-1 Mpc^-1; Ωr burada yaklaşık model girdisidir.
+
+\[
+H_0=2.18428524109\times10^{-18}\ \mathrm{s}^{-1},\qquad
+\rho_{\mathrm{crit},0}=\frac{3H_0^2}{8\pi G}=8.532855164\times10^{-27}\ \mathrm{kg\,m^{-3}},
+\]
+\[
+\varepsilon_{\mathrm{crit},0}=\rho_{\mathrm{crit},0}c^2=7.668947768\times10^{-10}\ \mathrm{J\,m^{-3}}=4.786581\ \mathrm{GeV\,m^{-3}}.
+\]
+
+| Bileşen | Enerji yoğunluğu (J/m³) | Eşdeğer ε/c² (kg/m³) |
+|---|---:|---:|
+| Baryonik madde Q | 3.78079125×10⁻¹¹ | 4.20669760×10⁻²⁸ |
+| Karanlık madde C | 2.03227116×10⁻¹⁰ | 2.26120662×10⁻²⁷ |
+| Radyasyon Q | 7.05543195×10⁻¹⁴ | 7.85022675×10⁻³¹ |
+| Karanlık enerji O | 5.25789194×10⁻¹⁰ | 5.85019376×10⁻²⁷ |
+
+**Dikkat:** Karanlık enerjinin ε/c² değeri, bilinen parçacık durgun kütlesi anlamına gelmez; yoğunluğun kütle biriminde ifade edilmiş eşdeğeridir.
+
+Bugün ΩDM/Ωb=**5.37525355**, ΩO/(Ωb+ΩDM)=**2.18138085**. Bu oranlar `N_b/Ccb=1.72885` veya `T_Om=0.23253` ile özdeş değildir.
+
+## 4. Kozmik zamanla genişleme ve dört kasa
+Örnek FLRW metrik: \(ds^2=-N_O^2c^2dt^2+a^2(t)e^{2\zeta(x,t)}d\mathbf x^2\), \(\mathbf x\in\mathbb R^3\). İçsel metrik örüntüleri olmasına rağmen evrenin harici geometrik şekli veya dış taşıyıcı uzayı gerekmez. Bir saat için dτ_i/dt, metrik ve yerel hıza bağlıdır; Kasa 4'te kozmik t ve saat farkları karşılaştırılır.
+
+Bugünkü bir tık boyunca büyüme:
+\[
+\frac{\Delta a}{a}\simeq H_0(0.6\ \mathrm s)=1.310571145\times10^{-18},
+\quad \frac{\Delta\rho_m}{\rho_m}\simeq-3H_0\Delta t=-3.931713434\times10^{-18},
+\quad\frac{\Delta\rho_r}{\rho_r}\simeq-4H_0\Delta t=-5.242284579\times10^{-18}.
+\]
+
+Standart hız-kütle ilişkisi: E=γm₀c², γ=(1−v²/c²)^−1/2; m₀ hızla değişmez. Kanal etkileşimiyle m₀ değişecekse ek alan ve korunum denklemleri gerekir. Farklı kasaların farklı öz-zamanları, kozmik toplam zamanı dört kez toplama izni vermez.
+
+## 5. Genişlemeyle değişen bütçe: z-raporu
+\[
+E^2(z)=\frac{H^2(z)}{H_0^2}=\Omega_{r0}(1+z)^4+(\Omega_{b0}+\Omega_{C0})(1+z)^3+\Omega_{O0},
+\quad \Omega_i(z)=\frac{\Omega_{i0}(1+z)^{3(1+w_i)}}{E^2(z)}.
+\]
+
+| z | Baryon Q (%) | Radyasyon Q (%) | DM C (%) | DE Omnium (%) | q(z) |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 4.930 | 0.0092 | 26.500 | 68.5608 | −0.528366 |
+| 1 | 12.319 | 0.0460 | 66.219 | 21.4153 | +0.1789997 |
+| 10 | 15.610 | 0.3204 | 83.907 | 0.1631 | +0.4991557 |
+| 1100 | 11.863 | 24.373 | 63.764 | ≈1.24×10⁻⁷ | +0.6218647 |
+| 10⁶ | 0.0534 | 99.6595 | 0.2871 | ≈0 | +0.9982977 |
+
+Bütçe her satırda 100%'dür. Geçişler: madde-radyasyon eşitliği z≈3415, toplam maddenin karanlık enerjiyle eşitliği z≈0,297; genişlemenin yavaşlamadan hızlanmaya geçtiği z≈0,63349. Bunlar veriyle kalibre edilen ΛCDM-benzeri arka planın sonuçlarıdır, UST'ye özgü yeni deneysel başarı değildir.
+
+## 6. Eski UST phi formülünden kapanışla yeni sayısal öngörü
+Eski `ust.txt` T5:
+\[\Omega_O=N_b+\Omega_C/(\pi\phi_g).\]
+Enerji bütçesi kapanışı: \(\Omega_O+\Omega_C+\Omega_b+\Omega_r=1\). Bu iki **varsayım** birlikte çözülürse:
+\[
+\boxed{\Omega_C^{\mathrm{UST}\text{-}\phi}=\frac{1-\Omega_b-\Omega_r-N_b}{1+1/(\pi\phi_g)}=0.264941659790},\qquad
+\boxed{\Omega_O^{\mathrm{UST}\text{-}\phi}=0.685666340210}.
+\]
+Planck-benzeri referans ΩC=0,265 ve ΩO=0,685608 ile farklar sırasıyla -0,00005834 ve +0,00005834. Bu kesin cebirsel sonuç **phi ansatzı + kapanış + dışarıdan alınan baryon/radyasyon oranlarından** çıkar. Phi formülünün etkileşim eyleminden türetimi ve farklı gözlem verilerinde sınanması henüz yapılmadığından bağımsız doğrulama değildir.
+
+## 7. Omnium ve sürekli C–Q mikro faz dinamiği
+Kuramoto fazları için u=t/(0,6 s), \(\delta=\theta_Q-\theta_C\) ve
+\[
+\frac{d\delta}{du}=A-B\sin\delta,\quad A=\pi(N_b-C_{cb})=0.8390901193,\quad B=2T_{Om}=0.4650582694.
+\]
+A>B olduğundan faz sabitlenmez. Bir tam faz kayma süresi \(T_\delta=2\pi/\sqrt{A^2-B^2}=8.996261507\) tık = **5.397756904 s** ve gerçek zaman ortalaması
+\[
+\boxed{\overline{\sin\delta}=\frac{A-\sqrt{A^2-B^2}}B=0.302474574927}.
+\]
+Bu matematiksel faz modeli **kozmik zamanın veya termodinamik zaman okunun ilk-ilke ispatı değildir**. Bir Hubble zamanında ≈8,48×10¹⁶ faz çevrimi olduğundan geç-evren fonunda çok-ölçekli ortalama yaklaşımı denenebilir; enflasyon döneminde doğrudan kullanılamaz.
+
+## 8. Tek bilanço sisteminde lineer/nonlineer alışveriş: yeni UST efektif model
+Fiziksel baryon sayısı ve radyasyonu korumak için ayrı bir **hipotetik elektrikçe nötr aktif Q modu** X kullanıyoruz. Bu ölçülmüş yeni bir madde değildir. Bugünkü soğuk karanlık sektörün küçük ΩX=0,001 kısmı bu moda, kalanı ΩC=0,264'e atanmıştır. Böylece toplam Ω_cold=0,265 korunur; mevcut baryonlar C'ye dönüştürülmüş olmaz.
+
+Q↔C etkileşimi Omnium arayüzü aracılığıyla mikroskobik olarak her anda açıktır. Makro düzeyde iki akım için **örnek duyarlılık parametreleri** ξ_XC=0,01 ve ξ_OC=0,001 seçildi (gözlemsel çıkarım değildir):
+\[
+J_{XC}=3H\xi_{XC}\frac{\varepsilon_X\varepsilon_C}{\varepsilon_X+\varepsilon_C}\sin\delta,
+\quad J_{OC}=3H\xi_{OC}\varepsilon_O.
+\]
+Enerji yoğunlukları için:
+\[
+\begin{aligned}
+\dot\varepsilon_b+3H\varepsilon_b&=0,\\
+\dot\varepsilon_r+4H\varepsilon_r&=0,\\
+\dot\varepsilon_X+3H\varepsilon_X&=-J_{XC},\\
+\dot\varepsilon_C+3H\varepsilon_C&=J_{XC}+J_{OC},\\
+\dot\varepsilon_O&=-J_{OC},\qquad p_O=-\varepsilon_O.
+\end{aligned}
+\]
+Toplayınca **akımlar iptal olur**:
+\[\boxed{\dot\varepsilon_{\mathrm{tot}}+3H(\varepsilon_b+\varepsilon_X+\varepsilon_C)+4H\varepsilon_r=0},\quad H^2=\frac{8\pi G}{3c^2}\varepsilon_{\mathrm{tot}}.\]
+Bu, yeni etkin modelin toplam enerji-momentumunun FLRW arka planında korunmasıdır, tüm fiziksel enformasyonun S=0 olduğunu tek başına ispatlamaz. `p_O=-ε_O` ve O↔C aktarımı fenomenolojik etkileşen vakum varsayımıdır; kovaryant alan kaynağı henüz türetilmedi.
+
+### Yeni örnek hesap — aynı anda iki aktarım
+Günümüz için zaman ortalamalı transferler:
+- \(\bar J_{XC}(t_0)=1.514304852\times10^{-32}\,\mathrm{J\,m^{-3}\,s^{-1}}\), bir tıkta \(9.08582911\times10^{-33}\,\mathrm{J\,m^{-3}}\).
+- \(J_{OC}(t_0)=3.445420730\times10^{-30}\,\mathrm{J\,m^{-3}\,s^{-1}}\), bir tıkta \(2.067252438\times10^{-30}\,\mathrm{J\,m^{-3}}\).
+
+Bu oranlar seçtiğimiz **xi değerlerine ve varsayılan X sektörüne bağlıdır**; UST'nin ölçülmüş gerçek enerji kaçakları değildir.
+
+Örnek çözümlerin genişlemeye etkileri:
+
+| z | H_joint/H_base −1 | Q aktif nötr X (%) | C karanlık madde (%) | Omnium DE (%) |
+|---:|---:|---:|---:|---:|
+| 0 | 0 | 0.1000 | 26.4000 | 68.5608 |
+| 1 | −0.05273% | 0.25172 | 65.8874 | 21.4826 |
+| 10 | −0.10804% | 0.32427 | 83.5464 | 0.16463 |
+| 1100 | −0.08260% | 0.25677 | 63.4478 | ≈0 |
+
+Modelin toplam enerji dengesi denklemsel olarak sağlanır; sayısal türev artık hatası 10⁻¹⁵ mertebesindedir.
+
+**Analitik örüntü:** ξ_OC=0 olduğunda \(\dot\varepsilon_X+\dot\varepsilon_C+3H(\varepsilon_X+\varepsilon_C)=0\). Yani iki basınçsız sektör C↔Q arasında enerji alışverişi yapsa da toplamları tam \(a^{-3}\) ölçeklenir; **arka plan H(z) değişmez**. Etkileşim ancak ayrı büyüme/pertürbasyon gözlemleriyle belirlenebilir. Omnium↔C alışverişi ise genel olarak H(z)'yi değiştirir. Bu, diğer denklemlerden ayrı, yeni somut bir mekanizma ayrımıdır.
+
+## 9. Enflasyon, karanlık enerji ve GR+QFT bağlantısı
+Geç evrenin Ωi(z) tablosu **enflasyonun kendisini açıklamaz**. Erken dönemde Omnium'un φO alanı ve R² türü etkin eğrilik düzeltmesi, örneğin 55 e-katlanmada \(e^{55}=7,695\times10^{23}\) genişleme, \(n_s\simeq0,965\), \(r\simeq0,0035\) gibi bilinen Starobinsky modeli değerleri üretebilir. Bu sayılar UST'ye özgü öngörü değildir; yeniden ısınma ve C/Q başlangıç şartları eksiktir.
+
+Genel kozmolojik bağıntılar:
+\[
+ w_O(a)=w_0+w_a(1-a),\qquad
+ \varepsilon_O(a)=\varepsilon_{O0}a^{-3(1+w_0+w_a)}e^{3w_a(a-1)}\ \ (J_{OC}=0).
+\]
+Omnium↔C vakum akımı varsa ek faktör \(a^{-3\xi_{OC}}\) gelir. Bu, gelecekte DESI/DES/Planck verisine bağlanabilecek parametrelemedir; mevcut analizler dinamik karanlık enerji için veri kombinasyonuna duyarlı sonuçlar vermektedir.
+
+Birleşik eylem adayı (doğal birimler):
+\[
+ \mathcal S_{17}=\int d^{17}X\sqrt{-G}\left[\frac{M_*^{15}}2 F(\phi_O)R_{17}-\frac12(\nabla\phi_O)^2-V_O(\phi_O)-(D\Xi)^\dagger D\Xi-\Xi^\dagger\mathsf M^2(\phi_O)\Xi-\frac\lambda2\chi(\phi_O)(\Xi^\dagger\Xi)^2+\mathcal L_{\rm SM}\right].
+\]
+Burada ONL yönlü geçiş/temsil katmanıdır, Omnium geometrik alan ve yerel bağlayıcıdır, C/Q iç alanlar, kaynak sayısı ise koşula bağlı referans operatörü olabilir. Varyasyonlar enerji-momentum ve sektör alan denklemlerini üretir. Ancak yukarıdaki ξ aktarım katsayıları *henüz bu eylemden mikroskobik olarak türetilmemiştir*. Dolayısıyla sonuç **düşük enerjili GR+QFT etkin model adayıdır**, UV-tamamlanmış GR+QFT birleşmesinin ispatı değildir.
+
+## 10. Dört Kasa Z-doğrulaması
+- Kasa 1: mikro Planck/ONL faz ölçekleri; t_P/T_Om yalnızca genlik ve oran yorumu belirlenirse geçiş süresi kabul edilir.
+- Kasa 2: 0,6 SI saniyelik sezyum tabanlı tık; bir tıkta H0Δt≈1,31×10⁻¹⁸.
+- Kasa 3: makro galaksi/kozmik gözlemcilerde metrik öz-zaman ve H(z).
+- Kasa 4: \(\mathcal Z_{\rm budget}(z)=\sum_i\Omega_i(z)-1\), ayrıca bağımsız saati varsa \(\mathcal Z_i=(\tau_{i,\rm obs}-\tau_{i,\rm model})/\sigma_i\).
+- Eski kaynak bütçesi için Z_budget=+0,006; yeni kalibrasyon ve denklemsel modelde 0 (yuvarlama seviyesinde). **Sıfır, denklemlerin normalizasyon denetimidir; bağımsız deneysel doğrulama değildir.**
+
+## 11. Hesabın bilimsel sonucu
+1. `phi + kapanış + Omega_b + Omega_r` ansatzından ΩDM≈0,264942 ve ΩO≈0,685666 elde edildi. Kaynaktaki ampirik phi bağıntısının bağımsız fizik kökeni belirsiz.
+2. **Her an yerel C–Omnium–Q kuplajı** ile makro kozmolojik enerji transferini ayırmak mümkündür. Faz kayma süresi ≈5,398 s; kozmik genişleme bir tıkta ≈1,31×10⁻¹⁸.
+3. Yalnız basınçsız C↔Q aktarımı toplam maddeyi ve H(z)'yi **değiştirmez** (matematiksel teorem); Omnium karanlık enerji ↔ C aktarımı ise H(z)'yi değiştirebilir (koşullu duyarlılık hesabı).
+4. Karanlık madde ve enerji yüzdeleri kozmolojik z boyunca değişir; bugünkü 26,5% DM ve 68,56% DE oranları tüm zamanlar için sabit dağılımlar değildir.
+5. S=0, Noether yükü, üniter norm ve termodinamik entropi **ayrı niceliklerdir**; tümünü özdeş kılan bir teorem henüz yoktur.
+6. UST'nin gözlemsel doğrulaması ve UV-tamamlanmış GR+QFT birleşmesi elde edilmemiştir; etkileşim mikrofiziğinin tek kurucu eylemden hesaplanması, perturbasyon/CMB/BAO/büyüme verisi üzerinde bağımsız sınama ve enflasyon–yeniden ısınma–geç karanlık enerji–döngünün tek çözümde gerçekleştirilmesi hâlâ zorunludur.
+
+### Veriler ve kaynaklar
+- UST özgün kaynak kodu: `/mnt/data/ust.txt`, tarihsel `Ω` girdileri ve `T5` phi formülü.
+- Önceki teknik UST raporu: `UST_MASTER17_TIME4_COSMO_Z_RAPORU_2026-11-23.md`.
+- Planck 2018: https://www.repository.cam.ac.uk/items/13afa496-7458-438a-b3a1-1354471b2bff
+- PDG 2025 kozmolojik özet: https://pdgweb.lbl.gov/2025/reviews/rpp2025-rev-astrophysical-constants.pdf
+- Sezyum standardı: https://www.bipm.org/en/si-base-units/second
+- DESI DR2, dinamik DE yorumu ve ihtiyatı: https://doi.org/10.1093/mnras/stag1607
+
+### Yeniden çalıştırılabilir çıktılar
+- `ust_master17_madde_enerji_butcesi.py` — hesaplama kodu.
+- `UST_MASTER17_MADDE_ENERJI_Z_RAPORU.csv` — z boyunca temel, etkileşimli ve phi-closure senaryoları.
+- `UST_MASTER17_MADDE_ENERJI_KOZMOLOJI_SONUCLAR.json` — bütün sayılar ve tolerans kontrolleri.

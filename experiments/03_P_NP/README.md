@@ -1,0 +1,5 @@
+# Deney 3 — Hesaplama karmaşıklığı / P–NP (KAPALI)
+
+R0–R9 kapanış arşivi PDF ve LaTeX, 49 konu, 44 hesaplama biçimi, özgün MD, altı özgün ZIP ve bunların açılmış üyeleri. R7–R9 özgün çıktı paketleri yok; konuşmadan kurtarılan betikler ayrı etiketli. `historical_extensions/` sonraki P1, bağlantılı, birleşik, koşullu ve hedef uygulama kayıtlarını korur. `research/` birleşik 7 Aralık kayıtlarında ayrıca SAT izleri vardır; bunlar tarihsel hesap, yeniden başlatma değil.
+
+Kısıt projektörleri $H_F=\sum_j(I-\Pi_j)$, pozitif toplam için $\ker H_F=\bigcap_j\operatorname{ran}\Pi_j$. Değişmeli Boolean kısıtlarda spektrum $0..m$, $P_F=\prod_{j=1}^m(I-H_F/j)$. $W>0$ için $\operatorname{Tr}(W^{1/2}P_FW^{1/2})=\|P_FW^{1/2}\|_{HS}^2>0$ iff çözüm var. Pozitif ağırlık desteği değiştirmez. Bu, polinomsal iz hesaplama garantisi vermez. Sadık çarpımsal Boolean idempotent temsili için $2^n$ boyut engeli; afin ve sınırlı genişlikli alt sınıflarda koşullu yöntemler; genel P=NP ya da P≠NP ispatı yok. T14 koşullu karmaşıklık sınırı bağımsız ONL teorem envanterinde. Sonuç olumlu, kısmi. Yeniden açılmadı.

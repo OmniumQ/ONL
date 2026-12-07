@@ -1,0 +1,36 @@
+{
+  "exhaustive_schedules": 65536,
+  "feasible_schedules": 2944,
+  "optimal_cost": 18,
+  "certificate": "2/5",
+  "max_error_squared": "1/100",
+  "schedule": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "static_cost": 26,
+  "full_cost": 52,
+  "method": "exact integers; reconstructed from archived example; ties lexicographic after cost and certificate"
+}

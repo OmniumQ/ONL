@@ -1,0 +1,652 @@
+Niyazi ÖCAL                                                                                           ONL & Omnium
+
+
+
+
+Mevcut Bilimsel Birikimi Koruyarak Yeni Bir Sayı Doğrusu ve
+ Yeni Bir Element ile Matematik ve Fizikte Ne Kadar İleri
+                        Gidebiliriz?
+
+                                             Niyazi ÖCAL
+                              Bilgisayar Programcısı ve Serbest Araştırmacı
+
+                                                        2026
+
+
+                                                        Özet
+
+           Matematiksel ve fiziksel bilimlerin gelişimi, mevcut kuramsal birikimin yeni kavramlar, matematik-
+      sel yapılar ve fiziksel modellerle genişletilmesine dayanmaktadır. Günümüzde matematik, fizik ve he-
+      saplama bilimlerinde önemli ilerlemeler kaydedilmiş olmasına rağmen çözümü henüz tamamlanmamış
+      temel bilimsel problemler bulunmaktadır. Bu problemlerin bazıları mevcut matematiksel yöntemlerin,
+      fiziksel teorilerin ve hesaplama teknolojilerinin sınırlarının yeniden değerlendirilmesini gerektirmek-
+      tedir.
+           Matematikte Milenyum Problemleri, sonsuzluk, tekillikler ve hesaplama karmaşıklığı; fizikte ge-
+      nel görelilik ile kuantum alan teorisinin ortak bir kuramsal yapı altında birleştirilmesi, kuantum küt-
+      leçekimi, uzay-zamanın temel yapısı, karanlık madde, karanlık enerji ve zamanın doğası bu araştırma
+      alanlarının başında gelmektedir. Mevcut bilimsel bilgileri koruyarak geliştirilecek yeni matematiksel
+      ve fiziksel yapıların, söz konusu problemlerin çözüm süreçlerine katkı sağlayıp sağlayamayacağı araş-
+      tırılmalıdır.
+           Benzer bilimsel ve teknolojik sınırlamalar günümüz kuantum bilgisayarlarında da bulunmaktadır.
+      Kuantum hata düzeltme, dekoherens, kuantum gürültüsü, fiziksel ve mantıksal kübitlerin hata oranları,
+      kriyojenik soğutma gereksinimleri, ısı transferi ve enerji tüketimi, ölçeklenebilir kuantum hesaplama
+      sistemlerinin geliştirilmesinde önemli araştırma konularıdır. Yeni matematiksel ve fiziksel yaklaşımla-
+      rın bu problemlere yönelik çözüm yöntemleri geliştirilmesine katkı sağlayabileceği değerlendirilmek-
+      tedir.
+           Bu çalışmada, Kaynak Sayısı (Source Number), Omnium Sayı Doğrusu (Omnium Number Line
+      – ONL) ve 0. Element (Omnium) kavramları disiplinler arası bir araştırma önerisi olarak sunulmak-
+      tadır. ONL, sayıların kökeni, yönelimi, sınır davranışları ve topolojik ilişkileri üzerine genişletilmiş
+      bir matematiksel yapı önerirken Omnium, fiziksel gerçekliğin ontolojik ve geometrik temeline ilişkin
+      alternatif bir modelleme yaklaşımı ortaya koymaktadır. Çalışmanın amacı mevcut matematiksel ve fi-
+      ziksel bilgileri dışlamak değil, bu iki yaklaşımın mevcut hesaplama yöntemlerine dahil edilmesiyle elde
+      edilebilecek sonuçları bağımsız bilimsel araştırmaya açmaktır.
+           Araştırmacıların kendi matematiksel türetimlerini, operatörlerini ve fiziksel modellerini geliştirerek
+      uygun problemlerde hem doğrusal (linear) hem de doğrusal olmayan (nonlinear) hesaplamalar gerçek-
+      leştirmeleri önerilmektedir. Her iki hesaplama yaklaşımından elde edilen sonuçların karşılaştırılması,
+      ONL ve Omnium’un günümüz matematiği ve fiziğinde çözümü tamamlanmamış problemlerin bir son-
+      raki araştırma aşamasına taşınmasına katkı sağlayıp sağlayamayacağının belirlenmesine olanak vere-
+      bilir.
+
+Anahtar kelimeler: Kaynak Sayısı, ONL, Omnium, 0. Element, matematiksel ontoloji, topoloji, kuan-
+tum fiziği, uzay-zaman, etkin alan teorisi, doğrusal ve doğrusal olmayan sistemler, kuantum hesaplama,
+kuantum hata düzeltme, termal yönetim.
+
+
+
+
+                                                          1
+Niyazi ÖCAL                                                                                 ONL & Omnium
+
+
+1    Giriş
+
+Bilimsel araştırmalarda kullanılan matematiksel yapılar, fiziksel gerçekliği açıklama biçimimizi ve hesap-
+lama olanaklarımızı doğrudan etkilemektedir. Mevcut matematiksel sistemlerin ve fiziksel teorilerin sağ-
+ladığı önemli başarılara rağmen sayıların ontolojik kökeni, sonsuzluk, matematiksel ve fiziksel tekillikler,
+uzay-zamanın temel yapısı ve kuantum sistemlerinin davranışları üzerine araştırmalar devam etmektedir.
+Riemann Hipotezi, P ve NP problemi, Navier–Stokes denklemlerinin varlık ve düzgünlük problemi, Yang–
+Mills teorisi ve kütle boşluğu, Hodge Konjektürü ve Birch–Swinnerton-Dyer Konjektürü, günümüz ma-
+tematiğinin çözüm bekleyen temel problemleri arasındadır. Benzer şekilde fizikte kuantum kütleçekimi,
+genel görelilik ile kuantum alan teorisinin birleştirilmesi, kozmolojik sabit problemi, vakum enerjisi, kara
+delik bilgi paradoksu, karanlık madde ve karanlık enerji gibi konular henüz bütüncül bir açıklamaya ka-
+vuşturulamamıştır.
+Bu problemlerin varlığı, mevcut matematiğin veya fiziğin başarısız olduğu anlamına gelmemektedir. Bu-
+nunla birlikte yeni matematiksel yapıların, operatörlerin, geometrik temsillerin ve fiziksel modellerin araş-
+tırılması, bugün karşılaşılan kuramsal ve hesaplamalı güçlüklerin farklı yöntemlerle ele alınmasına olanak
+sağlayabilir.
+Kuantum bilgisayarlarının geliştirilmesinde karşılaşılan problemler de matematik, fizik ve mühendisliğin
+ortak araştırma alanına girmektedir. Kuantum durumlarının çevresel etkileşimlerden korunması, hata dü-
+zeltme işlemlerinin gerektirdiği fiziksel kaynakların azaltılması, kübitler arasındaki istenmeyen etkileşim-
+lerin kontrol edilmesi ve özellikle kriyojenik donanımlarda ortaya çıkan termal yükün yönetilmesi, günü-
+müz kuantum hesaplama teknolojilerinin önemli sınırlamaları arasındadır.
+Bu bağlamda üzerinde durulması gereken soru, mevcut bilimsel birikimin yerine başka bir sistemin geçiril-
+mesi değil, bu birikimin yeni matematiksel ve fiziksel yapılarla ne ölçüde genişletilebileceğidir. Elimizde
+geleneksel sayı doğrusundan farklı bir matematiksel yapı ve fiziksel gerçekliğin temelinde bulunabileceği
+varsayılan yeni bir ontolojik bileşen olsaydı, bugün kullandığımız denklemler, hesaplama yöntemleri ve
+fiziksel modeller nasıl etkilenirdi?
+Kaynak Sayısı, ONL ve Omnium kavramları bu araştırma sorusundan hareketle geliştirilmiştir.
+
+
+2    Kaynak Sayısının matematiksel ve ontolojik kökeni
+
+Kaynak Sayısı düşüncesinin kökeni, 1989 yılında bilgisayarlarla başlayan ve sonraki yıllarda programlama,
+matematiksel modelleme ve hesaplama bilimleriyle devam eden çalışmalarıma dayanmaktadır. Bilgisayar
+programlarında ve matematiksel işlemlerde karşılaşılan sıfıra bölme probleminin, standart aritmetikteki ta-
+nımsızlığının ötesinde, sıfırın matematiksel ve ontolojik niteliği üzerine düşünmeyi gerektirdiği kanaatine
+ulaştım.
+Bu araştırmanın temelinde, sıfırın sayısal bir değeri ifade etmesiyle sayıların ortaya çıkabileceği bir mate-
+matiksel kaynağın varlığı arasındaki kavramsal ayrım bulunmaktadır.
+Kaynak Sayısı, sayıların meydana gelebileceği kurucu matematiksel potansiyel olarak tanımlanmaktadır.
+Pozitiflik, negatiflik, sonluluk veya sonsuzluk gibi geleneksel sayısal özelliklerden herhangi biriyle doğru-
+dan özdeşleştirilmemektedir.
+Bu yaklaşımda kaynak niteliği sabit bir sayıya veya değişmez bir koordinata bağlı değildir. Her tam sayı,
+içerisinde bulunduğu matematiksel sistemin durumuna ve koşullarına göre yerel bir Kaynak Sayısı niteliği
+kazanabilir.
+Herhangi bir n ∈ Z için tanımlanan
+                                                         1
+                                              fn (x) =
+                                                      x−n
+projektif dönüşümü, genişletilmiş reel projektif doğru üzerinde n noktasını sonsuzluk noktasına taşımak-
+tadır.
+
+                                                     2
+Niyazi ÖCAL                                                                                     ONL & Omnium
+
+
+Önerilen ontolojik yaklaşımda her tam sayının kaynak niteliği taşıyabilmesi ve sonsuzlukla ilişkilendirile-
+bilmesi bu düşünceye dayanmaktadır. Bununla birlikte söz konusu ilişki, standart aritmetikte n = ∞ eşitli-
+ğinin geçerli olduğu veya sıfıra bölme işleminin tanımlandığı anlamına gelmemektedir. Projektif dönüşüm
+bilinen bir matematiksel araçtır; burada araştırılan husus, bu aracın Kaynak Sayısı ontolojisi içerisinde
+nasıl kullanılabileceğidir.
+
+
+3    Omnium Sayı Doğrusu (ONL)
+
+Omnium Sayı Doğrusu, geleneksel reel sayı doğrusunun yönelim, kaynak ve sınır elemanları bakımından
+genişletilmesini öngören matematiksel bir yapıdır.
+ONL’nin temel gösterimi şöyledir:
+
+               {. . . , −n, . . . , −2, −1, −0} ←− [Kaynak Sayısı] −→ {+0, 1, 2, . . . , n, . . .}
+
+Genişletilmiş küme yapısı ise
+
+                                ONL = R− ∪ {−0} ∪ {Ω0 } ∪ {+0} ∪ R+
+
+biçiminde ifade edilmektedir.
+Burada R− ve R+ sırasıyla negatif ve pozitif reel sayı kümelerini, −0 ve +0 birbirinden ayrıştırılmış yö-
+nelimsel sınır elemanlarını, Ω0 ise Omnium ile ilişkilendirilen merkezi geçiş elemanını temsil etmektedir.
+Standart reel sayı sisteminde −0 ve +0 aynı sayısal değere sahiptir. ONL’de ise bu iki eleman, sayısal de-
+ğerlerinden bağımsız olarak farklı yönelimsel ve topolojik özelliklerle tanımlanmaktadır. Böyle bir ayrımın
+matematiksel sonuçları, ilgili uzayın topolojisi ve üzerinde tanımlanan işlemler aracılığıyla araştırılabilir.
+ONL’nin başlangıç düzeyindeki topolojik modeli,
+
+                                  XONL = (−∞, 0]− ⊔ {Ω0 } ⊔ [0, +∞)+
+
+şeklindedir. Ayrık birleşim işlemi, negatif ve pozitif bölgelerin sınır noktalarının birbirinden bağımsız bi-
+çimde tanımlanmasına olanak sağlamaktadır. Bu bölgeler arasındaki geçişler için ayrıca bağlantı operatör-
+lerinin ve sınır koşullarının belirlenmesi gerekmektedir.
+
+
+Çembersel ve çok yönlü geometri
+
+ONL’nin ontolojik yapısı tek bir doğrusal eksenle sınırlı değildir. Sayıların Kaynak Sayısından 360 derece-
+lik bir geometrik düzen içerisinde farklı yönelimlerle ortaya çıkabileceği çok yönlü bir matematiksel yapı
+öngörülmektedir.
+Bu yapıda yönelimlerin birbirleriyle oluşturduğu açılar zorunlu olarak 90 derece değildir. Açısal ilişkiler,
+geometrik konfigürasyonlar ve hareket biçimleri, incelenen sistemin durumuna ve koşullarına bağlı olarak
+değişebilir.
+Reel sayı doğrusunun çembersel bir topolojiyle ilişkilendirilmesinde
+
+                                                x = tan(θ/2)
+
+projektif gösteriminden yararlanılabilir. Bu dönüşüm, sonsuzluk noktasının eklenmesiyle reel projektif
+doğrunun çembersel bir yapı içerisinde temsil edilmesine olanak sağlamaktadır.
+ONL’nin çok yönlü geometrisinde ise Kaynak Sayısının yerel konumu, yönelimler ve açısal değişkenler
+ayrıca tanımlanarak doğrusal ve doğrusal olmayan matematiksel modeller oluşturulabilir.
+
+
+
+                                                       3
+Niyazi ÖCAL                                                                                               ONL & Omnium
+
+
+                         −n       −2      −1        −0              +0        1       2        n
+                                                            Ω0
+
+                                                      Kaynak Sayısı
+
+
+
+
+                                                                   θ(t)
+
+
+
+
+                                          Koşullara bağlı çok yönlü geometri
+
+                       Şekil 1: ONL’nin doğrusal, çembersel ve çok yönlü topolojik temsili.
+          Şekiller kuramsal ve şematik temsillerdir; deneysel veri veya doğrulanmış simülasyon sonuçları değildir.
+
+
+
+Matematiksel hesaplamalara dahil edilmesi
+
+ONL, mevcut matematiksel yöntemlere genişletilmiş bir tanım kümesi, referans sistemi, topolojik uzay
+veya sınır koşulu olarak dahil edilebilir.
+Örneğin bir fonksiyonun sıfır çevresindeki davranışı,
+
+                                 f (−0) = lim f (x)              f (+0) = lim f (x)
+                                             x→0−                            x→0+
+
+biçiminde, ilgili limitlerin mevcut olduğu durumlarda incelenebilir. Merkezi f (Ω0 ) değeri ise ONL içeri-
+sinde ayrıca tanımlanması gereken bir geçiş veya sınır değeridir.
+Bu yaklaşımın bilimsel açıdan anlamlı olabilmesi için önerilen merkezi geçişin standart matematiksel yön-
+temlerden farklı, tutarlı ve hesaplanabilir sonuçlar üretip üretmediğinin gösterilmesi gerekmektedir.
+ONL’nin cebirsel yapılar, diferansiyel denklemler, integral hesaplamaları, spektral analiz, sayılar teorisi,
+geometrik dönüşümler ve sayısal hesaplama yöntemleri içerisinde kullanılabilirliği araştırmaya açıktır.
+Matematikçilerin ONL’yi yalnızca burada sunulan matematiksel gösterimlerle sınırlandırmaları gerekme-
+mektedir. Kendi uzmanlık alanları doğrultusunda yeni türetimler, fonksiyonlar, operatörler, cebirsel yapılar,
+topolojik bağlantılar ve dönüşüm yöntemleri geliştirmeleri önerilmektedir. İncelenen problemin niteliğine
+bağlı olarak hem doğrusal hem de doğrusal olmayan matematiksel modeller oluşturulmalı ve bu modellerin
+sonuçları karşılaştırılmalıdır.
+
+
+4    Omnium: 0. Element
+
+Kaynak Sayısına ilişkin araştırmalarımın fiziksel boyutu, matematiksel gerçekliğin bir kökeni bulunabi-
+leceği düşüncesinin fiziksel gerçeklik açısından da değerlendirilmesiyle ortaya çıkmıştır. Bu kapsamda
+Omnium olarak adlandırdığım 0. Element kavramını geliştirdim.
+Omnium, geleneksel anlamda bir kimyasal element, atom veya deneysel olarak keşfedilmiş temel parçacık
+değildir. Fiziksel yapıların oluşumuna ve dönüşümüne katılabileceği öngörülen ontolojik bir başlangıç
+durumudur.
+Kurucu ontolojik tanımında atom numarası, proton, nötron ve elektron sayıları, kütle ve elektrik yükü için
+aşağıdaki değerler kabul edilmektedir:
+
+                        Z = 0,      Np = 0,       Nn = 0,        Ne = 0,     m0 = 0,       q0 = 0
+
+
+
+                                                             4
+Niyazi ÖCAL                                                                                               ONL & Omnium
+
+
+Bu değerler deneysel ölçüm sonuçları değil, Omnium’un başlangıç durumuna ilişkin kuramsal tanımlardır.
+Omnium’un etkin fiziksel modellerinde ortaya çıkabilecek enerji, kütle ve etkileşim özellikleri söz konusu
+ontolojik başlangıç tanımından ayrı olarak değerlendirilmelidir.
+Omnium’un koşullara bağlı gerçekleşme potansiyelini açıklamak için biyolojik kök hücrelerden kavramsal
+bir benzetme olarak yararlanılabilir. Kök hücrelerin farklı biyolojik koşullar altında farklı hücresel yapılara
+dönüşebilmesi gibi, Omnium’un da fiziksel koşullara bağlı olarak farklı geometrik ve fiziksel durumla-
+rın oluşumuna katılabileceği öngörülmektedir. Bu benzetme herhangi bir biyolojik mekanizmanın fiziksel
+alana doğrudan aktarılmasını ifade etmemektedir.
+Önerilen kozmolojik modelde evren sonsuz, sınırsız ve sürekli değişim içerisindedir. Evrenin dışında ba-
+ğımsız bir fiziksel ortamın varlığı kabul edilmemektedir. Zamanın temel yapısı döngüsel, yerel ölçümlerde
+ortaya çıkan davranışı ise doğrusal olarak tanımlanmaktadır. Bunlar önerilen kozmolojik modelin kurucu
+varsayımlarıdır.
+Omnium, bu kozmolojik yapı içerisinde evrenden bağımsız bir bileşen olarak değil, uzay-zamanın oluşu-
+muna ve dinamik davranışına katılabileceği öngörülen temel bir yapı olarak değerlendirilmektedir.
+
+
+5    Omnium’un fiziksel, geometrik ve topolojik yapısı
+
+Omnium’un ontolojik tanımının fiziksel araştırmaya konu edilebilmesi, matematiksel olarak temsil edilme-
+sini ve gözlemlenebilir niceliklerle ilişkilendirilmesini gerektirmektedir. Bu amaçla yerel geometrik yapı,
+topolojik grid ve sürekli etkin alan olmak üzere birbirleriyle ilişkili üç temsil biçimi kullanılabilir.
+Yerel geometrik gösterimde Omnium, farklı yönelimlere ve fiziksel konfigürasyonlara açık bir yapı olarak
+modellenmektedir. Bu model, Omnium’un sabit bir küresel parçacık veya değişmez geometrik şekil olarak
+kabul edilmesini gerektirmemektedir.
+
+
+                                                                                                 Ω0
+
+
+
+
+                      Değişken geometri
+
+                                                           Kuramsal yerel yapı
+
+                               Şekil 2: Omnium’un çok yönlü yerel geometrik temsili.
+          Şekiller kuramsal ve şematik temsillerdir; deneysel veri veya doğrulanmış simülasyon sonuçları değildir.
+
+
+Topolojik grid yaklaşımında birbirleriyle ilişkili Omnium bölgelerinin oluşturabileceği geometrik yapı,
+
+                                                    GΩ = (VΩ , EΩ )
+
+biçiminde tanımlanabilir. VΩ düğüm kümesini, EΩ ise düğümler arasındaki bağlantıları temsil etmekte-
+dir. Bağlantılara fiziksel koşullara bağlı ağırlıklar ve etkileşim katsayıları atanarak sistemin geometrik ve
+dinamik davranışı incelenebilir.
+
+
+
+
+                                                             5
+Niyazi ÖCAL                                                                                                ONL & Omnium
+
+
+
+
+                                                      GΩ = (VΩ , EΩ )
+
+                     Şekil 3: Omnium bölgelerinin oluşturduğu dinamik topolojik grid modeli.
+           Şekiller kuramsal ve şematik temsillerdir; deneysel veri veya doğrulanmış simülasyon sonuçları değildir.
+
+
+Sürekli alan yaklaşımında Omnium, uzay-zaman manifoldu üzerinde tanımlanan etkin bir skaler alan olarak
+temsil edilebilir:
+                                Ω : M → R,       Ω = Ω(x, y, z, t)
+Bu gösterimde M uzay-zaman manifoldunu, Ω ise konuma ve zamana bağlı etkin Omnium alanını ifade
+etmektedir.
+Omnium’un doğrusal ve doğrusal olmayan dinamiklerini incelemek amacıyla doğal birimler altında örnek
+bir alan denklemi,
+                                    ∂2Ω              ∂V (Ω)
+                                       2
+                                          − ∇2 Ω +            = J(x, t)
+                                     ∂t                ∂Ω
+biçiminde oluşturulabilir. V (Ω) alan potansiyelini, J(x, t) ise kaynak ve etkileşim terimini temsil etmek-
+tedir.
+Örneğin,
+                                               V (Ω) = 21 m2 Ω2 + 41 λΩ4
+potansiyeli kullanıldığında,
+                                 ∂2Ω
+                                       − ∇2 Ω + m2 Ω + λΩ3 = J(x, t)
+                                 ∂t2
+denklemi elde edilmektedir. Burada m etkin alanın kütle parametresini, λ ise doğrusal olmayan öz-
+etkileşim katsayısını ifade etmektedir. Etkin alanın kütle parametresi, Omnium’un ontolojik başlangıç
+durumuna atfedilen kütleyle özdeş değildir.
+Bu denklem aracılığıyla farklı başlangıç koşulları, etkileşimler ve potansiyeller altında Omnium alanının
+zamana bağlı davranışı araştırılabilir.
+                       Ω
+
+
+
+
+                                               x                                         y
+
+            Şekil 4: Fiziksel koşullara bağlı dinamik Omnium alanı ve geometrik deformasyon modeli.
+           Şekiller kuramsal ve şematik temsillerdir; deneysel veri veya doğrulanmış simülasyon sonuçları değildir.
+
+
+Omnium’un geometrisi, hareketi, frekansı, açısal ilişkileri ve etkileşimleri için değişmez değerler öngörül-
+memektedir. Sistemin davranışının içerisinde bulunduğu fiziksel koşullara bağlı olarak belirlenmesi amaç-
+lanmaktadır.
+Burada sunulan geometrik şekiller ve matematiksel yapılar deneysel gözlem sonuçları değildir. Bunlar
+Omnium hipotezinin fiziksel ve matematiksel açıdan araştırılmasına yönelik kuramsal temsillerdir.
+
+                                                              6
+Niyazi ÖCAL                                                                                ONL & Omnium
+
+
+6    ONL ve Omnium’un mevcut hesaplamalara dahil edilmesi
+
+Kaynak Sayısı matematiksel kökeni, ONL bu kökenin genişletilmiş matematiksel yapılanmasını, Omnium
+ise fiziksel gerçekliğe ilişkin önerilen ontolojik yapıyı temsil etmektedir.
+Bu kavramların birlikte kullanılabilmesi için mevcut matematiksel ve fiziksel teorilerin terk edilmesi ge-
+rekmemektedir. ONL matematiksel hesaplamaların tanım kümelerine, sınır koşullarına ve geometrik ya-
+pılarına dahil edilirken Omnium fiziksel hesaplamalara etkin alan, geometrik bileşen veya ilave etkileşim
+olarak eklenebilir.
+Mevcut bir fiziksel teorinin Lagrange yoğunluğu genel olarak,
+
+                                   Ltoplam = Lmevcut + LΩ + Letkileşim
+
+biçiminde genişletilebilir.
+Böyle bir genişletmede enerji boyutlarının, simetrilerin, korunum yasalarının, matematiksel tutarlılığın ve
+fiziksel kararlılığın denetlenmesi gerekmektedir. Omnium’a ilişkin ilave terimlerin devre dışı bırakıldığı
+sınırda mevcut fiziksel teorinin yeniden elde edilmesi temel bir tutarlılık ölçütüdür.
+Daha önce gerçekleştirdiğim araştırmalarda ONL ve Omnium; doğrusal ve doğrusal olmayan diferansiyel
+denklemler, harmonik sistemler, değişken açılı dinamikler, farklı dinamik rejimler, matris operatörleri,
+Hilbert uzayları, spektral analiz ve etkin alan modelleri üzerinden incelenmiştir.
+Bu çalışmalar kapsamında matematiksel ve sayısal modeller geliştirilmiş olmakla birlikte fiziksel doğru-
+lama tamamlanmamıştır. Mevcut araştırmanın fiziksel kapsamı etkin alan teorisi (Effective Field Theory –
+EFT) düzeyindedir.
+
+
+Doğrusal ve doğrusal olmayan hesaplamaların karşılaştırılması
+
+ONL ve Omnium’un matematiksel ve fiziksel problemlere sağlayabileceği katkıların belirlenmesinde, doğ-
+rusal ve doğrusal olmayan sistemlerin karşılaştırmalı olarak incelenmesinin önemli olduğunu düşünüyo-
+rum. Araştırmacıların kendi matematiksel türetimlerini ve operatörlerini, incelenen sistemin özelliklerine
+uygun biçimde oluşturmaları gerekmektedir.
+Genel bir doğrusal model,
+                                                L[u] = F
+şeklinde ifade edilebilirken, doğrusal olmayan katkıların dahil edildiği genişletilmiş bir model,
+
+                                            L[u] + N [u] = F
+
+biçiminde tanımlanabilir. Burada L doğrusal operatörü, N doğrusal olmayan operatörü, u incelenen ma-
+tematiksel veya fiziksel durumu, F ise problemin kaynak veya dış etkileşim terimini temsil etmektedir.
+ONL’nin sınır ve topolojik özellikleri ile Omnium’un fiziksel etkileşimleri, problemin niteliğine bağlı
+olarak bu operatörlerin tanımlanmasında kullanılabilir. Araştırmacılar kendi türetimlerini gerçekleştirerek
+mevcut operatörleri genişletebilir veya yeni operatörler geliştirebilirler.
+Omnium için daha önce verilen örnek alan denkleminde doğrusal ve doğrusal olmayan davranışlar, sıra-
+sıyla,
+                                      ∂2Ω
+                                           − ∇2 Ω + m2 Ω = J(x, t)
+                                      ∂t2
+ve
+                                  ∂2Ω
+                                        − ∇2 Ω + m2 Ω + λΩ3 = J(x, t)
+                                  ∂t2
+denklemleri üzerinden karşılaştırılabilir.
+
+
+
+                                                     7
+Niyazi ÖCAL                                                                                  ONL & Omnium
+
+
+Doğrusal model sistemin temel davranışının incelenmesine olanak sağlarken doğrusal olmayan model, öz-
+etkileşimler, koşullara bağlı değişimler, kararlılık, harmonikler ve karmaşık dinamiklerin araştırılmasına
+imkan verebilir.
+Burada önerilen yöntem, her problemin zorunlu olarak doğrusal olmayan bir modele dönüştürülmesi değil-
+dir. Problemin matematiksel ve fiziksel niteliğinin izin verdiği durumlarda her iki hesaplama yaklaşımının
+ayrı ayrı gerçekleştirilmesi, kullanılan varsayımların açıkça belirtilmesi ve sonuçların mevcut bilimsel yön-
+temlerle karşılaştırılmasıdır.
+Bu karşılaştırmalar sonucunda ONL ve Omnium’un ilave bir hesaplama kapasitesi sağlayıp sağlayamadığı,
+mevcut yöntemlerle açıklanamayan davranışları açıklayıp açıklamadığı veya yeni matematiksel ve fiziksel
+sonuçlar üretip üretmediği değerlendirilebilir.
+
+
+7     Olası bilimsel ve teknolojik araştırma alanları
+
+ONL ve Omnium’un bilimsel değeri, mevcut matematiksel ve fiziksel problemler üzerinde sağlayabileceği
+özgün, tekrarlanabilir ve bağımsız olarak doğrulanabilir sonuçlarla belirlenebilir.
+Matematik açısından sayıların yapısı, asal sayılar, sonsuzluk, tekillikler, topoloji, geometrik dönüşümler,
+diferansiyel denklemler ve doğrusal olmayan sistemler bu yaklaşımların araştırılabileceği başlıca alanlardır.
+Özellikle Riemann Hipotezi, P ve NP problemi, Navier–Stokes denklemleri, Yang–Mills teorisi ve kütle
+boşluğu, Hodge Konjektürü ve Birch–Swinnerton-Dyer Konjektürü kapsamında yeni matematiksel opera-
+törlerin, topolojik yapıların, spektral yöntemlerin ve hesaplama yaklaşımlarının geliştirilmesinde ONL’nin
+sağlayabileceği katkılar araştırılabilir. Bu problemlerin matematiksel tanımlarının ve ispat koşullarının ko-
+runması, yapılacak çalışmaların temel ölçütlerinden biri olmalıdır.
+Fizik açısından kuantum mekaniği, kuantum alan teorisi, genel görelilik, kuantum kütleçekimi, uzay-
+zaman geometrisi, vakum yapısı, karanlık madde, karanlık enerji, termodinamik, enerji ve bilgi korunumu
+üzerine gerçekleştirilecek hesaplamalar araştırma kapsamına girebilir.
+Genel görelilik ile kuantum alan teorisinin ortak bir matematiksel ve fiziksel yapı altında ele alınması, koz-
+molojik sabit ve vakum enerjisi problemleri, kara delik tekillikleri, Hawking radyasyonu, kara delik bilgi
+paradoksu, baryon asimetrisi, kozmik enflasyon, ufuk problemi, kütleçekim dalgaları, kozmik mikrodalga
+arka planındaki anizotropiler, evrenin geometrisi ve geleceği gibi konular da ONL ve Omnium’un birlikte
+değerlendirilebileceği araştırma alanlarıdır.
+Özellikle kuantum hesaplama teknolojilerinde karşılaşılan gürültü, dekoherens, kuantum hata oranları ve
+termal yük problemlerinin ONL ve Omnium aracılığıyla yeniden modellenmesi önemli bir uygulamalı
+araştırma konusu olabilir.
+
+
+7.1   Kuantum bilgisayarları, hata düzeltme ve termal yönetim
+
+Günümüz kuantum bilgisayarlarının ölçeklenebilirliğini sınırlayan problemler yalnızca kübit sayısının ar-
+tırılmasıyla ilgili değildir. Kuantum durumlarının korunması, kuantum kapılarının doğruluğu, ölçüm hata-
+ları, çevresel gürültü, kübitler arasındaki istenmeyen etkileşimler, enerji gevşemesi, faz uyumunun kaybol-
+ması ve kuantum hata düzeltme işlemlerinin fiziksel kaynak gereksinimleri birlikte değerlendirilmelidir.
+Kuantum hata düzeltme (Quantum Error Correction – QEC) alanında önemli deneysel ilerlemeler kayde-
+dilmiş olmasına rağmen güvenilir ve büyük ölçekli mantıksal kübitlerin oluşturulması, fiziksel kübitlerin
+sayısı, kontrol altyapısı, hata sendromlarının ölçülmesi ve gerçek zamanlı hata çözümleme işlemleri açı-
+sından önemli mühendislik gereksinimleri doğurmaktadır.
+ONL’nin matematiksel ve topolojik yapısının kuantum hata düzeltme kodlarına, hata operatörlerine, ku-
+antum durumlarının geometrik temsillerine ve hata çözümleme algoritmalarına dahil edilmesiyle farklı
+hesaplama yöntemleri geliştirilebilir. Mevcut yüzey kodları (surface codes), stabilizer kodları, topolojik
+
+
+                                                      8
+Niyazi ÖCAL                                                                                 ONL & Omnium
+
+
+hata düzeltme yöntemleri ve kuantum düşük yoğunluklu parite kontrol kodları (qLDPC) bu kapsamda
+araştırılabilecek matematiksel yapılardır.
+Omnium’un ise kuantum sistemleri ile çevreleri arasındaki etkileşimlerin, gürültü spektrumlarının, enerji
+aktarım mekanizmalarının ve dekoherens süreçlerinin modellenmesinde ilave bir etkin fiziksel alan olarak
+değerlendirilmesi önerilmektedir.
+Bir kuantum sisteminin toplam Hamiltonyen operatörü,
+
+                              Htoplam = Hsistem + Hçevre + Hetkileşim + HΩ + HsΩ
+
+biçiminde genişletilebilir.
+Burada HΩ Omnium’a ilişkin etkin alan dinamiğini, HsΩ ise kuantum sistemi ile önerilen Omnium alanı
+arasındaki etkileşimi temsil etmektedir.
+Böyle bir modelde Omnium’un ilave bir gürültü kaynağı mı oluşturduğu, yoksa belirli fiziksel koşullarda
+mevcut gürültü bileşenleriyle olan etkileşimi sonucunda toplam gürültünün azaltılmasına katkı sağlayıp
+sağlayamadığı araştırılmalıdır.
+Doğrusal ve doğrusal olmayan hesaplamalar gerçekleştirilerek kübitlerin enerji gevşeme süresi (T1 ), faz
+uyum süresi (T2 ), kuantum kapılarının doğruluğu, fiziksel ve mantıksal hata oranları ve hata düzeltme
+işlemlerinin kaynak gereksinimleri karşılaştırılabilir.
+Kuantum bilgisayarlarının diğer önemli problemlerinden biri termal yönetimdir. Özellikle süperiletken kü-
+bit teknolojilerinde çok düşük sıcaklıklarda çalışma zorunluluğu, kriyojenik soğutma sistemlerinin kapa-
+sitesi, elektriksel kontrol hatlarından kaynaklanan ısı yükü, okuma ve kontrol devrelerinin enerji tüketimi
+ile işlem sırasında ortaya çıkan enerji kayıpları, sistemlerin ölçeklenebilirliğini etkilemektedir.
+Omnium’un enerji aktarımı, alan etkileşimleri ve koşullara bağlı dinamik davranışları üzerinden yeni ter-
+mal modeller geliştirilip geliştirilemeyeceği araştırılabilir. Bu amaçla mevcut bir termal enerji dengesi,
+
+                                                dT
+                                     Cth (T )      = Pgiriş − Psoğutma + PΩ
+                                                dt
+biçiminde genişletilebilir.
+Burada Cth sistemin ısı kapasitesini, Pgiriş sisteme aktarılan toplam termal gücü, Psoğutma soğutma sis-
+teminin uzaklaştırdığı termal gücü, PΩ ise varsayımsal Omnium etkileşiminden kaynaklanan net enerji
+aktarımını temsil etmektedir.
+Bu son terimin fiziksel anlamı, yönü ve büyüklüğü matematiksel türetimler ve deneysel ölçümler sonu-
+cunda belirlenmelidir. Omnium’un termal yükü azaltabileceği önceden kabul edilmemeli; enerji korunumu
+ve termodinamik yasaları çerçevesinde sınanmalıdır.
+ONL ve Omnium’un birlikte kullanılması sonucunda kuantum hata düzeltme işlemlerinin daha düşük fi-
+ziksel kaynak gereksinimleriyle gerçekleştirilebilmesi, mantıksal hata oranlarının azaltılması, kübitlerin
+koherens sürelerinin uzatılması ve kriyojenik sistemlerdeki termal yükün düşürülmesi mümkün olabilir
+mi?
+Bu soruların araştırılması, yalnızca kuantum bilgisayarlarının fiziksel mimarisi açısından değil, kuantum
+algoritmaları, kuantum programlama, kontrol sistemleri, kuantum bellekleri ve hata toleranslı kuantum
+hesaplama teknolojileri açısından da önem taşımaktadır.
+Kuantum gürültüsünün azaltılması, hata düzeltme performansının iyileştirilmesi ve ısı yükünün düşürül-
+mesi birbirleriyle ilişkili olmakla birlikte farklı fiziksel ve matematiksel problemlerdir. Bu nedenle her
+birinin ayrı ayrı hesaplanması, ardından birleşik sistem içerisinde değerlendirilmesi gerekmektedir.
+ONL ve Omnium’un mevcut kuantum hesaplama yöntemleriyle birlikte kullanılması sonucunda elde edi-
+lebilecek olası iyileşmeler, aynı fiziksel koşullar altında gerçekleştirilen karşılaştırmalı simülasyonlar ve
+bağımsız deneysel çalışmalarla belirlenmelidir.
+
+
+                                                         9
+Niyazi ÖCAL                                                                                   ONL & Omnium
+
+
+Bu yapıların mevcut algoritmaların hesaplama performansına, sayısal kararlılığa, fiziksel simülasyonlara
+veya kuantum sistemlerinin kontrolüne ölçülebilir katkılar sağlayıp sağlayamayacağı henüz açık bir soru-
+dur.
+Günümüz matematiği ve fiziğinde çözümü tamamlanmamış problemlerin farklı operatörler, yeni geomet-
+rik yapılar ve doğrusal veya doğrusal olmayan hesaplama yöntemleri aracılığıyla yeniden ele alınması,
+araştırmaların bir sonraki aşamaya taşınmasına katkı sağlayabilir. ONL ve Omnium’un bu süreçte bilimsel
+bir katkı sunup sunamayacağı bağımsız türetimler, hesaplamalar, matematiksel ispatlar ve fiziksel deneyler
+sonucunda belirlenmelidir.
+
+
+8    Uluslararası bilim camiasına açık çağrı
+
+Matematikçileri, teorik ve deneysel fizikçileri, bilgisayar bilimcilerini ve ilgili disiplinlerde çalışan araş-
+tırmacıları Kaynak Sayısı, ONL ve Omnium kavramlarını kendi bilimsel çalışma yöntemleri içerisinde
+bağımsız olarak değerlendirmeye davet ediyorum.
+Bu çağrı, araştırmacıların mevcut bilimsel kabullerinden vazgeçmelerini gerektirmemektedir. Önerim,
+ONL ve Omnium’un mevcut denklemlere, hesaplama yöntemlerine, simülasyonlara ve deneysel modellere
+ayrı ayrı veya birlikte dahil edilerek sonuçlarının karşılaştırılmasıdır.
+Araştırmacıların burada sunulan matematiksel gösterimlerle ve fiziksel denklemlerle sınırlı kalmamalarını,
+kendi türetimlerini gerçekleştirmelerini, yeni operatörler oluşturmalarını ve uygun durumlarda doğrusal ve
+doğrusal olmayan modelleri birbirinden bağımsız olarak hesaplamalarını özellikle öneriyorum. ONL ve
+Omnium’un farklı disiplinlerde çalışan araştırmacılar tarafından geliştirilmesi, bu iki kavramın başlangıçta
+öngörülmemiş matematiksel ve fiziksel özelliklerinin belirlenmesine olanak sağlayabilir.
+Aynı problemin mevcut bilimsel yöntemlerle ve önerilen yeni yapılarla çözülmesi sonucunda matematiksel
+veya fiziksel açıdan anlamlı bir farklılık ortaya çıkmakta mıdır? Mevcut sonuçlar korunmakta mı, değiş-
+mekte mi, yoksa daha kapsamlı sonuçlar mı elde edilmektedir? Hesaplama hassasiyeti, fiziksel açıklama
+kapasitesi veya deneysel öngörü bakımından ölçülebilir bir ilerleme sağlanabilmekte midir?
+Doğrusal hesaplamalarda elde edilen sonuçlar, doğrusal olmayan hesaplamalarla ne ölçüde örtüşmekte-
+dir? ONL ve Omnium’un ayrı ayrı kullanılmasıyla birlikte kullanılması arasında nasıl farklılıklar ortaya
+çıkmaktadır? Bu iki yaklaşım, günümüz matematiği ve fiziğinde çözümü tamamlanmamış problemlerin
+bir sonraki bilimsel araştırma aşamasına taşınmasını sağlayabilir mi?
+Ayrıca kuantum bilgisayarları üzerine çalışan araştırmacıları, kuantum hata düzeltme algoritmalarında, kü-
+bitlerin fiziksel modellerinde, gürültü ve dekoherens hesaplamalarında, kriyojenik soğutma sistemlerinde
+ve termal enerji yönetiminde ONL ve Omnium’un sağlayabileceği olası katkıları bağımsız olarak değer-
+lendirmeye davet ediyorum.
+Mevcut kuantum bilgisayarlarının hata oranlarının düşürülmesi, ısı problemlerinin azaltılması ve hesap-
+lama kapasitelerinin artırılması, bu iki yeni yaklaşımın araştırılabileceği somut teknolojik hedefler arasın-
+dadır.
+Bu sorulara verilecek olumlu veya olumsuz yanıtların tamamı araştırmanın bilimsel kapsamı içerisindedir.
+Matematiksel tutarsızlıkların belirlenmesi, fiziksel modellerin geçersiz kılınması veya önerilen yapıların
+mevcut yöntemlerden farklı sonuç üretmediğinin gösterilmesi de bilimsel açıdan değerlidir.
+
+
+9    Sonuç
+
+Kaynak Sayısı, ONL ve Omnium, mevcut bilimsel birikimi dışlamadan matematiksel ve fiziksel araştırma
+olanaklarının genişletilmesine yönelik bir öneri oluşturmaktadır. Bu yapıların bilimsel geçerliliği, ontolojik
+tanımlarından ziyade matematiksel tutarlılıkları, hesaplanabilir sonuçları, fiziksel öngörüleri ve bağımsız
+doğrulanabilirlikleri üzerinden değerlendirilmelidir.
+
+                                                      10
+Niyazi ÖCAL                                                                                 ONL & Omnium
+
+
+Matematik ve fizikte çözümü tamamlanmamış problemlerin yeni matematiksel yapılar, fiziksel modeller,
+operatörler ve hesaplama yöntemleriyle yeniden araştırılması, mevcut bilimsel birikimin geliştirilmesi açı-
+sından önem taşımaktadır. ONL ve Omnium’un doğrusal ve doğrusal olmayan modeller içerisinde ayrı
+ayrı ve birlikte değerlendirilmesi, söz konusu problemlerin çözüm süreçlerine katkı sağlayabilecek yeni
+araştırma olanaklarının belirlenmesine yardımcı olabilir.
+Kuantum bilgisayarlarının hata düzeltme, gürültü, dekoherens, enerji tüketimi ve termal yönetim prob-
+lemlerinde ONL ve Omnium kullanılarak yeni matematiksel ve fiziksel yöntemlerin geliştirilebilmesi, bu
+araştırmanın uygulamalı bilimler açısından önemli hedeflerinden biridir. Bu problemlerde sağlanabilecek
+ölçülebilir bir ilerleme, gelecekteki kuantum hesaplama teknolojilerinin geliştirilmesine katkıda bulunabi-
+lir.
+Bu çalışmada herhangi bir Milenyum Probleminin çözüldüğü, genel görelilik ile kuantum alan teorisinin
+kesin olarak birleştirildiği veya Omnium’un fiziksel varlığının kanıtlandığı ileri sürülmemektedir. Kuantum
+bilgisayarlarının hata düzeltme ve ısı problemleri için de doğrulanmış bir çözüm sunulmamaktadır. Araştır-
+manın amacı, bilim camiasına bu problemlerin farklı matematiksel ve fiziksel yöntemlerle incelenebilmesi
+için yeni bir araştırma önerisi sunmaktır.
+Elimizde yeni bir sayı doğrusu ve yeni bir temel fiziksel yapı bulunması durumunda, insanlığın bugüne
+kadar elde ettiği bilimsel bilgileri koruyarak matematiksel hesaplamalarımızı, fiziksel teorilerimizi ve tek-
+nolojik olanaklarımızı ne ölçüde geliştirebiliriz?
+Bu sorunun yanıtı tek bir araştırmacının çalışmalarıyla sınırlı kalmamalıdır. Farklı matematiksel yaklaşım-
+ların, fiziksel modellerin ve deneysel araştırmaların ortak değerlendirmesine açık olmalıdır.
+Bu çalışmanın amacı bilimsel bir tartışmayı sonuçlandırmak değil, yeni bir bilimsel tartışmayı başlatmaktır.
+
+Niyazi ÖCAL
+Bilgisayar Programcısı ve Serbest Araştırmacı
+İletişim: info@fromhomosapienstohomodata.com
+
+
+
+
+                                                     11
+Niyazi ÖCAL                                                                                        ONL & Omnium
+
+
+Kaynakça ve Bilimsel Referanslar
+Aşağıdaki seçilmiş bilimsel literatür, mevcut matematiksel ve fiziksel arka planı kapsamaktadır; ONL veya
+Omnium için bağımsız deneysel doğrulama anlamına gelmemektedir.
+
+   1. Munkres, J. R. (2000). Topology. 2nd ed. Prentice Hall.
+   2. Coxeter, H. S. M. (1987). Projective Geometry. 2nd ed. Springer.
+   3. Rudin, W. (1976). Principles of Mathematical Analysis. 3rd ed. McGraw-Hill.
+   4. Strogatz, S. H. (2015). Nonlinear Dynamics and Chaos. 2nd ed. Westview Press.
+   5. Evans, L. C. (2010). Partial Differential Equations. 2nd ed. American Mathematical Society.
+   6. Clay Mathematics Institute. The Millennium Prize Problems. https://www.claymath.org/millenniu
+      m-problems/.
+   7. Carlson, J., Jaffe, A., and Wiles, A. (eds.) (2006). The Millennium Prize Problems. American Mathematical
+      Society and Clay Mathematics Institute.
+   8. Riemann, B. (1859). Über die Anzahl der Primzahlen unter einer gegebenen Grösse. Monatsberichte der
+      Königlich Preußischen Akademie der Wissenschaften zu Berlin.
+   9. Cook, S. A. (1971). The complexity of theorem-proving procedures. Proceedings of the Third Annual ACM
+      Symposium on Theory of Computing, 151–158. doi:10.1145/800157.805047.
+  10. Wald, R. M. (1984). General Relativity. University of Chicago Press.
+  11. Weinberg, S. (1995). The Quantum Theory of Fields, Vol. I: Foundations. Cambridge University Press.
+  12. Kiefer, C. (2012). Quantum Gravity. 3rd ed. Oxford University Press.
+  13. Donoghue, J. F. (1994). General relativity as an effective field theory: The leading quantum corrections. Phy-
+      sical Review D, 50, 3874–3888. doi:10.1103/PhysRevD.50.3874.
+  14. Burgess, C. P. (2020). Introduction to Effective Field Theory: Thinking Effectively about Hierarchies of Scale.
+      Cambridge University Press. doi:10.1017/9781139048040.
+  15. Weinberg, S. (1989). The cosmological constant problem. Reviews of Modern Physics, 61, 1–23. doi:10.1
+      103/RevModPhys.61.1.
+  16. Hawking, S. W. (1976). Breakdown of predictability in gravitational collapse. Physical Review D, 14, 2460–
+      2473. doi:10.1103/PhysRevD.14.2460.
+  17. Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. Astronomy & Astrophysics,
+      641, A6. doi:10.1051/0004-6361/201833910.
+  18. Abbott, B. P., et al. (2016). Observation of gravitational waves from a binary black hole merger. Physical
+      Review Letters, 116, 061102. doi:10.1103/PhysRevLett.116.061102.
+  19. Nielsen, M. A., and Chuang, I. L. (2010). Quantum Computation and Quantum Information. 10th anniversary
+      ed. Cambridge University Press. doi:10.1017/CBO9780511976667.
+  20. Breuer, H.-P., and Petruccione, F. (2002). The Theory of Open Quantum Systems. Oxford University Press.
+  21. Clerk, A. A., et al. (2010). Introduction to quantum noise, measurement, and amplification. Reviews of Modern
+      Physics, 82, 1155–1208. doi:10.1103/RevModPhys.82.1155.
+  22. Shor, P. W. (1995). Scheme for reducing decoherence in quantum computer memory. Physical Review A, 52,
+      R2493–R2496. doi:10.1103/PhysRevA.52.R2493.
+  23. Kitaev, A. Y. (2003). Fault-tolerant quantum computation by anyons. Annals of Physics, 303, 2–30. doi:
+      10.1016/S0003-4916(02)00018-0.
+  24. Terhal, B. M. (2015). Quantum error correction for quantum memories. Reviews of Modern Physics, 87, 307–
+      346. doi:10.1103/RevModPhys.87.307.
+  25. Bravyi, S., et al. (2024). High-threshold and low-overhead fault-tolerant quantum memory. Nature, 627, 778–
+      782. doi:10.1038/s41586-024-07107-7.
+  26. Google Quantum AI and Collaborators (2025). Quantum error correction below the surface code threshold.
+      Nature, 638, 920–926. doi:10.1038/s41586-024-08449-y.
+  27. Krinner, S., et al. (2019). Engineering cryogenic setups for 100-qubit scale superconducting circuit systems.
+      EPJ Quantum Technology, 6, 2. doi:10.1140/epjqt/s40507-019-0072-0.
+  28. Fellous-Asiani, M., et al. (2021). Limitations in quantum computing from resource constraints. PRX Quantum,
+      2, 040335. doi:10.1103/PRXQuantum.2.040335.
+  29. Fellous-Asiani, M., et al. (2023). Optimizing resource efficiencies for scalable full-stack quantum computers.
+      PRX Quantum, 4, 040319. doi:10.1103/PRXQuantum.4.040319.
+
+
+
+                                                         12
+

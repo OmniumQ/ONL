@@ -1,0 +1,67 @@
+# UST–MASTER17: 0. Element, Q↔C, 17 İç Mod, Dinamik Faz, Dolanıklık, Gürültü ve Isı — Kaynağa Sadık Hesap
+Tarih: 2026-11-24
+
+## 0. Geçerlilik ve kapsam
+- UST'nin 17 sayısı kuramsal postülattır. U∞/Ω₀/ONL ontolojik kuruluş, |O⟩ iç sıfır özmodu, ΦΩ(x)=oᵀX(x) yerel kovaryant alanı farklı yapılardır. Henüz Ω₀→ΦΩ fiziksel temsil haritası ispatlanmamıştır.
+- 17 bileşenli iç uzay dört boyutlu uzay-zamanın yerini almaz. Dört Kasa tek olayın farklı saat raporlamalarıdır.
+- Aşağıdaki 4B kovaryant denklemler UST'nin araştırma eylemi; 20 durumlu kuantum-kontrol modeli *sınırlı bir mühendislik oyuncak modelidir*. Bu simülasyon 4B GR+QFT'nin tam renormalize çözümü değildir.
+- Önceden kullanımı iptal edilmiş fikirler dahil edilmemiştir.
+
+## 1. Kaynak tanımları
+α=0.0072973525693, N_b=(3−√3)/2−α/17, C_cb=1−N_b, T_Om=exp(−2π N_b C_cb).
+L₁₇=2I−S−S†; o=(1,…,1)/√17, L₁₇o=0; q_j(δ)=√(2/17)cos(2πj/17−δ), c_j(δ)=√(2/17)cos(4πj/17−2δ). q,c,o dik birim vektörler.
+W(δ)=C_cb(|q⟩⟨o|+|o⟩⟨q|)+N_b(|c⟩⟨o|+|o⟩⟨c|).
+A₁₇=(N_b/T_Om)L₁₇+κW(δ). κ=πN_b veya 2πN_b önceki UST vitesleri. Bu testte hesap adımının ölçeğini ayrı seçmek için etkin κ=0.25πN_b kullandık; *yeni UST sabiti değildir*.
+
+## 2. Tek klasik kovaryant eylem ve alan varyasyonları
+S=∫d⁴x√−g[(M̄_P²−ξΦ²)R/2−(∇X)²/2−fδ²(∇δ)²/2−fθ²(∇θ)²/2−V(X,δ,θ)+L_SM+L_portal+L_HD]+S_GHY; Φ=oᵀX, ξ=8/51.
+V=1/2 Xᵀ M₁₇²(δ,Φ)X+Λ_lock⁴[1−cos(17δ−4θ)]+V_portal+ρvac örnek potansiyel sınıfıdır.
+Metrik denklemi FGμν=Tμν+∇μ∇νF−gμν□F (kozmolojik terim ve HD kaynakları T içinde uygun tanımlanır).
+Alan denklemi □X−∂_X V+(F′(Φ)/2)R o=0 (V, Φ'ye de bağlıysa tam türev gerekir).
+Faz denklemleri fδ²□δ−∂δV=0 ve fθ²□θ−∂θV=0; kuantum geri etkide −(1/2)Tr[(∂M²/∂δ)G(x,x)] vb. olur.
+Çoklu kuantum korelasyonları Γ[g,X̄,G] (2PI/CTP), δΓ/δg=δΓ/δX̄=δΓ/δG=0. Bunların tam 4B çözümü burada yapılmadı.
+
+## 3. Fiziksel iki qubit için açık tanımlı etkin hesap
+20 boyutlu *tek-uyarılma sektörü*: |vac>,|Q>,|C>, |j=0..16>. Q/C, kullanıcı arayüzlü iki fiziksel qubit uç noktası, 17 mod iç aracıdır; bu Q/C'nin UST'deki bütün fiziksel ontolojisini kanıtlamaz. Aracı 17 modun O sıfır özmodu vardır.
+H(t)=ωN_exc+0.35(N_b/T_Om)L17+κW(δ(t))+gφ φ(t)P_O+g∑j[q_j(δ)|Q⟩⟨j|+c_j(δ)|C⟩⟨j|+h.c.]+J[e^{iθ(t)}|Q⟩⟨C|+h.c.]; ω=1, g=.55, J=.12, κ=.25πN_b, gφ=.18, mφ=.8, Λ_lock=.002 illustrative and dimensionless. θ enters the Q-C closed quantum loop, so it is not automatically an irrelevant removable phase. δ,θ arbitrary continuous real angles modulo phase periodicity; no exclusively 90°/360° restriction.
+Classical backreaction in these reduced variables: φdot=pφ, pφdot=−mφ²φ−Tr(ρ∂φH); δdot=pδ/Iδ, pδdot=−17Λ_lock sin(17δ−4θ)−Tr(ρ∂δH); θdot=pθ/Iθ, pθdot=+4Λ_lock sin(17δ−4θ)−Tr(ρ∂θH). Iδ=Iθ=1 illustrative. **The classical feedback is coupled to quantum state.** No dynamical gμν and renormalized 4D stress-energy in this 20-state run.
+Cold environment: ρdot=−i[H,ρ]+∑j γ_j D[|vac⟩⟨j|]ρ+∑j γφ,j D[|j⟩⟨j|]ρ, γQ=γC=.05, γ17=.015, γφ,Q=γφ,C=.065, γφ,17=.012. These noise levels *not derived from UST*. Amplitude damping and pure dephasing both CPTP; thermal detailed balance/strong coupling not established; 0-temperature number loss is only an energy-leak proxy.
+C_QC(t)=2|⟨Q|ρ(t)|C⟩| is two-qubit concurrence in this restricted at-most-one-excitation sector after tracing mediator.
+P_O=⟨o|ρ_internal|o⟩; in general P_O is NOT an observed cosmic dark matter fraction or a fundamental gravitational source.
+E_bath^number=ħω[1−Tr ρ_exc] for this equal-frequency number-counting convention, not complete physical refrigeration power; ∂H/∂t control work and local-vs-global thermodynamic consistency still to be added for hardware.
+
+## 4. Numerical integration and tested scenarios
+Computation: exactly unitary half-steps via Hermitian diagonalization, interleaved with exact positive trace-preserving diagonal Lindblad loss/dephasing maps; feedback midpoint Euler/2nd order, dt=0.02, t_end=10 arbitrary dimensionless units, initial |Q⟩, δ0=10°, θ0=15°, φ0=0, all phase momenta zero.
+Results from ust_qc_results.json:
+- fixed angles, no environment: P_Q(10)=0.69797, P_C(10)=0.03292, C_peak=0.69953, energy loss=0.
+- fixed angles, noisy: P_Q(10)=0.43318, P_C(10)=0.02831, C_peak=0.49040, energy loss=0.25914.
+- dynamical angles, no environment: P_Q(10)=0.67990, P_C(10)=0.00790, C_peak=0.66206, loss=0, δ_final=−31.98°, θ_final=−13.90°.
+- dynamical angles, noisy: P_Q(10)=0.43848, P_C(10)=0.01629, C_peak=0.46486, energy loss=0.25686, δ_final=−23.33°, θ_final=−11.39°.
+- optimized by inspecting an illustrative coarse sweep: δ0=0°, θ0=90° noisy dynamical gives C_peak≈0.56711 but energy loss≈0.26859. A more favorable entanglement result incurs greater energy loss than baseline (0.25686); no simultaneous dominance.
+- coarse sweep of 4 δ0 values × 6 θ0 values: lowest energy loss ≈0.24522 at δ0=30°, θ0=270°, but C_peak≈0.26494. Most C population at end ≈0.15792 for δ0=60°, θ0=180°. Angle choices influence entanglement, endpoint transfer and bath loss non-monotonically.
+- The trace remained 1 in floating precision; for 9 reported scenarios ρ was Hermitian positive to numerical precision (see JSON for eigenvalue check).
+
+## 5. 17 mod ve gürültü koruması: kesin cebirsel test
+Collective bath jump L_col=√γ∑_{j=0}^{16}|vac⟩⟨j|=√(17γ)|vac⟩⟨o|. P_⊥=I17−P_O creates a 16D dark subspace against this **specific correlated noise**. BUT H17 contains W and [P_O,H17]≠0:
+‖P_⊥H17|o⟩‖=|κ|√(C_cb²+N_b²)=0.36417969 at illustrative κ=.25πN_b. Thus this dark space is **not invariant** under our chosen H; quantum information can leak back into a lossy bright mode. Under independent jumps L_j=√γ|vac⟩⟨j| the same 16D space is not decoherence-free at all. Distinguish collective vs independent hardware noise explicitly.
+
+## 6. Limits and next physical tests
+- Does changing δ and θ change noise spectral overlap S(ω) and τ coherence? Physical implementation requires microscopic system-bath Hamiltonian H_SB=∑_αA_α⊗B_α. Current γ are phenomenological constants and independent of angles; we demonstrated redistribution, not fundamental noise elimination.
+- Does GR+QFT geometry change hardware decoherence? Requires explicit qubit coupling to metric or Omnium (e.g. (∂ωq/∂Φ)δΦ σ_z/2, stress-energy vertex) and renormalized bath correlators. No such coupling constant inferred solely from 17.
+- Heat: count expelled quanta and work done by controls, enforce local detailed balance and entropy production; hardware cooling demand also includes room-temperature electronics, cryostat and wiring.
+- The toy 20 basis is a chosen single-excitation cut of two qubits × a 17-mode Fock sector; it cannot realize arbitrary simultaneous 2-qubit excitations or multi-particle gates. Upgrade to tensor product/Fock and test concurrence, Bell/CHSH, gate process fidelity and logical error rates.
+- For full GR backreaction use original UST closed minisuperspace symplectic constraint calculation, then 4D covariant 2PI/CTP and semiclassical stress tensor. Do not claim solved quantum gravity.
+
+## 7. Independent background references
+- Bylander et al., Dynamical decoupling and noise spectroscopy with a superconducting flux qubit, arXiv:1101.4707, https://arxiv.org/abs/1101.4707
+- Noise-protected superconducting circuits, PRX Quantum 2, 030101 (2021), https://doi.org/10.1103/PRXQuantum.2.030101
+- Heat currents in qubit systems, arXiv:2301.13544, https://arxiv.org/abs/2301.13544
+- Quantum thermodynamically consistent local master equations, arXiv:2008.04742, https://arxiv.org/abs/2008.04742
+- Thermodynamically Consistent Lindbladians for Quantum Stochastic Thermodynamics, arXiv:2502.20118, https://arxiv.org/abs/2502.20118
+- UST local source: UST_MASTER17_BUTUN_MODELLER_BIRLESIK_KURULUS_2026-11-24.md and UST_MASTER17_KUANTUM_GEOMETRI_TAM_GERI_ETKI_TEK_EYLEM_2026-11-24.md.
+
+## 8. Önceki kaynak eyleminden geometri–kuantum karşı-etki kontrolünün bağımsız tekrar çalıştırılması
+Mevcut `UST_MASTER17_es_zamanli_ornek_simulasyon.py` aynı Hamiltonyen kısıtından türetilmiş homojen `(a,p_a,O,p_O,δ,pδ,θ,pθ,ψ17)` alt-modelini çözüyor. Bu, yukarıdaki 20-durumlu kuantum-donanım çalışmasıyla **aynı sayısal simülasyon değildir**; açık termal rezervuarı yoktur. Ortak UST programının geometri sektörünün yapısal kontrolü içindir. Boyutsuz başlangıç ve s=0.4:
+- Vites1: a=1.33514711109, O=−0.00341270317, δ=5.17439761°, θ=0.02806721°, P_Q=.00504068, P_O=.22071360, P_C=.77423024, |C|max<4.00e−15.
+- Vites2: a=1.41279555290, O=−0.00274717886, δ=5.17904678°, θ=0.02677911°, P_Q=.06787393, P_O=.61439090, P_C=.31772531, |C|max<5.33e−15.
+Bu kısıt kontrollü dinamik geometri denemesi, gerçek GR metrik pertürbasyonlarını veya tam 4B kuantum stres tensörünü çözmez. Qubit denemesindeki enerji kaybı ve concurrence değerlerini bu tablodaki a veya ρ_C ile fiziksel aynı çözümün ortak sonucu olarak sunmak yanlıştır. Bir sonraki gerçek araştırma işi, 17-mode donanım bath Hamiltonyeni ve kuantum-geometri kısıtını tek tutarlı enerji korunum hesabında birleştirmektir.

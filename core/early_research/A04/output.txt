@@ -1,0 +1,41 @@
+1 Aritmetik 2*epsilon**2 | 0
+2 Kümeler teorisi 7 eleman, sıfır lifi=3 | 5 eleman
+3 Kombinatorik [1, 8, 24, 32, 16] | 1
+4 Soyut cebir epsilon**3 + epsilon + 2 | 2
+5 Sayılar teorisi 25 asal; ilk 10 uzaklık: [-15, -14, -12, -10, -6, -4, 0, 2, 6, 12] | 25 asal
+6 Modüler aritmetik epsilon**2 | 0; tam sayı gcd=6
+7 Lineer cebir rank=3, det=epsilon**3 | rank=1, det=0
+8 Matris teorisi det=epsilon**2, ters var | det=0, ters yok
+9 Reel analiz (-1,0,2) | iki taraflı limit yok
+10 Diferansiyel hesap epsilon**3 + 6*epsilon**2 + 10*epsilon + 5 | 5
+11 İntegral 1 | 1
+12 Sayısal analiz [[20, np.float64(0.14985646591515023), np.float64(0.00014353408484968355)], [100, np.float64(0.029994252813802635), np.float64(5.747186197169185e-06)], [1000, np.float64(0.002999942525736099), np.float64(5.747426401470079e-08)]] | standart ayrılmış trapez aynı sonucu verir
+13 Trigonometri pi/2 + epsilon - epsilon**2/2 + epsilon**3/6 + O(epsilon**4) | pi/2
+14 Projektif geometri e**(-2), yön +; projektif limit [1:0] | sonsuzluk (reel sayı değil)
+15 Topoloji 81 | 1
+16 Cebirsel topoloji H0 rank=3; H1=0 | H0 rank=1; H1=0
+17 Kompleks analiz ± i*pi | kesit üzerinde tek taraf seçimi gerekir
+18 Olasılık limit: 1 - exp(-1) | 0
+19 İstatistik 5*epsilon - 20*epsilon**2 + 80*epsilon**3 + O(epsilon**4) | 0
+20 Bilgi teorisi 1.4854752972273344 | 0
+21 Ölçü teorisi 7/5 | 1
+22 Fonksiyonel analiz rank=3; det=3/100 | tek atom: rank=1
+23 ODE 2*exp(-2) | exp(-2)
+24 PDE J=4/7; sıçrama=2/7 | 4/5
+25 Dinamik sistemler denge=80; sink=8; saddle=56; source=16 | aynı alan klasik koordinatlarda da aynı
+26 Graf teorisi [0.508764948819936, 0.2849639112408423, 0.20627113993922155] | projeksiyonda tek durum [1]
+27 Spektral analiz [3 - sqrt(3), sqrt(3) + 3, 0] | merkez birleştirilirse tek 0 modu
+28 Fourier analizi b1=6/pi; merkez izleri (-1,0,2) | Fourier merkez limiti=1/2
+29 Dağılımlar teorisi <Df,phi>=3; Df=3 delta0 | aynı dağılım
+30 Konveks analiz (-1,+1); alt diferansiyel [-1,1] | tek türev yok
+31 Optimizasyon değerler=['epsilon', '0', 'epsilon']; tek kesin min Omega0 | üç gözlemsel minimum
+32 Matematiksel mantık eşit değil; st eşit; q eşit | 0=0
+33 Kategori teorisi 8 harita; 2 bölümden faktörlenir | 2 harita
+34 Tensör cebiri rank=9; det=epsilon**18 | rank=1
+35 Stokastik süreçler P(değişik)=1/2 - exp(-2)/2 | p erken 0 yapılırsa 0
+36 İnterpolasyon iki parça sabit -1,2; merkez0 | x**2/2 + 3*x/2
+37 Diferansiyel geometri 1 - 2*epsilon + 2*epsilon**2 - epsilon**3 + O(epsilon**4) | 1
+38 Asimptotik analiz epsilon**3; valuation=3 | 0
+39 Tekillik teorisi c/(c**2 + 1) | doğrudan 0/0; limit yola bağlı
+40 Algoritmalar [[6, 0.5, 0.5], [12, 0.4999999980397581, 0.5], [16, 0.4763705101640769, 0.5], [17, 0.0, 0.5], [20, 0.0, 0.5]] | kararlı klasik reformülasyon da 0.5
+QEC [{'epsilon': 0.01, 'N': 100, 'coherent': 0.22984884706593015, 'random_sign': 0.002493801863616018, 'p3': 0.00029800000000000003, 'common_logical': 0.01029204}, {'epsilon': 0.001, 'N': 1000, 'coherent': 0.22984884706593015, 'random_sign': 0.00024993755206121433, 'p3': 2.998e-06, 'common_logical': 0.001002992004}, {'epsilon': 0.0001, 'N': 10000, 'coherent': 0.22984884706593015, 'random_sign': 2.4999375052081127e-05, 'p3': 2.9998e-08, 'common_logical': 0.00010002999200040001}, {'epsilon': 1e-05, 'N': 100000, 'coherent': 0.22984884706593015, 'random_sign': 2.499993750052083e-06, 'p3': 2.9999800000000003e-10, 'common_logical': 1.0000299992000041e-05}, {'epsilon': 1e-06, 'N': 1000000, 'coherent': 0.22984884706593015, 'random_sign': 2.4999993750005207e-07, 'p3': 2.999998e-12, 'common_logical': 1.000002999992e-06}]

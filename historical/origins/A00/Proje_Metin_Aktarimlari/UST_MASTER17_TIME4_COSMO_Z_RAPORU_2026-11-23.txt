@@ -1,0 +1,226 @@
+# UST-MASTER-17 / TIME-4 / COSMO-01
+## ONL, 0. Element (Omnium), dört zaman kasası, C/Q sürekli etkileşimi, enflasyon ve GR+QFT için birleşik hesap raporu
+**Tarih:** 23 Kasım 2026  
+**Araştırma statüsü:** Matematiksel olarak tanımlanmış ve yeniden hesaplanabilir UST model ailesi; UST'nin deneysel doğrulaması veya UV-tamamlanmış kuantum kütleçekim ispatı değildir.
+
+### 0. Kaynak ve metodoloji
+Bu rapor UST'nin `/mnt/data/ust.txt` kod modülünü, `UST_Constitution_v1_tex.pdf` (özellikle zaman, dönüşüm, kozmoloji ve 16 aksiyom), `UST_Core_Mathematics_tex.pdf` (ONL, 3-durum Hamiltonyeni), `UST_Eng_Smmry.pdf` (T32 eski evrensel zaman birimi), `UST_T29_T32_v2.pdf`, önceki `UST_MASTER17_Teknik_Rapor_2026-11-23.md` ve gönderilmiş `Yapıştırılan metin*.txt` metinlerini dikkate alır. **Dört Kasa'nın 1=mikro, 2=bizim gerçekliğimiz, 3=makro, 4=evrenin toplam zamanı/Z-denetimi** şeklindeki ayrıntılı açılımı son kullanıcı açıklamasından gelmiştir; mevcut PDF'lerde bu biçimin eksiksiz bir türetmesi bulunmadığından aşağıdaki matematiğin yeni model olduğu açıkça belirtilir.
+
+`[UST-M]`: Kaynak belgede mevcut postulat/denklem. `[UST-Y]`: Bu çalışmada kurulan yeni model. `[MAT]`: Belirtilen varsayımlar altında ispatlanmış matematiksel sonuç. `[FEN]`: Fiziksel gözlem verileriyle kalibre edilen senaryo; UST'ye özgü tahmin değildir.
+
+### 1. Temel ontoloji, ONL ve geometrik durum
+**[UST-M]** Başlangıç zinciri: `U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR+QFT → (w0,wa,S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle`.
+
+**[UST-Y]** Sıfırların yönü ve Omnium arayüzü için genişletilmiş uzay:
+
+\[
+\widetilde X_{ONL}=X_C\cup E_{C\Omega}\cup\{\Omega_0\}\cup E_{\Omega Q}\cup X_Q,\qquad -0=(0,C),\quad +0=(0,Q).
+\]
+
+Etiketli sınırlar `−0≠Ω0≠+0` ve `−0≠+0` ile ayrıdır. Topolojik geçiş aralıkları sisteme yeni eleman ekler; özgün beşli ONL kümesine bire bir eşit değildir. `Ω0` ne sıfır atom numaralı keşfedilmiş bir element ne standart reel sayıdır. Omnium'un **evrenin içkin uzay-zaman gridi/kurucu altlığı olması**, UST'nin korunmuş ontolojik kabulüdür.
+
+**[UST-Y]** Dışsal kap ya da genel bir dış şekil olmaksızın içsel geometri:
+
+\[
+ds^2=-N_O^2(\mathbf x,t)c^2dt^2+a^2(t)e^{2\zeta(\mathbf x,t)}\delta_{ij}dx^i dx^j,
+\quad \mathbf x\in\mathbb R^3.
+\]
+
+`N_O` (lapse) ve `ζ` (uzamsal metrik pertürbasyonu) Omnium'un olası yerel geometrik desenini temsil eder. `R³` sınır gerektirmez; yerel eğrilik/örüntü olabilir, dıştan bir "evren şekli" veya evrenin içine konulduğu uzay bulunmaz. `ζ` için tek yönlü periyodik desen seçilirse izotropi kırılır; kozmik izotropi için istatistiksel izotropi varsayılmalıdır. Bu metrik standart diferansiyel geometrinin UST için **yeni yorumu**dur, özgün gözlemsel sonuç değildir.
+
+### 2. Saat birimleri: 60 salise ile eski T32 ayrımı
+BIPM SI tanımı: `1 SI s = 9,192,631,770 Cs-133 hiperince geçiş periyodu` (https://www.bipm.org/en/si-base-units/second).
+
+**Önemli düzeltme:** Kullanıcının "60 salise" ifadesinin standart sözlük anlamı `60 × (1/60 s) = 1 s` şeklindedir; 60 saniye değildir. Bazı dijital kronometrelerde "salise" halk dilinde 0,01 s diye kullanılır. Ana çalışmada **1 UST tıkı = 1 SI s = 9,192,631,770 Cs periyodu** kabul edildi. Belirsizliğin sonuç üzerindeki etkisi ayrıca saklandı:
+
+| Çevrim yorumu | SI süresi | Cs periyodu |
+|---|---:|---:|
+| 60 sözlük salisesi (ANA) | 1 s | 9,192,631,770 |
+| 60 dijital kronometre salisesi | 0,6 s | 5,515,579,062 |
+| Önceki yanıtın 60 saniye yorumu | 60 s | 551,557,906,200 |
+
+`UST_T29_T32_v2.pdf` ve `UST_Eng_Smmry.pdf` içindeki **T32** eski birimi `1 UST-s = Nb × 1 SI-s ≈ 0,63354534 s` şeklindedir; yeni tıkla *aynı birim değildir*. Eski T32'de `Nb/H0` ifadesinin sayısal sonucu Gyr ile, sezyum frekansı GHz ile karşılaştırılmış; **zaman ile frekans boyutsal olarak karşılaştırılamaz**, fiziksel mikromakro eşitlik veya doğrulama kabul edilemez.
+
+### 3. Dört Kasa'nın matematiği ve Z-denetimi
+**[UST-Y]** Kasa 1: parçacık ve mikro saat öz-zamanı `τ₁`; Kasa 2: sezyum kalibrasyonuyla bizim saatimiz `τ₂`; Kasa 3: yıldız/galaksi gibi makro gözlemci öz-zamanı `τ₃`; Kasa 4: mevcut kozmolojik çevrimin referans saati `t`, ayrıca çevrim kimliği `n_cyc` ve faz `θ_cyc`.
+
+\[
+\boxed{\frac{d\tau_i}{dt}=\Gamma_i(t)=\sqrt{N_O^2(t,\mathbf x_i)-\frac{a^2(t)e^{2\zeta(t,\mathbf x_i)}}{c^2}\left|\frac{d\mathbf x_i}{dt}\right|^2},\quad i=1,2,3.}
+\]
+
+İdeal yerel referans `N_O=1, ζ=0` ve fiziksel özgül hız `v_i` için `Γ_i=√(1−v_i²/c²)`. Kasa 4'ün çevrimden bağımsız *mutlak evren yaşı* olduğu söylenemez: sonsuz geçmişli bir döngü modelinde toplam geçmiş sonsuz olabilir. Kasa 4 fiziksel olarak `(n_cyc,t_cycle,θ_cycle)` şeklinde bir kayıt sistemi olabilir; çevrim süresi `T_cycle` bilinmeden sayısal evrensel toplam zaman hesaplanamaz.
+
+**Z-denetimi / Z-raporu (astronomik kırmızıya kayma z ile ayrı):**
+\[
+\boxed{\mathcal Z_i=\frac{\Delta\tau_{i,\mathrm{ölç}}-\int_{t_0}^{t_1}\Gamma_i(t)dt}{\sigma_{\tau_i}}},\qquad
+\boxed{\mathcal Z_{\mathrm{budget}}=\sum_a\Omega_a-1.}
+\]
+İlk ifade bağımsız ölçüm ve belirsizlik varsa istatistiksel artık/z-skorudur; gözlenen `Δτ_i` verilmeden doğrulama puanı uydurulamaz. Örnek saatleri **modelin kendisiyle** üretirsek artık özdeş olarak 0 çıkar; bu deneysel doğrulama değildir.
+
+**Bir ana tık (1 s kozmik koordinat aralığı) için salt hız örneği:**
+
+| Kasa | Seçili hız | İdeal Δτ | Aynı 1 s'ye dönüştürülmüş süre |
+|---|---:|---:|---:|
+| 1 Mikro | 0,9c | 0,435889894 s | 1 s |
+| 2 Sezyum / bizim | 0 | 1,000000000 s | 1 s |
+| 3 Makro | 0,01c | 0,999949999 s | 1 s |
+| 4 Kozmik referans | ideal eşhareketli | 1 s | 1 s |
+
+Örnek hızlar ölçülen evrensel kasa hızları **değildir**. Kütle ve saatler için özel görelilik: `γ=1/√(1−v²/c²)`, `E=γm₀c²`. Durgun kütle sabit kalırken enerji ve öz-zaman hıza göre değişebilir. Omnium alanına bağlı gerçek durgun kütle değişimi ayrı bir alan etkileşimi gerektirir.
+
+### 4. Kanal C, Kanal Q ve Omnium'un sürekli etkileşimi
+**[UST-M]** Üç durumun baz düzeni `(C,Ω,Q)` ve mevcut `Nb`, `Ccb=1−Nb` kuplajları korunur. Aritmetik değerler:
+
+\[
+N_b=0.633545340182,\quad C_{cb}=0.366454659818,\quad
+T_{Om}=\exp(-2\pi N_bC_{cb})=0.232529134676.
+\]
+
+Eski koddan `Nm=0.63353522`, `RA=Nb−Nm=1.0120182073×10⁻⁵`, `κ₁=πNb=1.9903413864`, `κ₂=2πNb=3.9806827729`, `Vb=(1+Nb)/(2−Nb)=1.1954625267`, `φ_g=(1+√5)/2=1.6180339887` geri kazanılmıştır. `T_Om`, `φ_g`, `Vb`, `κ₂/κ₁=2` birbirinden farklı niceliklerdir. `φ_g` altın oran ile Omnium skaler alanı `φ_O` farklı sembollerdir.
+
+**[UST-Y]** Her kozmolojik zaman anında yerel kuplajı sıfır olmayan, koşula bağlı lineer/nonlineer model:
+\[
+\boxed{
+i\hbar\partial_t\Psi=\hbar\omega_*\left[\kappa(a,\phi_O)
+\begin{pmatrix}0&N_b&0\\N_b&0&C_{cb}\\0&C_{cb}&0\end{pmatrix}
++\delta(a)\operatorname{diag}(-1,0,1)
++\lambda\operatorname{diag}(|c|^2,|o|^2,|q|^2)
+\right]\Psi.}
+\]
+Burada `Ψ=(c,o,q)^T`, `λ` boyutsuz nonlineer etki (örnek), `ω_*` bağımsız mikrofizik frekans ölçeği. Yerel kuplajın her anda mevcut olması, her anda tek-yönlü net enerji akısı olmasını **gerektirmez**; akı salınımlı olabilir. Uzak noktalarda *anlık nedensellik dışı sinyal* anlamına gelmez; QFT'de yerel alan denklemlerinin ışık konisi korunmalıdır.
+
+**[UST-Y] Sürekli iki-vites geçişi (a=1 bugün):**
+\[
+\chi(a)=\frac{\rho_{O,0}}{\rho_{O,0}+\rho_{C,0}a^{-3}},\qquad
+\boxed{\kappa(a)=\kappa_1+(\kappa_2-\kappa_1)\chi(a)}.
+\]
+Bu örnek `χ` bütçe-bağımlı kontrol fonksiyonudur; Omnium etkileşim fonksiyonunun fiziksel biçimi henüz bilinmiyor. Bugün `χ=0.7212310437`, `κ=3.4258373819`; `z=1100` için `χ≈1.94×10⁻⁹`, `κ≈1.9903413903`. Böylece erken evren vites-1'e, geç evren vites-2'ye **yaklaşır**. `ω_* = 1/tık = 1 s⁻¹` yalnızca yeniden üretilebilir örnek sayısal simülasyon için seçilmiştir; UST'nin temel frekansı olarak türetilmemiştir.
+
+Başlangıçta `Ψ(0)=|Q⟩` ve 1 ana tık sonra çözülen olasılıklar:
+
+| Model | P(C) | P(Omnium) | P(Q) |
+|---|---:|---:|---:|
+| Sabit vites 1, lineer | 0.14751532 | 0.24744583 | 0.60503885 |
+| Sabit vites 2, lineer | 0.73204061 | 0.01282495 | 0.25513444 |
+| Bugünkü kosmolojik κ, lineer | 0.61236189 | 0.08802795 | 0.29961016 |
+| Bugünkü κ, nonlineer λ=0.12 | 0.61218488 | 0.08814907 | 0.29966605 |
+
+Tüm satırlarda `P_C+P_O+P_Q≈1`, sapma `~10⁻¹³` veya daha küçüktür. **Bu olasılıklar kozmolojik karanlık madde yüzdeleri değildir**: örnek üç-durum geçiş deneyinin çıktısıdır. Aynı simülasyondaki 1 s vites oranları seçili `ω_*`'a duyarlıdır.
+
+### 5. Kozmolojik enerji bütçesi — kanal eşlemesi ve Z-raporu
+Eski `ust.txt` girdileri: `Ω_Λ=0.6857`, `Ω_DM=0.2717`, `Ω_b=0.0486`. Toplam `1.0060`: **0.006 = %0.60 kapanış fazlası**; radyasyon eklendiğinde daha da artar. Kasa-4/Z-bütçede bu değer düzeltilmeden kullanılamaz.
+
+**[FEN]** Yeni örnek bugünkü **normalize edilmiş** Planck-benzeri bütçe: `Ω_b0=0.0493` (Kanal Q baryon), `Ω_r0=0.000092` (Kanal Q radyasyon), `Ω_C0=0.2650` (Kanal C ile ilişkilendirilen karanlık madde), `Ω_O0=0.685608` (Omnium'la ilişkilendirilen karanlık enerji). Toplam özdeş olarak 1. Bu dağılım Planck ölçümlerinin yaklaşık büyüklükleridir; maddelerin gerçekten UST kanallarına ait olduğu gözlemle kanıtlanmış değildir. ESA Planck: https://www.esa.int/media/planck-cosmic-recipe-en-375004; PDG: https://pdg.lbl.gov/2019/mobile/reviews/pdf/rpp2019-rev-astrophysical-constants-m.pdf.
+
+Düz FLRW referansı ve `w_O=-1` için:
+\[
+\boxed{E^2(z)\equiv\frac{H^2(z)}{H_0^2}
+=\Omega_r(1+z)^4+(\Omega_b+\Omega_C)(1+z)^3+\Omega_O},\quad
+\Omega_i(z)=\frac{\Omega_{i0}(1+z)^{n_i}}{E^2(z)}.
+\]
+`n_b=n_C=3`, `n_r=4`, `n_O=0`. Hızlanma parametresi:
+\[
+\boxed{q(z)=\frac{\tfrac12(\Omega_b+\Omega_C)(1+z)^3+\Omega_r(1+z)^4-\Omega_O}{E^2(z)}}.
+\]
+`H0=67.4 km/s/Mpc` kalibrasyonu ile `H0=2.1842852411×10⁻¹⁸ s⁻¹` ve `H0 × 1 tık=2.1843×10⁻¹⁸`. Bugün `q0=−0.528366`; hızlanma-yavaşlama geçişi `z_acc=0.633486` (örnek modele özgü). Son sıcak evre başlangıcından bugüne integral `t_hot=13.79933 Gyr`; **sonsuz döngülerin toplam yaşı değildir**.
+
+| z | Ω_C karanlık madde | Ω_Q baryon | Ω_Q radyasyon | Ω_O etkin karanlık enerji | H/H0 |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0.265000 | 0.049300 | 0.000092 | 0.685608 | 1.000 |
+| 1 | 0.662194 | 0.123193 | 0.000460 | 0.214153 | 1.789 |
+| 10 | 0.839067 | 0.156098 | 0.003204 | 0.001631 | 20.503 |
+| 1100 | 0.637645 | 0.118626 | 0.243729 | ≈1.24×10⁻⁹ | 23551.3 |
+| 10⁶ | 0.002871 | 0.000534 | 0.996595 | ≈7.43×10⁻²¹ | 9.61×10⁹ |
+
+Her z satırında toplama artığı `≤1.2×10⁻¹⁶`. Burada önemli örüntü: **Kanal C bugün toplam bütçenin %26,5'idir, fakat z=1100'de %63,76; Kanal Q'daki radyasyon z=10⁶'da yaklaşık %99,66'dır.** Kanal dağılımını sabit yüzde gibi ele almak yanlış olur. `Nb≈0.6335`, `Ω_C≈0.265` değildir; Nb bir kuplaj katsayısıdır, kozmolojik yoğunluk oranı olarak otomatik kullanılamaz.
+
+### 6. Kozmolojik *enerji* alışverişi için ayrı sürekli etkileşim denklemi
+Üç durumlu dalga fonksiyonundaki olasılık aktarımı, FLRW'deki enerji yoğunluğu aktarımıyla özdeş değildir. Bu yüzden ikinci katmanda kovaryant süreklilik denklemi kurulmuştur:
+\[
+\boxed{\dot\rho_C+3H\rho_C=+\mathcal Q_{O\to C},\qquad
+\dot\rho_O+3H(\rho_O+p_O)=-\mathcal Q_{O\to C}}.
+\]
+Baryon ve radyasyon alanları ayrı standart korunum denklemleri altında tutulur; baryonların ansızın yaratıldığı varsayılmaz. **[UST-Y]** İlave fenomenolojik senaryoda `\mathcal Q_{O→C}=3H ξρ_O`, `ξ=0.001`, `p_O=−ρ_O` seçilirse:
+\[
+\boxed{\rho_O(a)=\rho_{O0}a^{-3\xi}},\quad
+\boxed{\rho_C(a)=\rho_{C0}a^{-3}+
+\frac{\xi}{1-\xi}\rho_{O0}\left(a^{-3\xi}-a^{-3}\right)}.
+\]
+Bunlar iki diferansiyel denklemin **tam analitik çözümleridir**. Bugün `H/H0=1` her iki modelde aynıdır; z=1100'de etkileşimsiz model `23551.283`, `ξ=.001` senaryosu `23531.829`, göreli sapma yaklaşık `−0.08260%`. Bu farkın gerçekliğe uygun olup olmadığı CMB, yapı büyümesi ve baryon koşullarıyla test edilmelidir. Bu enerji akımı, her-anda-yerel Omnium-Hamiltonyen kuplajının otomatik sonucu değildir; bağımsız fenomenolojik üst ölçek varsayımıdır.
+
+### 7. Enflasyon / Omnium'un eğrilik modu / QFT
+**[UST-Y]** 17D etkin eylemin 4D geometrik limitine yerel `R²` katkısı dahil edilsin. Bu, klasik Starobinsky etkin kütleçekim modelinin UST için *araştırılan geometrik sektöre* yerleştirilmesidir:
+\[
+S_4=\frac{M_P^2}{2}\int d^4x\sqrt{-g}
+\left(R+\frac{R^2}{6M^2}\right)+S_{C\Omega Q}+S_{\mathrm{QFT}}.
+\]
+`R²` terimi Einstein çerçevesinde ek bir geometrik skaler moda dönüştürülebilir; bu modu etkin Omnium geometrisinin bir adayı olarak yorumluyoruz. Kanonik alan `φ_inf` için:
+\[
+\boxed{V_{\mathrm{inf}}(\varphi)=\frac34M_P^2M^2\left(1-e^{-\sqrt{2/3}\,\varphi/M_P}\right)^2}.
+\]
+`N_e=55` e-katlanma seçimi, enflasyon sonu `ε=1`, yavaş-yuvarlanma yaklaşımı ile **sayısal çözüm**:
+
+- `x_end=0.767651753`, `x_initial=4.370598848`, `φ_initial/M_P=5.352868524`.
+- `a_f/a_i=e^55=7.6947853×10²³` (kozmolojik ölçek faktörü oranı).
+- `n_s=0.96497722` ve `r=0.00349830` (birinci mertebe yavaş yuvarlanma).
+- Planck'ın `n_s≈0.9649±0.0044` sonucu ile sayısal uyum vardır; bu öngörü **Starobinsky modeli için bilinen bir sonuçtur, özgün UST doğrulaması değildir** (https://doi.org/10.1051/0004-6361/201833887).
+
+Enflasyon hızına salt örnek `H_inf=10³⁶ s⁻¹` konulursa `Δt=N/H≈5.5×10⁻³⁵ s`. Bu sürenin sezyum frekansı karşılığı `~5.06×10⁻²⁵` periyottur: o fiziksel dönemde sezyum atomik saatinin mevcut olduğu anlamına **gelmez**. 1 UST tıkı bu örnekte enflasyon süresinden `~1.82×10³⁴` kere uzundur. **Bu yüzden Kasa 1 ve Kasa 4 denklemleri sürekli/adaptif mikrozaman adımlarıyla çözülmeli, 1 tık yalnızca Kasa 2'de raporlama birimi olmalıdır.**
+
+Bu enflasyon potansiyeli, geç-zaman `Ω_O` ve kozmik sıçramayı otomatik üretmez. `R²` potansiyelinin vakum enerji sabiti veya Omnium potansiyeli ayrıca dinamik ve gözlemle belirlenmelidir. Enflasyonun tek bir döngü içinde gerçekleşmesi, geçmişte sonsuz döngü bulunmasıyla ayrıca birleştirilecek bir sınır değer problemidir.
+
+### 8. Tek eylem ve GR+QFT bağı
+**[UST-Y]** 17D temel model için önerilen etkin eylem (`ħ=c=1`):
+\[
+\begin{aligned}
+S_{17}=\int_{M_4\times K_{13}}d^{17}X\sqrt{-G}\{&
+\frac{M_*^{15}}2 [F(\phi_O)R_{17}+R_{17}^2/(6M^2)]
+-\frac12(\nabla\phi_O)^2-V(\phi_O)\\
+&-(D_M\Xi)^\dagger D^M\Xi-\Xi^\dagger\mathsf M^2(\phi_O)\Xi
+-\frac\lambda2\chi(\phi_O)(\Xi^\dagger\Xi)^2
++\mathcal L_{\mathrm{matter, gauge}}\}.
+\end{aligned}
+\]
+`M17=M4×K13`; 17D uzay-zaman boyutu ile 16+1 boyutlu **iç durum uzayı** ayrı nesnelerdir. `F>0`, sağlıklı kinetik işaretleri ve alttan sınırlı potansiyel kontrol edilmelidir. Kompaktlaştırma varsayımıyla `M_P²=M_*^15 V13 F(φ0)`. Omnium'un yerel alanı ve `R²` skaler modu özdeşleştirilecekse çift-sayımı önlemek için uygun alan yeniden tanımı gerekir. `Q_{16}` ifadesi 17D tam fiziksel spinorun 16 bileşenli temsili olduğu anlamına gelmez.
+
+Euler-Lagrange ve Noether varyasyonları: geometrik alandan modifiye Einstein denklemleri; sektör alanlarından lineer/nonlineer kuplaj denklemleri; ortak faz simetrisi varsa `∇_M j^M=0`; Hermisyen kapalı çok-cisim mikromodeli varsayılırsa üniter entropi değişmezliği. Bunların hiçbiri tek başına `S=0` ontolojik ilkesinin her fiziksel anlamda kanıtlandığı veya tüm ilmeklerde UV-sonlu kuantum kütleçekimi elde edildiği anlamına gelmez.
+
+### 9. İki saat / dört kasa, sonlu nedensel hız ve Z-raporu
+- `C↔Omnium↔Q` kuplajları **her koordinat zamanı için** tanımlıdır (`Nb,Ccb>0`); net olasılık akısı salınım nedeniyle bazı anlarda sıfır olabilir. Kozmolojik ölçekte etkileşim homojen alanların her noktada bulunması, **uzak iki galaksi arasında ışıktan hızlı anlık sinyal göndermek anlamına gelmez**.
+- Kasa 4 kontrolü: Kaynak dosyanın `ΩΛ+ΩDM+Ωb=1.006` verisinde **%0.6 kapanış hatası** vardır. Normalize edilmiş yeni temel koşulda kalıntı `|Z_budget|<1.2×10^-16` olup **bu bir matematiksel normalizasyon testidir**, bağımsız ölçüm değildir.
+- Örnek üç ayrı hızla kurulmuş saatlerin `Δτ_i/Γ_i=1 s` çıkması özdeşlik denetimidir; fiziksel Z-skoru için **bağımsız saat verisi ve belirsizlikleri** gerekir.
+- Kozmik `z` (kırmızıya kayma) ile kasa Z-raporu (`mathcal Z`) farklı kavramlardır.
+- `S=0` korunumu için olasılık `ΣP=1`, Noether yükü `∇j=0`, küresel entropi `S_vN[ρ(t)]=S_vN[ρ(0)]` birbirine özdeş değildir. Kullanıcı postulatını doğrudan kaldırmak yerine farklı fiziksel temsiller olarak değerlendirmek gerekir.
+- Kasa-4 döngü zamanının sayısal toplamını veren `T_cycle` ve çevrimler-arası geçiş verisi henüz türetilmediğinden **evrenin sonsuz geçmişine sayısal mutlak yaş atanamaz**. Güncel `13.799 Gyr` yalnızca kalibre ettiğimiz son sıcak evre/ΛCDM arka planının yaş hesabıdır.
+
+### 10. Örüntü tespiti ve sınıflandırma
+1. **Saat-hız-kütle ortak Lorentz katsayısı:** `dτ/dt=1/γ` ve `E/(m0c²)=γ` → `E·dτ=m0c²dt` düz uzay-zamanda ideal sabit hızlı parçacık için; **MAT**. Eğrilik ve değişken dinamikte dikkatli yeniden tanımlama gerekir.
+2. **İki vitesin 2:1 özdeşliği:** `κ₂/κ₁=2`, fakat bu tek başına fiziksel faz değişimi veya altın oran üretmez → **MAT**.
+3. **Kozmik rejime bağlı gear:** `κ(z≈1100)≈κ₁`, `κ(0)=3.42584`, `a→∞` için `κ→κ₂` → **YENİ koşul modeli**, `χ` fonksiyonunun seçimine bağlı.
+4. **Kanal ağırlıkları sabit değildir:** Günümüzde DM 26.5%, CMB çağında ≈63.76% ve radyasyon çağında Q radyasyon ≈99.66%; **FEN standart FLRW ile kalibrasyon**, özgün UST öngörüsü değil.
+5. **Bugünkü hızlanma:** `q0=-0.528366` ve `z_acc≈0.63349` → **FEN** seçilen ΛCDM-benzeri bütçe içinde.
+6. **Enflasyon ile bir-tık ölçeği birbirinden çok farklı:** `e^55≈7.695×10^23`; seçili örnekte 1 s/tık ≫ `5.5×10^-35 s` enflasyon süresi → **MAT + seçili H_inf**. Sezyum yalnızca saat ölçüsü dönüşümüdür.
+7. **Geometri ve bütün şekil ayrımı:** İçsel `g_ij(x,t)` yerel desen oluşturabilir; `R³` sonsuz ve sınırsız; dışsal "evrenin şekli" gereksiz → **geometrik olarak tutarlı model**.
+8. **17 sayısı ve spektral hesap:** `1/17` rütbe-bir projektör normalize izi olabilir; Seeley–DeWitt `a₂` ile özdeşliği ispatlanmış değildir.
+9. **Eski T32 mikro–makro eşitliği:** `Nb/H0≈9.1910 Gyr` ve `νCs≈9.1926 GHz` sayıları farklı birimli olduğu için fiziksel eşitlik oluşturmaz.
+10. **Enflasyonun iyi bilinen `n_s,r` uyumu:** Modelleme için değerlidir; UST'ye özgü başarı olarak sunulmamalıdır.
+
+### 11. Sonuç ve model sınırı
+**Elde edilen:** Kullanıcının Dört Kasa tarifine dayalı açık saat/geometri eşleme denklemi; Sezyum 60 salise birim denetimi; dört-kasa Z-denetim tanımı; ONL/Omnium geometrik yorumu; kozmolojik bütçe ve z evrimi; sürekli yerel C↔Ω↔Q üç kanallı lineer/nonlineer dinamik çözümü; örnek Omnium–C enerji transferi için analitik çözüm; R² geometrik enflasyon için `N_e,n_s,r` hesabı; 17D→4D GR+QFT etkin eylem planı.
+
+**Henüz elde edilmeyen:** Bağımsız ölçümlü dört-kasa Z-doğrulaması; mikro kuplajdan kozmolojik etkileşim `ξ`'nin zorunlu türetimi; Omnium potansiyelinin ilk ilkelerden biçimi; enflasyon, yeniden ısınma, geç karanlık enerji ve sonsuz döngünün *aynı sabitlerle ve tek bir arka plan çözümüyle* üretilmesi; tam UV-tamamlanmış ve deneyle doğrulanmış GR+QFT birleşmesi.
+
+### Çıktı dosyaları
+- `ust_time4_cosmo_calculations.py` — tüm hesapları çalıştıran Python kaynak kodu;
+- `UST_TIME4_COSMO_MASTER17_results.json` — makine tarafından okunabilir bütün sayısal çıktı;
+- `UST_TIME4_COSMO_Z_raporu.csv` — z boyunca enerji bütçesi ve genişleme;
+- `UST_TIME4_Dort_Kasa_saat.csv` — kasa saat kıyasları;
+- `UST_TIME4_CQ_dinamik.csv` — sürekli üç kanalın iki vites ve nonlineer örnek senaryoları.
+- `UST_TIME4_tick_duyarlilik.csv` — salise/santisaniye/saniye yorumlarının hesap duyarlılığı.
+
+Kaynaklar (dış doğrulama):
+- BIPM, SI second: https://www.bipm.org/en/si-base-units/second
+- Türkçe sözlük "salise": https://www.islamilimleri.com/Sozluk/TDK2/002/60.htm
+- ESA Planck cosmic recipe: https://www.esa.int/media/planck-cosmic-recipe-en-375004
+- PDG astrophysical constants: https://pdg.lbl.gov/2019/mobile/reviews/pdf/rpp2019-rev-astrophysical-constants-m.pdf
+- Planck 2018 inflation constraints: https://doi.org/10.1051/0004-6361/201833887

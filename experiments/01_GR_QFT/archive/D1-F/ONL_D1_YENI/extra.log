@@ -1,0 +1,13 @@
+                    count  sum
+group                         
+infinite               48   48
+probability            10   10
+relativity             39   39
+spectral_dimension     30   30
+spectral_stable       108  108
+unitarity              15   15
+vacuum                 14   14
+Empty DataFrame
+Columns: [group, test, error, tolerance, passed]
+Index: []
+total 264 264

@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""UST/ONL-17: reproducible CONDITIONAL classical stochastic spectral experiment.
+NOT an ab initio quantum-gravity calculation; no real-device units or validated couplings.
+Includes a linear reference and nonlinear cubic field, Adler feedback phase and a
+single geometry proxy from a consistent coupling potential. ONL is only represented
+via channel projectors/boundary labels; its topology is not solved here.
+"""
+import numpy as np, csv, json
+from scipy.signal import welch, csd
+from pathlib import Path
+P=Path('/mnt/data/UST_ONL_NONLINEAR_SPECTRA'); P.mkdir(exist_ok=True,parents=True)
+N=17; dt=.025; nsteps=24000; burn=4000; fs=1/dt; nperseg=2048
+alpha=0.0072973525693; Nb=(3-np.sqrt(3))/2-alpha/17; Ccb=1-Nb; TOm=np.exp(-2*np.pi*Nb*Ccb)
+rng=np.random.default_rng(17026)
+noise=np.empty(nsteps);noise[0]=rng.normal()
+a=np.exp(-dt/.75)
+for k in range(1,nsteps): noise[k]=a*noise[k-1]+np.sqrt(1-a*a)*rng.normal()
+j=np.arange(N); o=np.ones(N)/np.sqrt(N); q=np.sqrt(2/N)*np.cos(2*np.pi*j/N); c=np.sqrt(2/N)*np.cos(4*np.pi*j/N)
+E=np.eye(N);L=2*E-np.roll(E,1,axis=0)-np.roll(E,-1,axis=0)
+# Explicit extra grid-topology assumption (cycle graph), distinct from postulate N=17.
+K0=1.5**2*E+.35*L-.65*(np.outer(q,o)+np.outer(o,q))-.55*(np.outer(c,o)+np.outer(o,c))
+qcto=np.outer(q,c)+np.outer(c,q)
+assert np.linalg.eigvalsh(K0).min()>0
+
+def simulate(gear=1, nonlinear=False, harmonic=False, geometry=False):
+ x=np.zeros(N);v=np.zeros(N);h=0.;vh=0.;phase=0.;
+ b=np.zeros(nsteps); ox=np.zeros(nsteps);gx=np.zeros(nsteps);qx=np.zeros(nsteps);cx=np.zeros(nsteps); ph=np.zeros(nsteps)
+ gamma=.55; lam=2.8 if nonlinear else 0.; etlin=.18 if geometry else 0.; etquad=.10 if geometry else 0.
+ for i in range(nsteps):
+  t=i*dt;oq=float(o@x);qq=float(q@x)
+  # Four named operational stages are time-dependent envelopes; all channels remain coupled.
+  z=(t%8)/8; stage=int(z*4)
+  phi=phase + (.3*np.sin(1.7*t) if harmonic else 0.)
+  # Bidirectional Q<->C tunnel interaction; coefficient is an ASSUMPTION.
+  dqc=.23*gear*TOm*(1 if stage in (2,3) else .5)*np.cos(phi)
+  Kx=(K0@x)*gear-dqc*(qcto@x)
+  f=.95*noise[i]*q+.25*noise[i]*o
+  acc=-Kx-gamma*v-lam*N*(x*x*x)-etlin*h*o-etquad*h*oq*o+f
+  v+=dt*acc;x+=dt*v
+  oq=float(o@x);qq=float(q@x)
+  # Geometry: toy scalar metric proxy, NOT 4D Einstein or Einstein-Langevin solution.
+  ah=-.85*vh-1.05**2*h-etlin*oq-.5*etquad*oq*oq
+  vh+=dt*ah;h+=dt*vh
+  # nonlinear Adler phase law, with state feedback only in nonlinear branch.
+  if harmonic:
+   phase+=dt*(np.pi*(2*Nb-1)-2*TOm*(np.sin(phase) if nonlinear else phase)+(.16*qq*qq if nonlinear else 0.))
+  b[i]=noise[i];ox[i]=oq;gx[i]=h;qx[i]=qq;cx[i]=c@x;ph[i]=phase
+ return {k:val[burn:] for k,val in dict(B=b,O=ox,G=gx,Q=qx,C=cx,PHI=ph).items()}
+
+def spectral(a):
+ B,O,G=[a[k] for k in ('B','O','G')]
+ # Assumed readout couplings, not derived UST numbers
+ weights=np.array([1.,-2.2,1.5])
+ v=np.stack([B,O,G]); f,sb=welch(B,fs,nperseg=nperseg,noverlap=nperseg//2)
+ # Symmetric cross-spectrum, satisfies physical classical PSD matrix positivity numerically
+ S=np.empty((len(f),3,3),complex)
+ for i in range(3):
+  for j in range(3):
+   _,S[:,i,j]=csd(v[i],v[j],fs,nperseg=nperseg,noverlap=nperseg//2)
+ # csd computes conj(X_i) X_j, Hermitian matrix
+ total=np.einsum('i,fij,j->f',weights,S,weights).real
+ base=S[:,0,0].real
+ min_eig=float(np.linalg.eigvalsh(S).min())
+ direct=np.abs(np.fft.rfft(B)) # unused diagnostic
+ return f,base,total,S,min_eig
+scenarios=[]; sample_rows=[]
+for gear in [1,2]:
+ for nonlinear in [False,True]:
+  for harmonic in [False,True]:
+   for geometry in [False,True]:
+    a=simulate(gear,nonlinear,harmonic,geometry)
+    f,sb,st,S,me=spectral(a);rat=st/sb
+    label=f'V{gear}_'+('nonlinear' if nonlinear else 'linear')+'_'+('phi' if harmonic else 'no_phi')+'_'+('geometry' if geometry else 'no_geometry')
+    for k in range(len(f)):
+     sample_rows.append({'scenario':label,'freq_cycles_per_unit':float(f[k]),'S_base':float(sb[k]),'S_total':float(st[k]),'ratio':float(rat[k]),'S_BOm_real':float(S[k,0,1].real),'S_Bg_real':float(S[k,0,2].real),'S_Omg_real':float(S[k,1,2].real),'min_eig_spectral_matrix':float(np.linalg.eigvalsh(S[k]).min())})
+    # Only meaningful frequencies where input power > 2% of max input power
+    usable=sb>.02*sb.max()
+    below=usable&(rat<.9);above=usable&(rat>1.1)
+    def bands(mask):
+     runs=[]; start=None
+     for k,z in enumerate(mask):
+      if z and start is None:start=k
+      if start is not None and (not z or k==len(mask)-1):
+       e=k-1 if not z else k
+       if e-start>=1: runs.append([round(float(f[start]),4),round(float(f[e]),4)])
+       start=None
+     return runs
+    keyidx=[int(np.argmin(abs(f-v))) for v in [0,.1,.2,.3,.4,.5,.6,1]]
+    scenarios.append({'scenario':label,'gear':gear,'nonlinear':nonlinear,'harmonic_phi':harmonic,'geometry':geometry,'low_band':bands(below),'high_band':bands(above),'min_ratio_on_usable':float(rat[usable].min()),'max_ratio_on_usable':float(rat[usable].max()),'mean_ratio_weighted':float(np.sum(st[usable])/np.sum(sb[usable])),'spectrum_min_eig':me,'samples':{str(round(float(f[k]),4)):round(float(rat[k]),5) for k in keyidx},'phi_end':float(a['PHI'][-1])})
+with (P/'spectrum_matrix.csv').open('w',newline='') as fp:
+ wr=csv.DictWriter(fp,fieldnames=sample_rows[0].keys());wr.writeheader();wr.writerows(sample_rows)
+with (P/'summary.json').open('w') as fp:json.dump({'parameters':{'N':N,'Nb':Nb,'Ccb':Ccb,'TOm':TOm,'dt':dt,'nsteps':nsteps,'burn':burn,'nperseg':nperseg,'spectra_units':'cycles per dimensionless time; arbitrary power units','readout_weights':[1,-2.2,1.5]},'scenarios':scenarios},fp,indent=2,ensure_ascii=False)
+for z in scenarios:
+ print(z['scenario'],'min/max',round(z['min_ratio_on_usable'],3),round(z['max_ratio_on_usable'],3),'bands',z['low_band'],z['high_band'],'samples',z['samples'],'eig',z['spectrum_min_eig'])

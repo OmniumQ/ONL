@@ -1,0 +1,733 @@
+<PARSED TEXT FOR PAGE: 1 / 13>
+    Kuantum Hata Düzeltmenin Fiziksel ve Matematiksel
+    Sınırları: 11 Kaynak ile UST–ONL–0.Element Birleşik
+                           Denetimi
+ 260 sayfa kaynak, 11.623 satır dizini, fiziksel 17-kübit kod sınaması, sürekli QEC,
+                yaklaşık QEC, topolojik sendrom ve bilgi kuramı
+
+
+
+
+                                             5 Aralık 2026
+
+
+İçindekiler
+I. Araştırma tanımı ve denetim düzeyi                                                                      2
+   1.1. On bir makalenin sayfa-satır kapsamı ve merkezî katkısı        . . . . . . . . . . . . . . . . .   2
+
+II. Her makalenin kaynak-içi teknik denetimi                                                               3
+    2.1. Rayan (69 sayfa): Matematiksel alan kuramı ve ölçülebilir footprint . . . . . . . . . . .         3
+    2.2. Kribs–Laflamme–Poulin (5 sayfa): Birleşik operatör QEC . . . . . . . . . . . . . . . . .          4
+    2.3. Leung ve diğerleri (7 sayfa): Yaklaşık QEC ve gerçek amplitude damping . . . . . . . .            4
+    2.4. Paz–Zurek (10 sayfa): Sürekli hata düzeltme ve açık-sistem denklemleri . . . . . . . . .          5
+    2.5. Ekert–Macchiavello (9 sayfa): Parçacık–çevre dolanıklığı ve kod sınırı . . . . . . . . . .        6
+    2.6. Cory ve diğerleri (5 sayfa): Gerçek NMR ve ortak faz hataları . . . . . . . . . . . . . .         6
+    2.7. Kribs ve diğerleri (21 sayfa): Operatör QEC ve non-unital çevre . . . . . . . . . . . . .         6
+    2.8. Raghoonanan–Byrnes (21 sayfa): 2026 purification yaklaşımının kesin sınırı . . . . . . .          6
+    2.9. Terhal (47 sayfa): Gerçek fault-tolerance ve donanım sınırları . . . . . . . . . . . . . .        7
+    2.10. Bény–Kempf–Kribs (31 sayfa): Sonsuz boyutlu alan ve gözlenebilir cebirleri . . . . . .           7
+    2.11. Brun (35 sayfa): Bütün hata ailelerini düzeltememe sınırı . . . . . . . . . . . . . . . .        7
+
+III. UST ve 0.Element: Tek alanı iki kez saymayan fiziksel birleşim                                        7
+
+IV. 17 fiziksel-kübit kodunun bağımsız tam denetimi                                                        8
+
+V. Yeni kritik hesap: Fiziksel 17-kübit kanalına birebir uygulama                                       9
+   5.1. Belirli tasarım toleransı hesabı . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+
+VI. ONL için gerçek bilgi kuramı ve adil karşılaştırma                                                     10
+
+VII. Farklı makale yaklaşımlarını yanlış birleştirmeden tek fiziksel formda tutma                          11
+
+VIII. Yeni matematiksel örüntüler ve hangi sınırdan çıktıkları                                             11
+   8.1. Ortak Gauss fazının altıncı momenti: 15 kat örüntü . . . . . . . . . . . . . . . . . . . .         11
+   8.2. Tam düzeltme ile yaklaşık düzeltmenin birinci ve ikinci mertebeleri . . . . . . . . . . .          12
+   8.3. Gözlenebilir olmayan hata: Rayan’ın mantıksal lif engeli . . . . . . . . . . . . . . . . .         12
+   8.4. Enerji ve bilgi maliyeti . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   12
+
+IX. Denetimden çıkan kesin bilimsel sonuçlar                                                             12
+   En yüksek öncelikli sonuca ulaşıldı: modelin geçerli olduğu sınır       . . . . . . . . . . . . . . . 13
+
+X. Yeniden üretim ve kaynak satır dizini                                                         13
+   Kaynakça — kullanıcı tarafından yüklenen 11 PDF . . . . . . . . . . . . . . . . . . . . . . . 13
+
+
+                                                     1
+<PARSED TEXT FOR PAGE: 2 / 13>
+I. Araştırma tanımı ve denetim düzeyi
+Araştırma sorusu. Yüklenen 11 kuantum hata düzeltme yayınının matematiksel ve fiziksel sonuç-
+ları, UST’nin 17-modlu operatörü, ONL’nin merkezi gözlem etiketleri ve 0.Element’in etkin alanı ile
+aynı modelde birleştirildiğinde (i) hangi hatalar kesin düzeltilir, (ii) hangi hatalar kalır, (iii) ne kadar
+hesaplama/ölçüm yükü oluşur, (iv) daha önce bildirilen kazanımlar hangi varsayımda geçersizleşir?
+Kaynak kapsamı: 11 farklı PDF, 260 sayfa, 11.623 boş olmayan metin satırı. Satırların tümü dosya,
+fiziksel PDF sayfası ve sayfa-içi satır numarasıyla CSV’ye döküldü. 5.066 satır, matematiksel denk-
+lem veya konu kavramı adayı olarak otomatik etiketlendi. Bütün sayfalara metin-tabanlı tarama
+uygulandı; aşağıdaki seçilmiş ana teorem, yöntem, örnek ve kritik denklemler yeniden hesaplandı.
+11.623 satırın tümünün tek tek elle ispat denetimi yapıldığı iddia edilmemektedir. İlgili iki
+CSV, otomatik denetim izi ve tekrarlanabilir hesap dosyaları arşivdedir.
+Kanıt kademeleri bu rapor boyunca ayrı tutulmaktadır: K1 = kaynakta açıkça verilmiş teorem; K2
+= kendi bağımsız sembolik/matris/nümerik hesabımız; K3 = açıkça tanımlı koşullu fiziksel model;
+K4 = deneysel donanım verisi. Yeni raporda K4 sonucu üretilmedi. UST’nin 17 sayısı kuramın iç
+postülatı; ONL’nin üç sıfır etiketi ölçüm uzayı terimleri; 0.Element’in fiziksel alan eşlemesi henüz
+deneyle saptanmamıştır.
+
+
+1.1. On bir makalenin sayfa-satır kapsamı ve merkezî katkısı
+
+                                                                                           QEC’ye
+                                                                                           matematik-
+                                                                                           sel/fiziksel
+                  No    Kaynak                       PDF sayfa                     Satır   katkı
+                    1   Rayan, A                             69                   3.098    Füzyon uzayı,
+                        Diagrammatic                                                       ölçülebilir
+                        Field Theory                                                       footprint, lif-içi
+                        of Quantum                                                         KL,
+                        Error                                                              nonabelyen
+                        Correction                                                         hata
+                                                                                           çakışması,
+                                                                                           koşullu Peierls
+                                                                                           sınırı
+                    2   Kribs–                                 5                    236    Genel operatör
+                        Laflamme–                                                          QEC,
+                        Poulin, A                                                          bozulmayan
+                        Unified and                                                        alt sistemler,
+                        Generalized                                                        aktif+pasif
+                        Approach                                                           koruma
+                    3   Leung–                                 7                    339    Gürültüye
+                        Nielsen–                                                           özgü yaklaşık
+                        Chuang–                                                            KL, 4-kübit
+                        Yamamoto,                                                          amplitude
+                        Approximate                                                        damping
+                        QEC Can Lead
+                        to Better
+                        Codes
+                    4   Paz–Zurek,                           10                     440    Açık kuantum
+                        Continuous                                                         sisteminde
+                        Error                                                              zamana bağlı
+                        Correction                                                         dü-
+                                                                                           zeltme/master
+                                                                                           denklem
+
+
+
+
+                                                     2
+<PARSED TEXT FOR PAGE: 3 / 13>
+                                                                                    QEC’ye
+                                                                                    matematik-
+                                                                                    sel/fiziksel
+                No    Kaynak                    PDF sayfa                   Satır   katkı
+                  5   Ekert–                             9                   274    Çevre
+                      Macchiavello,                                                 dolanıklığı,
+                      Error                                                         Pauli açılımı,
+                      Correction in                                                 kuantum
+                      Quantum Com-                                                  Hamming
+                      munication                                                    sınırı
+                  6   Cory ve                            5                   262    NMR fiziksel
+                      diğerleri,                                                    doğrulama,
+                      Experimental                                                  ortak faz
+                      QEC                                                           gürültüsü ve
+                                                                                    polarizasyon
+                                                                                    kısıtı
+                  7   Kribs ve                          21                   679    CPTP haritalar,
+                      diğerleri,                                                    operatör cebiri
+                      Operator QEC                                                  ve non-unital
+                                                                                    gürültü
+                  8   Raghoonanan–                      21                 1.124    SWAP testi,
+                      Byrnes, QEC                                                   çoklu kopya
+                      by Purification                                               maliyeti,
+                                                                                    fiziksel-vs-
+                                                                                    sanal
+                                                                                    saflaştırma
+                  9   Terhal, QEC                       47                 2.730    Kod mesafesi,
+                      for Quantum                                                   yüzey kodu,
+                      Memories                                                      hata eşiği ve
+                                                                                    pratik
+                                                                                    overhead
+                 10   Bény–Kempf–                       31                 1.160    Von Neumann
+                      Kribs, QEC on                                                 cebirleri,
+                      Infinite-                                                     düzeltilebilir
+                      Dimensional                                                   gözlenebilirler,
+                      Hilbert Spaces                                                sonsuz boyut
+                 11   Brun,                             35                 1.281    Giriş
+                      Quantum                                                       formülasyonu,
+                      Error                                                         Kraus/kanal
+                      Correction                                                    tanımı,
+                                                                                    fault-tolerance
+                                                                                    ayrımı
+           Toplam     11 PDF                          260                11.623     Çeşitli ve
+                                                                                    birbirine
+                                                                                    indirgeneme-
+                                                                                    yen model
+                                                                                    aileleri
+
+
+
+II. Her makalenin kaynak-içi teknik denetimi
+2.1. Rayan (69 sayfa): Matematiksel alan kuramı ve ölçülebilir footprint
+Kaynak katmanı: Makalenin 3. ve 4. bölümleri, üniter füzyon kategorisinin toplam yük ayrışımını
+ve kategoriye bağlı projektörleri tanımlar. Bir yerel footprint her zaman güvenli QEC sendromu
+değildir. 3.12 teoremi, syndrome-admissible ölçüm cebirine koşullu lif-içi Knill–Laflamme ölçütünü
+
+
+                                                3
+<PARSED TEXT FOR PAGE: 4 / 13>
+koyar (PDF sayfa 14–16). Bu koşul, mantıksal durumun ölçümden önce ve sonra açıklanmamasını ge-
+rektirir. Sonradan eklenen farklılık yalnız kablo/algoritma etiketi değildir: ölçülen gözlenebilirlerin
+komütatif ve mantıksal bilgiye kör olmaları zorunludur.
+Altı Ising-anyon örneği (PDF s. 36–39): Altı sigma ekinin toplam vakum füzyon uzayı dört boyut-
+ludur; iki boyutlu kod seçilir. 𝑇 = 𝑖𝛾4 𝛾5 ve 𝐸 ′ = 𝑖𝛾1 𝛾6 aynı ölçülen (5, 6)-yük sendromuna sahiptir.
+Fakat 𝑃 𝑇 † 𝐸 ′ 𝑃 = 𝑋𝐿 skaler değildir. Bu, aynı ONL etiketi verilmesinin bilinmeyen mantıksal etki-
+leri ayırmak için yeterli olmadığını somutlaştırır. Yalnız 𝐼, 𝑇 ailesi tam düzeltilebilirken 𝐼, 𝑇 , 𝐸 ′ ailesi
+tam düzeltilemez. Bu çalışmada ‖𝑋𝐿 − (Tr𝑋𝐿 /2)𝐼‖2 = 1 yeniden kontrol edildi. Yeni fiziksel ölçüm
+veya bir önsel gerekecektir. Yeni önsel, aynı ölçülebilir footprint içindeki deterministik belirsizliği
+ortadan kaldırmaz; yalnız ortalama riskini azaltabilir.
+Dört-anyon örneği (s. 31–36): F-move, mantıksal baz değişimini Hadamard ile, braid verileri
+Clifford temsillerini verir. Bu yapı UST’nin 17 harmonikli Hilbert moduyla aynı fiziksel alan değildir.
+Aynı soyut matrislerde görünmeleri fiziksel özdeşlik kurmaz.
+Bölüm 8 (s. 43–55): Peierls-tipi 𝑃𝐿 ≤ 𝐶|Ω𝐿 |𝑒−𝑐𝐿 yalnız sınırlı yerel geometri, local-stochastic
+gürültü, zararsızlaştırılabilen küçük residual bileşenler ve dengeli decoder varsayımlarında geçerli-
+dir. UST’nin korelasyonlu Omnium alanı bu varsayımlara otomatik uymaz. Dolayısıyla eşik teoremini
+UST için koşulsuz ödünç alamayız.
+Conformal block (s. 40–42): 𝑥 = 1/2 için kaynakta kanalların basit ağırlıklandırmasından yaklaşık
+0.8536 ve 0.1464 çıkar. Bu, ölçümün koşullu olabilirlik önseli olabilir; fakat gerçek deneysel sendrom
+dağılımı ile kalibre edilmedikçe doğrudan QEC performansı değildir.
+
+
+2.2. Kribs–Laflamme–Poulin (5 sayfa): Birleşik operatör QEC
+Kaynak metnin 1–4. sayfalarında genel QEC, DFS ve noiseless subsystem aynı CPTP çerçevesinde
+                           †
+ele alınır. Kaynakta 𝑃 𝐸𝑎 𝐸𝑏 𝑃 = 𝜆𝑎𝑏 𝑃 temel zorunlu koşuldur. ℋ = (ℋ𝐴 ⊗ ℋ𝐵 ) ⊕ 𝒦 ayrışı-
+mında yalnız ℋ𝐵 üzerinde bilgi saklanır. Çevre gürültüsü 𝐴 bölümüne etki etse bile 𝐵 korunabilir.
+Bu, 17-fiziksel-kübit için oluşturulan iç sabit-uyarılmalı blok yapısının matematiksel diliyle doğrudan
+bağlantılıdır. Önceki kodun DFS özelliği, ONL’nin yeni keşfi değildir; bu kaynağın zaten
+tanımladığı koruma türüne girer.
+
+
+2.3. Leung ve diğerleri (7 sayfa): Yaklaşık QEC ve gerçek amplitude damping
+PDF sayfa 2, eşit katsayılı dört-kübit kod sözcüklerini verir:
+
+                                    |0000⟩ + |1111⟩  |0011⟩ + |1100⟩
+                          |0𝐿 ⟩ =         √         ,      √|1𝐿 ⟩ =  .
+                                            2                2
+                                                 √              √
+Tek kübit genlik sönümleme kanalında 𝐴0 = diag(1, 1 − 𝛾), 𝐴1 =    𝛾|0⟩⟨1|. Dört kübitin sıfır-
+                 ⊗4
+sıçramalı 𝐸0 = 𝐴0 operatörü için:
+
+                                            1 + (1 − 𝛾)4
+                      ⟨0𝐿 |𝐸0† 𝐸0 |0𝐿 ⟩ =                , ⟨1𝐿 |𝐸0† 𝐸0 |1𝐿 ⟩ = (1 − 𝛾)2 .
+                                                  2
+Yeni tam sembolik fark hesabı:
+
+
+                                        1
+                               Δ𝐾𝐿 (𝛾) = (2𝛾 − 𝛾 2 )2 = 2𝛾 2 − 2𝛾 3 + 12 𝛾 4 .
+                                        2
+
+𝛾 = .01 için Δ𝐾𝐿 = 0.000198005; 𝛾 = .1 için 0.01805. Yani kod tam KL sağlamaz, ama hata birinci
+mertebede yok olur. PDF sayfa 3’te verilen 𝐹 = 1 − 5𝛾 2 + 𝑂(𝛾 3 ) gibi geri-kazanım sonuçlarıyla bu
+bozulma mertebesi tutarlıdır; KL sapması doğrudan fiziki ortalama infidelity ile özdeş değildir.
+
+
+                                                        4
+<PARSED TEXT FOR PAGE: 5 / 13>
+ONL + UST, amplitude damping fiziksel kanalına katkı gösterecekse yalnız faz gürültüsü deneylerini
+değil, 𝑇1 geçişlerini ve no-jump kanalı da çözmelidir.
+
+
+2.4. Paz–Zurek (10 sayfa): Sürekli hata düzeltme ve açık-sistem denklemleri
+PDF s. 5–9, sürekli çevre etkileşimi ve tekrarlanan recovery işlemlerinin master denklemle birleşti-
+rilmesini ele alır. Bu fikirden hareketle bağımsız, tam çözülebilen bir sınırlı sistem oluşturuldu:
+
+                               3
+                      𝑝𝑥̇ = 𝛾 ∑[𝑝𝑥⊕2𝑗 − 𝑝𝑥 ] + 𝜅[(ℛ𝑝)𝑥 − 𝑝𝑥 ], 𝑥 ∈ {0, … , 7}.
+                              𝑗=1
+
+ℛ: tek faz-hatasını sıfıra, ağırlık 2–3’ü mantıksal 111 sınıfına geri götüren ideal recovery. Sınırlı 8x8
+jeneratör 𝑄 için 𝑝(𝑡) = 𝑒𝑄𝑡 𝑝(0), 𝛾 = 0.01, 𝑡 = 10 hesapları:
+
+                         Sürekli düzeltme oranı 𝜅      Mantıksal hata olasılığı
+                                                  0             0.0231548442
+                                                0.1             0.0177210919
+                                                  1             0.0050201910
+                                                10              0.0005889926
+
+
+𝜅 ≫ 𝛾 bölgesinde etkin mantıksal hata oranı ilk yaklaşım olarak 𝜆𝐿 ≃ 6𝛾 2 /𝜅 olur. 𝜅 → ∞ için sabit
+gözlem süresinde bu hata sınırı sıfıra yönelir yalnız geri-kazanımın kusursuz ve anlık olduğu
+modelde. Gerçek ölçüm döngüsünde kontrol ve reset gürültüsü 𝜅 ile artabilir. Bu yüzden 𝜅 → ∞
+koşulsuz fiziksel çözüm değildir.
+
+
+
+
+                  Şekil 1: Sürekli QEC yoğunluk-matrisi benzeri Markov altmodeli
+
+
+
+
+                                                   5
+<PARSED TEXT FOR PAGE: 6 / 13>
+2.5. Ekert–Macchiavello (9 sayfa): Parçacık–çevre dolanıklığı ve kod sınırı
+Kaynağın PDF s. 2–6 bölümünde çevrenin durumunu, kodun geri-kazanılabilir Pauli hata sektörle-
+rinden ayırmak için 𝑋/𝑍 açılımı kullanılır. Bu, çevre etkisini yalnız rastgele klasik faz saymaktan
+daha genel bir kapsamdır. QEC için kritik non-degenerate Hamming koşulu:
+
+                                             𝑡
+                                                  𝑛
+                                         2𝑘 ∑ 3𝑟 ( ) ≤ 2 𝑛 .
+                                            𝑟=0
+                                                  𝑟
+
+𝑛 = 17, 𝑘 = 1, 𝑡 = 1 için sol yan 104, sağ yan 131072; 𝑛 = 5, 𝑘 = 1, 𝑡 = 1 için iki yan 32’dir. Bu hesap
+17 kübitin tek hata düzeltme bakımından minimal veya kaynak-verimli olmadığını gösterir. 17 sayısı
+UST’nin iç postülatı olabilir; fakat donanımda 17 fiziksel kübit kullanılmasını bilgi kuramı zorunlu
+kılmaz.
+
+
+2.6. Cory ve diğerleri (5 sayfa): Gerçek NMR ve ortak faz hataları
+PDF s. 1–3’te fiziksel spinlerin manyetik alan dalgalanmalarıyla kuplajı ve korelasyonlu faz etkileri
+ele alınır. Deney, ilk mertebe faz bozulmasının bir bölümünün aktif QEC ile kaldırılabildiğini gösterir.
+Bununla birlikte kaynak aynı deneyde polarizasyon ve ancilla maliyetinden doğan net signal-to-noise
+sınırlamasını da açıkça belirtir. UST/0.Element’in QEC’ye gerçek katkısı savunulacaksa saf mate-
+matiksel sadakat değil; ölçülen koherens süresi, sinyal, kontrol ve termal yük birlikte değerlendi-
+rilmelidir.
+
+
+2.7. Kribs ve diğerleri (21 sayfa): Operatör QEC ve non-unital çevre
+PDF s. 2–15, CPTP Kraus ailesiyle bozulmayan alt sistemleri geliştirir.        ℰ(𝜌) = ∑𝑎 𝐸𝑎 𝜌𝐸𝑎† ve
+∑𝑎 𝐸𝑎† 𝐸𝑎 = 𝐼 korunurken, ℰ(𝐼) = 𝐼 zorunlu değildir. Bu özellikle amplitude damping ve enerji akta-
+rımı süreçlerinde belirleyicidir. Sadece Hermisyen UST Hamiltonyeni veya 𝑍 -dephasing üzerinden
+norm korunumu, ısınma ve 𝑇1 hatalarının giderildiğini kanıtlamaz. Şu çözüm koşulu kullanılmalıdır:
+
+
+                                ∃ℛ CPTP ∶     (ℛ ∘ ℰ)(𝜌) = 𝜌 ∀𝜌 ∈ 𝒞.
+
+İçerikteki noiseless-subsystem/syndrome cevabı, ONL’nin üçlü klasik gözlem etiketlerinden bağım-
+sızdır.
+
+
+2.8. Raghoonanan–Byrnes (21 sayfa): 2026 purification yaklaşımının kesin
+sınırı
+PDF s. 2–4 SWAP testinden Π± = (𝐼 ± SWAP)/2, 𝑃± = (1 ± Tr𝜌2 )/2 ve 𝜌± = (𝜌 ± 𝜌2 )/(2𝑃± )
+sonuçlarını verir. Kendi yeniden hesabımız: 𝜌 = diag(0.8, 0.2) için
+
+
+                             𝑃+ = .84, 𝐹+ = .8571428571, 𝐹− = .5,
+
+                                                    𝜌2
+                           𝑃+ 𝜌+ + 𝑃− 𝜌− = 𝜌,          ∣ = .9411764706.
+                                                   Tr𝜌2 00
+
+Ölçüm sonucu unutulursa ortalama fiziksel durum hiç saflaşmaz. Sanal 𝜌2 niceliği ayrı ölçüm iş-
+leme/koşullama gerektirir. Makalenin daha gelişmiş çoklu-kopya protokolü sonuçları bu iki-kopya
+kimliğiyle çürütülmez; fakat kullanıcıya “her koşulda ve bedelsiz saflaştırma” diye aktarılması yanlış
+olur. ONL’nin üç eylemli kararının da benzer klasik bilgi/maliyet problemi vardır.
+
+
+
+
+                                                   6
+<PARSED TEXT FOR PAGE: 7 / 13>
+2.9. Terhal (47 sayfa): Gerçek fault-tolerance ve donanım sınırları
+Kaynak stabilizer ve alt sistem kodlarını, yüzey kodu yerelliğini, hata eşiğini, ölçüm döngüsünü, kay-
+nağı ve soğutmayı ayrı tartışır. Temel ayrım: kod mesafesi bir hatayı düzeltebilme özelliğidir; fault
+tolerance bu kodu hazırlama, ölçme, decode etme ve mantıksal kapı uygulama sürecinin de gürül-
+tüye dayanmasıdır. 17-site kodun KL ispatı hazırlanma ve ölçüm devresi için bir eşik teoremi değildir.
+İki boyutlu yerellik, qubit-yerleşimi ve kontrol hattı karmaşıklığı da değerlendirilmeli. Isı sorununun
+doğrudan çözümü bu matematiksel koddan çıkmaz.
+
+
+2.10. Bény–Kempf–Kribs (31 sayfa): Sonsuz boyutlu alan ve gözlenebilir
+cebirleri
+Kaynak PDF s. 1–16, sonsuz boyutlu ℋ durumlarında düzeltilebilir bilginin bir von Neumann cebi-
+riyle tanımlanabileceğini gösterir. Gözlenebilirler 0 ≤ 𝐴 ≤ 𝐼 pozitif operatörlerdir ve ölçüm POVM
+biçiminde kurulmalıdır. Kuantum alanına bağlı 0.Element/UST çevresinin sonsuz boyutlu olması,
+ONL sıfır etiketlerinin otomatik olarak bir kuantum operatör cebiri oluşturduğu anlamına gelmez.
+Eksik eşleme açıktır: ONL üç etiketi, ölçüm sonuçları için bir klasik fonksiyon 𝑄 ∶ 𝑌 → {−0, Ω0 , +0};
+gerçek kuantum ölçümü ise 𝑌 üzerine tanımlı fiziksel POVM 𝑀 (𝑑𝑦) olmalıdır. Bu olmadan “ONL öl-
+çüyor” demek kuantum donanımı tanımlamaz.
+
+
+2.11. Brun (35 sayfa): Bütün hata ailelerini düzeltememe sınırı
+Kaynak kodların öncelikle seçilmiş hata ailesini düzelttiğini ve hata süreçlerinin CPTP/Kraus harita-
+larla ifade edildiğini açıklar. Bu raporun bütünleştirme sonucunun kontrol koşulu budur. İspat: girdi
+durumunu tamamen silen ℰ(𝜌) = 𝜎0 kanalında 𝜌1 ≠ 𝜌2 seçilirse ℛ ∘ ℰ(𝜌1 ) = ℛ(𝜎0 ) = ℛ ∘ ℰ(𝜌2 ).
+Hiçbir geri-kazanım işlemi iki girdi için birden kimlik olamaz. Kısıtsız bütün kuantum hatalarını
+sıfırlayan evrensel, deterministik QEC matematiksel olarak imkânsızdır. Bu nedenle araştırı-
+lacak somut hedef, seçilmiş fiziksel gürültü altında hatayı azaltmak ve hata-toleranslı ölçeklenmedir.
+
+
+III. UST ve 0.Element: Tek alanı iki kez saymayan fiziksel bir-
+leşim
+UST ana yapısının QEC için gerekli doğrusal sınırını alıyoruz. İç kaynak operatörü:
+
+                                 𝑁𝑏                                  2
+                 𝐵17 (𝜒, 𝛿) =       𝐿 + 𝜋𝑁𝑏 (1 + 𝜒)𝑊𝛿 ,             𝑀17               2
+                                                                        = 𝑚20 𝐼 + 𝜇2 𝐵17 .
+                                𝑇𝑂𝑚 17
+                         √
+𝑋 ∈ ℝ17 , 𝑜 = (1, … , 1)/ 17, Ω = 𝑜𝑇 𝑋 . 0.Element’in ayrıca ikinci bir aynı tür fiziksel alan olması
+zorunlu değildir. Test açısından tek-Omnium koşulunu koruyoruz:
+
+
+                                   𝑋=         𝑜Ω
+                                              ⏟           + (𝐼
+                                                            ⏟⏟  𝑜𝑜𝑇⏟
+                                                               −⏟   ⏟.
+                                                                   )𝑋
+                                        Omnium izdüşümü
+                                                            𝑋∶̃ 16 dik mod
+
+İç eylemin homojen ve boyutsuz test sektörü:
+
+
+              1         1          1         1
+ 𝑆test = ∫ 𝑑𝑡{ 𝑋̇ 𝑇 𝑋̇ + 𝑓𝛿2 𝛿 2̇ + 𝑓𝜃2 𝜃2̇ + 𝑓𝜒2 𝜒̇ 2 − 𝑉 },
+              2         2          2         2
+             1 𝑇 2      𝜆𝑋 16 4 𝜆Ω 𝑇 4
+          𝑉 = 𝑋 𝑀17 𝑋 +    ∑𝑋 +    (𝑜 𝑋) + 𝜆𝜒 𝜒2 (1 − 𝜒)2 + Λ4lock [1 − cos(17𝛿 − 4𝜃)].
+             2           4 𝑗=0 𝑗 4
+
+
+
+                                                    7
+<PARSED TEXT FOR PAGE: 8 / 13>
+Burada 𝜆𝑋 ve 17𝛿 − 4𝜃 kaynak UST’dendir; ek 𝜆Ω 0.Element için sınanan yeni serbest etki-
+leşimdir, bir deneysel sabit değildir. Bu eylem UST’nin GR+QFT tamamı değildir; yalnız düz
+uzay/etkin skaler sektördür. Fiziksel ℏ, 𝑐 dönüşümü henüz kalibre edilmemiştir. Euler–Lagrange
+denklemlerinin tutarlı türevi:
+
+
+                                𝑋̈ + 𝑀17
+                                      2
+                                         𝑋 + 𝜆𝑋 𝑋 ∘3 + 𝜆Ω (𝑜𝑇 𝑋)3 𝑜 = 0,
+
+                                       1
+                            𝑓𝛿2 𝛿 ̈ = − 𝑋 𝑇 (𝜕𝛿 𝑀17
+                                                 2
+                                                    )𝑋 − 17Λ4lock sin(17𝛿 − 4𝜃),
+                                       2
+
+                                                      1
+         𝑓𝜃2 𝜃 ̈ = 4Λ4lock sin(17𝛿 − 4𝜃),   𝑓𝜒2 𝜒̈ = − 𝑋 𝑇 (𝜕𝜒 𝑀17
+                                                                2
+                                                                   )𝑋 − 2𝜆𝜒 𝜒(1 − 𝜒)(1 − 2𝜒).
+                                                      2
+                              2
+                          𝜕𝑎 𝑀17 = 𝜇2 [𝐵17 𝜕𝑎 𝐵17 + (𝜕𝑎 𝐵17 )𝐵17 ], 𝑎 ∈ {𝛿, 𝜒}.
+Fiziksel kübitlerle eşleme, iç mod sayısı 17 olduğu için kendiliğinden gerçekleşmez. Açık test
+Hamiltonyeni:
+
+                                     𝑛
+                               ℏ fiziksel
+                         𝐻𝑆𝐸 =   ∑ 𝑍 ⊗ 𝜉𝑗 , 𝜉𝑗 = 𝑔𝑗 Ω + 𝜂𝑗𝑇 𝑋,̃ 𝜂𝑗𝑇 𝑜 = 0.
+                               2 𝑗=1 𝑗
+
+𝑔𝑗 ve 𝜂𝑗 fiziksel ölçümle verilmediği için ansatzdır. Aynı Omnium alanını iki ayrı çevre mekaniz-
+ması olarak toplamayı önlemek için ortogonal ayrışım kullanılır. Çevre korelasyonları 𝐶𝑖𝑗 (𝑡, 𝑠) =
+                                                𝑡           𝑡
+⟨𝛿𝜉𝑖 (𝑡)𝛿𝜉𝑗 (𝑠)⟩ ve faz kovaryansı Σ𝑖𝑗 (𝑡) = ∫0 𝑑𝑢 ∫0 𝑑𝑣 𝐶𝑖𝑗 (𝑢, 𝑣) olarak tanımlanır. Bu ifade kuplaj-
+lar frekans birimindeyse boyutsuz faz kovaryansıdır. Vakum, termal spektrum veya sürülen sistem
+koşulları ayrı tanımlanmalıdır; bu alan denklemi tek başına deneysel gürültü spektrumu vermez.
+Doğrusallaştırılmış termal referans (𝑚20 = 𝜇2 = 1, 𝜒 = 𝛿 = 0) için:
+
+                                                        𝑡
+                2                                                                   |𝑜𝑇 𝑣𝑎 |2
+       𝐾 = 𝐼 + 𝐵17 , 𝜔𝑎 = √𝜆𝑎 (𝐾), Var [∫ Ω(𝑠)𝑑𝑠] = 2𝑇 ∑                                      [1 − cos(𝜔𝑎 𝑡)].
+                                                    0                       𝑎
+                                                                                      𝜔𝑎4
+
+Bu frekans formülü kaynak-dondurulmuş 𝐵17 ile test edilmiştir. 𝑇 = .3, 𝑡 = 3: 𝜆(𝐾)                               ∈
+[1.1354021, 117.7600542], entegre faz varyansı 0.174890516872; korunmasız |+⟩ için 𝑔 =                           .8
+                                 2
+kullanıldığında 𝐹 = (1 + 𝑒−2𝑔 𝑣 )/2 = 0.89971357848. Bu değerler boyutsuz testlerdir.
+
+
+IV. 17 fiziksel-kübit kodunun bağımsız tam denetimi
+Önceki rapordaki iç/dış kod yapısı değiştirilmeden yeniden çalıştırıldı. Dış kod standart [[5, 1, 3]]
+stabilizer kodudur. Fiziksel bloklar 3+3+3+4+4 = 17 olarak tanımlanmıştır. Üç-kübit bloklarda tek-
+uyarılmalı iki ortonormal durum, dört-kübit bloklarda iki-uyarılmalı iki ortonormal durum kullanıldı.
+Tüm fiziksel konumlar kod durumlarına katılır; toplam uyarılma sayısı 7’dir.
+Her blokta 𝐴𝑏 = ∑𝑗∈𝑏 𝑍𝑗 için 𝐴𝑏 𝑃 = 𝑎𝑏 𝑃 , (𝑎𝑏 ) = (1, 1, 1, 0, 0). Dolayısıyla blok içinde tüm yerel
+kübitler aynı ℬ𝑏 çevre operatörünü görüyorsa
+
+
+                         𝐻𝑆𝐸 = ∑ 𝐴𝑏 ⊗ ℬ𝑏            ⟹           𝐻𝑆𝐸 𝑃 = 𝑃 ⊗ ∑ 𝑎𝑏 ℬ𝑏 .
+                                     𝑏                                          𝑏
+
+
+
+
+                                                        8
+<PARSED TEXT FOR PAGE: 9 / 13>
+Bu tam blok-kolektif faz altında matematiksel DFS korumasını ispat eder.     {𝐼, 𝑋𝑗 , 𝑌𝑗 , 𝑍𝑗 ∶ 𝑗 =
+1, … , 17} için 52 hata, 2.704 çift koşulu, maksimum KL artığı 1.99840144 × 10−15 ile yeniden doğ-
+rulandı. Bu durum kodun tek fiziksel konumda meydana gelen her Pauli hatasını ideal geri-
+kazanımla düzelttiğini gösterir; beş bloklu her tip çoklu hata ailesi için benzer ispat değildir.
+Önceki çalışmada atlanan sınır: Her blok içindeki fiziksel 𝑔𝑗 farklı olduğunda etkileşim, yalnız
+mantıksal 𝑍 dönmesi olarak kodun içinde kalmayabilir:
+
+
+
+                                   𝑅𝑏 = (𝐼 − 𝑃𝑏 ) (∑ 𝑔𝑗 𝑍𝑗 ) 𝑃𝑏 ≠ 0.
+                                                     𝑗∈𝑏
+
+
+Örneğin dört-kübitlik iç blokta tekil 𝑍1 için 𝑃𝑏 𝑍1 𝑃𝑏 = 0 olmasına rağmen ‖(𝐼 − 𝑃𝑏 )𝑍1 𝑃𝑏 ‖2 = 1; yani
+bu hata tamamen kod dışı geçiş üretebilir. Dolayısıyla eski beş-mantıksal-faz-only indirgemesinin
+koruma iddiası, fiziksel 17-kübit işleyişi için doğrudan geçerli değildir.
+
+
+V. Yeni kritik hesap: Fiziksel 17-kübit kanalına birebir uygu-
+lama
+Burada önceki varsayılan beş mantıksal faz kanalını geçerek, 17 fiziksel kübitteki gerçek 𝑍𝑗 ’leri
+kullandık. Her 3-kübit blokta test asimetrisi (1, 0, −1); dört-kübit blokta (1, 0, 0, −1). Toplam 17-
+kuplajlı 𝑆 = ∑𝑗 ℎ𝑗 𝑍𝑗 ve ortak 𝐴 ∼ 𝑁 (0, 𝑣) alanı:
+
+
+                           𝑈 (𝐴, 𝑑) = exp[−𝑖𝐴𝑑𝑆], 𝑣 = 0.174890516872.
+
+İdeal kod durumları |𝜓𝑘 ⟩, 𝑘 = 0, 1 için {𝐼, 𝑍1 , … , 𝑍17 } hata vektörlerini oluşturduk. Gram matrisi
+𝐺𝑎𝑏 = ⟨𝜓𝑘 |𝐸𝑎† 𝐸𝑏 |𝜓𝑘 ⟩ ve 𝑘 ≠ ℓ çapraz terimleri yeniden ölçüldü: Gram’ın sayısal rankı 11, iki man-
+tıksal değer için Gram farkı ve mantıksal çaprazlar yaklaşık 10−16 düzeyinde. Kod için ideal tekil-Z
+sendrom geri-kazanımının entanglement-fidelity katkısını doğrusal-cebirle tam hesapladık. Sendrom
+uzayı dışı çıktı ayrı erasure bayrağı olarak tutuldu. Bu, bütün fiziksel gürültüler üzerindeki optimal
+decoder iddiası değildir.
+İdeal syndrome-lifted fonksiyon 𝑔𝑎,𝑙𝑘 (𝐴) = ⟨𝐸𝑎 𝜓𝑙 |𝑈 (𝐴, 𝑑)|𝜓𝑘 ⟩, 𝐺+ Moore–Penrose tersidir. Koruna-
+bilen entanglement-fidelity katkısı
+
+
+                                 1                          ∗
+               𝐹𝑒sendrom (𝐴) =     ∑ [𝑔𝑎,00 (𝐴) + 𝑔𝑎,11 (𝐴)] 𝐺+
+                                                              𝑎𝑏 [𝑔𝑏,00 (𝐴) + 𝑔𝑏,11 (𝐴)] .
+                                 4 𝑎,𝑏
+
+İdeal tekil-Z hata sendrom uzayı dışında kalan olasılık, aynı Gram izdüşümünden hesaplanır. Gauss-
+Hermite ile 100 düğümde alınan sonuçlar:
+
+                                                                                      Tekil-Z recovery
+             Fiziksel asimetri 𝑑        Sinyal dışı / erasure olasılığı    entanglement-fidelity katkısı
+                               0                                 0                                   1
+                          0.025                      0.00000372785                       0.99999626551
+                           0.05                      0.00005876738                       0.99994109578
+                             0.1                     0.00088704516                       0.99910903067
+                             0.2                     0.01141851062                       0.98845163624
+                             0.4                     0.09216790922                       0.90557677107
+
+
+
+
+                                                     9
+<PARSED TEXT FOR PAGE: 10 / 13>
+Yeni analiz: 𝑑 → 0 için erasure olasılığı ≃ 9.5𝑑4 ; 𝑑 = .025 ile 𝑑 = .05 durumunda olasılık oranı
+≃ 15.77, 24 = 16 ile tutarlıdır. Buna karşılık eski beş etkin mantıksal Z-fazı modelinde hata ∝ 𝑑6
+idi. Bu iki farklı kanalı aynı fiziksel kanal saymak yanlıştır. UST/0.Element’in QEC değerini
+göstermek için site-düzeyi fiziksel kuplajlardan başlamak zorunludur.
+
+
+
+
+       Şekil 2: 17-fiziksel-kübit denetimi ve eski varsayımsal etkin beş blok arasındaki fark
+
+
+5.1. Belirli tasarım toleransı hesabı
+Küçük-asimetri test modeli 𝑃erasure ≃ 9.54𝑑4 doğru kalıyorsa, 10−4 hedefi için 𝑑 ≲ 0.0569 ve 10−6
+için 𝑑 ≲ 0.0180 gerekir. Bunlar boyutsuz model tasarım değerleridir; sıcaklık, GHz, kapı süresi veya
+fiziksel fabrikasyon toleransı olarak yorumlanamaz. Ayrıca 𝑑 → 0 limitindeki bu basit ölçekleme
+yalnız seçilmiş asimetri profili ve tekil-Z geri kazanımı için geçerlidir.
+
+
+VI. ONL için gerçek bilgi kuramı ve adil karşılaştırma
+ONL’nin üç merkezi etiketi −0, Ω0 , +0, klasik gözlem sonrası üç eylemi temsil edebilir. Ham
+analog 𝑌 gözlemi verilince 𝐷 ∈ {0, 1} hata olayının önseli 𝑝 olsun; 𝑌 |𝐷 = 𝑠 ∼ 𝑁 ((2𝑠 − 1)𝜇, 1).
+𝜇 = 1.5, test fiziğinden kullanılan 𝑝 = 0.0069469094 ve bir ek ölçüm maliyeti 𝑐 = .0005 halinde
+posterior:
+
+
+                              logit 𝑃 (𝐷 = 1|𝑌 = 𝑦) = logit 𝑝 + 2𝜇𝑦.
+
+Optimal tek-aşama risk 𝑅1 = 0.00469822310. Üç eylemli politika, güvenilir hata yok, belirsiz bir
+ölçüm daha yap, güvenilir hata var şeklinde kurulur; uygun eşikler 𝑦− = −0.359728246, 𝑦+ =
+3.668053083, toplam maliyet dahil risk 𝑅3 = 0.00177615488. Ek ölçüm yalnız 0.13282718 olasılıkla
+gerekiyor. Bu, %62.195 karar riski azalmasıdır, QEC mantıksal hata oranı azalması değildir.
+Zorunlu adil karşılaştırma: Aynı analog ilk ölçümü, aynı ikinci ölçüm imkânını ve aynı maliyet
+fonksiyonunu kullanan geleneksel optimal ardışık Bayes prosedürü aynı 0.00177615488 riskini ve-
+rir. Bu model altında ONL etiketlerinin tek başına kanıtlanmış ek avantajı sıfırdır. ONL avantaj
+
+
+                                                10
+<PARSED TEXT FOR PAGE: 11 / 13>
+iddiası için etiketler üzerinden uygulanan algoritmanın enerji, gecikme, kalibrasyon kararlılığı veya
+bit maliyetinde farklı ve deneysel karşılaştırma gerekir. Veri işleme eşitsizliği 𝐼(𝐷; 𝑄(𝑌 )) ≤ 𝐼(𝐷; 𝑌 )
+geçerlidir. ONL etiketlerine fiziksel qutrit veya üçüncü kuantum sonucu anlamı verilmemiştir.
+
+
+VII. Farklı makale yaklaşımlarını yanlış birleştirmeden tek fi-
+ziksel formda tutma
+Gözlem, fizik, kod ve kontrolü aynı dinamik yapıda görmek için Lindblad/master denklem önerisi:
+
+
+              𝑑𝜌    𝑖
+                 = − [𝐻𝑆 + 𝐻17 + 𝐻0𝐸 + 𝐻𝑆𝐸 , 𝜌] + ∑ 𝛾𝛼 𝒟[𝐿𝛼 ]𝜌 + 𝜅[ℛonl (𝜌) − 𝜌]
+              𝑑𝑡    ℏ                             𝛼
+
+
+𝒟[𝐿]𝜌 = 𝐿𝜌𝐿† − 12 {𝐿† 𝐿, 𝜌}. Burada 𝜌 bütün sistem+çevre olarak ele alınıyorsa dış çevrenin dis-
+sipator’u buna göre tanımlanmalıdır; 𝐻𝑆𝐸 ile aynı çevre etkileşimi bir kez Hamiltonyen, bir kez
+Lindblad dissipator olarak çift sayılmamalıdır. ℛonl ancak fiziksel bir POVM ve ölçüm/geri-kazanım
+operatörlerinden türetilirse geçerli CPTP haritadır. 𝜅 geri-kazanım hızı; makaledeki sürekli düzeltme
+yaklaşımıyla bağlantılıdır fakat gerçek anlık-kusursuz işlem varsayımı atlanamaz.
+Bu denklemden iddia edilen bütün birleştirme aynı anda çıkmaz. Şu matematiksel koşulları ayırdık:
+  1. Fiziksel bütünlük: 𝐻 = 𝐻 † , fiziksel gürültü CP ve iz-koruyan.
+                                   †
+  2. Kod düzeltilebilirliği: 𝑃 𝐸𝑎 𝐸𝑏 𝑃 = 𝑐𝑎𝑏 𝑃 ; yaklaşık QEC için bunun sapması ve fidelity ölçülür.
+  3. İlkeden gelen DFS: Çevre operatörleri kodda skaler veya gauge faktörü olarak etki eder.
+  4. Ölçüm güvenliği: Ölçüm, hata yokken mantıksal bilgiyi ortaya çıkarmaz (Rayan koşulu).
+  5. Sürekli kontrol: Fiziksel düzeltme oranı, ölçüm-gürültüsü ve reset maliyetiyle birlikte anlam-
+     lıdır.
+  6. Arındırma: Çıktının fiziksel saflaştırılması ile koşullu/sanal 𝜌𝑛 gözlemi ayrıdır.
+  7. Donanım karşılaştırması: Gecikme, işlem başına enerji, kübit sayısı ve gerçek gürültü korre-
+     latörleri ölçülmedikçe mühendislik avantajı tanımlanamaz.
+
+
+VIII. Yeni matematiksel örüntüler ve hangi sınırdan çıktıkları
+8.1. Ortak Gauss fazının altıncı momenti: 15 kat örüntü
+Beş etkin mantıksal kübitin aynı 𝐴 ∼ 𝑁 (0, 𝑣) fazını gördüğü özel bir modelde, koşullu faz-hata
+                    2
+olasılığı 𝑞(𝐴) = sin (𝑑𝐴). Ağırlığı en fazla 2 olan Z hataları farklı sendromlar üzerinden ideal olarak
+düzeltilebiliyorsa:
+
+
+                               𝑃𝐿 = 𝔼[10𝑞 3 (1 − 𝑞)2 + 5𝑞 4 (1 − 𝑞) + 𝑞 5 ].
+
+𝑑 → 0 açılımında 𝑞 ∼ 𝑑2 𝐴2 ve Gauss altıncı momenti 𝔼[𝐴6 ] = 15𝑣3 olduğundan:
+
+                                                                        𝑃𝐿ortak
+                     𝑃𝐿ortak ∼ 150𝑣3 𝑑6 , 𝑃𝐿bağ𝚤ms𝚤z ∼ 10𝑣3 𝑑6 ,   lim            = 15.
+                                                                   𝑑→0 𝑃 bağ𝚤ms𝚤z
+                                                                        𝐿
+
+Bu tam sembolik örüntüdür; 𝑑 = .2 için sayısal oran 13.7216. Ancak önceki bölümde gösterildiği
+gibi, fiziksel 17-kübit bloğa geçişte bu etkin mantıksal-Z varsayımı sızıntıyı atlayabilir; dolayısıyla 15
+kat oranı gerçek 17-sitelik donanım sonucu değildir. İki ayrı modelin farklı düşük-𝑑 mertebesi
+(biri 𝑑4 , diğeri 𝑑6 ), model indirgeme hatasını yakalamak için güçlü bir kontrol mekanizmasıdır.
+
+
+
+                                                    11
+<PARSED TEXT FOR PAGE: 12 / 13>
+8.2. Tam düzeltme ile yaklaşık düzeltmenin birinci ve ikinci mertebeleri
+Dört-kübit amplitude damping kodunda Δ𝐾𝐿 = 2𝛾 2 + 𝑂(𝛾 3 ), üç-kübit faz kodunda iki fiziksel hata
+gerekmesi nedeniyle 𝑃𝐿 = 3𝑝2 −2𝑝3 , beş etkin Z-faz modelinde üç hata gerekmesi nedeniyle 𝑃𝐿 ∝ 𝑑6 .
+Bunlar farklı gürültü kanalları ve farklı kodlar olduğundan aynı performans tablosunda doğrudan
+eşitlenemez; ortak örüntü, ilk sıfır-olmayan pertürbasyon mertebesinin gürültüye göre seçilen kodun
+başarısını belirlemesidir.
+
+
+8.3. Gözlenebilir olmayan hata: Rayan’ın mantıksal lif engeli
+                                      †
+İki hata aynı ölçüme gidiyor fakat 𝑃 𝐸𝑎 𝐸𝑏 𝑃 skaler değilse, sonradan kullanılan ONL etiketi ne olursa
+olsun o sendromla tam kurtarma mümkün değildir. Ayrım ancak ek komütatif ve mantıksal bil-
+giye güvenli fiziksel ölçüm, çevre korelasyonu veya güvenilir önsel kullanılarak istatistiksel olarak
+iyileştirilebilir. Yeni ölçümün kendisi mantıksal bilgiyi sızdırmamalıdır. Bu, araştırmanın en açık
+teorem sınırıdır.
+
+
+8.4. Enerji ve bilgi maliyeti
+Sürekli recovery artışı yalnız hız ile açıklanamaz. İkinci ölçüm gereksinimi 13.28% ise tekrar okuma
+ek veri aktarımı demektir. İdeal Landauer sınırı bile bilgi silme için 𝑘𝐵 𝑇 ln 2 ölçeğinde çalışır; ger-
+çek kriyojenik elektronik, kablolama ve kontrol gücü bundan büyüktür. ONL ancak aynı fiziksel
+yanlış-hata maliyetine karşı daha az aktif işlem, daha kısa kuyruk, daha az kaynak ve kabul
+edilebilir hatayla karşılaştırıldığında ekonomik bir çözüm olabilir. Bunu gösteren donanım verisi
+bu 11 PDF ve önceki simülasyonlarda henüz bulunmuyor.
+
+
+IX. Denetimden çıkan kesin bilimsel sonuçlar
+
+Soru                               Sonuç                              Sınır
+17-kübit tasarım bütün tekil       Evet, 2704 KL koşulu               İdeal, anlık recovery
+Pauli hatalarını düzeltiyor mu?
+Blok-kolektif faz altında          Evet, DFS skaler etki              Her blok içinde eş kuplaj şartı
+koruyor mu?
+0.Element’in kübik                 Hayır, çevre hangi dinamikte       Simetri korunmadığı anda
+nonlineerliği bu simetriyi tek     olursa olsun etkileşim             sonuç biter
+başına bozar mı?                   operatörü skaler kalıyorsa
+Fiziksel 17-sitelik gürültüde      Koddan sızıntı: seçilmiş           Parametreler boyutsuz, sensör
+blok-asimetrisi ne yapıyor?        modelde ∼ 9.5𝑑4                    yok
+Önceki beş mantıksal-Z sonucu      Hayır                              Gerçek fiziksel kuplajın
+gerçek 17-site sonucunu                                               indirgemesi eksikti
+öngörüyor mu?
+Sürekli recovery QEC’yi            Evet, ideal 8-durum Markov         Ölçüm/reset hatasız
+iyileştiriyor mu?                  örneğinde                          varsayılmıştır
+ONL üç etiketi aynı bilgilerle     Hayır, aynı risk                   İsimlendirme avantaj yaratmaz
+optimum Bayes’ten üstün mü?
+Arındırmada SWAP ölçüm             Hayır, iki-kopya gadget’ta 𝜌       Daha gelişmiş protokoller
+sonuçlarını unutunca fiziksel      olarak kalıyor                     ayrıca ölçülür
+durum değişiyor mu?
+Tüm CPTP kanallara karşı           Hayır;                             Sınırlı hata ailesi için QEC
+kusursuz QEC mümkün mü?            replacement/no-cloning/no-info     mümkündür
+                                   no-go
+Gerçek kuantum donanımda           Hayır                              Fiziksel kuplaj ve ölçüm
+UST–ONL–0.Element                                                     kalibrasyonu mevcut değil
+üstünlüğü kanıtlandı mı?
+
+
+
+                                                  12
+<PARSED TEXT FOR PAGE: 13 / 13>
+En yüksek öncelikli sonuca ulaşıldı: modelin geçerli olduğu sınır
+Birleşik araştırmanın yeni değeri, kaynakları birleştirince otomatik bir evrensel çözüm çıkması
+değildir. Tam tersine, eski bir indirgemede gözden kaçmış fiziksel hata (blok içi sızıntı) bağımsız ola-
+rak hesaplandı. Fiziksel 17-kübit modelinde tam kolektif etkileşim koruma sağlıyor; lokal kuplajlar
+eşitlenmediğinde dördüncü mertebeli sızıntı ortaya çıkıyor. Bu sızıntı, ONL’nin yalnız üçlü etiketle-
+rini değiştirmekle kaybolmaz. Fiziksel çözümün matematiksel şartı: çevre etkileşimlerinin kod
+altuzayı üzerinde skaler/gauge olarak etki etmesi veya sızıntı dahil yeni Kraus ailesinin seçilmiş re-
+covery tarafından düzeltilebilmesidir.
+Bu doğrulama güncel deneysel kanıt değil, güçlü bir kuramsal ve nümerik denetimdir. Deneysel QEC
+için fiziksel 𝑔𝑗 (𝑡) korelasyonlarının, ölçüm POVM’sinin, kapı gürültüsünün ve fiziksel zaman/enerji
+ölçeklerinin ayrıca tanımlanması zorunludur.
+
+
+X. Yeniden üretim ve kaynak satır dizini
+  • QEC_11_MAKALE_SATIR_TARAMASI_2026-12-05.csv: 11 kaynağın 11.623 satırı; PDF sayfa ve sayfa içi
+    satır numarası.
+  • QEC_11_MAKALE_DENKLEM_KAVRAM_DIZINI_2026-12-05.csv: 5.066 otomatik seçili satır; otomatik
+    denklem/teorem adayları, elle onaylanmış teorem listesi değildir.
+  • QEC_11_PDF_KAYNAK_KAPSAMI_2026-12-05.json: her belgenin sayfa, satır, figür yoğunluğu.
+  • QEC_11_KAYNAK_BAGIMSIZ_BIRLESIK_HESAP_2026_12_05.py: amplitude damping, sürekli QEC, 17 mod,
+    korelasyonlu 5-etkin-mod, ONL eşik, SWAP ve KL/no-go denetimi.
+  • QEC_17_KOD_FIZIKSEL_ASIMETRI_TAM_DENETIM_2026_12_05.py: gerçek 17-site diyagonal fiziksel ka-
+    nalı; Gram rankı ve entanglement-fidelity hesabı.
+  • UST_ONL_QEC_17_TAM_ETKIN_KOD.py: önceki 17-kübit kodun bağımsız çalıştırılan tam 52x52 KL
+    kontrolü.
+  • İki JSON ve grafikler: sayısal tam çıktılar; tüm boyutsuz parametreler kaynak kodunda sabit
+    verilmiştir.
+
+
+Kaynakça — kullanıcı tarafından yüklenen 11 PDF
+ 1. Steven Rayan. A Diagrammatic Field Theory of Quantum Error Correction. arXiv:2607.08911,
+    2026, 69 PDF s.
+ 2. D. Kribs, R. Laflamme, D. Poulin. A Unified and Generalized Approach to Quantum Error Cor-
+    rection. arXiv:quant-ph/0412076, 5 PDF s.
+ 3. D. W. Leung, M. A. Nielsen, I. L. Chuang, Y. Yamamoto. Approximate Quantum Error Correction
+    Can Lead to Better Codes. arXiv:quant-ph/9704002, 7 PDF s.
+ 4. J. P. Paz, W. H. Zurek. Continuous Error Correction. arXiv:quant-ph/9707049, 10 PDF s.
+ 5. A. Ekert, C. Macchiavello. Error Correction in Quantum Communication. arXiv:quant-
+    ph/9602022, 9 PDF s.
+ 6. D. G. Cory ve diğerleri. Experimental Quantum Error Correction. arXiv:quant-ph/9802018, 5
+    PDF s.
+ 7. D. W. Kribs, R. Laflamme, D. Poulin, M. Lesosky. Operator Quantum Error Correction.
+    arXiv:quant-ph/0504189, 21 PDF s.
+ 8. J. Raghoonanan, T. Byrnes. Quantum Error Correction by Purification. arXiv:2603.11568, 21
+    PDF s.
+ 9. B. M. Terhal. Quantum Error Correction for Quantum Memories. arXiv:1302.3428, 47 PDF s.
+10. C. Bény, A. Kempf, D. W. Kribs. Quantum Error Correction on Infinite-Dimensional Hilbert
+    Spaces. arXiv:0811.0421, 31 PDF s.
+11. T. A. Brun. Quantum Error Correction. Kullanıcı tarafından verilen 35 sayfalık PDF.
+
+
+
+
+                                                  13

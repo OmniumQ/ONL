@@ -1,0 +1,94 @@
+# UST P0/P1: KAYNAĞA DAYALI MATEMATİKSEL DENETİM
+**Tarih:** 24 Kasım 2026  
+**Sürüm:** Denetim D1 — ispatlanmış kuantum gravitasyonu değildir.  
+**Birincil kaynak:** Kullanıcının bu oturumda verdiği iki büyük P0/P1 metni ve `Yapıştırılan metin(20261124-135006).txt` (175 satır). Ayrıca önceden birlikte hazırlanan UST MASTER17 raporlarının sonuçları karşılaştırıldı. Bu sürüm, tüm arşivlerin satır satır yeniden okunması iddiasında bulunmaz.
+
+## I. Temel ayrımlar
+**Postülat:** 17 sayısı UST'nin kurucu kabulüdür. **Matematiksel özdeşlik:** 17 halka Laplasyeninin rankı 16, tek uniform sıfır modludur. **Model tercihi:** 4B taban üzerindeki C^17 lif, özel Omnium ve Q/C projektörleri, portal kuplajları, dördüncü mertebe operatör, dört Kasa fiziki saat haritaları. **Kanıt eksiği:** Bu seçimlerden Standart Model spektrumu, bütün kuantum gravitasyon kısıtları ve kozmolojik gözlemlerinin benzersiz türetimi.
+
+### 17/25 boyutu
+`Q16 ⊕ O1 ≅ C^16 ⊕ R` bir kompleks 17-boyutlu vektör uzayı değildir; real boyutu 33'tür. İç kuantum lif için `C^16 ⊕ C` daha tutarlıdır. Omnium'un reel fiziksel skaler alanı ayrıca inşa edilebilir. 25 sayımının iki farklı sürümü (12 fermiyon +12 gauge durumu +1 Higgs; ya da 16 Weyl +8 gluon +1 Omnium) aynı temsili oluşturmaz. `Spin(10)`'un 16 boyutlu yarı-spinörü tek nesil fermiyonlar için matematiksel aday olabilir, ancak tek başına 3 kiral nesil veya kütle/Yukawa spektrumu üretmez.
+
+### ONL
+Kaynaklardaki `R^- ∪{-0}∪{Ω0}∪{+0}∪R^+` ve son dosyadaki `P^1(R)=R∪{∞}` ayrı topolojik yapılar olabilir. `P^1(R)` üzerinde merkez `∞` ile `-0, +0` ayrı noktalar olarak, ek yönlendirilmiş germ/üfleme olmadan elde edilmez. Bu iki modelin homeomorfisi verilmemiştir. `Ω0` ontolojik nesne, `|O⟩` iç uzay vektörü, `ΦΩ(x)` fiziki skaler ve `gμν` aynı tipte değildir.
+
+## II. P0-1: Eylem ve tam skaler varyasyonu
+Metinlerde şu sınıftan bir eylem bulunuyor; bunlar eşlenmemiş seçilmiş terimlerdir:
+
+`S = ∫_M4 √-g { 1/2 (Mbar_P² - ξ Φ²) R - Mbar_P² Λ0 - 1/2 (∂Φ)² - V(Φ) - Φ D_g Φ/(2 M_O²) + L_SM + L_17 + L_portal + L_phase }`.
+
+`D_g=□² -(1/17)R^{μν}∇μ∇ν+(1/68)R□` kovaryant bir seçilmiş operatördür, standart Seeley-DeWitt katsayısı değildir. 17 katsayısı önceki spektral ısı çekirdeğinden **türetilmemiştir**.
+
+**Yeni kesin işlem:** Kontrakte Bianchi özdeşliği `∇μR^{μν}=1/2∇νR` ile sınır terimleri ihmal edilirse
+`D_g†-D_g=-(1/34)(∇R)·∇ -(1/68)□R`.
+Bunun sonucunda:
+`D_sym=(D+D†)/2=D -(1/68)(∇R)·∇ -(1/136)□R`.
+Skaler alan denklemi (L_SM, L_portal alan türevleri dahil):
+`□Φ - V'(Φ) - ξ R Φ - D_sym Φ/M_O² + ∂(L_SM+L_17+L_portal+L_phase)/∂Φ = 0`.
+Eğer etkileşimler ∂Φ içeriyorsa onların Euler-Lagrange türevleri gerekir. Konformal kuplaj ve kanonik T'nin dağıtımına bağlı doğru metrik denklem:
+`F(Φ) Gμν = Tμν^(canonical+SM+17+portal+phase+HD) - Λ0 Mbar_P² gμν + ∇μ∇ν F - gμν □F`, `F=Mbar_P²−ξΦ²`.
+`T_HD` metrik varyasyonunda Rμν, R, □ ve bağlantıların metrik bağımlılığından hesaplanmalıdır; verilmiş metinde kapalı formu yoktur. `F>0` en azından tensor kinetik işaretinin önkoşuludur.
+
+**Özel Einstein uzayı kontrolü:** `Rμν=Rgμν/4` ise 17'li iki eğrilik düzeltmesi tam iptal edilir, `D_g=□²`. Bu yalnızca o geometriye ait özdeşliktir.
+
+**Geometri özgürlüğü:** `gμν=Ω²(x)ημν` bütün uzay-zamanda zorlanırsa Weyl eğriliği sıfırdır. Genel Kerr/kara delik ve serbest kütleçekim dalgası geometrilerini kapsamaya yetmez. Gerçek dinamik metrik bağımsız değişken olmalı, konformal biçim özel çözüm ansatzı olmalıdır.
+
+## III. P0-2: Lif ve Schur tamamlayıcısı
+Dört boyutlu Lorentzian taban `M4` ve rank-17 kompleks Hermisyen lif `E` tanımlayın. Yerel `P_O=|O⟩⟨O|`, `P_Q+P_C+P_others=I−P_O`. İlgili Hamiltonyen bloklarındaysa:
+`H_eff(E)=H_QQ+H_QO(E-H_OO)^(-1)H_OQ`.
+Bu eşitlik *yalnızca* ilgili ters varsa geçerlidir, E'ye bağlıdır ve türetilmiş kuantum alanın bütün durumlarını kapsamaz. `H_OO=0` ve `E=0` için bu ters yoktur. Lif üzerindeki 17'li durum ile fiziksel metriğin ilişkisi sonradan atanmış `Φ=φ0 cos(δ/2)` veya `g=(1+2 Nb Φ²/M_P²)η` ile zorunlu olarak türetilmiş olmaz.
+
+## IV. P0-3: UV integral karşı örneği ve stres tensörü
+Öklidyen düz model için `D(p)=1/p²−1/(p²+M_O²)=M_O²/[p²(p²+M_O²)]`.
+`I(Λ)=∫_{|p|<Λ}d⁴p/(2π)⁴ D(p)= M_O²/(16π²) ln[1+Λ²/M_O²]`.
+`Λ→∞` için logaritmik ıraksar. Dolayısıyla `p^-4` davranışı *otomatik tam ilmek sonluluğu değildir*. İç 17 modun sonlu olması dış uzay-zaman momentum integralini kesmez. Dış kafes UV sınırlandırması başka bir modeldir, Lorentz/difeomorfizm ve kontinuum limitini ayrıca sınamak gerekir.
+
+Renormalize kuantum geri etki şu veri olmaksızın tamam değildir: kuantum durum, düzenleme şeması, yerel karşı-terimler (`Λ, G, R², RμνRμν`), ölçek bağımlılığı ve `⟨Tμν⟩_ren`'in kovaryant korunumu. `T_Om^100` bir çarpan olarak konursa `T_Om^100≈(0.232529)^100` aşırı küçüktür; *RG akışı veya doğal vakum bastırması türetimi değildir*. Önceki `17^-100` sayısı ile karıştırılmamalıdır. Kanal C'nin ‘kalıntı gerilimi emmesi’ enerji-momentum korunumu ve eylemden ortaya çıkan açık akım olmaksızın kanıtlanmış değildir.
+
+## V. P0-4: Kuantum tutarlılık
+Klasik ADM kısıtlarının difeomorfizme bağlı kapanması, kuantum komütatörler için anomali iptali kanıtı değildir. Kuantum fark operatörü:
+`A[N,M] = [Hhat[N],Hhat[M]]/(iℏ) - Dhat[q^{ij}(N∂jM-M∂jN)]`.
+`A[N,M]=0` operatör özdeşliği ve uygun fiziksel Hilbert iç çarpımı henüz elde edilmedi. *CLOP preskripsiyonu* verili yüksek türevli etkileşim ve kutup rejimlerinde kesme/üniterlik denetimi olmaksızın bütün enerjilere genellenemez. Gerçek `p²=-M_O²` kutbu, düz yayıcıda negatif kalıntılıdır. `ξ=8/51`, `1/6(1−1/17)` aritmetik özdeşliğidir; tek başına gravitondaki iz modunu Kanal C'ye kilitleyip bütün hayaletleri ortadan kaldırdığı teoremi değildir.
+
+Mikronedensellik şartı, uzaysal ayrık olaylar için `[Φ(x),Φ(y)]=0` olmalıdır; yalnızca sınır koşulu yazmak, yüksek türevli zaman evriminde gerçekten sağlandığını kanıtlamaz.
+
+## VI. P1: Bağımsız doğrudan hesaplar
+Tüm sayılar `UST_P0_P1_BAGIMSIZ_HESAP_SONUCLARI.json` içinde yüksek hassasiyetli yeniden hesaplamalarla bulunur.
+
+- `Nb=(3−√3)/2−α/17=0.6335453401820732`, `Ccb=0.3664546598179268`, `T_Om=0.2325291346755397`, `T_Om²=0.0540697984729553`.
+- **r formülünün aritmetiği:** `r=2/(Nb*60²)=0.0008768994424233246`, kaynakta bildirilen `0.00318` değildir. `Ne=55` ise `r=0.0010435828075121`. `r=0.00318` sonucu aynı formülde `Ne≈31.5074` gerektirir. `±0.00015` belirsizliği model kovaryansından türetilmiş değildir. Ayrıca `r` için B-mod güç spektrumu, inflaton potansiyeli veya tensor/skaler perturbasyonların eylemden çıkışı gerekir.
+- **Hubble aritmetiği:** `F4=1+Nb Ccb²=1.085078181402903`, `67.4 F4=73.1342694266 km/s/Mpc`. Bu hesap doğrudur fakat `H_local=F4 H_early` fizik yasası veya gözlemsel likelihood türetimi değildir. Homojen sabit lapse salt saat/koordinat yeniden adlandırması olabilir; erken CMB ve yerel uzaklık-merdiveni sonuçları aynı koordinat ölçeğine basit çarpanla dönüştürülemez. `A4=sqrt(1+2Nb Ccb²)=1.081737658957016` ayrı alternatif olup aynı metrik lapse olarak iki değer birlikte uygulanamaz.
+- **cQED:** `dΓ/dt` için `+9.64e14, -1.13e15 s^-2` ve `T_Om=23.2529%` sayıları, belirli açık kavite Hamiltonyeni, sönüm operatörleri ve kalibre edilmiş ölçüm protokolü olmadan özgün fiziksel tahmin sayılmaz. `T_Om` bir genlikse olasılık `T_Om²=5.40698%`, yüzde 23.2529 değildir.
+- **Kozmik bütçe:** `0.6857+0.2651+0.0486=0.9994`; fark 0.0006, radyasyon ve diğer bileşenler/yuvarlama ile ayrı kontrol gerektirir. Bunlar başlangıçta seçilmiş sayılarsa UST türetilmiş öngörü olmaz.
+- **Açı ve φ:** `φ=(1+√5)/2=1.61803398875`; `360°/φ²=137.50776405°`; 17 düğüm açısı `360°/17=21.176470588°`; 90° = 4.25 düğüm; 4 faz ×17 ring eşit fazlarda seçim periyodu `LCM(4,17)=68`. Altın oranı enerjiye/kuplaja bağlayan dinamik yasa henüz yok.
+- **İki vites tutarsızlığı:** önceki kabul `κ1=πNb=1.9903413864`, `κ2=2πNb=3.9806827729`; yeni TXT `ω_C=πCcb=1.1512` ikinci vites diyor. Aynı niceliğin iki ayrı tanımıdır, çözülmeden birleştirilmez.
+- **Dört Kasa tutarsızlığı:** Kasa 1 için `tP` ile `tP/T_Om`, Kasa 2 için `0.6 s` ile `0.651047 s`, Kasa 4 için `F4` ile `A4` aynı fiziksel birim/saat olarak karıştırılmamalıdır. `0.651047/0.6 ≈1.0850783` ifadesi bir varsayımsal ölçekleme, bağımsız cesium ölçüm sonucu değildir.
+- **Relativistik kütle:** `E²=p²c²+m0²c⁴`, `E=γm0c²` standarttır. `m_O(v)=2γ m_O(0)/(γ²+1)` bir etkin ortam bağıntısı olabilir ama Lorentz-invariant durgun kütleyi doğrudan değiştirmek ve ışık hızına yakın enerjiyi doğru göstermek için yeni dispersiyon ve eylem gerekir. `E²=p²c²(1−p²/M_O²)+m²c⁴` yüksek momentuma uzatılırsa negatif E² ve değişen grup hızları çıkarabilir, tüm fiziksel momentalarda nedensellik/spektrum kontrolü yapılmalıdır.
+- **Kara delik:** `f(r)=1-[2GM/(rc²)](1−(Nb/17)e^{-r/rOm})` için `r→0` ve sabit `rOm>0` limitinde `f(r)~1−[2GM/(rc²)](1−Nb/17)+O(1)`; `1−Nb/17=0.962732627` sıfır değil. Dolayısıyla verilmiş `f(r)` sıfırdaki 1/r tekilliğini *iptal etmez*. `g00(rOm)=-(1−Nb/17)` negatif ve sıfır değilse sıradan statik Killing ufkunda `g00=0` şartını karşılamaz.
+- **Bilgi:** tüm bileşik sistem saf ise `S_vN(total)=0` mümkündür. Ancak örneğin maksimal dolaşık iki qubit durumunda `S(A)=S(B)=ln 2` ve `S(AB)=0` olur. Dolayısıyla `ΔS_Q+ΔS_C=0` genel eşitlik değildir; karşılıklı bilgiyle `S(QC)=S(Q)+S(C)−I(Q:C)` kullanılır.
+- **Kozmik sıçrama:** `H²=8πGρ(1−ρ/ρcrit)/3` seçimi, düz GR'nin normal madde denklemlerinden doğrudan çıkmaz; modifiye geometri/kuantum hareket denklemi gerektirir. Pozitif `ρ+p` ile süreklilikten `dot H=−4πG(ρ+p)(1−2ρ/ρcrit)` elde edilir (uygun süreklilik varsayımı altında), dolayısıyla `ρ=ρcrit` için `dot H>0` seçilmiş modelde geri sıçrama olabilir; kritik yoğunluk Omnium'dan henüz türetilmemiştir.
+- **Asallar:** `F2=17` bir Fermat asal gerçeğidir. `P¹(F17)` 18 elemanlıdır; F17 üzerindeki Frobenius `x↦x^17` her elemanı sabit bırakır. Yani bu otomorfizm kendi başına “gizli asalın kanal geçişini yöneten nontrivial dönüşüm” değildir. Bunun için özgün bir faz/komşuluk operatörü gerekir.
+
+## VII. Araştırma için tutarlı bir eylem adayı
+`M4` Lorentzian 4B, `E→M4` rank-17 Hermisyen vektör demeti; `X∈Γ(E)`, `O(x)=Re(o†X)` (normalizasyon açık tanımlanacak), `H` elektrozayıf Higgs çiftlisi ve `gμν` bağımsız metrik.
+
+`S_candidate = ∫√-g { (Mbar_P²−ξ O²)R/2 − Mbar_P²Λ − (DX)†DX − X†M²(δ,θ)X − (∇δ)²/2 − (∇θ)²/2 − U(δ,θ) + L_SM − λ_HO (H†H)O² − λ_HC(H†H)(X†P_C X) − O D_sym O/(2M_O²) }`.
+
+**Durum:** Ortak eylem inşası mümkün; bazı terimler *seçilmiş ansatz*, UST temel postulatından zorunlu türetim değil. `D` genel lif kovaryant türevi olup SM ayar yükleriyle uyumlu temsil belirtilmelidir. `λ`'lar tanımlanmadan yeni sabitsiz öngörü yapılamaz. `M²(δ,θ)` türetilebilir ve hermit olmalı. Geometrik F>0, kinetik işaretler, kanonik ADM kısıtları, sürekli enerji ve UV kapatma doğrulanmalıdır. Sabit fazıyla dönme eylemi yerel sabit değildir; değişken fazlı dönüşlerde ek bağlantı/gauge terms zorunludur.
+
+17-durumlu QM normu korunabilir fakat `⟨Tμν⟩_ren`'in geri etkisi gerektiren fiziksel QFT ve graviton loopları bu sonlu Hamiltonyen normuyla ispatlanmaz. `B(t)` için `i ψdot=Bψ` türetilirse `ψddot+B²ψ=−i dot B ψ`: zamana bağlı hareketli bazda eksik bağlantı ihmal edilmez.
+
+## VIII. P0/P1 karar tablosu
+| Kısıt | Bu denetimin sonucu | Gerekli matematiksel çıktı |
+|---|---|---|
+| P0-1 Ortak eylem | **Koşullu kurulmuş**; skaler EOM eşlenik ve HD metrik varyasyonu eksik | Tam `T_HD`, 17/SM/gauge temsili, tüm EL denklemleri |
+| P0-2 Lif / GR eşlemesi | **Kısmi**; geometrik nesneler arasında eksik haritalar | Demet bağlantısı, kesit ve metriğe geri-etki ile gerçek Spin10→SM türetimi |
+| P0-3 Renormalizasyon | **Kanıtlanmamış; p^-4 sonluluk iddiasına karşıörnek** | Renormalize `⟨Tμν⟩`, Ward/Bianchi, ölçek akışı |
+| P0-4 Üniterlik ve ADM | **Kanıtlanmamış** | fiziksel Hilbert normu, anomali komütatörü, optik teorem döngüleri |
+| P1 Ayırt edici sonuç | **Sayısal iddialar çatışıyor; bazıları kalibrasyon** | modelden benzersiz `r`, H(z) ve cQED likelihood verisi, hata bütçesi |
+
+## IX. Bağımsız dış bilimsel karşılaştırma
+- Scholarpedia, *Heat kernel expansion in the background field formalism*: https://www.scholarpedia.org/article/Heat_kernel_expansion_in_the_background_field_formalism
+- European Physical Journal C, *Renormalization group in super-renormalizable quantum gravity*: https://link.springer.com/article/10.1140/epjc/s10052-018-6035-2
+- Progress of Theoretical and Experimental Physics, *Unitarity violation in field theories of Lee-Wick’s complex ghost*: https://academic.oup.com/ptep/article/2023/12/123B02/7457755
+- Particle Data Group (2025), CMB review: https://pdg.lbl.gov/2025/reviews/rpp2025-rev-cosmic-microwave-background.pdf

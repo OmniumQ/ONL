@@ -1,0 +1,1969 @@
+    Omnium Sayı Doğrusu (ONL): Aksiyomatik Temeller,
+   Cebirsel ve Geometrik Köprüler, Çok Boyutlu Matematik,
+            İleri Analiz ve Kuantum Hata Düzeltme
+
+                                            Niyazi ÖCAL
+                            Bilgisayar Programcısı ve Bağımsız Araştırmacı
+                                            Ankara, Türkiye
+                                          ORCID: 0009-0003-6379-1479
+
+                                                  2 Aralık 2026
+
+
+                                                        Özet
+
+          Omnium Sayı Doğrusunu (ONL), sıfır üzerinde üç ayrı etikete sahip sıralı bir gözlem uzayı
+      olarak biçimselleştiriyor ve reel kapalı Puiseux cismi ile standart reel cisme bağlıyoruz. Lif kardi-
+      nalitesi engeli, değiştirilmemiş ONL kümesi üzerinde uyumlu toplamsal grubun kurulamayacağını
+      gösterir. Kalıntı gönderimi klasik aritmetiği geri kazandırırken gecikmiş gözlem yönelimsel ve
+      asimptotik bilgiyi korur. Analizin 16 ve Hilbert geometrisinin 20 başlığı incelenmekte; açıkça
+      seçilmiş polinom vektör alanında çok boyutlu yönelim sayıları ve kararlılık spektrumları türetilmekte;
+      ağırlıklı koordinatlar limit, tekil integral ve diferansiyel operatörlere uygulanmaktadır. Tekrarlanabilir
+      sayısal testlerde integrasyon, sonlu etiket aritmetiği ve sentetik tekrar kodu sendromlarının Bayes
+      çözümlemesi karşılaştırılır. Üç kübitli modelde son ölçümde risk-adaptif üç seviyeli çözümleme
+      yüzde 3,90903 mantıksal hata olasılığı verirken ikili çözümleme yüzde 4,64379 değerindedir; kalibre
+      dört seviyeli ve analog çözümleyiciler daha başarılıdır. Sonuçlar tutarlı bir gerçekleştirim ve belirli
+      hesaplama kullanım alanlarını gösterir; yeni bir tam sıralı cisim, donanım doğrulaması veya mevcut
+      matematiğe üstünlük ispatı değildir.
+
+Anahtar kelimeler: ONL; Kaynak Sayısı; sıralı gözlem uzayı; değerleme; Puiseux serileri; ağırlıklı ge-
+ometrik açılım; sayısal integral; Bayes çözümlemesi; kuantum hata düzeltme.
+Durum. Yazar incelemesine sunulan araştırma taslağı. Aşağıda yeniden üretilen sayısal deneylerin
+Python kaynakları ayrı dosyalardadır; bağımsız hakem değerlendirmesi veya donanım doğrulaması iddia
+edilmemektedir.
+
+
+
+
+                                                          1
+Niyazi ÖCAL                                                                                             ONL – Mathematics
+
+
+
+İçindekiler
+I     Giriş ve bilimsel temeller                                                                                            4
+      1     Özet ve araştırma soruları . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      4
+      2     Giriş ve önceki araştırma . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       4
+      3     Literatür ve metodoloji . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       4
+II        Tanım ve aksiyomatik çerçeve                                                                                       4
+      4       Orijinal ONL kümesi . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        4
+      5       Otuz yapısal kural . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     5
+      6       Standart analizin on altı başlığı . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    5
+      7       Hilbert geometrisinin yirmi başlığı . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      6
+III     Cebirsel, geometrik ve aksiyomatik köprüler                                                                          6
+      8    Koruma mimarisi . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           7
+      9    Cebirsel köprü ve engel teoremi . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         7
+      10 Geometrik köprü . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             8
+      11 Aksiyomatik köprü: başarısızlık ve geri kazanım . . . . . . . . . . . . . . . . . . . . . . . . . . . .             9
+      12 Değerleme ve göreli ölçek . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           9
+IV      Kaynak ve operatörler                                                                                               10
+      13 Dinamik Kaynak Sayısı . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            10
+      14 Doğrusal operatörler . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           10
+      15 Doğrusal olmayan operatörler . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           10
+V      Matematiğin kırk uygulama alanı                                                                                      10
+      16 Matematik disiplinlerindeki uygulamalar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            11
+VI      Çok boyutlu geometri ve örüntüler                                                                                   12
+      17 Tek boyutlu ONL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            12
+      18 İki boyutlu ONL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          12
+      19 Üç boyutlu ONL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           13
+      20 Dört boyutlu ONL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           13
+      21 Genel boyut ve izdüşüm lifleri . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           14
+VII Doğrusal olmayan dinamik ve kararlılık                                                                                  14
+  22 Genel polinom vektör alanı . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               14
+  23 Denge sayısı ve teğet özdeğerler . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               15
+  24 Radyal davranış . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              15
+VIII İleri analiz ve tekillikler                                                                                            16
+  25 Çok değişkenli fonksiyonlar ve limitler . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              16
+  26 Ağırlıklı kaynak koordinatları . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             17
+  27 Gizli yüksek mertebeli limitler ve iptal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             17
+  28 Tekil integraller ve kritik ölçek boyutları . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            18
+  29 Dejenere doğrusal olmayan diferansiyel denklemler . . . . . . . . . . . . . . . . . . . . . . . . . .                  19
+  30 Arayüz KDD ve yüksek mertebeli diferansiyel operatörler . . . . . . . . . . . . . . . . . . . . . . .                  20
+IX      Harmonikler, graflar ve spektrum                                                                                    21
+      31 Fourier ve dağılımsal analiz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         21
+      32 Küresel harmonik spektrumları . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            21
+      33 Ağırlıklı ONL grafı . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          22
+X      Sayısal algoritmalar                                                                                                 23
+      34 Düzeltilmiş trapez integrasyonu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          23
+      35 Sayısal hassasiyet ve hesaplama . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          24
+XI      Bilgi teorisi ve kuantum hata düzeltme                                                                              24
+      36 Bilgi kapasitesi ve kayıp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        24
+      37 QEC matematiksel temelleri . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             25
+      38 Üç durumlu gözlem ve adaptif kaynak . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              25
+      39 Adaptif çözümleyici ve kesin olabilirlik özyinelemesi . . . . . . . . . . . . . . . . . . . . . . . . .            26
+      40 Yeniden üretilen QEC deneyleri . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           27
+XII Teoremler ve ispatlar                                                                                                   28
+  41 Birleştirilmiş teorem ve önerme envanteri . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                28
+
+
+                                                                 2
+Niyazi ÖCAL                                                                                    ONL – Mathematics
+
+
+XIII Etkiler ve bilimsel tartışma                                                                                 29
+  42 Matematik üzerindeki etkiler . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     29
+  43 Potansiyel teknolojik uygulamalar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      30
+  44 Özgünlük, karşılaştırmalar ve sınırlar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   30
+  45 Sonuç . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    30
+XIV Matematiksel ekler ve hesaplama                                                                               30
+  46 Ek envanteri ve gösterim . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     30
+  47 Ayrı Python kaynakları ve tekrarlanabilirlik . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     31
+XV Şekil ve grafik envanteri                                                                                      32
+  48 Geometrik şekiller . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   32
+  49 Sayısal grafikler ve veri kapsamı . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    32
+XVI Kaynakça ve yayın bildirimi                                                                                   32
+  50 Kaynakça ve araştırma bildirimleri . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     32
+
+
+
+
+                                                         3
+Niyazi ÖCAL                                                                                ONL – Mathematics
+
+
+Kısım I
+
+Giriş ve bilimsel temeller
+1     Özet ve araştırma soruları
+
+Amaç, mevcut matematiği koruyarak ayrıntılandırılmış kaynak temsilinin işlevini sınamaktır. Üç soru
+çalışmayı yönlendirir: Orijinal küme olağan aritmetiği taşıyabilir mi? Cebirsel ve geometrik özelliklerin
+hangileri bir köprüyle geri kazanılır? Yönelimsel gerçekleştirim adil bir karşılaştırmada belirli hesaplama
+görevini iyileştiriyor mu? İlk soru uyumlu grup bakımından olumsuz, ikincisi yapıcı, üçüncüsü ise deney
+koşullarına bağlı yanıtlanır.
+
+
+2     Giriş ve önceki araştırma
+
+İlk ONL makalesi Kaynak Sayısını koşula bağlı referans olarak sunmuş; sol sınır, merkezi geçiş etiketi ve
+sağ sınırı ayrıştırmıştır. Bu devam çalışması matematik ve kuantum ölçümlerinin klasik son işlemesiyle
+sınırlıdır. 0. Elementin fiziksel yorumu, diğer fiziksel modeller ve Milenyum Problemleri kapsam dışıdır.
+İlk makale yazarın sağladığı sürüm üzerinden kaynak gösterilmekte; arşiv kimliği bu hazırlık sırasında
+bağımsız olarak çözümlenememiştir.
+[1]
+
+
+3     Literatür ve metodoloji
+
+Sıralı cisimler, reel cebirsel geometri, topoloji, sayısal analiz, geometrik tekillik giderme, bilgi teorisi ve
+QEC alanlarının bilinen sonuçları kullanılmaktadır. Kaynaklar Hilbert, Rudin, Munkres, reel cebirsel ge-
+ometri, IEEE işaretli sıfır, otomatik türev ve güncel bir geometrik açılım derlemesini içerir. Temel yöntem
+gerçekleştirim tanımı, sembolik türetim, bilinen yöntemlerle karşılaştırma ve sabit parametrelerle sayısal
+testlerin yeniden çalıştırılmasıdır. Yardımcı cisim, metrik, vektör alanı ve çözümleyici eşikleri modelleme
+tercihleridir; ONL kümesinden tek başına türemez.
+[2, 3, 4, 5, 7, 8, 9]
+
+
+Kısım II
+
+Tanım ve aksiyomatik çerçeve
+4     Orijinal ONL kümesi
+
+                                  O = R− ⊔ {−0} ⊔ {Ω0 } ⊔ {+0} ⊔ R+ .
+Üç etiket farklı biçimsel nesnelerdir; üç farklı reel sayı değildir. İki reel bölgeyi olağan biçimde sıralayıp
+merkezi etiketleri aralarına ardışık olarak yerleştiriyoruz. π : O → R örten gönderimi sıfır dışındaki reel
+değerleri sabit tutar ve her merkezi etiketi sıfıra gönderir. Kaynak öteleme yoluyla değiştirilebilir; kümenin
+kendisi değişmez.
+
+
+
+
+                                                      4
+Niyazi ÖCAL                                                                                    ONL – Mathematics
+
+
+
+
+                              −2       −1      −0      Ω0       +0       1       2
+
+                       Şekil 1: Sıralı ONL; merkezi etiketler sayısal uzaklıkları göstermez.
+
+
+5   Otuz yapısal kural
+
+Denetlenebilirlik için önceki numaralandırma korunmuştur. D tanım veya modelleme tercihi, P koruma
+ilkesi, T seçilen gerçekleştirimden çıkan sonucu gösterir. Bunlar birbirinden bağımsız otuz aksiyom
+değildir.
+
+        No     Kural                                                                                   Tür
+         1     Gözlem kümesinin varlığı                                                                D
+         2     Üç farklı merkezi etiket                                                                D
+         3     Reel bölgelerin korunması                                                               D
+         4     Klasik izdüşüm π                                                                        D
+         5     Sonsuz küçük kalanın yönelimi                                                           D
+         6     Merkezi sıralama −0 ≺ Ω0 ≺ +0                                                           D
+         7     Tam sıralama                                                                            T
+         8     ONL sıralama tamlığı                                                                    T
+         9     Değişken kaynak                                                                         D
+        10     Tersinir kaynak geçişleri                                                               T
+        11     Yardımcı seri cebiri                                                                    D
+        12     Katsayı ve mertebe temsili                                                              D
+        13     Gecikmiş gözlem                                                                         P
+        14     Kalıntı aritmetiği uyumu                                                                T
+        15     Kartezyen çarpımlar                                                                     D
+        16     Koordinat izdüşümü                                                                      T
+        17     Reel alt cisim içerimi                                                                  T
+        18     Ara işlem bilgisinin korunması                                                          P
+        19     Kaynak uyumu                                                                            T
+        20     Sıralı cisim geometrisi                                                                 D
+        21     Reel katmanda göreli süreklilik                                                         P
+        22     Gözlem öncesi kayıpsız bileşim                                                          P
+        23     Kalıntı bölüm yapısı                                                                    T
+        24     Çarpımsal değerleme                                                                     T
+        25     Ters eleman değerlemesi                                                                 T
+        26     Cisim üzerinde geometrik norm                                                           D
+        27     Ölçek normalizasyonu                                                                    D
+        28     Dejenere olmayan sabit şeklin hacim mertebesi                                           T
+        29     Göreli Arşimet ölçütü                                                                   T
+        30     Klasik Öklid alt geometrisi                                                             T
+
+
+
+
+6   Standart analizin on altı başlığı
+
+              No   Başlık                                                      ONL      K       R
+               1   Toplamada kapalılık                                         Evet     Evet    Evet
+               2   Toplamada değişme                                           Evet     Evet    Evet
+               3   Toplamada birleşme                                          Hayır    Evet    Evet
+               4   Toplamada etkisiz eleman                                    Evet     Evet    Evet
+
+
+
+                                                        5
+Niyazi ÖCAL                                                                                ONL – Mathematics
+
+
+
+              No   Başlık                                                 ONL      K        R
+               5   Toplamada ters eleman                                  Evet     Evet     Evet
+               6   Çarpmada kapalılık                                     Evet     Evet     Evet
+               7   Çarpmada değişme                                       Evet     Evet     Evet
+               8   Çarpmada birleşme                                      Evet     Evet     Evet
+               9   Çarpmada etkisiz eleman                                Evet     Evet     Evet
+              10   Çarpmada ters eleman (sıfır hariç)                     Hayır    Evet     Evet
+              11   Dağılma                                                Hayır    Evet     Evet
+              12   Üçlü sıralama                                          Evet     Evet     Evet
+              13   Geçişkenlik                                            Evet     Evet     Evet
+              14   Kesin toplama monotonluğu                              Hayır    Evet     Evet
+              15   Kesin pozitif çarpma monotonluğu                       Hayır    Evet     Evet
+              16   En küçük üst sınır                                     Evet     Hayır    Evet
+
+
+
+
+ONL sütunu 9. bölümde tanımlanan özel temsilci seçimi ve gözlem aritmetiğine aittir. Bu yapı cisim
+değildir. 16 başlık verilen kontrol listesine göre düzenlenmiş, kapalılık ayrıca sayılmış ve 0 ̸= 1 kabul
+edilmiştir. Sıralama tamlığı ile sıralı cisim tamlığı arasındaki ayrım önemlidir.
+
+
+7    Hilbert geometrisinin yirmi başlığı
+
+       No    Başlık                                                               K3               R3
+        1    İki farklı noktadan tek doğru                                        Evet             Evet
+        2    Doğrunun iki noktayla belirlenmesi                                   Evet             Evet
+        3    Doğru üzerinde ve dışında nokta                                      Evet             Evet
+        4    Doğrudaş olmayan üç noktadan tek düzlem                              Evet             Evet
+        5    Düzlemin üç doğrudaş olmayan noktayla belirlenmesi                   Evet             Evet
+        6    Doğrunun düzleme ait olması                                          Evet             Evet
+        7    Kesişen farklı düzlemlerin ortak doğrusu                             Evet             Evet
+        8    Aynı düzlemde olmayan dört nokta                                     Evet             Evet
+        9    Arada olma simetrisi                                                 Evet             Evet
+       10    Doğrunun genişletilmesi                                              Evet             Evet
+       11    Arada olma ilişkisinin tekliği                                       Evet             Evet
+       12    Pasch aksiyomu                                                       Evet             Evet
+       13    Işında benzersiz parça taşıma                                        Evet             Evet
+       14    Eşlikte geçişkenlik                                                  Evet             Evet
+       15    Parça toplanabilirliği                                               Evet             Evet
+       16    Belirtilen yarı düzlemde açı taşıma                                  Evet             Evet
+       17    K.A.K. üçgen eşliği                                                  Evet             Evet
+       18    Düzlemde Playfair paralelliği                                        Evet             Evet
+       19    Arşimet aksiyomu                                                     Hayır            Evet
+       20    Hilbert sisteminde çizgisel tamlık                                   Uygulanamaz      Evet
+
+
+
+
+Hilbert süreklilik ifadeleri baskıya göre değişebilir. Son başlık yalnızca Dedekind tamlığı değildir; klasik
+Hilbert sistemi Arşimet şartını içerir. Köprü reel kapalı cisim üzerinde afin geometri kullanır ve klasik
+modeli alt geometri olarak korur. Ham gözlem geometrisine evrensel aksiyom sayısı atanmamıştır:
+bağlantı ve metrik tanıma bağlıdır; izdüşüm farklı noktaları birleştirebilir.
+
+
+
+
+                                                        6
+Niyazi ÖCAL                                                                                  ONL – Mathematics
+
+
+Kısım III
+
+Cebirsel, geometrik ve aksiyomatik köprüler
+8    Koruma mimarisi
+                       [
+                K=          R((ε1/m )),    F = {X : ν(X) ≥ 0},             m = {X : ν(X) > 0}.
+                      m≥1
+
+Burada ε pozitif biçimsel sonsuz küçüktür. Sıfır olmayan serinin en küçük rasyonel üssü, sonlu sayıda
+negatif üssü ve sınırlı ortak üs paydası vardır. Sıra, baş katsayının işaretiyle belirlenir. Newton–Puiseux ve
+katsayı cisminin reel kapalılığı reel kapalı sıralı cismi verir; model Arşimetçi değildir. ν(0) = +∞ alınır.
+[5, 6]                                                     
+                                                           
+                                                           
+                                                           a  a ̸= 0,
+                                                           
+                                                           −0 a = 0, δ < 0,
+                            st(a + δ) = a,      q(a + δ) =
+                                                           
+                                                           
+                                                           Ω0 a = 0, δ = 0,
+                                                           
+                                                           +0 a = 0, δ > 0.
+
+                                          π ◦ q = st,               F/m ∼
+                                                                        = R.
+Kalıntı gönderimi örten halka homomorfizmasıdır: sonlu a + δ ve b + η değerlerinin çarpımında kalan
+üç terim ideale ait olduğundan kalıntı ab olur. Çekirdek m idealidir. Birinci izomorfizm teoremi bölüm
+özdeşliğini ispatlar. q gözlemi örtendir fakat halka homomorfizması değildir. Sadece sonlu değerlere
+uygulanır; ıraksayan Laurent serilerine değil.
+
+
+                                                    K⊃F
+
+                                                                q:F →O
+
+                               ι                            O
+
+                                                                π
+
+                                                            R
+
+                             Şekil 2: Köprü: tam hesaplama, gözlem ve reel kalıntı.
+
+
+9    Cebirsel köprü ve engel teoremi
+
+                  (a, δ) + (b, η) = (a + b, δ + η),         (a, δ)(b, η) = (ab, aη + bδ + δη).
+                        (3 + 2ε + ε )(4 − 3ε + 2ε ) = 12 − ε + 4ε2 + ε3 + 2ε4 .
+                                     2                  2
+
+
+Kalıntı 12, yerel kaynak 12’ye göre yönelim negatiftir. Ters alma cisimde yapılır: (3ε2 )−1 = ε−2 /3. Bu,
+reel sıfıra bölme değildir. Biçimsel kuvvet serisi halkasında yalnızca birimler (sabit terimi sıfır olmayanlar)
+terslenebilir.
+Engel teoremi. Değiştirilmemiş O üzerinde π'yi toplamsal grup homomorfizması yapan bir grup işlemi
+yoktur. Homomorfizma olsaydı her lif çekirdeğin bir ötelemesi olurdu; sıfırın lifi üç, birin lifi bir eleman-
+lıdır ve çelişki doğar. Köprü orijinal küme üzerinde uyumlu bir gruba sıkıştırılamaz.
+
+
+
+
+                                                            7
+Niyazi ÖCAL                                                                                       ONL – Mathematics
+
+
+Doğrudan işlemler için s(±0) = ±ε, s(Ω0 ) = 0 ve diğer değerlerde s(a) = a olan kesit seçilir. a ⊕ b =
+q(s(a) + s(b)), a ⊗ b = q(s(a)s(b)) tanımlanır. Bu kapalı fakat kayıplı aritmetiktir. Tablolar bu kesit için
+kesindir; temsilci seçiminden bağımsız değildir.
+
+                                               ⊕        −0       Ω0   +0
+                                               −0       −0       −0   Ω0
+                                               Ω0       −0       Ω0   +0
+                                               +0       Ω0       +0   +0
+
+
+
+
+                                               ⊗        −0       Ω0   +0
+                                               −0       +0       Ω0   −0
+                                               Ω0       Ω0       Ω0   Ω0
+                                               +0       −0       Ω0   +0
+
+
+
+
+10    Geometrik köprü
+                                                                             sX
+                                   n           n
+                        n      n q         n π      n
+                      K ,    F −→ O −→ R ,                       d(P, Q) =        (Pi − Qi )2 .
+                                                                              i
+
+Doğru v ̸= 0 için P +tv, düzlem bağımsız yönlerle P +sv +tw biçimindedir. Farklı iki nokta bir doğruyu,
+doğrudaş olmayan üç nokta bir düzlemi belirler. A = 0, B = (ε, 0, 0), C = (0, ε, 0), D = (0, 0, ε) için
+vektörel çarpım (0, 0, ε2 ), determinant ε3 ̸= 0 olur. Her kalıntı merkez olsa da noktalar aynı düzlemde
+değildir. Bu sonuç temel bağlantı mekanizmalarını doğrular.
+
+                 B = (1 − t)A + tC,         0 < t < 1;           Q = P + ℓv/∥v∥,     d(P, Q) = ℓ.
+Arada olma cisim parametrelerinin sırasından, uzatma t > 1 koşulundan ve teklik tam sıralamadan gelir.
+Pasch, üç köşeye afin doğrusal fonksiyon uygulanarak elde edilir: hiçbir köşe doğru üzerinde değilken bir
+kenarda işaret değişiyorsa diğer kenarlardan tam birinde de değişir. Eşlik norm eşitliğidir; üçgen eşitsizliği
+ve ortogonal dönüşümler reel kapalı cisimde cebirseldir. Belirtilen yarı düzlemde açı taşıma verilen kosinüs
+ve dik bileşenin pozitif kareköküyle elde edilir. K.A.K. iç çarpım özdeşliğinden gelir. Paralel teklik düzlem
+içinde geçerlidir. Bu gerekçeler veya reel kapalı cisimlerin birinci dereceden aktarım ilkesi 1–18. başlıkları
+kapsar.
+
+                                                                              x=ε
+
+
+                                       2
+                                   5ε               3ε2
+
+
+
+                                   4ε2
+
+                         Şekil 3: Sonsuz küçük dik üçgen ve Pasch kesişimi (şematik).
+
+Kenarları 3ε2 , 4ε2 olan dik üçgenin hipotenüsü 5ε2 , alanı 6ε4 olur. Pasch örneğinde köşeler
+(0, 0), (2ε, 0), (0, 2ε) ve kesen doğru x = ε olup kesişimler (ε, 0), (ε, ε) noktalarıdır. y = 0 ve
+y = ε paralelleri cisimde pozitif uzaklığa, fakat aynı reel kalıntıya sahiptir.
+
+                                                             8
+Niyazi ÖCAL                                                                                ONL – Mathematics
+
+
+Ham izdüşümlü geometrinin yetersizliği. O3 içinde P = (−0, Ω0 , Ω0 ) ve Q = (+0, Ω0 , Ω0 ) olsun.
+İzdüşümleri aynıdır. Doğrular reel doğruların tam ters görüntüleriyle tanımlanırsa merkezden geçen sonsuz
+sayıda doğru iki etiketi de içerir. Geri çekilen dπ (P, Q) = ∥π 3 (P ) − π 3 (Q)∥ yalnız psödometriktir.
+Buna karşılık (−ε, 0, 0) ve (+ε, 0, 0) temsilci noktaları benzersiz x eksenini, 2ε uzaklığı ve (0, 0, 0) orta
+noktasını belirler. Köprü bu bağlantı bilgisi kaybını yalnız hesaplama katmanında giderir.
+
+
+11    Aksiyomatik köprü: başarısızlık ve geri kazanım
+
+                        (1 ⊕ (−1)) ⊕ (+0) = +0,           1 ⊕ ((−1) ⊕ (+0)) = Ω0 .
+                 (+0) ⊗ (1 ⊕ (−1/2)) = +0 ̸= Ω0 = ((+0) ⊗ 1) ⊕ ((+0) ⊗ (−1/2)).
+Cisimde gözlemden önce birleşme ve dağılma geçerlidir. +0 etiketinin eksik tersi sonlu halka dışındaki
+ε−1 temsilcisine sahiptir; kesin monotonluk cisimde korunur (1 − ε < 1 + ε, ε < 2ε), her gözlem
+etiketinde değil. Sıfır olmayan sabitlerin veya yönelim etiketlerinin çarpımı, yönelim etiketi mevcutsa
+işaret çarpımına bağlıdır; tam sıfır yutandır. Bu, doğrudan çarpmanın birleşmesini ispatlar. Tam sıra üçlü
+sıralama ve geçişkenliği verir; kesit ve gözlem azalmayan gönderimler olduğundan doğrudan toplama ve
+pozitif çarpma zayıf monotondur.
+
+        Test                                                  Deneme     Başarısızlık   K başarısızlığı
+        Toplamada birleşme                                        343            20                 0
+        Çarpmada birleşme                                         343             0                 0
+        Dağılma                                                   343            24                 0
+        Kesin toplama sırası                                      147            14                 0
+        Kesin pozitif çarpma                                        63            6                 0
+        Zayıf toplama / çarpma                                147 / 63          0/0               0/0
+
+
+
+
+Doğrudan sonlu test {−2, −1, −0, Ω0 , +0, 1, 2} üzerinde kesin sembolik aritmetikle yeniden çalıştırıldı.
+Cisimde başarı sonlu testten çıkarılmaz, cisim özdeşlikleriyle güvence altındadır. Sıralı ONL'de boş ol-
+mayan üstten sınırlı kümenin supremumu vardır: izdüşümün reel supremumunu alın; sıfır değilse aynıdır,
+sıfırsa mevcut en büyük merkezi etiketi, hiçbiri yoksa −0 değerini alın. Özellikle sup{−1/n} = −0,
+inf{1/n} = +0. K içinde {nε : n ≥ 1} üstten sınırlıdır fakat b bir üst sınırsa b − ε da üst sınırdır.
+Dedekind tamlığı böylece sağlanmaz; Arşimetçi olmayan sıralı cisim Dedekind tam olamaz. Klasik reel
+katman orijinal tamlık şartını sağlar.
+
+
+12    Değerleme ve göreli ölçek
+
+           ν(XY ) = ν(X) + ν(Y ),       ν(X −1 ) = −ν(X),       ν(X + Y ) ≥ min(ν(X), ν(Y )).
+Bunlar en küçük sıfır olmayan üslerden gelir: çarpım baş katsayıları çarpar, toplama ise iptal edebilir.
+Pozitif a, b ∈ K için ∃n ∈ N : na > b ancak ve ancak ν(a) ≤ ν(b) ise doğrudur. Gerçekten ν(a) > ν(b)
+ise b/a sonsuz büyüktür; aksi halde oran sonludur ve bir tamsayıyla sınırlanır. Ölçek normalizasyonu
+Rk (X) = ε−k X biçimindedir. Dejenere olmayan sabit reel şekil bütün n yönde εk ile ölçeklenirse hacim
+V εnk ve hacim değerlemesi nk olur; açılar dejenere oluyorsa yalnızca eşit kenar mertebeleri yeterli değildir.
+
+                                                   √
+                         ν((ε + ε3 ) − ε) = 3,  ν( ε3 ) = 3/2, Vn = (2εk )n .
+                                                                 √
+Kenarı 2ε olan küpün alanı 24ε2 , hacmi 8ε3 ve cisim köşegeni 2 3ε olur. Bütün kalıntılar sıfırdır; uygun
+normalizasyon katsayıları geri verir. Köprü 16 analiz başlığının 15'ini ve süreklilik dışındaki 18 geometri
+
+
+                                                      9
+Niyazi ÖCAL                                                                                      ONL – Mathematics
+
+
+başlığını sağlar; 36 klasik başlığın tamamı içerilen reel modelde korunur. Bu sayılar performans puanı
+değildir.
+
+
+Kısım IV
+
+Kaynak ve operatörler
+13    Dinamik Kaynak Sayısı
+
+                  Sn (x) = x − n,       Tn→m (u) = u + n − m,           Tm→k Tn→m = Tn→k .
+                              u(t) = x(t) − n(t),       u̇ = ẋ − ṅ,       ü = ẍ − n̈.
+x(t) = 3t2 +2t+1 ve n(t) = t2 +t için t = 2 anında (x, ẋ, ẍ) = (17, 14, 6) değerleri (u, u̇, ü) = (11, 9, 4)
+olur. İlk makale yerel tamsayı kaynaklarını tanımlar; reel kaynak koordinatlarına izin vermek açık bir
+genişletmedir. Projektif 1/(x − n) dönüşümü n değerini RP1 sonsuzluk noktasına gönderir; reel sıfıra
+bölme değildir. θ = 2 arctan x koordinatı dθ/dx = 2/(1 + x2 ) verir.
+
+                                                         1
+
+
+
+                                           ∞                            0
+
+
+
+                                                        −1
+
+               Şekil 4: Projektif çembersel koordinatlar; üç merkezi etiket ek ayrıştırma gerektirir.
+
+
+14    Doğrusal operatörler
+                                           
+                                  −1 0    1
+                          B=                  ,           B(−1, 0, 2)T = (3, 1/2)T .
+                                  1/2 −1 1/2
+                      BB T = diag(2, 3/2),        ker B = span(1, 1, 1),           rank B = 2.
+                                                                                                   √
+İlk çıktı sıçrama, ikincisi sınır izlerinin ortalaması ile merkezi değerin farkıdır. Tekil değerler 2 ve 3/2
+                                                                                                        p
+
+olur. İki bağımsız fark korunur, ortak sabit kaybolur; ortalamanın eklenmesi üç bileşeni geri verir. Bu,
+ONL izlerine uygulanan standart kontrast matrisidir.
+
+
+15    Doğrusal olmayan operatörler
+                                         rp
+                          Nr (p) =              ,     r > 0,    Na (Nb (p)) = Nab (p).
+                                     1 − p + rp
+0 < p < 1 için olabilirlik oranı Nr (p)/(1 − Nr (p)) = rp/(1 − p) olur; böylece bileşim
+çarpımla ispatlanır. Uç noktalar sabittir. p = .1 iken .1, .5, 1, 2, 10 olabilirlik oranları sırasıyla
+.010989, .052632, .1, .181818, .526316 verir. Bu, ONL gözlem hattındaki standart Bayes güncellemesidir.
+
+
+
+
+                                                        10
+Niyazi ÖCAL                                                                                 ONL – Mathematics
+
+
+Kısım V
+
+Matematiğin kırk uygulama alanı
+16    Matematik disiplinlerindeki uygulamalar
+
+Aşağıdaki kırk giriş uygulama envanterini eksiksiz korur. Bunlar temel örneklerden ispatlanmış öner-
+melere kadar uzanır; tablo kırk bağımsız yeni teori iddia etmez. Sonraki bölümlerde daha kapsamlı örnek-
+lerin türetimleri verilir.
+
+     No   Disiplin                  Uygulama / sonuç
+      1   Aritmetik                 q((3 + ε) − 3) = +0; q(3 − 3) = Ω0 .
+      2   Kümeler teorisi           {−2, −1, 0, 1, 2} yedi etikete genişler; |O| = |R|.
+      3   Kombinatorik              25 = 32 → 27 = 128, 52 = 10 → 72 = 21, 5! = 120 → 7! =
+                                    5040.
+      4   Soyut cebir               Uyumlu grup olanaksız; F/m ∼      = R.
+      5   Sayılar teorisi           T2 (3) = 1, T2 (5) = 1/3, T2 (7) = 1/5; asallık değişmez.
+      6   Modüler aritmetik         84 = 2 · 30 + 24, 30 = 24 + 6, 24 = 4 · 6; EBOB 6. Tam kalan etiketi
+                                    Ω0 .
+      7   Lineer cebir              Merkezi etiketler R3 içinde üç bağımsız baz vektörüyle
+                                                                                    √         temsil edilir.
+      8   Matris teorisi            Kontrast B rank 2; graf L özdeğerleri 0, 3 ± 3.
+      9   Reel analiz               f (−0) = −1, f (Ω0 ) = 0, f (+0) = 2 izleri sıçrama ve nokta değerini
+                                    ayırır.
+     10   Diferansiyel hesap        |x| için sıfırda sol ve sağ türev −1, +1.
+                                                                        R1
+     11   İntegral hesap            Önceki basamak fonksiyonu için −1 f = 1.
+     12   Sayısal analiz            Düzeltilmiş trapez basamağı tam integre eder; düzgün parçalarda hata
+                                    O(h2 ).
+     13   Trigonometri              x = tan(θ/2); x = ±1 için θ = ±90◦ .
+     14   Projektif geometri        Projektif doğruda Tn (n) = ∞; olağan sıfıra bölme değildir.
+     15   Topoloji                  İki kapalı yarı doğru ve yalıtılmış noktanın ayrık birleşimi.
+     16   Cebirsel topoloji         Seçilen topolojide H0 (O) = Z3 , j >√0 için Hj = 0.
+     17   Kompleks analiz           Sınır limitleri log(−1 ± i0) = ±iπ, −1 ± i0 = ±i.
+     18   Olasılık                  (.2, .5, .3) toplamı 1; izdüşüm üç durumu birleştirir.
+     19   İstatistik                Bayes güncellemesi N2 (.1) = 2/11; 40. bölümde eşleştirilmiş hata
+                                    karşılaştırması.
+     20   Bilgi teorisi             H(.2, .5, .3) = 1.485475 bit, Hmax = log2 3.
+     21   Ölçü teorisi              dµ = dx + .2δ−0 + .5δΩ0 + .3δ+0 ; [−1, 1] basamak integrali 1.4.
+     22   Fonksiyonel analiz        Pozitif atomlarla L2 (µ) ∼ = L2 (R− ) ⊕ C3 ⊕ L2 (R+ ).
+     23   Diferansiyel denklemler   u′ = −u, u(−1) = 1: arayüze bağlı u(1).
+     24   Kısmi diferansiyel den-   −(ku′ )′ = 0; standart akı büyüklüğü 0.8.
+          klemler
+     25   Dinamik sistemler         Seçilen yeniden ölçekli küre alanında 3n − 1 denge.
+     26   Graf teorisi              Ağırlıkları 1 ve 2 olan üç düğümlü yol.
+     27   Spektral analiz           L spektrumu ve küresel özdeğerler ℓ(ℓ + n − 2).
+     28   Fourier analizi           Periyodik basamak: tek sinüs katsayıları 6/(πk).
+     29   Dağılımlar teorisi        Periyodik olmayan basamak için reel doğruda Df = 3δ0 .
+     30   Konveks analiz            ∂|x|(0) = [−1, 1].
+     31   Optimizasyon              |π(x)| minimumu üç merkezi etikette alınır.
+     32   Matematiksel mantık       a = b ve π(a) = π(b) ayrı yüklemler; klasik mantık değişmez.
+     33   Kategori teorisi          π, Set kategorisinde merkezi etiket eşdeğerlik ilişkisini eşitler.
+     34   Tensör cebiri             dim(R3 ⊗ R3 ) = 9.
+     35   Stokastik süreçler        p(t) = e−tL p(0) toplam olasılığı korur.
+     36   İnterpolasyon             Sıçramada bağımsız sol ve sağ düğüm izleri.
+     37   Diferansiyel geometri     dθ/dx = 2/(1 + x2 ) çember koordinatının yerel ölçeğidir.
+     38   Asimptotik analiz         ν(ε2 + ε3 ) = 2.
+
+
+                                                    11
+Niyazi ÖCAL                                                                                        ONL – Mathematics
+
+
+
+     No    Disiplin                       Uygulama / sonuç
+     39    Tekillikler teorisi            Ağırlıklı y = x2 + cx3 yolu gizli limit değerleri aralığını açığa çıkarır.
+     40    Algoritma teorisi              Gecikmiş izdüşüm ve kesin sembolik veya kalibre sayısal hesaplama.
+
+
+
+
+Dual sayı aritmetiği ayrı bir birinci mertebe temsili sunar: e2 = 0 için (3 + 2e)(4 − e) = 12 + 5e
+ve P (x) = x3 − 2x + 1 için P (2 + e) = 5 + 10e. Böylece P (2) = 5, P ′(2) = 10. Bu nilpotent
+cebir, pozitif sonsuz küçüğün karesinin sıfır olmadığı sıralı Puiseux cisminden farklıdır. Yöntem bilinen
+otomatik türevdir.
+[8, 7, 4, 11]
+
+
+Kısım VI
+
+Çok boyutlu geometri ve örüntüler
+17     Tek boyutlu ONL
+
+                                        X = (−∞, 0]− ⊔ {Ω0 } ⊔ [0, ∞)+ .
+Sıra topolojisi ayrık birleşim topolojisine eşittir: komşu etiketler merkezi yalıtır ve yarı doğruları hem
+açık hem kapalı yapar. Her bileşen büzülebilir, dolayısıyla H0 = Z3 ve yüksek homoloji sıfırdır. Üç
+merkezi elemanı özdeşleştirmek reel doğruya homeomorf bir uzay verir: bölüm gönderimi sıfırda olağan
+komşuluklara sahiptir. İsteğe bağlı metrik solda j(x) = x − 1, merkezde j(Ω0 ) = 0, sağda j(x) = x + 1
+gömmesiyle tanımlanır; sınır etiketleri ilgili uçlardır. Görüntü R içinde kapalı olduğundan metrik tam ve
+ayrılabilirdir.
+
+
+18     İki boyutlu ONL
+
+                                 O2 ,   Π = π2,      Π−1 (0, 0) = {−0, Ω0 , +0}2 .
+Dokuz etiket vardır: dört eksen, dört karma işaret ve bir tam merkez. Her karma işaret etiketi tek açı değil,
+yön sınıfıdır. Eşit büyüklükte koordinatlar seçilirse 45 derecenin katlarında sekiz temsili ışın elde edilir.
+Ayrı sürekli genişletme delinmiş merkezi S 1 ile değiştirir; x = a+r cos θ, y = b+r sin θ kullanılır. r = 0
+sınırı yönü saklar. Yalıtılmış tam merkez etiketi eklemek tercihtir ve bu uzayı Kartezyen etiket çarpımıyla
+özdeşleştirmez.
+
+
+
+
+                                                          12
+Niyazi ÖCAL                                                                                     ONL – Mathematics
+
+
+                                                    Y
+
+                                                    90◦
+                                         135◦                   45◦
+
+
+                                     180◦           Ω0                 0◦   X
+
+
+                                         225◦                   315◦
+                                                   270◦
+
+
+                          Şekil 5: Dokuz etiketli merkez ve sürekli açısal genişletme.
+
+
+19    Üç boyutlu ONL
+
+     33 = 27 = 1 + 6 + 12 + 8,          x = a + r sin θ cos ϕ, y = b + r sin θ sin ϕ, z = c + r cos θ.
+Merkez dışındaki 26 etiket küpün yüz merkezleri, kenar merkezleri ve köşeleriyle temsil edilir;
+                                                                                         √      tüm sürekli
+yönler S 2 oluşturur. Normalize işaret vektörleri k etkin koordinat için ui ∈ {−1, 0, 1}/ k biçimindedir.
+Bunlar temsilcilerdir, olası açıların kısıtı değildir.
+
+
+
+
+                                                          Ω0
+
+
+
+
+                             Şekil 6: Üç boyutlu merkez: 27 temsili grid noktası.
+
+
+20    Dört boyutlu ONL
+
+                                   34 = 81 = 1 + 8 + 24 + 32 + 16.
+                        x = a + r cos α, y = b + r sin α cos β,
+                        z = c + r sin α sin β cos γ,         w = d + r sin α sin β sin γ.
+Dördüncü değişken matematiksel koordinattır, zaman değildir. Açısal sınır S 3 olur. Merkez dışındaki 80
+etiket hiperküpün tüm boyutlardaki sınır yüzlerinin merkezleridir (iç merkez hariç). 16 köşe yalnızca bir
+sınıftır. Kenarı 2εk olan hiperküpün dört boyutlu hacmi 16ε4k olur.
+
+
+
+
+                                                          Ω0
+
+
+
+
+                   Şekil 7: Tesseract iskeletinin izdüşümü; 81 etiketin tamamı çizilmemiştir.
+
+                                                        13
+Niyazi ÖCAL                                                                                                   ONL – Mathematics
+
+
+21    Genel boyut ve izdüşüm lifleri
+                                           
+                                           n k
+                   Cn = 3n ,    Cn,k =       2 ,         Dn = 3n − 1,               |Π−1 (a)| = 3#{i:ai =0} .
+                                           k
+İspat: her sıfır koordinatının üç bağımsız seçimi, sıfır dışı koordinatın birP
+                                                                             seçimi vardır; tam k etkin işaret
+koordinatı için k konum ve her biri için iki işaret seçilir. Binom teoremi k nk 2k = 3n verir. Ayrık bir-
+                                                                               n
+leşim topolojilerinin çarpımı 3n büzülebilir bileşene sahiptir; H0 (On ) = Z3 ve yüksek homoloji sıfırdır.
+Ayrı sürekli radyal genişletmenin sınırı S n−1 ve Euler karakteristiği 1 + (−1)n−1 olur.
+
+                                          Boyut        Cn      Dn          Hmax (bit)
+                                          1             3       2           1.584963
+                                          2             9       8           3.169925
+                                          3            27      26           4.754888
+                                          4            81      80           6.339850
+                                          5           243     242           7.924813
+                                          6           729     728           9.509775
+
+
+
+
+             103
+
+
+             102
+      Sayı
+
+
+
+
+             101
+
+
+
+               0.5     1       1.5    2         2.5       3          3.5        4       4.5         5   5.5     6    6.5
+                                                                      n
+                                                 Merkez etiketleri          Merkez dışı etiketler
+
+
+                                              Şekil 8: Kombinatorik büyüme.
+
+
+Kısım VII
+
+Doğrusal olmayan dinamik ve kararlılık
+22    Genel polinom vektör alanı
+
+                       ẋi = xi (2x2i − ∥x∥2 ),     r = ∥x∥, u = x/r, dτ = r2 dt.
+                                       X                dui              X
+                            ṙ = r3 (2    u4i − 1),         = 2ui (u2i −   u4j ).
+                                                         dτ
+                                          i                                                   j
+
+r > 0 için x = ru türevi ve kürenin teğet uzayına izdüşüm    bu özdeşlikleri verir. Açısal alan 1P 4
+                                                                                                2 ui
+fonksiyonunun küre gradyanıdır; Cauchy–Schwarz ile d( ui )/dτ = 8( ui − ( ui ) ) ≥ 0. Bu,
+                                                         P 4             P 6        P 4 2
+seçilen sistem için Lyapunov monotonluk özdeşliğidir; evrensel ONL yasası değildir.
+
+                                2D: ṙ = r3 cos2 (2θ),                 dθ/dτ = − 21 sin 4θ.
+
+
+                                                              14
+Niyazi ÖCAL                                                                                        ONL – Mathematics
+
+
+23    Denge sayısı ve teğet özdeğerler
+
+Dengede her sıfır olmayan bileşenin karesi c = j u4j değerine eşittir. k sıfır dışı bileşenle birim kısıtı
+                                                 P
+                                                                 √
+kc = 1 verir. Her işaret vektörü etkin koordinatlarda ui = ±1/ k, diğerlerinde sıfır olan tam bir denge
+belirler. Tersine böyle bir vektör denge denklemini sağlar. Böylece En = 3n − 1 ispatlanır.
+
+                                        Jij = δij (6u2i − 2c) − 8ui u3j .
+Teğet uzayda etkin olmayan koordinat yönleri −2/k özdeğerine sahiptir (çokluk n − k). Etkin destek
+üzerindeki teğet değişimler u · v = 0 sağlar; u3j = uj /k olduğundan rank-bir terim yok olur ve özdeğer
+4/k (çokluk k − 1) çıkar. Bunlar n − 1 teğet boyutun tamamını kapsar. n ≥ 2 için 2n açısal çekici, 2n
+itici ve 3n − 1 − 2n − 2n eyer vardır.
+
+                                    n         Denge     Çekici        Eyer      İtici
+                                    2             8           4         0            4
+                                    3            26           6        12            8
+                                    4            80           8        56           16
+                                    5           242          10       200           32
+                                    6           728          12       652           64
+
+
+
+
+                                    n     k     Adet             λ+                 λ−
+                                    3     1        6              –     −2/1 (2)
+                                    3     2       12        4/2 (1)     −2/2 (1)
+                                    3     3        8        4/3 (2)            –
+                                    4     1        8              –     −2/1 (3)
+                                    4     2       24        4/2 (1)     −2/2 (2)
+                                    4     3       32        4/3 (2)     −2/3 (1)
+                                    4     4       16        4/4 (3)            –
+
+
+
+
+              600
+
+              400
+       Sayı
+
+
+
+
+              200
+
+                0
+                      2       2.5         3           3.5         4            4.5       5   5.5      6
+                                                                  n
+                                                             Çekici          Eyer
+                                                              İtici
+
+
+                              Şekil 9: Seçilen alanın açısal kararlılık sınıfları.
+
+
+24    Radyal davranış
+                                                                      r0
+                          ṙ = (2/k − 1)r3 ,            r(t) = p                    .
+                                                                1 − 2(2/k − 1)r02 t
+
+
+                                                            15
+Niyazi ÖCAL                                                                                          ONL – Mathematics
+
+
+d(r−2 )/dt = −2(2/k − 1) integrali alınır. k = 1 için radyal çözüm büyür ve 1/(2r02 ) anında ıraksar;
+k = 2 için sabit, k ≥ 3 için sıfıra yakınsar. Bu tam değişmez denge ışınlarında geçerlidir, herhangi bir
+başlangıç yönünde değil. Üç ve dört boyutta radyal yaklaşım yönleri sırasıyla 8 ve 48 adettir. Açısal ve
+radyal kararlılık karıştırılmamalıdır.
+
+                 1
+
+                0.8
+      Yarıçap
+
+
+
+
+                0.6
+
+                0.4
+
+                0.2
+                  −1   0      1         2     3       4        5           6      7    8         9     10    11
+                                                               t
+                                                          k=2          k=3
+                                                          k=4          k=6
+
+
+                               Şekil 10: Değişmez ışınlarda radyal çözüm, r0 = 1.
+
+
+Kısım VIII
+
+İleri analiz ve tekillikler
+25    Çok değişkenli fonksiyonlar ve limitler
+
+                                        x2 − y 2 + xy
+                           f (x, y) =                 ,        f (θ) = cos 2θ + 12 sin 2θ.
+                                           x2 + y 2
+                 √     √
+Değer aralığı [− 5/2, 5/2]; maksimum 21 arctan(1/2) ≈ 13.2825◦ açısında (180 derece modunda).
+Ortalama sıfır, RMS 5/8 = .790569 olur. Çeyrek dönüş işareti değiştirir, yarım dönüş değeri korur.
+                     p
+
+Çok değişkenli limit yoktur. Eş dereceli homojen Pm /Qm oranının açısal izi, payda sıfır olmayan yönde
+homojenlik gereğince Pm (u)/Qm (u) olur.
+
+
+                  1
+
+
+
+                  0
+         f
+
+
+
+
+                −1
+
+                       0           50        100       150         200           250       300       350
+                                                                   ◦
+                                                               θ( )
+                                                                   f (θ)
+
+
+                                              Şekil 11: Açısal limit izi.
+
+                                        
+                                   1 1/2
+                       A2 =                ,       A3 = A2 ⊕ (2),              A4 = A3 ⊕ (−2).
+                                  1/2 −1
+
+                                                          16
+Niyazi ÖCAL                                                                                        ONL – Mathematics
+
+
+Karesel Rayleigh oranı xT An x/∥x∥2 için uç değerler uç özdeğerlerdir; düzgün küresel ortalama tr(An )/n.
+Düzgün küre koordinatlarının dördüncü moment özdeşliği RMS karesini ((tr A)2 + 2 tr(A2 ))/(n(n + 2))
+olarak verir. Bu bilinen özdeşlikler aşağıdaki doğrulanmış değerleri üretir.
+
+                               n            Min            Max    Ortalama              RMS
+                               2    -1.118034      1.118034              0         0.790569
+                               3    -1.118034             2       0.666667         1.064581
+                               4           -2             2              0         0.935414
+
+
+
+
+26       Ağırlıklı kaynak koordinatları
+
+                                        xi = ai + rwi ui ,       wi > 0,       r ↓ 0.
+P, Q polinomları a etrafında açılsın. Sabit u yönü için monomları w · α ağırlıklı derecesine göre gruplayın.
+Seçilen yönde ilk sıfır olmayan katsayılar Pp (u) ve Qq (u) ise P/Q = rp−q (Pp (u)+o(1))/(Qq (u)+o(1)).
+Böylece p > q için sıfır, p = q için oran, p < q için işaretli ıraksama elde edilir. Baş katsayı sıfırlanırsa
+daha yüksek terimler veya daha ayrıntılı yol kullanılır. Bu ağırlıklı geometrik açılım/değerleme hesabıdır;
+0/0 tanımı değildir.
+[9, 5]
+                                                x2 y                                 k
+                                g(x, y) =              ,         g(x, kx2 ) =             .
+                                              x4 + y 2                             1 + k2
+Bütün doğrusal yollar sıfır verir; parabolik yollar [−1/2, 1/2] aralığının tümünü alır. Dolayısıyla yön açısı
+yeterli değildir; yolun mertebesi ve katsayısı saklanmalıdır.
+
+
+27       Gizli yüksek mertebeli limitler ve iptal
+
+                                            x3 (y − x2 )
+                            F (x, y) =                    ,            x = r, y = r2 + cr3 .
+                                          x6 + (y − x2 )2
+                               c                      1 − c2
+                       F =          ,     F ′(c) =              ,          L(F ) = [−1/2, 1/2].
+                             1 + c2                  (1 + c2 )2
+x > 0 için her sabit doğrusal veya pozitif üs monom yaklaşımı y = kxm sıfır verir (m = 2, k = 1 tam
+iptali dahil). Yukarıdaki iki terimli yol sıfır dışı değerleri verir. 2|ab| ≤ a2 + b2 eşitsizliği oranı yarımla
+sınırlar; c/(1 + c2 ) sürekliliği limit değerleri aralığının eksiksizliğini gösterir. İki değişkenli limit yoktur.
+
+              0.5
+
+
+
+                0
+         F
+
+
+
+
+             −0.5
+                       −4          −3       −2        −1           0           1         2     3       4
+                                                                   c
+                                                                 c/(1 + c2 )
+
+
+                                         Şekil 12: Limit değerleri fonksiyonu.
+
+                                                            17
+Niyazi ÖCAL                                                                                                     ONL – Mathematics
+
+
+
+                                      r          Doğrudan binary64                  Dönüştürülmüş
+                                      10  −6
+                                                                 0.5                              0.5
+                                      10−12           0.499999998040                              0.5
+                                      10−15           0.499382685584                              0.5
+                                      10−16           0.476370510164                              0.5
+                                      10−17                        0                              0.5
+
+
+
+
+Dönüştürülmüş ifade birbirine çok yakın sayıların çıkarılmasını önler. Kod c = 1 için değerleri doğru-
+lar; aynı iptale dayanıklı formül klasik cebirden de elde edilir. Bu, yol katsayısını saklamanın sayısal
+kullanımıdır; ONL etiketlerinin tek başına kayan nokta aritmetiğini iyileştirdiği kanıtı değildir.
+
+
+
+              0.4
+      Değer
+
+
+
+
+              0.2
+
+
+               0
+               10−18 10−17 10−16 10−15 10−14 10−13 10−12 10−11 10−10 10−9 10−8 10−7 10−6 10−5
+                                                        r
+                                                          Doğrudan                Dönüştürülmüş
+
+
+                                               Şekil 13: İptal örneği (binary64).
+
+
+28    Tekil integraller ve kritik ölçek boyutları
+                                               n
+                                               X                            n
+                                                                            X
+                                   Pn (x) =          x2m
+                                                      i
+                                                        i
+                                                          ,       D=              1/mi ,       A = D/2.
+                                               i=1                          i=1
+
+                                                        2n
+                                                              Q
+                                                                  i Γ(1 + 1/(2mi ))
+                                               V =                                         .
+                                                                      Γ(1 + A)
+Her ortantta ti = |xi |2mi dönüşümü ve Dirichlet simpleks integrali ile V = |{Pn < 1}| bulunur. xi =
+s1/(2mi ) ui ölçeklemesi |{Pn < s}| = V sA verir. Böylece Pn dağılımına göre integrasyon şu sonucu verir:
+                               Z                              Z 1
+                                                                                          DV
+                    In (s) =              Pn−s dx = AV                 tA−s−1 dt =              ,         s < D/2.
+                               Pn <1                              0                      D − 2s
+                                                  (
+                                                   (1 − δ A−s )/(A − s)                        A ̸= s,
+                                    In,δ (s) = AV
+                                                   − log δ                                     A = s.
+Kritik üs ve üstünde pozitif integral ıraksar. Burada kesme açıkça Pn ≥ δ koşuludur, radyal r ≥ δ değil.
+Bu kullanım önceki tablolardaki belirsizliği giderir. mi = i ve s = 1 için iki ve üç boyut ıraksar; dört boyut
+275.6660620934 değerine yakınsar. Sonuç anizotropik ölçeklemeden gelir; yalnız ONL ile kurulmuş yeni
+integral yasası değildir.
+
+
+
+
+                                                                       18
+Niyazi ÖCAL                                                                                               ONL – Mathematics
+
+
+
+                            n                  D                     V           D/2             In (1)
+                            2             1.5          3.496077                 .75               ∞
+                            3       1.833333           6.161462            .916667                ∞
+                            4       2.083333          11.026642           1.041667        275.666062
+
+
+
+
+                                δ                       2D                      3D               4D
+                                10  −2
+                                                22.678466             31.705602          48.130141
+                                10−4            94.394072             78.243062          87.856960
+                                10−6           321.178731            146.550711         120.647643
+
+
+
+
+               300
+
+
+               200
+        In,δ
+
+
+
+
+               100
+
+
+                 0
+                     10−6                      10−5                       10−4                   10−3       10−2
+                                                                            δ
+                                                                          2D       3D
+                                                                          4D
+
+
+                                      Şekil 14: s = 1 için kesmeli integraller.
+
+
+29    Dejenere doğrusal olmayan diferansiyel denklemler
+                                                                                                  
+                                       2                                  2                    0 1
+                            ẍ = x ,            ẋ = y,      ẏ = x ,            J(0) =              .
+                                                                                               0 0
+                            x = r2 , y = r3 v,               ṙ = 12 r2 v,        v̇ = r(1 − 23 v 2 ).
+                                    dτ = r dt,              r′ = 12 rv,          v′ = 1 − 32 v 2 .
+Ağırlıklı geometrik açılımın pozitif-x kartı nilpotent merkezi tekillikten √
+                                                                           arındırır. r = 0 üzerindeki v =
+± 2/3 dengelerinin radyal özdeğerleri v/2, açısal özdeğerleri −3v = ∓ 6 olup ikisi de eyerdir. Orijinal
+  p
+
+denklemi   ẋ ile çarpmak y 2 /2 − x3 /3 = C ilk integralini verir. Sıfır enerjili ayırıcı yörüngeler y =
+               biçimindedir. Gelen ayırıcı yörüngede x(0) = 1 için doğrudan integrasyon aşağıdaki tam
+  p       3/2
+± 2/3x
+çözümü verir.
+
+                                                       6                                −12
+                                x(t) =                 √         ,        y(t) =         √ .
+                                                (t +       6)2                       (t + 6)3
+
+                                           t                     x(t)                   y(t)
+                                           0       1.000000000                -0.816496581
+                                           1       0.504244923                -0.292359138
+                                           2       0.303061543                -0.136223055
+
+
+
+                                                                     19
+Niyazi ÖCAL                                                                                           ONL – Mathematics
+
+
+
+                                           t                  x(t)              y(t)
+                                           5        0.108118048         -0.029026967
+                                           10       0.038712226         -0.006219086
+
+
+
+
+                5
+
+
+                0
+        y
+
+
+
+
+               −5
+
+                       0           0.5          1       1.5          2        2.5        3      3.5      4
+                                                                     x
+                                                                Giden       Gelen
+
+
+                                         Şekil 15: Sıfır enerjili ayırıcı yörüngeler.
+
+
+30    Arayüz KDD ve yüksek mertebeli diferansiyel operatörler
+
+Parçalı u′ = −u, u(−1) = 1 denklemi u(0− ) = e−1 verir. Sıçramasız u(1) = e−2 ; u(0+ ) = 2u(0− )
+sıçramasıyla 2e−2 ; u(0+ ) = u(0− )/(1 + u(0− )2 ) ile e−2 /(1 + e−2 ) olur. Bunlar koşulları değişmeyen
+tek denklemin rakip çözümleri değil, farklı arayüz problemleridir.
+
+                    Arayüz                                                                        u(1)
+                    Sürekli                                                               0.1353352832
+                    Doğrusal                                                              0.2706705665
+                    Doğrusal olmayan                                                      0.1192029220
+
+
+
+
+                       −(k(x)u′)′ = 0,              u(−1) = 0, u(1) = 1,            k− = 1, k+ = 4.
+Akı büyüklüğü J = ku′ sabittir. İki aralık 1.25J toplam değişim verir. Sürekli arayüz J = .8 üretir.
+Arayüz direnci .25 ile 1 = 1.5J ve J = 2/3 olur. Kübik .5J 3 sıçraması eklenirse 1 = 1.5J + .5J 3 elde
+edilir; polinom kesin artan olduğundan benzersiz pozitif kök J = .5960716379833 olur. Bunlar seçilmiş
+sınır operatörleridir, bilinen noktasal arayüz modelleriyle karşılaştırılabilir.
+[10, 12, 11]
+                                n−1          1
+                    ∆ = ∂r2 +         ∂r + 2 ∆S n−1 , ∆S n−1 Yℓ = −ℓ(ℓ + n − 2)Yℓ .
+                                  r         r
+                                α         α−2
+                             ∆(r Yℓ ) = r     {α(α + n − 2) − ℓ(ℓ + n − 2)}Yℓ .
+Harmonik karakteristik kökler ℓ ve −ℓ − n + 2 değerleridir; tekrarlı köklerde logaritmik çözümler gerekir
+(ör. n = 2, ℓ = 0). Aynı özdeşliği iki kez uygulamak biharmonik kökler ℓ, −ℓ − n + 2, ℓ + 2, −ℓ − n + 4
+verir. Daha genel ∆m için karakteristik çarpanlar 2j, j = 0, . . . , m − 1 kaymalarıyla oluşur. Tekrarlı
+kökler log r kuvvetleri üretir.
+
+                             m−1
+                             Y
+                                   [(α − 2j)(α + n − 2 − 2j) − ℓ(ℓ + n − 2)] = 0.
+                             j=0
+
+
+                                                               20
+Niyazi ÖCAL                                                                                  ONL – Mathematics
+
+
+
+                                          n   ℓ = 0 biharmonik kökler
+                                          2   0, 0, 2, 2
+                                          3   -1, 0, 1, 2
+                                          4   -2, 0, 0, 2
+                                          5   -3, -1, 0, 2
+                                          6   -4, -2, 0, 2
+
+
+
+
+                         n = 4, ℓ = 0 :        f (r) = A + B/r2 + Cr2 + D log r.
+
+
+Kısım IX
+
+Harmonikler, graflar ve spektrum
+31    Fourier ve dağılımsal analiz
+                                             
+                                             −1
+                                                            −1 < x < 0,
+                                      f (x) = 0              x = 0,
+                                             
+                                              2              0 < x < 1.
+                                             
+
+                                                        ∞
+                                           1 6 X sin((2j + 1)πx)
+                                 fper (x) ∼ +                    .
+                                           2 π        2j + 1
+                                                       j=0
+
+Periyodu iki olan genişletmede kosinüs ve sinüse karşı doğrudan integral, sıfır kosinüs katsayıları ve tek
+k için 6/(πk) sinüs katsayıları verir. Sıçramada Fourier serisi atanan merkez değerinden bağımsız olarak
+1/2 ortalamasına yakınsar. ONL sol iz −1, gerçek merkez değeri 0 ve sağ iz 2 değerlerini saklar. Tüm reel
+doğruda periyodik olmayan basamak için dağılımsal türev 3δ0 ; periyodik genişletmede tek tamsayılarda
+negatif işaretli ilave sıçramalar vardır.
+
+
+              2
+
+              1
+       fN
+
+
+
+
+              0
+
+            −1
+
+            −1.2    −1     −0.8 −0.6 −0.4 −0.2               0    0.2      0.4   0.6   0.8     1    1.2
+                                                             x
+                                                     N =3        N = 15
+
+
+                          Şekil 16: Süreksizlik çevresinde Fourier kısmi toplamları.
+
+
+32    Küresel harmonik spektrumları
+                                                                    
+                                                        n+ℓ−1    n+ℓ−3
+                    λℓ = ℓ(ℓ + n − 2),          Mn,ℓ =         −        .
+                                                          ℓ       ℓ−2
+
+
+                                                        21
+Niyazi ÖCAL                                                                                              ONL – Mathematics
+
+
+Çokluk, ℓ dereceli homojen polinomların boyutundan ℓ − 2 derecelilerin boyutunun çıkarılmasıyla gelir
+(harmonik ayrışım). ℓ < 2 için ikinci binom terimi sıfırdır. S 2 üzerinde çokluk 2ℓ+1, S 3 üzerinde (ℓ+1)2
+olur. Bunlar seçilen sürekli genişletmedeki klasik küresel harmoniklerdir; sonlu ONL etiketlerinin zorunlu
+ilave modları değildir.
+
+                                                ℓ       λ3    M3      λ4     M4
+                                                0        0      1      0      1
+                                                1        2      3      3      4
+                                                2        6      5      8      9
+                                                3       12      7     15     16
+                                                4       20      9     24     25
+                                                5       30     11     35     36
+                                                6       42     13     48     49
+
+
+
+
+                40
+       Çokluk
+
+
+
+
+                20
+
+
+                0
+                 −0.5   0   0.5   1       1.5           2    2.5      3     3.5    4   4.5     5   5.5     6   6.5
+                                                                      ℓ
+                                                               M3,ℓ         M4,ℓ
+
+
+                                       Şekil 17: Küresel harmonik çoklukları.
+
+
+33    Ağırlıklı ONL grafı
+                                          
+                                    1 −1 0
+                              L = −1 3 −2 ,                              p(t) = e−tL p(0).
+                                    0 −2 2
+Kenar ağırlıkları
+        √         1 ve 2 seçilir. det(λI −L) karakteristik polinomu λ(λ2 −6λ+6) olur. Böylece özdeğerler
+0, 3 ± 3, rank 2, iz 6 ve determinant 0 olur. Satır ve sütun toplamları sıfırdır; difüzyon kütleyi korur.
+Negatif Laplace operatörünün köşegen dışı elemanları negatif değildir, Markov üretecidir; bağlantılılık
+(1, 1, 1)T /3 yakınsamasını verir. (1, 0, 0)T başlangıcından t = 1 için aşağıdaki değerler yeniden elde
+edilir.
+
+                            p(1) = (0.50876495, 0.28496391, 0.20627114)T .
+
+                                                    1                        2
+                                  −0                           Ω0                      +0
+
+
+                                          Şekil 18: Üç durumlu yol grafı.
+
+
+
+
+                                                               22
+Niyazi ÖCAL                                                                                           ONL – Mathematics
+
+
+
+                   1
+
+       Olasılık
+
+                  0.5
+
+
+
+                   0
+                   −0.5   0    0.5       1     1.5      2        2.5       3    3.5         4   4.5     5    5.5
+                                                                  t
+                                                             −0          Ω0
+                                                             +0
+
+
+                                     Şekil 19: Sol sınır durumundan graf difüzyonu.
+
+
+Kısım X
+
+Sayısal algoritmalar
+34    Düzeltilmiş trapez integrasyonu
+                                                                          
+                                                            N
+                                                            X −1
+                           TN = h  12 (f (a) + f (b)) +           f (xj ) ,   h = (b − a)/N.
+                                                            j=1
+
+Sıfır iç ağ düğümü, iki taraftaki kısıtlamalar kendi uçlarına kadar C 2 olsun. Bileşik trapezi sıfırda bölmek
+hf (0) ağırlığını h(f (0− ) + f (0+ ))/2 ile değiştirir. Dolayısıyla tam düzeltme şöyledir:
+
+                                                     h
+                                  TONL = TN +          {f (−0) + f (+0) − 2f (Ω0 )}.
+                                                     2
+Düzeltme bölünmüş bileşik kuralı tam olarak verdiği için her alt aralığın klasik C 2 trapez hata sınırı O(h2 )
+olur. Düzeltmesiz hata, merkez değeri sınır izleri ortalaması değilse O(h) terimi içerir. Cebirsel olarak
+∂TONL /∂f (Ω0 ) = 0. Kural parçalı trapez integrasyonundan farklı yeni integral ailesi değildir. Genel
+süreksizlik düzeltmeleri de sayısal literatürde vardır.
+[13, 14]
+                          
+                             x
+                          e
+                                        x < 0,
+                   f (x) = 0             x = 0,      I = 4 − e−1 − cos 1 = 3.091818252960418 . . .
+                          
+                           2 + sin x     x > 0,
+                          
+
+
+                                     N       Düzeltmesiz hata            Düzeltilmiş hata
+                                     20      0.149856465915               0.000143534085
+                                     100     0.029994252814             5.7471862 × 10−6
+                                     1000    0.002999942526             5.7474264 × 10−8
+                                     10000   0.000299999425            5.7474288 × 10−10
+
+
+
+
+                                                            23
+Niyazi ÖCAL                                                                                                   ONL – Mathematics
+
+
+
+                    10−1
+
+      Mutlak hata
+                    10−4
+
+
+                    10−7
+
+
+                    10−10
+                                                       102                            103                         104
+                                                                           N
+                                                             Düzeltmesiz       Düzeltilmiş / parçalı
+
+
+                                           Şekil 20: İntegrasyon yakınsaması, log-log eksenler.
+
+
+            Yöntem                                                                                           Mutlak hata
+            Parçalı Gauss–Legendre, toplam 8 düğüm                                                     6.1118666 × 10−10
+            Parçalı Gauss–Legendre, 16 düğüm                                                           4.4408921 × 10−16
+            Parçalı adaptif SciPy quad                                                                 4.4408921 × 10−16
+
+
+
+
+Parçalı trapez ONL kuralıyla tam aynı hataya sahiptir. Yüksek mertebeli Gauss ve adaptif integrasyon bu
+düzgün parçalı örnekte çok daha az düğümle daha yüksek doğruluk verir. İşlem süresi karşılaştırılmamıştır.
+
+
+35    Sayısal hassasiyet ve hesaplama
+
+IEEE 754 işaretli sıfır kayan noktalı değerlerde işaret bilgisi temsil eder; üç ONL etiketi veya Puiseux
+cismini gerçekleştirmez. Gecikmiş gözlem ilkesi bilinçli etiket indirgemesiyle oluşan bilgi kaybını en-
+geller, bütün yuvarlama hatalarını değil. Biçimsel seri işlemlerinde katsayı adedi ve derece büyüyebilir.
+Kesin kesir veya sembolik aritmetik, telafili toplama, aralık aritmetiği ve otomatik türev ilgili karşılaştır-
+malardır. Daha düşük algoritmik karmaşıklık iddiası girdi temsili, maliyet modeli, hata toleransı ve ispat
+veya ölçülmüş deney gerektirir. Bu çalışma seçilen örneklerin doğruluğunu gösterir, genel karmaşıklık
+iyileşmesini değil.
+
+
+Kısım XI
+
+Bilgi teorisi ve kuantum hata düzeltme
+36    Bilgi kapasitesi ve kayıp
+                        X
+     H(p) = −                   pi log2 pi ,   H(.2, .5, .3) = 1.4854752972,           Hmax (On central fiber) = n log2 3.
+                            i
+
+Üç durumun kapasitesi düzgün dağılımda sembol başına 1.5849625007 bittir. Merkezi lifin klasik
+izdüşümü sabittir, entropisi sıfırdır. Bu atanan etiketlerin entropisidir; fiziksel depolama kapasitesi veya
+yeni bilgi yaratımı değildir. Üçlü sembolün sabit uzunluklu ikili kodu iki bit gerektirir; verimli blok
+kodlama log2 3 sınırına yaklaşabilir.
+
+
+
+                                                                    24
+Niyazi ÖCAL                                                                                                   ONL – Mathematics
+
+
+
+
+                                     I(S; Q(Y )) ≤ I(S; Y ),                 R∗ (Y ) ≤ R∗ (Q(Y )).
+Veri işleme eşitsizliği ilk bağıntıyı verir. İkincisi için Q(Y ) tabanlı her karar Y üzerinden de hesaplan-
+abilir; dolayısıyla Y kullanan optimal Bayes riski daha kötü olamaz. Deterministik üç seviyeli nicemleyi-
+cide üç bölgeye ONL adları vermek riski veya karşılıklı bilgiyi değiştirmez. Olası kazanımlar kısıtlı bir
+karşılaştırmaya, değiştirilmiş kararlara, ek veriye veya farklı hesaplama maliyetine göredir.
+[15, 16]
+
+
+37    QEC matematiksel temelleri
+
+                       |0L ⟩ = |0 · · · 0⟩,    |1L ⟩ = |1 · · · 1⟩,        Sj = Zj Zj+1 ,      P Ea† Eb P = cab P.
+Son özdeşlik düzeltilebilir hatalar için Knill–Laflamme koşuludur. Tekrar kodu yalnız bit çevirme hata-
+larına karşı korur; tam hata toleranslı kuantum bellek değildir. Eşzamanlı üniter baz değişimi P ve tüm
+Ea operatörlerini dönüştürürse koşul değişmez. Dolayısıyla yalnız ONL etiketlemesi kuantum kodunu
+iyileştiremez. Burada ONL fiziksel Hilbert uzayında değil, gürültülü klasik stabilizer çıktılarında çalışır.
+[17, 18] Deneysel yüzey kodu çalışması 101 fiziksel kübitli mesafe-yedi bellek, çevrim başına 0.143% ±
+0.003% mantıksal hata ve 2.14 ± 0.02 bastırma katsayısı raporlamıştır. Güncel soft decoding araştırmaları
+mesafe 51'e kadar süperiletken tekrar kodları ve kaynak yükü çalışmalarını içerir; kuantum LDPC kodları
+diğer önemli karşılaştırmadır. Bu yayımlanmış sonuçlar bağlamdır, ONL ölçümü değildir ve aşağıdaki
+sentetik modelle doğrudan sayısal karşılaştırılamaz.
+[19, 20, 21, 22]
+
+
+38    Üç durumlu gözlem ve adaptif kaynak
+                                                                                        
+                                                                                        −0
+                                                                                                  Y < a,
+                            Y = 2S − 1 + σZ,         Z ∼ N (0, 1),           Qa,b (Y ) = Ω0        a ≤ Y ≤ b,
+                                                                                        
+                                                                                         +0        Y > b.
+                                                                                        
+
+                                                                                               σ2      p
+                              Ns = (a + b)/2,        τ = (b − a)/2,              n(p, σ) = −      log     .
+                                                                                               2      1−p
+Son denklemde p = Pr(S = 1) olup simetrik birim ortalamalar ve eşit karar maliyetleri altında optimal
+ikili Bayes sınırıdır. Her [l, u) bölgesi için S = s altında koşullu olasılık Φ((u − (2s − 1))/σ) − Φ((l −
+(2s − 1))/σ) olur. Sonlu etiketli gözlem böylece ikili işarette bulunmayan belirsizlik bilgisini korur. Üç
+etiket klasik nicemleyicidir, üç fiziksel kuantum durumu değildir.
+
+                                              −0                            Ω0                       +0
+
+                      0.4
+           p(y | S)
+
+
+
+
+                      0.2
+
+
+                       0
+                               −3             −2          −1                 0           1            2              3
+                                                                             y
+                                                                  S=0              S=1
+
+                                 Şekil 21: Gauss analog okumasının üç seviyeli nicemlenmesi.
+
+                                                                      25
+Niyazi ÖCAL                                                                                          ONL – Mathematics
+
+
+39    Adaptif çözümleyici ve kesin olabilirlik özyinelemesi
+                                       d (e,f )
+                           Mef = pdH              (1 − pd )d−dH (e,f ) ,      e, f ∈ {0, 1}d .
+Bağımsız bit çevirme olasılığı pd ile wh gizli hata ve gözlenen geçmişin ortak olasılığıdır. w ← wM ile
+ilerletilir, sonra her bileşen koşullu bölge olabilirliğiyle çarpılır. Son ideal sendromda birbirinin tümleyeni
+e, ē örüntüleri kalır. Maksimum sonsal çözümleme daha olası örüntüyü seçer. Her çift ve geçmişte daha
+küçük kütlelerin toplamı kesin Bayes riskini verir.
+                                              XX
+                                       PL =                  min(wh (e), wh (ē)).
+                                                  h {e,ē}
+
+                (a, b)MI = arg max I(S; Qa,b (Y )),                   (a, b)risk = arg min PL (a, b | h).
+                                 a<b                                                   a<b
+
+Kesin karşılaştırma üç kübit, pd = .04, σ = (.55, 1.25, .85) ile üç gürültülü çevrim ve ideal son sendrom-
+dan önce bir ilave bağımsız hata geçişi kullanır. Altı gürültülü stabilizer gözlemi 26 = 64, 36 = 729
+veya 46 = 4096 ayrık geçmiş üretir. MI araması 1001 önsel olasılık ve [−3.5, 3.5] aralığındaki 141 ağ
+noktasından 9870 eşik çifti kullanır. .2 önselinde optimize eşikler aşağıdadır. Risk-adaptif yöntem ilk beş
+gözlemde kalibre simetrik LLR eşikleri kullanır ve son eşik çiftini geçmişe koşullu arar. Bu son aşama
+optimizasyonudur; küresel optimal adaptif politika değildir.
+
+                                              σ              a        b    Ns
+                                              .55      -.15        .35      .10
+                                              1.25     -.45       1.00    .275
+                                              .85      -.25        .65      .20
+
+
+
+
+                                                        w ← wM
+
+
+                                                   p = Pr(S = 1 | h)
+
+
+                                        (a, b) ← arg max I or arg min PL
+
+
+                                              Qa,b (Y ) ∈ {−0, Ω0 , +0}
+
+
+                                                   we ← we Pr(Q | e)
+
+
+                                                    arg max(we , wē )
+
+                                 Şekil 22: Gözlem ve Bayes çözümleme hattı.
+
+p = .2 ve σ = 1.25 iken A, B koşullu bölge olasılık vektörleri olmak üzere I(S; Q) = H((1 − p)A +
+pB) − (1 − p)H(A) − pH(B) entropi hesabı, sıfır eşikli ikili yöntem için 0.166935425 bit, ±.7 simetrik
+üçlü eşikler için 0.204606229 bit ve optimize (−.45, 1) eşikleri için 0.206533855 bit verir. Son iki değerin
+farkı simetrik üçlü sonuca göre yaklaşık yüzde 0.94 olur. Karşılıklı bilgiyi en büyük yapmak genel olarak
+son mantıksal riski en küçük yapmakla eşdeğer değildir.
+
+
+
+
+                                                                 26
+Niyazi ÖCAL                                                                                           ONL – Mathematics
+
+
+40     Yeniden üretilen QEC deneyleri
+
+40.1   Kesin ayrık karşılaştırma ve analog Monte Carlo
+
+                 Çözümleyici                                                     PL (%)      Göreli azalma (%)
+                 İkili                                                    4.64379231                   0.0000
+                 Sabit ham üçlü                                           4.05836404                  12.6067
+                 MI-adaptif üçlü                                          4.01523613                  13.5354
+                 Kalibre LLR üçlü                                         3.92359279                  15.5089
+                 Son aşama risk-adaptif                                   3.90903088                  15.8224
+                 Dört seviye                                              3.87280141                  16.6026
+                 Analog                                                   3.72274840                  19.8339
+
+
+
+
+Tüm ayrık riskler verilen kesin karşılaştırma koduyla yeniden hesaplanmıştır. Optimize ham simetrik eşik
+.4746206833; kalibre LLR yarı genişliği 2.9453854574; dört seviyeli LLR yarı genişliği 2.9182138748
+olur. Bunlar aranan parametreleştirme içindeki sayısal optimumlardır, evrensel optimumlar değildir. Ana-
+log sonuç 300.000 sentetik denemede (tohum 20261202) Rao–Blackwell Monte Carlo tahminidir; olasılık
+cinsinden standart hata .0001277778; yüzde 95 normal aralık [3.697704, 3.747793]%. Ayrık olasılık
+kütlelerinin toplamı kayan nokta hassasiyetinde birdir.
+
+
+                          4.644
+
+                                      4.058       4.015          3.924         3.909         3.873
+                  4                                                                                      3.723
+        PL (%)
+
+
+
+
+                  2
+
+
+
+                  0
+                            d          3             3        R3            k3               R4           g
+                        Har        Raw          MI                       Ris                           alo
+                                                            LL                          LL           An
+
+
+                                      Şekil 23: Kesin ayrık riskler ve analog tahmin.
+
+Son aşama risk-adaptif yöntem ikili çözümlemeye göre hatayı yüzde 15.82, kalibre sabit üçlü çözümlemeye
+göre yüzde 0.371 azaltır. Dört seviyeli ve analog yöntemler daha başarılı kalır. Aynı bölgeler ve Bayes
+güncellemesini kullanan standart üçlü çözümleyici aynı sonucu verir. Orijinal ONL kümesinin gürültü
+üzerinde özsel etkisi yoktur.
+
+
+40.2   Bağımsız 450.000 denemelik tekrar kodu karşılaştırması
+
+Ayrı yeni simülasyon, önceki arşivlenmemiş Monte Carlo değerlerinin yerine geçer. d = 3, 5, 7, sırasıyla
+3, 4, 5 gürültülü çevrim, her biri 150.000 deneme, pd = .03 ve σ = 1/Φ−1 (.9) = .780304146072 kul-
+lanılır; bu tek sendrom ölçümü için yüzde 10 ikili okuma hatası verir. Son sendrom idealdir, son gürültülü
+çevrimden sonra ek fiziksel hata geçişi yoktur. Bütün çözümleyiciler aynı geçmişleri alır. Üçlü eşikler ±.5,
+dört seviyeli eşikler −.5, 0, .5; analog olabilirlik Gauss yoğunluğudur. Bu protokol kesin karşılaştırmadan
+açıkça farklıdır.
+
+
+
+
+                                                            27
+Niyazi ÖCAL                                                                                                ONL – Mathematics
+
+
+
+                                     d    İkili (%)    Üçlü (%)        Dört (%)    Analog (%)
+                                     3   1.874000      1.772667        1.739333       1.503333
+                                     5   0.717333      0.622000        0.582000       0.493333
+                                     7   0.280667      0.210000        0.192667       0.159333
+
+
+
+
+                                 d   İkili eksi üçlü (yp)   95% eşli GA              Göreli azalma
+                                 3              .101333     [.071427,.131240]               5.407%
+                                 5              .095333     [.063679,.126988]              13.290%
+                                 7              .070667     [.047222,.094111]              25.178%
+
+
+
+
+                     100
+      Hata (%)
+
+
+
+
+                 10−0.5
+
+
+
+                                3        3.5       4        4.5          5         5.5      6        6.5           7
+                                                                         d
+                                                                 İkili             Üçlü
+                                                              Dört seviye         Analog
+
+
+                     Şekil 24: Yeni 450.000 deneme karşılaştırması (simüle geçmiş başına mantıksal hata).
+
+Eşleştirilmiş güven aralıkları iki ikili hata göstergesinin farkının örnek varyansı ve normal yaklaşım kul-
+lanılarak hesaplanır. Bunlar çevrim başına donanım mantıksal hata oranı, eşik veya genel Pauli hatası
+sonuçları değildir. Her iki simülasyon ikili çözümlemeye göre kazanım gösterir; eş veri kullanan optimal
+analog çözümlemeye göre değil. Üç durumlu yöntem aynı eşiklere sahip olağan üç seviyeli nicemleyiciyle
+eşdeğerdir.
+
+
+Kısım XII
+
+Teoremler ve ispatlar
+41     Birleştirilmiş teorem ve önerme envanteri
+
+Aşağıda araştırma planındaki 34 matematiksel sonucun çapraz başvuru envanteri bulunur. C gerçekleştir-
+imde kullanılan klasik özdeşlik, M açıkça belirlenmiş ONL modeline ilişkin sonuçtur (kendisi klasik
+sonuçlardan çıkabilir). M dünya literatüründe yenilik iddiası değildir. İspatlar ve hesaplamalar belirtilen
+bölümlerdedir.
+
+          No         Sonuç                                                                                  Böl.       Tür
+                 1   Toplamsal grup engeli                                                                    9        M
+
+
+
+                                                                  28
+Niyazi ÖCAL                                                                                 ONL – Mathematics
+
+
+
+        No    Sonuç                                                                          Böl.   Tür
+         2    Homomorfizma lif kardinalitesi                                                   9    C
+         3    Sıralama tamlığı                                                                11    M
+         4    Klasik korunum                                                                   8    M
+         5    Kalıntı bölüm halkası                                                            8    C
+         6    Cisimde kayıpsız bileşim                                                         9    C
+         7    Gecikmiş gözlem gerekliliği                                                      9    M
+         8    Tersinir kaynak geçişi                                                          13    C
+         9    Kaynak taşıma izometrisi                                                        17    M
+        10    Değerleme özdeşlikleri                                                          12    C
+        11    Göreli Arşimet ölçütü                                                           12    C
+        12    Merkez sayısı                                                                   21    M
+        13    Etkin koordinat dağılımı                                                        21    M
+        14    İzdüşüm lif teoremi                                                             21    M
+        15    Homotetide hacim değerlemesi                                                    12    C
+        16    Açısal iz                                                                       25    C
+        17    Ağırlıklı limit ölçütü                                                          26    C
+        18    Yüksek mertebeli limit aralığı                                                  27    C
+        19    Denge sayımı                                                                    23    M
+        20    Teğet spektrumu                                                                 23    M
+        21    Çekici/itici sayısı                                                             23    M
+        22    Eyer sayısı                                                                     23    M
+        23    Radyal dinamik                                                                  24    M
+        24    Tekil integral yakınsaması                                                      28    C
+        25    Gamma integral formülü                                                          28    C
+        26    Harmonik karakteristik kökler                                                   30    C
+        27    Biharmonik karakteristik kökler                                                 30    C
+        28    Küresel harmonik çoklukları                                                     32    C
+        29    Kontrast rank ve çekirdek                                                       14    C
+        30    Trapez yakınsaması                                                              34    M
+        31    Merkez değeri değişmezliği                                                      34    M
+        32    Bayes bileşimi                                                                  15    C
+        33    Maksimum merkez entropisi                                                       36    M
+        34    Veri işleme ve Bayes sınırı                                                     36    C
+
+
+
+
+Gecikmiş gözlemin gerekliliği için q(ε) = q(2ε) = +0 iken aynı ε çıkarıldığında farklı gözlemler alınır.
+Dolayısıyla q tarafından oluşturulan eşdeğerlik toplamsal kongrüans değildir. Kaynak taşıma izometrisi
+için solda/sağda sırasıyla −1, +1 kaymalarıyla ja (x) = x − a ∓ 1, merkezde sıfır tanımlanır. Fiziksel
+kaynağı a değerinden b değerine ve tüm dal koordinatlarını b − a kadar ötelemek j değerini, dolayısıyla
+|j(x) − j(y)| uzaklığını korur. Bu gerekçeler bölüm ispatlarını tamamlar.
+
+
+Kısım XIII
+
+Etkiler ve bilimsel tartışma
+42    Matematik üzerindeki etkiler
+
+İspatlanan ayrım ayrıntılandırılmış gözlem uzayı ile cisim arasındadır. Köprü reel alt cismi korur ve biçim-
+sel asimptotik veri ekler; merkez etiketleri bu verilerin tümünü tek başına taşımaz. En tutarlı matematiksel
+kullanım tekillik analizinde izleri, yönleri ve biçimsel kalanları indekslemektir. Açısal ve ağırlıklı genişlet-
+meler ayrı modellerdir; sürekli bilgileri yalnız sonlu 3n etiketlerinden çıkarılmamalıdır.
+
+                                                      29
+Niyazi ÖCAL                                                                                     ONL – Mathematics
+
+
+43     Potansiyel teknolojik uygulamalar
+
+Hesaplamalı bilim, mühendislik ve robotik ayrı sol/sağ izleri ve tekillik kartlarını kullanabilir. Klasik
+veya kuantum kontrol elektroniğinde çok seviyeli güvenilirlik nicemlenmesi uygulanabilir. Sembolik veya
+otomatik türev sistemleri izdüşüm öncesi kalan katsayılarını saklayabilir. Bunlar bilinen karşılıkları olan
+potansiyel uygulama yollarıdır. Bu makalede endüstriyel donanım, yapay zekâ modelleri, kriyojenik yük,
+fiziksel dekoherens veya büyük ölçekli kuantum kodu deneyi yoktur. Fiziksel enerji tasarrufu veya fiziksel
+kübit gereksinimi azalması çıkarılamaz.
+
+
+44     Özgünlük, karşılaştırmalar ve sınırlar
+
+     Sonuç                                                  Yorum
+     Reel izdüşümlü üç ayrı etiket                          ONL kavramsal tanımı
+     Toplamsal grup engeli                                  Lif kardinalitesinin doğrudan sonucu
+     Puiseux köprüsü                                        Bilinen sıralı cisim ve kalıntı cebiri
+     Açısal ve ağırlıklı genişletmeler                      Bilinen geometrik açılım yöntemleriyle ilişkili
+     Denge sayıları                                         Seçilmiş kübik vektör alanında ispatlı
+     İntegrasyon kazanımı                                   Parçalı trapezle eşdeğer
+     İkili QEC karşısında kazanım                           Olağan kalibre üçlü çözümlemeyle eşdeğer
+     Bağımsız matematiksel üstünlük                         Gösterilmedi
+
+
+
+
+Başlıca yakın matematik ve QEC yöntemlerinin literatürü kontrol edilmiştir; bu sistematik eksiksiz özgün-
+lük taraması değildir. Gözlem geometrisi, yardımcı cisim ve çözümleyici seçimi açık kalmalıdır. 36 başlıklı
+liste klasik ve genişletilmiş yapıların birlikte bulunmasını gösterir; tek yeni tam sıralı cismin 36 aksiyomu
+sağlamasını değil. 30 kural listesi türetilmiş gerçekler de içerir; bağımsızlık veya minimallik iddiası yoktur.
+
+
+45     Sonuç
+
+Değiştirilmemiş ONL kümesi tutarlı biçimde sıralanabilir ve reel kapalı hesaplama cismine bağlanabilir.
+Bu yaklaşım kalıntı gönderimiyle klasik sonuçları geri verir; gecikmiş gözlem sıfırlanma işaretlerini ve
+mertebelerini ayırır. Seçilen kübik vektör alanında işaret-destek örüntüleri açısal dengelerle tam eşleşir ve
+kapalı form teğet spektrumları elde edilir. Ağırlıklı koordinatlar hesaplanabilir limitler, tekil integral ölçüt-
+leri ve dejenere diferansiyel denklem çözümleri verir. Sayısal çalışmalar belirtilen örnekleri doğrular ve
+üç durumlu ölçüm bilgisinin ikili çözümlemeye göre faydasını niceler; dört seviyeli ve analog karşılaştır-
+malar daha güçlüdür. Bu makale tutarlı bir matematiksel gerçekleştirim ve tekrarlanabilir araştırma temeli
+kaydeder; ONL'nin bilinen matematiğe özsel üstünlüğünün ispatı değildir.
+
+
+Kısım XIV
+
+Matematiksel ekler ve hesaplama
+46     Ek envanteri ve gösterim
+
+
+
+
+                                                       30
+Niyazi ÖCAL                                                                                      ONL – Mathematics
+
+
+
+             Sembol       Anlam
+             O            Orijinal ONL gözlem kümesi
+             K            Reel Puiseux cismi
+             F, m         Sonlu değerleme halkası ve sonsuz küçük ideal
+             q, π, st     Gözlem, izdüşüm, kalıntı
+             ν            En küçük sıfır olmayan üs
+             Ns           Yerel kaynak koordinatı
+             u, r, wi     Yön, yarıçap, ağırlık
+             pd , σ, PL   Veri hatası, okuma ölçeği, mantıksal hata riski
+
+
+
+
+         Ek      İçerik                                                           Konum
+         A       Gösterimler                                                      46
+         B       30 kural                                                         5
+         C       16 analiz başlığı ve ispat                                       6, 9, 11, 12
+         D       20 geometri başlığı                                              7, 10, 12
+         E       İşlem tabloları                                                  9
+         F       Puiseux ve Laurent aritmetiği                                    8, 9, 12
+         G       Kombinatorik türetimler                                          21
+         H       Jacobi matrisi ve özdeğerler                                     23
+         I       Denklem çözümleri                                                24, 29, 30
+         J       Tekil integraller                                                28
+         K       Harmonik ve spektral sonuçlar                                    31–33
+         L       Sayısal hata                                                     27, 34–35
+         M       QEC geçiş modeli                                                 39–40
+         N       Python dosyaları                                                 47
+         O       Ham sayısal özetler                                              results/
+         P       Tekrarlanabilirlik                                               47
+         Q       Parametreler ve tohumlar                                         40, 47
+         R       Literatür karşılaştırması                                        44, 50
+
+
+
+
+47     Ayrı Python kaynakları ve tekrarlanabilirlik
+
+Planlanan yirmi dar kapsamlı modül, bağımsız çalıştırılabilir üç Python dosyasında birleştirilmiştir.
+Makalede matematiksel algoritma ve denklemler vardır, gömülü kaynak kodu yoktur. Ekteki code
+dizinindeki dosyalar dilden bağımsızdır; yorum ve çıktı adları İngilizcedir, iki makale tüm parametreleri
+ve sonuçları kendi dilinde açıklar. Üç dosya bu makale için çalıştırılmıştır. Çıktılar results dizinindedir.
+Önceki arşivlenmemiş simülasyon değerlerinin yerini yeni 450.000 denemelik çalışma alır.
+
+     Dosya                                                       İşlev
+     onl_math_validation.py                                      Sembolik aksiyomlar, integraller, özdeğerler,
+                                                                 sayısal limitler ve denklemler
+     onl_qec_exact_benchmark.py                                  Kesin ayrık riskler, eşik ağı ve 300.000 analog
+                                                                 deneme
+     onl_qec_simulation.py                                       450.000 eşleştirilmiş sentetik deneme
+
+
+
+
+Bağımlılıklar: Python 3, NumPy, SciPy, SymPy, mpmath. QEC tohumu 20261202. Çalıştırma komutları
+için ek requirements ve README dosyalarına bakınız. Kesin ayrık risklerde kayan noktalı olasılık hesabı,
+
+                                                          31
+Niyazi ÖCAL                                                                                ONL – Mathematics
+
+
+aksiyom testinde kesin sembolik polinom aritmetiği kullanılır. Tablolar okunabilirlik için yuvarlanmış,
+ham çıktılar ayrı verilmiştir. İki LaTeX dosyası pdfLaTeX ile derlenir ve şekilleri doğrudan içerir; harici
+grafik gerekmez.
+
+
+Kısım XV
+
+Şekil ve grafik envanteri
+48    Geometrik şekiller
+
+Makalede bulunan şemalar orijinal ONL, köprü mimarisi, sonsuz küçük üçgen ve Pasch örneği, projektif
+çember, iki boyutlu yön etiketleri, üç boyutlu grid, tesseract iskeleti, graf ve QEC gözlem/çözümleyicisini
+kapsar. Diğer önerilen şemalar denklemlerle ifade edilmiş veya bu şekillerde birleştirilmiştir. Dolayısıyla
+önceki 26 şekillik envanter 26 bağımsız çizim olarak tekrar edilmek yerine birleştirilmiştir.
+
+
+49    Sayısal grafikler ve veri kapsamı
+
+Sayısal şekiller kombinatorik büyümeyi, kararlılık sınıflarını, radyal çözümleri, açısal limitleri, limit değer
+fonksiyonlarını, iptali, kesmeli integralleri, ayırıcı yörüngeleri, Fourier kısmi toplamlarını, harmonik çok-
+lukları, graf difüzyonunu, integral yakınsamasını ve iki QEC deneyini gösterir. Diğer planlanan grafik-
+ler tablo veya formülle temsil edilmiştir; ölçüm bulunmayan işlem süresi veya enerji verimliliği grafiği
+üretilmemiştir. Şekiller verilen formüller ve yeniden üretilen deneylere dayalı hesaplamalı gösterimlerdir.
+
+
+Kısım XVI
+
+Kaynakça ve yayın bildirimi
+50    Kaynakça ve araştırma bildirimleri
+
+Veri ve kod. Bütün simülasyonlar sentetiktir; kişisel veya özel donanım verisi kullanılmamıştır. Ayrı kod
+dosyaları ve sayısal çıktı özetleri makaleye eşlik eder.
+Yapay zekâ desteği. Kaynak Sayısı ve ONL kavramları yazar tarafından sunulmuştur. ChatGPT (Ope-
+nAI) biçimsel modelleme, matematiksel türetim, literatür incelemesi, hesaplama, Python kodu, şekiller,
+metin hazırlama, çeviri ve LaTeX düzenlemesine yardımcı olmuştur. Bu taslak gönderimden önce yazarın
+incelemesi ve onayını gerektirir; yapay zekâ ortak yazar değildir.
+Finansman ve çıkar çatışması. Gönderim öncesinde yazar tarafından teyit edilecektir.
+
+
+Kaynakça
+ [1] N. Öcal, How Far Can We Advance in Mathematics and Physics with a New Number Line and a New Element
+     While Preserving Established Scientific Knowledge? (2026), author-supplied manuscript; reported archive
+     identifier https://doi.org/10.5281/zenodo.24746131 (not independently resolved in this preparation).
+ [2] D. Hilbert, Foundations of Geometry, translated by E. J. Townsend, Open Court (1902); https://www.gute
+     nberg.org/ebooks/17384.
+ [3] W. Rudin, Principles of Mathematical Analysis, 3rd ed., McGraw-Hill (1976).
+
+
+                                                      32
+Niyazi ÖCAL                                                                                   ONL – Mathematics
+
+
+ [4] J. R. Munkres, Topology, 2nd ed., Prentice Hall (2000).
+ [5] J. Bochnak, M. Coste and M.-F. Roy, Real Algebraic Geometry, Springer (1998), https://doi.org/10.100
+     7/978-3-662-03718-8.
+ [6] E. Artin, Algebraic Numbers and Algebraic Functions, Gordon and Breach (1967); Newton–Puiseux series
+     background.
+ [7] IEEE, IEEE Standard for Floating-Point Arithmetic, IEEE Std 754-2019 (2019), https://doi.org/10.110
+     9/IEEESTD.2019.8766229.
+ [8] A. G. Baydin, B. A. Pearlmutter, A. A. Radul and J. M. Siskind, Automatic differentiation in machine learning:
+     a survey, JMLR 18 (2018), 1–43. https://arxiv.org/abs/1502.05767.
+ [9] H. Jardón-Kojakhmetov and C. Kuehn, A survey on the blow-up method for fast-slow systems, (2021), https:
+     //arxiv.org/abs/1901.01402.
+[10] L. C. Evans, Partial Differential Equations, 2nd ed., AMS (2010).
+[11] P. Kuchment, Quantum graphs: an introduction and a brief survey (2008), https://arxiv.org/abs/0802
+     .3442.
+[12] A. Mostafazadeh, Nonlinear scattering and its transfer matrix formulation in one dimension, Eur. Phys. J. Plus
+     134 (2019), https://arxiv.org/abs/1806.02610.
+[13] S. Mahata, S. Rathan, J. Ruiz-Álvarez and D. F. Yáñez, A general correction for numerical integration rules
+     over piece-wise continuous functions (2025), https://arxiv.org/abs/2501.14608.
+[14] R. L. Burden and J. D. Faires, Numerical Analysis, 9th ed., Brooks/Cole (2011).
+[15] C. E. Shannon, A mathematical theory of communication, Bell Syst. Tech. J. 27 (1948), 379–423, 623–656.
+[16] T. M. Cover and J. A. Thomas, Elements of Information Theory, 2nd ed., Wiley (2006).
+[17] E. Knill and R. Laflamme, Theory of quantum error-correcting codes, Phys. Rev. A 55 (1997), 900, https:
+     //doi.org/10.1103/PhysRevA.55.900.
+[18] M. A. Nielsen and I. L. Chuang, Quantum Computation and Quantum Information, 10th anniversary ed., Cam-
+     bridge University Press (2010).
+[19] R. Acharya et al., Quantum error correction below the surface code threshold, Nature 638 (2025), 920–926,
+     https://doi.org/10.1038/s41586-024-08449-y.
+[20] M. D. Hanisch, B. Hetényi and J. R. Wootton, Soft information decoding with superconducting qubits (2026),
+     https://doi.org/10.1103/y9fh-4x6n; https://arxiv.org/abs/2411.16228.
+[21] Reducing quantum error correction overhead using soft information (2026), https://doi.org/10.1088/20
+     58-9565/ae4e55; https://arxiv.org/abs/2504.03504.
+[22] S. Bravyi et al., High-threshold and low-overhead fault-tolerant quantum memory, Nature 627 (2024), 778–782,
+     https://doi.org/10.1038/s41586-024-07107-7.
+[23] P. Virtanen et al., SciPy 1.0: fundamental algorithms for scientific computing in Python, Nature Methods 17
+     (2020), 261–272, https://doi.org/10.1038/s41592-019-0686-2.
+[24] C. R. Harris et al., Array programming with NumPy, Nature 585 (2020), 357–362, https://doi.org/10.1
+     038/s41586-020-2649-2.
+
+
+
+
+                                                        33
+

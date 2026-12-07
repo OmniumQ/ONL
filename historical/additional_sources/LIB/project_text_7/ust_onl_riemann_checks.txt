@@ -1,0 +1,54 @@
+"""Reproducible math checks, NOT a proof of the Riemann hypothesis.
+UST constants are stipulated, xi/theta identities are classical.
+"""
+import json,csv,math,mpmath as mp,numpy as np
+from pathlib import Path
+out=Path('/mnt/data/UST_ONL_RIEMANN_2026');mp.mp.dps=65
+alpha=mp.mpf('0.0072973525693');N=(3-mp.sqrt(3))/2-alpha/17; C=1-N; T=mp.exp(-2*mp.pi*N*C)
+lam=mp.sqrt(N*N+C*C);tau=mp.pi/lam;Pmax=4*(N*C)**2/(N*N+C*C)**2
+
+def q_mellin(s,m=8):
+    return mp.fsum([(mp.pi*n*n)**(-s/2)*mp.gammainc(s/2,mp.pi*n*n,mp.inf) for n in range(1,m+1)])
+def xi_onl(s,m=8):
+    return mp.mpf('0.5')+s*(s-1)/2*(q_mellin(s,m)+q_mellin(1-s,m))
+def xi_direct(s):
+    return s*(s-1)/2 * mp.power(mp.pi,-s/2)*mp.gamma(s/2)*mp.zeta(s)
+rows=[]
+for t in [0,1,5,10,14,14.134725141734693790457251983562,21.022039638771554992628479593896,25.010857580145688763213790992563,30.424876125859513210311897530584]:
+    s=mp.mpf('0.5')+1j*mp.mpf(str(t)); val=xi_onl(s); direct=xi_direct(s)
+    q=q_mellin(s); rows.append(dict(t=str(t),xi_onl_re=mp.nstr(mp.re(val),20),xi_onl_im=mp.nstr(mp.im(val),8),xi_direct_re=mp.nstr(mp.re(direct),20),abs_xi_diff=mp.nstr(abs(val-direct),7),onl_q_re=mp.nstr(mp.re(q),18),onl_q_im=mp.nstr(mp.im(q),18)))
+zeros=[]
+for k in range(1,11):
+    t=mp.im(mp.zetazero(k));s=mp.mpf('0.5')+1j*t; zeros.append(dict(k=k,t=mp.nstr(t,24),xi_abs=mp.nstr(abs(xi_onl(s)),7),xi_direct_abs=mp.nstr(abs(xi_direct(s)),7),channel_balance=mp.nstr(abs(mp.re(q_mellin(s))-1/(2*(t*t+mp.mpf('0.25')))),7)))
+L=np.zeros((17,17))
+for j in range(17):
+ L[j,j]=2;L[j,(j-1)%17]-=1;L[j,(j+1)%17]-=1
+e=np.linalg.eigvalsh(L)
+A=np.array([[0,float(N),0],[float(N),0,float(C)],[0,float(C),0]])
+heig=np.linalg.eigvalsh(A)
+toy_zero_off= [str(mp.mpf('0.5')-mp.mpf('0.2')),str(mp.mpf('0.5')+mp.mpf('0.2'))]
+res={'UST_constants':{'Nb':mp.nstr(N,20),'Ccb':mp.nstr(C,20),'TOm':mp.nstr(T,20),'TOm_squared_if_amplitude':mp.nstr(T*T,20)},'channel_H3_eigenvalues':heig.tolist(),'channel_lambda':mp.nstr(lam,20),'max_Q_to_C_probability':mp.nstr(Pmax,20),'time_max_transfer_dimensionless':mp.nstr(tau,20),'P_O_at_max_transfer':mp.nstr(0,1),'cycle_L17_eigenvalues':e.tolist(),'cycle_trace':float(np.trace(L)),'cycle_trace_square':float(np.trace(L@L)),'xi_sample_rows':rows,'first_ten_zeta_zeros':zeros,'toy_reflection_symmetric_offline_zeros':toy_zero_off}
+(out/'results.json').write_text(json.dumps(res,indent=2,ensure_ascii=False),encoding='utf-8')
+for name,arr in [('xi_samples.csv',rows),('first_ten_zeros.csv',zeros)]:
+ with (out/name).open('w',newline='',encoding='utf8') as f:
+  wr=csv.DictWriter(f,arr[0].keys());wr.writeheader();wr.writerows(arr)
+print(json.dumps({k:v for k,v in res.items() if k not in ('cycle_L17_eigenvalues','xi_sample_rows','first_ten_zeta_zeros')},indent=2))
+print('xi at t=0, first zero:',rows[0],zeros[0]);print('max_error:',max(mp.mpf(r['abs_xi_diff']) for r in rows))
+# Nonlinear reversible channel propagation: conditional Kerr-type extension of the 3-state ONL Hamiltonian.
+from scipy.integrate import solve_ivp
+h3=A.copy()
+nonlinear=[]
+for chi in [0.,0.2,1.,3.]:
+ def rhs(t,y):
+  psi=y[:3]+1j*y[3:]
+  d=-1j*(h3@psi+chi*np.abs(psi)**2*psi)
+  return np.r_[d.real,d.imag]
+ init=np.r_[np.array([1.,0.,0.]),np.zeros(3)]
+ sol=solve_ivp(rhs,(0,float(tau)),init,rtol=2e-11,atol=2e-13)
+ ps=sol.y[:3,-1]+1j*sol.y[3:,-1]
+ nonlinear.append({'chi':chi,'P_Q':abs(ps[0])**2,'P_O':abs(ps[1])**2,'P_C':abs(ps[2])**2,'norm_error':abs(np.vdot(ps,ps)-1)})
+res['nonlinear_channel_toy']=nonlinear
+(out/'results.json').write_text(json.dumps(res,indent=2,ensure_ascii=False),encoding='utf-8')
+with (out/'channel_nonlinear.csv').open('w',newline='',encoding='utf8') as f:
+ w=csv.DictWriter(f,nonlinear[0].keys());w.writeheader();w.writerows(nonlinear)
+print('NONLINEAR',json.dumps(nonlinear,indent=2))

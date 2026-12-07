@@ -1,0 +1,16 @@
+case,n,m,width,max_table_rows,factor_products,support_size,rank_difference,analytic_match
+chain,20,18,2,4,286,19,1,True
+chain,50,48,2,4,766,49,1,True
+chain,100,98,2,4,1566,99,1,True
+chain,200,198,2,4,3166,199,1,True
+chain,500,498,2,4,7966,499,1,True
+xor-0,11,40,3,8,734,6,1,True
+xor-1,11,40,3,8,734,5,0,True
+xor-0,21,80,3,8,1534,11,1,True
+xor-1,21,80,3,8,1534,10,0,True
+xor-0,51,200,3,8,3934,26,1,True
+xor-1,51,200,3,8,3934,25,0,True
+xor-0,101,400,3,8,7934,51,1,True
+xor-1,101,400,3,8,7934,50,0,True
+xor-0,201,800,3,8,15934,101,1,True
+xor-1,201,800,3,8,15934,100,0,True

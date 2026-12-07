@@ -1,0 +1,78 @@
+[
+  {
+    "group": "ONL_DENEY1",
+    "script": "experiment.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1",
+    "script": "combined.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "script": "compute.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "script": "extended.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "script": "test.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R5",
+    "script": "calculate.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R6",
+    "script": "calc.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R7",
+    "script": "calc.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R7",
+    "script": "check.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R9",
+    "script": "test.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R10",
+    "script": "test.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1/math100",
+    "script": "check.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1/gr200",
+    "script": "compute.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1/gr200",
+    "script": "audit.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1/qft200",
+    "script": "calculate.py",
+    "exit": 0
+  }
+]
+CSV 58 identical 57

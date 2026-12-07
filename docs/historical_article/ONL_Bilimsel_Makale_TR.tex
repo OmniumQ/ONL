@@ -1,0 +1,582 @@
+% !TeX program = xelatex
+% XeLaTeX ile iki kez derleyiniz. Harici görsel veya kaynakça dosyası gerekmez.
+\documentclass[12pt,a4paper]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\usepackage[turkish]{babel}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage{microtype}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={Gerçekliğin Matematiksel Yapısını Yeniden Düşünmek: Omnium Sayı Doğrusu},pdfauthor={Niyazi ÖCAL},pdfsubject={ONL dinamik kaynak matematiği}}
+\pagestyle{empty}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{3pt plus 1pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\linespread{1.04}
+\newcommand{\secpage}[1]{\clearpage\section{#1}}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\N}{\mathbb N}\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}
+\newcommand{\HH}{\mathcal H}\newcommand{\SSS}{\mathscr{S}}\newcommand{\norm}[1]{\left\lVert #1\right\rVert}\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\usepackage{mathrsfs}
+\DeclareMathOperator{\Tr}{Tr}\DeclareMathOperator{\ran}{ran}\DeclareMathOperator{\rank}{rank}\DeclareMathOperator{\diag}{diag}
+\newtheorem{theorem}{Teorem}
+\newtheorem{proposition}{Önerme}
+\renewcommand{\proofname}{İspat}
+\renewcommand{\abstractname}{Özet}
+\renewcommand{\refname}{Kaynakça}
+\begin{document}
+\shorthandoff{=}
+\renewcommand{\refname}{Kaynakça}
+\begin{center}
+{\LARGE\bfseries Gerçekliğin Matematiksel Yapısını Yeniden Düşünmek:\\[3pt] Sıfıra Bölünme Probleminden Omnium Sayı Doğrusuna\par}
+\vspace{7pt}
+{\large Mevcut Bilimsel Paradigmaların Korunması ve Dinamik Kaynak Matematiği, Kuantumsal Cebir, Topoloji ve Geometri ile Genişletilmesi Üzerine Bir Araştırma\par}
+\vspace{13pt}
+{\large Niyazi ÖCAL\par}
+\vspace{3pt}
+Bilgisayar Programcısı ve Bağımsız Araştırmacı\\
+Ankara, Türkiye\\
+\href{https://orcid.org/0009-0003-6379-1479}{ORCID: 0009-0003-6379-1479}\\
+\href{mailto:info@fromhomosapienstohomodata.com}{info@fromhomosapienstohomodata.com}\\[4pt]
+7 Aralık 2026
+\end{center}
+\begin{abstract}
+Matematik ve fizik, gözlemlediğimiz gerçekliği anlamamızda birbirinden ayrı düşünülemeyecek iki temel bilim alanıdır. Bu çalışmanın amacı, mevcut bilimsel bilgileri ve geçerli matematiksel yapıları koruyarak sayıların yön, mertebe, içsel durum ve kaynak bilgisini daha kapsamlı bir hesaplama çerçevesine dahil etmenin mümkün olup olmadığını araştırmaktır. Omnium Sayı Doğrusu (Omnium Number Line, ONL), bir bilişimcinin sıfıra bölünme problemi üzerine uzun yıllara yayılan sorgulamalarından doğmuştur. Çerçevenin merkezinde, bütün kabul edilebilir sayı sistemleri ve değerlerini kapsayabilen sınırsız Kaynak Sayısı fikri, tek geometrik merkez, yönlü içsel durumlar ve ihtiyaca göre etkinleştirilen matematiksel kaynaklar bulunmaktadır. ONL'nin cebirsel, topolojik, geometrik, doğrusal ve doğrusal olmayan, klasik ve kuantumsal gerçekleştirimleri ortak bir araştırma programı olarak ele alınmaktadır. Kare-sıfır cebirinin operatör genişletmesi, hareketli geometrik bağlantılar, kaynak kesme ve seçme yasaları, pozitif kısıt operatörleri, etkileşim artığının kesin ayrışımı ve hata sertifikaları incelenmektedir. Genel görelilik, kuantum alan teorisi ve hesaplama karmaşıklığı bu yapının test alanlarıdır. Elde edilen sonuçlar ONL'nin matematiksel mimarisinde belirgin bir ilerleme sağlandığını ve fiziksel hesaplamalara uygulanabilecek tutarlı araçlar geliştirildiğini göstermektedir. Buna karşılık bağımsız bilimsel özgünlük, genel performans üstünlüğü, yeni fizik yasaları ve açık problemler için kesin çözümler henüz gösterilmiş değildir. Çalışma, yeni bir matematiksel araştırma yönü olarak bağımsız denetime, karşı örneklere ve geliştirmeye açıktır.
+\end{abstract}
+\noindent\textbf{Anahtar kelimeler:} ONL, Kaynak Sayısı, yönlü sıfır, sonsuzluk, kuantumsal cebir, dinamik kaynak seçimi, topoloji, geometri, operatör matematiği, sertifikalı hesaplama.
+
+\secpage{Giriş: Gerçeğin peşinde ilerlemek}
+İnsanlığın temel bilimler aracılığıyla sürdürdüğü en önemli uğraşlardan biri, içerisinde bulunduğumuz gerçekliği mümkün olduğunca doğru anlamaktır. Sayılar, ölçüler, geometriler ve fiziksel denklemler yalnızca birer gösterim aracı değildir; gözlemler arasında matematiksel ilişkiler kurmamızı, deneylerin sonuçlarını karşılaştırmamızı ve henüz gözlemleyemediğimiz süreçler hakkında sınanabilir öngörüler oluşturmamızı sağlar.
+
+Bir matematiksel formülün, sembolik bir yapı olmasının ötesinde doğanın davranışlarıyla uyumlu sonuçlar üretebilmesi temel bilimlerin en dikkat çekici özelliklerinden biridir. Newton mekaniği, Maxwell denklemleri, genel görelilik ve kuantum teorisi bunun güçlü örnekleridir. Ancak gerçekliğin bugün matematiksel araçlarımızla ifade edebildiğimiz kısmı ile gerçekliğin bütünü arasındaki ilişkinin tamamlanıp tamamlanmadığı sorusu araştırılmaya devam etmektedir.
+
+Öklid dışı geometrilerin geliştirilmesi Öklid geometrisini, kompleks sayıların kullanılması reel aritmetiği, genel göreliliğin ortaya çıkması Newton mekaniğinin uygun sınırdaki geçerliliğini ortadan kaldırmamıştır. Bilimsel ilerleme, mevcut teorilerin hangi koşullarda geçerli olduğunu belirleyerek daha geniş yapılara ulaşmayı gerektirir. ONL'nin geliştirilme amacı da budur: insanlığın oluşturduğu bilimsel birikimin üzerine yeni bir matematiksel yapı ekleyebilmek.
+
+Bugün kullandığımız matematik yalnızca Boole cebirinden veya Öklid geometrisinden ibaret değildir. Değişmeli olmayan cebirler, kuantum mantığı, topoloji, Riemann geometrisi, fonksiyonel analiz, sonsuz boyutlu uzaylar ve farklı hesaplama modelleri zaten gelişmiş araştırma alanlarıdır. ONL'nin araştırma sorusu, bu araçların varlığını sorgulamak değil, onların birbirinden ayrılmadan, anlık matematiksel ihtiyaçlara göre değişen ortak bir kaynak mimarisi içerisinde nasıl çalışabileceğidir.
+
+Bu bağlamda genel görelilik, kuantum alan teorisi, kuantum hata düzeltme ve hesaplama karmaşıklığı ONL'nin varlık nedeni değil, matematiksel yeterliliğinin sınanabileceği alanlardır. Bir açık problemi yalnızca farklı sembollerle ifade etmek matematiksel çözüm sayılmaz. Bunun yerine yeni yapının sağladığı bir teorem, daha güçlü bir hata garantisi, daha kapsamlı bir temsil veya gerçekten ölçülebilir bir hesaplama kazanımı gösterilmelidir.
+
+Araştırmamın temel sorusu şudur: Mevcut bilimsel bilgileri korurken, sayıların yapısını, geometrik ilişkilerini ve hesaplama sırasında ihtiyaç duyulan matematiksel kaynakları daha bütünlüklü bir sistem içerisinde ifade edebilir miyiz? Böyle bir sistem gerçekliği anlama biçimimize, mevcut bilimsel çalışmalara ve henüz sorulmamış yeni sorulara katkıda bulunabilir mi?
+
+\secpage{ONL'nin doğuşu ve araştırma motivasyonu}
+1989 yılında ilk bilgisayarımla tanıştım. Pascal, COBOL, GW-BASIC ve QBasic ile başlayan programlama ilgim, 1996 yılından itibaren profesyonel bilişim çalışmalarına dönüştü. Yazılım, sistem teknolojileri, kurumsal bilişim altyapıları, bilgi güvenliği ve bilimsel hesaplama alanlarındaki çalışmalarım sırasında sayıların bilgisayarlar tarafından nasıl temsil edildiği ve matematiksel işlemlerin hangi koşullarda geçerli olduğu üzerine düşünmeye başladım.
+
+Bilişim alanında sık karşılaşılan sıfıra bölünme hatası, bu araştırmanın başlangıç noktalarından biri oldu. Standart bir cisimde $a\ne0$ için $a/0=b$ kabul edilirse $a=0b=0$ çelişkisi ortaya çıkar. Dolayısıyla sıfıra bölme yasağının mevcut aritmetik içinde sağlam bir matematiksel temeli vardır. ONL bu kuralı kaldırmak amacıyla geliştirilmemiştir.
+
+Asıl ilgilendiğim husus, sıfırın sayısal değer olarak rolü ile sıfır noktasına ilişkin yön, ölçek, mertebe ve kaynak bilgisinin nasıl temsil edildiği arasındaki ayrımdı. Örneğin
+\[
+\lim_{\varepsilon\to0^+}\varepsilon=\lim_{\varepsilon\to0^+}(-\varepsilon)=0
+\]
+ifadesi iki farklı yaklaşımı aynı skaler sonuçta birleştirir. Standart analiz yaklaşım yönlerini ayrıca tanımlayabilir; burada sorgulanan, bu bilgilerin hesaplamanın bütün aşamalarında içsel bir kaynak durumu olarak korunabilmesidir.
+
+Benzer şekilde $\varepsilon^p$ ve $\varepsilon^q$ için $p,q>0$ olduğunda her ikisi de sıfıra yaklaşır; fakat $p\ne q$ ise yaklaşım mertebeleri farklıdır. Hangi bilginin kaybolduğu, hangi bilginin korunması gerektiği ve bu ayrımın daha sonra yapılacak işlemleri nasıl etkilediği zamanla araştırmamın temel problemlerinden biri haline geldi.
+
+Yıllar içerisinde sayı doğrusunun yapısı, sayı sistemleri, sonsuzluk, projektif ve topolojik temsiller, uzay-zaman, madde, enerji ve kuantumsal sistemler üzerine araştırmalar yaptım. Çok sayıda yanlış varsayım, geçersiz çıkarım ve terk edilmesi gereken modelle karşılaştım. Buna karşılık yeni matematiksel sorular ortaya çıkaran sonuçlar da elde ettim. Bu süreçte benim için önemli olan belirli bir hipotezi her koşulda savunmak değil, doğru olanı araştırmaktı.
+
+İlk ONL ve Omnium makalesi 2 Aralık 2026 tarihinde oluşturuldu \cite{onlfirst}. Sonraki çalışmalar tek merkezli kaynak matematiği, bağımsız cebirsel ve geometrik modeller, adaptif kaynak seçimi ve kuantumsal operatörlere doğru genişledi \cite{mono,finalx,combined}. ONL'nin bugünkü hali tamamlanmış bir teori değil, yıllara yayılan merakın ve son dönemde sistematik biçimde belgelenen araştırmaların sonucudur.
+
+\secpage{Kaynak Sayısı ve dinamik kaynak ilkesi}
+Kaynak Sayısı (Source Number), ONL'nin kurucu kavramıdır. İlk araştırmalarda bir sayının yerel referans olarak seçilebilmesi ve matematiksel değerlerin ortaya çıkabileceği kaynak düşüncesi üzerinde durulmuştur. Güncel tanımda Kaynak Sayısı yalnızca doğal sayılara veya reel sayılara bağlı değildir; kabul edilebilir tüm sayı sistemlerini ve değerlerini kapsayan sınırsız bir matematiksel kaynak olarak düşünülmektedir.
+
+Doğal, tam, rasyonel, reel, kompleks sayılar ile kuaterniyonlar gibi farklı sayı sistemlerinin işlemleri aynı olmak zorunda değildir. Bu nedenle kaynak için türlendirilmiş bir gerçekleştirim kullanılabilir:
+\begin{equation}
+\SSS_{\Omega_0}=\bigsqcup_{\tau\in\mathcal T}\{\tau\}\times K_\tau .
+\end{equation}
+$\mathcal T$ izinli matematiksel türler ailesi, $K_\tau$ ilgili türün değer kümesidir. Bu model, sayı türlerinin farklı işlem yasalarını birbirine zorla eşitlemez. Bütün olası matematiksel yapılar söz konusu olduğunda uygun küme veya sınıf çerçevesi ayrıca belirtilmelidir.
+
+$1,2,3,\ldots,n$ yazımında $n$ seçilmiş bir üst indeks olabilir. $n\to\infty$ ifadesi üst sınırın kaldırılmasıdır; standart doğal sayı aritmetiğinde $n=\infty$ eşitliği değildir. ONL'deki sınırsızlık, kaynağın herhangi bir sabit sonlu üst sınırla tanımlanmamasıdır. Kaynak Sayısı fikrinin özü, bu sınırsız kapsamın içinden yalnızca hesaplamanın ihtiyaç duyduğu değerin, türün ve temsilin alınmasıdır.
+
+\begin{equation}
+\boxed{S_t=\mathcal D_{\Omega_0}(\Psi_t,\mathcal P_t,g_t,\nabla_t,\varepsilon)}
+\end{equation}
+Burada $\Psi_t$ anlık durum, $\mathcal P_t$ işlem, $g_t$ etkin geometri, $\nabla_t$ bağlantı ve $\varepsilon$ izin verilen hata düzeyidir. $\mathcal D_{\Omega_0}$ genel kaynak seçim operatörü için önerilen notasyondur. Kullanılmayan değerler silinmez veya yok edilmez; kaynakta kalır:
+\begin{equation}
+\SSS_{\mathrm{pasif}}(t)=\SSS_{\Omega_0}\setminus S_t,\qquad
+\SSS_{\Omega_0}=S_t\sqcup\SSS_{\mathrm{pasif}}(t).
+\end{equation}
+Bu ayrım, sayı türü, sayısal hassasiyet, geometrik boyut, tensör mertebesi ve temsil biçimi için de kullanılabilir. Örneğin bir işlem tam sayı aritmetiği gerektirirken sonraki işlem kompleks genlik veya cebirsel sayı gerektirebilir.
+
+Bununla birlikte sonsuz bir matematiksel kaynağın tanımlanması, kaynak içindeki bütün değerlerin etkin biçimde hesaplanabilir olduğu anlamına gelmez. Kaynaktan seçim için gerçek bir algoritma, uygun temsil ve doğruluk koşulları gereklidir. Genel kaynak seçim yasası açık araştırma problemidir; bu makalede belirli sınıflar için kanıtlanabilir seçim kuralları verilmektedir.
+
+\secpage{Omnium Sayı Doğrusu ve tek geometrik merkez}
+ONL'nin ilk gösterimi, reel sayı doğrusunu yön ve içsel durum bilgisiyle genişletmektedir:
+\begin{equation}
+\boxed{\mathbb O=\R^-\sqcup\{-0\}\sqcup\{\Omega_0\}\sqcup\{+0\}\sqcup\R^+ .}
+\end{equation}
+Burada $\R^-=(-\infty,0)$ ve $\R^+=(0,\infty)$ olarak alınmaktadır. Ayrık birleşim gösterimi farklı durum etiketlerini tanımlar; birbirinden bağımsız üç geometrik merkez anlamına gelmez. Güncel ONL'de tek geometrik merkez $\Omega_0$'dır. $-0$ ve $+0$ aynı merkezin yönlü içsel durumlarıdır.
+
+Klasik reel sayı doğrusu ile ilişkiyi şu izdüşüm verir:
+\begin{equation}
+\pi(x)=x\quad (x\ne0),\qquad \pi(-0)=\pi(\Omega_0)=\pi(+0)=0.
+\end{equation}
+Geometrik konum ile içsel durumun ayrılması temel bir kurucu ilkedir. Bir gerçekleştirimde merkez içsel lifi $E$ vektör uzayı olabilir. Yönlü durumlar $e_-$ ve $e_+$ ile gösterilirken klasik izdüşümleri aynı orijindir.
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=0.94]
+\draw[<->,thick] (-6,0)--(6,0);
+\foreach \x in {-5,-4,-3,-2,-1,1,2,3,4,5}{\draw (\x,.11)--(\x,-.11) node[below=3pt] {$\x$};}
+\fill (0,0) circle(2.5pt) node[above=5pt] {$0$};
+\node[anchor=west] at (-5.9,0.55) {Klasik reel sayı doğrusu};
+\draw[<->,thick] (-6,-1.6)--(6,-1.6);
+\fill (0,-1.6) circle(3pt) node[above=4pt] {$\Omega_0$};
+\draw[->] (0,-1.7) to[out=-155,in=90] (-2,-2.65) node[below] {$-0\;(e_-)$};
+\draw[->] (0,-1.7) to[out=-25,in=90] (2,-2.65) node[below] {$+0\;(e_+)$};
+\draw[dashed] (0,-.22)--(0,-1.28) node[midway,right] {$\pi$};
+\node[anchor=west] at (-5.9,-1.05) {ONL sayı doğrusu};
+
+\end{tikzpicture}
+\end{center}
+\noindent\textit{Şekil 1.} Klasik sayı doğrusu ve ONL'nin tek merkezli yön ayrımının şematik karşılaştırması.
+
+Yerel kaynak veya referans $a$ seçildiğinde $x\mapsto 1/(x-a)$ projektif kartı, reel projektif doğru üzerinde $a$ noktasını sonsuzluk noktasına taşır. Bu, standart bir projektif dönüşümdür; klasik aritmetikte $1/0$ işlemini tanımlamaz. $x=\tan(\theta/2)$ kartı ise uygun tek noktalı kompaktlaştırma altında doğrusal ekseni çembersel olarak temsil eder. ONL'nin kaynak fikri bu tür dönüşümleri anlık koşullara göre seçilebilen matematiksel araçlar olarak kullanmaktadır.
+
+\secpage{Aday aksiyomlar ve klasik matematiğin korunması}
+ONL için önceki bağımsız matematik araştırmalarında geliştirilen aday ilkeler aşağıda birlikte ifade edilmektedir \cite{mono}. Bunlar farklı gerçekleştirime ait koşulların tek bir cebire ayrım gözetmeden dayatılması değildir. Bağımsızlığı ve minimal oluşu henüz kanıtlanmış eksiksiz bir aksiyom sistemi olarak değerlendirilmemelidir.
+
+\noindent\textbf{(1)--(4) Kaynak ve içsel yapı.} Tek geometrik kaynak merkezi $\Omega_0$ bulunur. Merkezde yönlü durumlar ayırt edilebilir; içsel çoğulluk mümkündür. Doğrusal bir içsel lif seçildiğinde bu durumların lineer birleşimleri tanımlanabilir. Fiziksel kuantum süperpozisyonu yorumu için ayrıca uygun kuantum modeli gerekir.
+
+\noindent\textbf{(5)--(7) Klasik izdüşüm, cebir ve terslenebilirlik.} Seçilmiş klasik alt katman kendi işlem yasalarını korur. Genişletilmiş cebir kendi tanımlı işlemleri altında kapalı olmalıdır. Ters işlem yalnızca ilgili yapıda gerçekten terslenebilir elemanlar için uygulanır.
+
+\noindent\textbf{(8)--(11) Boyut, tamlık ve dinamizm.} Geometrik boyut, içsel lif boyutu ve etkin hesaplama rankı birbirinden ayrıdır. Sonlu ve uygun sonsuz boyutlu gerçekleştirimlere izin verilir. Analitik gerekliliklere göre Banach veya Hilbert tamlığı sağlanır. Yön, koordinat ve etkin kaynak seçimi zaman, durum veya problem bağlamıyla değişebilir.
+
+\noindent\textbf{(12)--(15) Ölçü ve operatör ilkeleri.} Olasılık yorumunda normalizasyon korunur. Sınırsız operatörlerin tanım bölgeleri belirtilir. Kapalı, doğrusal, öz-eşlenik kuantum modellerinde üniter evrim geçerlidir. Ortogonal projektörlerle etkin ve pasif bileşenler ayrılabilir:
+\begin{equation}
+P^2=P=P^*,\quad Q=I-P,\quad PQ=QP=0.
+\end{equation}
+\noindent\textbf{(16)--(17) Dönüşüm uyumu ve klasik tutarlılık.} Kart geçişlerinin ve hareketli koordinatların bağlantı terimleri korunur. Uygun klasik alt yapılara dönüldüğünde mevcut matematiksel sonuçlar geri elde edilmelidir.
+
+Örneğin $X=\R^d$, içsel lif $E=\C^r$, skaler izdüşüme sahip $\C\oplus E$ cebiri, normalize ölçü ve sınırlı öz-eşlenik operatör ile bu ilkelerin bir kısmı aynı matematiksel model içerisinde gerçekleştirilebilir. Hareketli bir üniter $U(t)$ altında $P(t)=U(t)P_0U(t)^*$ seçimi dinamik projektör yapısını sağlar.
+
+Bu örnekler belirli gerçekleştirimin iç tutarlılığını gösterir. ONL'nin tüm olası sayı sistemlerini, geometrilerini ve dinamiklerini kapsayan tek bir modelin varlığına ilişkin genel ispat değildir. Aksiyomların hangi alt kümelerinin hangi teoremler için gerekli olduğu ayrıca araştırılmalıdır.
+
+\secpage{Yön, mertebe ve kaynak cebiri}
+ONL'nin matematiksel motivasyonlarından biri, bir izdüşümle kaybolabilecek yaklaşım bilgisini gerektiği sürece taşımaktır. Puiseux ve değerleme temsillerinde örneğin
+\begin{equation}
+x(\varepsilon)=a_0+a_1\varepsilon^{r_1}+a_2\varepsilon^{r_2}+\cdots,\qquad 0<r_1<r_2<\cdots,
+\end{equation}
+standart kısım $\operatorname{st}(x)=a_0$ iken sonraki terimler yön ve mertebe bilgisini korur. Bu yöntem mevcut matematikte bilinmektedir. ONL açısından önemli olan, bu temsili ihtiyaç halinde diğer cebirsel yapılarla birlikte etkinleştirmektir.
+
+Bir skaler cisim $K$ ve bir $K$-vektör uzayı $E$ için birinci mertebe kaynak cebiri $\mathcal R(E)=K\oplus E$ olsun. İşlemler
+\begin{align}
+(a,u)+(b,v)&=(a+b,u+v),\\
+\boxed{(a,u)(b,v)}&=\boxed{(ab,av+bu)}
+\end{align}
+şeklinde tanımlanır. İçsel ideal $I_E=\{(0,u):u\in E\}$ için $I_E^2=\{0\}$ elde edilir. Bu, bilinen kare-sıfır cebiri tipinde bir genişletmedir.
+
+\begin{proposition}
+$\mathcal R(E)$ birimli, değişmeli ve birleşmeli bir $K$-cebiridir. $(a,u)$ ancak $a\ne0$ ise terslenebilir ve ters elemanı
+\begin{equation}
+(a,u)^{-1}=(a^{-1},-a^{-2}u)
+\end{equation}
+biçimindedir. Skaler izdüşüm $s(a,u)=a$ bir cebir homomorfizmasıdır.
+\end{proposition}
+\begin{proof}
+Üç elemanın her iki çarpım sırası da $(abc,ab w+ac v+bc u)$ sonucunu verir. Birim $(1,0)$'dır. Verilen ters adayının çarpımı $(1,0)$ olur; $a=0$ ise herhangi bir çarpımın skaler kısmı sıfır olduğundan birim elde edilemez. Skaler izdüşüm hem toplamı hem çarpımı korur.
+\end{proof}
+
+$K=\R$ veya $\C$ ve $E$ Banach uzayı olduğunda $\norm{(a,u)}=|a|+\norm u$ bir altçarpımsal norm verir; üçgen eşitsizliği ve $\norm{av+bu}\le |a|\norm v+|b|\norm u$ ile doğrulanır. Böylece klasik matematiğin korunması ve içsel kaynak bilgisinin ayrı taşınması aynı cebirde gerçekleştirilebilir. Sıfıra bölme yasağı değişmemektedir.
+
+\secpage{Yüksek mertebeli ve kuantumsal kaynak cebiri}
+Birinci mertebeden daha fazla içsel etkileşimin taşınması için sonlu mertebeli tensör cebiri kullanılabilir:
+\begin{equation}
+\mathcal R_k(E)=\bigoplus_{p=0}^{k}E^{\otimes p},\qquad E^{\otimes0}=K.
+\end{equation}
+Çarpım tensör birleştirmesiyle yapılır ve $k$'yı aşan mertebeler kesilir. Bu işlem, yüksek dereceli ideal ile bölüm cebiri alınmasına karşılık gelir. Simetrik gerçekleştirimde $E^{\otimes p}$ yerine $\operatorname{Sym}^p(E)$ kullanılabilir. Pozitif derece ideali $I$ için $I^{k+1}=0$ olduğundan $a\ne0$ ve $z\in I$ iken
+\begin{equation}
+(a+z)^{-1}=a^{-1}\sum_{j=0}^{k}(-a^{-1}z)^j
+\end{equation}
+olur. Bu sonlu geometrik seri özdeşliği bir terslenebilirlik ispatıdır. Kaynak seçimi gerekli mertebeleri hata koşullarına göre etkinleştirmeyi hedefler.
+
+Kuantumsal gerçekleştirim için $E=\C^d$ seçelim. Önceki kare-sıfır cebiri $\C\oplus E$ üzerinde
+\begin{equation}
+\rho(a,u)=\begin{pmatrix}a&0\\u&aI_E\end{pmatrix},\qquad
+J(u)=\begin{pmatrix}0&0\\u&0\end{pmatrix}
+\end{equation}
+ile temsil edilebilir. Doğrudan matris çarpımı $\rho(a,u)\rho(b,v)=\rho(ab,av+bu)$ verir. Eşlenik operatörü de hesaba katıldığında
+\begin{equation}
+[J(u),J(u)^*]=\begin{pmatrix}-\norm u^2&0\\0&uu^*\end{pmatrix}.
+\end{equation}
+Bu komütatör $u\ne0$ için sıfır değildir. Dolayısıyla başlangıçtaki değişmeli cebir, daha geniş değişmeli olmayan operatör cebirine taşınabilir:
+\begin{equation}
+\mathcal A_{\mathrm{ONL}}=C^*(I,J(u),J(u)^*:u\in E).
+\end{equation}
+\begin{proposition}
+Sonlu boyutlu $E=\C^d$ için $\mathcal A_{\mathrm{ONL}}=M_{d+1}(\C)$.
+\end{proposition}
+\begin{proof}
+$E$'nin standart bazında $J(e_j)=E_{j0}$ ve $J(e_j)^*=E_{0j}$ matris birimleridir. Çarpımları $E_{ij}$ ve $E_{00}$ birimlerini üretir; böylece bütün matris birimleri cebire aittir.
+\end{proof}
+Bu gerçekleştirim ONL'nin kuantumsal genişletmesi için açık bir cebirsel köprü sağlar; tam matris cebirinin kendisi yeni bir matematiksel keşif değildir.
+
+\secpage{Kuantum mantığı ve çok değerli kaynaklar}
+Klasik Boole mantığı, karar ve doğruluk değerlerinin temsilinde güçlü bir matematiksel araçtır. Kuantum teorisinde ise durumlar kompleks genlikler, gözlenebilirler operatörler ve önermeler uygun kapalı altuzaylar aracılığıyla ifade edilebilir \cite{birkhoff}. Bu altuzayların kafesi genel olarak Boole cebiri değildir.
+
+İki kapalı altuzay için
+\begin{equation}
+K_1\wedge K_2=K_1\cap K_2,\qquad
+K_1\vee K_2=\overline{\operatorname{span}(K_1\cup K_2)}.
+\end{equation}
+$\C^2$ içinde $P=\operatorname{span}(e_1)$, $Q=\operatorname{span}(e_1+e_2)$ seçilirse $Q\wedge(P\vee P^\perp)=Q$ iken $(Q\wedge P)\vee(Q\wedge P^\perp)=\{0\}$ olur. Böylece klasik dağılım yasasının genel kuantum altuzay kafesine taşınamadığı açıkça görülür.
+
+ONL'nin içsel kaynak durumları sadece iki yön etiketiyle sınırlı değildir. Sayılabilir ortonormal kaynak ailesinde bir durum
+\begin{equation}
+|\Psi_{\Omega_0}\rangle=\sum_{\lambda\in S_t}c_\lambda(t)|\lambda\rangle,
+\qquad \sum_{\lambda\in S_t}|c_\lambda(t)|^2=1
+\end{equation}
+olarak temsil edilebilir. Bu normalizasyon saf kuantum durumuna ilişkin seçilmiş model içindir. Geometrik kaynak merkezi ile kuantumsal durum uzayı aynı matematiksel nesne değildir.
+
+\begin{theorem}
+$P_1,\dots,P_m$ bir Hilbert uzayında ortogonal projektörler ve $H=\sum_{j=1}^{m}(I-P_j)$ olsun. Projektörlerin değişmeli olması gerekmeksizin
+\begin{equation}
+\boxed{\ker H=\bigcap_{j=1}^{m}\ran P_j .}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Her $x$ için $\ip{x}{Hx}=\sum_j\norm{(I-P_j)x}^2\ge0$. Eğer $Hx=0$ ise her terim sıfırdır ve $P_jx=x$ olur. Ters yönde bütün $P_jx=x$ ise $Hx=0$ doğrudan elde edilir.
+\end{proof}
+Bu sonuç ONL'nin çok değerli ve değişmeli olmayan kısıt hesaplamalarında kullanılabilecek kesin bir matematiksel araçtır. Değişmeli olmayan projektörlerin sıralı çarpımı ise genel durumda ortak çözüm uzayının projektörü değildir. İç hesaplama yapısının kuantumsal ve çok değerli olması, dışarıya bildirilecek klasik bir kararın ikili olmasına engel değildir.
+
+\secpage{ONL'nin çok boyutlu topolojik geometrisi}
+Tek geometrik merkezden çıkan yönler $d$ boyutlu bir uzayda $x=ru$, $r\ge0$, $u\in S^{d-1}$ biçiminde modellenebilir. Öklidyen taban için
+\begin{equation}
+ds^2=dr^2+r^2g_{S^{d-1}},\qquad dV=r^{d-1}dr\,d\sigma(u).
+\end{equation}
+Merkezdeki içsel yön lifi geometrik tabandan ayrı tutulabilir. Önceki bir ONL gerçekleştiriminde $\HH^{(d)}=L^2(\R^d)\oplus K_d$, $K_d=L^2(S^{d-1})$ ($d\ge2$) ve $K_1=\C^2$ seçilmiştir \cite{mono}. Aşağıdaki çizimler bu ayrımı görselleştirmektedir.
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=1.04, every node/.style={font=\small}]
+% 1D
+\begin{scope}[shift={(-4.4,2.2)}]
+\draw[<->,thick](-1.65,0)--(1.65,0);\fill (0,0)circle(2pt);\node[above=3pt]at(0,0){$\Omega_0$};\draw[->] (0,-.05) to[out=-145,in=90] (-.8,-.54) node[below] {$-0$};\draw[->] (0,-.05) to[out=-35,in=90] (.8,-.54) node[below] {$+0$};\node at(0,-1.55){1B: $\R$};
+\end{scope}
+% 2D
+\begin{scope}[shift={(0,2.2)}]
+\draw[<->](-1.5,0)--(1.5,0);\draw[<->](0,-1.1)--(0,1.1);\draw[dashed](0,0)circle(.83);\foreach \a in {20,100,160,240,305}{\draw[->](0,0)--(\a:1);}\fill(0,0)circle(2pt);\node[below right]at(0,0){$\Omega_0$};\node at(0,-1.55){2B: $\R^2, S^1$};
+\end{scope}
+% 3D
+\begin{scope}[shift={(4.4,2.2)}]
+\draw (0,0)circle(1);\draw[dashed](0,0)ellipse(1 and .32);\draw(0,0)ellipse(.36 and 1);\draw[->](0,0)--(1.25,0) node[right]{$x$};\draw[->](0,0)--(0,1.25)node[above]{$z$};\draw[->](0,0)--(-.85,-.8)node[below left]{$y$};\fill(0,0)circle(2pt);\node[above right]at(0,0){$\Omega_0$};\node at(0,-1.55){3B: $\R^3, S^2$};
+\end{scope}
+% 4D wireframe projected tesseract, 3d cube base and shifted small inner cube
+\begin{scope}[shift={(-4.4,-2.0)},scale=.72]
+\foreach \a in {-1,1}{\foreach \b in {-1,1}{\foreach \c in {-1,1}{\coordinate (o\a\b\c) at ({.9*\a+.38*\c},{.9*\b+.27*\c});\coordinate (i\a\b\c) at ({.48*\a+.20*\c},{.48*\b+.14*\c});\draw[gray] (o\a\b\c)--(i\a\b\c);}}}
+\foreach \a in {-1,1}{\foreach \b in {-1,1}{\draw(o-1\a\b)--(o1\a\b);\draw(o\a-1\b)--(o\a1\b);\draw(o\a\b-1)--(o\a\b1);\draw(i-1\a\b)--(i1\a\b);\draw(i\a-1\b)--(i\a1\b);\draw(i\a\b-1)--(i\a\b1);}}
+\fill(0,0)circle(2.5pt);\node[fill=white,inner sep=1pt] at(.12,-.25){$\Omega_0$};\node at(0,-2.12){4B: $\R^4, S^3$};
+\end{scope}
+% 5D projected basis
+\begin{scope}[shift={(0,-2.0)}]
+\foreach \i/\a in {1/90,2/18,3/-54,4/-126,5/162}{\draw[->,thick](0,0)--(\a:1.17)node[fill=white,inner sep=1pt] {$e_\i$};\draw[dashed](0,0)--(\a+180:.48);}\fill(0,0)circle(2pt);\node[fill=white,inner sep=1pt]at(0,-.23){$\Omega_0$};\node at(0,-1.55){5B: $\R^5, S^4$};
+\end{scope}
+% infinity
+\begin{scope}[shift={(4.4,-2.0)}]
+\draw[->](-1.4,-.58)--(1.65,-.58);\foreach \j in {0,1,2,3,4,5}{\pgfmathsetmacro\xx{-1.25+.47*\j}\pgfmathsetmacro\hh{1.6*pow(.68,\j)}\draw[thick](\xx,-.58)--(\xx,{-.58+\hh});\fill(\xx,{-.58+\hh})circle(1.3pt);}\node[above]at(1.4,-.45){$\cdots$};\node at(0,1.3){$\Omega_0:\ \{e_j\}_{j\ge0}$};\node at(0,-1.55){$\infty$B: $\ell^2(\N)$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\noindent\textit{Şekil 2.} 1B, 2B ve 3B tabanlar; 4B hiperküpün düzlemsel izdüşümü, 5B baz yönlerinin sembolik izdüşümü ve sonsuz boyutlu mod ailesi. 4B ve 5B çizimleri gerçek boyutları doğrudan göstermez; sonsuz boyutlu panelde yalnızca ilk modlar çizilmiştir. Tüm panellerde tek merkez ilkesi korunmaktadır. Açılar ve etkin boyut önceden sabit olmak zorunda değildir.
+
+\secpage{Öklidyen ve Öklid dışı etkin geometri}
+ONL'nin güncel yaklaşımında geometri yalnızca çizim veya koordinat seçimi değildir. Geometrik metrik ve bağlantının, seçilmiş bir modelin dinamiğini doğrudan etkileyebilmesi amaçlanmaktadır. Sabit eğrilikli iki boyutlu örneklerde
+\begin{equation}
+ds^2=dr^2+f_K(r)^2d\lambda^2,\qquad
+f_K(r)=\begin{cases}\sinh r,&K=-1,\\r,&K=0,\\\sin r,&K=+1\end{cases}
+\end{equation}
+tanımlansın. Gauss eğriliği $-f_K''(r)/f_K(r)=K$ olup bu ifade geçerli radyal kartta hiperbolik, Öklidyen ve küresel geometrileri verir.
+
+\begin{center}
+\begin{tikzpicture}[scale=.8]
+\begin{scope}[shift={(-5.4,0)}]
+\draw[thick] (0,0) circle(1.25);\foreach \s in {-1,1}{\draw[gray] (\s*.35,1.2) to[out=-110,in=110] (\s*.35,-1.2);\draw[gray](-1.2,\s*.35) to[out=-15,in=195](1.2,\s*.35);}\fill(0,0)circle(2pt);\node[below] at(0,-1.45){Hiperbolik ($K=-1$)};
+\end{scope}
+\begin{scope}
+\draw[step=.5,gray](-1.25,-1.25)grid(1.25,1.25);\fill(0,0)circle(2pt);\node[below]at(0,-1.45){Öklidyen ($K=0$)};
+\end{scope}
+\begin{scope}[shift={(5.4,0)}]
+\draw[thick](0,0)circle(1.25);\draw[gray](0,0)ellipse(1.25 and .40);\draw[gray](0,0)ellipse(.45 and 1.25);\fill(0,0)circle(2pt);\node[below]at(0,-1.45){Küresel ($K=+1$)};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\noindent\textit{Şekil 3.} Üç geometri için şematik temsil. Hiperbolik panel disk modelini, küresel panel kürenin düzlemsel izdüşümünü temsil eder; nicel eğrilik ölçümü değildir.
+
+Yön operatörü $Z=\diag(-1,1)$ olmak üzere seçilmiş boyutsuz bir Hermit bağlantı formu
+\begin{equation}
+\mathcal A_K=\tfrac12[1-f'_K(r)]Z\,d\lambda
+\end{equation}
+olarak tanımlanabilir. Bu değişmeli bağlantıda eğrilik $\mathcal F_K=d\mathcal A_K=(K/2)f_K(r)Z\,dr\wedge d\lambda$ olur. Sabit $r$ çevriminin holonomisi $\exp[-i\pi(1-f'_K(r))Z]$ biçimindedir. Geometrik fazın fiziksel etki yaratabilmesi için diğer dinamik terimlerle anlamlı bir etkileşimin bulunması gerekir. Bu örnek genel göreliliğin bağlantısı değil, ONL için seçilmiş bir hesaplama kuplajıdır \cite{combined,ashtekar}.
+
+\secpage{Hareketli referanslar ve birleşik dinamik}
+Dinamik kaynak seçimi, değişen matematiksel referansların doğru biçimde taşınmasını gerektirir. Tersinir $M(t)$ ve yerel kaynak $s(t)$ için $x=s(t)+M(t)u$ yazalım. $\dot x=F(t,x)$ denkleminden zincir kuralı ile
+\begin{equation}
+\boxed{\dot u=M^{-1}[F(t,s+Mu)-\dot s-\dot M u]}
+\end{equation}
+elde edilir. Üniter $U(t)$ için $\Psi=U(t)\chi$ ve $i\hbar\dot\Psi=H\Psi$ olduğunda
+\begin{equation}
+i\hbar\dot\chi=(U^*HU-i\hbar U^*\dot U)\chi.
+\end{equation}
+Son terim hareketli çerçevenin bağlantı katkısıdır. Tersinir fakat üniter olmayan $M$ için uygun metrik $G=M^*M$'dir; $\norm{x-s}^2=\ip{u}{Gu}$ korunmalıdır. Sadece bir koordinat dönüşümü kendi başına yeni fizik veya algoritmik üstünlük oluşturmaz.
+
+Kaynak durumunun geometriyi, geometrinin de kaynak dinamiğini etkilediği birleşik bir aday model şu şekilde oluşturulmuştur. İki içsel yönlü bir Fock uzayı $\HH=\C^2\otimes\mathcal F(E)$ ve $E=\ell^2(\N;\C)$ olsun. Vakum katsayılarından
+\begin{equation}
+q(\Psi)=\frac{|\Psi_{+,\varnothing}|^2-|\Psi_{-,\varnothing}|^2}{\max(1,\norm\Psi^2)},\quad
+\begin{cases}a=1+0.20q,\\\theta=7t+0.65q,\\r=0.65+0.10q\end{cases}
+\end{equation}
+seçilir. $q$ işaretli bir merkez durum değişkenidir, bütün Kaynak Sayısı'nın kendisi değildir. Boyutsuz bir gerçekleştirimde
+\begin{align}
+i\dot\Psi&=[H_L(t,\Psi)+H_{\mathrm{geo}}(t,\Psi)+H_g]\Psi+\mathcal N(\Psi),\\
+H_{\mathrm{geo}}&=\tfrac{\dot\lambda}{2}(1-f'_K(r(\Psi)))Z\otimes I,\\
+\mathcal N_j(\Psi)&=0.25\frac{|\Psi_j|^2}{1+|\Psi_j|^2}\Psi_j .
+\end{align}
+Önceki kaynak dinamiğinin açık biçimi, öz-eşlenik temel üretici $H_0$ ve seçilmiş sınırlı öz-eşlenik kuplajlarla
+\begin{align}
+H_L&=I_2\otimes[H_0+aA_0+\cos\theta A_c+\sin\theta A_s+\cos(\omega t)B+\sin(\omega t)C]\\
+&\quad+0.18J_\theta\otimes P_{\varnothing},\qquad
+J_\theta=\begin{pmatrix}0&e^{-i\theta}\\e^{i\theta}&0\end{pmatrix},\quad H_g=-0.12Z\otimes P_{\varnothing}
+\end{align}
+olarak yazılmıştır. $P_{\varnothing}$ vakum projektörüdür; $H_g$ seçilmiş enerji biçimli test terimidir. Öz-eşlenik $H$ ve gerçek köşegen nonlinear katsayılar altında $d\norm\Psi^2/dt=2\operatorname{Re}\ip{\Psi}{\dot\Psi}=0$ olur. Bu norm korunumu, duruma bağlı doğrusal olmayan evrimin standart fiziksel kuantum yasası olduğunu göstermez. Sayısal katsayılar seçilmiş model parametreleridir; evrensel ONL sabitleri değildir.
+
+\secpage{Kaynak Sayısı, enerji ve gravitasyon}
+Önceki araştırmalarda kaynak, enerji ve gravitasyon ilişkisini birlikte ifade etmek üzere şu bütünsel denge önermesi yazılmıştır:
+\begin{equation}
+S=\oint(E+g)N_s[-0,+0]\,d\lambda=0.
+\end{equation}
+$E$ enerji, $g$ gravitasyonel ivme olarak yorumlanırsa boyutları farklı olduğundan doğrudan toplanamaz. Gravitasyonel katkı enerji biriminde tanımlanırsa güncel kaynak ilkesiyle uyumlu bir aday biçim
+\begin{equation}
+\mathcal B=\oint(E+E_g)N_s[-0,+0;S_\lambda]d\lambda,
+\qquad S_\lambda=\SSS_{\Omega_0}\setminus\SSS_{\mathrm{pasif}}(\lambda)
+\end{equation}
+olabilir. Burada $N_s$'nin işaretli skaler çıktısı veya uygun operatör eşlemesi ayrıca belirtilmelidir. Newtoncu iki cisim örneğinde $E_g=-Gm_1m_2/r$ enerji boyutundadır. Genel görelilikte gravitasyonel enerjinin evrensel yerel skaler olarak tanımlanması aynı şekilde gerçekleştirilemez.
+
+\begin{proposition}
+Kapalı bir yol için $\mathcal B=0$ sonucu yalnızca yolun kapalı olmasından çıkmaz. Eğer integrand ilgili bölgede tek değerli bir $V$ fonksiyonunun kesin diferansiyeli ise, yani
+\begin{equation}
+(E+E_g)N_s[-0,+0;S_\lambda]d\lambda=dV,
+\end{equation}
+her kapalı yol üzerinde $\mathcal B=0$ olur.
+\end{proposition}
+\begin{proof}
+Çizgi integralinin temel teoremi $\int_\gamma dV=V(\gamma(1))-V(\gamma(0))$ verir. Kapalı yol için uç noktalar aynıdır. Tersine, örnek olarak $\lambda\in[0,2\pi]$, boyutsuz $E'=2$, $E'_g=-1/2$ ve $N_s=1/4$ seçildiğinde $\mathcal B=3\pi/4\ne0$ elde edilir.
+\end{proof}
+Bu nedenle tarihsel sıfır dengesi iddiası, yeni bir korunum teoremi elde edilmedikçe varsayım olarak kalmalıdır. Ayrıca entropi ile enerji farklı fiziksel büyüklüklerdir. Termodinamik entropi için sıcaklık ve entropi üretimi de hesaba katılmalıdır. Üniter saf durum evrimiyle açık sistemin istatistiksel entropi değişimi aynı değildir. Seçilmiş aday dinamiklerde sıfır dengenin kendiliğinden oluşmadığı araştırma kayıtlarında açıkça belirtilmiştir \cite{combined}.
+
+\secpage{Adaptif kaynak seçimi ve izdüşüm hatası}
+ONL'nin en somut uygulama alanlarından biri, hesaplamaya yalnızca ihtiyaç duyulan kaynakların dahil edilmesidir. Ortonormal bir bazda $y=\sum_j y_je_j$ olsun. Etkin indeks kümesi $S$ ve ortogonal projektör $P_S$ için
+\begin{equation}
+\norm{(I-P_S)y}^2=\sum_{j\notin S}|y_j|^2.
+\end{equation}
+ONL-AS kaynak seçim modelinde etkin kaynak sayısı ve değişim maliyeti birlikte hesaba katılır:
+\begin{equation}
+\min_S\{|S|+\gamma|S\triangle S_{\mathrm{old}}|\},\qquad
+\sum_{j\notin S}|y_j|^2\le\delta^2,\quad \gamma\ge0.
+\end{equation}
+Sonlu bazda eski etkin indekslerden $k$ ve yeni indekslerden $l$ tanesinin seçileceğini sabitleyelim. Her iki grup içinde en büyük $|y_j|^2$ değerlerini seçmek, bu $k,l$ için atılan enerjiyi minimize eder. Amaç fonksiyonu $k+l+\gamma(|S_{\mathrm{old}}|-k+l)$ yalnızca grup büyüklüklerine bağlıdır. Bu nedenle iki sıralanmış grup ve kümülatif toplamları üzerinden tüm $(k,l)$ çiftlerinin incelenmesi, sonlu tek adımlık problemin kesin optimumunu verir. Bu sonuç bütün zaman ufkunun optimumu değildir.
+
+\begin{theorem}
+$P$ bir ortogonal projektör ve $Q=I-P$, $A,B$ sınırlı operatörler olsun. O zaman
+\begin{equation}
+\boxed{PABP-PAPBP=PAQBP,}\qquad
+\norm{PAQBP}\le\norm{PAQ}\norm{QBP}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+$PABP=PA(P+Q)BP$ açılımından özdeşlik, operatör normunun altçarpımsallığından eşitsizlik gelir.
+\end{proof}
+Bir kaynağın mevcut durumda pasif olması, sonraki operatör etkileşimlerinde gereksiz kalacağını garanti etmez. Bu özdeşlik, erken izdüşümde kaybolan katkıyı tam olarak belirler. ONL'nin kaynak seçimi ilkesi, bu tür kayıp terimlerini denetlemeden kaynak kesmemelidir. Hareketli altuzayların matematiğinde $P(t)=U(t)P_0U(t)^*$ ve ilgili bağlantı terimleri korunmalıdır \cite{kato,lubich}.
+
+\secpage{Sonsuz kaynaklar, tensörler ve örtük hesaplama}
+Sonsuz boyutlu bir Hilbert uzayı, ONL'nin sınırsız kaynak ilkesinin doğal matematiksel gerçekleştirimlerinden biridir. $0<r<1$ ve $z_j=\sqrt{1-r^2}\,r^j$ ($j\ge0$) olsun. $P_N$ ilk $N$ modu seçtiğinde geometrik seri hesabıyla
+\begin{equation}
+\norm z^2=1,\qquad \norm{(I-P_N)z}=r^N,\qquad
+N_{\min}=\left\lceil\frac{\log\delta}{\log r}\right\rceil,\quad 0<\delta<1
+\end{equation}
+elde edilir. Bu, sonsuz kaynağın tamamının açık olarak oluşturulmadan belirli bir hata ile kullanılabileceğini gösteren özel fakat kesin bir örnektir.
+
+Çoklu kaynaklar için tam Fock uzayı $\mathcal F(E)=\bigoplus_{p\ge0}E^{\otimes p}$ seçilebilir. Temel üretici $h e_j=j e_j$ ise uygun tanım bölgesinde $H_0=d\Gamma(h)$ bir kelimenin enerjisini harf enerjilerinin toplamı olarak verir. Yüksek mertebeler, tensör-tren veya ağırlıklı otomat temsilleriyle örtük olarak hesaplanabilir.
+
+Sonlu alfabe $\Sigma$ için bir ağırlıklı otomat $f(w)=\alpha M_{w_1}\cdots M_{w_p}\beta$ ile ifade edilebilir. Bu tür temsillerde norm, momentler ve eşdeğerlik açık üstel katsayı dizisi oluşturulmadan belirli küçük durum uzaylarında hesaplanabilir \cite{balle,finalx}. Sonlu temsilde küçük rank verilmişse bu bir hesaplama avantajı sağlayabilir; ancak genel bir girdiden küçük rank üretmek ayrı bir problemdir.
+
+\begin{proposition}
+$\Phi=N^{-q/2}\sum_{w\in\Sigma^q}|w\rangle\otimes|w\rangle$, $N=|\Sigma|$ olsun. Schmidt rankı en fazla $r$ olan bir $\widetilde\Phi$ için
+\begin{equation}
+\norm{\Phi-\widetilde\Phi}^2\ge 1-\frac{r}{N^q}\quad (0\le r\le N^q).
+\end{equation}
+\end{proposition}
+\begin{proof}
+İki blok arasındaki katsayı matrisi $N^{-q/2}I_{N^q}$'dir. Bütün $N^q$ tekil değerler $N^{-q/2}$ olup en iyi rank-$r$ yaklaşımın Frobenius hatasının karesi atılan tekil değerlerin kareleri toplamıdır.
+\end{proof}
+Bu alt sınır, genel kaynak sistemlerinde küçük rankın her zaman mümkün olmadığını gösterir. ONL'nin sınırsız kaynak ilkesi bu engeli yok saymamalı; gerekli rank ve mertebeyi problem koşullarına göre seçmelidir.
+
+\secpage{Doğruluk, hata sertifikası ve stokastik hesaplama}
+Sabit veya dinamik kaynaklarla yapılan hesaplamanın güvenilirliği, hesaplanan sonucun gerçek çözüme ne ölçüde yaklaştığının belirlenmesine bağlıdır. Ayrık evrim $x_{k+1}=F_k(x_k)$ ve yaklaşık evrim $y_{k+1}=P_{S_k}F_k(y_k)$ olsun. $F_k$ ilgili bölgede $L_k$-Lipschitz ise $e_k=\norm{x_k-y_k}$ ve $\delta_k=\norm{(I-P_{S_k})F_k(y_k)}$ için üçgen eşitsizliğinden
+\begin{equation}
+e_{k+1}\le L_ke_k+\delta_k
+\end{equation}
+ve indüksiyonla
+\begin{equation}
+e_T\le e_0\prod_{j=0}^{T-1}L_j+\sum_{k=0}^{T-1}\delta_k\prod_{j=k+1}^{T-1}L_j
+\end{equation}
+elde edilir.
+
+\begin{theorem}
+Sonlu boyutlu, öz-eşlenik $H(t,x)$, normu bir olan hedef $x$ ve Lipschitz $\mathcal N$ için $i\dot x=H(t,x)x+\mathcal N(x)$ olsun. $H$ durum bağımlılığının operatör normu Lipschitz sabiti $L_H$, $\mathcal N$'nin sabiti $L_N$ ise, parça mutlak sürekli yaklaşık yörünge $y$ için
+\begin{align}
+R(t)&=i\dot y-H(t,y)y-\mathcal N(y),\nonumber\\
+\boxed{\norm{x(T)-y(T)}}&\le e^{(L_H+L_N)T}\left(\norm{x(0)-y(0)}+\int_0^T\norm{R(t)}dt+\sum_j J_j\right),
+\end{align}
+burada $J_j=\norm{y(t_j^+)-y(t_j^-)}$ kaynak değişimindeki sıçramalardır.
+\end{theorem}
+\begin{proof}
+Fark denklemini $H(t,y)(x-y)$ ve kalan terimler olarak ayırınca öz-eşlenik kısım fark normunun türevine katkıda bulunmaz. Kalan Hamiltonyen farkı $L_H\norm{x-y}$, nonlinear fark $L_N\norm{x-y}$ ile sınırlıdır. Grönwall eşitsizliği ve sıçramalardaki üçgen eşitsizliği sonucu verir.
+\end{proof}
+Sınırsız üreticiler için ortak tanım bölgesi ve uygun evrim koşulları ayrıca gerekir. Stokastik bir gerçekleştirimde $dX=F(t,X)dt+G(t,X)dW_t$ kullanılır; Brownian yolunun, moment koşullarının, difüzyon artığının ve Hilbert--Schmidt normunun denetimi zorunludur. Doğrusal olmayan ve stokastik sistemlerde yalnızca norm korunumu yeterli doğruluk kanıtı değildir. Sayısal integrasyon, yuvarlama ve temsil kesme artıkları ayrı olarak hesaplanmalıdır.
+
+\secpage{Kesin kuantumsal kaynak etkileşim teoremi}
+ONL'de hangi kaynakların birlikte, hangilerinin ayrı hesaplanması gerektiği önemli bir problemdir. Sonlu boyutlu $\HH=\bigotimes_{a=1}^n\HH_a$ ve normalize blok çarpım durumu $\Psi=\bigotimes_a\psi_a$ olsun. Hamiltonyenin yalnızca yerel ve ikili etkileşimlerden oluştuğunu varsayalım:
+\begin{equation}
+H=\sum_a H_a+\sum_{a<b}\sum_\mu J_{ab,\mu}A_{a,\mu}\otimes B_{b,\mu}.
+\end{equation}
+Yerel operatörlerin diğer bloklarda özdeşlik ile genişletildiği kabul edilir; $H$ ve seçilmiş ortalama-alan Hamiltonyeni öz-eşleniktir. Her operatör $A=\langle A\rangle I+\Delta A$ olarak merkezlensin. İkili çarpımın açılımı
+\begin{equation}
+AB=\langle A\rangle\langle B\rangle I+\langle B\rangle\Delta A+\langle A\rangle\Delta B+\Delta A\Delta B
+\end{equation}
+verir. İlk üç terim uygun ortalama-alan evrimine dahil edildiğinde çiftlere özgü artık
+\begin{equation}
+\Gamma_{ab}=\left\|\sum_\mu J_{ab,\mu}\Delta A_{a,\mu}\psi_a\otimes\Delta B_{b,\mu}\psi_b\right\|^2
+\end{equation}
+ile ölçülür.
+\begin{theorem}
+Bu koşullarda Hamiltonyenin ortalama-alan gerçekleştiriminden kaynaklanan anlık artık normu
+\begin{equation}
+\boxed{\mathcal R_{\Omega_0}^2=\sum_{a<b}\Gamma_{ab}.}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Her merkezlenmiş operatör için $\langle\psi_a,\Delta A_{a,\mu}\psi_a\rangle=0$. Farklı iki çift için en az bir blok yalnızca çiftlerden birine aittir. O blokta artık vektörünün bileşeni $\psi_a$'ya diktir. Dolayısıyla farklı çiftlerin tam tensör uzayına yerleştirilmiş artıkları ortogonaldir. Pisagor özdeşliği istenen sonucu verir.
+\end{proof}
+Bu teorem kaynak seçiminde yalnızca kuplaj katsayısının büyüklüğünü değil, sistemin o anki içsel durumunu ve kuantumsal dalgalanmalarını da hesaba katmaktadır. Operatörlerin birbirleriyle değişmeli olması gerekmez. Genel çok-cisimli etkileşimler veya bloklar arası başlangıç dolanıklığı için aynı formül ek terimler olmadan kullanılamaz. Teorem belirli bir kaynak gerçekleştirimine aittir; literatürdeki varyasyonel kuantum dinamiği ve adaptif yöntemlerle özgünlük karşılaştırması gerektirir.
+
+\secpage{Kaynak birleştirme ve dinamik temsil}
+Önceki teoremin koşullarında $a$ ve $b$ bloklarını durum değiştirilmeden tek bir blokta birleştirelim. Bu anda birleşik bloğun durumu $\psi_a\otimes\psi_b$ olup iki blok arasındaki etkileşim artık blok içi dinamiğe dahil edilir.
+\begin{theorem}
+Birleştirme anında uygun ortalama-alan ayrışımı korunursa
+\begin{equation}
+\boxed{\mathcal R_{\mathrm{yeni}}^2=\mathcal R_{\mathrm{eski}}^2-\Gamma_{ab}.}
+\end{equation}
+\end{theorem}
+\begin{proof}
+$a,b$ arasındaki artık artık blok içi etkileşim olduğundan çıkarılır. Üçüncü bir $c$ blokla eski $a,c$ ve $b,c$ artık vektörleri yeni blokta da aynı tensör uzayı vektörleridir ve başlangıçtaki çarpım yapısı sayesinde birbirlerine diktir. Diğer çiftlerin artıkları değişmez. Dolayısıyla norm kareleri toplamından yalnızca $\Gamma_{ab}$ çıkar.
+\end{proof}
+Eşit maliyetli tek bir birleştirme için $\arg\max_{a<b}\Gamma_{ab}$ seçimi anlık artık normunu en fazla azaltır. Örneğin $H=Z_1Z_2+\tfrac12X_2X_3$ ve her kübit $Y$'nin pozitif özdurumundayken $\Gamma_{12}=1$, $\Gamma_{23}=1/4$. İlk iki kaynak birleştirilince artık normu $\sqrt{5/4}$ değerinden $1/2$'ye iner. Bu analitik bir sonuçtur, ölçülmüş genel hız üstünlüğü değildir.
+
+Sabit altuzayların sınırını da kesin olarak ifade edebiliriz. $D=2^n$ boyutlu uzayın ortonormal bazı $\{e_j\}$ ve rankı $r$ olan ortogonal projektör $P$ için $\sum_j\norm{Pe_j}^2=\Tr P=r$. Bütün baz durumlarında $\norm{(I-P)e_j}\le\varepsilon$ istenirse
+\begin{equation}
+\boxed{r\ge(1-\varepsilon^2)2^n .}
+\end{equation}
+Buna karşılık çarpım durumları $2n$ kompleks katsayıyla temsil edilebilir. Dinamik ve doğrusal olmayan temsiller sabit doğrusal altuzaylardan daha ekonomik olabilir. Bu özellik standart tensör ve devre yöntemlerinde de mevcuttur. ONL'nin araştırma katkısı, böyle kaynak seçimlerini dinamik geometri, değişen cebir ve doğruluk sertifikasıyla birlikte gerçekleştirmektir. Doğrusal öz-eşlenik hedef evrimi ve parça parça tam integre edilen ortalama-alan yaklaşımı için üniter fark denkleminin integrali, kaynak değişim sıçramaları $J_j$ ile birlikte
+\begin{equation}
+\norm{\Psi(T)-\widetilde\Psi(T)}\le\mathcal E(0)+\frac{1}{\hbar}\int_0^T\sqrt{\sum_{a<b}\Gamma_{ab}(t)}\,dt+\sum_j J_j
+\end{equation}
+hata sertifikasını verir. Sayısal integrasyon artığı varsa ayrıca eklenmelidir.
+
+\secpage{Hesaplama karmaşıklığı ve ONL kaynak izi}
+P ve NP problemi ONL'nin matematiksel yeterliliğinin incelendiği test alanlarından biridir. P deterministik polinomsal zamanda çözülebilen karar problemlerini, NP ise olumlu sertifikaları polinomsal zamanda doğrulanabilen karar problemlerini içerir. Bir Boole formülü $F$ için klasik varoluşsal eliminasyon, $F_-=F|_{x_i=0}$ ve $F_+=F|_{x_i=1}$ yazıldığında $F_-+F_+-F_-F_+$ ile gerçekleştirilebilir. Ancak ara temsiller genel durumda büyüyebilir.
+
+Çok değerli ONL yaklaşımında her koşulun ortak hesaplama bazındaki projektörü $\Pi_j$ ile
+\begin{equation}
+H_F=\sum_{j=1}^m(I-\Pi_j),\qquad \sigma(H_F)\subseteq\{0,1,\ldots,m\}
+\end{equation}
+oluşturulur. Bu özel SAT gerçekleştiriminde koşul projektörleri birbirleriyle değişmelidir (komütatörleri sıfırdır). Spektral filtre
+\begin{equation}
+P_F=\prod_{j=1}^m\left(I-\frac{H_F}{j}\right)
+\end{equation}
+$\ker H_F$'nin ortogonal projektörüdür; sıfır özdeğerinde 1, her pozitif tamsayı özdeğerinde 0 verir. Pozitif ve tersinir kaynak ağırlığı $W$ için
+\begin{equation}
+Z_{\Omega_0}(F)=\Tr(W^{1/2}P_FW^{1/2})=\norm{P_FW^{1/2}}_{\mathrm{HS}}^2.
+\end{equation}
+Böylece $Z_{\Omega_0}(F)>0\Longleftrightarrow P_F\ne0$ elde edilir. Bu eşdeğerlik kaynak değerlerinin yalnızca 0 ve 1 olmasını gerektirmez. Bütün kaynaklara birim ağırlık verilirse iz geçerli atamaların sayısını verir.
+
+Spektral ağırlıklar $Z_E$ negatif olmayan tamsayılar ve $B>\sum_E Z_E$ bir tamsayı ise $\Tr(W B^{H_F})=\sum_{E=0}^m Z_E B^E$ ve $Z_0=\Tr(WB^{H_F})\bmod B$ olur. Bu kesin bir temsil özdeşliğidir; genel hesaplama maliyetini tek başına azaltmaz.
+
+Evrensel çarpımsal sıkıştırmanın bir sınırı şudur: $2^n$ farklı kaynak projektörünü sıfırdan farklı, karşılıklı çarpımları sıfır olan idempotentler biçiminde koruyan $d$ boyutlu matris temsilinde $d\ge2^n$ olmalıdır. Her idempotentin görüntüsünden seçilen bir vektöre diğer idempotentler sıfır, kendi idempotenti özdeşlik olarak etki ettiğinden bu vektörler doğrusal bağımsızdır. Bu, belirli bir temsil sınıfının alt sınırıdır; P$\ne$NP ispatı değildir. Genel deterministik polinomsal sıfırlık testi halen elde edilmemiştir \cite{d3,clay}.
+
+\secpage{Temel bilimler ve ONL'nin araştırma alanları}
+ONL'nin matematiksel yapısı tek bir uygulama alanına bağlı değildir. Sayı teorisinde yerel kaynak ve temsil seçimi; reel ve kompleks analizde yön, mertebe, tekillik ve kart değişimi; soyut cebirde türlendirilmiş cebirsel genişletmeler; fonksiyonel analizde hareketli altuzaylar ve sınırsız operatörler; diferansiyel geometride metrik, bağlantı ve eğrilik; topolojide süreklilik, sınır ve içsel yön yapıları; sayısal analizde hassasiyet, yakınsama ve hata sertifikası araştırma alanlarıdır.
+
+Bilgi teorisi, stokastik analiz, kuantumsal mantık, tensör matematiği, klasik ve kuantum hesaplama da bu matematiksel çerçevede birlikte ele alınabilir. Önceki araştırma programında standart ve ONL temsilleri, yönlü limitler, doğrusal ve nonlinear, ayrık ve sürekli, deterministik ve stokastik, statik ve dinamik, Puiseux ve cebirsel, topolojik ve geometrik, sonlu ve sonsuz boyutlu, operatör ve spektral, adaptif ve hibrit, sembolik ve kesin aritmetik, yüksek hassasiyetli ve Monte Carlo hesaplamaları dahil 44 yöntem kategorisi belirlenmiştir. Bunlar bağımsız yeni teorem sayısı değildir.
+
+Genel görelilikte uzay-zaman geometrisi Einstein alan denklemleriyle ilişkilendirilir:
+\begin{equation}
+G_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{8\pi G}{c^4}T_{\mu\nu}.
+\end{equation}
+Kuantum alan teorisinde alan operatörleri, süperpozisyon, değişmeli olmayan cebirler, etkileşim ve olasılık genlikleri kullanılır. Eğri uzayzamanda kuantum alanlarının matematiği zaten gelişmiş bir araştırma alanıdır. ONL'nin hedefi, bu geçerli yapıları koruyarak dinamik kaynak seçimi, geometrik bağlantı ve hata kontrollü sonsuz boyutlu temsillerin fiziksel hesaplamalara ne katabileceğini araştırmaktır.
+
+Kuantum hata düzeltmede blok korelasyonları, gürültüye bağlı kaynak seçimi, dekoherens ve hata sertifikaları; fiziksel ve mantıksal kaynakların etkili kullanımı bakımından önemli uygulama olasılıklarıdır. Bununla birlikte fiziksel kübit hata oranı, kriyojenik yük veya enerji tüketiminde gerçek bir iyileşme iddiası donanım deneyleriyle doğrulanmalıdır.
+
+Kaynak Sayısı matematiksel düzeye aittir. İlk makalede ayrıca fiziksel kökene ilişkin Omnium (0. Element) kavramı önerilmiştir \cite{onlfirst}; deneysel olarak keşfedilmiş bir kimyasal element ya da parçacık değildir. Buradaki matematiksel ONL araştırmasının geçerliliği bu fiziksel hipotezin doğruluğuna bağlı değildir.
+
+\secpage{Araştırmalar ve bilimsel statü}
+ONL'nin gelişim sürecinde üç ana deneysel-matematiksel araştırma alanı bulunmaktadır. Deney 1, genel görelilik ve kuantum alan teorisiyle ilişkili matematiksel ve fiziksel model denetimlerini; Deney 2, bağımsız ONL matematiği, yönlü merkez, cebir, çok boyutlu geometri ve ONL-AS kaynak seçimini; Deney 3 ise hesaplama karmaşıklığı ve P--NP bağlamında kaynak temsillerini kapsamıştır. Daha sonra doğrusal olmayan, stokastik, yüksek mertebeli ve örtük hesaplama çalışmaları, çok değerli kaynak izi ve geometrik geri besleme ile genişletilmiştir \cite{mono,d3,finalx,combined}.
+
+Bu çalışmaların önemli sonucu, tek merkezli ve türlendirilmiş kaynak düşüncesinin başlangıçtaki sayı doğrusu önerisinden cebirsel, geometrik ve kuantumsal hesaplama bileşenleri olan bir matematiksel çerçeveye ilerlemiş olmasıdır. Kaynak kesme, izdüşüm hatası, hareketli referans, pozitif kısıt operatörü, etkileşim artığı ve hata yayılımı için açık matematiksel ifadeler elde edilmiştir. Belirli modellerde hesaplanan hata sınırları ve kesin referans sonuçlarıyla uyum gözlenmiştir.
+
+Araştırmaların negatif sonuçları da aynı derecede önemlidir. Genel sıkıştırma garantileri sağlanmamış, bazı temsil yöntemleri klasik karşılaştırmalarından daha yavaş kalmış, kapalı çevrimde varsayılan sıfır denge koşulu seçilmiş modellerde kendiliğinden oluşmamış ve açık matematik problemleri çözülmemiştir. Üç ayrı geometrik merkez yerine tek merkez ve içsel yönler kabul edilmiş; sabit dik açı, sabit kaynak sayısı ve altın oran zorunluluğu kaldırılmıştır. Gelişimin bu düzeltmeler yoluyla sürmesi araştırmanın doğal bir parçasıdır.
+
+Ben bu matematiksel ilerlemeyi ciddi ve araştırılmaya değer buluyorum. Fizikte ise elde edilen gelişme henüz yeni bir doğa yasasının keşfi değil; kuantum dinamikleri, eğrilikli hesaplama ve adaptif alan temsilleri için kullanılabilecek matematiksel araçların oluşturulmasıdır. Bu araçların mevcut en iyi yöntemlerle bağımsız karşılaştırması gereklidir.
+
+Buradaki deneyler hesaplamalı ve analitik model denetimleridir; fiziksel kuantum donanımı deneyleri değildir. Bütün tarihsel denemeler bire bir yeniden çalıştırılmamış, bazı özgün çıktı paketleri erişilememiş ve sayısal sonuçların tümü biçimsel veya aralık aritmetiğiyle doğrulanmamıştır. Bu makale seçilmiş matematiksel yapı ve ispatların düzenli sunumudur; ham deney arşivinin tam kopyası değildir. Genel kuantum kütleçekimi birleşimi, P--NP çözümü veya evrensel performans üstünlüğü iddia edilmemektedir.
+
+\secpage{ONL'nin tercih edilebilmesi için bilimsel ölçütler}
+Bir matematiksel yapının bilimsel değeri, yeni bir ad taşımasından değil, sağlayabildiği kesin katkıdan ortaya çıkar. ONL'nin tercih edilmesi için mevcut bilgileri geçerli oldukları sınırlar içinde koruyabilmesi, ihtiyaç halinde yeni bilgi taşıyabilmesi ve ürettiği sonuçların doğruluğunu denetlenebilir biçimde göstermesi gerekir.
+
+Standart bir problem $\mathcal P_{\mathrm{std}}(x)=0$ ile ifade edilsin. ONL'nin ilgili problem için gerçekleştirilmesi
+\begin{equation}
+\mathcal P_{\mathrm{ONL}}(\Psi,S_t,g,\nabla)=0
+\end{equation}
+biçiminde düşünülebilir. Bir genişletmenin klasik alt katmanla tutarlı olması isteniyorsa, uygun gözlem veya izdüşüm $\pi$ altında seçilmiş uyumluluk koşulu
+\begin{equation}
+\pi\circ F_{\mathrm{ONL}}=F_{\mathrm{std}}\circ\pi
+\end{equation}
+sağlanmalıdır. Bu koşul genel olarak tanımdan çıkmaz; kullanılan gerçekleştirime göre ispatlanması gerekir. İlgili model bilinçli biçimde yeni fizik öneriyorsa, bu durumda yeni ve sınanabilir öngörülerin tanımlanması gerekir.
+
+ONL için araştırma açısından anlamlı bir karşılaştırma, aynı problemi önce standart matematiksel yöntemlerle, ardından ONL kaynak yapısı, geometri, cebir ve hata denetimiyle incelemektir. Sonuçların eşit doğruluk, aynı girişler ve aynı hesaplama koşulları altında karşılaştırılması gerekir. Yeni temsil mevcut yöntemde kaybolan bir bilgiyi koruyabilir, gerekli etkin kaynakları azaltabilir veya daha güçlü bir hata sınırı üretebilir. Bununla birlikte dönüşüm, kaynak seçimi, veri temsili ve geri dönüşün maliyetleri de hesaba katılmalıdır.
+
+Bu makalede verilen kaynak seçimi, etkileşim artığı ve kaynak birleştirme teoremleri belirli modeller için kesin matematiksel dayanaklardır. Bunların standart adaptif yöntemler, düşük-rank matematiği ve varyasyonel kuantum dinamiğiyle ilişkileri bulunmaktadır. ONL'nin bilimsel özgünlüğü ancak mevcut literatürdeki en yakın yöntemlerden hangi noktada ayrıldığının belirlenmesiyle ortaya çıkacaktır.
+
+Belki ONL'nin en değerli katkısı şu anda test ettiğim problemlerde değil, başka bir matematikçinin kendi araştırmalarında inceleyeceği bir cebirsel, topolojik veya geometrik problemde ortaya çıkacaktır. Derin bir matematiksel problemin, farklı bir kaynak ve temsil yaklaşımıyla yeniden incelenmesi bu nedenle değerlidir. Sonucun olumlu veya olumsuz olması araştırma açısından eşit biçimde kaydedilmelidir.
+
+\secpage{Yapay zekâ, araştırma yöntemleri ve sonuç}
+Bu araştırmanın kavramsal çıkış noktası bir bilişimci olarak yıllar içerisinde geliştirdiğim sorulardır. Sonraki araştırma aşamalarında gelişmiş yapay zekâ teknolojilerinden, bilimsel literatür tarama araçlarından, Python ve R gibi bilimsel programlama ortamlarından, sembolik matematik sistemlerinden, sayısal simülasyonlardan, yüksek hassasiyetli aritmetikten ve bilimsel dokümantasyon araçlarından yararlanılmıştır.
+
+Matematiksel modellerin geliştirilmesinde, formüllerin ve türetimlerin düzenlenmesinde, hesaplama kodlarının oluşturulmasında, karşı örneklerin incelenmesinde ve bu metnin doktora düzeyinde teknik bir bilimsel anlatım hedefiyle hazırlanmasında yapay zekâ desteği kullanılmıştır. Bu ifade çalışmanın akademik yeterliliğinin veya hakem denetiminden geçtiğinin iddiası değildir. Yapay zekâ sistemleri yanlış matematiksel çıkarımlar üretebilir. Araştırmada karşılaşılan hatalar ve başarısız yaklaşımlar da bu nedenle açıkça kaydedilmiştir. Bağımsız matematiksel ispat, literatür karşılaştırması ve akademik inceleme gereklidir.
+
+ONL, insanlığın oluşturduğu mevcut matematiksel ve fiziksel birikimin yerine başka bir sistem geçirmek amacıyla değil, bu birikimin üzerine yeni bir matematiksel yapı ekleyebilmek amacıyla geliştirilmektedir. Kaynak Sayısı, tek geometrik merkez, yönlü içsel durumlar, dinamik kaynak seçimi, klasik ve kuantumsal cebir, doğrusal ve doğrusal olmayan matematik, Öklidyen ve Öklid dışı geometri ile matematiksel hata sertifikasyonu bu araştırmanın ortak bileşenleridir.
+
+Sayıların yapısına ilişkin bir sorunun, uzay, zaman, madde, enerji ve evren üzerine düşünmeye yöneltmesi benim için bu araştırmanın en önemli motivasyonlarından biri olmuştur. Bir gün gözlemlediğimiz gerçekliğin bugün ayrı ayrı ele aldığımız ilişkilerini daha bütünlüklü bir matematiksel formülasyonla ifade edebildiğimizi düşünelim. Böyle bir gelişme yalnızca bugünkü sorularımızın yanıtlarını değil, gelecekte soracağımız soruları ve araştırma biçimlerimizi de değiştirebilir.
+
+ONL'nin gerçeği ve gerçekliği anlama çabamıza katkıda bulunabileceğine inanıyorum. Matematiksel ilerleme, kesin ve denetlenebilir sonuçlara dayanmalıdır. ONL'nin gerçek katkısının kapsamı, burada verilen yöntemlerin bağımsız araştırmacılar tarafından eleştirilmesi, geliştirilmesi, yeniden üretilmesi ve başka matematiksel problemlerde sınanmasıyla belirlenecektir.
+
+Bir bilişimcinin sıfıra bölünme hatasıyla başlayan merakı, beni sayıların yapısından kuantumsal cebire, uzay-zaman geometrisinden hesaplama karmaşıklığına kadar uzanan bir araştırma sürecine taşıdı. Gerçeğin peşinden giderken ulaşmaya çalıştığım amaç belirli bir teorinin haklı çıkması değil, mevcut bilimsel bilgileri koruyarak gerçekliği biraz daha doğru anlayabilmektir.
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{onlfirst} N. Öcal, \textit{Mevcut Bilimsel Birikimi Koruyarak Yeni Bir Sayı Doğrusu ve Yeni Bir Element ile Matematik ve Fizikte Ne Kadar İleri Gidebiliriz?} İlk araştırma makalesi, 2 Aralık 2026. Arşivde kayıtlı DOI: \url{https://doi.org/10.5281/zenodo.24746131} (bu sürümde dış kayıt yeniden doğrulanmamıştır).
+\bibitem{mono} N. Öcal, \textit{ONL — Omnium Sayı Doğrusu: Tek Merkezli Kaynak Matematiği, Çok Boyutlu Geometri ve Dinamik Hesaplama.} Teknik monografi, 6 Aralık 2026. Yazarın araştırma arşivi.
+\bibitem{d3} N. Öcal, \textit{ONL Deney 3 — R0–R9 Araştırma ve Devir Arşivi.} 6 Aralık 2026. Yazarın araştırma arşivi.
+\bibitem{finalx} N. Öcal, \textit{ONL-X2 MASTER-FINAL — Sonlu Araştırma Programı ve Devir Kaydı.} 6 Aralık 2026. Yazarın teknik raporu ve hesaplama arşivi.
+\bibitem{combined} N. Öcal, \textit{ONL — Bütünleşik Kaynak Matematiği.} 7 Aralık 2026. Yazarın teknik raporu, Python kaynak kodları ve hesaplama sonuçları.
+\bibitem{birkhoff} G. Birkhoff ve J. von Neumann, ``The Logic of Quantum Mechanics,'' \textit{Annals of Mathematics}, 37(4), 823--843 (1936). \url{https://doi.org/10.2307/1968621}.
+\bibitem{kato} T. Kato, ``On the Adiabatic Theorem of Quantum Mechanics,'' \textit{Journal of the Physical Society of Japan}, 5, 435--439 (1950). \url{https://doi.org/10.1143/JPSJ.5.435}.
+\bibitem{ashtekar} A. Ashtekar ve T. A. Schilling, ``Geometrical Formulation of Quantum Mechanics,'' arXiv:gr-qc/9706069. \url{https://arxiv.org/abs/gr-qc/9706069}.
+\bibitem{lubich} O. Koch ve C. Lubich, ``Dynamical Low-Rank Approximation,'' \textit{SIAM Journal on Matrix Analysis and Applications}, 29(2), 434--454 (2007). \url{https://doi.org/10.1137/050639703}.
+\bibitem{balle} B. Balle, P. Panangaden ve D. Precup, ``Singular Value Automata and Approximate Minimization,'' arXiv:1711.05994. \url{https://arxiv.org/abs/1711.05994}.
+\bibitem{clay} Clay Mathematics Institute, ``P vs NP,'' Millennium Prize Problems. \url{https://www.claymath.org/millennium/p-vs-np/}.
+\end{thebibliography}
+\noindent Yazarın arşivlerine ilişkin maddeler, araştırma sırasında oluşturulan birincil çalışma belgeleridir; bağımsız hakemli yayın olarak sunulmamaktadır. Diğer kaynaklar, kullanılan standart matematiksel yöntemlerin bağlamı ve özgünlük değerlendirmesi için başvuru noktalarıdır.
+
+\end{document}

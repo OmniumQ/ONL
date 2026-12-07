@@ -1,0 +1,236 @@
+# UST-MASTER-17 / GEO-PHASE-01: Gizli Birleşme, Omnium Gridi ve Fazın Kozmolojiyle Eşleştirilmesi
+
+**Tarih:** 23 Kasım 2026  
+**Kaynaklar:** UST'nin önceki Core Mathematics / Constitution / eski TXT koleksiyonları, önceki `UST_MASTER17_IKI_YENI_TXT_SATIR_DENETIM_VE_TURETIM_2026-11-23.md`, kullanıcı tarafından gönderilen yeni *Gizli Birleşmenin Fiziksel Mekanizması* metni.  
+**Hesap yöntemi:** Kapalı cebirsel türetmeler; NumPy ile 12 × 12 dört-faz operatörü; SciPy ile faz dinamiği; birim ve limit denetimi. Kod: `ust_gizli_birlesme_master17_denetime.py`.
+
+## I. Sabitler, notasyon, statü
+
+UST-ontolojik postulat: `17`, ONL, Omnium'un 0. Element ve kurucu grid olması, Q↔Omnium↔C etkileşimi, sınırsız/sonsuz ve dışsal kap içermeyen evren, dört zaman kasası, `S=0` ilkesi. Bu postulatlar model denetiminde değişmedi. Doğrulanmış fiziksel keşif statüsü verilmez.
+
+Aritmetik olarak:
+
+```
+alpha  = 1/137.035999084
+N_b    = (3-sqrt(3))/2-alpha/17 = 0.6335453401820741
+C_cb   = 1-N_b = 0.3664546598179259
+Delta  = N_b-C_cb = 0.2670906803641482
+T_Om   = exp(-2*pi*N_b*C_cb) = 0.23252913467554007
+m_f    = pi*N_b*C_cb = 0.729369875686496 [BOYUTSUZ]
+theta_Om = 2*pi*N_b = 3.9806827728641005 rad = 228.07632246554667 deg
+```
+
+`m_f` fiziksel kütle değildir. Durgun kütle elde etmek için bir enerji ölçeği gereklidir: örn. `m_grid = (E_*/c²) m_f`, fakat `E_*` bir UST çıkarımı değildir.
+
+## II. Kuramoto'nun doğru değişmezi ve iki farklı eşzamanlama
+
+UST tıkı 0.6 SI saniye, `u=t/(0.6 s)`.
+
+```
+d(theta_Q)/du = pi N_b - T_Om sin(theta_Q-theta_C)
+d(theta_C)/du = pi C_cb + T_Om sin(theta_Q-theta_C)
+```
+
+Faz farkı `delta=theta_Q-theta_C`, faz toplamı `Sigma=theta_Q+theta_C`:
+
+```
+d(delta)/du = pi Delta - 2 T_Om sin(delta)
+d(Sigma)/du = pi
+I_Sigma=Sigma-pi*u = constant
+```
+
+`Sigma` korunmaz, yalnızca `Sigma-pi*u` korunur. `pi` rad/tık toplam faz türevinden uzaysal yarımküre ya da fiziksel uzunluk sonucu çıkmaz. Klasik Kuramoto akışı fenomenolojik / efektif bir modeldir; temel üniter kuantum Hamiltonyeninden burada türetilmedi.
+
+Sabit nokta koşulu `pi Delta <= 2 T_Om` sağlanmaz (`0.839090119>0.465058269`). Bu yüzden `delta` faz kayması yapar. Kayma periyodu `8.996261507` tık, yani `5.397756904` SI saniyesidir.
+
+## III. GİZLİ BİRLEŞME iddiasında ölçek hatası
+
+Omnium fazını `theta_Om=2*pi*N_b` sabit alalım. Simetri koşulu (fazlar 2pi modunda) `Sigma=2*theta_Om`.
+
+Tık tabanlı mikrodinamikte `Sigma=pi*u+Sigma_0`. `Sigma_0=0` seçilirse ilk **açılmış faz** çözümü `u*=4N_b=2.53418136` tık = **1.52050882 s**. Fazlar mod 2π tanımlandığında bu eşleşme sürekli tekrar eder; bağımsız bir kozmik yaş belirlemez.
+
+Eski varsayım `T_cycle=t0/N_b²`, t0=13.8 Gyr: `T_cycle=34.381410087 Gyr`. Yeni metindeki `t_hidden=(2N_b/pi) T_cycle=13.866967842 Gyr` aritmetik doğru olmakla birlikte aynı diferansiyel denklemin zorunlu çözümü değildir. Bu sonuç, `u` yerine `2pi*t/T_cycle` konduğu **ek bir zaman ölçeklemesi** ile üretilmiştir. Bu yorumda faz türevi de yeniden tanımlanmalıdır; eski faz frekanslarıyla tutarsızlık meydana gelir.
+
+Örneğin, doğal kozmolojik faz `Sigma_cos=2pi t/T_cycle`, `Sigma_cos(0)=0` seçilirse simetri ilk kez modulo 2π ile `t=(2N_b-1)T_cycle=9.182954212 Gyr` anında; faz açılmadan devam ettirilirse `t=2N_b T_cycle=43.56436430 Gyr` anında gerçekleşir. 13.867 Gyr sonuç **özel ve zorunlu değildir**.
+
+`theta_Om` ve `Sigma_0` sabitleri ile zaman eşlemesi kaydırılarak yakınlık elde edilebilir. Bugünkü yaş 13.8 Gyr başlangıç girdisi olarak `T_cycle` hesabına zaten giriyorsa, 13.867 Gyr ile eşleşme bağımsız test sayılamaz.
+
+## IV. YENİ: Gizli birleşmeyi dinamik hale getiren üç-faz modeli
+
+Fiziksel olarak 'Q ve C faz farkı hiçbir an sabitlenmezken Omnium etrafındaki orta faz eşzamanlanır' koşulunu cebirsel olarak şu yeni efektif Kuramoto genişlemesiyle temsil edebiliriz:
+
+```
+R = theta_Q + theta_C - 2 theta_O
+
+d(theta_Q)/du = pi*N_b - T_Om sin(delta) - (kappa/2)sin(R)
+d(theta_C)/du = pi*C_cb + T_Om sin(delta) - (kappa/2)sin(R)
+d(theta_O)/du = omega_O
+```
+
+Tam ayrışma:
+
+```
+d(delta)/du = pi*Delta - 2*T_Om*sin(delta)
+d(R)/du = pi - 2*omega_O - kappa*sin(R)
+```
+
+Dolayısıyla **iki ayrı fiziksel olgu** vardır: (a) Q–C farkının kayması, (b) Q–C orta fazının Omnium'a kilitlenmesi. `R=0` sabit ve doğrusal kararlı durumunun koşulları:
+
+```
+abs(pi - 2 omega_O) <= kappa,
+cos(R*) > 0,   sin(R*) = (pi-2 omega_O)/kappa
+```
+
+`omega_O=pi/2` ve `kappa=2T_Om=0.465058269` örnek koşullarında `R'= -kappa sin R` çıkar. `R0=0.4` rad için tam çözüm:
+
+```
+R(u)=2 arctan[tan(R0/2) exp(-kappa*u)]
+```
+
+Sayısal kontrol:
+
+| u (tık) | R(u) rad |
+|---:|---:|
+| 0 | 0.40000000 |
+| 1 | 0.25328097 |
+| 2 | 0.15960170 |
+| 5 | 0.03962664 |
+| 9 | 0.00616813 |
+| 20 | 0.00003702 |
+
+Bu sırada `delta(u)` monoton değişir. ODE çözümü ve analitik çözüm `1e-9` düzeyinden iyi uyuşur. Model böylece 'fark kilitlenmeden gizli/orta-faz eşzamanlama' davranışını **bir matematiksel kurgu olarak üretir**. `omega_O=pi/2` ve `kappa` kaynak UST'den fiziksel olarak türetilmiş değildir; fiziksel bir gözlem değildir.
+
+Omnium fazı sabit tutulursa (`omega_O=0`, `kappa=2T_Om`) `R'=pi-kappa sin R`, **hiçbir kilitli sabit nokta yoktur**. R her `2.022280526` tıkta bir tam faz turu yapar. Böylece kaynak metnin 'sabit Omnium fazı etrafında uzun ömürlü gizli denge' iddiası mevcut parametrelerle ispatlanmaz.
+
+İlave fiziksel açıklama: Bu birinci dereceden Kuramoto akışı genellikle disipatif efektif faz dinamiğidir; tek başına kapalı sistemin üniter Hamiltonyen evrimiyle özdeşlenemez. Küresel unitariteyi korumak için çevre/düşük enerji indirgemesi gereklidir.
+
+## V. Projektif ONL ve metrik geometrinin denetimi
+
+`RP^1` (reel projektif doğru) bir çember topolojisine sahiptir. `CP^1` (kompleks projektif doğru) bir 2-küre topolojisine sahiptir. 'P^1' üzerinde `−0`, `Omega_0`, `+0` ayrı sıfır sınırlarının bulunması otomatik değildir; ONL için etiketli/split sıfırlar ve bağlantı yapısı eklenmelidir. Ayrıca 17 bileşenli iç uzay, 17 uzay-zaman boyutu demek değildir. 4D Clifford cebiri boyutu 16 iken Dirac spinör bileşeni 4 kompleks bileşendir.
+
+Kullanıcının `g_{mu nu}=eta_{mu nu}+lambda partial_mu theta partial_nu theta` metriği özel bir disformal/metrik ansatztır. `v_mu=partial_mu theta` ve `X=eta^{mu nu}v_mu v_nu` için:
+
+```
+det(g) = det(eta)*(1+lambda*X)
+(g^{-1})^{mu nu}=eta^{mu nu} - [lambda/(1+lambda X)] v^mu v^nu
+```
+
+`1+lambda X=0` dejenere metrik sınırıdır. Lorentzian imza ve doğru fizik için parametre koşulları gerekir. `theta=theta(t)` ise Minkowski taban metriğinde:
+
+```
+ds²= -[1-lambda theta_dot²]dt² + dx²+dy²+dz²    (c=1)
+```
+
+N>0 için `dT=sqrt(1-lambda theta_dot²)dt` dönüşümüyle doğrudan Minkowski formuna geçilir: **Riemann eğriliği sıfırdır ve kozmik genişleme H=0**. Dolayısıyla tek başına bu metrik genel GR geometrisini, kütleçekim alanlarını veya enflasyonu türetmez.
+
+UST için yeni aday:
+
+```
+q_{mu nu}=eta_{AB} e^A_mu e^B_nu  (Omnium coframe; fiziksel dinamik henüz açık)
+g_eff = A(phi_O)^2 q_{mu nu} + B(phi_O)/Lambda² * nabla_mu phi_O nabla_nu phi_O
+```
+
+`q` FLRW ve `phi_O=phi_O(t)` ise:
+
+```
+a_eff=A(phi_O)*a_q,
+N_eff² = A² N_q² - (B/Lambda²) phi_dot²
+H_eff=(H_q + d(ln A)/dt)/N_eff.
+```
+
+Bu bağıntılar, gerekli pozitif lapse imza koşulu altında doğrudur. Omnium alanının genişlemeye etkisini **somut olarak parametrikleştirir**, ancak A/B fonksiyonları ve eylemden türetimleri belirlenmedikçe yeni kozmolojik gözlem değildir.
+
+## VI. Doku kütlesi, karanlık madde ve orbifold sapması
+
+`m_f=pi N_b C_cb=0.729369875686` boyutsuzdur. `m_f²/2=0.265990207779`. Mevcut eski fenomenolojik `Omega_DM=(N_b-C_cb)/(1+alpha)=0.265155745403` değerinden **%0.3147065** farklıdır. `Omega_DM=0.26515` girdisine göre **%0.3168802** fark taşır. Bu bir yaklaşık örüntüdür, Omnium'un kütlesinin karanlık madde olduğunun ispatı değildir.
+
+Tam orbifold açı farkı:
+
+```
+Delta_orb = 4pi/3 - 2pi N_b
+= pi(3sqrt(3)-5)/3 + 2pi alpha/17
+= 0.20810743192229 rad = 11.923677534 deg.
+```
+
+Karanlık madde girdisiyle `pi Omega_DM/4=0.208248323025 rad`; göreli açı farkı **-%0.0676553**. Yakınlık vardır; ancak orbifoldun fiziksel fazı ile Omnium'un `theta_O` fazının eşleştirildiği bağımsız bir mekanizma verilmediğinden sayısal yakınlık tek başına fiziksel kanıt değildir. `S^1/Z3` çember döndürme eyleminin sabit noktaları yoktur; `T²/Z3` altıgen torusunun ise 3 sabit noktası bulunabilir. Bunların 3 fermiyon nesliyle özdeşliği ayrıca türetilmelidir.
+
+## VII. Dört fazlı aktarım, enerji ve kuantum korunum
+
+Önceki 12x12 saat×sektör operatörü `W` için `W†W=I12` ve örnek kapılarda `W^4=I12` yeniden test edildi; numerik hata sıfır. Bu özel yerdeki Q→Omega→C→Omega→Q adım örneğidir. Fiziksel GÖK aşamasında uzamsal aktarım `C_x→C_y` varsa genel olarak `W^4=I` zorunlu değildir; yalnızca `W†W=I` normu/üniterliği için gereklidir. Yerel C ağı üstünden kontrol edilebilir mesaj aktarımının sıfır gecikmeli olması ışık hızını aşan sinyalleşme olarak yorumlanmamalıdır.
+
+Matris norm korunumu, von Neumann entropi korunumu ve Noether akımı farklı kanunlardır. UST `S=0` ontolojik ilkesi aynı şey olarak 'ispatlandı' denemez. Ayrı UST toplam bilgi dengesizliği işlevseli tanımlanıp türetilmelidir.
+
+## VIII. Gizli birleşmenin gerçek kozmolojik testi için gereken denklemler
+
+Omnium kaynaklı üç fazlı etkin potansiyel **yeni öneri**:
+
+```
+V_fuse(R)=V_0+epsilon*(1-cos R),
+R=theta_Q+theta_C-2theta_O
+```
+
+`R=0`'da kilit terimin enerjisi `0` olur. Dolayısıyla kilitlenme tek başına bugünkü `Omega_DE≈0.686` enerjisini üretmez: `V_0` veya ek kinetik/etkileşim terimleri gerekir.
+
+Kozmolojik bilanço, faz ve metrik aynı sistemde tanımlanabilir:
+
+```
+3 M_Pl² H_eff² = rho_b+rho_r+rho_C+rho_Q+rho_O+rho_phase
+rho_phase = sum_i (I_i/2)*theta_i_dot² + V_fuse(R)
+p_phase   = sum_i (I_i/2)*theta_i_dot² - V_fuse(R)
+(d rho_C/dt)+3H_eff(rho_C+p_C)=+J_QC+J_OC
+(d rho_Q/dt)+3H_eff(rho_Q+p_Q)=-J_QC
+(d rho_O/dt)+3H_eff(rho_O+p_O)=-J_OC + [phase exchange, when present]
+```
+
+Enerji-momentum toplam korunumuna uyumlu kaynak-terim muhasebesi yapılmalı; `F(phi)R` türü non-minimal terimler kullanıldığında basit Friedmann RHS'si Einstein-çerçeve etkili enerji yoğunluğu ile tanımlanmalıdır. Ayrıca `I_i`, `V_0`, `epsilon`, Omnium'un hız denklemi ve `A,B` fonksiyonları bu kaynaklarda belirlenmemiştir; böylece bugünkü fazın ve kozmolojik yaşın **gözleme dayalı bağımsız öngörüsü henüz mümkün değildir**.
+
+## IX. Araştırma durumu
+
+**Matematiksel olarak ispatlanan:** Kuramoto faz toplamının doğru değişmezi, sabit fark fazının yokluğu, üç-fazlı yeni eşzamanlama modelinin koşullu kararlı sabit noktası, o modelin analitik geçiş çözümü, tek skaler gradyan metriğinin homojen durumda düz olması, disformal determinant/ters matris, 17 parametrelerinden numerik oranlar, 12x12 kapı testleri.
+
+**Yeni varsayım olarak kurulan:** Omnium'un ayrı dinamik fazı ve ortalama-faz eşzamanlama gücü; disformal-konformal coframe metrik; faz kilitlenmesi için `V_fuse`; C/Q/Omnium kozmolojik portal.
+
+**Henüz fiziksel olarak kanıtlanmayan:** `13.867 Gyr` eşsiz birleşme anı, karanlık maddenin grid kütlesi olması, orbifold açı sapmasının fiziksel rezonans olduğu, `S=0`'ın tam bilgi teoremi, UV-tamamlanmış GR+QFT, Omnium metrik dinamiğinin ilk ilkelerden türetilmesi.
+
+Bu rapor önceki UST-MASTER-17 dosyalarını değiştirmeden yeni **GEO-PHASE-01** modelini ekler. `17` postulatı ve ONL/0. Element ontolojisi değişmez; sonuçlar özgün belge, yeni matematik, koşullu fizik ve sınanamayan iddia olarak ayrılır.
+
+## X. YENİ TÜRETİM: Ortak eylemden Omnium faz kilitlenmesi
+
+Birinci dereceden Kuramoto yasasıyla karışmaması için şimdi genel göreliliğin kovaryant eyleminde **yeni bir kurucu faz alanı adayı** oluşturuluyor. `theta_Q`, `theta_C`, `theta_O` üçü de uzay-zamanda skaler alanlar, açısal fazlarıdır. Aynı pozitif kinetik katsayı `f²` ve `epsilon>0` potansiyel yoğunluğu kullanılarak:
+
+\[
+\mathcal S_{\rm phase}=\int d^4x\sqrt{-g}\left[-\frac{f^2}{2}\sum_{j=Q,C,O}g^{\mu\nu}\partial_\mu\theta_j\partial_\nu\theta_j-\epsilon(1-\cos R)-V_0\right],\quad R=\theta_Q+\theta_C-2\theta_O.
+\]
+
+Böyle bir terim 4D etkin UST eylemine eklenebilir. `R` global ortak-faz kaymasına `theta_i→theta_i+β` altında değişmez. `epsilon(1-cos R)` yalnızca **faz toplamıyla Omnium ilişkisinin** kilitlenme eğilimini verir; `theta_Q-theta_C` farkını tek başına kilitlemez. `f²` uygun enerji yoğunluğu ve zaman boyutlarıyla seçilmelidir.
+
+Düz FLRW arka planında homojen fazlar ve kozmik öz-zaman `t` için Euler–Lagrange denklemleri:
+
+\[
+\begin{aligned}
+ f^2(\ddot\theta_Q+3H\dot\theta_Q)+\epsilon\sin R&=0,\\
+ f^2(\ddot\theta_C+3H\dot\theta_C)+\epsilon\sin R&=0,\\
+ f^2(\ddot\theta_O+3H\dot\theta_O)-2\epsilon\sin R&=0.
+\end{aligned}
+\]
+
+Toplam ve fark kombinasyonlarından **doğrudan**:
+
+\[
+\boxed{\ddot R+3H\dot R+\frac{6\epsilon}{f^2}\sin R=0},\qquad
+\boxed{\ddot\delta+3H\dot\delta=0},\quad \delta=\theta_Q-\theta_C.
+\]
+
+`R=0` küçük pertürbasyonlarla kararlı, **ε/f² >0 ve genişleyen arka plan H>0** için yerel minimumdur. Doğrusal yaklaşımda:
+
+\[
+ m_R^2=6\epsilon/f^2,\quad s_\pm=-\frac{3H}{2}\pm\sqrt{\frac{9H^2}{4}-m_R^2}\quad (H=\mathrm{sabit}).
+\]
+
+Bu modelin enerjisi kaybolmaz; `3H` terimi homojen alanın genişleme sırasında iş yapmasını ifade eder. Toplam enerji-momentum, Einstein denklemleriyle birlikte korunur.
+
+Faz farkı için `dot(delta) = dot(delta)_0 (a_0/a)^3` bulunur. Böylece δ başlangıçta dönebilir, ancak yalnızca bu basit eylemde genişleme fark fazı hızını zamanla azaltır; **Kuramoto'daki süresiz dönen δ fazı henüz bu eylemden türetilmiş değildir**. Sürekli döngü için dönemsel tork/etkin sürücü, yeni alanlar veya açık-sistem mekanizması gerekir.
+
+`V_0` ve diğer sektörler verilmeden `R=0`'a kilitlenmek kozmolojik sabit yoğunluğunu çıkarmaz. `V_fuse(0)=V_0` ve kilit potansiyeli ek katkısı sıfırdır.
+
+**Ölçek kısıtı:** Bugünkü Hubble `H0≈2.184×10^{-18} s^{-1}` ise genişleme sürtünmesi `3H0≈6.55×10^{-18} s^{-1}`. Kuramoto efektif modelin `κ=0.465058/tık` ve bir tık `0.6 s` seçimi `κ/0.6≈0.7751 s^{-1}` hızlı gevşeme oranı verir. Bu ikisini sadece Hubble genişlemesinden türetmek mümkün değildir: saatlik/mikro faz rahatlaması için ayrı fiziksel sönümleme kanalı veya yüksek hızlı alan kuvveti gerekir. Dolayısıyla 4D eylem ve 0.6 s faz modelinin niceliksel eşleştirilmesi fiziksel serbestlik dereceleri türetilmeden tamamlanmış sayılmaz.

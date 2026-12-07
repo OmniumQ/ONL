@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Integrated UST17+ONL+0.Element: one Omnium Phi=o^T X, dynamic 17 mean,
+three dynamic UST coordinates delta,theta,chi, Gaussian fluctuations with Hartree
+backreaction, SOURCE canonical UST site quartic lambda_x/4 sum X_j^4,
+additional 0.Element single-Omnium lambda_om (o.X)^4/4.
+All one finite dimensional flat-time variational model; energy conserved.
+3 qubits Z-couple to classical Gaussian quadratures of fluctuations (NEW untested sensor law).
+No complete 4D GR+QFT, no Higgs/ghosts or experimentally calibrated couplings.
+"""
+from pathlib import Path
+import math, json, importlib.util
+import numpy as np
+from scipy.integrate import solve_ivp
+spec=importlib.util.spec_from_file_location('b',str(Path(__file__).resolve().parent/'ONL_UST_0Element_QEC_entegre_turetim_hesap.py'));b=importlib.util.module_from_spec(spec);spec.loader.exec_module(b)
+N=17;I=np.eye(N);o=b.om;oo=np.outer(o,o);j=np.arange(N);s=np.sqrt(2/N)
+PAR={'N':17,'m0_sq':.55,'mu_sq':.0289,'lambda_X':.1,'lambda_om':1.,
+     'lambda_chi4':.01,'lambda_lock4':.005,'f_delta_sq':4.,'f_theta_sq':4.,'f_chi_sq':4.,
+     'initial_Omega':.9,'initial_delta':.1,'initial_theta':0.,'initial_chi':.2,
+     'initial_thermal_T':.035,'gate_T':2.25,'phase_eta':4.2,
+     'sigma_sensor':.17,'three_sites':[0,1,4],'sensor_h':[1/3]*3}
+
+def Mder(d,chi):
+    # reference UST sign q_delta(j)=cos(2*pi*j/17 - delta) ; c=cos(4*pi*j/17 -2delta)
+    q=s*np.cos(2*np.pi*j/N-d); c=s*np.cos(4*np.pi*j/N-2*d)
+    dq=s*np.sin(2*np.pi*j/N-d);dc=2*s*np.sin(4*np.pi*j/N-2*d)
+    W=b.CB*(np.outer(q,o)+np.outer(o,q))+b.NB*(np.outer(c,o)+np.outer(o,c))
+    Wd=b.CB*(np.outer(dq,o)+np.outer(o,dq))+b.NB*(np.outer(dc,o)+np.outer(o,dc))
+    B=(b.NB/b.TOM)*b.L+math.pi*b.NB*(1+chi)*W
+    Bd=math.pi*b.NB*(1+chi)*Wd
+    Bc=math.pi*b.NB*W
+    M=PAR['m0_sq']*I+PAR['mu_sq']*B@B
+    Md=PAR['mu_sq']*(B@Bd+Bd@B)
+    Mc=PAR['mu_sq']*(B@Bc+Bc@B)
+    return M,Md,Mc
+
+def calc(lamOm):
+    p=PAR; A=p['initial_Omega'];d0=p['initial_delta'];th0=p['initial_theta'];c0=p['initial_chi'];T=p['gate_T']
+    q0=A*o;v0=np.zeros(N)
+    M0,_,_=Mder(d0,c0)
+    Q0=p['initial_thermal_T']*np.linalg.inv(M0+3*p['lambda_X']*np.diag(q0*q0)+3*lamOm*A*A*oo)
+    for k in range(250):
+       diagQ=np.diag(Q0);varO=float(o@Q0@o)
+       K=M0+3*p['lambda_X']*np.diag(q0*q0+diagQ)+3*lamOm*(A*A+varO)*oo
+       Qn=p['initial_thermal_T']*np.linalg.inv(K)
+       if np.linalg.norm(Qn-Q0)<1e-13:break
+       Q0=.35*Q0+.65*Qn
+    P0=p['initial_thermal_T']*I
+    Z=[I,np.zeros((N,N)),np.zeros((N,N)),I,np.zeros((N,N)),np.zeros((N,N))]
+    y0=np.r_[q0,v0,d0,0.,th0,0.,c0,0.,np.asarray(Z).ravel()]
+    def core(t,y,energy=False):
+       q,v=y[:N],y[N:2*N]
+       d,vd,th,vth,chi,vchi=y[2*N:2*N+6]
+       F,Fp,G,Gp,IF,IG=y[2*N+6:].reshape(6,N,N)
+       Q=F@Q0@F.T+G@P0@G.T
+       Pm=Fp@Q0@Fp.T+Gp@P0@Gp.T
+       diagQ=np.diag(Q); Om=float(o@q);varO=float(o@Q@o)
+       M,Md,Mc=Mder(d,chi)
+       K=M+3*p['lambda_X']*np.diag(q*q+diagQ)+3*lamOm*(Om*Om+varO)*oo
+       locked=17*d-4*th
+       if not energy:
+          accelq= -M@q -p['lambda_X']*(q**3+3*q*diagQ)-lamOm*(Om**3+3*Om*varO)*o
+          dd=(-.5*(q@Md@q+np.trace(Md@Q))-17*p['lambda_lock4']*math.sin(locked))/p['f_delta_sq']
+          dth=(4*p['lambda_lock4']*math.sin(locked))/p['f_theta_sq']
+          dc=(-.5*(q@Mc@q+np.trace(Mc@Q))-2*p['lambda_chi4']*chi*(1-chi)*(1-2*chi))/p['f_chi_sq']
+          return np.r_[v,accelq,vd,dd,vth,dth,vchi,dc,np.asarray([Fp,-K@F,Gp,-K@G,F,G]).ravel()]
+       elin=.5*(v@v+np.trace(Pm)+q@M@q+np.trace(M@Q))
+       ex=p['lambda_X']/4*np.sum(q**4+6*q*q*diagQ+3*diagQ**2)
+       eo=lamOm/4*(Om**4+6*Om*Om*varO+3*varO**2)
+       ech=p['lambda_chi4']*chi*chi*(1-chi)**2
+       elock=p['lambda_lock4']*(1-math.cos(locked))
+       ephase=.5*p['f_delta_sq']*vd*vd+.5*p['f_theta_sq']*vth*vth+.5*p['f_chi_sq']*vchi*vchi
+       return {'E_total':float(elin+ex+eo+ech+elock+ephase),'E_quartic_X':float(ex),'E_quartic_Om':float(eo),
+          'Omega':float(Om),'Omega_variance':float(varO),'transverse_norm':float(np.linalg.norm(q-Om*o)),
+          'delta':float(d),'theta':float(th),'chi':float(chi),'lock':float(locked),
+          'smallest_K_eig':float(min(np.linalg.eigvalsh(K))),'min_Q_eig':float(min(np.linalg.eigvalsh(Q))),
+          'symp_norm':float(np.linalg.norm(F.T@Gp-Fp.T@G-I))}
+    sol=solve_ivp(core,(0,T),y0,method='DOP853',rtol=2.5e-10,atol=4e-12,dense_output=True)
+    if not sol.success:raise RuntimeError(sol.message)
+    init=core(0,y0,True);last=core(T,sol.y[:,-1],True)
+    energy_trace=[{'t':float(ti),**core(ti,sol.sol(ti),True)} for ti in np.linspace(0,T,11)]
+    max_rel_trace=max(abs(z['E_total']-init['E_total'])/init['E_total'] for z in energy_trace)
+    F,Fp,G,Gp,IF,IG=sol.y[2*N+6:,-1].reshape(6,N,N)
+    Sigma=p['phase_eta']**2*(IF@Q0@IF.T+IG@P0@IG.T)
+    Sigma=Sigma[np.ix_(p['three_sites'],p['three_sites'])]
+    old=b.PAR.copy();b.PAR.update({'sigma_sensor':p['sigma_sensor'],'h':p['sensor_h']})
+    binary=b.optimize_gain(Sigma,[0.]);three=b.optimize_gain(Sigma,[-.35,.35]);four=b.optimize_gain(Sigma,[-.5,0,.5])
+    analog=1-b.F_ent_from_cov(b.sensor_model(Sigma)['Sigma_cond'])
+    def objective(t):return -b.optimize_gain(Sigma,[-float(t),float(t)])['F_e']
+    from scipy.optimize import minimize_scalar
+    opt=minimize_scalar(objective,bounds=(.07,1.2),method='bounded',options={'xatol':1e-4})
+    three_opt=b.optimize_gain(Sigma,[-opt.x,opt.x])
+    b.PAR.update(old)
+    return {'lambda_Om':lamOm,'state_before':init,'state_after':last,
+       'max_rel_energy_drift':max_rel_trace,'energy_trajectory':energy_trace,
+       'symplectic_error':last['symp_norm'],'Sigma':Sigma.tolist(),
+       'Sigma_eigenvalues':np.linalg.eigvalsh(Sigma).tolist(),
+       'pL_no_sensor':1-b.F_ent_from_cov(Sigma),'pL_binary':binary['p_L'],
+       'pL_ONL_three_fixed':three['p_L'],'pL_ONL_three_opt':three_opt['p_L'],
+       'threshold_opt':opt.x,'pL_four':four['p_L'],'pL_analog':analog,
+       'solver_nfev':sol.nfev}
+
+def main():
+   out={'description':'Unified 17 real scalar UST dynamic X+δ+θ+χ, canonical λX local quartic, additional 0.Element projection quartic, Hartree Gaussian fluctuations with energy backreaction, ONL side classical sensor',
+      'parameters':PAR,'limitations':['flat spacetime no GR dynamical metric','Higgs and SM loops excluded','Hartree approximation to non-Gaussian field','classical Gaussian sensor-qubit coupling is unmeasured'],
+      'models':{}}
+   for lam in [0.,1.]:
+      print('running single Omnium plus source quartic lambda=',lam,flush=True)
+      z=calc(lam);out['models'][str(lam)]=z
+      print('E drift',z['max_rel_energy_drift'],'symp',z['symplectic_error'],'Om',z['state_after']['Omega'],'chi',z['state_after']['chi'],'delta',z['state_after']['delta'])
+      print('pL',[(k,v) for k,v in z.items() if k.startswith('pL_')],flush=True)
+   file=(Path(__file__).resolve().parent/'ONL_UST_0Element_QEC_TAM_BIRLESIK_HARTREE_2026_12_05.json')
+   file.write_text(json.dumps(out,indent=2,ensure_ascii=False));print('saved',file)
+if __name__=='__main__':main()

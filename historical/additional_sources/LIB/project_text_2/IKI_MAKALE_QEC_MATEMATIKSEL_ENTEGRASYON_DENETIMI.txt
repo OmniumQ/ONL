@@ -1,0 +1,69 @@
+# ONL ve Omnium PDF'lerinin önceki UST/QEC hesaplarına entegrasyon denetimi
+**Tarih:** 2026-12-05  
+**Kaynak 1:** `ONL_Research_EN.pdf`, 34 s. (özellikle s. 4–10, 23–28, 30–32).  
+**Kaynak 2:** `ONL_Omnium_EN.pdf`, 12 s. (özellikle s. 3–9).  
+**Uyarı:** Bu yeni bağımsız koşullu hesap fiziksel olarak doğrulanmış UST–kuantum donanım kuplajı değildir. Her ayrım ayrıca belirtilmiştir.
+
+## A. Neler daha önce dahil edilmişti / eksikti?
+Önceki çalışma ONL üçlü etiketlerini klasik sendrom karar mekanizması olarak ve Omnium'un quartic etkin alan potansiyelini ayrı altmodel olarak kullandı. ONL'deki Puiseux field/residue/değerleme, delayed observation ve risk-optimal Bayes güncellemesi, dinamik Source Number, weighted ONL graph ve Omnium'un termal bilançosu birlikte hesaplanmamıştı. Makalelerin tümünün daha önce fiziksel UST hesaplarına dahil edildiğini ileri sürmek doğru değildir.
+
+## B. Kaynakların matematiksel sınırları
+1. Kaynak 1 s.4–9: O = R^- ∪{-0, Ω0, +0}∪R^+ bir gözlem uzayıdır. Tam sayılı 3 etiketli lif ve diğer yerlerde 1 elemanlı lif olduğundan π:O→R aynı kümede uyumlu toplamsal grup homomorfizmasına dönüşemez. Aritmetik korunumu için K real-closed Puiseux alanı ve finite valuation ring/residue kullanılır. O etiketi doğrudan bir fiziksel qutrit değildir.
+2. Kaynak 1 s.25–28: I(S;Q(Y))≤I(S;Y), Bayes risk R*(Y)≤R*(Q(Y)). Kaynakta özgün deneyin sert/terminal-uyarlamalı/dört-seviye/analog yüzdeleri: 4.64379231 / 3.90903088 / 3.87280141 / 3.72274840. Ayrık etiketlerin aynı veriye sahip optimal analog çözücüden daha üstün olduğu iddia edilmemiştir.
+3. Kaynak 2 s.4–6: Ontolojik Ω0 ile fiziksel etkin Ω(x,t) farklı nesnelerdir; alan denklemi ∂²_t Ω - ∇²Ω + m²Ω + λΩ³ = J model önerisidir, fiziksel olarak doğrulanmış parçacık/alan değildir.
+4. Kaynak 2 s.9: Htotal = Hsys + Henv + Hint + HΩ + HsΩ önerilir ve Cth(T) Ṫ = Pin−Pcooling+PΩ. PΩ'nın yönü ve gücü türetilmemiştir; ideal entropy erasure ısı alt sınırı gerçek buzdolabı gücü değildir.
+
+## C. İki PDF'nin ve UST'nin tek koşullu hesabı
+Önceki UST'nin iç-spektral ansatzını kullandık:
+- N=17 yalnız iç mod boyutu, fiziksel kübit sayısı değildir.
+- L17=2I−S−S^T, o=(1,…,1)/√17, q_j=√(2/17)cos(2πj/17), c_j=√(2/17)cos(4πj/17).
+- W=Ccb(qoᵀ+oqᵀ)+Nb(coᵀ+ocᵀ); B=(Nb/TOm)L17+πNb W, K=I+B².
+- Nb=.6335453401820732; TOm=.2325291346755397.
+- Klasik denge T=.65 (boyutsuz), Ω=oᵀX ve λ_X=0 altmodelde, 16 ortogonal Gauss modu integralle eleyerek v0=T oᵀK^{-1}o=0.2686563796110.
+- fλ(z) ∝ exp[-z²/(2v0)−λz⁴/(4T)].
+- **Yeni ve özgür fiziksel kuplaj varsayımı:** HsΩ=(ℏ/2)g Ω Z. Tek bir fiziksel kübit üzerinde yarı-statik alan gerçekleşmesi U_z=exp[-i g t z Z/2]. Üç ayrı fiziksel kübit için bağımsız Ω örnekleri seçilmiştir; bu, ortak geometrik Omnium alanının zorunlu sonucu değildir. Çift-kübit ortak-kaynak sınırı ayrı hesaplanmıştır.
+- g t = .5 (boyutsuz, seçilmiş), bu kanal Eλ(ρ)=∫fλ(z)U_zρU_z†dz'dir. pZ=[1−E cos(g t Ω)]/2. Her λ için integral normalize edilmiştir, kanal CPTP'dir.
+- Üç fiziksel kübitli faz-kodu, hata temsilcileri {I,Z1,Z2,Z3}; her iki X-stabilizatörün sendromu Y∼N(μ(2s−1),1), μ=1.5.
+- Aynı iki analog sendrom okumasına dayalı dört çözücü karşılaştırıldı: hard sign; ONL üçlü eşikler [-.75,.75] ve posterior-MAP; 4-bin [-1,0,1]; tam analog posterior-MAP. Ek ölçüm hakkı verilmedi; bütçeler eşit. İdeal sendrom ve ideal kurtarma üst referanstır.
+- Ölçüm sonrası entanglement fidelity başarısı: P(correct E and selected representative). Noncorrectable çift ve üçlü faz hataları başarı sayılmadı. Kapı, reset ve tam FTC hataları bu küçük modelde yok.
+
+## D. Hesaplanmış sonuçlar
+| λΩ | Var Ω | Fiziksel pZ | İdeal düzeltme hatası | Hard çözümleme | ONL üçlü-MAP | Dört-seviye | Tam analog MAP |
+|--:|--:|--:|--:|--:|--:|--:|--:|
+| 0 | .26865638 | .01651221 | .00080896 | .03906024 | .03788445 | .0269136 | .02350619 |
+| 1 | .21620327 | .01334870 | .0005298 | .0324843 | .0318852 | .0240782 | .0197842 |
+| 3 | .17329179 | .0107311 | .0003430 | .0270245 | .0257125 | .0217503 | .0165536 |
+| 10 | .12136061 | .00753880 | .00016964 | .02034280 | .01815114 | .0171871 | .01236695 |
+| 30 | .08066258 | .0050217 | .0000754 | .0149896 | .0121634 | .0117301 | .0087946 |
+
+Buradaki `pZ` alanın **önerilmiş** fiziksel kuplajıyla hesaplanan saf faz-flip kanalına eşlenmesidir; gözlemsel veri değildir. İki varsayımın kapatılma kontrolü: g→0 ise pZ→0; λΩ→0 ile başlangıç Gauss integraline dönülür.
+
+λ=0 için optimal aranan iki ternary eşik [.33604,1.36234] verir ve risk .02419966'dır; buna rağmen tam analog .02350619 daha iyidir. λ=10 için optimal ternary eşikler [.47426,1.62671], risk .01285519 ve analog .01236695. Değişken/yerel ONL Source Number kalibre edilmiş Bayes sınırını taşımak için kullanılabilir, ancak standart posterior olasılıklarındaki fiziksel bilgi miktarını büyütmez.
+
+0→10 için: VarΩ %54.83 azalır; pZ %54.34 azalır; ideal mantıksal faz-kodu hatası %79.03 azalır; gerçekçi gürültülü okuyuculu ONL üçlü örneği .037884→.018151 (yaklaşık %52.09 azalma). Önceki '%79 gürültü azalması' doğrudan fiziksel varsayım olarak kullanılmamıştır. Bunlar λ bağımsızca seçilerek karşılaştırılan iki alternatif etkin sistemdir, fiziksel tuning demonstrasyonu değildir.
+
+## E. Ortak fiziksel Omnium alanında DFS – 2 kübit
+Aynı Ω(t) iki qubit için H=(ℏg/2)Ω(Z1+Z2) seçilirse odd kod {|01>,|10>} tam kolektif faz DFS'dir, çünkü (Z1+Z2)Podd=0. Bu iki-boyutlu Hilbert bilgisi Ω'nın tek bir moda aktarılmasını gerektirmez.
+- λ=0: F_odd=1, F_even=.93715154; %10 g1−g2 asimetrisinde F_odd≈.99983212.
+- λ=10: F_odd=1, F_even=.97039195; %10 asimetrisinde F_odd≈.99992415.
+Geri kalan hata türleri ve mantıksal kapılar bu DFS tarafından otomatik düzeltilmez.
+
+## F. ONL ağırlıklı grafiği gerçekten aktifleştirirsek?
+Kaynak 1 s.23'teki L=[[1,-1,0],[-1,3,-2],[0,-2,2]] özdeğerleri 0,3−√3,3+√3'dür. p(t)=exp(−tL)p(0), t=1 ve p(0)=(1,0,0) için [.50876495,.28496391,.20627114] kaynak sonucu bağımsız tekrarlandı.
+**Fakat klasik hata etiketlerini gerçekten difüzyona uğratmak bilgi kaybettirir.** İki olası başlangıç etiketi sol ve sağ eşit olasılıklı ise: t=0 mutual information 1 bit, t=1 yalnız .08009805 bit; Bayes sınıflama hatası .34875310. Bu grafik yapısı ayrı fiziksel mekanizma verilmeden QEC sendrom motoru gibi davranamaz.
+
+## G. Reset ve termal alt sınır
+3-kübit ideal faz kodunda hata olasılığı p için dört sendrom olasılığı [1−3p(1−p), p(1−p),p(1−p),p(1−p)]. Kaynak 2'nin enerji denkleminde PΩ özgürdür. İşte yalnız ideal kayıt silme alt sınırı, ayrıca varsayılan 20 mK sıcaklıkta: Qmin=kB T ln(2) H(S).
+- λ=0: H(S)=.35814618 bit, Qmin=6.8549×10^-26 J.
+- λ=10: H(S)=.19053754 bit, Qmin=3.6469×10^-26 J.
+Bu hesap gerçek kontrol / soğutucu güç tüketimi değildir. Kaynak 2'nin PΩ değerine dair sıfırdan bir fiziksel türetim yoktur. Dört Kasa birimleri aynı yerel öz-zamana çevrilmeden oran karşılaştırması yapılamaz.
+
+## H. Statü ve kesin ilerleme
+**Bu çalışmada gerçekten hesaplandı:** 17 iç-mod spektral çekirdeği, kuartik Omnium marginal integrali, fiziksel faz-kanalı CPTP karışımı, 3-kübit sendrom sınıflaması, Bayes optimum vs ternary etiket kaybı, ONL grafik difüzyonu ve 2-kübit ortak-kaynak DFS ile ideal reset entropisi.
+**Tam entegre edilmedi:** Puiseux alanının fiziksel bir kübit kuplajına dönüşmesi (kaynakta yok), ONL tüm 40 matematiksel başlığı ayrı fiziksel mekanizma haline getirmek (gereksiz ve uygunsuz), UST GR+QFT'den hesaplanan g, gerçek PΩ, 4-Kasa tam kovaryant kuantum geri-etişimi, gate-fault tam FT, gerçek donanım koşulları.
+**Önerme:** Elde edilen en faydalı bağlantı matematiksel üç etiket değil; Omnium'dan bağımsız çıkarılmış gerçek gürültü kovaryansı bilindiğinde onu mantıksal bilgiye erişmeden ölçen sendrom kanalı ve minimum maliyetli posterior Bayes kontrolcüsüdür.
+
+## Dosyalar
+`verify_two_papers.py`: bütün bu sayısal hesaplamaları yeniden üretir.  
+`iki_makale_birlesik_hesap.json`: tam hassasiyetli sayısal sonuçlar.  
+`ONL_Research_EN.pdf`, `ONL_Omnium_EN.pdf`: kaynak; çıktı paketine kopyalanmadı.

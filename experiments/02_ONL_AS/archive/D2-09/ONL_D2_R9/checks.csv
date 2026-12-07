@@ -1,0 +1,869 @@
+group,test,case,error,tolerance,passed
+02 algebra,associative,2,0.0,0,True
+02 algebra,distributive,2,0.0,0,True
+02 algebra,inverse,2,0.0,0,True
+02 algebra,nilpotent ideal,2,0.0,0,True
+02 algebra,commutative,2,0.0,0,True
+02 algebra,classical projection,2,0.0,0,True
+02 algebra,associative,2,0.0,0,True
+02 algebra,distributive,2,0.0,0,True
+02 algebra,inverse,2,0.0,0,True
+02 algebra,nilpotent ideal,2,0.0,0,True
+02 algebra,commutative,2,0.0,0,True
+02 algebra,classical projection,2,0.0,0,True
+02 algebra,associative,2,0.0,0,True
+02 algebra,distributive,2,0.0,0,True
+02 algebra,inverse,2,0.0,0,True
+02 algebra,nilpotent ideal,2,0.0,0,True
+02 algebra,commutative,2,0.0,0,True
+02 algebra,classical projection,2,0.0,0,True
+02 algebra,associative,2,0.0,0,True
+02 algebra,distributive,2,0.0,0,True
+02 algebra,inverse,2,0.0,0,True
+02 algebra,nilpotent ideal,2,0.0,0,True
+02 algebra,commutative,2,0.0,0,True
+02 algebra,classical projection,2,0.0,0,True
+02 algebra,associative,2,0.0,0,True
+02 algebra,distributive,2,0.0,0,True
+02 algebra,inverse,2,0.0,0,True
+02 algebra,nilpotent ideal,2,0.0,0,True
+02 algebra,commutative,2,0.0,0,True
+02 algebra,classical projection,2,0.0,0,True
+02 algebra,associative,2,0.0,0,True
+02 algebra,distributive,2,0.0,0,True
+02 algebra,inverse,2,0.0,0,True
+02 algebra,nilpotent ideal,2,0.0,0,True
+02 algebra,commutative,2,0.0,0,True
+02 algebra,classical projection,2,0.0,0,True
+02 algebra,associative,2,0.0,0,True
+02 algebra,distributive,2,0.0,0,True
+02 algebra,inverse,2,0.0,0,True
+02 algebra,nilpotent ideal,2,0.0,0,True
+02 algebra,commutative,2,0.0,0,True
+02 algebra,classical projection,2,0.0,0,True
+02 algebra,associative,2,0.0,0,True
+02 algebra,distributive,2,0.0,0,True
+02 algebra,inverse,2,0.0,0,True
+02 algebra,nilpotent ideal,2,0.0,0,True
+02 algebra,commutative,2,0.0,0,True
+02 algebra,classical projection,2,0.0,0,True
+01 axioms,orthogonal split,2,2.220446049250313e-16,1e-10,True
+03 source,projection,2,0.0,1e-10,True
+03 source,complement,2,0.0,1e-10,True
+04 geometry,polar metric,2,5.421474032185565e-16,1e-10,True
+04 geometry,polar volume log,2,3.3306690738754696e-16,1e-10,True
+04 geometry,single center blowdown,2,0.0,1e-10,True
+04 geometry,oblique chart inverse,2,2.237726045655905e-16,1e-10,True
+05 tensor exterior,wedge antisymmetry,2,0.0,1e-10,True
+05 tensor exterior,Gram identity,2,4.440892098500626e-16,1e-10,True
+05 tensor exterior,tensor norm,2,0.0,1e-10,True
+06 Lie,Jacobi,2,1.7554167342883506e-16,1e-10,True
+06 Lie,unitarity,2,8.818500412173037e-17,1e-10,True
+06 Lie,bracket antihermitian,2,0.0,1e-10,True
+07 symplectic,symplectic covariance,2,3.5731290000917845e-17,1e-10,True
+07 symplectic,projective distance invariant,2,0.0,1e-10,True
+08 measure,normalization,2,0.0,1e-10,True
+08 measure,Born split,2,2.2362705878468166e-16,1e-10,True
+08 measure,Born source vs norm,2,1.3882993917610204e-17,1e-10,True
+09 operator,faithful multiplicative representation,2,4.965068306494546e-16,1e-10,True
+09 operator,matrix unit construction,2:0,0.0,1e-10,True
+09 operator,matrix unit construction,2:1,0.0,1e-10,True
+09 operator,conditional expectation,2,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,2:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,2:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,2:0.2,0.0,1e-10,True
+10 noncomm geometry,source distance identity,2:0.2,0.0,1e-10,True
+10 noncomm geometry,exact leakage,2:0.2:0.01,3.3881317890172014e-21,1e-10,True
+10 noncomm geometry,exact leakage,2:0.2:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,2:0.2:1.0,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,2:1.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,2:1.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,2:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,source distance identity,2:1.0,0.0,1e-10,True
+10 noncomm geometry,exact leakage,2:1.0:0.01,5.421010862427522e-20,1e-10,True
+10 noncomm geometry,exact leakage,2:1.0:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,2:1.0:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,two-block distance witness,2:3.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,2:3.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,2:3.0,0.0,1e-10,True
+10 noncomm geometry,source distance identity,2:3.0,0.0,1e-10,True
+10 noncomm geometry,exact leakage,2:3.0:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,2:3.0:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,2:3.0:1.0,3.3306690738754696e-16,1e-10,True
+11 category,composition,2,2.5626980138831173e-16,1e-10,True
+11 category,multiplication preserved,2,3.1155556357914184e-16,1e-10,True
+11 category,identity,2,0.0,1e-10,True
+02 algebra,associative,3,0.0,0,True
+02 algebra,distributive,3,0.0,0,True
+02 algebra,inverse,3,0.0,0,True
+02 algebra,nilpotent ideal,3,0.0,0,True
+02 algebra,commutative,3,0.0,0,True
+02 algebra,classical projection,3,0.0,0,True
+02 algebra,associative,3,0.0,0,True
+02 algebra,distributive,3,0.0,0,True
+02 algebra,inverse,3,0.0,0,True
+02 algebra,nilpotent ideal,3,0.0,0,True
+02 algebra,commutative,3,0.0,0,True
+02 algebra,classical projection,3,0.0,0,True
+02 algebra,associative,3,0.0,0,True
+02 algebra,distributive,3,0.0,0,True
+02 algebra,inverse,3,0.0,0,True
+02 algebra,nilpotent ideal,3,0.0,0,True
+02 algebra,commutative,3,0.0,0,True
+02 algebra,classical projection,3,0.0,0,True
+02 algebra,associative,3,0.0,0,True
+02 algebra,distributive,3,0.0,0,True
+02 algebra,inverse,3,0.0,0,True
+02 algebra,nilpotent ideal,3,0.0,0,True
+02 algebra,commutative,3,0.0,0,True
+02 algebra,classical projection,3,0.0,0,True
+02 algebra,associative,3,0.0,0,True
+02 algebra,distributive,3,0.0,0,True
+02 algebra,inverse,3,0.0,0,True
+02 algebra,nilpotent ideal,3,0.0,0,True
+02 algebra,commutative,3,0.0,0,True
+02 algebra,classical projection,3,0.0,0,True
+02 algebra,associative,3,0.0,0,True
+02 algebra,distributive,3,0.0,0,True
+02 algebra,inverse,3,0.0,0,True
+02 algebra,nilpotent ideal,3,0.0,0,True
+02 algebra,commutative,3,0.0,0,True
+02 algebra,classical projection,3,0.0,0,True
+02 algebra,associative,3,0.0,0,True
+02 algebra,distributive,3,0.0,0,True
+02 algebra,inverse,3,0.0,0,True
+02 algebra,nilpotent ideal,3,0.0,0,True
+02 algebra,commutative,3,0.0,0,True
+02 algebra,classical projection,3,0.0,0,True
+02 algebra,associative,3,0.0,0,True
+02 algebra,distributive,3,0.0,0,True
+02 algebra,inverse,3,0.0,0,True
+02 algebra,nilpotent ideal,3,0.0,0,True
+02 algebra,commutative,3,0.0,0,True
+02 algebra,classical projection,3,0.0,0,True
+01 axioms,orthogonal split,3,5.551115123125783e-17,1e-10,True
+03 source,projection,3,0.0,1e-10,True
+03 source,complement,3,0.0,1e-10,True
+04 geometry,polar metric,3,7.608347620133492e-17,1e-10,True
+04 geometry,polar volume log,3,1.1102230246251565e-16,1e-10,True
+04 geometry,single center blowdown,3,0.0,1e-10,True
+04 geometry,oblique chart inverse,3,5.551115123125783e-17,1e-10,True
+05 tensor exterior,wedge antisymmetry,3,1.0749688212373146e-16,1e-10,True
+05 tensor exterior,Gram identity,3,4.440892098500626e-16,1e-10,True
+05 tensor exterior,tensor norm,3,2.220446049250313e-16,1e-10,True
+06 Lie,Jacobi,3,1.6732664631351887e-16,1e-10,True
+06 Lie,unitarity,3,1.3331753203310347e-16,1e-10,True
+06 Lie,bracket antihermitian,3,0.0,1e-10,True
+07 symplectic,symplectic covariance,3,3.8089999244758324e-16,1e-10,True
+07 symplectic,projective distance invariant,3,1.1102230246251565e-16,1e-10,True
+08 measure,normalization,3,0.0,1e-10,True
+08 measure,Born split,3,2.2211228189517867e-16,1e-10,True
+08 measure,Born source vs norm,3,1.1109915792962763e-16,1e-10,True
+09 operator,faithful multiplicative representation,3,5.438959822042073e-16,1e-10,True
+09 operator,matrix unit construction,3:0,0.0,1e-10,True
+09 operator,matrix unit construction,3:1,0.0,1e-10,True
+09 operator,matrix unit construction,3:2,0.0,1e-10,True
+09 operator,conditional expectation,3,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,3:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,3:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,3:0.2,0.0,1e-10,True
+10 noncomm geometry,source distance identity,3:0.2,1.3877787807814457e-17,1e-10,True
+10 noncomm geometry,exact leakage,3:0.2:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,3:0.2:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,3:0.2:1.0,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,3:1.0,1.1102230246251565e-16,1e-10,True
+10 noncomm geometry,leaf distance witness norm,3:1.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,3:1.0,0.0,1e-10,True
+10 noncomm geometry,source distance identity,3:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,exact leakage,3:1.0:0.01,5.421010862427522e-20,1e-10,True
+10 noncomm geometry,exact leakage,3:1.0:0.1,3.469446951953614e-18,1e-10,True
+10 noncomm geometry,exact leakage,3:1.0:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,two-block distance witness,3:3.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,3:3.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,3:3.0,0.0,1e-10,True
+10 noncomm geometry,source distance identity,3:3.0,3.552713678800501e-15,1e-10,True
+10 noncomm geometry,exact leakage,3:3.0:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,3:3.0:0.1,2.7755575615628914e-17,1e-10,True
+10 noncomm geometry,exact leakage,3:3.0:1.0,0.0,1e-10,True
+11 category,composition,3,8.881784197001252e-16,1e-10,True
+11 category,multiplication preserved,3,1.4109008436168174e-15,1e-10,True
+11 category,identity,3,0.0,1e-10,True
+02 algebra,associative,4,0.0,0,True
+02 algebra,distributive,4,0.0,0,True
+02 algebra,inverse,4,0.0,0,True
+02 algebra,nilpotent ideal,4,0.0,0,True
+02 algebra,commutative,4,0.0,0,True
+02 algebra,classical projection,4,0.0,0,True
+02 algebra,associative,4,0.0,0,True
+02 algebra,distributive,4,0.0,0,True
+02 algebra,inverse,4,0.0,0,True
+02 algebra,nilpotent ideal,4,0.0,0,True
+02 algebra,commutative,4,0.0,0,True
+02 algebra,classical projection,4,0.0,0,True
+02 algebra,associative,4,0.0,0,True
+02 algebra,distributive,4,0.0,0,True
+02 algebra,inverse,4,0.0,0,True
+02 algebra,nilpotent ideal,4,0.0,0,True
+02 algebra,commutative,4,0.0,0,True
+02 algebra,classical projection,4,0.0,0,True
+02 algebra,associative,4,0.0,0,True
+02 algebra,distributive,4,0.0,0,True
+02 algebra,inverse,4,0.0,0,True
+02 algebra,nilpotent ideal,4,0.0,0,True
+02 algebra,commutative,4,0.0,0,True
+02 algebra,classical projection,4,0.0,0,True
+02 algebra,associative,4,0.0,0,True
+02 algebra,distributive,4,0.0,0,True
+02 algebra,inverse,4,0.0,0,True
+02 algebra,nilpotent ideal,4,0.0,0,True
+02 algebra,commutative,4,0.0,0,True
+02 algebra,classical projection,4,0.0,0,True
+02 algebra,associative,4,0.0,0,True
+02 algebra,distributive,4,0.0,0,True
+02 algebra,inverse,4,0.0,0,True
+02 algebra,nilpotent ideal,4,0.0,0,True
+02 algebra,commutative,4,0.0,0,True
+02 algebra,classical projection,4,0.0,0,True
+02 algebra,associative,4,0.0,0,True
+02 algebra,distributive,4,0.0,0,True
+02 algebra,inverse,4,0.0,0,True
+02 algebra,nilpotent ideal,4,0.0,0,True
+02 algebra,commutative,4,0.0,0,True
+02 algebra,classical projection,4,0.0,0,True
+02 algebra,associative,4,0.0,0,True
+02 algebra,distributive,4,0.0,0,True
+02 algebra,inverse,4,0.0,0,True
+02 algebra,nilpotent ideal,4,0.0,0,True
+02 algebra,commutative,4,0.0,0,True
+02 algebra,classical projection,4,0.0,0,True
+01 axioms,orthogonal split,4,1.1102230246251565e-16,1e-10,True
+03 source,projection,4,0.0,1e-10,True
+03 source,complement,4,0.0,1e-10,True
+04 geometry,polar metric,4,4.435220817254082e-16,1e-10,True
+04 geometry,polar volume log,4,1.1102230246251565e-16,1e-10,True
+04 geometry,single center blowdown,4,0.0,1e-10,True
+04 geometry,oblique chart inverse,4,5.495323605393213e-16,1e-10,True
+05 tensor exterior,wedge antisymmetry,4,1.6187860978467424e-16,1e-10,True
+05 tensor exterior,Gram identity,4,2.220446049250313e-16,1e-10,True
+05 tensor exterior,tensor norm,4,1.1102230246251565e-16,1e-10,True
+06 Lie,Jacobi,4,6.665154349771346e-17,1e-10,True
+06 Lie,unitarity,4,1.9502746392725993e-16,1e-10,True
+06 Lie,bracket antihermitian,4,0.0,1e-10,True
+07 symplectic,symplectic covariance,4,7.870156728808453e-16,1e-10,True
+07 symplectic,projective distance invariant,4,0.0,1e-10,True
+08 measure,normalization,4,1.1102230246251565e-16,1e-10,True
+08 measure,Born split,4,1.1177853632476526e-16,1e-10,True
+08 measure,Born source vs norm,4,6.93889789377014e-18,1e-10,True
+09 operator,faithful multiplicative representation,4,5.23691153334427e-16,1e-10,True
+09 operator,matrix unit construction,4:0,0.0,1e-10,True
+09 operator,matrix unit construction,4:1,0.0,1e-10,True
+09 operator,matrix unit construction,4:2,0.0,1e-10,True
+09 operator,matrix unit construction,4:3,0.0,1e-10,True
+09 operator,conditional expectation,4,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,4:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,4:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,4:0.2,0.0,1e-10,True
+10 noncomm geometry,source distance identity,4:0.2,2.7755575615628914e-17,1e-10,True
+10 noncomm geometry,exact leakage,4:0.2:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,4:0.2:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,4:0.2:1.0,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,4:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance witness norm,4:1.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,4:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,source distance identity,4:1.0,4.440892098500626e-16,1e-10,True
+10 noncomm geometry,exact leakage,4:1.0:0.01,1.0842021724855044e-19,1e-10,True
+10 noncomm geometry,exact leakage,4:1.0:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,4:1.0:1.0,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,4:3.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance witness norm,4:3.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance attained,4:3.0,1.1102230246251565e-16,1e-10,True
+10 noncomm geometry,source distance identity,4:3.0,0.0,1e-10,True
+10 noncomm geometry,exact leakage,4:3.0:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,4:3.0:0.1,1.1102230246251565e-16,1e-10,True
+10 noncomm geometry,exact leakage,4:3.0:1.0,4.440892098500626e-16,1e-10,True
+11 category,composition,4,7.996303780726207e-16,1e-10,True
+11 category,multiplication preserved,4,8.8164920776615475e-16,1e-10,True
+11 category,identity,4,0.0,1e-10,True
+02 algebra,associative,5,0.0,0,True
+02 algebra,distributive,5,0.0,0,True
+02 algebra,inverse,5,0.0,0,True
+02 algebra,nilpotent ideal,5,0.0,0,True
+02 algebra,commutative,5,0.0,0,True
+02 algebra,classical projection,5,0.0,0,True
+02 algebra,associative,5,0.0,0,True
+02 algebra,distributive,5,0.0,0,True
+02 algebra,inverse,5,0.0,0,True
+02 algebra,nilpotent ideal,5,0.0,0,True
+02 algebra,commutative,5,0.0,0,True
+02 algebra,classical projection,5,0.0,0,True
+02 algebra,associative,5,0.0,0,True
+02 algebra,distributive,5,0.0,0,True
+02 algebra,inverse,5,0.0,0,True
+02 algebra,nilpotent ideal,5,0.0,0,True
+02 algebra,commutative,5,0.0,0,True
+02 algebra,classical projection,5,0.0,0,True
+02 algebra,associative,5,0.0,0,True
+02 algebra,distributive,5,0.0,0,True
+02 algebra,inverse,5,0.0,0,True
+02 algebra,nilpotent ideal,5,0.0,0,True
+02 algebra,commutative,5,0.0,0,True
+02 algebra,classical projection,5,0.0,0,True
+02 algebra,associative,5,0.0,0,True
+02 algebra,distributive,5,0.0,0,True
+02 algebra,inverse,5,0.0,0,True
+02 algebra,nilpotent ideal,5,0.0,0,True
+02 algebra,commutative,5,0.0,0,True
+02 algebra,classical projection,5,0.0,0,True
+02 algebra,associative,5,0.0,0,True
+02 algebra,distributive,5,0.0,0,True
+02 algebra,inverse,5,0.0,0,True
+02 algebra,nilpotent ideal,5,0.0,0,True
+02 algebra,commutative,5,0.0,0,True
+02 algebra,classical projection,5,0.0,0,True
+02 algebra,associative,5,0.0,0,True
+02 algebra,distributive,5,0.0,0,True
+02 algebra,inverse,5,0.0,0,True
+02 algebra,nilpotent ideal,5,0.0,0,True
+02 algebra,commutative,5,0.0,0,True
+02 algebra,classical projection,5,0.0,0,True
+02 algebra,associative,5,0.0,0,True
+02 algebra,distributive,5,0.0,0,True
+02 algebra,inverse,5,0.0,0,True
+02 algebra,nilpotent ideal,5,0.0,0,True
+02 algebra,commutative,5,0.0,0,True
+02 algebra,classical projection,5,0.0,0,True
+01 axioms,orthogonal split,5,2.220446049250313e-16,1e-10,True
+03 source,projection,5,0.0,1e-10,True
+03 source,complement,5,0.0,1e-10,True
+04 geometry,polar metric,5,7.60009885524635e-16,1e-10,True
+04 geometry,polar volume log,5,1.1102230246251565e-16,1e-10,True
+04 geometry,single center blowdown,5,0.0,1e-10,True
+04 geometry,oblique chart inverse,5,6.377745716588144e-16,1e-10,True
+05 tensor exterior,wedge antisymmetry,5,8.62490835324973e-17,1e-10,True
+05 tensor exterior,Gram identity,5,1.1102230246251565e-16,1e-10,True
+05 tensor exterior,tensor norm,5,1.1102230246251565e-16,1e-10,True
+06 Lie,Jacobi,5,6.943906528406728e-17,1e-10,True
+06 Lie,unitarity,5,3.411045021899341e-16,1e-10,True
+06 Lie,bracket antihermitian,5,3.141717836627692e-17,1e-10,True
+07 symplectic,symplectic covariance,5,7.121221519460305e-16,1e-10,True
+07 symplectic,projective distance invariant,5,0.0,1e-10,True
+08 measure,normalization,5,1.1102230246251565e-16,1e-10,True
+08 measure,Born split,5,2.2219266073329417e-16,1e-10,True
+08 measure,Born source vs norm,5,3.1107109009324925e-18,1e-10,True
+09 operator,faithful multiplicative representation,5,3.1401849173675503e-16,1e-10,True
+09 operator,matrix unit construction,5:0,0.0,1e-10,True
+09 operator,matrix unit construction,5:1,0.0,1e-10,True
+09 operator,matrix unit construction,5:2,0.0,1e-10,True
+09 operator,matrix unit construction,5:3,0.0,1e-10,True
+09 operator,matrix unit construction,5:4,0.0,1e-10,True
+09 operator,conditional expectation,5,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,5:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,5:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,5:0.2,0.0,1e-10,True
+10 noncomm geometry,source distance identity,5:0.2,2.7755575615628914e-17,1e-10,True
+10 noncomm geometry,exact leakage,5:0.2:0.01,1.0164395367051604e-20,1e-10,True
+10 noncomm geometry,exact leakage,5:0.2:0.1,1.3010426069826053e-18,1e-10,True
+10 noncomm geometry,exact leakage,5:0.2:1.0,5.551115123125783e-17,1e-10,True
+10 noncomm geometry,two-block distance witness,5:1.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,5:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance attained,5:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,source distance identity,5:1.0,0.0,1e-10,True
+10 noncomm geometry,exact leakage,5:1.0:0.01,1.6263032587282567e-19,1e-10,True
+10 noncomm geometry,exact leakage,5:1.0:0.1,1.3877787807814457e-17,1e-10,True
+10 noncomm geometry,exact leakage,5:1.0:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,two-block distance witness,5:3.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance witness norm,5:3.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,5:3.0,0.0,1e-10,True
+10 noncomm geometry,source distance identity,5:3.0,0.0,1e-10,True
+10 noncomm geometry,exact leakage,5:3.0:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,5:3.0:0.1,1.6653345369377348e-16,1e-10,True
+10 noncomm geometry,exact leakage,5:3.0:1.0,3.3306690738754696e-16,1e-10,True
+11 category,composition,5,1.315464957736211e-15,1e-10,True
+11 category,multiplication preserved,5,1.443556787877425e-15,1e-10,True
+11 category,identity,5,0.0,1e-10,True
+02 algebra,associative,8,0.0,0,True
+02 algebra,distributive,8,0.0,0,True
+02 algebra,inverse,8,0.0,0,True
+02 algebra,nilpotent ideal,8,0.0,0,True
+02 algebra,commutative,8,0.0,0,True
+02 algebra,classical projection,8,0.0,0,True
+02 algebra,associative,8,0.0,0,True
+02 algebra,distributive,8,0.0,0,True
+02 algebra,inverse,8,0.0,0,True
+02 algebra,nilpotent ideal,8,0.0,0,True
+02 algebra,commutative,8,0.0,0,True
+02 algebra,classical projection,8,0.0,0,True
+02 algebra,associative,8,0.0,0,True
+02 algebra,distributive,8,0.0,0,True
+02 algebra,inverse,8,0.0,0,True
+02 algebra,nilpotent ideal,8,0.0,0,True
+02 algebra,commutative,8,0.0,0,True
+02 algebra,classical projection,8,0.0,0,True
+02 algebra,associative,8,0.0,0,True
+02 algebra,distributive,8,0.0,0,True
+02 algebra,inverse,8,0.0,0,True
+02 algebra,nilpotent ideal,8,0.0,0,True
+02 algebra,commutative,8,0.0,0,True
+02 algebra,classical projection,8,0.0,0,True
+02 algebra,associative,8,0.0,0,True
+02 algebra,distributive,8,0.0,0,True
+02 algebra,inverse,8,0.0,0,True
+02 algebra,nilpotent ideal,8,0.0,0,True
+02 algebra,commutative,8,0.0,0,True
+02 algebra,classical projection,8,0.0,0,True
+02 algebra,associative,8,0.0,0,True
+02 algebra,distributive,8,0.0,0,True
+02 algebra,inverse,8,0.0,0,True
+02 algebra,nilpotent ideal,8,0.0,0,True
+02 algebra,commutative,8,0.0,0,True
+02 algebra,classical projection,8,0.0,0,True
+02 algebra,associative,8,0.0,0,True
+02 algebra,distributive,8,0.0,0,True
+02 algebra,inverse,8,0.0,0,True
+02 algebra,nilpotent ideal,8,0.0,0,True
+02 algebra,commutative,8,0.0,0,True
+02 algebra,classical projection,8,0.0,0,True
+02 algebra,associative,8,0.0,0,True
+02 algebra,distributive,8,0.0,0,True
+02 algebra,inverse,8,0.0,0,True
+02 algebra,nilpotent ideal,8,0.0,0,True
+02 algebra,commutative,8,0.0,0,True
+02 algebra,classical projection,8,0.0,0,True
+01 axioms,orthogonal split,8,1.1102230246251565e-16,1e-10,True
+03 source,projection,8,0.0,1e-10,True
+03 source,complement,8,0.0,1e-10,True
+04 geometry,polar metric,8,1.0784958867378776e-15,1e-10,True
+04 geometry,polar volume log,8,3.3306690738754696e-16,1e-10,True
+04 geometry,single center blowdown,8,0.0,1e-10,True
+04 geometry,oblique chart inverse,8,6.080941944488118e-16,1e-10,True
+05 tensor exterior,wedge antisymmetry,8,9.246255130460366e-17,1e-10,True
+05 tensor exterior,Gram identity,8,0.0,1e-10,True
+05 tensor exterior,tensor norm,8,0.0,1e-10,True
+06 Lie,Jacobi,8,5.592297569403545e-17,1e-10,True
+06 Lie,unitarity,8,4.2136735972309e-16,1e-10,True
+06 Lie,bracket antihermitian,8,0.0,1e-10,True
+07 symplectic,symplectic covariance,8,5.097355773920641e-16,1e-10,True
+07 symplectic,projective distance invariant,8,0.0,1e-10,True
+08 measure,normalization,8,1.1102230246251565e-16,1e-10,True
+08 measure,Born split,8,1.1113097151034726e-16,1e-10,True
+08 measure,Born source vs norm,8,1.3883614332901624e-17,1e-10,True
+09 operator,faithful multiplicative representation,8,4.886873367543068e-16,1e-10,True
+09 operator,matrix unit construction,8:0,0.0,1e-10,True
+09 operator,matrix unit construction,8:1,0.0,1e-10,True
+09 operator,matrix unit construction,8:2,0.0,1e-10,True
+09 operator,matrix unit construction,8:3,0.0,1e-10,True
+09 operator,matrix unit construction,8:4,0.0,1e-10,True
+09 operator,matrix unit construction,8:5,0.0,1e-10,True
+09 operator,matrix unit construction,8:6,0.0,1e-10,True
+09 operator,matrix unit construction,8:7,0.0,1e-10,True
+09 operator,conditional expectation,8,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,8:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,8:0.2,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance attained,8:0.2,1.7763568394002505e-15,1e-10,True
+10 noncomm geometry,source distance identity,8:0.2,0.0,1e-10,True
+10 noncomm geometry,exact leakage,8:0.2:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,8:0.2:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,8:0.2:1.0,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,8:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance witness norm,8:1.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,8:1.0,0.0,1e-10,True
+10 noncomm geometry,source distance identity,8:1.0,0.0,1e-10,True
+10 noncomm geometry,exact leakage,8:1.0:0.01,2.168404344971009e-19,1e-10,True
+10 noncomm geometry,exact leakage,8:1.0:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,8:1.0:1.0,1.5265566588595902e-16,1e-10,True
+10 noncomm geometry,two-block distance witness,8:3.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,8:3.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance attained,8:3.0,0.0,1e-10,True
+10 noncomm geometry,source distance identity,8:3.0,1.4210854715202004e-14,1e-10,True
+10 noncomm geometry,exact leakage,8:3.0:0.01,1.734723475976807e-18,1e-10,True
+10 noncomm geometry,exact leakage,8:3.0:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,8:3.0:1.0,3.2959746043559335e-17,1e-10,True
+11 category,composition,8,2.9300213856046414e-15,1e-10,True
+11 category,multiplication preserved,8,1.167055121521967e-15,1e-10,True
+11 category,identity,8,0.0,1e-10,True
+02 algebra,associative,16,0.0,0,True
+02 algebra,distributive,16,0.0,0,True
+02 algebra,inverse,16,0.0,0,True
+02 algebra,nilpotent ideal,16,0.0,0,True
+02 algebra,commutative,16,0.0,0,True
+02 algebra,classical projection,16,0.0,0,True
+02 algebra,associative,16,0.0,0,True
+02 algebra,distributive,16,0.0,0,True
+02 algebra,inverse,16,0.0,0,True
+02 algebra,nilpotent ideal,16,0.0,0,True
+02 algebra,commutative,16,0.0,0,True
+02 algebra,classical projection,16,0.0,0,True
+02 algebra,associative,16,0.0,0,True
+02 algebra,distributive,16,0.0,0,True
+02 algebra,inverse,16,0.0,0,True
+02 algebra,nilpotent ideal,16,0.0,0,True
+02 algebra,commutative,16,0.0,0,True
+02 algebra,classical projection,16,0.0,0,True
+02 algebra,associative,16,0.0,0,True
+02 algebra,distributive,16,0.0,0,True
+02 algebra,inverse,16,0.0,0,True
+02 algebra,nilpotent ideal,16,0.0,0,True
+02 algebra,commutative,16,0.0,0,True
+02 algebra,classical projection,16,0.0,0,True
+02 algebra,associative,16,0.0,0,True
+02 algebra,distributive,16,0.0,0,True
+02 algebra,inverse,16,0.0,0,True
+02 algebra,nilpotent ideal,16,0.0,0,True
+02 algebra,commutative,16,0.0,0,True
+02 algebra,classical projection,16,0.0,0,True
+02 algebra,associative,16,0.0,0,True
+02 algebra,distributive,16,0.0,0,True
+02 algebra,inverse,16,0.0,0,True
+02 algebra,nilpotent ideal,16,0.0,0,True
+02 algebra,commutative,16,0.0,0,True
+02 algebra,classical projection,16,0.0,0,True
+02 algebra,associative,16,0.0,0,True
+02 algebra,distributive,16,0.0,0,True
+02 algebra,inverse,16,0.0,0,True
+02 algebra,nilpotent ideal,16,0.0,0,True
+02 algebra,commutative,16,0.0,0,True
+02 algebra,classical projection,16,0.0,0,True
+02 algebra,associative,16,0.0,0,True
+02 algebra,distributive,16,0.0,0,True
+02 algebra,inverse,16,0.0,0,True
+02 algebra,nilpotent ideal,16,0.0,0,True
+02 algebra,commutative,16,0.0,0,True
+02 algebra,classical projection,16,0.0,0,True
+01 axioms,orthogonal split,16,1.1102230246251565e-16,1e-10,True
+03 source,projection,16,0.0,1e-10,True
+03 source,complement,16,0.0,1e-10,True
+04 geometry,polar metric,16,8.995266767956609e-15,1e-10,True
+04 geometry,polar volume log,16,0.0,1e-10,True
+04 geometry,single center blowdown,16,0.0,1e-10,True
+04 geometry,oblique chart inverse,16,3.98609107286759e-16,1e-10,True
+05 tensor exterior,wedge antisymmetry,16,1.0041608706454152e-16,1e-10,True
+05 tensor exterior,Gram identity,16,0.0,1e-10,True
+05 tensor exterior,tensor norm,16,2.220446049250313e-16,1e-10,True
+06 Lie,Jacobi,16,4.3086448742108173e-17,1e-10,True
+06 Lie,unitarity,16,6.356875404548431e-16,1e-10,True
+06 Lie,bracket antihermitian,16,0.0,1e-10,True
+07 symplectic,symplectic covariance,16,1.0577266207575977e-15,1e-10,True
+07 symplectic,projective distance invariant,16,0.0,1e-10,True
+08 measure,normalization,16,1.1102230246251565e-16,1e-10,True
+08 measure,Born split,16,2.220449705358177e-16,1e-10,True
+08 measure,Born source vs norm,16,2.2631033950521413e-18,1e-10,True
+09 operator,faithful multiplicative representation,16,3.4915808093142e-16,1e-10,True
+09 operator,matrix unit construction,16:0,0.0,1e-10,True
+09 operator,matrix unit construction,16:1,0.0,1e-10,True
+09 operator,matrix unit construction,16:2,0.0,1e-10,True
+09 operator,matrix unit construction,16:3,0.0,1e-10,True
+09 operator,matrix unit construction,16:4,0.0,1e-10,True
+09 operator,matrix unit construction,16:5,0.0,1e-10,True
+09 operator,matrix unit construction,16:6,0.0,1e-10,True
+09 operator,matrix unit construction,16:7,0.0,1e-10,True
+09 operator,matrix unit construction,16:8,0.0,1e-10,True
+09 operator,matrix unit construction,16:9,0.0,1e-10,True
+09 operator,matrix unit construction,16:10,0.0,1e-10,True
+09 operator,matrix unit construction,16:11,0.0,1e-10,True
+09 operator,matrix unit construction,16:12,0.0,1e-10,True
+09 operator,matrix unit construction,16:13,0.0,1e-10,True
+09 operator,matrix unit construction,16:14,0.0,1e-10,True
+09 operator,matrix unit construction,16:15,0.0,1e-10,True
+09 operator,conditional expectation,16,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,16:0.2,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance witness norm,16:0.2,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance attained,16:0.2,0.0,1e-10,True
+10 noncomm geometry,source distance identity,16:0.2,0.0,1e-10,True
+10 noncomm geometry,exact leakage,16:0.2:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,16:0.2:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,16:0.2:1.0,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,16:1.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,16:1.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,16:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,source distance identity,16:1.0,1.7763568394002505e-15,1e-10,True
+10 noncomm geometry,exact leakage,16:1.0:0.01,4.336808689942018e-19,1e-10,True
+10 noncomm geometry,exact leakage,16:1.0:0.1,4.163336342344337e-17,1e-10,True
+10 noncomm geometry,exact leakage,16:1.0:1.0,5.204170427930421e-17,1e-10,True
+10 noncomm geometry,two-block distance witness,16:3.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,16:3.0,1.1102230246251565e-16,1e-10,True
+10 noncomm geometry,leaf distance attained,16:3.0,0.0,1e-10,True
+10 noncomm geometry,source distance identity,16:3.0,0.0,1e-10,True
+10 noncomm geometry,exact leakage,16:3.0:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,16:3.0:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,16:3.0:1.0,9.194034422677078e-17,1e-10,True
+11 category,composition,16,3.688882027804963e-15,1e-10,True
+11 category,multiplication preserved,16,2.5703521317566537e-15,1e-10,True
+11 category,identity,16,0.0,1e-10,True
+02 algebra,associative,32,0.0,0,True
+02 algebra,distributive,32,0.0,0,True
+02 algebra,inverse,32,0.0,0,True
+02 algebra,nilpotent ideal,32,0.0,0,True
+02 algebra,commutative,32,0.0,0,True
+02 algebra,classical projection,32,0.0,0,True
+02 algebra,associative,32,0.0,0,True
+02 algebra,distributive,32,0.0,0,True
+02 algebra,inverse,32,0.0,0,True
+02 algebra,nilpotent ideal,32,0.0,0,True
+02 algebra,commutative,32,0.0,0,True
+02 algebra,classical projection,32,0.0,0,True
+02 algebra,associative,32,0.0,0,True
+02 algebra,distributive,32,0.0,0,True
+02 algebra,inverse,32,0.0,0,True
+02 algebra,nilpotent ideal,32,0.0,0,True
+02 algebra,commutative,32,0.0,0,True
+02 algebra,classical projection,32,0.0,0,True
+02 algebra,associative,32,0.0,0,True
+02 algebra,distributive,32,0.0,0,True
+02 algebra,inverse,32,0.0,0,True
+02 algebra,nilpotent ideal,32,0.0,0,True
+02 algebra,commutative,32,0.0,0,True
+02 algebra,classical projection,32,0.0,0,True
+02 algebra,associative,32,0.0,0,True
+02 algebra,distributive,32,0.0,0,True
+02 algebra,inverse,32,0.0,0,True
+02 algebra,nilpotent ideal,32,0.0,0,True
+02 algebra,commutative,32,0.0,0,True
+02 algebra,classical projection,32,0.0,0,True
+02 algebra,associative,32,0.0,0,True
+02 algebra,distributive,32,0.0,0,True
+02 algebra,inverse,32,0.0,0,True
+02 algebra,nilpotent ideal,32,0.0,0,True
+02 algebra,commutative,32,0.0,0,True
+02 algebra,classical projection,32,0.0,0,True
+02 algebra,associative,32,0.0,0,True
+02 algebra,distributive,32,0.0,0,True
+02 algebra,inverse,32,0.0,0,True
+02 algebra,nilpotent ideal,32,0.0,0,True
+02 algebra,commutative,32,0.0,0,True
+02 algebra,classical projection,32,0.0,0,True
+02 algebra,associative,32,0.0,0,True
+02 algebra,distributive,32,0.0,0,True
+02 algebra,inverse,32,0.0,0,True
+02 algebra,nilpotent ideal,32,0.0,0,True
+02 algebra,commutative,32,0.0,0,True
+02 algebra,classical projection,32,0.0,0,True
+01 axioms,orthogonal split,32,0.0,1e-10,True
+03 source,projection,32,0.0,1e-10,True
+03 source,complement,32,0.0,1e-10,True
+04 geometry,polar metric,32,4.0684558141338646e-14,1e-10,True
+04 geometry,polar volume log,32,7.105427357601002e-15,1e-10,True
+04 geometry,single center blowdown,32,0.0,1e-10,True
+04 geometry,oblique chart inverse,32,1.7484988639144553e-15,1e-10,True
+05 tensor exterior,wedge antisymmetry,32,9.260673364027116e-17,1e-10,True
+05 tensor exterior,Gram identity,32,1.1102230246251565e-16,1e-10,True
+05 tensor exterior,tensor norm,32,0.0,1e-10,True
+06 Lie,Jacobi,32,3.110668428641388e-17,1e-10,True
+06 Lie,unitarity,32,9.336148827347501e-16,1e-10,True
+06 Lie,bracket antihermitian,32,0.0,1e-10,True
+07 symplectic,symplectic covariance,32,1.7548644376184753e-15,1e-10,True
+07 symplectic,projective distance invariant,32,0.0,1e-10,True
+08 measure,normalization,32,4.440892098500626e-16,1e-10,True
+08 measure,Born split,32,1.1106048478791715e-16,1e-10,True
+08 measure,Born source vs norm,32,6.955137008047367e-18,1e-10,True
+09 operator,faithful multiplicative representation,32,4.541663759503481e-16,1e-10,True
+09 operator,matrix unit construction,32:0,0.0,1e-10,True
+09 operator,matrix unit construction,32:1,0.0,1e-10,True
+09 operator,matrix unit construction,32:2,0.0,1e-10,True
+09 operator,matrix unit construction,32:3,0.0,1e-10,True
+09 operator,matrix unit construction,32:4,0.0,1e-10,True
+09 operator,matrix unit construction,32:5,0.0,1e-10,True
+09 operator,matrix unit construction,32:6,0.0,1e-10,True
+09 operator,matrix unit construction,32:7,0.0,1e-10,True
+09 operator,matrix unit construction,32:8,0.0,1e-10,True
+09 operator,matrix unit construction,32:9,0.0,1e-10,True
+09 operator,matrix unit construction,32:10,0.0,1e-10,True
+09 operator,matrix unit construction,32:11,0.0,1e-10,True
+09 operator,matrix unit construction,32:12,0.0,1e-10,True
+09 operator,matrix unit construction,32:13,0.0,1e-10,True
+09 operator,matrix unit construction,32:14,0.0,1e-10,True
+09 operator,matrix unit construction,32:15,0.0,1e-10,True
+09 operator,matrix unit construction,32:16,0.0,1e-10,True
+09 operator,matrix unit construction,32:17,0.0,1e-10,True
+09 operator,matrix unit construction,32:18,0.0,1e-10,True
+09 operator,matrix unit construction,32:19,0.0,1e-10,True
+09 operator,matrix unit construction,32:20,0.0,1e-10,True
+09 operator,matrix unit construction,32:21,0.0,1e-10,True
+09 operator,matrix unit construction,32:22,0.0,1e-10,True
+09 operator,matrix unit construction,32:23,0.0,1e-10,True
+09 operator,matrix unit construction,32:24,0.0,1e-10,True
+09 operator,matrix unit construction,32:25,0.0,1e-10,True
+09 operator,matrix unit construction,32:26,0.0,1e-10,True
+09 operator,matrix unit construction,32:27,0.0,1e-10,True
+09 operator,matrix unit construction,32:28,0.0,1e-10,True
+09 operator,matrix unit construction,32:29,0.0,1e-10,True
+09 operator,matrix unit construction,32:30,0.0,1e-10,True
+09 operator,matrix unit construction,32:31,0.0,1e-10,True
+09 operator,conditional expectation,32,0.0,1e-10,True
+10 noncomm geometry,two-block distance witness,32:0.2,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,32:0.2,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance attained,32:0.2,0.0,1e-10,True
+10 noncomm geometry,source distance identity,32:0.2,0.0,1e-10,True
+10 noncomm geometry,exact leakage,32:0.2:0.01,5.421010862427522e-20,1e-10,True
+10 noncomm geometry,exact leakage,32:0.2:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,32:0.2:1.0,1.1102230246251565e-16,1e-10,True
+10 noncomm geometry,two-block distance witness,32:1.0,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,leaf distance witness norm,32:1.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,32:1.0,0.0,1e-10,True
+10 noncomm geometry,source distance identity,32:1.0,7.105427357601002e-15,1e-10,True
+10 noncomm geometry,exact leakage,32:1.0:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,32:1.0:0.1,0.0,1e-10,True
+10 noncomm geometry,exact leakage,32:1.0:1.0,4.119968255444917e-17,1e-10,True
+10 noncomm geometry,two-block distance witness,32:3.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance witness norm,32:3.0,0.0,1e-10,True
+10 noncomm geometry,leaf distance attained,32:3.0,0.0,1e-10,True
+10 noncomm geometry,source distance identity,32:3.0,1.1368683772161603e-13,1e-10,True
+10 noncomm geometry,exact leakage,32:3.0:0.01,0.0,1e-10,True
+10 noncomm geometry,exact leakage,32:3.0:0.1,2.220446049250313e-16,1e-10,True
+10 noncomm geometry,exact leakage,32:3.0:1.0,1.7763568394002505e-15,1e-10,True
+11 category,composition,32,8.061406138352639e-15,1e-10,True
+11 category,multiplication preserved,32,3.987153888797121e-15,1e-10,True
+11 category,identity,32,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.2:4,2.220446049250313e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.2:16,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.2:64,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.2:256,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.5:4,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.5:16,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.5:64,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.5:256,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.8:4,1.1102230246251565e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.8:16,2.220446049250313e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.8:64,3.3306690738754696e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.8:256,1.1102230246251565e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.95:4,2.220446049250313e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.95:16,4.440892098500626e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.95:64,5.551115123125783e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.95:256,4.440892098500626e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.99:4,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.99:16,0.0,1e-10,True
+01 axioms,infinite normalization partial+tail,0.99:64,4.440892098500626e-16,1e-10,True
+01 axioms,infinite normalization partial+tail,0.99:256,6.661338147750939e-16,1e-10,True
+08 measure,trace class Gaussian covariance,2,0.0,1e-10,True
+08 measure,trace class Gaussian covariance,3,0.0,1e-10,True
+08 measure,trace class Gaussian covariance,4,0.0,1e-10,True
+08 measure,trace class Gaussian covariance,5,0.0,1e-10,True
+08 measure,trace class Gaussian covariance,8,0.0,1e-10,True
+08 measure,trace class Gaussian covariance,16,0.0,1e-10,True
+08 measure,trace class Gaussian covariance,32,0.0,1e-10,True
+08 measure,trace class Gaussian covariance,64,0.0,1e-10,True
+03 source,fast source transport relative residual,0.3:0.1,7.831524196648866e-17,1e-10,True
+03 source,minimum correction norm relative,0.3:0.1,5.551115123125783e-17,1e-10,True
+03 source,fast source transport relative residual,0.3:0.7,3.2855938545838216e-17,1e-10,True
+03 source,minimum correction norm relative,0.3:0.7,0.0,1e-10,True
+03 source,fast source transport relative residual,0.3:1.5707963267948966,2.2496396739927864e-33,1e-10,True
+03 source,minimum correction norm relative,0.3:1.5707963267948966,0.0,1e-10,True
+03 source,fast source transport relative residual,0.3:2.4,4.355000597527676e-17,1e-10,True
+03 source,minimum correction norm relative,0.3:2.4,0.0,1e-10,True
+03 source,fast source transport relative residual,1.0:0.1,1.114647990192995e-16,1e-10,True
+03 source,minimum correction norm relative,1.0:0.1,2.220446049250313e-16,1e-10,True
+03 source,fast source transport relative residual,1.0:0.7,7.277130625842798e-17,1e-10,True
+03 source,minimum correction norm relative,1.0:0.7,0.0,1e-10,True
+03 source,fast source transport relative residual,1.0:1.5707963267948966,7.498798913309288e-33,1e-10,True
+03 source,minimum correction norm relative,1.0:1.5707963267948966,0.0,1e-10,True
+03 source,fast source transport relative residual,1.0:2.4,3.011517060048543e-17,1e-10,True
+03 source,minimum correction norm relative,1.0:2.4,1.1102230246251565e-16,1e-10,True
+03 source,fast source transport relative residual,10.0:0.1,2.251947377831461e-16,1e-10,True
+03 source,minimum correction norm relative,10.0:0.1,1.7763568394002506e-16,1e-10,True
+03 source,fast source transport relative residual,10.0:0.7,2.2049450690422008e-16,1e-10,True
+03 source,minimum correction norm relative,10.0:0.7,0.0,1e-10,True
+03 source,fast source transport relative residual,10.0:1.5707963267948966,7.49879891330929e-33,1e-10,True
+03 source,minimum correction norm relative,10.0:1.5707963267948966,0.0,1e-10,True
+03 source,fast source transport relative residual,10.0:2.4,2.3158035153732103e-17,1e-10,True
+03 source,minimum correction norm relative,10.0:2.4,0.0,1e-10,True
+03 source,fast source transport relative residual,1000.0:0.1,1.911322305895254e-17,1e-10,True
+03 source,minimum correction norm relative,1000.0:0.1,2.2737367544323206e-16,1e-10,True
+03 source,fast source transport relative residual,1000.0:0.7,1.640109384745976e-16,1e-10,True
+03 source,minimum correction norm relative,1000.0:0.7,0.0,1e-10,True
+03 source,fast source transport relative residual,1000.0:1.5707963267948966,7.49879891330929e-33,1e-10,True
+03 source,minimum correction norm relative,1000.0:1.5707963267948966,0.0,1e-10,True
+03 source,fast source transport relative residual,1000.0:2.4,5.573815566215054e-17,1e-10,True
+03 source,minimum correction norm relative,1000.0:2.4,1.1368683772161603e-16,1e-10,True
+03 source,fast source transport relative residual,1000000.0:0.1,1.3198398090734594e-16,1e-10,True
+03 source,minimum correction norm relative,1000000.0:0.1,1.164153218269348e-16,1e-10,True
+03 source,fast source transport relative residual,1000000.0:0.7,1.9779236194759004e-17,1e-10,True
+03 source,minimum correction norm relative,1000000.0:0.7,1.164153218269348e-16,1e-10,True
+03 source,fast source transport relative residual,1000000.0:1.5707963267948966,7.498798913309288e-33,1e-10,True
+03 source,minimum correction norm relative,1000000.0:1.5707963267948966,0.0,1e-10,True
+03 source,fast source transport relative residual,1000000.0:2.4,3.890188137820675e-17,1e-10,True
+03 source,minimum correction norm relative,1000000.0:2.4,1.164153218269348e-16,1e-10,True
+03 source,fast source transport relative residual,1000000000000.0:0.1,5.695147537619504e-17,1e-10,True
+03 source,minimum correction norm relative,1000000000000.0:0.1,1.220703125e-16,1e-10,True
+03 source,fast source transport relative residual,1000000000000.0:0.7,6.59320917080834e-17,1e-10,True
+03 source,minimum correction norm relative,1000000000000.0:0.7,2.44140625e-16,1e-10,True
+03 source,fast source transport relative residual,1000000000000.0:1.5707963267948966,7.498798913309288e-33,1e-10,True
+03 source,minimum correction norm relative,1000000000000.0:1.5707963267948966,0.0,1e-10,True
+03 source,fast source transport relative residual,1000000000000.0:2.4,1.2713854262365331e-17,1e-10,True
+03 source,minimum correction norm relative,1000000000000.0:2.4,1.220703125e-16,1e-10,True
+03 source,sharp angle bound violation,0.0:0.2:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,0.0:0.2:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,0.0:0.2:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,0.0:1.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,0.0:1.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,0.0:1.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,0.0:3.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,0.0:3.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,0.0:3.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,0.3:0.2:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,0.3:0.2:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,0.3:0.2:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,0.3:1.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,0.3:1.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,0.3:1.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,0.3:3.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,0.3:3.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,0.3:3.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,2.0:0.2:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,2.0:0.2:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,2.0:0.2:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,2.0:1.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,2.0:1.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,2.0:1.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,2.0:3.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,2.0:3.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,2.0:3.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,10.0:0.2:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,10.0:0.2:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,10.0:0.2:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,10.0:1.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,10.0:1.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,10.0:1.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,10.0:3.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,10.0:3.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,10.0:3.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,100.0:0.2:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,100.0:0.2:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,100.0:0.2:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,100.0:1.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,100.0:1.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,100.0:1.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,100.0:3.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,100.0:3.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,100.0:3.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,1000.0:0.2:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,1000.0:0.2:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,1000.0:0.2:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,1000.0:1.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,1000.0:1.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,1000.0:1.0:0.7,0.0,1e-10,True
+03 source,sharp angle bound violation,1000.0:3.0:0.01,0.0,1e-10,True
+03 source,sharp angle bound violation,1000.0:3.0:0.15,0.0,1e-10,True
+03 source,sharp angle bound violation,1000.0:3.0:0.7,0.0,1e-10,True
+03 source,sharp moving model attained,0.3:0.2:0.01,0.0,1e-10,True
+03 source,sharp moving model attained,0.3:0.2:0.15,2.168404344971009e-19,1e-10,True
+03 source,sharp moving model attained,0.3:1.0:0.01,4.0657581468206416e-20,1e-10,True
+03 source,sharp moving model attained,0.3:1.0:0.15,6.938893903907228e-18,1e-10,True
+03 source,sharp moving model attained,0.3:3.0:0.01,0.0,1e-10,True
+03 source,sharp moving model attained,0.3:3.0:0.15,5.551115123125783e-17,1e-10,True
+03 source,sharp moving model attained,1.0:0.2:0.01,0.0,1e-10,True
+03 source,sharp moving model attained,1.0:0.2:0.15,0.0,1e-10,True
+03 source,sharp moving model attained,1.0:1.0:0.01,4.0657581468206416e-20,1e-10,True
+03 source,sharp moving model attained,1.0:1.0:0.15,6.938893903907228e-18,1e-10,True
+03 source,sharp moving model attained,1.0:3.0:0.01,0.0,1e-10,True
+03 source,sharp moving model attained,1.0:3.0:0.15,0.0,1e-10,True
+03 source,sharp moving model attained,1000.0:0.2:0.01,0.0,1e-10,True
+03 source,sharp moving model attained,1000.0:0.2:0.15,0.0,1e-10,True
+03 source,sharp moving model attained,1000.0:1.0:0.01,8.131516293641283e-20,1e-10,True
+03 source,sharp moving model attained,1000.0:1.0:0.15,0.0,1e-10,True
+03 source,sharp moving model attained,1000.0:3.0:0.01,0.0,1e-10,True
+03 source,sharp moving model attained,1000.0:3.0:0.15,0.0,1e-10,True
+03 source,sharp moving model attained,1000000000000.0:0.2:0.01,0.0,1e-10,True
+03 source,sharp moving model attained,1000000000000.0:0.2:0.15,0.0,1e-10,True
+03 source,sharp moving model attained,1000000000000.0:1.0:0.01,4.0657581468206416e-20,1e-10,True
+03 source,sharp moving model attained,1000000000000.0:1.0:0.15,6.938893903907228e-18,1e-10,True
+03 source,sharp moving model attained,1000000000000.0:3.0:0.01,2.168404344971009e-19,1e-10,True
+03 source,sharp moving model attained,1000000000000.0:3.0:0.15,0.0,1e-10,True

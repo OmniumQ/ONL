@@ -1,0 +1,41 @@
+﻿n,area,GR_model,GR_result,QFT_model,QFT_result,status
+1,Aritmetik,f(1+eps)-f(1),eps/(eps + 1),"E^2(k=eps)-E^2(k=0), m=1",eps**2,Mevcut matematik/kuram içinde
+2,Kümeler,4 koordinatın tümü kaynak merkezinde,81,3 alan koordinatının merkez lifi,27,Etiket sayısı; fiziksel durum sayısı değil
+3,Kombinatorik,4B simetrik metrik bileşeni,10,4 alanlı simetrik kuadratik kuplaj,10,Klasik sayım; merkez yön sayısı ayrı
+4,Soyut cebir,Lorentz L^T eta L-eta,"Matrix([[0, 0], [0, 0]])","[a,a†] on interior of truncated Fock space","[1.0, 1.0000000000000004, 0.9999999999999991, 1.0000000000000004, 1.0000000000000009, -5.000000000000001]",Mevcut matematik/kuram içinde
+5,Sayılar teorisi,n=17 kaynakta asal mod etiketleri,25,periyodik kutu asal etiketli mod sayısı (1..100),25,Etiketleme; asal sayılardan yeni fizik çıkarılmadı
+6,Modüler aritmetik,17 açısal hücrede j=35,j mod 17=1,"U(1) yük korunumu, 2+3-5",0,Fiziksel kuantizasyon veya halka varsayımları ayrıca gerekir
+7,Lineer cebir,EF metrik (ekvator) r=1 rütbesi,4,"M²=diag(1,eps,eps²) rütbesi","(3, 1)",Mevcut matematik/kuram içinde
+8,Matris teorisi,EF metrik determinantı,-r**4,"M²=[[1,1],[1,1+eps²]] det",eps**2,Mevcut matematik/kuram içinde
+9,Reel analiz,"f(r=1±eps), yönler","(-eps - eps**2 + O(eps**3), eps - eps**2 + O(eps**3))","(x±i eps)^-1, x=0","(-I/eps, I/eps)",QFT sınır değerleri dağılım olarak alınır
+10,Diferansiyel hesap,K(1+eps)/K(1),1 - 6*eps + 21*eps**2 - 56*eps**3 + O(eps**4),V=phi²/2+phi⁴/4; V″(eps),3*eps**2 + 1,Mevcut matematik/kuram içinde
+11,İntegral,null skaler kaynak: ∫cos²(t/eps) dt 0..1,eps*(sin(1/eps)*cos(1/eps)/2 + 1/(2*eps)),Euclidean 4B radyal ∫p³/(p²+1) 0..1/eps,-log(1 + eps**(-2))/2 + 1/(2*eps**2),Mevcut matematik/kuram içinde
+12,Sayısal analiz,r=1+eps yakınında öz uzunluk eps=1e-10,2.0000000000333336e-05,"sqrt(1+eps²)-1, eps=1e-10","(0.0, 5.0000000000000005e-21)",Kararlı formül standart sayısal analizde de var
+13,Trigonometri,v/c=tanh(rapidity=eps),eps - eps**3/3 + O(eps**5),U=exp(-i eps Z/2) flip probability in X basis,eps**2/4 - eps**4/48 + O(eps**6),Mevcut matematik/kuram içinde
+14,Projektif geometri,"r=1/eps, boyutsuz K",12*eps**6,"k=1/eps, Euclidean G=1/(k²+1)",eps**2 - eps**4 + O(eps**5),Mevcut matematik/kuram içinde
+15,Topoloji,R^4 yerel ONL ürün bileşenleri,81,R^2 alan koordinatında ONL bileşenleri,9,Topoloji değiştirilirse yeni teori; koordinat dönüşümü değildir
+16,Cebirsel topoloji,S² ufuk Betti sayıları,"(1, 0, 1)",U(1) vakum çemberi Betti sayıları,"(1, 1)",ONL ayrık lif ayrıca H0=Z^3; ufuk/vakum topolojisi kendiliğinden değişmez
+17,Kompleks analiz,"tortoise log(r-1±i0), fark",2*I*pi,Sokhotski-Plemelj G+ - G-,-2 i pi δ(x); integral against exp(-x²) = -6.283185307179586j,Feynman reçetesi standart; sınırın yönü korunur
+18,Olasılık,"eps² nadir geçiş, N=eps^-2; hiç olmama limiti",0.36787944117144233,vakumda Poisson olay ortalaması 1; ≥1,0.6321205588285577,Seçilmiş bağımsız olay modeli; GR’den olay hızı türetilmedi
+19,İstatistik,"önsel eps, likelihood ratio 5; posterior",5*eps - 20*eps**2 + 80*eps**3 + O(eps**4),"Gauss ölçüm LLR=2 μ y, μ=1.5 y=0.5",0.8175744761936437,İstatistiksel çıkarım; fiziksel yasa değil
+20,Bilgi teorisi,"3 kaynak etiketi entropisi (.2,.5,.3)",1.4854752972273344,iki mod squeezed vakum n=1 entanglement S bits,2.0,Etiket entropisi BH fiziksel entropisine eklenemez
+21,Ölçü teorisi,normalize S² alan integrali ∫sinθ dθ dφ,4*pi,spektral ölçü .7δ_1+.3δ_4; G_E(0),0.7749999999999999,QFT pozitif spektral test modeli
+22,Fonksiyonel analiz,KG veya dalga kutusu 3 ortogonal mod Gram,"[[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]","Fock |0>,|1>,|2> Gram","[[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]",Norm ve iç çarpım korunur
+23,ODE,de Sitter a_dot=Ha H=.1 t=10,2.718281828459045,"serbest mod f_ddot+4f=0 t=pi/4, f0=1,v0=0",6.123233995736766e-17,Mevcut matematik/kuram içinde
+24,PDE,pp-wave H=-(x²+y²)cos²(u/eps)/2; R_uu,cos(u/eps)**2,"KG mod E²-k²-m², E=sqrt(k²+1)",0,"GR: MbarP=1, kütlesiz null skaler kaynakla tam çözüm"
+25,Dinamik sistemler,4B ONL angular model equilibria,"(80, 8, 56, 16)",V=-phi²/2+phi⁴/4; stationary and curvature,"[(-1, 2), (0, -1), (1, 2)]",GR angular model geometrik etiket modeli; QFT seçilmiş potansiyel
+26,Graf teorisi,17 halka komşuluk Laplasyen rank,16,3 merkez graf difüzyonu t=1,"[0.508764948819936, 0.2849639112408423, 0.20627113993922155]","Graf, ek fiziksel diskretizasyon varsayımıdır"
+27,Spektral analiz,L17 ilk pozitif özdeğer,0.1350555411912884,"1D kutu L=pi, ilk üç k²","[1, 4, 9]",Mevcut matematik/kuram içinde
+28,Fourier analizi,yüksek frekans u=cos(s)+.4cos(2s) ortalama karesi,0.58,aynı arka plan kübik ortalama,0.3,Seçilmiş harmonikler; enerji bilançosu ayrıca
+29,Dağılımlar,"f=-1 sol, +2 sağ; ∫ f′ test phi(0)=1",3,"lim eps/(pi*(x²+eps²)), toplam integral",1,GR ince kabuk fiziksel gerilim tensörü ayrıca belirlenmeli
+30,Konveks analiz,"rho=dotphi²/2+m²phi²/2, Hessian m²=1","Matrix([[1, 0], [0, 1]])",V=phi²/2+phi⁴/4; V″ min,1,Mevcut matematik/kuram içinde
+31,Optimizasyon,radial photon effective potential f/r²; critical r,[3/2],V=phi⁴/4-phi²/2 global min,-0.25,Mevcut matematik/kuram içinde
+32,Mantık,eps≠0 ama st(eps)=0,True; null limit ≠ timelike for each eps,eps²>0 ama st(eps²)=0,True; nonzero probability not impossible,Mevcut matematik/kuram içinde
+33,Kategori teorisi,"3 merkez etiketi → {0,1}, quotient üzerinden","(8, 2)","3 ayrı ölçüm sonucu → 2 karar, aynı quotient","(8, 2)",Sayım; yeni dinamik oluşturmaz
+34,Tensör cebiri,Riemann bağımsız bileşen d=4,20,"A tensor A, rank ve det","(9, eps**18)",Mevcut matematik/kuram içinde
+35,Stokastik süreçler,simetrik iki durumlu toy model p=eps² N=eps^-2,0.43233235838169365,amplitude damping T1=90us t=1us,0.011049610706077653,GR olay modeli fenomenolojik
+36,İnterpolasyon,ufuk f(1±eps) difference,-2*eps/((eps - 1)*(eps + 1)),"V′(±eps), V=phi²/2+phi⁴/4","(-eps**3 - eps, eps**3 + eps)",Mevcut matematik/kuram içinde
+37,Diferansiyel geometri,Rindler ds²=-x²dt²+dx²; R,0,Berry phase spin-1/2 circle polar θ=pi/3,-1.5707963267948966,Rindler düz metrik; Berry fazı kapalı yol ve adyabatik koşulda
+38,Asimptotik analiz,gamma(v/c=1-eps),sqrt(2)/(2*sqrt(eps)) + sqrt(2)*sqrt(eps)/8 + 3*sqrt(2)*eps**(3/2)/64 + 5*sqrt(2)*eps**(5/2)/256 + O(eps**3),massive G_E(k=1/eps),eps**2 - eps**4 + eps**6 + O(eps**7),Mevcut matematik/kuram içinde
+39,Tekillik teorisi,K(1+eps) and K(eps),"(12/(eps + 1)**6, 12/eps**6)",propagator on mass shell x=±eps,"(1/eps, -1/eps)",Fiziksel tekillik kaldırılmaz
+40,Algoritmalar,gamma eps=1e-18 direct vs stable,"('inf', 707106781.1865475)",small Bose occupation expm1 x=1e-12,999999999999.5,Kararlı klasik hesapla aynı

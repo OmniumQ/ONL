@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""Two-copy SWAP/PQEC consistency check for |+>, amplitude damping and Z dephasing.
+Physical SWAP branches must not be conflated with virtual rho^2/Tr(rho^2).
+"""
+import json
+import numpy as np
+from pathlib import Path
+
+gamma = 0.05
+pz = 0.2 * gamma
+ket_plus = np.array([1,1], dtype=complex) / np.sqrt(2)
+rho0 = np.outer(ket_plus, ket_plus.conj())
+A0 = np.diag([1,np.sqrt(1-gamma)])
+A1 = np.array([[0,np.sqrt(gamma)],[0,0]],dtype=complex)
+Z = np.diag([1,-1])
+rho_ad = A0 @ rho0 @ A0.conj().T + A1 @ rho0 @ A1.conj().T
+rho = (1-pz)*rho_ad + pz*Z@rho_ad@Z
+rho2 = rho@rho
+purity = float(np.trace(rho2).real)
+prob_plus = (1+purity)/2
+prob_minus = (1-purity)/2
+sigma_plus = (rho+rho2)/(2*prob_plus)
+sigma_minus = (rho-rho2)/(2*prob_minus)
+virtual = rho2/purity
+F = lambda R: float((ket_plus.conj() @ R @ ket_plus).real)
+result = dict(
+    parameters=dict(gamma=gamma,p_z=pz),
+    rho=np.real(rho).tolist(),
+    Tr_rho2=purity,
+    p_swap_plus=prob_plus,
+    p_swap_minus=prob_minus,
+    error_uncorrected=1-F(rho),
+    error_physical_postselected_swap_plus=1-F(sigma_plus),
+    error_physical_swap_minus=1-F(sigma_minus),
+    error_virtual_rho_squared=1-F(virtual),
+    error_unconditioned_all_outcomes=1-F(prob_plus*sigma_plus+prob_minus*sigma_minus),
+    verification_maxnorm=float(np.max(np.abs(prob_plus*sigma_plus+prob_minus*sigma_minus-rho))),
+    interpretation='virtual rho^2 is not the physical conditional + branch of a single SWAP gadget'
+)
+assert abs(result['p_swap_plus']-0.97872)<1e-10
+assert abs(result['error_virtual_rho_squared']-0.00117717779)<1e-9
+assert result['verification_maxnorm'] < 1e-12
+p=Path('/mnt/data/QEC_PQEC_iki_kopya_denetim.json')
+p.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+print(json.dumps(result,indent=2,ensure_ascii=False))

@@ -1,0 +1,63 @@
+{
+  "17_qubit_code": {
+    "supports": [
+      432,
+      432
+    ],
+    "fixed_number_excitation": 7,
+    "block_eigenvalues": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "global_A_eigenvalue": 3,
+    "max_block_eigenvalue_residual": 0,
+    "KL_operator_count": 52,
+    "KL_pairs": 2704,
+    "KL_max_residual": 1.9984014443252818e-15,
+    "implication": "On code space (sum_j Z_j) P=3P exactly. g_0E*(sum Z_j)*Omega acts as 3g_0E*I_L tensor Omega, which alone does not dephase logical information; it can reshape bath dynamics indirectly if other couplings exist."
+  },
+  "factorial_8_values": {
+    "000": 0.080045,
+    "001": 0.077512,
+    "010": 0.029132,
+    "011": 0.026458,
+    "100": 0.080045,
+    "101": 0.077512,
+    "110": 0.023024,
+    "111": 0.021461
+  },
+  "factorial_interactions": {
+    "UST_ONL_given_0E_0": -0.006108000000000002,
+    "UST_ONL_given_0E_1": -0.0049970000000000014,
+    "three_way": 0.0011110000000000009,
+    "relative_reduction_baseline_to_full_percent": 73.18883128240365,
+    "0E_gamma_corr_reduction_assumed_percent": 79.0
+  },
+  "circuit_benchmarks": [
+    {
+      "p_physical": 0.001,
+      "coded_ONL_error": 0.01304,
+      "ratio_to_unencoded": 13.04
+    },
+    {
+      "p_physical": 0.005,
+      "coded_ONL_error": 0.06508,
+      "ratio_to_unencoded": 13.016
+    },
+    {
+      "p_physical": 0.01,
+      "coded_ONL_error": 0.12678,
+      "ratio_to_unencoded": 12.678
+    },
+    {
+      "p_physical": 0.02,
+      "coded_ONL_error": 0.25258,
+      "ratio_to_unencoded": 12.629000000000001
+    }
+  ],
+  "readout_bayes_advantage": 3.6422182468694095,
+  "limit": "The provided text contains no executable audit_p1_p2_p3.py or audit_p4_p5.py. Its circuit-level and optimization claims cannot be independently reproduced from the text alone."
+}

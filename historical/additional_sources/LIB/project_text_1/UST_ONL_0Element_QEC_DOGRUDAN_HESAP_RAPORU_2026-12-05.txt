@@ -1,0 +1,385 @@
+<PARSED TEXT FOR PAGE: 1 / 8>
+ UST–ONL–0.Element: Doğrudan QEC Hesaplarının
+              Bağımsız Denetimi
+
+                          Sayısal ve analitik araştırma raporu
+
+                                        5 Aralık 2026
+
+
+Kapsam, soru ve doğrulanabilirlik
+Bu rapor, önceki UST/ONL/0.Element QEC araştırma programına ait dosyalardaki denklem-
+leri bu oturumda yeniden çalıştırarak şu sonuçları kapsar:
+  1. İki-kopyalı SWAP/PQEC’nin fiziksel ve sanal çıktıları;
+  2. Üç fiziksel kübitin tam GKSL yoğunluk matrisi altında optimize edilen devamlı QEC kon-
+     trolü;
+  3. ONL’nin belirsizlikte yeniden ölçüm kararını, eşit ortalama ölçüm sayılı sıradan
+     Bayes/rastgele kararlarla karşılaştırma;
+  4. Üç veri ve iki yardımcı kübitten oluşan gerçek CNOT sendrom çıkarım devresinde
+     iki-kübit depolarizasyon, hazırlama hatası ve ek yeniden çıkarım maliyeti;
+  5. UST kaynaklı 17-modlu varsayımsal klasik termal çevrenin fiziksel üç-kübit gürültü
+     kanalına dönüştürülmesi, 0.Element’in ortak mod kuplajı ve ONL’nin birlikte tek
+     devrede sınanması;
+  6. 17 fiziksel kübitli iç-DFS/dış-[[5,1,3]] kodunun 2.704 Knill–Laflamme matris denetiminin
+     tekrar çalıştırılması.
+Bu sonuçların tamamı koşullu sayısal modellerdir. Hiçbir fiziksel UST–katıhal-kübit ku-
+plajı deneyle belirlenmemiştir. 17 iç skaler mod ile 17 fiziksel kübit aynı Hilbert uzayı değildir.
+Daha yüksek boyutlu gerçek donanım ve tam hata toleransı eşiği gösterilmemiştir.
+
+
+I. PQEC: İki farklı sonucun yanlış birleştirilmesi
+Giriş durumu |+⟩, genlik sönümleme parametresi 𝛾 = 0.05, ek 𝑍 gürültüsü 𝑝𝑧 = 0.01:
+
+                                       0.525    0.477592923
+                               𝜌 = (0.477592923    0.475    ).
+
+Bir SWAP testinde
+
+                                      1 ± Tr 𝜌2                𝜌 ± 𝜌2
+                               𝑃± =             ,       𝜌± =          .
+                                          2                     2𝑃±
+
+Buradan doğrudan:
+
+                     Nicelik                                              Hesap
+                     Ham durum infidelity                         0.022407077
+                     Pozitif SWAP olasılığı 𝑃+                    0.978720000
+                     Pozitif fiziksel dal infidelity              0.012022925
+                     Negatif fiziksel dal infidelity              0.500000000
+                     Sanal 𝜌2 / Tr 𝜌2 infidelity                  0.001177178
+                     Her iki sonuç birleştirilirse infidelity     0.022407077
+
+
+
+                                                    1
+<PARSED TEXT FOR PAGE: 2 / 8>
+                                         𝑃+ 𝜌+ + 𝑃− 𝜌− = 𝜌.
+Hüküm: 0.00118 infidelity ile 0.97872 pozitif-dal olasılığı tek fiziksel cihaz çıktısının bir-
+likte iki başarı ölçütü değildir. SWAP kaynak paperindeki çoklu-kopya sonuca dayalı pro-
+tokol, yalnızca tek SWAP gadget’ın pozitif dalına indirgenemez. İlgili kaynak: Raghoonanan–
+Byrnes, Quantum Error Correction by Purification (arXiv:2603.11568).
+
+
+II. Üç-kübit GKSL: iki ve dört zamanlı kaynak optimizasyonu
+                 3                                                 3
+           𝑑𝜌                               𝑍 + 𝑍 + 𝑍3
+              = ∑ 𝛾𝑧 (𝑡) 𝒟[𝑍𝑗 ]𝜌 + 𝛾𝑐𝑜𝑟𝑟 𝒟 [ 1 √2      ] 𝜌 + 𝜅(𝑡) ∑ 𝒟[𝑅𝑠 𝑃𝑠 ]𝜌.
+           𝑑𝑡   𝑗=1                              3                𝑠=1
+
+𝑃𝑠 : 𝑋1 𝑋2 ve 𝑋2 𝑋3 iki komüte stabilizatörün dört tam sendrom projektörü; 𝑅𝑠 : gerçek 𝑍𝑗
+düzeltmesi. 𝒟[𝐿]𝜌 = 𝐿𝜌𝐿† − 12 {𝐿† 𝐿, 𝜌}. Her sıçrama GKSL biçiminde olduğundan model
+fiziksel CPTP dinamik verir. Korelasyon sıçraması bağımsız sıçramalarla aynı anda uygulanır;
+çevre kuplajı burada ayrıca açık Hamiltonyen olarak bir daha eklenmez.
+Parametreler boyutsuzdur: 𝑡 ∈ [0, 10], 𝛾𝑧 = 0.01 (ilk yarı), 0.02 (ikinci yarı), 𝛾𝑐𝑜𝑟𝑟 = 0.002;
+toplam nominal kontrol bütçesi ∫ 𝜅𝑑𝑡 = 10. Tam entanglement fidelity:
+
+
+                                        1 1
+                                 𝐹𝑒 =      ∑ ⟨𝑎 |ℰ(|𝑎𝐿 ⟩⟨𝑏𝐿 |)|𝑏𝐿 ⟩,
+                                        4 𝑎,𝑏=0 𝐿
+
+burada ℰ GKSL evriminin tamamıdır.
+
+Kontrol sınıfı                  𝜅 programı                                           1 − 𝐹𝑒 (𝑇 )
+Koruma yok                      0                                                   0.35153299
+Sabit                           (1, 1)                                              0.06719572
+Sonradan güçlü                  (0.5, 1.5)                                          0.04972677
+İki aralıkta optimize           (0, 2)                                              0.04398510
+Dört aralıkta optimize          (0, 0.49563, 0.48406, 3.02032)                      0.03563124
+
+
+Dört aralıklı optimizasyon, bir sayısal yerel optimizasyon sonucudur; fonksiyonel uzayda küre-
+sel optimum ispatı değildir. Son zaman hedefi, düzeltmeyi sona yığmayı teşvik eder. İşlem
+boyunca bilgiyi korumak için amaç fonksiyonunu değiştirdik.
+
+Çoklu hedef optimizasyonu ve termal hatalar
+𝛾↓ = 0.003, 𝛾↑ = 0.0003 ile ek 𝜎− , 𝜎+ sıçramaları tanımlandı. İki aralıklı 𝜅1 +𝜅2 = 2 sabitken
+sırasıyla son hata, zamana göre ortalama hata ve bu ikisinin eşit ağırlıklı ortalaması min-
+imize edildi.
+
+Gürültü          Hedef                     𝜅1                 𝜅2       Son hata   Ortalama hata
+Dephasing        Son                0.000015          1.999985         0.043985       0.063000
++ kor.
+Dephasing        Zaman              0.836270          1.163730         0.059766       0.041081
++ kor.           ortalaması
+Dephasing        Eşit ağırlık       0.446635          1.553365         0.048623       0.044578
++ kor.
++ Termal         Son                0.000015          1.999985         0.089203       0.085572
+𝑇1
++ Termal         Zaman              0.843564          1.156436         0.104502       0.063925
+𝑇1               ortalaması
+
+
+                                                  2
+<PARSED TEXT FOR PAGE: 3 / 8>
+Gürültü       Hedef                    𝜅1                𝜅2          Son hata   Ortalama hata
++ Termal      Eşit ağırlık      0.453765          1.546235          0.093736        0.067311
+𝑇1
+
+Buradaki “adaptif” kontrol gerçekte ölçülen sendroma göre değil, önceden bilinen iki
+zaman dilimindeki gürültü profiline göre optimize edilen bir açık-döngü programdır.
+Gerçek zamanlı ONL sensör geri-beslemesi ayrı devre hesabında sınanmıştır. Başarı ölçütü
+seçimi optimizasyon sonucunu değiştirir; yalnızca arg max 𝜂 yeterli değildir.
+
+
+
+
+                              Figure 1: İki farklı kontrol hedefi
+
+
+III. ONL analoğu: üç eylem ve analog sendrom karar teorisi
+Her iki sendrom biti için 𝑌 ∣ 𝑠 ∼ 𝒩((2𝑠 − 1)𝜇, 1); 𝜇 = 1.5. Karar:
+
+
+                                       ⎧ −0, 𝑌 < −𝜏 ,
+                                       {
+                               𝑄(𝑌 ) = ⎨Ω0 , −𝜏 ≤ 𝑌 ≤ 𝜏 ,
+                                       {
+                                       ⎩+0, 𝑌 > 𝜏 .
+Belirsiz bölgede ikinci bağımsız ölçüm 𝑌2 alınır; sonuç sgn(𝑌1 + 𝑌2 ) olur. 𝜏 = 0.7 için
+
+
+           𝑒𝑏𝑖𝑛 = Φ(−𝜇) = 0.0668072, 𝑒𝑂𝑁𝐿 = 0.0245613, 𝑃read2 = 0.19795195.
+100.000 bağımsız tek-bit sınamasında hata sayıları: ikili 6676, koşullu ONL 2418, aynı orta-
+lama tekrar sayılı rastgele tekrar 5632. Yaklaşık %95 güven aralığı koşullu ONL hata oranı
+için [0.023228, 0.025132].
+Bu sonuç genel ardışık Bayes karar teorisiyle eşdeğerdir: aynı ham analog veri ve ik-
+inci ölçüm erişimi olan bağımsız optimal Bayes kontrolcüsü aynı kuralı kullanabilir. ONL
+etiketleri yeni ölçüm bilgisi üretmez; Ω0 ’nın kontrol eylemi olarak kullanımı hesaplamanın
+konusudur.
+
+
+IV. Gerçek 5-kübit sendrom devresi, CNOT kusurları ve tekrarın
+maliyeti
+Üç veri kübiti + iki yardımcıdan oluşan tam 32 × 32 yoğunluk matrisi kullanıldı. Her tam
+sendrom çıkarımında:
+
+
+                                              3
+<PARSED TEXT FOR PAGE: 4 / 8>
+  • İki yardımcı 𝐻 ile hazırlanır;
+  • 𝑋1 𝑋2 ve 𝑋2 𝑋3 stabilizatörleri için yardımcı-kontrollü toplam dört CNOT uygulanır;
+  • CNOT sonrasında bağımsız 15-Pauli iki-kübit depolarizasyon kanalı çalıştırılır;
+  • Yardımcı hazırlama hatası, gerçek proje ölçümü ve gürültülü Gauss okuması uygulanır;
+  • Ω0 sonucu çıkarsa ikinci bir tam ve yine hatalı dört-CNOT sendrom çıkarımı yapılır.
+ONL ve rastgele tekrar aynı beklenen ikinci çıkarım oranıyla karşılaştırıldı: iki sendrom bitin-
+den en az birinin belirsiz olma olasılığı 0.3567 ve ortalama CNOT sayısı 5.427.
+
+                                                           Rastgele         ONL     Her zaman
+    𝑝𝐶𝑁𝑂𝑇          𝑝𝑟𝑒𝑠𝑒𝑡       Kodsuz             İkili     tekrar       koşullu          iki
+         0             0     0.050138      0.129898        0.095845   0.049335       0.034436
+     0.001         0.005     0.050138      0.140768        0.108275   0.062596       0.049680
+     0.005         0.005     0.050138      0.151933        0.123574   0.078480       0.072433
+      0.02          0.01     0.050138      0.200131        0.186188   0.143892       0.161044
+
+
+Tablo bir çevrimin 1 − 𝐹𝑒 değerleridir. Kodsuz durumda sendrom çıkarımı da yoktur; CNOT
+oranı artarken kodsuz sütunun sabit kalması bu yüzdendir. Son satırda koşullu tekrar, her
+zaman iki tam çıkarımdan daha iyi sonuç verir; çünkü gereksiz ikinci devre kapılarının
+hatasından kaçınır.
+Ancak 𝑝𝐶𝑁𝑂𝑇 = 0.001 iken 𝜏 = 0.7 ile ONL %6.2596 hata üretir ve kodsuz %5.0138’den
+kötüdür.   Bu, yalnız diğer hata düzeltme yöntemlerini yenmenin gerçek break-even
+olmadığını gösteren yeni karşı-örnektir.
+
+
+
+
+                               Figure 2: CNOT hata taraması
+
+
+Eşik 𝜏 için kapı maliyetli optimizasyon
+Daha sonra 𝑝𝐶𝑁𝑂𝑇 = 0.001, 𝑝𝑟𝑒𝑠𝑒𝑡 = 0.005 durumunda tek parametreli 𝜏 eşiğini gerçek
+tekrarlı devre haritasıyla optimize ettik.
+  • Yalnız son infidelity minimize edilirse: 𝜏 = 1.85089, 1 − 𝐹𝑒 = 0.0494791, ortalama
+    CNOT 7.4722.
+  • Boyutsuz örnek maliyet 𝐽 = (1 − 𝐹𝑒 ) + 0.001𝔼[𝑁𝐶𝑁𝑂𝑇 ] minimize edilirse: 𝜏 =
+    1.55835, 1 − 𝐹𝑒 = 0.0496535, CNOT 7.0866; 𝐽 = 0.0567402.
+İlk politikada kodsuz %5.0138 seviyesinden küçük bir fiziksel hata üstünlüğü bulunur, fakat
+ortalama 7.47 CNOT gerekir. İkinci amaç fonksiyonunda kodsuz seçeneğin maliyeti
+0.050138 ve ONL’nin maliyeti 0.056740 olduğundan maliyet açısından üstünlük yoktur.
+
+                                               4
+<PARSED TEXT FOR PAGE: 5 / 8>
+Bu maliyet bir enerji ölçümü değildir, yalnız kapı sayısına uygulanan açıkça verilmiş bir
+ağırlıktır.
+
+
+
+
+                            Figure 3: ONL eşik–CNOT maliyeti
+
+
+V. UST’nin 17-modlu çevresi + Omnium + ONL + kusurlu devre
+UST’nin altın oran içermeyen boyutsuz referans matrisini kullandık:
+
+                              𝑁𝑏
+                        𝐵=       𝐿 + 𝜋𝑁𝑏 𝑊 ,             𝐾17 = 𝐼 + 𝐵2 .
+                             𝑇𝑂𝑚 17
+Sayısal özdeğer sınırları yeniden doğrulandı:
+
+
+                𝜆𝑚𝑖𝑛 (𝐾17 ) = 1.13540212,           𝜆𝑚𝑎𝑥 (𝐾17 ) = 117.76005419.
+Fiziksel kübit kuplajını yeni, bağımsız bir test varsayımı olarak açıkça kurduk:
+
+
+                                                               1 3
+                   𝐻bath = 21 Π𝑇 Π + 12 𝑋 𝑇 𝐾17 𝑋, 𝐻int =        ∑ 𝑍 𝐺 𝑋,
+                                                               2 𝑗=1 𝑗 𝑗
+
+                                                             1
+                            𝐺𝑗𝑎 = 𝑔local 𝛿𝑗𝑎 + 𝑔Ω 𝑜𝑎 , 𝑜𝑎 = √ .
+                                                             17
+Bu, gerçek GR+QFT’den türetilmiş bir etkileşim değildir. Önceden tanımlı UST iç skaler
+modlarının 3 fiziksel kübiti etkileyebileceği bir deneme Hamiltonyenidir.
+Klasik Gauss termal osilatör çevresinde bir turdaki entegre fazın kovaryansı analitik:
+                                                   √
+                          Σ(𝑡) = 2𝑇 𝐺𝐾 −2 [𝐼 − cos( 𝐾 𝑡)] 𝐺𝑇 .
+
+Bundan doğrudan tamamen pozitif rastgele üniter faz kanalı:
+
+                                       1
+                   ℰ𝑡 (|𝑢⟩⟨𝑣|) = exp [− (𝑧𝑢 − 𝑧𝑣 )𝑇 Σ(𝑡)(𝑧𝑢 − 𝑧𝑣 )] |𝑢⟩⟨𝑣|.
+                                       8
+
+
+                                                5
+<PARSED TEXT FOR PAGE: 6 / 8>
+Kovaryans matrisinin ve Schur korelasyon matrisinin özdeğerleri sayısal olarak pozitif/yarı-
+pozitif bulundu; iz ve diyagonal korunuyor. Parametreler: 𝑇 = 0.3, 𝑡 = 0.6, 𝑔𝑙𝑜𝑐𝑎𝑙 = 0.8, 𝑔Ω =
+0.6 (boyutsuz). UST kapalı testinde 𝐾 = 𝐼 ; Omnium kapalı testinde 𝑔Ω = 0. Böylece 2×2×2
+ablasyon hesapları ve aynı fiziksel kapı hatalarıyla devre kıyası yapıldı.
+
+UST             Omnium                                     ONL koşullu         İdeal sendrom
+spektrumu       portalı             Kodsuz 1 − 𝐹𝑒                1 − 𝐹𝑒               1 − 𝐹𝑒
+Kapalı 𝐾 = 𝐼    Kapalı                   0.048658              0.062548             0.014074
+Kapalı 𝐾 = 𝐼    Açık                     0.089723              0.065575             0.017253
+Açık            Kapalı                   0.005958              0.061798             0.013290
+𝐾 = 𝐾17
+Açık            Açık                     0.021761              0.062180             0.013689
+𝐾 = 𝐾17
+
+
+Burada 𝑝𝐶𝑁𝑂𝑇 = 0.001, 𝑝𝑟𝑒𝑠𝑒𝑡 = 0.005, 𝜇 = 1.5, 𝜏 = 0.7. Her satırda aynı sensör ve kapı
+hata modeli vardır. UST spektrumunun açılması bu seçilmiş çevre örneğinde gürültüyü
+azaltmıştır; fakat bu, frekans değiştirilen varsayımsal banyo modelinin sonucudur. Bir UST
+deneysel doğrulaması değildir.
+Kritik örüntü: UST açık/Omnium kapalı modelinde depolama zaten iyi (kodsuz 0.005958)
+olduğu için, hatalı sendrom devresi mantıksal bilgiyi korumak yerine performansı bozuyor.
+Omnium ortak kuplajını açmak da bu parametrelerde gürültüyü artırdı. Dolayısıyla kazanım-
+ları otomatik toplamak yanlış olur.
+Omega–ONL etkileşim kontrastı:
+
+                    ΔΩ,𝑂𝑁𝐿 = (𝑒Ω,𝑂𝑁𝐿 − 𝑒Ω,𝑖𝑘𝑖𝑙𝑖 ) − (𝑒0,𝑂𝑁𝐿 − 𝑒0,𝑖𝑘𝑖𝑙𝑖 ).
+
+UST açık, 𝑝𝐶𝑁𝑂𝑇 = 0.001 için Δ = +3.2932 × 10−5 bulunur. Pozitif işaret burada ONL
+avantajının hafif azaldığı anlamındadır; yararlı sinerji kanıtı değildir. UST kapalı için
+Δ = +2.54985 × 10−4 . Koşullu modelde üç katmanın birbirini otomatik olarak güçlendirdiği
+sonucuna ulaşılmadı.
+
+
+
+
+                   Figure 4: Gerçek devreyle 17 modlu çevre ablasyonu
+
+
+
+
+                                              6
+<PARSED TEXT FOR PAGE: 7 / 8>
+VI. 17 fiziksel kübitli kod doğrulaması ve asimetri
+Önceden kurulmuş tüm fiziksel kübitleri etkin kullanan 3 + 3 + 3 + 4 + 4 blok DFS iç kodu
++ dış [[5, 1, 3]] stabilizatör kodu, özgün Python dosyası bu oturumda yeniden çalıştırılarak
+doğrulandı. İki kod sözcüğü seyrek Hilbert vektörü halinde tüm 217 = 131072 temel konu-
+muna exact yerleştirilmiş; bütün 𝐼, 𝑋𝑖 , 𝑌𝑖 , 𝑍𝑖 (52 operatör) çiftlerinin 2 × 2 kod-içi matrisleri
+hesaplanmıştır. Bu, 131072 × 131072 yoğun matrisleri belleğe koymayı gerektirmez.
+
+                                  †
+                        max ‖𝑃 𝐸𝑎 𝐸𝑏 𝑃 − 𝑐𝑎𝑏 𝑃 ‖𝑚𝑎𝑥 = 1.9984 × 10−15 .
+                         𝑎,𝑏
+
+Bu, belirtilen tek-kübit Pauli hata ailesi için tam düzeltilebilirliktir; kapı hataları altındaki
+fault-tolerant threshold değildir.
+Ayrı fiziksel asimetri denetiminde, 17 fiziksel konuma uygulanan Gauss faz üniteri ve yalnız
+tek-site 𝑍𝑗 düzeltilebilir sendrom altuzayı kullanıldı:
+
+                                         Düzeltilebilir uzay dışı         Tek-error geri kazanımı
+           Kuplaj asimetrisi 𝑑                           olasılık    entanglement fidelity katkısı
+                          0.05                   0.0000587674                        0.99994110
+                          0.10                   0.0008870452                        0.99910903
+                          0.20                   0.0114185106                        0.98845164
+                          0.40                   0.0921679092                        0.90557677
+
+
+Burada sendrom altuzayı dışındaki olasılığın doğrudan “mantıksal hata’’ olarak adlandırıl-
+ması doğru değildir; bu bir düzeltilmemiş/sızıntı olasılığıdır. Sınırlı parametrelerde 𝑑4 ölçekli
+başlangıç gözleniyor. Önceki beş-etkin-blok 𝑑6 yaklaşımı tüm fiziksel hata kanallarını temsil
+etmiyor.
+
+
+VII. Isı ve donanım kaynak sınırı
+Sırf 𝜅 ve CNOT sayısı enerji (joule) değildir. Enerji/ısı hesabı için kalibre edilmiş sürücü
+genlikleri, kapı süreleri, kavite/rezervuar Hamiltonyeni, aktüatör verimleri ve kriyojenik
+kaldırma yükü gerekir. Termodinamik alt sınır:
+
+
+                               𝑄erase ≥ 𝑘𝐵 𝑇 ln 2 𝐻(silinen kayıt)
+Buradaki 𝐻 bit cinsinden Shannon entropisidir. 𝑇 = 20 mK için bit başına 𝑘𝐵 𝑇 ln 2 ≈ 1.914×
+10−25 J, fakat gerçek kuantum donanımının fiziksel enerji tüketimi bundan çok daha büyük
+olabilir. ONL etiketleri “sıfır entropili’’ rezervuar kabulüyle bedava silinmez.
+
+
+VIII. Kesin bilimsel sınır ve en somut sonuç
+Doğrudan çözülenler: (i) SWAP/PQEC fiziksel/sanal ayrımı; (ii) ideal GKSL 3q denklem-
+inin son ve zaman-ortalama sadakat için farklı sınırlı sınıf optimizasyonları; (iii) 100.000
+örnekli analog ONL okuma ve aynı kaynaklı kontrollü karşılaştırma; (iv) beş-kübit, 4-CNOT
+sendrom devresinde hata-kaynaklarını birlikte ele alan yoğunluk matrisi; (v) koşullu UST 17-
+mod banyosunu CPTP faz kanalına dönüştürerek aynı kapı devresinde ablasyon; (vi) 17
+fiziki kübitin tekil Pauli KL kontrolü ve fiziksel asimetri.
+Henüz kurulmamış fizik: Gerçek 𝑔𝑗𝑎 kuplajının GR+QFT eyleminden çıkarılması; fiziksel
+0.Element’in varlığının deneyle doğrulanması; 17 kübitin tam çok-çevrimli hata-toleranslı
+devresinde kapı sızıntısı, crosstalk, takip eden yardımcı hataları ve gerçek güç/ısı ölçümleri;
+genel kapalı-döngü POMDP optimumu ve gerçek donanım karşılaştırması.
+Ana negatif ama faydalı sonuç: Banyo tek başına çok düşük dephasing sağlıyorsa, kodsuz
+koruma dört kusurlu CNOT kullanan QEC devresinden daha iyi olabilir. Böyle bir rejimde iyi
+
+
+
+                                                7
+<PARSED TEXT FOR PAGE: 8 / 8>
+QEC’nin doğru kontrol eylemi düzeltme yapmamak olabilir. Sensör tepkisine bağlı karar,
+ancak gerçek devre maliyetleri ve fiziksel hata tespit gücü kullanılırsa yararlıdır.
+Ana pozitif koşullu sonuç: ONL’nin belirsizlik durumunu fiziksel ikinci sendrom
+çıkarımına bağlamak, eşit beklenen CNOT tüketimli rastgele tekrar yerine bu hesapta
+ölçülebilir daha düşük infidelity verir. Bu, sıralı Bayes/QEC ilkeleriyle açıklanan kontrol
+performansıdır; ONL/Omnium’un yeni fiziksel kuvvetinin ispatı değildir.
+
+Yeniden çalıştırma
+Python 3.11+, NumPy, SciPy, Matplotlib. Sırayla:
+python hesap.py
+python devre_kapi_hata.py
+python tam_baglantili_3q.py
+python kontrol_coklu_hedef.py
+python onl_esik_tarama.py
+17-kübit doğrulama modülü ayrıca orijinal araştırma dizinindeki UST_ONL_QEC_17_TAM_ETKIN_KOD.py
+ve QEC_17_KOD_FIZIKSEL_ASIMETRI_TAM_DENETIM_2026_12_05.py dosyalarını kullanır. ZIP
+içine bu iki giriş betiği de eklenmiştir. hesap.py bütün kaynakları aynı klasörden okur; haricî
+proje dosyaları gerekmez.
+
+Kullanılan başlıca bilimsel kaynaklar
+  • Kribs, Laflamme, Poulin & Lesosky, Operator quantum error correction (2006),
+    arXiv:quant-ph/0504189.
+  • Paz & Zurek, Continuous Error Correction (1997), arXiv:quant-ph/9707049.
+  • Leung, Nielsen, Chuang & Yamamoto, Approximate quantum error correction can lead
+    to better codes (1997), arXiv:quant-ph/9704002.
+  • Raghoonanan & Byrnes, Quantum Error Correction by Purification (2026), arXiv:2603.11568.
+  • Rayan, A Diagrammatic Field Theory of Quantum Error Correction (2026), arXiv:2607.08911.
+  • Non-Binary Detector Error Models (19 Kasım 2026), https://arxiv.org/abs/2611.26395.
+  • Reinforcement learning control of quantum error correction (2026), Nature, https://www.nature.com/a
+    026-10759-2.
+  • Kullanıcı UST–MASTER17 ve ONL araştırma dosyaları, iç modeli ve daha önceki koşullu
+    sayısal çalışmaları.
+
+
+
+
+                                            8
