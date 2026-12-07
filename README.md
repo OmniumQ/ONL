@@ -2,7 +2,7 @@
 
 **Niyazi ÖCAL — Independent Researcher / Bağımsız Araştırmacı**  
 Ankara, Türkiye · 7 December / Aralık 2026  
-
+ORCID: [0009-0003-6379-1479](https://orcid.org/0009-0003-6379-1479)  
 **Research and development ongoing / Araştırma ve geliştirme devam ediyor.**
 
 [English](#english) · [Türkçe](#türkçe) · [Dimensional atlas / Boyut atlası](#dimensional-atlas--boyut-atlası) · [Experiments / Deneyler](#experiments--deneyler) · [Repository / Depo](#repository--depo)
@@ -220,7 +220,21 @@ The following paths refer to the full ONL repository. This README-and-figures up
 | `archives/`, `historical/` | Source provenance and historical records / Kaynak kökeni ve tarihsel kayıtlar |
 | `STATUS.md`, `CITATION.cff`, `NOTICE.md` | Research status, citation and attribution / Araştırma durumu, atıf ve kaynak bilgileri |
 
+### Reproduction / Yeniden üretim
 
+From the full repository root / Tam depo ana klasöründen:
+
+```bash
+python -m venv .venv
+# Activate the environment / Ortamı etkinleştirin
+pip install -r requirements.txt
+python src/verify_archive.py
+python -m unittest discover -s tests -v
+python src/reproduce_core.py
+python src/make_figures.py
+```
+
+These commands verify archived sources and reproduce the documented core examples. / Bu komutlar arşiv kaynaklarını doğrular ve belgelenmiş çekirdek örneklerini yeniden üretir.
 
 Research uses analytical proofs, explicit hypotheses, computational verification and traceable evidence. AI-assisted mathematical exploration and documentation were used. See the full repository for evidence classifications, scope, attribution and licensing information. / Araştırmada analitik ispatlar, açık varsayımlar, hesaplamalı doğrulama ve izlenebilir kanıtlar kullanılır. Yapay zekâ destekli matematiksel araştırma ve belgelemeden yararlanılmıştır. Kanıt sınıfları, kapsam, atıf ve lisans bilgileri tam depoda yer almaktadır.
 
