@@ -2,7 +2,7 @@
 
 **Niyazi ÖCAL — Independent Researcher / Bağımsız Araştırmacı**  
 Ankara, Türkiye · 7 December / Aralık 2026  
-ORCID: [0009-0003-6379-1479](https://orcid.org/0009-0003-6379-1479)  
+
 **Research and development ongoing / Araştırma ve geliştirme devam ediyor.**
 
 [English](#english) · [Türkçe](#türkçe) · [Dimensional atlas / Boyut atlası](#dimensional-atlas--boyut-atlası) · [Experiments / Deneyler](#experiments--deneyler) · [Repository / Depo](#repository--depo)
@@ -220,28 +220,183 @@ The following paths refer to the full ONL repository. This README-and-figures up
 | `archives/`, `historical/` | Source provenance and historical records / Kaynak kökeni ve tarihsel kayıtlar |
 | `STATUS.md`, `CITATION.cff`, `NOTICE.md` | Research status, citation and attribution / Araştırma durumu, atıf ve kaynak bilgileri |
 
-### Reproduction / Yeniden üretim
 
-From the full repository root / Tam depo ana klasöründen:
 
-```bash
-python -m venv .venv
-# Activate the environment / Ortamı etkinleştirin
-pip install -r requirements.txt
-python src/verify_archive.py
-python -m unittest discover -s tests -v
-python src/reproduce_core.py
-python src/make_figures.py
-```
+## Research Methodology and Computational Technologies / Araştırma Metodolojisi ve Hesaplama Teknolojileri
 
-These commands verify archived sources and reproduce the documented core examples. / Bu komutlar arşiv kaynaklarını doğrular ve belgelenmiş çekirdek örneklerini yeniden üretir.
+### English
 
-Research uses analytical proofs, explicit hypotheses, computational verification and traceable evidence. AI-assisted mathematical exploration and documentation were used. See the full repository for evidence classifications, scope, attribution and licensing information. / Araştırmada analitik ispatlar, açık varsayımlar, hesaplamalı doğrulama ve izlenebilir kanıtlar kullanılır. Yapay zekâ destekli matematiksel araştırma ve belgelemeden yararlanılmıştır. Kanıt sınıfları, kapsam, atıf ve lisans bilgileri tam depoda yer almaktadır.
+ONL research employs advanced doctoral-level mathematical and theoretical research methodologies, analytical proofs, explicit hypotheses, symbolic computation, numerical analysis, computational verification, and traceable scientific evidence.
+
+Advanced artificial intelligence technologies, AI-assisted mathematical exploration, Wolfram Mathematica, MATLAB, Python, Google Colab, scientific computing libraries, and algorithmic verification tools have been utilized throughout the research and development process.
+
+ONL integrates established mathematical and computational paradigms within a unified, dynamic, multidimensional, and adaptive source architecture.
+
+### Türkçe
+
+ONL araştırmalarında ileri doktora düzeyinde matematiksel ve teorik araştırma yöntemleri, analitik ispatlar, açık varsayımlar, sembolik hesaplamalar, sayısal analizler, hesaplamalı doğrulama ve izlenebilir bilimsel kanıtlar kullanılmaktadır.
+
+Araştırma ve geliştirme sürecinde ileri yapay zekâ teknolojilerinden, yapay zekâ destekli matematiksel araştırma yöntemlerinden, Wolfram Mathematica, MATLAB, Python, Google Colab, bilimsel hesaplama kütüphaneleri ve algoritmik doğrulama araçlarından yararlanılmıştır.
+
+ONL, mevcut matematiksel ve hesaplamalı paradigmaları bütünleşik, dinamik, çok boyutlu ve adaptif bir kaynak mimarisi altında değerlendirmektedir.
 
 ---
 
-**ONL — Independent Mathematical Research Programme**  
-**ONL — Bağımsız Matematiksel Araştırma Programı**
+## ONL Mathematical and Computational Architecture / ONL Matematiksel ve Hesaplama Mimarisi
 
-**Research and development ongoing.**  
-**Araştırma ve geliştirme devam ediyor.**
+### 1. Fundamental Architecture / Kurucu Mimari
+
+- Omnium Number Line — Omnium Sayı Doğrusu
+- Infinite Source Number — Sonsuz Kaynak Sayısı
+- Single Geometric Source Centre — Tek Geometrik Kaynak Merkezi (Ω₀)
+- Directional Internal States — Yönlü İçsel Durumlar (−0, +0)
+- Dynamic Active and Passive Sources — Dinamik Etkin ve Pasif Kaynaklar
+- Conditional Source Selection — Koşula Bağlı Kaynak Seçimi
+- Dynamic Source Operator — Dinamik Kaynak Operatörü
+- Classical Mathematical Projection — Klasik Matematiksel İzdüşüm
+- Multidimensional Source Architecture — Çok Boyutlu Kaynak Mimarisi
+- Infinite-Dimensional Representation — Sonsuz Boyutlu Temsil
+- Fundamental Axiomatic Framework — Kurucu Aksiyomatik Çerçeve
+
+### 2. Numerical and Algebraic Structures / Sayısal ve Cebirsel Yapılar
+
+- Natural and Integer Number Systems — Doğal ve Tam Sayı Sistemleri
+- Rational and Irrational Numbers — Rasyonel ve İrrasyonel Sayılar
+- Real and Complex Numbers — Reel ve Kompleks Sayılar
+- Algebraic and Transcendental Numbers — Cebirsel ve Transandant Sayılar
+- Quaternion Algebra — Kuaterniyon Cebiri
+- Dynamic Source Algebra — Dinamik Kaynak Cebiri
+- Extended Numerical Algebra — Genişletilmiş Sayı Cebiri
+- Square-Zero Algebra — Kare-Sıfır Cebiri
+- Linear Algebra — Doğrusal Cebir
+- Nonlinear Algebraic Structures — Doğrusal Olmayan Cebirsel Yapılar
+- Boolean Algebra — Boole Cebiri
+- Quantum Algebra — Kuantumsal Cebir
+- Commutative Algebra — Değişmeli Cebir
+- Noncommutative Algebra — Değişmeli Olmayan Cebir
+- Operator Algebra — Operatör Cebiri
+- Tensor Algebra — Tensör Cebiri
+- Formal Power Series — Formal Kuvvet Serileri
+- Higher-Order Deformation Algebra — Yüksek Mertebeli Deformasyon Cebiri
+
+### 3. Geometry and Topology / Geometri ve Topoloji
+
+- Single-Centre Dynamic Geometry — Tek Merkezli Dinamik Geometri
+- Dynamic Angular Orientation — Dinamik Açısal Yönelim
+- Dynamic Coordinate Systems — Dinamik Koordinat Sistemleri
+- Euclidean Geometry — Öklidyen Geometri
+- Non-Euclidean Geometry — Öklid Dışı Geometri
+- Spherical Geometry — Küresel Geometri
+- Hyperbolic Geometry — Hiperbolik Geometri
+- Differential Geometry — Diferansiyel Geometri
+- Riemannian Geometry — Riemann Geometrisi
+- Dynamic Metrics and Connections — Dinamik Metrikler ve Bağlantılar
+- Topological Source Transformations — Topolojik Kaynak Dönüşümleri
+- Internal Fibre Spaces — İçsel Lif Uzayları
+- Hilbert Spaces — Hilbert Uzayları
+- Banach Spaces — Banach Uzayları
+- 1D, 2D, 3D, 4D, 5D, nD and Infinite-Dimensional Models — 1B, 2B, 3B, 4B, 5B, nB ve Sonsuz Boyutlu Modeller
+
+### 4. Computational Paradigms / Hesaplama Paradigmaları
+
+- Classical Computation — Klasik Hesaplama
+- Quantum Computation — Kuantumsal Hesaplama
+- Hybrid Classical–Quantum Computation — Birleşik Klasik–Kuantumsal Hesaplama
+- Linear Computation — Doğrusal Hesaplama
+- Nonlinear Computation — Doğrusal Olmayan Hesaplama
+- Combined Linear–Nonlinear Computation — Birleşik Doğrusal–Doğrusal Olmayan Hesaplama
+- Geometric Computation — Geometrik Hesaplama
+- Topological Computation — Topolojik Hesaplama
+- Tensor Computation — Tensörel Hesaplama
+- Operator-Based Computation — Operatör Tabanlı Hesaplama
+- Symbolic Computation — Sembolik Hesaplama
+- Analytical Computation — Analitik Hesaplama
+- Numerical Computation — Sayısal Hesaplama
+- Deterministic Computation — Deterministik Hesaplama
+- Probabilistic Computation — Olasılıksal Hesaplama
+- Stochastic Computation — Stokastik Hesaplama
+- Continuous Computation — Sürekli Hesaplama
+- Discrete Computation — Ayrık Hesaplama
+- Dynamic Feedback Computation — Dinamik Geri Beslemeli Hesaplama
+- Adaptive Computation — Adaptif Hesaplama
+- Arbitrary-Precision Computation — Ayarlanabilir Yüksek Hassasiyetli Hesaplama
+- Exact Arithmetic — Kesin Aritmetik
+- Spectral Computation — Spektral Hesaplama
+
+### 5. Dynamic Source Computational Techniques / Dinamik Kaynak Hesaplama Teknikleri
+
+- Dynamic Source Activation — Dinamik Kaynak Etkinleştirme
+- Dynamic Source Deactivation — Dinamik Kaynak Pasifleştirme
+- Adaptive Source Selection (ONL-AS) — Adaptif Kaynak Seçimi
+- Dynamic Source Allocation — Dinamik Kaynak Tahsisi
+- Orthogonal Source Decomposition — Ortogonal Kaynak Ayrıştırması
+- Multiple Source Interactions — Çoklu Kaynak Etkileşimleri
+- Source Merging and Separation — Kaynak Birleştirme ve Ayrıştırma
+- Hypergraph-Based Source Partitioning — Hipergraf Tabanlı Kaynak Bölümleme
+- Dynamic Projection Operators — Dinamik Projektör Operatörleri
+- Moving Source Reference Frames — Hareketli Kaynak Referans Sistemleri
+- Adaptive Dimensional Representation — Adaptif Boyutsal Temsil
+- Tensor Compression — Tensör Sıkıştırma
+- Tensor Train Representation — Tensör Treni Temsili
+- Low-Rank Approximation — Düşük Ranklı Yaklaşım
+- Weighted Finite Automata (WFA) — Ağırlıklı Sonlu Otomatlar
+- Dynamic Programming — Dinamik Programlama
+- Spectral Source Decomposition — Spektral Kaynak Ayrıştırması
+- Cumulative Quantum Phase Decomposition — Birikimli Kuantumsal Faz Ayrıştırması
+- Stabilizer-Based Source Selection — Stabilizatör Tabanlı Kaynak Seçimi
+- Quantum Superposition Representation — Kuantumsal Süperpozisyon Temsili
+- Quantum Entanglement Representation — Kuantumsal Dolanıklık Temsili
+- Higher-Order Source Interactions — Yüksek Mertebeli Kaynak Etkileşimleri
+- Adaptive Hilbert Mode Truncation — Adaptif Hilbert Modu Kesimi
+- Arithmetic Source Selection — Aritmetik Kaynak Seçimi
+- Algebraic Reconstruction — Cebirsel Yeniden Oluşturma
+
+### 6. Optimization and Mathematical Verification / Optimizasyon ve Matematiksel Doğrulama
+
+- Instantaneous Source Optimization — Anlık Kaynak Optimizasyonu
+- Global Source Optimization — Küresel Kaynak Optimizasyonu
+- Temporal Source Optimization — Zamansal Kaynak Optimizasyonu
+- Minimum Active Source Determination — Minimum Etkin Kaynak Belirleme
+- Essential Source Dependency Analysis — Zorunlu Kaynak Bağımlılığı Analizi
+- Conditional Polynomial-Time Source Selection — Koşullu Polinomsal Zamanlı Kaynak Seçimi
+- Computational Complexity Analysis — Hesaplama Karmaşıklığı Analizi
+- Mathematical Residual Analysis — Matematiksel Artık Analizi
+- Error-Bounded Optimization — Hata Sınırlı Optimizasyon
+- Cumulative Error Control — Birikimli Hata Kontrolü
+- Numerical Stability Analysis — Sayısal Kararlılık Analizi
+- Convergence Analysis — Yakınsama Analizi
+- Resource and Transition Cost Analysis — Kaynak ve Geçiş Maliyeti Analizi
+- Certified Mathematical Computation — Sertifikalı Matematiksel Hesaplama
+- Analytical Proofs — Analitik İspatlar
+- Algebraic Verification — Cebirsel Doğrulama
+- Comparative Numerical Verification — Karşılaştırmalı Sayısal Doğrulama
+- Exact Reference Calculations — Kesin Referans Hesaplamaları
+- Mathematical Consistency Analysis — Matematiksel Tutarlılık Analizi
+- Reproducible Computational Experiments — Tekrarlanabilir Hesaplamalı Deneyler
+
+---
+
+## Research and Development Status / Araştırma ve Geliştirme Durumu
+
+**English**
+
+ONL is an ongoing independent mathematical research programme. Experimental investigations conducted to date have produced encouraging results within their respective mathematical models and defined conditions.
+
+As the fundamental mathematical architecture of ONL continues to evolve, existing experiments may be updated, expanded, and reconsidered, and new experiments will be incorporated into the research programme.
+
+The objective is to preserve established scientific and mathematical knowledge while developing new perspectives, mathematical theories, theorems, computational techniques, and alternative solution mechanisms for complex mathematical problems.
+
+Evidence classifications, mathematical assumptions, computational records, attribution, and licensing information are documented in the full repository.
+
+**Türkçe**
+
+ONL, devam eden bağımsız bir matematiksel araştırma programıdır. Bugüne kadar gerçekleştirilen deneysel çalışmalar, kendi matematiksel modelleri ve tanımlanmış koşulları içerisinde olumlu sonuçlar ortaya koymaktadır.
+
+ONL'nin temel matematiksel mimarisi geliştikçe mevcut deneyler güncellenebilecek, genişletilebilecek ve yeniden değerlendirilebilecek; araştırma programına yeni deneyler eklenecektir.
+
+Amaç, mevcut bilimsel ve matematiksel birikimi koruyarak karmaşık matematiksel problemlere yönelik yeni bakış açıları, matematiksel teoriler, teoremler, hesaplama teknikleri ve alternatif çözüm mekanizmaları geliştirmektir.
+
+Kanıt sınıfları, matematiksel varsayımlar, hesaplama kayıtları, atıf ve lisans bilgileri tam araştırma deposunda belgelenmektedir.
+
+**Research and Development Ongoing — Araştırma ve Geliştirme Devam Ediyor.**
+
