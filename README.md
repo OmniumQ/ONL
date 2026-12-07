@@ -1,52 +1,232 @@
-# Omnium Number Line (ONL)
+# ONL — Omnium Number Line
 
-**Niyazi ÖCAL — Bilgisayar Programcısı ve Bağımsız Araştırmacı**  
-Ankara, Türkiye · 7 Aralık 2026 · Arşiv sürümü 2026.12.07
+**Niyazi ÖCAL — Independent Researcher / Bağımsız Araştırmacı**  
+Ankara, Türkiye · 7 December / Aralık 2026  
+ORCID: [0009-0003-6379-1479](https://orcid.org/0009-0003-6379-1479)  
+**Research and development ongoing / Araştırma ve geliştirme devam ediyor.**
 
-**ONL is an ongoing research programme. Experiments 1–4 are closed; independent ONL mathematics remains active.**
+[English](#english) · [Türkçe](#türkçe) · [Dimensional atlas / Boyut atlası](#dimensional-atlas--boyut-atlası) · [Experiments / Deneyler](#experiments--deneyler) · [Repository / Depo](#repository--depo)
 
-![ONL source architecture](figures/01_source_architecture.png)
+![ONL — Single-centre source architecture / Tek merkezli kaynak mimarisi](figures/01_source_architecture.png)
 
-ONL (Omnium Sayı Doğrusu), mevcut matematiği koruyarak sayıların türünü, yönünü, içsel durumunu, geometrisini ve hesaplama için gereken etkin kaynakları birlikte modelleyen araştırma çerçevesidir. Tek geometrik merkez $\Omega_0$ ve bu merkezin yönlü içsel durumları $-0,+0$ kullanılır. Kaynak Sayısı, izinli sayı/cebir sistemlerinin sınırsız türlendirilmiş kaynağıdır; sonsuz bir doğal sayı veya maliyetsiz bir hesaplama oracle'ı değildir.
+## English
 
-**Hedef:** Bir matematiksel hesaplamada gerekli kaynakları dinamik olarak seçmek, matematiksel bilgiyi ve doğruluğu korumak, belirtilen maliyet modeli altında kaynak kullanımını optimize etmek.
+### What is ONL?
+
+Omnium Number Line (ONL) is a mathematical research framework that models number systems, directional internal states, geometry and computational resources within a unified, adaptive source architecture. Its foundation is a single geometric centre, $\Omega_0$, with the directional internal states $-0$ and $+0$. These are states associated with one centre, rather than separate geometric centres.
+
+The Source Number principle provides a typed, extensible family of admissible number systems and mathematical structures. Resources are activated or deactivated dynamically according to the computational problem, the mathematical state, the geometry, the accuracy requirement and the defined cost model. Infinite source capacity denotes the conceptual extensibility of the framework; computation uses explicitly represented resources with measurable costs.
+
+### Research objective
+
+ONL aims to dynamically select the resources required for mathematical computations, preserve mathematical information and correctness, optimise resource utilisation under a defined cost model, and obtain more stable, precise, consistent and verifiable computational results.
+
+Rather than replacing existing scientific and mathematical paradigms, ONL builds on established knowledge to develop new mathematical perspectives, computational methods, theories, theorems and solution mechanisms. By integrating linear and nonlinear mathematics, classical and quantum computation, dynamic geometry and multiple number systems within a common source architecture, ONL seeks to develop alternative approaches to existing problems and contribute to research on challenging mathematical questions.
+
+The ultimate objective is to add another brick to humanity's existing scientific and mathematical knowledge.
+
+### Research status
+
+Experimental studies are progressing positively within their defined mathematical models. The results include analytical proofs, conditional theorems, computational examples and certified resource-selection methods. The current phases of Experiments 1–4 have been archived. As ONL develops, existing experiments will be updated where appropriate, their scope will be extended, and new experiments will be added. Independent ONL research and development remain active.
+
+## Türkçe
+
+### ONL nedir?
+
+Omnium Number Line (Omnium Sayı Doğrusu — ONL), sayı sistemlerini, yönlü içsel durumları, geometriyi ve hesaplama kaynaklarını bütünleşik, adaptif bir kaynak mimarisi altında modelleyen matematiksel bir araştırma çerçevesidir. Kurucu yapısında tek geometrik merkez $\Omega_0$ ile bu merkeze ait $-0$ ve $+0$ yönlü içsel durumları bulunur. Bunlar ayrı geometrik merkezler değil, aynı merkezin içsel durumlarıdır.
+
+Kaynak Sayısı ilkesi, izinli sayı sistemleri ve matematiksel yapıların türlendirilmiş, genişletilebilir bir ailesini ifade eder. Hesaplamanın problemine, matematiksel durumuna, geometrisine, doğruluk gereksinimine ve belirlenen maliyet modeline göre kaynaklar dinamik olarak etkinleştirilir veya pasifleştirilir. Kaynağın sonsuzluğu çerçevenin kavramsal genişletilebilirliğini ifade eder; hesaplamalar açıkça temsil edilen ve maliyeti ölçülebilen kaynaklarla gerçekleştirilir.
+
+### Araştırmanın temel amacı
+
+ONL'nin temel amacı; matematiksel hesaplamalarda gerekli kaynakları dinamik olarak seçmek, matematiksel bilgiyi ve doğruluğu korumak, belirlenen maliyet modeli altında kaynak kullanımını optimize etmek ve daha kararlı, kesin, tutarlı ve doğrulanabilir hesaplama sonuçları elde etmektir.
+
+ONL, mevcut bilimsel ve matematiksel paradigmaları değiştirmeyi veya geçersiz kılmayı değil, onların üzerine inşa edilerek yeni matematiksel bakış açıları, hesaplama yöntemleri, teoriler, teoremler ve çözüm mekanizmaları geliştirmeyi amaçlamaktadır. Doğrusal ve doğrusal olmayan matematiksel yapıları, klasik ve kuantumsal hesaplama biçimlerini, dinamik geometriyi ve farklı sayı sistemlerini bütünleşik bir kaynak mimarisi altında değerlendirerek mevcut problemlere alternatif çözüm yolları geliştirmeyi ve zorlu matematiksel problemlerin araştırılmasına katkı sağlamayı hedeflemektedir.
+
+Nihai amaç, insanlığın bugüne kadar oluşturduğu bilimsel ve matematiksel birikimin üzerine yeni bir tuğla daha koyabilmektir.
+
+### Araştırmanın güncel durumu
+
+Deneysel çalışmalar, tanımlanan matematiksel modeller kapsamında olumlu yönde ilerlemektedir. Analitik ispatlar, koşullu teoremler, hesaplama örnekleri ve sertifikalı kaynak seçim yöntemleri elde edilmiştir. Deney 1–4'ün mevcut aşamaları arşivlenmiştir. ONL geliştikçe mevcut deneyler gerektiğinde güncellenecek, kapsamları genişletilecek ve yeni deneyler eklenecektir. Bağımsız ONL araştırma ve geliştirme çalışmaları devam etmektedir.
+
+## Mathematical architecture / Matematiksel mimari
+
+| Component / Bileşen | Mathematical role / Matematiksel işlev |
+|---|---|
+| Source Number / Kaynak Sayısı | Typed source family / Türlendirilmiş kaynak ailesi |
+| $\Omega_0$ | Single geometric centre / Tek geometrik merkez |
+| $-0,+0$ | Directional internal states / Yönlü içsel durumlar |
+| Active and passive sources / Etkin ve pasif kaynaklar | Context-dependent source activation / Koşula bağlı etkinleştirme |
+| Source algebra / Kaynak cebiri | Algebraic, operator and tensor representations / Cebirsel, operatörel ve tensörel temsiller |
+| Geometry and topology / Geometri ve topoloji | Dynamic directions, metrics and connections / Dinamik yönler, metrikler ve bağlantılar |
+| Classical projection / Klasik izdüşüm | Compatibility in the established algebraic realisations / Kurulmuş cebirsel gerçekleştirimlerde uyumluluk |
+| Dynamic source operator / Dinamik kaynak operatörü | Certified resource optimisation / Sertifikalı kaynak optimizasyonu |
+
+The current framework documents 17 candidate axioms and their mathematical realisations. / Güncel çerçevede 17 aday aksiyom ve bunların matematiksel gerçekleştirimleri belgelenmiştir.
+
+### Core operator / Ana operatör
 
 $$
 \mathcal D_{\Omega_0}:(\Psi,\mathcal P,g,\nabla,\varepsilon;F,\mathcal C,T,\mathcal A)\longmapsto S^*.
 $$
 
-Ek argümanlar dinamik, maliyet, zaman ufku ve kabul edilebilir çözüm ailesini açık kılar; bunlar önceki kısa gösterimde örtüktür. Evrensel polinomsal seçim iddiası yoktur.
+Here $F$ denotes the dynamics, $\mathcal C$ the cost, $T$ the time horizon, and $\mathcal A$ the admissible representation family. / Burada $F$ dinamiği, $\mathcal C$ maliyeti, $T$ zaman ufkunu, $\mathcal A$ kabul edilebilir temsil ailesini gösterir.
 
-## Başlangıç / Start here
+In the established source-algebra realisation / Kurulmuş kaynak cebiri gerçekleştiriminde:
 
-| Bölüm | İçerik |
+$$
+\mathcal R(E)=K\oplus E,\qquad (a,u)(b,v)=(ab,av+bu),\qquad \pi(a,u)=a.
+$$
+
+For the corresponding analytic lift / Karşılık gelen analitik yükseltmede:
+
+$$
+\pi\circ F_{\mathrm{ONL}}=F_{\mathrm{std}}\circ\pi.
+$$
+
+## Dimensional atlas / Boyut atlası
+
+![Original ONL dimensional atlas: 1D, 2D, 3D, 4D, 5D and infinite dimensions](figures/readme/onl_dimensional_atlas.png)
+
+*Original technical monograph, Figure 17.1; cropped from the existing figure. / Özgün teknik monografi, Şekil 17.1; mevcut görselden kırpılmıştır.*
+
+### 1D / 1B — Single centre and two directions / Tek merkez ve iki yön
+
+![ONL 1D — single centre with two directions](figures/readme/onl_1d.png)
+
+Two directional traces share the same geometric centre. / İki yönlü iz aynı geometrik merkezi paylaşır.
+
+### 2D / 2B — Radial plane / Radyal düzlem
+
+![ONL 2D — radial plane with a single source centre](figures/readme/onl_2d.png)
+
+A continuous family of directions about $\Omega_0$; circles denote auxiliary radial levels. / $\Omega_0$ çevresinde sürekli yön ailesi; çemberler yardımcı radyal seviyelerdir.
+
+### 3D / 3B — Spherical directions / Küresel yönler
+
+![ONL 3D — spherical directions and a single origin](figures/readme/onl_3d.png)
+
+The direction sphere $S^2$ represents directions from one origin. / $S^2$ yön küresi tek merkezden çıkan yönleri temsil eder.
+
+### 4D / 4B — Four-dimensional direction space / Dört boyutlu yön uzayı
+
+![ONL 4D — planar projection of selected directions on S3](figures/readme/onl_4d.png)
+
+Planar linear projection of selected directions on $S^3\subset\mathbb R^4$. / $S^3\subset\mathbb R^4$ üzerinde seçilmiş yönlerin düzlemsel lineer izdüşümü.
+
+### 5D / 5B — Five-dimensional direction space / Beş boyutlu yön uzayı
+
+![ONL 5D — planar projection of selected directions on S4](figures/readme/onl_5d.png)
+
+Planar linear projection of selected directions on $S^4\subset\mathbb R^5$. / $S^4\subset\mathbb R^5$ üzerinde seçilmiş yönlerin düzlemsel lineer izdüşümü.
+
+### ∞D / ∞B — Hilbert modes and adaptive truncation / Hilbert modları ve adaptif kesim
+
+![ONL infinite-dimensional model — Hilbert mode truncation](figures/readme/onl_infinite.png)
+
+$$
+z_j=\sqrt{1-r^2}\,r^j,\qquad 0<r<1,\qquad \|(I-P_N)z\|=r^N.
+$$
+
+Finite visualisation of an infinite sequence with an exact tail certificate. / Kesin kuyruk hata sertifikası bulunan sonsuz dizinin sonlu görselleştirmesi.
+
+*The individual images are the existing monograph figures 10.1–10.6. The 4D and 5D images are projections, and the infinite-dimensional image shows finitely many modes. / Tekil görseller mevcut monografinin 10.1–10.6 numaralı şekilleridir. 4B ve 5B çizimler izdüşümdür; sonsuz boyut görseli sonlu sayıda modu gösterir.*
+
+## Computational methods / Hesaplama biçimleri
+
+The repository documents 44 computational forms in its detailed inventory. The principal families are listed below. / Depoda 44 hesaplama biçimi ayrıntılı envanterle belgelenmiştir. Temel yöntem aileleri aşağıdadır.
+
+| Family / Aile | Methods / Yöntemler |
 |---|---|
-| [Kurucu matematik](core/FOUNDATIONS_TR.md) | Tanım, aksiyom, cebir, geometri, hesaplama biçimleri |
-| [15 teorem ve ispat](theorems/PROOFS_TR.md) | Son konuşmadaki sonuçların koşulları, ispatlar ve sınırlar |
-| [Önceki teknik monografi](docs/ONL_Teknik_Monografi_TR.pdf) | 70 sayfalık tarihsel kaynak; eski ispatlar ve görsel atlas |
-| [Yayınlar](docs/publications/) | İlk Türkçe/İngilizce PDF ve LaTeX metinleri |
-| [Güncel durum](STATUS.md) | Son gelinen nokta ve kapanışlar |
-| [Araştırma kayıtları](research/) | X1, X2/R1–R8/U1/FINAL ve birleşik 7 Aralık hesapları |
-| [Grafikler](figures/README.md) | Arşiv verilerinden ve formüllerden üretilmiş PNG/SVG görseller |
-| [Kaynak manifesti](archives/README.md) | 1.218 kayıt, 557 benzersiz içerik, SHA-256, geri yükleme |
+| Number systems and algebra / Sayı sistemleri ve cebir | Real, complex, rational, algebraic; commutative and noncommutative; square-zero, higher-order, operator and tensor algebras / Reel, kompleks, rasyonel, cebirsel; değişmeli ve değişmeli olmayan; kare-sıfır, yüksek mertebeli, operatör ve tensör cebirleri |
+| Computation / Hesaplama | Classical, quantum, hybrid, linear, nonlinear, symbolic, analytical, numerical, probabilistic and deterministic / Klasik, kuantumsal, hibrit, doğrusal, doğrusal olmayan, sembolik, analitik, sayısal, olasılıksal ve deterministik |
+| Geometry and analysis / Geometri ve analiz | Euclidean and non-Euclidean geometry, topology, moving coordinates, differential geometry, finite and infinite-dimensional Hilbert and Banach spaces / Öklidyen ve Öklid dışı geometri, topoloji, hareketli koordinatlar, diferansiyel geometri, sonlu ve sonsuz boyutlu Hilbert ve Banach uzayları |
+| Dynamic sources / Dinamik kaynaklar | ONL-AS, orthogonal projections, multibody interactions, hypergraph partitions, source activation, deactivation and merging / ONL-AS, ortogonal izdüşümler, çoklu etkileşimler, hipergraf bölümlemeleri, kaynak etkinleştirme, pasifleştirme ve birleştirme |
+| Representation / Temsil | Tensor compression, low-rank methods, weighted finite automata, phase decomposition and stabilizer methods / Tensör sıkıştırma, düşük rank, ağırlıklı sonlu otomatlar, faz ayrıştırma ve stabilizatör yöntemleri |
+| Optimisation and verification / Optimizasyon ve doğrulama | Dynamic programming, instantaneous and global optimisation, residual analysis, cumulative error certificates, complexity and transition costs / Dinamik programlama, anlık ve küresel optimizasyon, artık analizi, birikimli hata sertifikaları, karmaşıklık ve geçiş maliyetleri |
 
-## Dört kapalı deney
+## Theorems and proofs / Teoremler ve ispatlar
 
-| Deney | Konu | Bilimsel değerlendirme |
+The current core proof inventory contains four principal theorems and eleven supporting results, with hypotheses and scope documented in the full repository. / Güncel çekirdek ispat envanteri dört ana teorem ve on bir destekleyici sonuç içerir; varsayımlar ve geçerlilik alanları tam depoda belgelenmiştir.
+
+| # | English | Türkçe |
+|---:|---|---|
+| 1 | Consistency | Tutarlılık |
+| 2 | Dynamic mathematical representation | Dinamik matematiksel temsil |
+| 3 | Optimal source selection | Optimum kaynak seçimi |
+| 4 | Computability | Hesaplanabilirlik |
+| 5 | Exact multibody source residual | Kesin çoklu kaynak artığı |
+| 6 | Minimum active source partition | Minimum etkin kaynak bölümlemesi |
+| 7 | Bounded-order polynomial source selection | Sınırlı mertebeli polinomsal kaynak seçimi |
+| 8 | Global approximate resource optimisation | Küresel yaklaşık kaynak optimizasyonu |
+| 9 | Accumulated quantum phase decomposition | Birikimli kuantumsal faz ayrıştırması |
+| 10 | Exact temporal resource optimisation | Kesin zamansal kaynak optimizasyonu |
+| 11 | Continuous quantum source purity | Sürekli kuantumsal kaynak saflığı |
+| 12 | Stabilizer-based source partition | Stabilizatör tabanlı kaynak bölümleme |
+| 13 | Essential source dependence | Zorunlu kaynak bağımlılığı |
+| 14 | Conditional relation to P versus NP | P–NP ile koşullu eşdeğerlik |
+| 15 | Global mathematical error certificate | Küresel matematiksel hata sertifikası |
+
+The four principal results are combined in the dynamic source operator for the specified finite, orthogonal, additive-cost and certified-error realisations. / Dört ana sonuç, belirtilen sonlu, ortogonal, toplamsal maliyetli ve sertifikalı hata kontrollü gerçekleştirimler için dinamik kaynak operatöründe birleştirilmiştir.
+
+![Exact three-source interaction / Kesin üçlü kaynak etkileşimi](figures/02_triple_interaction.png)
+
+![Resource model cost comparison / Kaynak model maliyeti karşılaştırması](figures/03_core_cost.png)
+
+![Optimal source schedule / Optimum kaynak çizelgesi](figures/04_core_schedule.png)
+
+![Dynamic error certificate / Dinamik hata sertifikası](figures/05_dynamic_certificate.png)
+
+*These figures represent mathematical models and recorded or reproducible calculations; cost values are model costs. / Görseller matematiksel modelleri ve kayıtlı veya yeniden üretilebilir hesaplamaları temsil eder; maliyet değerleri model maliyetleridir.*
+
+## Experiments / Deneyler
+
+| Experiment / Deney | Research scope / Araştırma alanı | Current contribution / Güncel katkı |
 |---|---|---|
-| [1](experiments/01_GR_QFT/) | GR–QFT | Koşullu EFT ve temsilî hesaplar; fiziksel birleşim ispatlanmadı. |
-| [2](experiments/02_ONL_AS/) | Bağımsız ONL matematiği / ONL-AS | Koşullu matematiksel kazanımlar; genel üstünlük yok. |
-| [3](experiments/03_P_NP/) | Hesaplama karmaşıklığı / P–NP | Koşullu algoritmalar ve engeller; P–NP çözülmedi. |
-| [4](experiments/04_Langlands/) | Langlands | Sonlu Hecke kaynak ayrıştırması ve koşullu cebirsel sertifika; genel otomorfiklik ispatlanmadı. |
+| 1 | General Relativity and Quantum Field Theory / Genel Görelilik ve Kuantum Alan Teorisi | Conditional mathematical models and representative calculations / Koşullu matematiksel modeller ve temsilî hesaplamalar |
+| 2 | Independent ONL mathematics and ONL-AS / Bağımsız ONL matematiği ve ONL-AS | Source algebra, adaptive selection and error certificates / Kaynak cebiri, adaptif seçim ve hata sertifikaları |
+| 3 | Computational complexity and P–NP / Hesaplama karmaşıklığı ve P–NP | Conditional algorithms, exact examples and complexity bounds / Koşullu algoritmalar, kesin örnekler ve karmaşıklık sınırları |
+| 4 | Langlands Programme / Langlands Programı | Finite spectral source separation and conditional algebraic equivalence certificates / Sonlu spektral kaynak ayrıştırması ve koşullu cebirsel eşdeğerlik sertifikaları |
 
-Her deneyin kapanış statüsü korunmaktadır. Arşivler tarihsel kayıttır, yürütme talimatı değildir. `historical/` önceki UST/QEC ve erken model kaynaklarını içerir; bunlar güncel ONL'nin postulatları değildir.
+All four current phases are archived with their assumptions, scope and research records. / Dört deneyin mevcut aşaması, varsayımları, kapsamları ve araştırma kayıtlarıyla arşivlenmiştir.
 
-## Yeniden üretim / Reproduction
+| Experiment 1 / Deney 1 | Experiment 2 / Deney 2 |
+|---|---|
+| ![Spectral record](figures/06_D1_spectral.png) | ![Adaptive source selection](figures/07_D2_adaptive.png) |
+
+| Experiment 3 / Deney 3 | Experiment 4 / Deney 4 |
+|---|---|
+| ![SAT records](figures/08_D3_sat.png) | ![Hecke data](figures/09_D4_hecke.png) |
+
+![Experiment 4 — illustrative deformation-algebra model / Deney 4 — örnek deformasyon cebiri](figures/10_D4_deformation.png)
+
+*Experiment 4 Hecke chart preserves a historical reported table; the deformation chart is an illustrative algebraic model. / Deney 4 Hecke grafiği tarihsel olarak raporlanan tabloyu korur; deformasyon grafiği örnek cebirsel modele aittir.*
+
+## Repository / Depo
+
+The following paths refer to the full ONL repository. This README-and-figures update is intended to be extracted into its root. / Aşağıdaki yollar tam ONL deposuna aittir. Bu README ve görseller güncellemesi deponun ana klasörüne açılmak üzere hazırlanmıştır.
+
+| Full repository path / Tam depo yolu | Content / İçerik |
+|---|---|
+| `core/FOUNDATIONS_TR.md` | Foundations, axioms and computational methods / Kurucu matematik, aksiyomlar ve hesaplama yöntemleri |
+| `theorems/PROOFS_TR.md` | Proofs with explicit hypotheses / Varsayımları belirtilmiş ispatlar |
+| `docs/` | Technical monograph, publications and LaTeX / Teknik monografi, yayınlar ve LaTeX |
+| `experiments/01_GR_QFT/` | Experiment 1 / Deney 1 |
+| `experiments/02_ONL_AS/` | Experiment 2 / Deney 2 |
+| `experiments/03_P_NP/` | Experiment 3 / Deney 3 |
+| `experiments/04_Langlands/` | Experiment 4 / Deney 4 |
+| `research/` | X1, X2 and integrated ONL records / X1, X2 ve birleşik ONL kayıtları |
+| `src/`, `tests/`, `results/` | Source code, verification and results / Kodlar, doğrulama ve sonuçlar |
+| `archives/`, `historical/` | Source provenance and historical records / Kaynak kökeni ve tarihsel kayıtlar |
+| `STATUS.md`, `CITATION.cff`, `NOTICE.md` | Research status, citation and attribution / Araştırma durumu, atıf ve kaynak bilgileri |
+
+### Reproduction / Yeniden üretim
+
+From the full repository root / Tam depo ana klasöründen:
 
 ```bash
 python -m venv .venv
-# Linux/macOS: source .venv/bin/activate
-# Windows: .venv\Scripts\activate
+# Activate the environment / Ortamı etkinleştirin
 pip install -r requirements.txt
 python src/verify_archive.py
 python -m unittest discover -s tests -v
@@ -54,14 +234,14 @@ python src/reproduce_core.py
 python src/make_figures.py
 ```
 
-Bu komutlar kaynak bütünlüğünü ve mevcut örneklerin yeniden üretimini denetler; kapatılan araştırmaları yeniden başlatmaz. Eski betikler kendi klasörlerinde, kendi README'lerinde belirtilen bağımlılıklarla çalıştırılır; tamamı otomatik olarak çalıştırılmaz. Yeni paket denetimi bağımsız hakem değerlendirmesi değildir.
+These commands verify archived sources and reproduce the documented core examples. / Bu komutlar arşiv kaynaklarını doğrular ve belgelenmiş çekirdek örneklerini yeniden üretir.
 
-**Kanıt statüleri:** `T` = varsayımları altında analitik türetim, `H` = özgün ham hesap kaydı, `V` = bu paketle yeniden üretilebilir doğrulama, `R` = geçmiş sohbet raporu (ham çıktı yok), `M` = model/tanım, `N` = sınırlılık/karşı örnek. Sayısal denetim sayısı teorem sayısı değildir.
+Research uses analytical proofs, explicit hypotheses, computational verification and traceable evidence. AI-assisted mathematical exploration and documentation were used. See the full repository for evidence classifications, scope, attribution and licensing information. / Araştırmada analitik ispatlar, açık varsayımlar, hesaplamalı doğrulama ve izlenebilir kanıtlar kullanılır. Yapay zekâ destekli matematiksel araştırma ve belgelemeden yararlanılmıştır. Kanıt sınıfları, kapsam, atıf ve lisans bilgileri tam depoda yer almaktadır.
 
-## English summary
+---
 
-ONL is an adaptive, typed mathematical source framework centred on a single geometric origin with directional internal states. It combines established algebraic, geometric, classical and quantum representations with dynamic source selection and certified error control. The repository preserves the research history, proofs with explicit hypotheses, reproducible examples and four closed experimental programmes. It does not claim a solution to P versus NP, general Langlands reciprocity, quantum gravity, or division by zero. Independent ONL research continues.
+**ONL — Independent Mathematical Research Programme**  
+**ONL — Bağımsız Matematiksel Araştırma Programı**
 
-## Attribution and publication
-
-See [CITATION.cff](CITATION.cff) and [NOTICE.md](NOTICE.md). AI-assisted mathematical exploration and documentation were used. No open-source licence is assigned without the research owner's approval. Before public publication, review historical materials and third-party rights. No private correspondence is included deliberately.
+**Research and development ongoing.**  
+**Araştırma ve geliştirme devam ediyor.**
