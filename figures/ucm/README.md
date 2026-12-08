@@ -23,3 +23,7 @@ All new visuals are ONL-source diagrams or recorded source-output plots. Origina
 ## Reproduce / Yeniden üretim
 
 `python figures/ucm/generate.py` (Python, NumPy, Matplotlib). This regenerates the documentation plots only. / Yalnız dokümantasyon grafikleri yeniden üretilir.
+
+| 16_omnium_zero | Research hypothesis / Araştırma hipotezi | [TR](16_omnium_zero_tr.png) | [EN](16_omnium_zero_en.png) |
+
+[Full figure index / Tüm şekiller](../README.md)

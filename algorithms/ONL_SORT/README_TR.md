@@ -11,3 +11,17 @@ Tam anahtar $(J,H,G_E,G_L,T,v,Q,i)$: jet, kaynak çarpımı, Öklid/Lorentz norm
 - [experiments/10_ONL_SORT/original/benchmark.csv](../../experiments/10_ONL_SORT/original/benchmark.csv)
 
 Kayıtlı araştırma sonuçları; yeni deney yapılmadı.
+
+
+## ONL-SORT — Kaynak tabanlı sıralama
+
+Özgün sonlu sıralama sözleşmesi: $J_t(p)=(p(t),p'(t),p''(t)/2)$. Aynı görünür değerli iki kaynak A=(0,2,0), B=(0,−1,3), t=0 için türev anahtarı B’yi A’dan önce sıralar. Özgün kayıt kimlikleri korunur. Tam eşitlerde girdi sırası korunur. Tekil sınıf sonraki anahtarları gerektirmez.
+
+![ONL-SORT](../../figures/operations_R04/sorting_trace_tr.png)
+
+![ONL-SORT stages](../../figures/operations_R04/sorting_stages_tr.png)
+
+72 özgün benchmark senaryosunda 224.256 kayıt ve 857.992 etkin anahtar hesabı. Tam anahtarlı referans 1.345.536 çağrı yapmıştır; önbellekli karşılaştırıcı da 857.992 çağrı yapmıştır. 4.665 küçük doğruluk testinde ve 72 performans vakasında uyuşmazlık yoktur. Bu, evrensel hız üstünlüğü kanıtı değildir.
+
+[CSV — sorting stages](../../figures/operations_R04/sorting_stages.csv) · [SVG — trace](../../figures/operations_R04/sorting_trace_tr.svg) · [SVG — stages](../../figures/operations_R04/sorting_stages_tr.svg) · [Original benchmark](../../experiments/10_ONL_SORT/original/benchmark.csv) · [Original implementation](../../experiments/10_ONL_SORT/original/onl_sort.py)
+

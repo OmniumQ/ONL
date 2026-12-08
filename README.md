@@ -74,9 +74,11 @@ For $A=6+2E,B=3+E,\tau=1$: sum $9+3E$, difference $3+E$, product $20+12E$, quoti
 
 [ONL arithmetic tables 0–10 / ONL dört işlem tabloları](core/ONL_AR/TABLES_TR_EN.md)
 
-| ONL-MT | ONL-AR |
-|---|---|
-| ![Multiplication](figures/ucm/03_multiplication_en.png) | ![Division](figures/ucm/04_division_en.png) |
+[Full operation atlas — English](OPERATIONS_SORT_EN.md) · [Tam işlem atlası — Türkçe](OPERATIONS_SORT_TR.md)
+
+![Dynamic multiplication](figures/operations_R04/multiplication_en.png)
+
+![Conditional division](figures/operations_R04/division_en.png)
 
 Transported context χ=1: $2\otimes_1 2=8$; additive zero −1, unit 0. / Taşınmış koşul χ=1: toplamsal sıfır −1, birim 0. The source-identity rule is distinct from inverse division. / Kaynak özdeşliği ayrı işlemdir.
 
@@ -98,9 +100,9 @@ $$\langle A\rangle=\langle B\rangle=0,\qquad \langle AB^{-1}\rangle=L(2\alpha-1)
 
 ![SIM](figures/ucm/09_indexing_en.png)
 
-![SORT](figures/ucm/10_sort_refinement_en.png)
+![SORT](figures/operations_R04/sorting_trace_en.png)
 
-![SORT activity](figures/ucm/11_sort_activity_en.png)
+![SORT activity](figures/operations_R04/sorting_stages_en.png)
 
 The earlier scalar-only order could not distinguish equal-projection sources. Full source keys and adaptive refinement close this limitation for the specified finite ordering contract. 4665 small tests and 72 performance scenarios, zero mismatches. 36.234% fewer key evaluations than eager full-key evaluation; the lazy comparator achieves the same count. No universal speed advantage. / Önceki skaler sıra eşit izdüşümlü kaynakları ayıramıyordu. Tam kaynak anahtarı ve adaptif rafine etme, belirli sonlu sıralama sözleşmesinde bu eksikliği giderir. 4665 küçük test, 72 performans senaryosu, sıfır uyuşmazlık. Tam anahtar hesabına göre %36,234 daha az çağrı; lazy comparator aynı sayıya ulaşır. Evrensel hız üstünlüğü iddiası yok.
 
@@ -172,3 +174,150 @@ Analytical proofs, symbolic and exact arithmetic, numerical validation, source-a
 - [CITATION.cff](CITATION.cff) · [NOTICE.md](NOTICE.md) · [MANIFEST.csv](MANIFEST.csv)
 
 **Research and development ongoing / Araştırma ve geliştirme devam ediyor.**
+
+
+## Omnium zero — research hypothesis (R03)
+
+In ONL, a displayed `0` need not always represent the actual additive zero of an algebra. Under specified conditions it may represent an **Omnium zero**, with retained internal source state. This is a research hypothesis, not a new axiom or mandatory notation change. Existing arithmetic and operation laws remain in force.
+
+$$N\ne 0_{\mathcal A},\qquad \pi_\chi(N)=0_K.$$
+
+$\Omega_0$ is the single source centre; $-0,+0$ are directional internal states of that centre. $0_K$ is scalar zero and $0_{\mathcal A}$ is additive zero. Distinguish the source state from its projection. The ONL-LAW-001 identity regime $0\oslash_{\chi_{id}}0=0$, the ONL-AR invertible NULL example $E^2=2I,N=3E,6I/N=E$, ONL-QD zero-expectation operator division and ONL-SR complementary recovery are distinct mechanisms. These examples do not establish a multiplicative inverse of actual additive zero. This hypothesis does not reopen archived experiments.
+
+![Omnium zero](figures/ucm/16_omnium_zero_en.png)
+
+## Omnium sıfırı — araştırma hipotezi (R03)
+
+ONL'de görünür `0` işareti her zaman gerçek cebirsel sıfırın kendisini temsil etmek zorunda olmayabilir. Belirli koşullarda bu işaret, içsel kaynak durumu korunmuş bir **Omnium sıfırını** temsil ediyor olabilir. Bu, araştırma hipotezidir; yeni aksiyom veya zorunlu sembol değişikliği değildir. Önceki aritmetik ve işlem yasaları yürürlükte kalır.
+
+$$N\ne 0_{\mathcal A},\qquad \pi_\chi(N)=0_K.$$
+
+$\Omega_0$ tek kaynak merkezidir; $-0,+0$ aynı merkezin yönlü içsel durumlarıdır. $0_K$ skaler sıfır, $0_{\mathcal A}$ toplamsal sıfırdır. Kaynak durumunu ve izdüşümünü ayırmak gerekir. ONL-LAW-001 kaynak özdeşliği rejimi $0\oslash_{\chi_{id}}0=0$; ONL-AR terslenebilir NULL örneği $E^2=2I,N=3E,6I/N=E$; ONL-QD sıfır beklentili operatör bölümü ve ONL-SR tamamlayıcı geri kazanımı farklı mekanizmalardır. Gerçek toplamsal sıfırın çarpımsal tersi bu örneklerden çıkmaz. Yeni hipotez önceki araştırmayı yeniden açmaz.
+
+![Omnium sıfırı](figures/ucm/16_omnium_zero_tr.png)
+
+[Radial graphics / Radyal grafikler](figures/README.md)
+
+
+## ONL-AR / ONL-MT — Dört işlem ve dinamik kaynak aritmetiği
+
+Tek merkez $\Omega_0$ ve yönlü iç durumlar korunur. Radyal halkalar A, sektörler B girdisini gösterir. Açı ve yarıçaplar görsel indekslerdir. Her panel ayrı sabit koşulu temsil eder; koşul değişimi sırasında $T_{\chi\to\eta}(a)=a+\chi-\eta$ dönüşümü gerekir.
+
+### Toplama
+
+$$ A+B+\chi $$
+
+$$ 2\oplus_1 2=5 $$
+
+![Toplama](figures/operations_R04/addition_tr.png)
+
+[SVG](figures/operations_R04/addition_tr.svg)
+
+### Çıkarma
+
+$$ A-B-\chi $$
+
+$$ 5\ominus_1 2=2 $$
+
+![Çıkarma](figures/operations_R04/subtraction_tr.png)
+
+[SVG](figures/operations_R04/subtraction_tr.svg)
+
+### Dinamik çarpım
+
+$$ (A+\chi)(B+\chi)-\chi $$
+
+$$ 2\otimes_1 2=8 $$
+
+![Dinamik çarpım](figures/operations_R04/multiplication_tr.png)
+
+[SVG](figures/operations_R04/multiplication_tr.svg)
+
+### Koşullu bölüm
+
+$$ \frac{A+\chi}{B+\chi}-\chi $$
+
+$$ 3\oslash_1 2=1/3 $$
+
+![Koşullu bölüm](figures/operations_R04/division_tr.png)
+
+[SVG](figures/operations_R04/division_tr.svg)
+
+Bölümde $B+\chi=0$ tekildir; grafikte × işaretidir. $\chi=1$ iken 0 koordinatı çarpımsal birim, −1 toplamsal sıfırdır. Bu koordinat taşıması gerçek cebirsel sıfırın tersini tanımlamaz. Grafikler χ = −1, 1, 2 için A,B = −1…5 değerlerini gösterir. CSV ayrıca χ = 0 ve daha geniş A,B = −2…10 aralığını içerir.
+
+[CSV — exact operations](figures/operations_R04/exact_operations.csv)
+
+## ONL-SORT — Kaynak tabanlı sıralama
+
+Özgün sonlu sıralama sözleşmesi: $J_t(p)=(p(t),p'(t),p''(t)/2)$. Aynı görünür değerli iki kaynak A=(0,2,0), B=(0,−1,3), t=0 için türev anahtarı B’yi A’dan önce sıralar. Özgün kayıt kimlikleri korunur. Tam eşitlerde girdi sırası korunur. Tekil sınıf sonraki anahtarları gerektirmez.
+
+![ONL-SORT](figures/operations_R04/sorting_trace_tr.png)
+
+![ONL-SORT stages](figures/operations_R04/sorting_stages_tr.png)
+
+72 özgün benchmark senaryosunda 224.256 kayıt ve 857.992 etkin anahtar hesabı. Tam anahtarlı referans 1.345.536 çağrı yapmıştır; önbellekli karşılaştırıcı da 857.992 çağrı yapmıştır. 4.665 küçük doğruluk testinde ve 72 performans vakasında uyuşmazlık yoktur. Bu, evrensel hız üstünlüğü kanıtı değildir.
+
+[CSV — sorting stages](figures/operations_R04/sorting_stages.csv) · [SVG — trace](figures/operations_R04/sorting_trace_tr.svg) · [SVG — stages](figures/operations_R04/sorting_stages_tr.svg) · [Original benchmark](experiments/10_ONL_SORT/original/benchmark.csv) · [Original implementation](experiments/10_ONL_SORT/original/onl_sort.py)
+
+
+
+## ONL-AR / ONL-MT — Four operations and dynamic source arithmetic
+
+The single centre $\Omega_0$ and directional internal states are retained. Rings encode A and sectors encode B. Angles and radii are visual indices. Each panel represents a fixed context; changing contexts requires $T_{\chi\to\eta}(a)=a+\chi-\eta$.
+
+### Addition
+
+$$ A+B+\chi $$
+
+$$ 2\oplus_1 2=5 $$
+
+![Addition](figures/operations_R04/addition_en.png)
+
+[SVG](figures/operations_R04/addition_en.svg)
+
+### Subtraction
+
+$$ A-B-\chi $$
+
+$$ 5\ominus_1 2=2 $$
+
+![Subtraction](figures/operations_R04/subtraction_en.png)
+
+[SVG](figures/operations_R04/subtraction_en.svg)
+
+### Dynamic multiplication
+
+$$ (A+\chi)(B+\chi)-\chi $$
+
+$$ 2\otimes_1 2=8 $$
+
+![Dynamic multiplication](figures/operations_R04/multiplication_en.png)
+
+[SVG](figures/operations_R04/multiplication_en.svg)
+
+### Conditional division
+
+$$ \frac{A+\chi}{B+\chi}-\chi $$
+
+$$ 3\oslash_1 2=1/3 $$
+
+![Conditional division](figures/operations_R04/division_en.png)
+
+[SVG](figures/operations_R04/division_en.svg)
+
+Division is singular when $B+\chi=0$, marked ×. At $\chi=1$, coordinate 0 is the multiplicative identity and −1 is the additive zero. This transported arithmetic does not invert the actual additive zero. The panels show A,B = −1…5 for χ = −1, 1, 2; the CSV additionally includes χ = 0 and the wider range A,B = −2…10.
+
+[CSV — exact operations](figures/operations_R04/exact_operations.csv)
+
+## ONL-SORT — Source-based ordering
+
+Original finite sorting contract: $J_t(p)=(p(t),p'(t),p''(t)/2)$. For equal visible values A=(0,2,0), B=(0,−1,3), t=0, the derivative key orders B before A. Original record identities are retained. Complete ties preserve input order. Singleton classes need no further key evaluations.
+
+![ONL-SORT](figures/operations_R04/sorting_trace_en.png)
+
+![ONL-SORT stages](figures/operations_R04/sorting_stages_en.png)
+
+The 72 archived benchmark scenarios contain 224,256 records and 857,992 active key evaluations. Eager full-key evaluation uses 1,345,536 calls; the cached comparator also uses 857,992. No mismatches in 4,665 small correctness tests and 72 performance cases. This is not proof of universal speed superiority.
+
+[CSV — sorting stages](figures/operations_R04/sorting_stages.csv) · [SVG — trace](figures/operations_R04/sorting_trace_en.svg) · [SVG — stages](figures/operations_R04/sorting_stages_en.svg) · [Original benchmark](experiments/10_ONL_SORT/original/benchmark.csv) · [Original implementation](experiments/10_ONL_SORT/original/onl_sort.py)
+
