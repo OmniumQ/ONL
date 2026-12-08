@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "algebra_invertible": 29498,
+    "algebra_singular": 1715,
+    "null_invertible": 72,
+    "null_singular": 6,
+    "fixed_operator_states": 636,
+    "projected_one_over_zero": 636,
+    "projected_zero_over_zero": 636,
+    "statevector_checks": 636
+  },
+  "max_statevector_error": 3.552713678800501e-15,
+  "max_dilation_unitarity_error": 2.220446049250313e-16,
+  "max_postselection_error": 2.220446049250313e-16,
+  "noncommuting": {
+    "XZ": "-i",
+    "ZX": "i"
+  },
+  "singular_example": "rank 2, inverse nonexistent, QB=I unsolvable, QB=B nonunique",
+  "numpy": "2.3.5"
+}

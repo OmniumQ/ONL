@@ -1,0 +1,69 @@
+{
+  "polynomial_exact": 840,
+  "primes": 9592,
+  "twin_pairs": 1224,
+  "prime_condition_pairs": 76736,
+  "direct_root_checks": 1344,
+  "gaussian_prime_norms": 610,
+  "composite_examples": 4,
+  "trig": {
+    "exp_error": 1.8118839761882555e-13,
+    "identity_error": 1.4210854715202004e-14,
+    "cases": 147
+  },
+  "ode_ref": [
+    1.1722999700579313,
+    0.5340348342858348
+  ],
+  "ode_midpoint": [
+    {
+      "steps": 10,
+      "y": 1.1732041973537315,
+      "dy": 0.5341801971742604,
+      "error": 0.000915836978834972
+    },
+    {
+      "steps": 20,
+      "y": 1.172526068579081,
+      "dy": 0.5340712858044104,
+      "error": 0.00022901802215671434
+    },
+    {
+      "steps": 40,
+      "y": 1.1723564972954303,
+      "dy": 0.5340439540900318,
+      "error": 5.725818201677644e-05
+    },
+    {
+      "steps": 80,
+      "y": 1.1723141020302745,
+      "dy": 0.5340371146696652,
+      "error": 1.4314775329149904e-05
+    },
+    {
+      "steps": 160,
+      "y": 1.172303503061202,
+      "dy": 0.534035404408841,
+      "error": 3.578708196034936e-06
+    },
+    {
+      "steps": 320,
+      "y": 1.1723008533093833,
+      "dy": 0.5340349768182755,
+      "error": 8.94677944337084e-07
+    }
+  ],
+  "qft": {
+    "cases": 48,
+    "max_covariance_error": 1.8762769116165146e-14,
+    "max_quadrature_error": 5.689893001203927e-16
+  },
+  "quantum": {
+    "invertible_cases": 11,
+    "singular_cases": 1,
+    "state_tests": 44,
+    "max_unitary_error": 8.721862874894582e-16,
+    "max_state_error": 0.0
+  },
+  "nonlinear_exact": 525
+}

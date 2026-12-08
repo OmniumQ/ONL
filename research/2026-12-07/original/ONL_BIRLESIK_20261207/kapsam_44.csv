@@ -1,0 +1,45 @@
+no,yontem,bu_tur_kapsam,durum
+1,Standart matematiksel hesaplama,"DOP853, RK2 ve kesin aritmetik referansı",temsilî yeni denetim
+2,ONL temel sayı doğrusu,Tek merkezli yön temsili; tüm sayı doğrusu işlemleri tekrar edilmedi,kısmi/temsilî
+3,Kaynak Sayısı temelli,"N,k ve rank seçimi; sayı türü örnekleri ayrı",kısmi/temsilî
+4,Sonsuz dinamik kaynak seçimi,Sonsuz Fock/WFA analitik kuyruk; sınırsız seçim yasası genel olarak kurulmadı,kısmi/temsilî
+5,Tek merkezli Ω₀,Tek merkez ve iki içsel yön,temsilî yeni denetim
+6,Negatif ve pozitif yönlü,Yönlü q ve J_theta,temsilî yeni denetim
+7,Tek yönlü ve çok yönlü limit,Tek yönlü limit örneği; genel çok yönlü limit yalnız arşiv,kısmi/temsilî
+8,Doğrusal,Doğrusal referans,temsilî yeni denetim
+9,Doğrusal olmayan,Doyumlu N ve q geri beslemesi,temsilî yeni denetim
+10,Birleşik doğrusal ve doğrusal olmayan,Ortak dinamik,temsilî yeni denetim
+11,Ayrık,"RK2, WFA ve kesin ağırlıklı iz",temsilî yeni denetim
+12,Sürekli,Sürekli ODE ve integral,temsilî yeni denetim
+13,Deterministik,ODE ve kesin iz,temsilî yeni denetim
+14,Stokastik ve olasılıksal,Ayrı Brownian dephasing; tam ortak SDE yeniden çözülmedi,kısmi/temsilî
+15,Statik,"Geometri sabit parametreli kontrol, spektral iz",temsilî yeni denetim
+16,Dinamik ve zamana bağlı,"q(t), theta(t), r(t), metrik",temsilî yeni denetim
+17,Cebirsel,Kare-sıfır ve kuaterniyon örnekleri,temsilî yeni denetim
+18,Kare-sıfır kaynak cebiri,J²=0 ve *-kapanış denetimi,temsilî yeni denetim
+19,Puiseux ve mertebe,Puiseux mertebesi örneği,temsilî yeni denetim
+20,Topolojik,Kapalı geometrik yol ve holonomi; genel dinamik topoloji açık,kısmi/temsilî
+21,Geometrik ve projektif,"Eğrilik, metrik çerçeve; genel projektif geometri arşiv",kısmi/temsilî
+22,Çembersel ve çok yönlü,Üç sarımda holonomi,temsilî yeni denetim
+23,Çok boyutlu,Çok mertebeli Fock ve TT; tüm geometrik boyutlar yeni değil,kısmi/temsilî
+24,Değişken boyutlu,Mertebe seçimi değişti; N=3 kaldı,kısmi/temsilî
+25,Sonsuz boyutlu,Sonsuz WFA normu ve Hilbert hata analizi; tam sonsuz simülasyon yok,kısmi/temsilî
+26,Hilbert uzayı,"Hilbert normu, değişken metrik",temsilî yeni denetim
+27,Tensör ve çokludoğrusal cebir,"Tam/simetrik tensörler, TT",temsilî yeni denetim
+28,Operatör cebiri,Komütatör ve pozitif operatörler,temsilî yeni denetim
+29,Spektral,80 ihlal spektrumu,temsilî yeni denetim
+30,Hareketli projektör ve altuzay,Zamana bağlı kaynak projektörü; sürekli Grassmann taşıması yeni değil,kısmi/temsilî
+31,ONL-AS adaptif kaynak seçimi,"N,k seçim ve WFA rank politikası",temsilî yeni denetim
+32,ONL-AS algoritmik optimizasyon,"Anlık maliyet ve hata seçimi, genel optimum değil",kısmi/temsilî
+33,Klasik,Klasik kesin iz ve ODE,temsilî yeni denetim
+34,Kuantum,Üniter holonomi ve kuantum mantığı; QPU yok,kısmi/temsilî
+35,Klasik-kuantum hibrit,Otomat/dinamik ve kuantum operatör temsili; donanım hibriti yok,kısmi/temsilî
+36,Bilgi teorisi,Von Neumann entropisi ayrı örnekte,temsilî yeni denetim
+37,Enerji ve termodinamik,Boyutsuz enerji integrali ve entropy örneği; GR termodinamiği yeni değil,kısmi/temsilî
+38,Asimptotik karmaşıklık,Çarpımsal cebir boyutu alt sınırı önceki ispat; bu tur süre benchmark yok,kısmi/temsilî
+39,Sembolik ve analitik türetim,"Analitik eğrilik, hata, iz ve denge koşulu",temsilî yeni denetim
+40,Kesin aritmetik,Tam rasyonel ve tamsayı iz,temsilî yeni denetim
+41,Yüksek hassasiyetli sayısal,70 basamak faz karşılaştırması; genel interval aritmetiği yok,kısmi/temsilî
+42,Monte Carlo ve istatistiksel,196608 örnekli üç Monte Carlo koşulu,temsilî yeni denetim
+43,"Karşı örnek, sınır ve uç durum",Denge ve dağılım karşı örneği; CCR kesme sınırı,temsilî yeni denetim
+44,Standart–ONL karşılaştırması,"Klasik referans ve geometri, koordinat, doğrusal/nonlineer karşılaştırma",kısmi/temsilî

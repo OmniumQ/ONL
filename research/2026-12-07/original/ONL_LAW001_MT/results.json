@@ -1,0 +1,157 @@
+{
+  "scalar": {
+    "fixed_triples": 9317,
+    "ordinary_distributivity_failures": 7260,
+    "mixed_triples": 55902,
+    "mixed_associativity_failures": 46200,
+    "mixed_witness": [
+      -3,
+      -2,
+      -5,
+      -5,
+      -5,
+      -453,
+      -381
+    ],
+    "transport_failures": 0
+  },
+  "division": {
+    "defined": 770,
+    "undefined": 77,
+    "self_2": {
+      "-5": "6",
+      "-4": "5",
+      "-2": "undefined",
+      "-1": "2",
+      "0": "1",
+      "1": "0"
+    }
+  },
+  "quadratic": {
+    "triples": 78125,
+    "shifted_pair_cases": 21875,
+    "projection_failures_of_625_pairs": {
+      "-2": 400,
+      "-1": 400,
+      "0": 0,
+      "1": 400,
+      "2": 400
+    },
+    "null_square": {
+      "-2": [
+        -2,
+        0
+      ],
+      "-1": [
+        -1,
+        0
+      ],
+      "0": [
+        0,
+        0
+      ],
+      "1": [
+        1,
+        0
+      ],
+      "2": [
+        2,
+        0
+      ]
+    }
+  },
+  "jet": {
+    "exact_rational_checks": 3388,
+    "null_at_chi_1": [
+      0,
+      1,
+      1
+    ]
+  },
+  "operator": {
+    "triples": 3584,
+    "nonhermitian_products_counting_triples": 2128,
+    "pauli_commutator": "2iZ for every chi"
+  },
+  "controlled_quantum": {
+    "basis_states": 64,
+    "experiments": [
+      {
+        "probabilities": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "outputs": [
+          2,
+          4,
+          8,
+          14
+        ],
+        "mean": 7.0,
+        "variance": 21.0,
+        "norm": 1.0
+      },
+      {
+        "probabilities": [
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "outputs": [
+          2,
+          4,
+          8,
+          14
+        ],
+        "mean": 9.0,
+        "variance": 20.2,
+        "norm": 0.9999999999999999
+      }
+    ]
+  },
+  "vacuum": {
+    "cases": 21,
+    "max_mean_error": 1.1102230246251565e-16,
+    "max_variance_error": 1.7763568394002505e-15
+  },
+  "quadratic_quantum": [
+    {
+      "t": 0,
+      "mean": 0.0,
+      "second_moment": 0.0
+    },
+    {
+      "t": 0.25,
+      "mean": -1.1185571585378691e-17,
+      "second_moment": 0.24999999999999994
+    },
+    {
+      "t": 1,
+      "mean": -2.2371143170757382e-17,
+      "second_moment": 0.9999999999999998
+    },
+    {
+      "t": 2,
+      "mean": 0.0,
+      "second_moment": 2.0
+    },
+    {
+      "t": 5,
+      "mean": 2.094699792538459e-17,
+      "second_moment": 5.0
+    },
+    {
+      "t": 6,
+      "mean": 6.0676287538615244e-18,
+      "second_moment": 5.999999999999997
+    },
+    {
+      "t": 10,
+      "mean": -6.330243971747934e-17,
+      "second_moment": 10.0
+    }
+  ]
+}

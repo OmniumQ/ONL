@@ -1,0 +1,14 @@
+[
+  {
+    "name": "ONL_TUM_ARASTIRMA_ARSIVI_DENEY_01_10_20261207.zip",
+    "bytes": 229906175,
+    "sha256": "e3d515830f19e30b18857eacf2346c66c29444a8225b6a4556a11e94a7a83798",
+    "parts": 5
+  },
+  {
+    "name": "ONL_GitHub_Research_2026-12-07.zip",
+    "bytes": 111356439,
+    "sha256": "7da5d4c0030c64e0fa3bd1f6b60865f71bd589eeeb9d1c6a317e6f3dcb59d498",
+    "parts": 3
+  }
+]

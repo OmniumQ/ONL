@@ -1,0 +1,99 @@
+{
+  "max_errors": {
+    "square": 0.0,
+    "arithmetic": 0.0,
+    "division": 3.972054645195637e-15,
+    "propagator": 8.881784197001252e-16,
+    "lindblad_block": 1.6653345369377348e-15,
+    "trace": 2.1094237467877974e-15,
+    "positivity": 4.85722573273506e-16,
+    "null_mean": 0.0
+  },
+  "counts": {
+    "square": 36,
+    "arithmetic": 67500,
+    "division": 20800,
+    "propagator": 1476,
+    "lindblad_block": 4428,
+    "trace": 4428,
+    "positivity": 4428,
+    "null_mean": 36
+  },
+  "parameter_pairs": 36,
+  "time_points_per_pair": 41,
+  "initial_states": 3,
+  "rows": [
+    {
+      "kappa_over_omega": 0,
+      "tau": 1.0,
+      "condition_number": 1.0,
+      "p_photon": 0.4999999999999999,
+      "p_atom": 0.5000000000000001,
+      "p_loss": 0.0
+    },
+    {
+      "kappa_over_omega": 0.5,
+      "tau": 0.9375,
+      "condition_number": 1.6666666666666667,
+      "p_photon": 0.3421684053663289,
+      "p_atom": 0.5499618460756871,
+      "p_loss": 0.10786974855798404
+    },
+    {
+      "kappa_over_omega": 1.0,
+      "tau": 0.75,
+      "condition_number": 3.0,
+      "p_photon": 0.24046272095458376,
+      "p_atom": 0.5931351702726964,
+      "p_loss": 0.16640210877271988
+    },
+    {
+      "kappa_over_omega": 1.5,
+      "tau": 0.4375,
+      "condition_number": 7.0,
+      "p_photon": 0.1734255440781553,
+      "p_atom": 0.6304148074203612,
+      "p_loss": 0.1961596485014836
+    },
+    {
+      "kappa_over_omega": 2.0,
+      "tau": 0.0,
+      "condition_number": null,
+      "p_photon": 0.12823057385300443,
+      "p_atom": 0.6626466251512223,
+      "p_loss": 0.2091228009957733
+    },
+    {
+      "kappa_over_omega": 2.5,
+      "tau": -0.5625,
+      "condition_number": 9.0,
+      "p_photon": 0.09707475584067915,
+      "p_atom": 0.6905876201074167,
+      "p_loss": 0.21233762405190415
+    },
+    {
+      "kappa_over_omega": 3.0,
+      "tau": -1.25,
+      "condition_number": 5.0,
+      "p_photon": 0.0751249408822177,
+      "p_atom": 0.714894634283127,
+      "p_loss": 0.2099804248346553
+    },
+    {
+      "kappa_over_omega": 4.0,
+      "tau": -3.0,
+      "condition_number": 3.0,
+      "p_photon": 0.04773973506012156,
+      "p_atom": 0.7547569888094483,
+      "p_loss": 0.19750327613043017
+    },
+    {
+      "kappa_over_omega": 6.0,
+      "tau": -8.0,
+      "condition_number": 2.0,
+      "p_photon": 0.023309241999051173,
+      "p_atom": 0.8102275072406064,
+      "p_loss": 0.1664632507603424
+    }
+  ]
+}

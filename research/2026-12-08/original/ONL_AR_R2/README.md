@@ -1,0 +1,8 @@
+# ONL-AR R2 — fiziksel gerçekleştirim
+Rezonansta tek uyarımlı, Markov tipi foton kaybı olan Jaynes–Cummings modeli. Baz: |1,g>, |0,e>, |0,g>. Atom bozunması, pompalama, saf dekoherens yok. Bu varsayımlar altında 3 durumlu Lindblad modeli kapalıdır.
+
+E = u X - i v Z, u=2g/omega_ref, v=kappa/(2 omega_ref), tau=u²-v². E²=tau I. A=aI+bE, B=cI+dE. Toplama/çıkarma/çarpma ONL-AR R1 formülleri, bölüm Q=((ac-tau bd)I+(bc-ad)E)/(c²-tau d²). Koşul: payda determinantı sıfır değil. E hermitliği v=0 ile sınırlı; v>0 için etkin operatör, doğrudan gözlemlenebilir değil. |+y> durumunda Tr(rho E)=0. E'nin tekil değerleri |u+v|, |u-v|; tersleme kritik noktada başarısızdır. K(t)=exp(-kappa t/4)[cos(sqrt(tau) omega_ref t/2)I-i sin(sqrt(tau) omega_ref t/2)/sqrt(tau) E], tau=0 limitinde sin/sqrt -> omega_ref t/2. Tam Lindblad evriminde tek uyarımlı blok K rho K†; kayıp olasılığı taban durumunda korunur.
+
+verify.py: Python/NumPy/SciPy, 36 parametre çifti, 41 zaman, 3 başlangıç durumu; 67.500 toplama/çıkarma/çarpma, 20.800 geçerli bölüm, 1.476 propagatör ve 4.428 Lindblad durum kontrolü. 1.700 çift senaryoda tekil payda (22.500-20.800). Hata normu en büyük mutlak matris elemanı. physical.csv tablosu u=1, omega_ref t=pi/2, başlangıç |0,e>. Parametreler örnek olarak omega_ref/(2pi)=1 MHz alınırsa t=0.25 mikro saniye. Ölçüm verisi değildir. Analitik türetim standart kuantum optiğine dayanır; yeni fizik yasası, Kaynak Element, tam QFT veya özgünlük kanıtı değildir.
+
+Kaynaklar: https://doi.org/10.1088/1367-2630/15/2/025013 ; https://doi.org/10.1038/s41467-025-56242-w ; https://doi.org/10.1103/PhysRevA.99.063806
