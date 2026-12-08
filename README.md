@@ -24,7 +24,7 @@ ONL is an independent mathematical research programme, not a completed universal
 
 Existing number systems and algebras are retained; ONL-AS selects admissible resources and representations according to the state, conditions, target and error budget. ONL-NULL retains source components even at zero projection; ONL-SR retains complementary information; ONL-QD evaluates operators rather than dividing scalar expectations. ONL-SIM distinguishes indexing, origin, ordinal and quantity. ONL-SORT refines equal-prefix classes without computing unnecessary source keys. ONL-RAD adapts the representation rank. These mechanisms address representation, indexing, computation, optimisation, stability, precision, information recovery and conditional resource costs. Their performance and scope are documented rather than assumed.
 
-ONL uses existing problems in their own disciplines as research inputs. Reverse engineering of equations, algorithms and assumptions produces positive and negative outputs. ONL-UCM-P and ONL-UCM-N feed both into the ongoing programme. The objective is to improve and extend established scientific paradigms, not invalidate them.
+ONL uses existing problems in their own disciplines as research inputs. Reverse engineering of equations, algorithms and assumptions produces positive and negative outputs. In this context, given the structure and dynamics of ONL, quantum and quantal computations require a new ONL/Quantum paradigmatic perspective without abandoning the classical paradigmatic viewpoint. This appears to be the precise bottleneck where current approaches reach an impasse. ONL-UCM-P and ONL-UCM-N feed both into the ongoing programme. The objective is to improve and extend established scientific paradigms, not invalidate them.
 
 ## Türkçe
 
@@ -39,10 +39,12 @@ ONL, tamamlanmış evrensel bir teori değil, bağımsız bir matematiksel araş
 
 ### ONL neden işe yarıyor? — Sınanmış modeller kapsamında
 
-Mevcut sayı sistemleri ve cebirler korunur; ONL-AS koşul, durum, hedef ve hata bütçesine göre izinli kaynakları seçer. ONL-NULL sıfır izdüşümde de kaynak bileşenlerini, ONL-SR tamamlayıcı bilgiyi korur. ONL-QD skaler beklentilerin bölümü yerine operatör bölümünü hesaplar. ONL-SIM indeks, sıra, miktar ve başlangıcı ayrıştırır. ONL-SORT eşit ön ek sınıflarını rafine ederek gereksiz anahtar hesaplarını önler. ONL-RAD temsil rankını uyarlamayı araştırır. Böylece hesaplama, optimizasyon, indeksleme, kararlılık, hassasiyet, kaynak maliyeti, bilgi korunumu ve geri kazanımı için koşullu mekanizmalar geliştirilir.
+Mevcut sayı sistemleri ve cebirler korunur; ONL-AS koşul, durum, hedef ve hata bütçesine göre izinli kaynakları seçer. ONL-NULL sıfır izdüşümde de kaynak bileşenlerini, ONL-SR tamamlayıcı bilgiyi korur. ONL-QD skaler beklentilerin bölümü yerine operatör bölümünü hesaplar. ONL-SIM indeks, sıra, miktar ve başlangıcı ayrıştırır. ONL-SORT eşit ön ek sınıflarını rafine ederek gereksiz anahtar hesaplarını önler. ONL-RAD temsil rankını uyarlamayı araştırır.
 
-ONL mevcut problemleri kendi bilimsel alanları içerisinde ele alır; denklemler, algoritmalar ve varsayımlar üzerinde tersine mühendislik uygular. Olumlu ve olumsuz çıktılar ONL-UCM-P ve ONL-UCM-N üzerinden kurucu araştırmaya geri beslenir. Amaç mevcut paradigmaları geçersiz kılmak değil, daha ileri bir seviyeye taşımaya katkıda bulunmaktır.
+Böylece hesaplama, optimizasyon, indeksleme, kararlılık, hassasiyet, kaynak maliyeti, bilgi korunumu ve geri kazanımı için koşullu mekanizmalar geliştirilir. ONL mevcut problemleri kendi bilimsel alanları içerisinde ele alır; denklemler, algoritmalar ve varsayımlar üzerinde tersine mühendislik uygular.
 
+Bu bağlamda, ONL'nin yapısı ve dinamikleri göz önüne alındığında; kuantum hesaplama ve kuantal hesaplamalarda klasik paradigmal bakış açısını terk etmeden, bu iki yaklaşımı bütünleştiren yeni bir ONL/Kuantum paradigmal bakışına ihtiyaç duyulmaktadır. Mevcut yaklaşımlarda tıkanılan noktanın da tam olarak burası olduğu değerlendirilmektedir.
+Olumlu ve olumsuz çıktılar ONL-UCM-P ve ONL-UCM-N üzerinden kurucu araştırmaya geri beslenir. Amaç mevcut paradigmaları geçersiz kılmak değil, daha ileri bir seviyeye taşımaya katkıda bulunmaktır.
 ## Architecture / Mimari
 
 ![ONL-UCM TR](figures/ucm/01_architecture_tr.png)
