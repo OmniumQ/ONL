@@ -22,9 +22,11 @@ ONL is an independent mathematical research programme, not a completed universal
 
 ### Why ONL works — within its tested models
 
-Existing number systems and algebras are retained; ONL-AS selects admissible resources and representations according to the state, conditions, target and error budget. ONL-NULL retains source components even at zero projection; ONL-SR retains complementary information; ONL-QD evaluates operators rather than dividing scalar expectations. ONL-SIM distinguishes indexing, origin, ordinal and quantity. ONL-SORT refines equal-prefix classes without computing unnecessary source keys. ONL-RAD adapts the representation rank. These mechanisms address representation, indexing, computation, optimisation, stability, precision, information recovery and conditional resource costs. Their performance and scope are documented rather than assumed.
+Existing number systems and algebras are retained; ONL-AS selects admissible resources according to the condition, state, target, and error budget. ONL-NULL retains source components even at zero projection, while ONL-SR retains complementary information. ONL-QD computes the operator quotient instead of the quotient of scalar expectations. ONL-SIM distinguishes index, ordinal, quantity, and origin. ONL-SORT prevents unnecessary key computations by refining equal-prefix classes. ONL-RAD investigates adapting the representation rank.
 
-ONL uses existing problems in their own disciplines as research inputs. Reverse engineering of equations, algorithms and assumptions produces positive and negative outputs. ONL-UCM-P and ONL-UCM-N feed both into the ongoing programme. The objective is to improve and extend established scientific paradigms, not invalidate them.
+Thus, conditional mechanisms are developed for computation, optimization, indexing, stability, precision, resource cost, information preservation, and recovery. ONL addresses existing problems within their own scientific domains; it applies reverse engineering to equations, algorithms, and assumptions.
+
+In this context, considering the structure and dynamics of ONL, there is a need for a new ONL/Quantum paradigmatic perspective in quantum and quantal computations that integrates these two approaches without abandoning the classical paradigmatic viewpoint. It is assessed that this is precisely the point where current approaches reach a bottleneck. Positive and negative outputs are fed back into the foundational research via ONL-UCM-P and ONL-UCM-N. The objective is not to invalidate existing paradigms, but to contribute to advancing them to a higher level.
 
 ## Türkçe
 
@@ -39,10 +41,12 @@ ONL, tamamlanmış evrensel bir teori değil, bağımsız bir matematiksel araş
 
 ### ONL neden işe yarıyor? — Sınanmış modeller kapsamında
 
-Mevcut sayı sistemleri ve cebirler korunur; ONL-AS koşul, durum, hedef ve hata bütçesine göre izinli kaynakları seçer. ONL-NULL sıfır izdüşümde de kaynak bileşenlerini, ONL-SR tamamlayıcı bilgiyi korur. ONL-QD skaler beklentilerin bölümü yerine operatör bölümünü hesaplar. ONL-SIM indeks, sıra, miktar ve başlangıcı ayrıştırır. ONL-SORT eşit ön ek sınıflarını rafine ederek gereksiz anahtar hesaplarını önler. ONL-RAD temsil rankını uyarlamayı araştırır. Böylece hesaplama, optimizasyon, indeksleme, kararlılık, hassasiyet, kaynak maliyeti, bilgi korunumu ve geri kazanımı için koşullu mekanizmalar geliştirilir.
+Mevcut sayı sistemleri ve cebirler korunur; ONL-AS koşul, durum, hedef ve hata bütçesine göre izinli kaynakları seçer. ONL-NULL sıfır izdüşümde de kaynak bileşenlerini, ONL-SR tamamlayıcı bilgiyi korur. ONL-QD skaler beklentilerin bölümü yerine operatör bölümünü hesaplar. ONL-SIM indeks, sıra, miktar ve başlangıcı ayrıştırır. ONL-SORT eşit ön ek sınıflarını rafine ederek gereksiz anahtar hesaplarını önler. ONL-RAD temsil rankını uyarlamayı araştırır.
 
-ONL mevcut problemleri kendi bilimsel alanları içerisinde ele alır; denklemler, algoritmalar ve varsayımlar üzerinde tersine mühendislik uygular. Olumlu ve olumsuz çıktılar ONL-UCM-P ve ONL-UCM-N üzerinden kurucu araştırmaya geri beslenir. Amaç mevcut paradigmaları geçersiz kılmak değil, daha ileri bir seviyeye taşımaya katkıda bulunmaktır.
+Böylece hesaplama, optimizasyon, indeksleme, kararlılık, hassasiyet, kaynak maliyeti, bilgi korunumu ve geri kazanımı için koşullu mekanizmalar geliştirilir. ONL mevcut problemleri kendi bilimsel alanları içerisinde ele alır; denklemler, algoritmalar ve varsayımlar üzerinde tersine mühendislik uygular.
 
+Bu bağlamda, ONL'nin yapısı ve dinamikleri göz önüne alındığında; kuantum hesaplama ve kuantal hesaplamalarda klasik paradigmal bakış açısını terk etmeden, bu iki yaklaşımı bütünleştiren yeni bir ONL/Kuantum paradigmal bakışına ihtiyaç duyulmaktadır. Mevcut yaklaşımlarda tıkanılan noktanın da tam olarak burası olduğu değerlendirilmektedir.
+Olumlu ve olumsuz çıktılar ONL-UCM-P ve ONL-UCM-N üzerinden kurucu araştırmaya geri beslenir. Amaç mevcut paradigmaları geçersiz kılmak değil, daha ileri bir seviyeye taşımaya katkıda bulunmaktır.
 ## Architecture / Mimari
 
 ![ONL-UCM TR](figures/ucm/01_architecture_tr.png)
@@ -321,3 +325,74 @@ The 72 archived benchmark scenarios contain 224,256 records and 857,992 active k
 
 [CSV — sorting stages](figures/operations_R04/sorting_stages.csv) · [SVG — trace](figures/operations_R04/sorting_trace_en.svg) · [SVG — stages](figures/operations_R04/sorting_stages_en.svg) · [Original benchmark](experiments/10_ONL_SORT/original/benchmark.csv) · [Original implementation](experiments/10_ONL_SORT/original/onl_sort.py)
 
+
+
+## ONL — Experimental Research and Development / Deneysel Araştırma ve Geliştirme Çalışmaları
+
+### English
+
+The following experiments have been conducted as part of the Omnium Number Line (ONL) research and development programme to investigate, test, extend, and improve its mathematical and computational architecture across different scientific disciplines.
+
+| Experiment | Research Area | Research Focus | Status |
+|---|---|---|---|
+| 01 | General Relativity and Quantum Field Theory | Mathematical integration, operator structures and physical models | Closed |
+| 02 | ONL Mathematics and ONL-AS | Mathematical foundations, multidimensional source spaces and adaptive source selection | Closed |
+| 03 | P vs NP and Computational Complexity | Computational complexity, SAT, Boolean algebra, deterministic algorithms and tensor representations | Closed |
+| 04 | Langlands Programme | Spectral source decomposition, algebraic structures and mathematical equivalences | Closed |
+| 05 | Riemann Hypothesis | Analytic number theory, zeta functions, spectral structures and prime numbers | Closed |
+| 06 | Hilbert's Sixteenth Problem | Algebraic geometry, nonlinear systems and limit cycles | Closed |
+| 07 | Navier–Stokes Equations | Nonlinear differential equations, fluid dynamics and mathematical singularities | Closed |
+| 08 | ONL-SE / E0 | Source Element, internal source structures and mathematical representations | Closed |
+| 09 | ONL-S / ONL-NULL | Dynamic source spaces, zero-projection states and source information preservation | Closed |
+| 10 | ONL-SORT | Source-based sorting, indexing, source zero, nonlinear interactions and multidimensional geometry | Closed |
+| 10-RAD | ONL-RAD — Rank-Adaptive Dynamics | Dynamic rank management, adaptive operators, tensor representations and error control | Closed |
+| 11 | ONL-FM — Financial Mathematics | Financial source algebra, dynamic angles, distances, risk tensors, liquidity, nonlinear interactions and historical financial market data | Closed |
+
+### Purpose and Interpretation of the Experiments
+
+The closure of an experiment does not imply that the mathematical or scientific problem under investigation has been solved.
+
+These experiments are conducted primarily to investigate and develop ONL itself. Their purpose is to generate experimental data, identify mathematical patterns, examine existing problems from the ONL perspective, reveal limitations, develop alternative computational mechanisms, and establish new mathematical research directions.
+
+Both positive and negative experimental results are preserved, re-evaluated, and incorporated into the ONL architecture. Valid mathematical findings, counterexamples, computational limitations, unsuccessful approaches, and unresolved problems constitute essential research data for the further development of ONL.
+
+This iterative research methodology aims to expand ONL's mathematical scope, improve its computational capabilities, strengthen its internal consistency, and develop a more comprehensive, adaptive, and unified mathematical architecture.
+
+ONL builds upon established mathematical and scientific paradigms rather than seeking to invalidate or replace them.
+
+The closure of individual experiments does not constitute the termination of the ONL research and development programme.
+
+---
+
+### Türkçe
+
+Aşağıdaki deneyler, Omnium Sayı Doğrusu (ONL) araştırma ve geliştirme programı kapsamında, ONL'nin matematiksel ve hesaplamalı mimarisini farklı bilimsel disiplinlerde incelemek, sınamak, genişletmek ve geliştirmek amacıyla gerçekleştirilmiştir.
+
+| Deney | Araştırma Alanı | Araştırma Kapsamı | Durum |
+|---|---|---|---|
+| 01 | Genel Görelilik ve Kuantum Alan Teorisi | Matematiksel bütünleştirme, operatör yapıları ve fiziksel modeller | Kapalı |
+| 02 | ONL Matematiği ve ONL-AS | Matematiksel temeller, çok boyutlu kaynak uzayları ve adaptif kaynak seçimi | Kapalı |
+| 03 | P–NP ve Hesaplama Karmaşıklığı | Hesaplama karmaşıklığı, SAT, Boole cebiri, deterministik algoritmalar ve tensör temsilleri | Kapalı |
+| 04 | Langlands Programı | Spektral kaynak ayrıştırması, cebirsel yapılar ve matematiksel eşdeğerlikler | Kapalı |
+| 05 | Riemann Hipotezi | Analitik sayı teorisi, zeta fonksiyonları, spektral yapılar ve asal sayılar | Kapalı |
+| 06 | Hilbert'in 16. Problemi | Cebirsel geometri, doğrusal olmayan sistemler ve limit çevrimleri | Kapalı |
+| 07 | Navier–Stokes Denklemleri | Doğrusal olmayan diferansiyel denklemler, akışkanlar dinamiği ve matematiksel tekillikler | Kapalı |
+| 08 | ONL-SE / E0 | Kaynak Element, içsel kaynak yapıları ve matematiksel temsiller | Kapalı |
+| 09 | ONL-S / ONL-NULL | Dinamik kaynak uzayları, sıfır izdüşümlü durumlar ve kaynak bilgisinin korunması | Kapalı |
+| 10 | ONL-SORT | Kaynak tabanlı sıralama, indeksleme, kaynak sıfırı, doğrusal olmayan etkileşimler ve çok boyutlu geometri | Kapalı |
+| 10-RAD | ONL-RAD — Rank Adaptif Dinamikler | Dinamik rank yönetimi, adaptif operatörler, tensör temsilleri ve hata kontrolü | Kapalı |
+| 11 | ONL-FM — Finansal Matematik | Finansal kaynak cebiri, dinamik açılar, mesafeler, risk tensörleri, likidite, doğrusal olmayan etkileşimler ve tarihsel finansal piyasa verileri | Kapalı |
+
+### Deneylerin Amacı ve Sonuçların Değerlendirilmesi
+
+Bir deneyin kapatılmış olması, araştırılan matematiksel veya bilimsel problemin çözüldüğü anlamına gelmez.
+
+Bu deneyler öncelikli olarak ONL'nin kendisini araştırmak ve geliştirmek amacıyla gerçekleştirilmektedir. Deneylerin amacı; deneysel veriler üretmek, matematiksel örüntüleri belirlemek, mevcut problemleri ONL bakış açısıyla incelemek, matematiksel sınırlamaları ortaya çıkarmak, alternatif hesaplama mekanizmaları geliştirmek ve yeni matematiksel araştırma alanları oluşturmaktır.
+
+Deneylerden elde edilen olumlu ve olumsuz sonuçlar korunmakta, yeniden yorumlanmakta, değerlendirilmekte ve ONL'nin matematiksel mimarisine dahil edilmektedir. Geçerli matematiksel bulgular, karşı örnekler, hesaplama sınırlamaları, başarısız yaklaşımlar ve çözülemeyen problemler de ONL'nin geliştirilmesi açısından önemli araştırma verileridir.
+
+Bu döngüsel araştırma metodolojisinin amacı; ONL'nin matematiksel kapsamını genişletmek, hesaplama yeteneklerini geliştirmek, içsel matematiksel tutarlılığını güçlendirmek ve daha kapsamlı, adaptif ve bütünleşik bir matematiksel mimari oluşturmaktır.
+
+ONL, mevcut matematiksel ve bilimsel paradigmaları geçersiz kılmayı veya onların yerine geçmeyi değil, onların üzerine inşa edilerek gelişmeyi amaçlamaktadır.
+
+Deneylerin ayrı ayrı kapatılması, ONL araştırma ve geliştirme programının sona erdiği anlamına gelmez.
