@@ -18,7 +18,7 @@ Mevcut sayı sistemleri ve cebirler korunur; ONL-AS koşul, durum, hedef ve hata
 
 ONL mevcut problemleri kendi bilimsel alanları içerisinde ele alır; denklemler, algoritmalar ve varsayımlar üzerinde tersine mühendislik uygular. Olumlu ve olumsuz çıktılar ONL-UCM-P ve ONL-UCM-N üzerinden kurucu araştırmaya geri beslenir. Amaç mevcut paradigmaları geçersiz kılmak değil, daha ileri bir seviyeye taşımaya katkıda bulunmaktır.
 
-
+![ONL](figures/ucm/ONL_number_line_TR_EN.png)
 ![Mimari](figures/ucm/01_architecture_tr.png)
 
 [Örnekler](README.md#examples--örnekler) · [Deneyler](README.md#experiments--deneyler)

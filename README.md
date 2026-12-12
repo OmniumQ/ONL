@@ -7,6 +7,7 @@ Ankara, Türkiye · 8 December / Aralık 2026
 
 [English](#english) · [Türkçe](#türkçe) · [Architecture / Mimari](#architecture--mimari) · [Examples / Örnekler](#examples--örnekler) · [Experiments / Deneyler](#experiments--deneyler) · [Repository / Depo](#repository--depo)
 
+![ONL](figures/ucm/ONL_number_line_TR_EN.png)
 ![ONL-UCM](figures/ucm/01_architecture_en.png)
 
 ## English

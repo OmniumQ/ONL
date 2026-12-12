@@ -19,6 +19,7 @@ Existing number systems and algebras are retained; ONL-AS selects admissible res
 ONL uses existing problems in their own disciplines as research inputs. Reverse engineering of equations, algorithms and assumptions produces positive and negative outputs. ONL-UCM-P and ONL-UCM-N feed both into the ongoing programme. The objective is to improve and extend established scientific paradigms, not invalidate them.
 
 
+![ONL](figures/ucm/ONL_number_line_TR_EN.png)
 ![Architecture](figures/ucm/01_architecture_en.png)
 
 [Examples](README.md#examples--örnekler) · [Experiments](README.md#experiments--deneyler)
