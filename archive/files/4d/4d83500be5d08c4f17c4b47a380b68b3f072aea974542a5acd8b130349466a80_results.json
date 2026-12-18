@@ -1,0 +1,182 @@
+{
+  "propositions": 511,
+  "tasks": {
+    "scalar": {
+      "selected": [
+        "Klasik",
+        0
+      ],
+      "pair_cases_per_op": 522242,
+      "errors_AND_OR_IMP": [
+        0,
+        0,
+        0
+      ],
+      "oracle_reconstruction_errors": [
+        0,
+        0,
+        0
+      ],
+      "train_edge_errors": 0
+    },
+    "event": {
+      "selected": [
+        "ONL",
+        0.0
+      ],
+      "pair_cases_per_op": 522242,
+      "errors_AND_OR_IMP": [
+        0,
+        0,
+        0
+      ],
+      "oracle_reconstruction_errors": [
+        0,
+        0,
+        0
+      ],
+      "train_edge_errors": 0
+    },
+    "upper": {
+      "selected": [
+        "OMNL",
+        2.0
+      ],
+      "pair_cases_per_op": 522242,
+      "errors_AND_OR_IMP": [
+        0,
+        0,
+        0
+      ],
+      "oracle_reconstruction_errors": [
+        0,
+        0,
+        0
+      ],
+      "train_edge_errors": 0
+    },
+    "angle": {
+      "selected": [
+        "OONL",
+        3.0
+      ],
+      "pair_cases_per_op": 522242,
+      "errors_AND_OR_IMP": [
+        355648,
+        355648,
+        284864
+      ],
+      "oracle_reconstruction_errors": [
+        0,
+        0,
+        0
+      ],
+      "train_edge_errors": 6
+    },
+    "radial": {
+      "selected": [
+        "ONL",
+        0.0
+      ],
+      "pair_cases_per_op": 522242,
+      "errors_AND_OR_IMP": [
+        510848,
+        510848,
+        471744
+      ],
+      "oracle_reconstruction_errors": [
+        0,
+        0,
+        0
+      ],
+      "train_edge_errors": 12
+    },
+    "all": {
+      "selected": [
+        "Klasik",
+        0
+      ],
+      "pair_cases_per_op": 522242,
+      "errors_AND_OR_IMP": [
+        514308,
+        514308,
+        353420
+      ],
+      "oracle_reconstruction_errors": [
+        0,
+        0,
+        0
+      ],
+      "train_edge_errors": 52
+    }
+  },
+  "union_checks": 10240,
+  "intersection_differences": 2756,
+  "witness": {
+    "context": 0,
+    "models": [
+      "ONL",
+      "OMNL"
+    ],
+    "input_events": [
+      2,
+      3
+    ],
+    "separate_witnesses": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "shared_witnesses": [
+      2,
+      3,
+      6,
+      7
+    ]
+  },
+  "context_inference_loss": {
+    "Klasik": 0,
+    "ONL": 0,
+    "OMNL": 0,
+    "OONL": 1808,
+    "ONNL+": 3228
+  },
+  "bridges": {
+    "Klasik": {
+      "max_fiber": 98,
+      "bits": 7,
+      "roundtrip": 2044
+    },
+    "ONL": {
+      "max_fiber": 18,
+      "bits": 5,
+      "roundtrip": 2044
+    },
+    "OMNL": {
+      "max_fiber": 49,
+      "bits": 6,
+      "roundtrip": 2044
+    },
+    "OONL": {
+      "max_fiber": 6,
+      "bits": 3,
+      "roundtrip": 2044
+    },
+    "ONNL+": {
+      "max_fiber": 6,
+      "bits": 3,
+      "roundtrip": 2044
+    }
+  },
+  "feedback": {
+    "cases": 511,
+    "changed": 504,
+    "iterations_including_fixed_check": 4,
+    "fixed": 511
+  },
+  "residuation_checks": 64,
+  "classical_imp_checks": 4
+}

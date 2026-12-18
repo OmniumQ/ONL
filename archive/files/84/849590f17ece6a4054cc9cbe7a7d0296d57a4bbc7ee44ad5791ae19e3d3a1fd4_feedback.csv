@@ -1,0 +1,4 @@
+model,random_cases,changed,condition_changed,projection_classes,max_preimages,min_worst_case_trace_bits
+ONL,2000,993,1711,8,27,5
+OMNL,2000,1640,1647,8,27,5
+OONL,2000,1649,1642,8,27,5

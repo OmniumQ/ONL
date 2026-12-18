@@ -1,0 +1,31 @@
+{
+  "null_norm": 0.0,
+  "logical_max_error": 0.0,
+  "gate_commutator_max": 0.0,
+  "ideal_idle": {
+    "F_e": 1.0,
+    "leakage": 0.0,
+    "trace_error": 0.0,
+    "choi_min": 0.0,
+    "switches": 0,
+    "rotation_rad": 0.0,
+    "elapsed": 2.0,
+    "axis_rmse_rad": 0.0
+  },
+  "ideal_gate": {
+    "F_e": 0.9999999999999998,
+    "leakage": 2.220446049250313e-16,
+    "trace_error": 2.220446049250313e-16,
+    "choi_min": -9.913363250958875e-17,
+    "switches": 0,
+    "rotation_rad": 0.0,
+    "elapsed": 2.0,
+    "axis_rmse_rad": 0.0
+  },
+  "lab_vs_comoving_fidelity_error": 2.220446049250313e-16,
+  "lab_vs_comoving_leakage_error": 1.1102230246251565e-16,
+  "dynamic_max_trace_error": 2.2204460492503166e-15,
+  "dynamic_min_choi_eigenvalue": 0.0015833578132207781,
+  "fractional_half_order_max_256": 5.551115123125783e-15,
+  "rank_max_bound_violation": 2.5115431466230024e-16
+}

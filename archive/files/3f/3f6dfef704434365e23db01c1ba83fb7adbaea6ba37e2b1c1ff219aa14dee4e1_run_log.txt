@@ -1,0 +1,45 @@
+raw 96 start 2026-12-11 22:00:00 end 2026-12-12 19:00:00 n hours 21 mag {'count': 96.0, 'mean': 1.6197916666666667, 'std': 0.4769684512719598, 'min': 0.8, '25%': 1.3, '50%': 1.55, '75%': 1.9, 'max': 3.0} depth {'count': 96.0, 'mean': 9.676041666666665, 'std': 5.8853564000951, 'min': 0.0, '25%': 5.2, '50%': 8.75, '75%': 13.525, 'max': 31.2} zeros 5
+region
+BOLU              14
+KAHRAMANMARAS      9
+AKDENIZ            7
+MALATYA            7
+MUGLA              6
+BALIKESIR          6
+IZMIR              5
+EGE DENIZI         5
+ADANA              4
+YUNANISTAN         4
+MANISA             3
+MERSIN             3
+KUTAHYA            3
+CORUM              2
+MARMARA DENIZI     2
+ADIYAMAN           2
+ANKARA             2
+TUNCELI            2
+BINGOL             2
+ELAZIG             2
+ANTALYA            1
+ERZINCAN           1
+CANAKKALE          1
+KAYSERI            1
+DENIZLI            1
+KARAMAN            1
+M>=2 18 M>=2.5 7
+quantiles       mag  depth
+0.1  1.10   4.65
+0.5  1.55   8.75
+0.9  2.40  15.60
+counts [ 4.  4.  4.  7. 11.  6.  5.  1.  3.  0.  5.  2.  8.  4.  7.  2.  1.  2.
+  3.  4.  3.] training 52.0 test 34.0
+{'offset_hours': 3, 'model': 'B0', 'train_hours': 12, 'test_hours': 9, 'actual_test': 34, 'predicted_test': 39.0, 'test_mae': 1.9629629629629628, 'test_loglik': -19.600224885106037, 'future_6h_mean': 24.571428571428566, 'future_6h_poisson_p025': 15.0, 'future_6h_poisson_p975': 35.0, 'coefficients': [1.466337068793427], 'refit_coefficients': [1.4098248585300845]}
+{'offset_hours': 3, 'model': 'R02', 'train_hours': 12, 'test_hours': 9, 'actual_test': 34, 'predicted_test': 19.394448683878082, 'test_mae': 1.9303461943427418, 'test_loglik': -22.41852208383221, 'future_6h_mean': 16.04810659461288, 'future_6h_poisson_p025': 9.0, 'future_6h_poisson_p975': 24.0, 'coefficients': [1.4394742570907775, 0.15276306222866712, 0.07957592366610183], 'refit_coefficients': [1.3920652471874604, 0.10618647601058544, 0.08244667934566843]}
+{'offset_hours': 3, 'model': 'R03', 'train_hours': 12, 'test_hours': 9, 'actual_test': 34, 'predicted_test': 13.42343870501264, 'test_mae': 2.369477158664223, 'test_loglik': -28.39326500179272, 'future_6h_mean': 22.012098645010166, 'future_6h_poisson_p025': 13.0, 'future_6h_poisson_p975': 32.0, 'coefficients': [1.425292724708001, 0.29678859839951593], 'refit_coefficients': [1.3917256123092496, 0.19083921551970356]}
+{'offset_hours': 3, 'model': 'R02+R03', 'train_hours': 12, 'test_hours': 9, 'actual_test': 34, 'predicted_test': 13.26023760159819, 'test_mae': 2.3831519708292297, 'test_loglik': -28.612161230060664, 'future_6h_mean': 19.39759268522218, 'future_6h_poisson_p025': 11.0, 'future_6h_poisson_p975': 28.0, 'coefficients': [1.4259545254457817, 0.01509384667638303, -0.031179340520456497, 0.30955893869125467], 'refit_coefficients': [1.3902723546250402, 0.0420033539387618, 0.027464066667375785, 0.1295679448976521]}
+counts [ 4.  4.  4.  7. 11.  6.  5.  1.  3.  0.  5.  2.  8.  4.  7.  2.  1.  2.
+  3.  4.  3.] training 52.0 test 34.0
+{'offset_hours': 0, 'model': 'B0', 'train_hours': 12, 'test_hours': 9, 'actual_test': 34, 'predicted_test': 39.0, 'test_mae': 1.9629629629629628, 'test_loglik': -19.600224885106037, 'future_6h_mean': 24.571428571428566, 'future_6h_poisson_p025': 15.0, 'future_6h_poisson_p975': 35.0, 'coefficients': [1.466337068793427], 'refit_coefficients': [1.4098248585300845]}
+{'offset_hours': 0, 'model': 'R02', 'train_hours': 12, 'test_hours': 9, 'actual_test': 34, 'predicted_test': 19.555969205107107, 'test_mae': 1.9232743411070854, 'test_loglik': -22.31405702987859, 'future_6h_mean': 16.217181612241262, 'future_6h_poisson_p025': 9.0, 'future_6h_poisson_p975': 25.0, 'coefficients': [1.439720779031896, 0.15672637545854154, 0.07450924045291488], 'refit_coefficients': [1.3921405647937233, 0.10892986853065922, 0.07930220245977851]}
+{'offset_hours': 0, 'model': 'R03', 'train_hours': 12, 'test_hours': 9, 'actual_test': 34, 'predicted_test': 22.427563345859436, 'test_mae': 1.7525952568072203, 'test_loglik': -21.422947796959612, 'future_6h_mean': 28.118696740851554, 'future_6h_poisson_p025': 18.0, 'future_6h_poisson_p975': 39.0, 'coefficients': [1.436806413191075, 0.24558978782545562], 'refit_coefficients': [1.3939636284991463, 0.17597232059111972]}
+{'offset_hours': 0, 'model': 'R02+R03', 'train_hours': 12, 'test_hours': 9, 'actual_test': 34, 'predicted_test': 20.659163531140386, 'test_mae': 1.838442861210833, 'test_loglik': -22.045409074734252, 'future_6h_mean': 20.059874914980636, 'future_6h_poisson_p025': 12.0, 'future_6h_poisson_p975': 29.0, 'coefficients': [1.4346663438858287, 0.06424468891397676, -0.012153631469707132, 0.20220366815909108], 'refit_coefficients': [1.3913103861293104, 0.08154908715416975, 0.030472084319989, 0.08177865413820133]}

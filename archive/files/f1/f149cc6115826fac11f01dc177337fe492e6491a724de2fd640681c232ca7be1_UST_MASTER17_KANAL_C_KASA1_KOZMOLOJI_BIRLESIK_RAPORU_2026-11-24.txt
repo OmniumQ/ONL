@@ -1,0 +1,146 @@
+# UST-MASTER-17: Kanal C → 0. Element → metrik — birleşik hesap ve tutarlılık denetimi
+
+**24 Kasım 2026.** **Amaç:** Mevcut 17 sayı ön kabulü ve daha önce tanımlanmış `Nb, Ccb, T_Om, κ1, κ2, τ1, ξ` ile Kanal C'nin Kasa 1 mikrodinamiğinde Omnium sıfır moduna ve uzay-zaman geometrisine etkisini hesaplamak; gözlenen karanlık madde/enerjiye nicel öngörü yapılıp yapılamadığını kontrol etmek. 17 kurucu kabul korunur. Yeni serbest fiziksel kuplaj değeri eklenmez. Açık **başlangıç alan genliği** fiziksel öngörü değil, sayısal deney girdisidir.
+
+## 1. Sabitler, birimler ve fiziksel ayrım
+
+`Nb = (3−√3)/2−α/17 = 0.6335453401820732`; `Ccb=1−Nb=0.3664546598179268`; `T_Om=exp(−2πNb Ccb)=0.2325291346755397`; `τ1=tP/T_Om=2.31852537856e−43 s`; `τ2=0.6 s`; `κ1=πNb`, `κ2=2πNb`; `ξ=8/51`. 17 düğümlü **iç** gridin yerel alanın bulunduğu fiziksel uzay-zamanla özdeş olduğunu kabul etmiyoruz.
+
+**Üç farklı nicelik eşit değildir:** tek-parçacık iç durum olasılığı `P_C=|⟨C|ψ⟩|²`, klasik alan genliği `X_C(x)` ve kozmolojik enerji yoğunluğu `ρ_C(x)`. `P_C` kendi başına `ρ_C` değildir. Enerji-momentum hesabı için alan eylemi, enerji normalizasyonu ve kuantum durumu gerekir.
+
+## 2. Tam 17 durumlu grid
+
+`L17=2I−S−S†`, `|O⟩=17^−1/2 Σ_j |j⟩`; `|Q⟩=√(2/17)Σ cos(2πj/17)|j⟩`, `|C⟩=√(2/17)Σ cos(4πj/17)|j⟩` seçildi. Bu Q/C mod seçimi bir **gerçekleştirim**, ilk ilkelerden zorunlu sonuç değil. `A17=(Nb/T_Om)L17+κW`, `W=Ccb(|Q⟩⟨O|+h.c.)+Nb(|C⟩⟨O|+h.c.)`. `A17` Hermit; seçilmiş Q/O/C altuzayı değişmez. Diğer 14 moda olasılık taşınmaması bu özel Hamiltonyen seçiminden kaynaklanır.
+
+Seçilen üç durumlu tam blok:
+
+```
+              Q          O          C
+A3 = [   dQ       κ Ccb        0    ]
+     [ κ Ccb        0        κ Nb   ]
+     [    0       κ Nb        dC    ]
+
+dQ=(Nb/T_Om)*4*sin²(pi/17) = 0.367970271
+ dC=(Nb/T_Om)*4*sin²(2pi/17) = 1.422184663
+```
+
+Yalın `K` (dQ=dC=0) ile grid enerjilerini içeren `A3` **farklı** Hamiltonyenlerdir. Başlangıç `|C⟩`, `s=t/τ1=1`:
+
+| Model | Vites | P_Q | P_O | P_C |
+|---|---:|---:|---:|---:|
+| `K` | 1 | 0.14751532 | 0.73959683 | 0.11288784 |
+| `K` | 2 | 0.73204061 | 0.03833282 | 0.22962657 |
+| `A17` | 1 | 0.13419193 | 0.60684853 | 0.25895954 |
+| `A17` | 2 | 0.65735840 | 0.03175255 | 0.31088905 |
+
+Yalın üç-durumlu modelde `P_C→Q(s)=[Nb² Ccb²/(Nb²+Ccb²)²]*(1−cos(κs√(Nb²+Ccb²)))²`; teorik üst sınır 0.7513863887. Yalın K için uzun-zaman ortalamaları (Q,O,C) = (0.28176990, 0.37465292, 0.34357718). Tam 17'nin seçilmiş blok için spektral ortalaması V1 (0.17848024,0.31259098,0.50892878), V2 (0.24888232,0.35996712,0.39115056). Bunlar kozmolojik Ω değerleri değildir. `C→Q` iç kanal geçişi görünür foton üretildiğinin kanıtı değildir.
+
+## 3. Aynı H17 operatörünün alan eylemine gömülmesi
+
+`λ* = min spec(A17)`. Pozitif yarı-tanımlı kütle matrisi **model eşlemesi** `M17²=(A17−λ*I)²/τ1²`, `A+=A17−λ*I`. Homojen kuadratik 17 gerçek skaler alan `X_j(x)` ile `Φ_O(x)=|O⟩ᵀX(x)` tanımlanır. Matematiksel alan gerçekleştirimidir, tek parçacık QM özdeşliğinden evrenin tam QFT vakumunu çıkarmaz.
+
+Boyutsuz mikro zaman `s=t/τ1` ve boyutsuz alan `x=X/Mbar_P` için `m²=τ1² M17²=A+²`. Üçlü bazda:
+
+`m²_QC=κ² Nb Ccb`, `m²_OC=κ Nb(dC−2λ*)`, `m²_CC=κ² Nb²+(dC−λ*)²`.
+
+| Bileşen | Vites 1 | Vites 2 |
+|---|---:|---:|
+| m²_QC | 0.9197146340 | 3.6788585361 |
+| m²_OC | 4.3892276635 | 15.7887622057 |
+| m²_CC | 7.5999377 | 21.1163176 |
+
+**Yeni türetilen kısa-zaman sonucu:** Başlangıç `x(0)=A|C⟩`, `x'(0)=0` ise `φ_O(0)=φ'_O(0)=0`; buna rağmen `φ''_O(0)=−m²_OC A` ve
+
+`φ_O(s)=−(m²_OC A/2)s²+O(s³)`;
+
+`F(s)/Mbar_P²=1−ξ φ_O(s)²=1−(ξ(m²_OC)² A²/4)s⁴+O(s⁵)`.
+
+Örnek `A=√Nb` için dördüncü derecenin katsayıları V1 `−0.4786452308`, V2 `−6.1934650087`. Yalnız Omnium nonminimal kuplajından gelen **ek metrik katsayısı** ilk anda sıfırdır, erken mikro zamanda dördüncü kuvvette ortaya çıkar. Buna karşılık C'nin enerji-momentumunun **doğrudan Einstein kaynağı** başlangıç anında sıfır değildir. `ξ` katsayısı mevcut UST'de **seçilen** ansatztır; temel grid tarafından türetilmiş teorem değildir.
+
+## 4. Ortak kovaryant eylem ve metrik kaynakları
+
+Doğal birimler ve iki-türevli sektör:
+
+`S=∫d⁴x√−g{½ F(Φ_O)R −½ ∂X·∂X −½ Xᵀ M17² X + L_SM + L_other}`,
+
+`F=Mbar_P²−ξ Φ_O²`; `T_{μν}[X]=∂_μX·∂_νX−g_{μν}[½(∂X)²+V]`, `V=XᵀM17²X/2`.
+
+`F G_{μν}=T_{μν}[X]+T^{SM}_{μν}+∇_μ∇_ν F−g_{μν}□F` (Λ burada sıfır seçildi). `□X−M17²X−ξR Φ_O O=0`. **Kanal C zaten X içinde olduğundan ayrıca T^C eklenmemelidir** (çifte sayım).
+
+Homojen düz FLRW:
+
+`3FH²=½Xdot²+V−3H Fdot`;
+
+`−2F Hdot=Xdot²+Fddot−H Fdot`;
+
+`Xddot+3H Xdot+M17²X+ξ R Φ_O O=0`, `R=6(Hdot+2H²)`.
+
+`ρ_X=½ Xdot²+V`, `p_X=½Xdot²−V`; bu basit p/ρ **skaler alanın** değeridir, değişken Planck kütlesini içeren bütün etkin karanlık enerjinin durum denklemi değildir. Genel kovaryant toplam enerji-momentum, alan denklemleri sağlandığında Bianchi özdeşliğiyle uyumludur.
+
+## 5. Kasa 1'de karşılıklı alan–geometri başlangıç-değer problemi
+
+İlk koşul: yalnız C skaler alanı, `x_C(0)=A`, diğer bileşenler 0, bütün ilk alan hızları 0. `H(0)>0`, Friedmann kısıtından çıkar. `A=√Nb` ve `A=0.1√Nb` **iki ayrı sayısal deney girişidir**; ilki UST'nin evrensel kozmik yoğunluk öngörüsü değildir. Başka madde ve Λ bu deneyde sıfırdır. `ξ=8/51` ve `ξ=0` aynı başlangıçla karşılaştırıldı. Kasa 1 süresinin tamamı için yoğunluk, basınç, F, ölçek faktörü ve H birlikte entegre edildi. Kod `DOP853` sıkı toleransla çözer.
+
+| A | Vites | ξ | a_FLRW(τ1) | F/Mbar² | Hτ1 | w_X(τ1) | Maks. 00 kısıt hatası |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| √Nb | 1 | 8/51 | 1.89770047 | 0.97111793 | 0.37947471 | −0.7419 | 2.2×10⁻¹⁵ |
+| √Nb | 1 | 0 | 1.87292342 | 1 | 0.38234591 | −0.7514 | 1.4×10⁻¹⁵ |
+| √Nb | 2 | 8/51 | 2.32555252 | 0.99344098 | 0.42438988 | −0.2496 | 3.7×10⁻¹⁵ |
+| √Nb | 2 | 0 | 2.32684309 | 1 | 0.43773146 | −0.2500 | 4.2×10⁻¹⁵ |
+| 0.1√Nb | 1 | 8/51 | 1.08822341 | 0.99948244 | 0.07907399 | −0.8687 | 1.3×10⁻¹⁷ |
+| 0.1√Nb | 2 | 8/51 | 1.14448162 | 0.99999935 | 0.12104841 | −0.8566 | 9.0×10⁻¹⁷ |
+
+Bu sonuçlar **tam kütleçekim kuantumu değil**: Lorentzian metrik ve skaler alanlar klasik, 17 tek-parçacık durumu ayrı üniter alt sistemdir; kuantum beklenti enerji-momentumunun renormalize haliyle eşzamanlı kuantum geri etkisi ve ADM kuantum kısıtları dahil değildir. Başlangıç `A=√Nb` olan deney `Hτ1~1` nedeniyle Planck ölçeğinde ve iki türevli EFT'nin geçerliliği ayrıca şüphelidir. Bu tabloda görülen büyüme gerçek evrenin enflasyonu olarak yorumlanamaz. Ayrıca `w_X`'in tek anlık negatif değeri gözlenen karanlık enerji durum denklemi değildir.
+
+## 6. Karanlık madde yoğunluğuna kalibre edince ne çıkar?
+
+**Yalnız nicel kıyas için** Planck 2018 tabanlı ΛCDM girdisi `H0=67.4 km/s/Mpc`, `ω_c=Ω_c h²=0.120`, `Ω_m=0.315` alınır (kaynak: Planck 2018 sonuçları, arXiv:1807.06209). Buradan `Ω_c=0.26415659`, `Ω_Λ=0.685` ve
+
+`ρ_crit=8.53285516e−27 kg/m³`, `ρ_C=2.25400994e−27 kg/m³` (`≈2.02580311e−10 J/m³`), `Λ=1.0909105e−52 m⁻²` elde edilir.
+
+UST'nin daha önce önerilmiş fenomenolojik `Ω_DM^UST=Δ/(1+α)=0.2651557454` bağıntısı, bu Planck girdisinden `+0.00099915` farklıdır; bu yakınlık **türetim veya bağımsız öngörü kanıtı değildir**.
+
+Koherent, **homojen ve kuadratik** C skaler alanının ilk enerji yoğunluğunu gözlemsel `ρ_C`'ye **eşitleme** varsayımıyla:
+
+`ρ_C(0)=½(Mbar_P²/τ1²)A²m²_CC` ve `ρ_C=3 Mbar_P²H0²Ω_c` ⇒
+
+`A_obs=√(6Ω_c/m²_CC) H0τ1`.
+
+| Fiziksel yoğunlukla eşleme | Vites 1 | Vites 2 |
+|---|---:|---:|
+| A_obs/Mbar_P | 2.31272×10⁻⁶¹ | 1.38745×10⁻⁶¹ |
+| φ_O(τ1)/Mbar_P (yaklaşık sabit kozmik arka plan) | −1.76529×10⁻⁶¹ | +1.69675×10⁻⁶² |
+| F/Mbar²−1 (1 mikro zaman) | −4.88826×10⁻¹²³ | −4.51603×10⁻¹²⁵ |
+| karakteristik C alan enerji ölçeği | 7.82634×10²⁷ eV | 1.30456×10²⁸ eV |
+
+Bu değerler **gözlemsel karanlık madde yoğunluğuna ayarlanmış aynı kuadratik modelin** sonuçlarıdır. Gözlemsel değeri baştan kullandığımız için tahmin değildir. Bu durumda C'nin **doğrudan** GR kaynak etkisi mevcuttur; ancak `−ξΦ²R/2` ile tanımlanan **ek** Omnium metrik değişimi çok küçüktür. Başka yoğunluk, kollektif durum, vakum renormalizasyonu veya portal mekanizması varsayılırsa sonuç değişebilir ve ayrıca hesaplanmalıdır.
+
+Planck genliğindeki `A=√Nb` deneyiyle bugünkü H0'ı karşılaştırınca başlangıç H/H0 ~`1.77e60` (V1), `2.95e60` (V2). İkisini bugünkü evrene ilişkin aynı fiziksel çözüm olarak özdeşleştirmek doğru değildir.
+
+## 7. Karanlık madde, karanlık enerji ve lens gözlemleri
+
+*Minimal kütleçekim yolu:* C, enerjisi ve uzaysal düzensizliği varsa metriğin kaynağıdır; Omnium sıfır moduna dönüşmesi **gerekmez**. Zayıf alan/küçük ölçek için `∇²Ψ_N≈4πGδρ_mass` ve GR'de küçük anizotropik gerilmede `Φ_N≈Ψ_N`. Işık sapması `α̂ = c⁻²∫ ∇_⊥(Φ_N+Ψ_N)dℓ`. Belirli `δρ_C(x)` veya halo profili verilmediği için buradan mutlak yay/sapma açısı hesaplanamaz.
+
+*Omnium ek yolu:* `F=Mbar_P²−ξΦ_O²` hem metrik alan denkleminin katsayısını hem skalerin kütleçekimsel etkileşimini değiştirir. Yalnız `F` oranını deneysel Newton sabitine doğrudan eşitlememek gerekir; skaler aracılı ek kuvvet ve perturbasyon denklemleri de gerekir.
+
+*Durum denklemi:* Pozitif kuadratik potansiyelde ve sürtünmesiz düz uzayda periyodik kararlı skaler salınımlar için uzun-zaman ortalaması `⟨K⟩=⟨V⟩`, `⟨p⟩/⟨ρ⟩=0`; bu CDM-benzeri. Sürekli `w≈−1` veren kozmolojik sabit/vakum etkisi aynı geçiş olasılıklarından çıkmaz. `Λ` veya uygun yavaş potansiyel/alan durumu, ayrı ve tutarlı türetim gerektirir; tek C enerjisini hem madde hem karanlık enerji olarak iki kez saymamalı.
+
+## 8. Çoklu zaman kasaları ve doğrusal olmayan faz
+
+`H0τ1=5.064320765e−61`, `H0τ2=1.310571145e−18`, `τ2/τ1≈2.58785e42`. Önceki Adler denklemindeki mikro faz artışı `Δδ(s=1)≈(πΔ)(τ1/τ2)≈3.24e−43 rad` (eğer faz saati Kasa 2'ye kalibre edilmişse). Bu yüzden Kasa 1 içinde Q–C'nin kuantum titreşimleriyle 0.15s makro kontrol kapılarının aynı frekansla çalıştığı varsayılamaz. Kasa 4'ün `√(1+2Nb Ccb²)` ve `F4=1+Nb Ccb²` lapse adayları aynı metrik için farklı eşlemelerdir. Fiziksel kozmik gözlenebilir sonuç için mikrodinamikten makroskobik enerji-momentum kaynaklarına tutarlı bir çok-ölçekli aktarım gerekir.
+
+## 9. Belirleyici bilimsel hüküm
+
+**Doğrulanmış matematiksel sonuçlar:** C başlangıç durumundan O/Q geçişi; 17'li gridden enerji detuning etkisi; seçilen 17D Hamiltonyenin üçlü değişmez altuzayı; homojen kuadratik alan `C→O` ivmesi ve `F`'nin erken zamanda ~s⁴ değişmesi; seçilen scalar–tensor eylemde C+O'nun Lorentzian metriğe geri etkisi; numerik 00/Friedmann kısıtı.
+
+**Çıkmayan fiziksel öngörüler:** ölçülen `Ω_DM`, `Ω_DE`, `w0`, `wa`, `S8` veya gözlenen merceklenme açısının Kasa 1 mikrotransferinden ilk ilkelerle türetilmesi. Bunlar için `T_{μν,C}^{ren}[state,g]`, alanın gerçek iç/dış kuplajı, uzaysal perturbasyonlar, tam kaynak normalizasyonu, fiziksel vakum koşulları ve UV-tutarlılığı gereklidir. Tam kuantum kütleçekimi kısıt cebri ve bütün enerjilerde graviton S-matrisi burada çözümlenmiş değildir.
+
+**Ana bağlam:** `H_Ω → Φ_Ω ↔ g_{μν} → GR+QFT`. Görünmez C sektörünün doğrudan gravitasyonel izi ile Omnium aracılığıyla ortaya çıkan **ilave** geometri etkisi ayrılmalıdır.
+
+## Yeniden üretilebilirlik
+
+- `UST_MASTER17_KASA1_C_OMNIUM_METRIK_DOGRULAMA.py` — doğrudan çalıştırılabilir Python / NumPy / SciPy.
+- `UST_MASTER17_C_KASA1_METRIK_SAYISAL_SONUCLAR_2026-11-24.json` — bütün matrisler, örnek durumlar, FLRW sonuçları, karşılaştırmalar.
+- `UST_MASTER17_C_OMNIUM_FLRW_ZAMAN_SERILERI_2026-11-24.csv` — ξ açık/kapalı ve iki başlangıç genliğiyle 0..τ1 çözümleri.
+
+**Kaynak:** Planck Collaboration, *Planck 2018 results. VI. Cosmological parameters*, https://arxiv.org/abs/1807.06209 . Diğer tüm sabitler ve model seçimleri önceki UST çalışmaları içindeki tanımlardan alınmıştır; dış gözlemle doğrulanmış fizik yasası olarak sunulmaz.

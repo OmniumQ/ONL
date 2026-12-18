@@ -1,0 +1,10 @@
+İşlem,Klasik,ONL,OMNL,OONL,ONNL+
+ln(0),reel tanımsız,log(ε),log(2*ε),reel tanımsız,log(ε^2)
+ln(1),0,log(ε + 1),log(2*ε + 1),log(1 - ε),log(ε^2 + 1)
+ln(2),log(2),log(ε + 2),log(2*ε + 2),log(2 - ε),log(ε^2 + 2)
+log2(8),3,log(ε + 8)/log(2),log(2*ε + 8)/log(2),log(8 - ε)/log(2),log(ε^2 + 8)/log(2)
+log10(100),2,log(ε + 100)/log(10),log(2*ε + 100)/log(10),log(100 - ε)/log(10),log(ε^2 + 100)/log(10)
+ln(-1),reel tanımsız,reel tanımsız,reel tanımsız,reel tanımsız,reel tanımsız
+"Log(0), karmaşık ana değer",tanımsız,log(ε),log(2*ε),log(ε) + I*pi,log(ε^2)
+"Log(-1), karmaşık ana değer",I*pi,log(1 - ε) + I*pi,log(1 - 2*ε) + I*pi,log(ε + 1) + I*pi,log(1 - ε^2) + I*pi
+lim ln(S(0)),-∞,-∞,-∞,reel tanımsız,-∞

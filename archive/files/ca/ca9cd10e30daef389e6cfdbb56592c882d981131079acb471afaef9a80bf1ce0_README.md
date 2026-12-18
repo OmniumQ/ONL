@@ -1,0 +1,13 @@
+# Deney 10 — ONL Algorithms / R0
+Tarih: 7 Aralık 2026. Durum: AÇIK. Deney 1–9 ve UST kapalı.
+Kaynak: ONL-UCM-ADD-20261207-01. R1 klasik algoritma arşivi yalnız referans.
+
+## Kurucu aday
+Tek ortak kaynak etiketi Omega0. Sonlu veri p(t)=a+bt+dt², koşul c. D(Omega0,p,c)=(p(c),p'(c),d), yani p(c+epsilon) mod epsilon³. Kaynak etiketi veriyi ücretsiz üretmez. ONL-NULL: skaler katsayı sıfır iken içsel katsayıların sıfır olması zorunlu değildir. Sıralama farkı D_j-D_i üzerinden ilk sıfır olmayan katsayının işaretine göre; tüm katsayılar eşitse özgün indeks. Bu, bilinen sözlük sırası ve kesilmiş jet cebiri üzerinde kurulan aday ONL algoritmasıdır; özgünlük iddiası yoktur. Nilpotent cebirin sıralı cisim olduğu iddia edilmez.
+Rank_i = i dışında i'nin önünde gelen kayıtların sayısı; ONL-SIM ile rank 0..n-1, sıra rank+1. Sıkı toplam sıra nedeniyle rank benzersizdir ve rank yerleştirme doğru sıralama verir. ONL-AS ilk belirleyici katsayıdan sonra karşılaştırmayı durdurur; jetler bu prototipte baştan hesaplanır. Karmaşıklık O(n²) karşılaştırma ve O(n) kayıt/depolama (sabit mertebe, birim maliyetli aritmetik). Bit maliyeti ayrıca gerekir. Skaler eşitlikte klasik kararlı sıra değişebilir: farklı hedef. Aynı sözlük hedefiyle karşılaştırma zorunludur.
+
+## Denetim
+`python experiment.py` ile sonuçlar tekrar üretilebilir. 5 polinom türü, uzunluk 0..5, üç koşul; 11718 tam tarama, 106200 ikili karşılaştırma, 75 kesilmiş çarpım denetimi. Python sorted yalnız bağımsız referans ve doğrulama için; aday algoritma ikili rank yerleştirmedir. Çıktı skaler sırası, kaynak çoklu kümesi ve tam anahtar sırası denetlenir. 7302 durumda skaler-kararlı sıra farklıdır; bu hızlanma veya hata düzeltme kanıtı değildir. 106200 birinci, 55224 ikinci, 24072 üçüncü katsayı incelemesi. Tam 3 katsayı taramasına göre 133104 inceleme yapılmadı; standart kısa devreli sözlük karşılaştırmasına üstünlük gösterilmedi.
+
+## Sınırlar / R0 durumu
+Dinamik kaynak operatörü sonlu polinom modeline özgü. Doğrusal fark ve sıralama, koşullu doğrusal olmayan polinom ve kesilmiş çarpım, NULL, SIM, AS, P/N uygulanır. Çarpım ayrı cebir denetimidir; sıralama çekirdeğinin zorunlu adımı değildir. Denge: karşılaştırma farkının izdüşümü sıfır iken içsel fark korunabilir; çıktı kaynak çoklu kümesi korunum denetimi yapılır; fiziksel S yasası türetilmez. Boole kararları uygulanır, bağımsız alternatif Boole cebiri geliştirilmez. Geometri, topoloji, kuantum, değişmeli olmayan cebir ve kalan 44 yöntem henüz sıralama çekirdeğine uygulanmadı. Performans ölçümü, donanım deneyi, özgünlük taraması yapılmadı. Her yöntem gerçekten uygulanınca ayrı kaydedilecektir. R0 açılış ve sınırlı prototip; tamamlanmış algoritma değil.

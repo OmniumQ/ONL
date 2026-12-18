@@ -1,0 +1,2 @@
+N,NTT_modulus,transform_length,matched_coefficients,even_numbers,zero_pairs,max_pairs,elapsed_seconds
+1000000,998244353,2097152,2097152,499999,0,15594,1.7486139310003637

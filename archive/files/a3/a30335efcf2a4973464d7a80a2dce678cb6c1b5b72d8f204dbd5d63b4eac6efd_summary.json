@@ -1,0 +1,161 @@
+{
+  "seed": 20261206,
+  "instances": 180,
+  "checks": 4892,
+  "failed": [
+    {
+      "group": "structured Hamiltonian gap",
+      "case": "(6, np.float64(1.0))",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "group": "structured Hamiltonian gap",
+      "case": "(8, np.float64(1.0))",
+      "passed": false,
+      "detail": ""
+    },
+    {
+      "group": "structured Hamiltonian gap",
+      "case": "(10, np.float64(1.0))",
+      "passed": false,
+      "detail": ""
+    }
+  ],
+  "counts": {
+    "classical truth": 72,
+    "adaptive DPLL": 180,
+    "Boolean Fourier degree": 180,
+    "Parseval": 180,
+    "spectral projector": 180,
+    "CRT count reconstruction": 180,
+    "Gibbs normalization": 540,
+    "Gibbs entropy": 540,
+    "Grover state vector": 72,
+    "R9 rational jet": 180,
+    "jet counterexample": 14,
+    "Boolean R9 lift": 34,
+    "moment obstruction": 65,
+    "structured Hamiltonian gap": 84,
+    "prime counts": 4,
+    "hidden prime factor": 5,
+    "prime clause encoding": 2304,
+    "Tseitin parity": 5,
+    "Ramsey": 2,
+    "Mantel": 2,
+    "permanent Ryser": 24,
+    "CA polynomial": 8,
+    "Bell reduced state": 1,
+    "complex roots unity filter": 36
+  },
+  "jet_unsat": "1",
+  "jet_sat": "-8*x0*x1*x2 + 4*x0*x1 + 4*x0*x2 - 2*x0 + 4*x1*x2 - 2*x1 - 2*x2 + 2",
+  "jet_difference": "-(2*x0 - 1)*(2*x1 - 1)*(2*x2 - 1)",
+  "phases": [
+    {
+      "n": 6,
+      "alpha": 3.0,
+      "sat": 12,
+      "samples": 12,
+      "mean_models": 6.0
+    },
+    {
+      "n": 6,
+      "alpha": 4.26,
+      "sat": 10,
+      "samples": 12,
+      "mean_models": 2.0
+    },
+    {
+      "n": 6,
+      "alpha": 5.5,
+      "sat": 4,
+      "samples": 12,
+      "mean_models": 0.5833333333333334
+    },
+    {
+      "n": 8,
+      "alpha": 3.0,
+      "sat": 12,
+      "samples": 12,
+      "mean_models": 10.166666666666666
+    },
+    {
+      "n": 8,
+      "alpha": 4.26,
+      "sat": 8,
+      "samples": 12,
+      "mean_models": 2.0
+    },
+    {
+      "n": 8,
+      "alpha": 5.5,
+      "sat": 4,
+      "samples": 12,
+      "mean_models": 0.4166666666666667
+    },
+    {
+      "n": 10,
+      "alpha": 3.0,
+      "sat": 12,
+      "samples": 12,
+      "mean_models": 20.916666666666668
+    },
+    {
+      "n": 10,
+      "alpha": 4.26,
+      "sat": 11,
+      "samples": 12,
+      "mean_models": 4.333333333333333
+    },
+    {
+      "n": 10,
+      "alpha": 5.5,
+      "sat": 4,
+      "samples": 12,
+      "mean_models": 1.0833333333333333
+    },
+    {
+      "n": 12,
+      "alpha": 3.0,
+      "sat": 12,
+      "samples": 12,
+      "mean_models": 35.166666666666664
+    },
+    {
+      "n": 12,
+      "alpha": 4.26,
+      "sat": 6,
+      "samples": 12,
+      "mean_models": 1.5833333333333333
+    },
+    {
+      "n": 12,
+      "alpha": 5.5,
+      "sat": 3,
+      "samples": 12,
+      "mean_models": 0.4166666666666667
+    },
+    {
+      "n": 14,
+      "alpha": 3.0,
+      "sat": 12,
+      "samples": 12,
+      "mean_models": 92.08333333333333
+    },
+    {
+      "n": 14,
+      "alpha": 4.26,
+      "sat": 9,
+      "samples": 12,
+      "mean_models": 6.166666666666667
+    },
+    {
+      "n": 14,
+      "alpha": 5.5,
+      "sat": 4,
+      "samples": 12,
+      "mean_models": 0.4166666666666667
+    }
+  ]
+}

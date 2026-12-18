@@ -1,0 +1,239 @@
+{
+  "cases": 30,
+  "resolved": 28,
+  "ieee_nan": 23,
+  "ieee_nan_resolved": 22,
+  "ieee_nan_finite_projection": 18,
+  "ieee_nan_infinite_projection": 4,
+  "monomial_checks": 242,
+  "exponent_patterns": {
+    "*_infinite": 55,
+    "/_finite_nonzero": 11,
+    "/_infinite": 55,
+    "*_finite_nonzero": 11,
+    "/_directed_zero": 55,
+    "*_directed_zero": 55
+  },
+  "recover_offsets": [
+    {
+      "hidden_offset": -7,
+      "ieee_project_then_subtract": "nan",
+      "source_subtract_then_project": "-7"
+    },
+    {
+      "hidden_offset": -2,
+      "ieee_project_then_subtract": "nan",
+      "source_subtract_then_project": "-2"
+    },
+    {
+      "hidden_offset": 0,
+      "ieee_project_then_subtract": "nan",
+      "source_subtract_then_project": "0"
+    },
+    {
+      "hidden_offset": 2,
+      "ieee_project_then_subtract": "nan",
+      "source_subtract_then_project": "2"
+    },
+    {
+      "hidden_offset": 7,
+      "ieee_project_then_subtract": "nan",
+      "source_subtract_then_project": "7"
+    },
+    {
+      "hidden_offset": 100,
+      "ieee_project_then_subtract": "nan",
+      "source_subtract_then_project": "100"
+    }
+  ],
+  "different_source_alignment": "ALIGNMENT_REQUIRED",
+  "direction_paths": [
+    {
+      "direction": [
+        1,
+        0
+      ],
+      "ieee": "nan",
+      "source": "1"
+    },
+    {
+      "direction": [
+        0,
+        1
+      ],
+      "ieee": "nan",
+      "source": "-1"
+    },
+    {
+      "direction": [
+        1,
+        1
+      ],
+      "ieee": "nan",
+      "source": "0"
+    },
+    {
+      "direction": [
+        3,
+        4
+      ],
+      "ieee": "nan",
+      "source": "-7/25"
+    },
+    {
+      "direction": [
+        4,
+        3
+      ],
+      "ieee": "nan",
+      "source": "7/25"
+    },
+    {
+      "direction": [
+        1,
+        -1
+      ],
+      "ieee": "nan",
+      "source": "0"
+    }
+  ],
+  "geometry_candidate": [
+    {
+      "model": "OMNL upper",
+      "direction": [
+        0,
+        1
+      ],
+      "ieee": "nan",
+      "source": "1"
+    },
+    {
+      "model": "OONL axial",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "ieee": "nan",
+      "source": "1"
+    },
+    {
+      "model": "OONL diagonal",
+      "direction": [
+        1,
+        1,
+        1
+      ],
+      "ieee": "nan",
+      "source": "2/3"
+    },
+    {
+      "model": "ONNL+ candidate 4D",
+      "direction": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "ieee": "nan",
+      "source": "1/2"
+    },
+    {
+      "model": "ONNL+ candidate extra axis",
+      "direction": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "ieee": "nan",
+      "source": "0"
+    }
+  ],
+  "finite_scale_stress": [
+    {
+      "k": 1,
+      "fp64_raw": "-0.28000000000000014",
+      "fp64_stable": "-0.2800000000000001",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 10,
+      "fp64_raw": "-0.28",
+      "fp64_stable": "-0.28",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 100,
+      "fp64_raw": "-0.27999999999999997",
+      "fp64_stable": "-0.28",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 150,
+      "fp64_raw": "-0.2799999999999999",
+      "fp64_stable": "-0.28",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 160,
+      "fp64_raw": "-0.28",
+      "fp64_stable": "-0.28",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 162,
+      "fp64_raw": "-0.2",
+      "fp64_stable": "-0.28",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 170,
+      "fp64_raw": "nan",
+      "fp64_stable": "-0.28",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 200,
+      "fp64_raw": "nan",
+      "fp64_stable": "-0.28",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 300,
+      "fp64_raw": "nan",
+      "fp64_stable": "-0.28",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 309,
+      "fp64_raw": "nan",
+      "fp64_stable": "-0.2799999999999992",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 320,
+      "fp64_raw": "nan",
+      "fp64_stable": "-0.28",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    },
+    {
+      "k": 324,
+      "fp64_raw": "nan",
+      "fp64_stable": "0.0",
+      "source_exact": "-7/25",
+      "source_float": -0.28
+    }
+  ]
+}

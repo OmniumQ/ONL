@@ -1,0 +1,17 @@
+{
+  "chain_infinite_max_error": 7.233796894823286e-16,
+  "chain_min_sink": -1.2656542480726785e-14,
+  "qec_full_enum_max_error": 7.605027718682322e-15,
+  "qec_trace_max_error": 7.924771949774367e-12,
+  "qec_min_probability": 1.9455829305364825e-08,
+  "generator_column_sum_error": 9.947598300641403e-14,
+  "thermal_balance_max_error": 7.105427357601002e-15,
+  "SIM_reference_error": 1.1102230246251565e-16,
+  "AR_derivative_error": 4.796383845651064e-10,
+  "OMNL_Walsh_recovery_error": 1.0408340855860843e-17,
+  "chain_rows": 6321,
+  "qec_rows": 400,
+  "thermal_rows": 24,
+  "gate_rows": 40,
+  "gate_memory_consistency_max_error": 2.7677860003905153e-13
+}

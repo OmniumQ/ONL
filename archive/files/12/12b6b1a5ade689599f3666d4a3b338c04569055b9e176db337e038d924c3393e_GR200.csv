@@ -1,0 +1,201 @@
+﻿no,grup,konu,denklem,referans,onl,yontem,sinir
+1,01 Özel görelilik ve ultrarelativistik limit,Lorentz faktörü,gamma,1.666666666666667,1.6666666666666665,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+2,01 Özel görelilik ve ultrarelativistik limit,Hız farkı,1-beta,0.19999999999999996,0.2,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+3,01 Özel görelilik ve ultrarelativistik limit,Enerji,m gamma,3.333333333333334,3.333333333333333,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+4,01 Özel görelilik ve ultrarelativistik limit,Momentum,m gamma beta,2.6666666666666674,2.6666666666666665,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+5,01 Özel görelilik ve ultrarelativistik limit,Kinetik enerji,m(gamma-1),1.333333333333334,1.3333333333333333,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+6,01 Özel görelilik ve ultrarelativistik limit,Kütle kabuğu,E²-p²,3.999999999999999,4.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+7,01 Özel görelilik ve ultrarelativistik limit,Öz zaman,dt/gamma,0.5999999999999999,0.6000000000000001,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+8,01 Özel görelilik ve ultrarelativistik limit,Uzunluk büzülmesi,L/gamma,0.5999999999999999,0.6000000000000001,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+9,01 Özel görelilik ve ultrarelativistik limit,Rapidite,atanh(beta),1.0986122886681098,1.0986122886681098,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+10,01 Özel görelilik ve ultrarelativistik limit,Doppler mavi,sqrt((1+b)/(1-b)),3.0000000000000004,3.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+11,01 Özel görelilik ve ultrarelativistik limit,Doppler kırmızı,sqrt((1-b)/(1+b)),0.33333333333333326,0.33333333333333337,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+12,01 Özel görelilik ve ultrarelativistik limit,Hız bileşimi,(b+v)/(1+bv),0.8870967741935485,0.8870967741935484,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+13,01 Özel görelilik ve ultrarelativistik limit,Işık konisi,gamma(1-beta),0.3333333333333333,0.33333333333333337,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+14,01 Özel görelilik ve ultrarelativistik limit,Dört hız normu,-gamma²+gamma² beta²,-0.9999999999999998,-1,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+15,01 Özel görelilik ve ultrarelativistik limit,Dört momentum zaman bileşeni,E/c,3.333333333333334,3.333333333333333,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+16,01 Özel görelilik ve ultrarelativistik limit,Sabit enerji kütle ailesi,m/E=1/gamma,0.5999999999999999,0.6000000000000001,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+17,01 Özel görelilik ve ultrarelativistik limit,Sabit enerji momentum oranı,p/E,0.8,0.8,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+18,01 Özel görelilik ve ultrarelativistik limit,Null limit farkı,E-p,0.6666666666666665,0.6666666666666667,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+19,01 Özel görelilik ve ultrarelativistik limit,Boyuna ivme a=F/(m gamma³),1/gamma³,0.2159999999999999,0.21600000000000003,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+20,01 Özel görelilik ve ultrarelativistik limit,Enine ivme a=F/(m gamma),1/gamma,0.5999999999999999,0.6000000000000001,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+21,02 Diferansiyel geometri ve tensörler,Jakobiyen,det J,t**2 + 1,t**2 + 1,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+22,02 Diferansiyel geometri ve tensörler,Metrik pullback,g=JᵀηJ,"Matrix([[0, 0], [0, 0]])","Matrix([[0, 0], [0, 0]])",özdeşlik,Seçilen örnek; genel teorem ispatı değil
+23,02 Diferansiyel geometri ve tensörler,Metrik determinantı,det g=-(det J)^2,-(t**2 + 1)**2,-(t**2 + 1)**2,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+24,02 Diferansiyel geometri ve tensörler,Metrik tersi,g g^-1=I,"Matrix([[1, 0], [0, 1]])","Matrix([[1, 0], [0, 1]])",özdeşlik,Seçilen örnek; genel teorem ispatı değil
+25,02 Diferansiyel geometri ve tensörler,Levi-Civita tt,Gamma^u_tt,(2*u + 2)/(t**2 + 1),2*(u + 1)/(t**2 + 1),özdeşlik,Seçilen örnek; genel teorem ispatı değil
+26,02 Diferansiyel geometri ve tensörler,Levi-Civita tu,Gamma^u_tu,2*t/(t**2 + 1),2*t/(t**2 + 1),özdeşlik,Seçilen örnek; genel teorem ispatı değil
+27,02 Diferansiyel geometri ve tensörler,Torsiyon,Gamma^i_jk-Gamma^i_kj,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+28,02 Diferansiyel geometri ve tensörler,Riemann tensörü,R^i_jkl,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+29,02 Diferansiyel geometri ve tensörler,Ricci tensörü,R_jl=R^i_jil,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+30,02 Diferansiyel geometri ve tensörler,Metrik uyumu,nabla g,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+31,02 Diferansiyel geometri ve tensörler,Hacim formu,sqrt(-det g),t**2 + 1,t**2 + 1,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+32,02 Diferansiyel geometri ve tensörler,Tanjant normu,"g(u,u)",-1,-1,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+33,02 Diferansiyel geometri ve tensörler,Dış cebir,det J (dx wedge dy),t**2 + 1,t**2 + 1,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+34,02 Diferansiyel geometri ve tensörler,Metrik imzası,det<0,True,True,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+35,02 Diferansiyel geometri ve tensörler,Küre Gauss eğriliği,"-f""/f for f=sin theta",1,1,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+36,02 Diferansiyel geometri ve tensörler,Küre Ricci skaleri,2K,2,2,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+37,02 Diferansiyel geometri ve tensörler,Gauss-Bonnet S²,integral K dA,4*pi,4*pi,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+38,02 Diferansiyel geometri ve tensörler,Küre hacmi,area,4*pi,4*pi,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+39,02 Diferansiyel geometri ve tensörler,Killing normu,g_phi phi at equator,1,1,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+40,02 Diferansiyel geometri ve tensörler,Küre paralel taşıma holonomisi,solid angle latitude pi/3,pi,pi,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+41,03 Schwarzschild ve yörüngeler,Vakum Ricci tt,f r derivative identity,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+42,03 Schwarzschild ve yörüngeler,Vakum Ricci angular,1-f-rfprime,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+43,03 Schwarzschild ve yörüngeler,Ricci skaler,-fpp-4fp/r+2(1-f)/r²,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+44,03 Schwarzschild ve yörüngeler,Kretschmann,fpp²+4(fp/r)²+4((1-f)/r²)²,48*M**2/r**6,48*M**2/r**6,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+45,03 Schwarzschild ve yörüngeler,Schwarzschild ufku,f(2M),0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+46,03 Schwarzschild ve yörüngeler,Ufuk Kretschmann,K(2M),3/(4*M**4),3/(4*M**4),özdeşlik,Seçilen örnek; genel teorem ispatı değil
+47,03 Schwarzschild ve yörüngeler,Merkez tekilliği,r->0 K,oo,oo,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+48,03 Schwarzschild ve yörüngeler,Eddington-Finkelstein determinant,det 2x2,-1,-1,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+49,03 Schwarzschild ve yörüngeler,Foton küresi,d(f/r²)/dr=0,3*M,3*M,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+50,03 Schwarzschild ve yörüngeler,Kritik etki parametresi,r_ph/sqrt(f_ph),3*sqrt(3)*M,3*sqrt(3)*M,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+51,03 Schwarzschild ve yörüngeler,ISCO,d L²/dr=0,6*M,6*M,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+52,03 Schwarzschild ve yörüngeler,ISCO enerji,E/m,2*sqrt(2)/3,2*sqrt(2)/3,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+53,03 Schwarzschild ve yörüngeler,ISCO açısal momentum,L²,12*M**2,12*M**2,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+54,03 Schwarzschild ve yörüngeler,Kepler açısal frekans,Omega²=M/r³,M/r**3,M/r**3,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+55,03 Schwarzschild ve yörüngeler,Yüzey kütleçekimi,fprime/2,1/(4*M),1/(4*M),özdeşlik,Seçilen örnek; genel teorem ispatı değil
+56,03 Schwarzschild ve yörüngeler,Ufuk alanı,4pi r_h²,16*pi*M**2,16*pi*M**2,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+57,03 Schwarzschild ve yörüngeler,Hawking sıcaklık formülü,kappa/(2pi),1/(8*pi*M),1/(8*pi*M),özdeşlik,Seçilen örnek; genel teorem ispatı değil
+58,03 Schwarzschild ve yörüngeler,BH entropi formülü,A/4,4*pi*M**2,4*pi*M**2,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+59,03 Schwarzschild ve yörüngeler,Tortoise türevi,dr*/dr=1/f,1/(-2*M/r + 1),r/(-2*M + r),özdeşlik,Seçilen örnek; genel teorem ispatı değil
+60,03 Schwarzschild ve yörüngeler,Statik kırmızıya kayma,E_local/E_inf at r=8M,2*sqrt(3)/3,2*sqrt(3)/3,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+61,04 Dönen ve yüklü kara delikler,Kerr dış ufuk,r+ sum/product,1.5999999999999999,1.6,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+62,04 Dönen ve yüklü kara delikler,Kerr iç ufuk,r- stable product,0.40000000000000013,0.40000000000000013,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+63,04 Dönen ve yüklü kara delikler,Kerr horizon polynomial,Delta(r+),0,0.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+64,04 Dönen ve yüklü kara delikler,Kerr ufuk çarpımı,r+r-=a²,0.6400000000000001,0.6400000000000001,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+65,04 Dönen ve yüklü kara delikler,Kerr ergosfer ekvator,r_ergo=2M,2,2.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+66,04 Dönen ve yüklü kara delikler,Kerr polar ergosfer,r_ergo(theta=0),1.5999999999999999,1.5999999999999999,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+67,04 Dönen ve yüklü kara delikler,Kerr alanı,4pi(r+²+a²),40.21238596594935,40.21238596594935,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+68,04 Dönen ve yüklü kara delikler,Kerr açısal hız,a/(r+²+a²),0.25000000000000006,0.25000000000000006,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+69,04 Dönen ve yüklü kara delikler,Kerr yüzey kütleçekimi,(r+-r-)/2(r+²+a²),0.18749999999999997,0.18749999999999997,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+70,04 Dönen ve yüklü kara delikler,Kerr sıcaklık,kappa/2pi,0.029841551829730372,0.02984155182973037,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+71,04 Dönen ve yüklü kara delikler,Kerr indirgenemez kütle,sqrt(A/16pi),0.8944271909999159,0.8944271909999159,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+72,04 Dönen ve yüklü kara delikler,Kerr Smarr,M=2TS+2Omega J,1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+73,04 Dönen ve yüklü kara delikler,Kerr ekstremal limit,"a=1-e, d/sqrt(e)",2.8284271247461903,2.828427124745483,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+74,04 Dönen ve yüklü kara delikler,RN dış ufuk,r+,1.8,1.8,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+75,04 Dönen ve yüklü kara delikler,RN iç ufuk,r-,0.19999999999999996,0.19999999999999998,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+76,04 Dönen ve yüklü kara delikler,RN ufuk denklemi,f(r+),0,-5.551115123125783e-17,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+77,04 Dönen ve yüklü kara delikler,RN elektrik potansiyeli,Phi=Q/r+,0.3333333333333333,0.3333333333333333,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+78,04 Dönen ve yüklü kara delikler,RN yüzey kütleçekimi,kappa,0.24691358024691357,0.24691358024691357,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+79,04 Dönen ve yüklü kara delikler,RN Smarr,M=2TS+Phi Q,1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+80,04 Dönen ve yüklü kara delikler,RN izsiz Maxwell,R=0,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+81,05 FLRW ve kozmoloji,Friedmann I,3H²=rho,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+82,05 FLRW ve kozmoloji,Friedmann II,dotH=-(rho+p)/2,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+83,05 FLRW ve kozmoloji,Süreklilik,a rho_prime+3(rho+p),0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+84,05 FLRW ve kozmoloji,Madde yoğunluğu,rho_m a³,9/10,9/10,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+85,05 FLRW ve kozmoloji,Vakum yoğunluğu,rho_Lambda,21/10,21/10,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+86,05 FLRW ve kozmoloji,Kozmolojik redshift,a=1/(1+z),0.6666666666666666,0.6666666666666666,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+87,05 FLRW ve kozmoloji,Hubble oranı z=.5,H/H0,1.3086252328302401,1.3086252328302401,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+88,05 FLRW ve kozmoloji,Kritik yoğunluk,rho_c=3H0²,3,3,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+89,05 FLRW ve kozmoloji,Omega_m,rho_m/rho today,0.3,0.3,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+90,05 FLRW ve kozmoloji,Omega_Lambda,rho_L/rho,0.7,0.7,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+91,05 FLRW ve kozmoloji,Deselerasyon,q=-1-dotH/H²,-0.55,-0.55,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+92,05 FLRW ve kozmoloji,İvme geçişi,z_acc,0.6710993116548616,0.6710993116548616,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+93,05 FLRW ve kozmoloji,Komoving mesafe,integral dz/E,0.44098433495394473,0.4409843349539449,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+94,05 FLRW ve kozmoloji,Işınım yoğunluğu,a^-4 at a=.5,16,16.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+95,05 FLRW ve kozmoloji,Madde yoğunluğu ölçek,a^-3 at a=.5,8,8.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+96,05 FLRW ve kozmoloji,de Sitter Ricci,12H² H=1,12,12,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+97,05 FLRW ve kozmoloji,Anti de Sitter Ricci,R=-12/L² L=2,-3,-3.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+98,05 FLRW ve kozmoloji,de Sitter ufuk,1/H,1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+99,05 FLRW ve kozmoloji,FLRW Ricci,6(dotH+2H²) at today,9.3,9.3,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+100,05 FLRW ve kozmoloji,Yaş LCDM,2 asinh(sqrt(OL/Om))/(3sqrt(OL)),0.964099381639469,0.964099381639469,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+101,"06 Jeodezikler, gözlemciler, zayıf alan",Statik gözlemci öz zaman,sqrt(f),0.8944271909999159,0.8944271909999159,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+102,"06 Jeodezikler, gözlemciler, zayıf alan",Serbest düşüş yerel hızı,sqrt(2M/r),0.4472135954999579,0.44721359549995787,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+103,"06 Jeodezikler, gözlemciler, zayıf alan",Serbest düşüş enerji,sqrt(f) gamma,1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+104,"06 Jeodezikler, gözlemciler, zayıf alan",Radial timelike dr/dtau,-sqrt(2M/r),-0.4472135954999579,-0.44721359549995787,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+105,"06 Jeodezikler, gözlemciler, zayıf alan",Radial null dr/dt,f,0.8,0.8,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+106,"06 Jeodezikler, gözlemciler, zayıf alan",Radial null d t/dr,1/f,1.25,1.25,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+107,"06 Jeodezikler, gözlemciler, zayıf alan",Dairesel yörünge yerel hızı,sqrt(M/(r-2M)),0.3535533905932738,0.3535533905932738,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+108,"06 Jeodezikler, gözlemciler, zayıf alan",Dairesel yörünge E,f/sqrt(1-3M/r),0.9561828874675149,0.9561828874675149,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+109,"06 Jeodezikler, gözlemciler, zayıf alan",Dairesel yörünge L,sqrt(Mr²/(r-3M)),3.779644730092272,3.779644730092272,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+110,"06 Jeodezikler, gözlemciler, zayıf alan",Epicycle radial frekans karesi,Omega²(1-6M/r),0.0004,0.0004,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+111,"06 Jeodezikler, gözlemciler, zayıf alan",Perihelion 1PN,6pi M/p p=100,0.18849555921538758,0.1884955592153876,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+112,"06 Jeodezikler, gözlemciler, zayıf alan",Işık sapması 1PN,4M/b b=100,0.04,0.04,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+113,"06 Jeodezikler, gözlemciler, zayıf alan",Shapiro gecikmesi 1PN,2M log(4r1r2/b²),11.982929094215963,11.982929094215963,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+114,"06 Jeodezikler, gözlemciler, zayıf alan",Newton potansiyeli,Phi=-M/r,-0.1,-0.1,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+115,"06 Jeodezikler, gözlemciler, zayıf alan",Newton ivmesi,-M/r²,-0.01,-0.01,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+116,"06 Jeodezikler, gözlemciler, zayıf alan",Newton vakum Laplace,Phi_pp+2Phi_p/r,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+117,"06 Jeodezikler, gözlemciler, zayıf alan",Gelgit radial,2M/r³,0.002,0.002,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+118,"06 Jeodezikler, gözlemciler, zayıf alan",Gelgit enine,-M/r³,-0.001,-0.001,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+119,"06 Jeodezikler, gözlemciler, zayıf alan",Gelgit iz,2M/r³-2M/r³,0,0.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+120,"06 Jeodezikler, gözlemciler, zayıf alan",Statik proper acceleration,M/(r² sqrt(f)),0.011180339887498949,0.011180339887498949,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+121,"07 Madde, enerji koşulları, kısıtlar",Perfect fluid T00,(rho+p)gamma²-p,1.675,1.675,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+122,"07 Madde, enerji koşulları, kısıtlar",Perfect fluid T01,(rho+p)gamma² v,1.125,1.125,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+123,"07 Madde, enerji koşulları, kısıtlar",Perfect fluid T11,(rho+p)gamma²v²+p,0.875,0.875,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+124,"07 Madde, enerji koşulları, kısıtlar",Perfect fluid trace,-rho+3p,-0.4,-0.4000000000000001,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+125,"07 Madde, enerji koşulları, kısıtlar",NEC perfect fluid,rho+p,1.2,1.2,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+126,"07 Madde, enerji koşulları, kısıtlar",WEC,rho>=0 and rho+p>=0,True,True,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+127,"07 Madde, enerji koşulları, kısıtlar",DEC,rho>=abs(p),True,True,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+128,"07 Madde, enerji koşulları, kısıtlar",SEC,rho+3p,1.6,1.6,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+129,"07 Madde, enerji koşulları, kısıtlar",Null dust trace,k²=0,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+130,"07 Madde, enerji koşulları, kısıtlar",Vacuum stress trace,-4rho,-4,-4,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+131,"07 Madde, enerji koşulları, kısıtlar",Raychaudhuri vacuum shearless,theta(t),-1.2,-1.2000000000004714,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+132,"07 Madde, enerji koşulları, kısıtlar",Focusing upper time,-3/theta0,3,3.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+133,"07 Madde, enerji koşulları, kısıtlar",ADM de Sitter Hamilton,R3+K²-KijKij=2rho,6,6,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+134,"07 Madde, enerji koşulları, kısıtlar",ADM homogeneous momentum,spatial derivative K,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+135,"07 Madde, enerji koşulları, kısıtlar",Kasner sum,sum p=1,1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+136,"07 Madde, enerji koşulları, kısıtlar",Kasner square sum,sum p²=1,1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+137,"07 Madde, enerji koşulları, kısıtlar",Bianchi I shear,sigma²=1/2 sum(Hi-H)^2 t=1,0.3333333333333333,0.33333333333333337,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+138,"07 Madde, enerji koşulları, kısıtlar",Massless isotropic pressure,p=rho/3,0.3333333333333333,0.3333333333333333,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+139,"07 Madde, enerji koşulları, kısıtlar",Anisotropic stress norm,||uuT-I/3||F,0.816496580927726,0.816496580927726,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+140,"07 Madde, enerji koşulları, kısıtlar",Scalar field w kinetic only,(K-V)/(K+V),1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+141,08 Kütleçekim dalgaları ve hızlı limit,pp-wave Ricci uu,-1/2 Laplacian H,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+142,08 Kütleçekim dalgaları ve hızlı limit,pp-wave Ruxux,-H_xx/2,-cos(U),-cos(U),özdeşlik,Seçilen örnek; genel teorem ispatı değil
+143,08 Kütleçekim dalgaları ve hızlı limit,pp-wave Ruyuy,-H_yy/2,cos(U),cos(U),özdeşlik,Seçilen örnek; genel teorem ispatı değil
+144,08 Kütleçekim dalgaları ve hızlı limit,pp-wave mixed,-H_xy/2,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+145,08 Kütleçekim dalgaları ve hızlı limit,pp-wave sourced Ricci,H=-(x²+y²)cos²u/2,cos(U)**2,cos(U)**2,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+146,08 Kütleçekim dalgaları ve hızlı limit,TT iz,hxx+hyy,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+147,08 Kütleçekim dalgaları ve hızlı limit,Lineer dalga denklemi,box cos(t-x),0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+148,08 Kütleçekim dalgaları ve hızlı limit,Dalga frekans dispersiyonu,omega²-k²,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+149,08 Kütleçekim dalgaları ve hızlı limit,Plus polarizasyon norm,eij eij,2,2.0000000000000004,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+150,08 Kütleçekim dalgaları ve hızlı limit,Cross polarizasyon norm,eij eij,2,2.0000000000000004,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+151,08 Kütleçekim dalgaları ve hızlı limit,Polarizasyon ortogonalliği,plus:cross,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+152,08 Kütleçekim dalgaları ve hızlı limit,Hızlı dalga türev kare,mean cos²,0.5,0.5,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+153,08 Kütleçekim dalgaları ve hızlı limit,İki harmonik türev kare,mean (sin u+.8 sin2u)^2,0.82,0.8200000000000002,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+154,08 Kütleçekim dalgaları ve hızlı limit,Frekans modülasyonu enerji,mean ((1+1.3cos u)cos(u+1.3sin u))²,0.8842272763,0.8842272763113499,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+155,08 Kütleçekim dalgaları ve hızlı limit,Quadrupole GW power circular,32/5 mu² M³/r^5,6.4e-05,6.4e-05,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+156,08 Kütleçekim dalgaları ve hızlı limit,Chirp frequency derivative leading,96/5 pi^(8/3) Mc^(5/3) f^(11/3),1.8866914842300973e-05,1.8866914842300976e-05,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+157,08 Kütleçekim dalgaları ve hızlı limit,GW strain distance,h~1/r; r doubles,0.5,0.5,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+158,08 Kütleçekim dalgaları ve hızlı limit,GW flux distance,flux~1/r²,0.25,0.25,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+159,08 Kütleçekim dalgaları ve hızlı limit,GW geometric rotation,spin-2 angle pi/4,0,6.123233995736766e-17,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+160,08 Kütleçekim dalgaları ve hızlı limit,GW null stress trace,k_mu k^mu,0,0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+161,09 Relativistik yıldızlar ve TOV,TOV kütle denklemi,mprime=4pi r²rho,0.09600000000000003,0.09600000000000003,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+162,09 Relativistik yıldızlar ve TOV,TOV hidrostatik,pprime,-0.0066497500955076975,-0.0066497500957485986,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+163,09 Relativistik yıldızlar ve TOV,Merkez basıncı,p_c/rho,0.17027121329158332,0.17027121329158332,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+164,09 Relativistik yıldızlar ve TOV,Yüzey basıncı,p(R),0,0.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+165,09 Relativistik yıldızlar ve TOV,Merkez kütlesi,m(0),0,0.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+166,09 Relativistik yıldızlar ve TOV,Toplam kütle,integral 4pi rho r²,0.2,0.20000000000000004,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+167,09 Relativistik yıldızlar ve TOV,Kompaktlık,2M/R,0.4,0.4,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+168,09 Relativistik yıldızlar ve TOV,Buchdahl limit,2M/R<8/9,True,True,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+169,09 Relativistik yıldızlar ve TOV,Merkez lapse,(3sqrt(1-C)-1)/2,0.6618950038622251,0.6618950038622251,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+170,09 Relativistik yıldızlar ve TOV,Yüzey lapse,sqrt(1-C),0.7745966692414834,0.7745966692414834,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+171,09 Relativistik yıldızlar ve TOV,Yüzey redshift,1/sqrt(1-C)-1,0.2909944487358056,0.2909944487358056,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+172,09 Relativistik yıldızlar ve TOV,İç Schwarzschild g_rr,1/(1-C r²),1.0683760683760684,1.0683760683760684,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+173,09 Relativistik yıldızlar ve TOV,Yüzey metrik eşleşmesi,g_tt exterior,-0.6,-0.6000000000000001,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+174,09 Relativistik yıldızlar ve TOV,Merkez regular g_rr,g_rr(0),1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+175,09 Relativistik yıldızlar ve TOV,Merkez basınç türevi,pprime(0),0,0.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+176,09 Relativistik yıldızlar ve TOV,Merkez Ricci scalar,8pi(rho-3p),0.5870236321503002,0.5870236321503001,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+177,09 Relativistik yıldızlar ve TOV,Merkez Weyl homogeneous,m/r³-4pi rho/3,0,-2.7755575615628914e-17,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+178,09 Relativistik yıldızlar ve TOV,Basınç monotonluğu,pprime<0,True,True,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+179,09 Relativistik yıldızlar ve TOV,TOV Newton limiti,p_c/rho~C/4,0.25,0.250000249985224,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+180,09 Relativistik yıldızlar ve TOV,Buchdahl basınç diverjansı,(8/9-C) p_c/rho -> 4/27,0.14814814814814814,0.14814814719060074,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+181,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Ufuk yakınında stabil lapse,1-1/(1+eps)=eps/(1+eps),9.99999999999999999999999999999e-31,9.99999999999999999999999999999e-31,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+182,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Kerr ekstremal stabil fark,sqrt(1-a²),1.4142135623730950488016887242093445e-15,1.4142135623730950488016887242093445e-15,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+183,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Kütle-hız stabil Lorentz,gamma,707106781186547.52440084436210502582,707106781186547.52440084436210502582,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+184,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Işık hızı rapidiye,eta,34.885349985190657914978487880994301,34.885349985190657914978487880994301,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+185,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Tensör baz dönüşümü,trace T invariant,5,5.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+186,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Operatör erken projeksiyon,P C B P-P C P B P,1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+187,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Kısıt projeksiyonu geri geçiş,P C (I-P) B P,1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+188,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Hiperbolik asal sembol örneği,eigenvalues +/-0.1,"[-0.1, 0.1]","[-0.1, 0.1]",özdeşlik,Seçilen örnek; genel teorem ispatı değil
+189,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Simetrikleştirici örneği,HA symmetric,0,0.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+190,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Evrim büyütme örneği,||exp(i A pi/(2eps))|| eps=.1,10,9.999999999999998,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+191,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Yönsel limit GR katsayı örneği,x² y/(x⁴+y²) at y=x²,0.5,0.49999999999999994,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+192,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Zayıf limit türev enerjisi,eps sin(t/eps),0.5,0.4999999999999995,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+193,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Çoklu ölçek harmonik ortalama,(mean 1/(2+sin))^-1,1.7320508075688772,1.7320508075688772,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+194,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Kovaryant skaler gradyan örneği,J^T gradient,"[2, 7]","[2.0, 7.0]",özdeşlik,Seçilen örnek; genel teorem ispatı değil
+195,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Metrik determinant dönüşümü,det J² det eta,-1,-1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+196,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Cauchy-Schwarz null enerji bound,||v||²,1,1.0,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+197,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Gauss quadrature FLRW integral,integral a² da,0.3333333333333333,0.33333333333333337,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+198,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Sonlu fark türevi f=1-2/r,fprime at r=2.1,0.4535147392290249,0.45351473924037927,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+199,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Hata sınırlı kaynak seçimi,upper<other lower,True,True,özdeşlik,Seçilen örnek; genel teorem ispatı değil
+200,"10 ONL limitleri, sayısal GR ve matematiksel denetim",Sonsuz boyut rezolvent tail,1/(1+(N+1)^2),9.801999607920016e-05,9.801999607920016e-05,özdeşlik,Seçilen örnek; genel teorem ispatı değil

@@ -1,0 +1,88 @@
+{
+  "cases": 804,
+  "regimes": {
+    "real": 421,
+    "critical": 1,
+    "complex": 382
+  },
+  "exact_algebra_failures": 0,
+  "max_constrained_residual": 2.7755575615628914e-17,
+  "examples": [
+    {
+      "beta": 4.0,
+      "s": 0.05,
+      "delta": 0.2,
+      "regime": "real",
+      "jet": 0.06,
+      "resource_a": 0.125,
+      "resource_b": -0.125,
+      "imag_abs": 0.0,
+      "u": 0.0,
+      "constrained_z": 0.06909830056250527,
+      "residual": 0.0,
+      "jet_residual": 0.0044
+    },
+    {
+      "beta": 4.0,
+      "s": 0.062,
+      "delta": 0.008,
+      "regime": "real",
+      "jet": 0.077376,
+      "resource_a": 0.125,
+      "resource_b": -0.125,
+      "imag_abs": 0.0,
+      "u": 0.0,
+      "constrained_z": 0.11381966011250105,
+      "residual": 0.0,
+      "jet_residual": 0.008572181504
+    },
+    {
+      "beta": 4.0,
+      "s": 0.063,
+      "delta": -0.008,
+      "regime": "complex",
+      "jet": 0.078876,
+      "resource_a": 0.125,
+      "resource_b": -0.125,
+      "imag_abs": 0.011180339887498949,
+      "u": 0.0005,
+      "constrained_z": 0.125,
+      "residual": 0.0,
+      "jet_residual": 0.009009693504
+    },
+    {
+      "beta": 4.0,
+      "s": 0.1,
+      "delta": -0.6,
+      "regime": "complex",
+      "jet": 0.14,
+      "resource_a": 0.125,
+      "resource_b": -0.125,
+      "imag_abs": 0.09682458365518543,
+      "u": 0.0375,
+      "constrained_z": 0.125,
+      "residual": 0.0,
+      "jet_residual": 0.0384
+    },
+    {
+      "beta": 4.0,
+      "s": 0.15,
+      "delta": -1.4,
+      "regime": "complex",
+      "jet": 0.24,
+      "resource_a": 0.125,
+      "resource_b": -0.125,
+      "imag_abs": 0.1479019945774904,
+      "u": 0.0875,
+      "constrained_z": 0.125,
+      "residual": 0.0,
+      "jet_residual": 0.1404
+    }
+  ],
+  "critical_exact": {
+    "beta": 4,
+    "s": 0.0625,
+    "z": 0.125,
+    "u": 0
+  }
+}

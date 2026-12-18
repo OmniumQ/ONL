@@ -1,0 +1,57 @@
+{
+  "ONL": {
+    "bijection_tests": 65536,
+    "conditional_inverse_tests": 131072
+  },
+  "OMNL": {
+    "bijection_tests": 65536,
+    "conditional_inverse_tests": 131072
+  },
+  "OONL": {
+    "bijection_tests": 65536,
+    "conditional_inverse_tests": 131072
+  },
+  "classical_projection": {
+    "checks": 262144,
+    "empty_fiber_prefix_states": 256
+  },
+  "prefix_counts": [
+    {
+      "n": 4,
+      "finite_support_prefix": 16,
+      "unrestricted_binary_prefix": 16,
+      "diagonal_check": true
+    },
+    {
+      "n": 8,
+      "finite_support_prefix": 256,
+      "unrestricted_binary_prefix": 256,
+      "diagonal_check": true
+    },
+    {
+      "n": 16,
+      "finite_support_prefix": 65536,
+      "unrestricted_binary_prefix": 65536,
+      "diagonal_check": true
+    },
+    {
+      "n": 32,
+      "finite_support_prefix": 4294967296,
+      "unrestricted_binary_prefix": 4294967296,
+      "diagonal_check": true
+    },
+    {
+      "n": 64,
+      "finite_support_prefix": 18446744073709551616,
+      "unrestricted_binary_prefix": 18446744073709551616,
+      "diagonal_check": true
+    },
+    {
+      "n": 128,
+      "finite_support_prefix": 340282366920938463463374607431768211456,
+      "unrestricted_binary_prefix": 340282366920938463463374607431768211456,
+      "diagonal_check": true
+    }
+  ],
+  "diagonal_checks": 4096
+}

@@ -1,0 +1,7 @@
+{
+  "jet_cases": 1760,
+  "max_error": 5.551115123125783e-16,
+  "quadratic_checks": 420,
+  "nonzero_jets": 440,
+  "coupling_determinant": 4
+}

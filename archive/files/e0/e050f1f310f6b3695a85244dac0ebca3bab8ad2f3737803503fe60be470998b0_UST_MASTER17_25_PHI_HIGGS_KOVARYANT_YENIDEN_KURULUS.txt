@@ -1,0 +1,176 @@
+# UST–MASTER17/25: Omnium, Higgs, dört Kasa, asal–φ geometrisi ve eşzamanlı GR–QFT köprüsü
+
+**Sürüm:** 24 Kasım 2026, koşullu araştırma modeli ve kaynak-denetimi.  
+**Bilimsel etiketler:** **P** = UST kurucu postülatı; **M** = seçilmiş matematiksel model; **K** = model içi kesin cebir veya yeniden hesaplanmış sayısal sonuç; **A** = açık fiziksel gerekçe/kanıt ihtiyacı; **R** = eski/iptal edilmiş ya da bilimsel olarak reddedilmiş iddia.
+
+## 0. Dosya incelemesinin gerçek kapsamı
+
+Kütüphane envanterinde **135 dosya**, bunların **127'si proje klasöründe**, kökte **7 PDF ve 1 görsel** bulunur. Klasörde 20 TXT, 22 JSON, 23 Python, 23 Markdown, 25 CSV, 13 ZIP ve bir Excel hesap dosyası vardır. Özellikle `UST_Constitution_v1_tex.pdf`, `UST_Core_Mathematics_tex.pdf`, 23 teknik MD raporu, 20 TXT dosyasının erişilebilir kapsamları, `ust.txt` ve `UST_360_MASTER17_SONUC.json`, `ust_mass_velocity.csv` ve çeşitli CSV/JSON çıktı özetleriyle karşılaştırıldı. Çok büyük `Yapıştırılan metin(8).txt` (14.968 satır), `(9).txt` (18.494 satır), erken dönem 3.768 satırlık TXT ve `(10).txt` (1.862 satır) dosyalarının tamamı satır satır yeniden bağımsız denetlenmiş **değildir**. Tüm Python dosyaları ham kütüphane baytlarından çalıştırılamadı; Library ham dosya materyalizasyonu izin vermedi. ZIP içindeki tüm girdiler ve PDF'lerin tüm sayfaları bu oturumda bağımsız taranmış değildir. Bu rapor, **tam kaynak taraması tamamlandı** iddiası taşımaz. Önceki kaynakların kendi envanter beyanları, bu oturumda bire bir yeniden doğrulanmış olarak gösterilmez.
+
+Buna karşın 23–24 Kasım tarihli kaynaklarda daha önce yapılan incelemelerden elde edilen matematiksel çekirdek ve bildirilen tutarsızlıklar korunmuş, **yeni** sekiz parametre-duyarlılık hesabı doğrudan çalıştırılmıştır. Sayısal veri dosyaları ve kod pakette bulunur.
+
+## 1. 25, 17, 4 ve 425: türdeş olmayan boyutların disiplinli kullanımı
+
+- **P:** 17 UST için ön kabuldür; `U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → T_Om → ΦΩ → GR+QFT → (w0,wa,S8) → CMB → BH → Four Cases → Cosmic Calendar → New Cycle` hiyerarşisi korunur.
+- **K (sayım):** 25 = 6 kuark çeşidi + 6 lepton çeşidi + (8 gluon + W+, W−, Z, foton) + bir fiziksel Higgs. Bu bir **sayım konvansiyonudur**. Kuark renkleri, antiparçacıklar, polarizasyonlar ve kuantum alan Fock uzayı bu 25 ile temsil edilmez.
+- **M:** `H17=C17`, düzgün halka `L17=2I−S−S†`, uniform Omnium `|O>=17^−1/2 Σ_j|j>`. `rank L17=16` ve `dim ker L17=1`.
+- **M, iki ayrı geometrik yorum:** (i) fiziksel 4D Lorentzian `M4` üzerinde 17 iç alan modu; (ii) 17D `M17=M4×K13` ve 4D kompaktlaşma. Birini diğerinin matematiksel ispatı saymak yanlış olur.
+- **M (yalnız soyut sayım):** `C17⊗C25=C425` sonlu etiket hesabı olarak kullanılabilir. Bu gerçek Standart Model QFT'yi veya 425D uzay-zamanı vermez. Bu çalışmanın sayısal integratörü **17 iç kuantum modu + klasik Higgs alan genliği + Omnium ve fazlar + FLRW geometri** kullanır; 25 Standart Model kuantum alanını çözmez.
+
+## 2. Ontolojik Omnium ile fiziksel alanları özdeş saymama
+
+**P:** Kaynak Sayı `U∞`/ONL ontolojik köken; `Ω0` 0. Element, kimyasal element değil, 17 yapısında ayrıcalıklı Omnium rolü. Ontolojik Omnium'un gerçek sayı değeri 0.4010 gibi bir sabitle eşitlenmesi erken kaynak tanımlarına aykırıdır.
+
+**M:** Temsil haritaları `J: Ω0 → |O>` ve `P_O:X_j(x)→Φ_O(x)=Σ_j o_jX_j(x)`; bunlar ontolojik çıkarım teoremleri değil, model haritalarıdır. Farklı fiziksel metrik yorumu `g_{μν}` üzerinden gerçekleştirilir. Skaler `Φ_O` ile altın oran `φ_g` kesinlikle farklıdır.
+
+## 3. Asal, bileşik, ikiz asal, gizli asal ve φ
+
+Asal kümesi 0–16 için `P={2,3,5,7,11,13}`; bileşik `C={4,6,8,9,10,12,14,15,16}`; **1 ne asal ne bileşiktir**. İkiz asal çiftleri 0–16 içinde `(3,5),(5,7),(11,13)`dir. Gizli asal, klasik matematikte bunlardan bağımsız, kabul edilmiş evrensel bir asal kategorisi **değildir**: UST bu kavramı kullanacaksa ölçülebilir ve tekrar üretilebilir tanımı gereklidir.
+
+Altın oran `φ_g=(1+√5)/2=1.618033988749895`; altın açı `360°/φ_g² = 137.50776405003785°`. Düzgün 17-halka aralığı `360°/17=21.1764705882353°`. 90° = 4.25 halkalık düğüm aralığı. Dolayısıyla bir 90° dönüşü **dört düğüm kaydırma** diye tanımlamak matematiksel hata olur. Fourier kesirli rotasyon `R_17(φ)=F17 diag(e^{−ikφ})F17†`, `k=−8,…,8`, üniterdir. Dört 90° işlemden sonra `(R17(π/2))⁴=I` uygun tam periyodik spektral temsilde sağlanır. Dört faz için `Z4`, 17 açısal mod için `Z17`: `lcm(4,17)=68` ve `Σ_{j=0}³Σ_{k=0}¹⁶exp[2πim(j/4+k/17)]=68` ancak `68|m` ise; aksi halde 0. Bu gerçek 68 fiziksel parçacık değildir.
+
+**Yeni duyarlılık ansatzı (M):** İç halka mesafesi `d=2..8` için, `S` bir-düğüm kaydırma olmak üzere
+
+`L_A=L17 + Σ_{d=2}^8 w_d [2I−S^d−(S†)^d]`
+
+`w_d = I_prime * 0.025/φ_g² + I_composite * 0.025/φ_g³ + I_twin * 0.025/φ_g⁴ + (0.008)(1+cos(2πd/φ_g²))`
+
+Bileşenlerin hangi kombinasyonu açılırsa o terimler eklenir; hiçbir sabit UST ilk-ilkelerinden türetilmediğinden **serbest örnek parametrelerdir**. Sayısal örnek, asal–φ geometrisinin dinamiği etkileyip etkilemediğine yönelik **duyarlılık** deneyidir. `L_A` yine simetrik pozitif yarı tanımlı; `L_A o=0`. 17 düzgün dağıtılmış düğümdeki eşlenik Fourier ikilileri korunur. Omnium modunun kalıcı sıfır-özdeğeri, fiziksel vakum enerji yoğunluğunun sıfır olduğunu ispatlamaz.
+
+## 4. İki vites ve çift kanalın Hamiltonyeni
+
+`a=N_b=(3−√3)/2−α/17=0.6335453401820732`, `b=C_cb=1−a=0.3664546598179268`, `Δ=2a−1=0.2670906803641464`, `T_Om=e^{−2πab}=0.23252913467554`, `κ1=πa=1.99034138643205`, `κ2=2κ1=3.98068277286410`. `T_Om²=0.0540697984729553`: geçiş **genliği ve olasılık aynı şey değildir**.
+
+Seçilmiş `q_δ(j)=√(2/17)cos(2πj/17−δ)`, `c_δ(j)=√(2/17)cos(4πj/17−2δ)` ve `o_j=1/√17` ile
+
+`A17(δ)= (a/T_Om)L_A + κ_v[b(|qδ><o|+h.c.) + a(|cδ><o|+h.c.)]`.
+
+`A17†=A17`, dolayısıyla `i ∂_sψ=A17ψ` bir-parçacıklı olasılık normunu korur. Her iki yönlü Q↔C geçişi Hermisyen Omnium ara moduyla sağlanır. `A17`'nin yönlenmiş iç-mod temsili ile fazı yalnızca tek bir kompleks bağa ekleyen eski model **aynı operatör değildir**; Berry fazı karşılaştırmalarında ayrı tutulmalıdır.
+
+Seçilmiş temel üçlü Hamiltonyen `K=[[0,b,0],[b,0,a],[0,a,0]]`, özdeğerleri `±√(a²+b²),0` olup ikinci mertebe Q↔C efektif matris elemanı `ab/E` içerir (`E≠0`). Tam 17 modun 3 modu üzerine Schur tümleyeni `H_eff(E)=PHP+PHQ(E−QHQ)^−1QHP` olup diğer modların etkisi modele göre korunmalıdır.
+
+## 5. Higgs portalının fiziksel olarak kabul edilebilir tanımı
+
+Standart Model Higgs çiftlisi `H` ve nötr UST skaler alanları `O,C,Q` için bir **gauge-invariant** etkin potansiyel adayında
+
+`V_portal=(λ_HO/2)(H†H)O²+(λ_HC/2)(H†H)C² + λ_QOC O Q C`
+
+bulunabilir. Son kübik terim ancak O,Q,C gerçekten gauge-singlet (ve ayrıca konulacak stabilite/Z2 simetrileri ile uyumlu) ise yazılabilir. Eğer C'yi stabil karanlık madde yapmak için `C→−C` Z2 simetrisi dayatılırsa `O Q C` terimi, Q veya O dönüşüm ataması verilmeden bu simetriyi bozar. Dolayısıyla **çift yönlü geçiş ve kararlı karanlık madde aynı anda açıklanmış sayılmaz**.
+
+Elektrozayıf kırılmadan sonra `H=(0,(v+h)/√2)` üniter gauge temsilinde Higgs portalı fiziksel h alanıyla üçlü etkileşimler üretir. `h` ile Omnium özdeş değildir. 125 GeV mertebesindeki Higgs kütlesi, sayısal mikro-zaman testinde kullanılan `m_h=1` *boyutsuz örnek parametresiyle* özdeş değildir.
+
+## 6. Omnium uzay-zaman dokusu ve C'nin kütleçekimi
+
+En az iki türevli kovaryant eylem adayı:
+
+`S4=∫d⁴x√−g { F(O)R/2 − (∇X)²/2 − |DH|² − V(X,H,δ,ϑ) − (∇δ)²/2 − (∇ϑ)²/2 + L_gauge + L_fermion }`
+
+`F(O)=Mbar_P²−ξ O²`, önceki örneklerde `ξ=8/51` seçilmiştir; bu değer fizik yasasından çıkmış değildir. `V` içinde yukarıdaki Higgs portalı, pozitif kütle matrisi ve 17:4 faz kilidi bulunabilir; bu son kilit `T_lock(1−cos(17δ−4ϑ))` da bir **seçilmiş ansatz**dır.
+
+Varyasyondan (uygun imza ve tanımlar altında):
+
+`F G_{μν}=T_{μν}^{matter+X+H+δ+ϑ}+∇_μ∇_νF−g_{μν}□F`.
+
+Burada **Kanal C'nin `X` içindeki `T_{μν}` katkısını ikinci kez ayrı ekleme!** Fiziksel karanlık madde kaynağı `P_C=|<C|ψ>|²` değildir; `ρ_C`, uygun normalize kuantum/kolektif alanın renormalize stres tensöründen gelmelidir. C kendi yoğunluğuyla geometriyi doğrudan eğebilir; Omnium portalı bunun üstüne ek bir metrik etkisidir.
+
+Kuantum geri etki için tek ortak 2PI/etkin eylem `Γ[g,\bar X,G_X,H,G_H,δ,ϑ,…]` kurularak `δΓ/δg=δΓ/δ\bar X=δΓ/δG_X=δΓ/δH=…=0` eşzamanlı çözülmelidir. Sadece `iψdot=H17ψ` normunu korumak, tam kuantum kütleçekim ispatı veya renormalize `⟨T_{μν}⟩` hesabı değildir.
+
+## 7. Mikro–makro zaman, dört Kasa ve açısal 360° çevrim
+
+Önceki teknik raporlarda `τ1=t_P/T_Om=2.31852537856071×10⁻⁴³ s`, `τ2=0.6 s` ve `τ2/τ1=2.58785177×10⁴²` kullanılmıştır. Diğer bir raporda 60 sözlük salisesinin **1 saniye** olduğu vurgulanır ve eski kaynak `T32≈0.63354534 s` tanımıyla ayrıca fark bulunur. Dolayısıyla tek kesin UST makro tıkı geçmiş kaynaklardan doğrudan çıkarılamaz: **0.6 s, 1 s ve T32 seçenekleri kayıtlı tutulur; bu sayısal testte yalnız boyutsuz Kasa1 zamanı kullanılır**.
+
+Dört faz `NEFİ→RA→GÖK→Nİ` için ideal saat dönüşümü `U4|j>=|j+1 mod4>`, `U4⁴=I`; bu, gerçek Q/C döngü evriminin zorunlu olarak özdeşlik olmasını gerektirmez. 90°'lik kaydırmaların durum-bağımlı olmaları durumunda bir `δ(t,x)` alanı ve zaman sıralı `T exp(-i∫H(t)dt)` kullanılmalıdır. `κ2/κ1=2`, fakat bu tek başına `δ2=2δ1` demek değildir; özellikle kontrolün ve metrik geri etkinin varlığında.
+
+Makro Kuramoto/Adler sınama denklemi `dδ/du=πΔ−2T_Om sinδ`. Burada `A=0.8390901192743`, `B=0.4650582693511`, `A>B` ve çevrim `Tδ=2π/√(A²−B²)=8.9962615068` **tık**; tık `0.6 s` seçilirse `5.397756904 s`. Bu sürülen denklemi, tek ve kapalı muhafazakâr eylemden otomatik çıkmış bir Euler–Lagrange yasası değildir. Eylemdeki faz `δ` ile makro Adler fazı ancak açık bir çok-ölçekli coarse-graining altında karşılaştırılmalıdır.
+
+Dört Kasa ayrı gözlemci/saat sınıflarıdır: Kasa1 mikro, Kasa2 sezyum/bizim ölçümler, Kasa3 makro gözlemci öz-zamanı, Kasa4 kozmolojik referans/döngü kaydı. Hız ve gravitasyonel öz-zaman genel olarak `dτ/dt=√(N²−γ_ij(dx^i/dt)(dx^j/dt)/c²)` bağıntısını sağlar. Özel görelilik sınırında `γ=1/√(1−v²/c²)`, `E=γm0c²`; **durgun kütle artmaz**. Kaynaklarda eski `relativistic mass` kullanılan tablolar yalnız `E/c²` tanımına göredir.
+
+## 8. Sayısal deneyin tam tanımı: Omnium–Higgs–C–FLRW hepsi aynı kısıtta
+
+**Yeni, açıkça örnek katsayılı düşük boyutlu Hamiltonyen (M):** `a_FLRW,p_a,O,p_O,h,p_h,δ,p_δ,ϑ,p_ϑ,ψ17` aynı `solve_ivp(DOP853)` sisteminde çözülür; ayrı kozmo–kuantum ardışık çıktı yapıştırması yoktur. Birimler `Mbar_P=τ1=ℏ=1`. `L_A` asal ve φ ağırlıklarıyla değişebilir. İç operatör:
+
+`Hψ = A17(δ)−λmin(A17(0))I + [g_CO O+λ_HC h²] P_C(δ)`.
+
+`g_CO=0.08`, `λ_HC=0.025`, `λ_HO=0.015`, `m_O=0.5`, `m_h=1`, `T_lock=0.002` **yalnız örnek sayısal değerlerdir**, UST postülatı değildir. Higgs `h`, fiziksel SM'nin tüm 25 alanı yerine bir klasik alan genliği **proxy** olarak kullanılır. Bu deneyde pozitif lokal potansiyel
+
+`V(O,h,δ,ϑ)= (m_O² O²+m_h² h²)/2 +(λ_HO/4)h²O² +T_lock[1−cos(17δ−4ϑ)]`.
+
+Mikro Hamiltonyen kısıtı:
+
+`C=−p_a²/(12a)+(p_O²+p_h²+p_δ²+p_ϑ²)/(2a³)+a³V+<ψ|Hψ|ψ>=0`.
+
+Klasik değişkenler `z`, kuantum ψ ile birlikte Hamilton denklemleri `dot z = {z,C}`, `i dot ψ= Hψ`; başlangıç Hubble dalı `p_a<0` Friedmann kısıtından seçilir. `Hψ` ve geri etki terimleri ortak Hamiltonyenden alındığı için **aynı seçilmiş matematiksel modelde enerji kısıtı korunabilir**. Ancak `⟨ψ|Hψ|ψ⟩` bir parçacıklı sonlu operatör enerjisidir, gerçek 4D alanın renormalize `⟨T00⟩`si değildir.
+
+Başlangıç: `a=1`, `O=0`, `h=0.1`, `δ=π/34`, `ϑ=0`, tüm maddesel momentalar 0, `ψ=|Cδ>`; `p_a` kısıttan. Kasa1 biriminde `s_end=0.5`. İki vites × dört ağırlıklandırma karşılaştırıldı.
+
+| Vites | Desen | Son `a` | Son `O` | Son `h` | P(Q) | P(O) | P(C) |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| 1 | normal | 1.413063 | −0.004643 | 0.090766 | 0.011819 | 0.317811 | 0.670337 |
+| 1 | asal | 1.435954 | −0.004495 | 0.090890 | 0.011656 | 0.307824 | 0.680489 |
+| 1 | φ | 1.431248 | −0.004525 | 0.090865 | 0.011692 | 0.309720 | 0.678556 |
+| 1 | asal + φ | 1.454638 | −0.004379 | 0.090988 | 0.011475 | 0.297802 | 0.690691 |
+| 2 | normal | 1.507155 | −0.003519 | 0.091279 | 0.144076 | 0.704467 | 0.151440 |
+| 2 | asal | 1.523046 | −0.003453 | 0.091352 | 0.142025 | 0.678986 | 0.178971 |
+| 2 | φ | 1.519690 | −0.003467 | 0.091337 | 0.142476 | 0.683671 | 0.173836 |
+| 2 | asal + φ | 1.535872 | −0.003403 | 0.091409 | 0.139764 | 0.653432 | 0.206787 |
+
+Tüm sekiz koşuda `max |C|≤9.8×10⁻¹⁵`, `max |⟨ψ|ψ⟩−1|≤6.7×10⁻¹⁶`. Bu, **seçilmiş Hamiltonyen sistemin** hesap tutarlılığıdır. P(Q)+P(O)+P(C) 1'e çok yakındır ancak hareketli üçlü bazın dışında küçük `P_other` vardır. Gözlenen karanlık madde oranı `Ω_DM` değildir. Testteki genişleme değerleri, gerçek evrenin kozmik geçmişine extrapole edilemez.
+
+Birleşik asal+φ alt modeli için Vites1 `P_C=0.690691` ve Vites2 `P_C=0.206787`; **vites etkisi** örnek ağırlıklandırma etkisinden daha büyüktür. Normal 17-halka `P_C` değerlerine göre asal+φ farkı V1 `+0.020354` puan (mutlak olasılık), V2 `+0.055347`. Bunların seçilen fenomenolojik kenar ağırlıklarına bağımlılığı açık tutulmalıdır.
+
+## 9. Karanlık sektör ve gözlenen uzay-zaman geometrisi: hangi açı hesaplanabilir?
+
+C'nin fiziksel yoğunluğu ve dağılımı belirlendiğinde zayıf alan limiti `∇²Ψ_N≈4πG δρ_C`, relativistik ışık sapması `α_defl=(1/c²)∫∇⊥(Φ_N+Ψ_N)dℓ` ile hesaplanabilir. `P_C` sayılarından `δρ_C(x)` veya ışık sapma açısı tek başına hesaplanamaz; bir halo profili, mesafe, kütle ve uzaysal metrik gerekir. Bu yüzden “evrenin geometrik deseni” üzerine 17 iç-düğüm grafiği çizmek **görsel bir iç etkileşim şemasıdır**, 3D kozmosun fiziksel şekli değildir.
+
+Omnium `F(O)R` türü skaler-tensör etkisi olarak alındığında, uygun konformal model sınıfında yerçekimi dalgası hızının `c` kalması mümkündür; büyüklük sönümlenmesi `dL_GW/dL_EM≈√[F(0)/F(z)]` biçimiyle koşullu test edilebilir. Bu bir gözlemsel UST doğrulaması değildir.
+
+## 10. Bilgi, kara delikler, CMB ve döngüler
+
+Kapalı iç sistemde `Trρ=1` ve `S_vN(UρU†)=S_vN(ρ)`. Sektöre kısmi iz uygulanınca entropi değişebilir; `S=0` UST postülatını **toplam termodinamik entropi sıfır** veya **bilgi yok** anlamına eşitlemek yanlış olur.
+
+Kara delik için yalnız GR metrik bağlantısı yetmez; dönme/yük durumları ve `Riemann²` gibi invariants, ufuk dışı davranış, kuantum korelasyonlar ve düzenli `r→0` sınırı çözülmelidir. Eski `G_tt=1/4` veya `1/17` Seeley–DeWitt `a2` iddiası evrensel denklemler olarak kullanılamaz. CMB ve `w0,wa,S8` için Einstein–Boltzmann doğrusal pertürbasyonları, yeniden birleşme ve kozmolojik yoğunluk başlangıç verileri gerekir. Kasa4/New Cycle için `H=0, Hdot>0` gibi fiziksel sıçrama koşulları tek eylemde türetilmelidir. `17^-100=9.01795081272616×10^-124` hesap olarak doğrudur fakat üssü 100 seçerek Λ gözlemine yaklaştırmak RG türetimi değildir.
+
+## 11. Giderilmemiş gerçek yapısal çelişkiler ve eski hipotezler
+
+1. **R, iptal edilen model:** Kasa1 hızlı Q/C akışının Kasa2 zamansal gölge/Floquet 17-grid izdüşümüyle üç fermiyon nesli verdiği varsayımı kullanıcı tarafından daha önce iptal edilmiştir; bu raporda etkin fiziğe sokulmadı. Matematiksel geçmiş kaydında korunur, test için geri açılması özel karara bağlıdır.
+2. **A:** 25 parçacık durumu = 25 fiziksel manifold boyutu eşitlemesi yanlıştır.
+3. **A:** 17 iç mod = 17 fiziksel boyut eşitlemesi ayrıca manifold inşası olmadan yanlıştır.
+4. **A:** 17D Lorentzian Dirac spinörü kompleks 256 bileşendir, 16+1'e doğrudan eşitlenmez.
+5. **R:** `a2=1/17` doğrudan normalize projektör izinden çıkmaz; ısı çekirdeği yerel eğrilik/alan operatörüne bağlıdır.
+6. **R:** `G_tt=1/4` genel Einstein denklemi değildir.
+7. **R:** `Trρ=17` normalize yoğunluk matrisi için yanlıştır; `Trρ=1`.
+8. **A:** C olasılığı `P_C` ile kozmik `Ω_DM` özdeş değildir; fiziksel yoğunluk gerektirir.
+9. **A:** Ortak 4-faz adımı `U4⁴=I` olması tüm Q/O/C kuantum çevriminin genel olarak `I` olduğu anlamına gelmez.
+10. **A:** Kasa2 `0.6s`, `1s` ve eski `Nb s` birbirinden farklı saat standartlarıdır.
+11. **A:** Adler sürülen fazı ile kapalı kovaryant eylem fazı otomatik aynı değildir.
+12. **A:** Hareketli δ durumunda `iψdot=B(t)ψ` karesi `ψddot+B²ψ=−i Bdot ψ`; ikinci dereceli `X` alanına geçişte mod bağlantısı zorunludur. Önceki rapor bu eksik terim için 0.900213 ve 0.634178 örnek artıkları buldu.
+13. **A:** 17 sonlu iç mod, 4D momentum UV döngülerini kendi başına düzenlemez.
+14. **A:** `R²` veya yüksek türevli Lee–Wick kutuplarının tam fiziksel uniterliği, kanal C'ye bilgi aktarımı iddiasıyla ispatlanmaz.
+15. **A:** Higgs'le portal kurmak ve C'yi Z2 ile stabil dark matter saymak, seçilmiş Q↔C kübik geçiş operatörünün simetri etkisini çözmeyi gerektirir.
+16. **A:** Asal+altın oran kenar kuralının doğadaki fiziksel değeri ve mikroskopik kaynağı henüz yoktur; “gizli asal” kategorisi tanımlı değildir.
+17. **A:** `17δ−4ϑ` kilit potansiyeli yeni model ansatzıdır, 17 postülatının matematiksel zorunlu sonucu değildir.
+18. **A:** `ξ=8/51`, λ portal sabitleri, kozmolojik yoğunluk formülleri 17'den zorunlu türetilmemiştir.
+19. **A:** Gerçek kuantum gravitasyonunda renormalize `⟨Tμν⟩`, Ward/Bianchi özdeşlikleri ve kuantum ADM kısıt cebrinin anomalisiz kapanışı gösterilmedi.
+20. **A:** Karanlık madde, CMB, kara delik, döngüsel sıçrama ve Standart Model kütle spektrumu tek bir parametresiz çözümden üretilmedi.
+
+## 12. Tam iç tutarlılık için sonraki matematiksel kapanış
+
+Yapılması gereken nihai yapı, tek etkin varyasyonel çekirdekte `{17 iç mod, Higgs/SM QFT, Omnium, Q/C, δ,ϑ, 4 Kasa saat/çerçeveleri, Lorentzian g}` ile, metrik kuantum dalgalanmalarını ve renormalize öz-enerjiyi birlikte içermektir:
+
+`δΓUST/δgμν=δΓUST/δX=δΓUST/δH=δΓUST/δG_X=δΓUST/δG_SM=δΓUST/δδ=δΓUST/δϑ=0`.
+
+Bu tek denklem ailesi ortak GR+QFT *köprü hedefini* net biçimde tanımlar, fakat kuantum ADM anomalisizliği, physical graviton Hilbert iç çarpımı ve gözlemsel başarı sağlanmadan **tam GR+QFT birleşimi** olduğu söylenemez. Deneysel yanlışlanabilir sonuçlar üretmek için portal katsayıları, C profili, kozmik faz başlangıç verisi ve UV davranışı önceden belirtilmiş gözlem dışı sabitlerden hesaplanmalıdır.
+
+## 13. Örnek yeniden üretim
+
+```bash
+python UST_MASTER17_25_PHI_ESZAMANLI.py --gear 1 --pattern none --end 0.5
+python UST_MASTER17_25_PHI_ESZAMANLI.py --gear 1 --pattern both --end 0.5
+python UST_MASTER17_25_PHI_ESZAMANLI.py --gear 2 --pattern both --end 0.5
+```
+
+**Artefaktlar:** `UST_MASTER17_25_PHI_ESZAMANLI.py` (bütün eşzamanlı örnek denklem ve katsayılar), `UST_MASTER17_25_PHI_KARSILASTIRMA.csv` (sekiz koşu), `ust_17_25_results/*.json` (ham çıktılar), `UST_MASTER17_PHI_ASAL_GRID_ORUNTUSU.png` (iç örüntü), `UST_MASTER17_PHI_ASAL_KANAL_C_KARSILASTIRMA.png` (C karşılaştırması).
+
+**Önde gelen önceki UST kaynakları:** `UST_MASTER17_360_CIFT_YONLU_ZAMAN_MADDE_ENERJI_GRQFT_RAPORU_2026-11-23.md`, `UST_MASTER17_ORUNTU_INTEGRASYON_RAPORU_2026-11-23.md`, `UST_MASTER17_KANAL_C_KASA1_KOZMOLOJI_BIRLESIK_RAPORU_2026-11-24.md`, `UST_MASTER17_TUM_MODELLER_BIRLIKTE_GRQFT_DENETIM_RAPORU_2026-11-24.md`, `UST_MASTER17_TIME4_COSMO_Z_RAPORU_2026-11-23.md`, `UST_32_SAYFA_TEK_TEK_BILIMSEL_DENETIM_2026-11-24.md`, `ust.txt`, `UST_Core_Mathematics_tex.pdf`, `UST_Constitution_v1_tex.pdf`.
+
+**Dış bağlam:** CERN Standart Model açıklaması; Higgs portalı için `https://pmc.ncbi.nlm.nih.gov/articles/PMC6383953/`; BIPM SI saniye tanımı `https://www.bipm.org/en/si-base-units/second`.

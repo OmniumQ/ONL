@@ -1,0 +1,74 @@
+{
+  "dynamic": {
+    "rows": 12,
+    "equal": true,
+    "passed": 12,
+    "budget_001": 12,
+    "max_error": 0.0002942725092797,
+    "max_bound": 0.0078309299194524
+  },
+  "wfa_dynamic": {
+    "rows": 3,
+    "equal": true,
+    "passed": 3,
+    "budget_001": 2,
+    "max_error": 0.0002274102873539,
+    "max_bound": 0.0107728015930801
+  },
+  "feedback_dynamic": {
+    "rows": 12,
+    "equal": true,
+    "passed": 12,
+    "budget_001": 8,
+    "max_error": 0.0002943339151182,
+    "max_bound": 0.0165693108804891
+  },
+  "feedback_wfa": {
+    "rows": 3,
+    "equal": true,
+    "passed": 3,
+    "budget_001": 1,
+    "max_error": 0.0002245578269977,
+    "max_bound": 0.02190225423215
+  },
+  "metric": {
+    "rows": 36,
+    "equal": true
+  },
+  "feedback_metric": {
+    "rows": 36,
+    "equal": true
+  },
+  "tails": {
+    "WFA": {
+      "rows": 15,
+      "passed": 15
+    },
+    "heat": {
+      "rows": 48,
+      "passed": 48
+    }
+  },
+  "adaptive_trace": {
+    "N": [
+      3
+    ],
+    "k": [
+      2,
+      3
+    ],
+    "max_active": 80,
+    "max_jump": 1.997335775515754e-05
+  },
+  "feedback_trace": {
+    "N": [
+      3
+    ],
+    "k": [
+      2,
+      3
+    ],
+    "max_active": 80,
+    "max_jump": 1.997335775515754e-05
+  }
+}

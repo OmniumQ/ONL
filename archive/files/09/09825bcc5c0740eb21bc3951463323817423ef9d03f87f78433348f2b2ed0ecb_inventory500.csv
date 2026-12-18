@@ -1,0 +1,501 @@
+domain,no,topic,old_status,old_regression_same,new_R9_per_topic_status
+MAT,1,Aritmetik,D,True,not individually cross-tested; new model tests separate
+MAT,2,Temel Cebir,D,True,not individually cross-tested; new model tests separate
+MAT,3,Soyut Cebir,D,True,not individually cross-tested; new model tests separate
+MAT,4,Lineer Cebir,D,True,not individually cross-tested; new model tests separate
+MAT,5,Çoklu Lineer Cebir,D,True,not individually cross-tested; new model tests separate
+MAT,6,Değişmeli Cebir,D,True,not individually cross-tested; new model tests separate
+MAT,7,Değişmesiz Cebir,D,True,not individually cross-tested; new model tests separate
+MAT,8,Homolojik Cebir,D,True,not individually cross-tested; new model tests separate
+MAT,9,Grup Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,10,Halka Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,11,Cisim Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,12,Galois Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,13,Temsil Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,14,Kafes Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,15,Evrensel Cebir,D,True,not individually cross-tested; new model tests separate
+MAT,16,Cebirsel Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,17,Aritmetik Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,18,Öklid Geometrisi,D,True,not individually cross-tested; new model tests separate
+MAT,19,Öklid Dışı Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,20,Analitik Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,21,Diferansiyel Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,22,Riemann Geometrisi,D,True,not individually cross-tested; new model tests separate
+MAT,23,Simplektik Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,24,Projektif Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,25,Afin Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,26,Konveks Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,27,Ayrık Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,28,Hesaplamalı Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,29,Fraktal Geometri,D,True,not individually cross-tested; new model tests separate
+MAT,30,Trigonometri,D,True,not individually cross-tested; new model tests separate
+MAT,31,Topoloji,D,True,not individually cross-tested; new model tests separate
+MAT,32,Genel Topoloji,D,True,not individually cross-tested; new model tests separate
+MAT,33,Cebirsel Topoloji,D,True,not individually cross-tested; new model tests separate
+MAT,34,Diferansiyel Topoloji,D,True,not individually cross-tested; new model tests separate
+MAT,35,Geometrik Topoloji,D,True,not individually cross-tested; new model tests separate
+MAT,36,Düğüm Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,37,Manifold Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,38,Kalkülüs,D,True,not individually cross-tested; new model tests separate
+MAT,39,Gerçel Analiz,B,True,not individually cross-tested; new model tests separate
+MAT,40,Karmaşık Analiz,D,True,not individually cross-tested; new model tests separate
+MAT,41,Fonksiyonel Analiz,B,True,not individually cross-tested; new model tests separate
+MAT,42,Harmonik Analiz,D,True,not individually cross-tested; new model tests separate
+MAT,43,Fourier Analizi,D,True,not individually cross-tested; new model tests separate
+MAT,44,Vektör Analizi,D,True,not individually cross-tested; new model tests separate
+MAT,45,Tensör Analizi,D,True,not individually cross-tested; new model tests separate
+MAT,46,Ölçü Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,47,İntegral Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,48,Standart Dışı Analiz,B,True,not individually cross-tested; new model tests separate
+MAT,49,p-adik Analiz,B,True,not individually cross-tested; new model tests separate
+MAT,50,Global Analiz,D,True,not individually cross-tested; new model tests separate
+MAT,51,Adi Diferansiyel Denklemler,M,True,not individually cross-tested; new model tests separate
+MAT,52,Kısmi Diferansiyel Denklemler,M,True,not individually cross-tested; new model tests separate
+MAT,53,İntegral Denklemler,D,True,not individually cross-tested; new model tests separate
+MAT,54,Fark Denklemleri,M,True,not individually cross-tested; new model tests separate
+MAT,55,Varyasyonlar Hesabı,D,True,not individually cross-tested; new model tests separate
+MAT,56,Dinamik Sistemler,M,True,not individually cross-tested; new model tests separate
+MAT,57,Kaos Teorisi,M,True,not individually cross-tested; new model tests separate
+MAT,58,Ergodik Teori,M,True,not individually cross-tested; new model tests separate
+MAT,59,Sayılar Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,60,Temel Sayılar Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,61,Analitik Sayılar Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,62,Cebirsel Sayılar Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,63,Hesaplamalı Sayılar Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,64,Diofant Yaklaşımı,B,True,not individually cross-tested; new model tests separate
+MAT,65,Küme Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,66,Aksiyomatik Küme Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,67,Matematiksel Mantık,D,True,not individually cross-tested; new model tests separate
+MAT,68,Model Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,69,İspat Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,70,Özyineleme Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,71,Kategori Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,72,Tip Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,73,Bulanık Mantık,M,True,not individually cross-tested; new model tests separate
+MAT,74,Kombinatorik,D,True,not individually cross-tested; new model tests separate
+MAT,75,Sayma Kombinatoriği,D,True,not individually cross-tested; new model tests separate
+MAT,76,Ekstremal Kombinatorik,D,True,not individually cross-tested; new model tests separate
+MAT,77,Cebirsel Kombinatorik,D,True,not individually cross-tested; new model tests separate
+MAT,78,Çizge Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,79,Matroid Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,80,Ramsey Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,81,Düzen Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,82,Olasılık Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,83,Stokastik Süreçler,M,True,not individually cross-tested; new model tests separate
+MAT,84,İstatistik,D,True,not individually cross-tested; new model tests separate
+MAT,85,Matematiksel İstatistik,D,True,not individually cross-tested; new model tests separate
+MAT,86,Bayesci İstatistik,B,True,not individually cross-tested; new model tests separate
+MAT,87,Sayısal Analiz,B,True,not individually cross-tested; new model tests separate
+MAT,88,Optimizasyon Teorisi,M,True,not individually cross-tested; new model tests separate
+MAT,89,Doğrusal Programlama,D,True,not individually cross-tested; new model tests separate
+MAT,90,Doğrusal Olmayan Programlama,M,True,not individually cross-tested; new model tests separate
+MAT,91,Kontrol Teorisi,M,True,not individually cross-tested; new model tests separate
+MAT,92,Yöneylem Araştırması,M,True,not individually cross-tested; new model tests separate
+MAT,93,Oyun Teorisi,M,True,not individually cross-tested; new model tests separate
+MAT,94,Bilgi Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,95,Kodlama Teorisi,D,True,not individually cross-tested; new model tests separate
+MAT,96,Kriptografi,D,True,not individually cross-tested; new model tests separate
+MAT,97,Matematiksel Fizik,B,True,not individually cross-tested; new model tests separate
+MAT,98,Matematiksel Biyoloji,M,True,not individually cross-tested; new model tests separate
+MAT,99,Finansal Matematik,M,True,not individually cross-tested; new model tests separate
+MAT,100,Aktüerya Matematiği,M,True,not individually cross-tested; new model tests separate
+GR,1,Lorentz faktörü,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,2,Hız farkı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,3,Enerji,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,4,Momentum,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,5,Kinetik enerji,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,6,Kütle kabuğu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,7,Öz zaman,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,8,Uzunluk büzülmesi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,9,Rapidite,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,10,Doppler mavi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,11,Doppler kırmızı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,12,Hız bileşimi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,13,Işık konisi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,14,Dört hız normu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,15,Dört momentum zaman bileşeni,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,16,Sabit enerji kütle ailesi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,17,Sabit enerji momentum oranı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,18,Null limit farkı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,19,Boyuna ivme a=F/(m gamma³),özdeşlik,True,not individually cross-tested; new model tests separate
+GR,20,Enine ivme a=F/(m gamma),özdeşlik,True,not individually cross-tested; new model tests separate
+GR,21,Jakobiyen,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,22,Metrik pullback,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,23,Metrik determinantı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,24,Metrik tersi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,25,Levi-Civita tt,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,26,Levi-Civita tu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,27,Torsiyon,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,28,Riemann tensörü,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,29,Ricci tensörü,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,30,Metrik uyumu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,31,Hacim formu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,32,Tanjant normu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,33,Dış cebir,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,34,Metrik imzası,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,35,Küre Gauss eğriliği,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,36,Küre Ricci skaleri,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,37,Gauss-Bonnet S²,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,38,Küre hacmi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,39,Killing normu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,40,Küre paralel taşıma holonomisi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,41,Vakum Ricci tt,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,42,Vakum Ricci angular,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,43,Ricci skaler,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,44,Kretschmann,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,45,Schwarzschild ufku,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,46,Ufuk Kretschmann,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,47,Merkez tekilliği,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,48,Eddington-Finkelstein determinant,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,49,Foton küresi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,50,Kritik etki parametresi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,51,ISCO,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,52,ISCO enerji,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,53,ISCO açısal momentum,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,54,Kepler açısal frekans,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,55,Yüzey kütleçekimi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,56,Ufuk alanı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,57,Hawking sıcaklık formülü,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,58,BH entropi formülü,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,59,Tortoise türevi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,60,Statik kırmızıya kayma,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,61,Kerr dış ufuk,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,62,Kerr iç ufuk,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,63,Kerr horizon polynomial,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,64,Kerr ufuk çarpımı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,65,Kerr ergosfer ekvator,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,66,Kerr polar ergosfer,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,67,Kerr alanı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,68,Kerr açısal hız,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,69,Kerr yüzey kütleçekimi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,70,Kerr sıcaklık,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,71,Kerr indirgenemez kütle,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,72,Kerr Smarr,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,73,Kerr ekstremal limit,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,74,RN dış ufuk,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,75,RN iç ufuk,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,76,RN ufuk denklemi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,77,RN elektrik potansiyeli,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,78,RN yüzey kütleçekimi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,79,RN Smarr,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,80,RN izsiz Maxwell,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,81,Friedmann I,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,82,Friedmann II,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,83,Süreklilik,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,84,Madde yoğunluğu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,85,Vakum yoğunluğu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,86,Kozmolojik redshift,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,87,Hubble oranı z=.5,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,88,Kritik yoğunluk,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,89,Omega_m,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,90,Omega_Lambda,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,91,Deselerasyon,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,92,İvme geçişi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,93,Komoving mesafe,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,94,Işınım yoğunluğu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,95,Madde yoğunluğu ölçek,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,96,de Sitter Ricci,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,97,Anti de Sitter Ricci,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,98,de Sitter ufuk,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,99,FLRW Ricci,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,100,Yaş LCDM,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,101,Statik gözlemci öz zaman,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,102,Serbest düşüş yerel hızı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,103,Serbest düşüş enerji,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,104,Radial timelike dr/dtau,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,105,Radial null dr/dt,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,106,Radial null d t/dr,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,107,Dairesel yörünge yerel hızı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,108,Dairesel yörünge E,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,109,Dairesel yörünge L,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,110,Epicycle radial frekans karesi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,111,Perihelion 1PN,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,112,Işık sapması 1PN,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,113,Shapiro gecikmesi 1PN,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,114,Newton potansiyeli,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,115,Newton ivmesi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,116,Newton vakum Laplace,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,117,Gelgit radial,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,118,Gelgit enine,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,119,Gelgit iz,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,120,Statik proper acceleration,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,121,Perfect fluid T00,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,122,Perfect fluid T01,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,123,Perfect fluid T11,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,124,Perfect fluid trace,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,125,NEC perfect fluid,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,126,WEC,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,127,DEC,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,128,SEC,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,129,Null dust trace,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,130,Vacuum stress trace,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,131,Raychaudhuri vacuum shearless,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,132,Focusing upper time,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,133,ADM de Sitter Hamilton,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,134,ADM homogeneous momentum,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,135,Kasner sum,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,136,Kasner square sum,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,137,Bianchi I shear,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,138,Massless isotropic pressure,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,139,Anisotropic stress norm,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,140,Scalar field w kinetic only,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,141,pp-wave Ricci uu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,142,pp-wave Ruxux,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,143,pp-wave Ruyuy,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,144,pp-wave mixed,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,145,pp-wave sourced Ricci,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,146,TT iz,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,147,Lineer dalga denklemi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,148,Dalga frekans dispersiyonu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,149,Plus polarizasyon norm,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,150,Cross polarizasyon norm,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,151,Polarizasyon ortogonalliği,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,152,Hızlı dalga türev kare,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,153,İki harmonik türev kare,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,154,Frekans modülasyonu enerji,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,155,Quadrupole GW power circular,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,156,Chirp frequency derivative leading,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,157,GW strain distance,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,158,GW flux distance,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,159,GW geometric rotation,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,160,GW null stress trace,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,161,TOV kütle denklemi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,162,TOV hidrostatik,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,163,Merkez basıncı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,164,Yüzey basıncı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,165,Merkez kütlesi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,166,Toplam kütle,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,167,Kompaktlık,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,168,Buchdahl limit,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,169,Merkez lapse,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,170,Yüzey lapse,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,171,Yüzey redshift,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,172,İç Schwarzschild g_rr,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,173,Yüzey metrik eşleşmesi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,174,Merkez regular g_rr,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,175,Merkez basınç türevi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,176,Merkez Ricci scalar,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,177,Merkez Weyl homogeneous,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,178,Basınç monotonluğu,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,179,TOV Newton limiti,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,180,Buchdahl basınç diverjansı,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,181,Ufuk yakınında stabil lapse,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,182,Kerr ekstremal stabil fark,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,183,Kütle-hız stabil Lorentz,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,184,Işık hızı rapidiye,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,185,Tensör baz dönüşümü,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,186,Operatör erken projeksiyon,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,187,Kısıt projeksiyonu geri geçiş,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,188,Hiperbolik asal sembol örneği,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,189,Simetrikleştirici örneği,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,190,Evrim büyütme örneği,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,191,Yönsel limit GR katsayı örneği,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,192,Zayıf limit türev enerjisi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,193,Çoklu ölçek harmonik ortalama,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,194,Kovaryant skaler gradyan örneği,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,195,Metrik determinant dönüşümü,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,196,Cauchy-Schwarz null enerji bound,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,197,Gauss quadrature FLRW integral,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,198,Sonlu fark türevi f=1-2/r,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,199,Hata sınırlı kaynak seçimi,özdeşlik,True,not individually cross-tested; new model tests separate
+GR,200,Sonsuz boyut rezolvent tail,özdeşlik,True,not individually cross-tested; new model tests separate
+QFT,1,Lorentz faktörü,PASS,True,not individually cross-tested; new model tests separate
+QFT,2,Enerji-momentum kabuğu,PASS,True,not individually cross-tested; new model tests separate
+QFT,3,Hızlılık bileşimi,PASS,True,not individually cross-tested; new model tests separate
+QFT,4,Lorentz metriği,PASS,True,not individually cross-tested; new model tests separate
+QFT,5,Kütlesiz dispersiyon,PASS,True,not individually cross-tested; new model tests separate
+QFT,6,Sonlu enerji kütle ailesi,PASS,True,not individually cross-tested; new model tests separate
+QFT,7,Grup hızı,PASS,True,not individually cross-tested; new model tests separate
+QFT,8,İki cisim eşiği,PASS,True,not individually cross-tested; new model tests separate
+QFT,9,Källén fonksiyonu,PASS,True,not individually cross-tested; new model tests separate
+QFT,10,Göreli zaman,PASS,True,not individually cross-tested; new model tests separate
+QFT,11,Schrödinger evrimi,PASS,True,not individually cross-tested; new model tests separate
+QFT,12,Born normu,PASS,True,not individually cross-tested; new model tests separate
+QFT,13,Heisenberg denklemi,PASS,True,not individually cross-tested; new model tests separate
+QFT,14,Ehrenfest,PASS,True,not individually cross-tested; new model tests separate
+QFT,15,Robertson belirsizliği,PASS,True,not individually cross-tested; new model tests separate
+QFT,16,Von Neumann yoğunluk matrisi,PASS,True,not individually cross-tested; new model tests separate
+QFT,17,Bileşik sistem kısmi iz,PASS,True,not individually cross-tested; new model tests separate
+QFT,18,Bell CHSH,PASS,True,not individually cross-tested; new model tests separate
+QFT,19,Pauli cebiri,PASS,True,not individually cross-tested; new model tests separate
+QFT,20,Berry fazı,PASS,True,not individually cross-tested; new model tests separate
+QFT,21,Klein–Gordon,PASS,True,not individually cross-tested; new model tests separate
+QFT,22,Euler–Lagrange,PASS,True,not individually cross-tested; new model tests separate
+QFT,23,Noether enerji,PASS,True,not individually cross-tested; new model tests separate
+QFT,24,Noether U(1) akımı,PASS,True,not individually cross-tested; new model tests separate
+QFT,25,Hamilton denklemleri,PASS,True,not individually cross-tested; new model tests separate
+QFT,26,Kanonik enerji-momentum izi,PASS,True,not individually cross-tested; new model tests separate
+QFT,27,Alan kütle boyutu,PASS,True,not individually cross-tested; new model tests separate
+QFT,28,Kübik kuplaj boyutu,PASS,True,not individually cross-tested; new model tests separate
+QFT,29,Kuartik kuplaj boyutu,PASS,True,not individually cross-tested; new model tests separate
+QFT,30,Derrick ölçekleme,PASS,True,not individually cross-tested; new model tests separate
+QFT,31,Clifford cebiri,PASS,True,not individually cross-tested; new model tests separate
+QFT,32,Kiral gamma5,PASS,True,not individually cross-tested; new model tests separate
+QFT,33,Kiral anti-komütasyon,PASS,True,not individually cross-tested; new model tests separate
+QFT,34,Weyl projektörleri,PASS,True,not individually cross-tested; new model tests separate
+QFT,35,Kiral projektör ortogonalliği,PASS,True,not individually cross-tested; new model tests separate
+QFT,36,Dirac kabuğu,PASS,True,not individually cross-tested; new model tests separate
+QFT,37,Dirac propagatör payı,PASS,True,not individually cross-tested; new model tests separate
+QFT,38,Dirac iz özdeşliği,PASS,True,not individually cross-tested; new model tests separate
+QFT,39,Spinor Lorentz dönüşümü,PASS,True,not individually cross-tested; new model tests separate
+QFT,40,Dirac Hamiltonyeni,PASS,True,not individually cross-tested; new model tests separate
+QFT,41,CCR kesim sınırı,PASS,True,not individually cross-tested; new model tests separate
+QFT,42,Sayı operatörü,PASS,True,not individually cross-tested; new model tests separate
+QFT,43,Yok etme operatörü,PASS,True,not individually cross-tested; new model tests separate
+QFT,44,Yaratma operatörü,PASS,True,not individually cross-tested; new model tests separate
+QFT,45,Vakum varyansı,PASS,True,not individually cross-tested; new model tests separate
+QFT,46,Vakum dördüncü moment,PASS,True,not individually cross-tested; new model tests separate
+QFT,47,Fermiyon CAR,PASS,True,not individually cross-tested; new model tests separate
+QFT,48,Jordan–Wigner antikomütasyon,PASS,True,not individually cross-tested; new model tests separate
+QFT,49,Bose dağılımı,PASS,True,not individually cross-tested; new model tests separate
+QFT,50,Fermi dağılımı,PASS,True,not individually cross-tested; new model tests separate
+QFT,51,Öklid skaler propagatör,PASS,True,not individually cross-tested; new model tests separate
+QFT,52,Yukawa Green fonksiyonu,PASS,True,not individually cross-tested; new model tests separate
+QFT,53,Retarded osilatör Green,PASS,True,not individually cross-tested; new model tests separate
+QFT,54,Feynman i epsilon,PASS,True,not individually cross-tested; new model tests separate
+QFT,55,Källén–Lehmann pozitif spektrum,PASS,True,not individually cross-tested; new model tests separate
+QFT,56,Spektral UV limiti,PASS,True,not individually cross-tested; new model tests separate
+QFT,57,Euclidean 4B propagatör,PASS,True,not individually cross-tested; new model tests separate
+QFT,58,Wick rotasyonu örneği,PASS,True,not individually cross-tested; new model tests separate
+QFT,59,Hayalet kutup,PASS,True,not individually cross-tested; new model tests separate
+QFT,60,Etkileşen tam spektral yoğunluk,OPEN,True,not individually cross-tested; new model tests separate
+QFT,61,Dyson serisi,PASS,True,not individually cross-tested; new model tests separate
+QFT,62,Wick altıncı moment,PASS,True,not individually cross-tested; new model tests separate
+QFT,63,Wick sekizinci moment,PASS,True,not individually cross-tested; new model tests separate
+QFT,64,Bağlı dördüncü kümülant,PASS,True,not individually cross-tested; new model tests separate
+QFT,65,S-matris üniterliği,PASS,True,not individually cross-tested; new model tests separate
+QFT,66,Optik teorem,PASS,True,not individually cross-tested; new model tests separate
+QFT,67,Mandelstam özdeşliği,PASS,True,not individually cross-tested; new model tests separate
+QFT,68,İki cisim faz uzayı,PASS,True,not individually cross-tested; new model tests separate
+QFT,69,Phi4 ağaç seviyesi tesir kesiti,EVAL,True,not individually cross-tested; new model tests separate
+QFT,70,LSZ indirgeme genel ispatı,OPEN,True,not individually cross-tested; new model tests separate
+QFT,71,Saf ayar Maxwell,PASS,True,not individually cross-tested; new model tests separate
+QFT,72,Maxwell dalga denklemi,PASS,True,not individually cross-tested; new model tests separate
+QFT,73,Gauss yasası vakum,PASS,True,not individually cross-tested; new model tests separate
+QFT,74,Elektromanyetik invariant F²,PASS,True,not individually cross-tested; new model tests separate
+QFT,75,Elektromanyetik Poynting,PASS,True,not individually cross-tested; new model tests separate
+QFT,76,U(1) bağlantı dönüşümü,PASS,True,not individually cross-tested; new model tests separate
+QFT,77,SU(2) Lie cebiri,PASS,True,not individually cross-tested; new model tests separate
+QFT,78,Wilson döngüsü U(1),PASS,True,not individually cross-tested; new model tests separate
+QFT,79,Öklid ayar Laplasyeni örneği,PASS,True,not individually cross-tested; new model tests separate
+QFT,80,BRST genel kohomoloji,OPEN,True,not individually cross-tested; new model tests separate
+QFT,81,İnce yapı sabiti,PASS,True,not individually cross-tested; new model tests separate
+QFT,82,Schwinger anomalisi,EVAL,True,not individually cross-tested; new model tests separate
+QFT,83,Bohr bağlanma enerjisi,EVAL,True,not individually cross-tested; new model tests separate
+QFT,84,Dirac hidrojen 1s,EVAL,True,not individually cross-tested; new model tests separate
+QFT,85,Hidrojen 2p ince ayrımı,EVAL,True,not individually cross-tested; new model tests separate
+QFT,86,Lamb kayması öncü log,EVAL,True,not individually cross-tested; new model tests separate
+QFT,87,Thomson tesir kesiti,PASS,True,not individually cross-tested; new model tests separate
+QFT,88,Compton indirgenmiş dalga boyu kayması,PASS,True,not individually cross-tested; new model tests separate
+QFT,89,Ward ağaç örneği,PASS,True,not individually cross-tested; new model tests separate
+QFT,90,Tam QED Lamb ve g-2,OPEN,True,not individually cross-tested; new model tests separate
+QFT,91,Kesme tadpole,PASS,True,not individually cross-tested; new model tests separate
+QFT,92,Logaritmik bubble,PASS,True,not individually cross-tested; new model tests separate
+QFT,93,Feynman parametreleri,PASS,True,not individually cross-tested; new model tests separate
+QFT,94,DR gamma fonksiyonu,PASS,True,not individually cross-tested; new model tests separate
+QFT,95,MS-bar kutup katsayısı,PASS,True,not individually cross-tested; new model tests separate
+QFT,96,Pauli–Villars farkı,PASS,True,not individually cross-tested; new model tests separate
+QFT,97,BPHZ Taylor çıkarma örneği,PASS,True,not individually cross-tested; new model tests separate
+QFT,98,Alan yeniden normalizasyonu,PASS,True,not individually cross-tested; new model tests separate
+QFT,99,Renormalizasyon ölçeği bileşimi,PASS,True,not individually cross-tested; new model tests separate
+QFT,100,Tüm ilmek renormalizasyonu,OPEN,True,not individually cross-tested; new model tests separate
+QFT,101,Phi4 beta fonksiyonu,PASS,True,not individually cross-tested; new model tests separate
+QFT,102,QED beta fonksiyonu,PASS,True,not individually cross-tested; new model tests separate
+QFT,103,QCD beta0,PASS,True,not individually cross-tested; new model tests separate
+QFT,104,QCD bir ilmek akış,EVAL,True,not individually cross-tested; new model tests separate
+QFT,105,EFT ağır propagatör,PASS,True,not individually cross-tested; new model tests separate
+QFT,106,Schur tamamlayıcısı,PASS,True,not individually cross-tested; new model tests separate
+QFT,107,Ağır eşik hassasiyeti,EVAL,True,not individually cross-tested; new model tests separate
+QFT,108,Büyük terim iptali,PASS,True,not individually cross-tested; new model tests separate
+QFT,109,Wilson boyut sayımı,PASS,True,not individually cross-tested; new model tests separate
+QFT,110,Higgs doğalılık çözümü,OPEN,True,not individually cross-tested; new model tests separate
+QFT,111,SU(3) jeneratör normu,PASS,True,not individually cross-tested; new model tests separate
+QFT,112,SU(3) Casimir CF,PASS,True,not individually cross-tested; new model tests separate
+QFT,113,SU(3) komütatör,PASS,True,not individually cross-tested; new model tests separate
+QFT,114,Jacobi özdeşliği,PASS,True,not individually cross-tested; new model tests separate
+QFT,115,Non-Abel alan şiddeti,PASS,True,not individually cross-tested; new model tests separate
+QFT,116,Ayar kovaryansı,PASS,True,not individually cross-tested; new model tests separate
+QFT,117,Renk tekil durumu,PASS,True,not individually cross-tested; new model tests separate
+QFT,118,Asimptotik özgürlük,EVAL,True,not individually cross-tested; new model tests separate
+QFT,119,QCD hapsolma,OPEN,True,not individually cross-tested; new model tests separate
+QFT,120,Yang–Mills kütle aralığı,OPEN,True,not individually cross-tested; new model tests separate
+QFT,121,Ayar grubu boyutu,PASS,True,not individually cross-tested; new model tests separate
+QFT,122,W bozonu ağaç kütlesi,PASS,True,not individually cross-tested; new model tests separate
+QFT,123,Z ve foton kütle matrisi,PASS,True,not individually cross-tested; new model tests separate
+QFT,124,Weinberg açısı,PASS,True,not individually cross-tested; new model tests separate
+QFT,125,Elektrik yükü,PASS,True,not individually cross-tested; new model tests separate
+QFT,126,Higgs potansiyeli minimumu,PASS,True,not individually cross-tested; new model tests separate
+QFT,127,Higgs kütlesi,PASS,True,not individually cross-tested; new model tests separate
+QFT,128,Yukawa kütlesi,PASS,True,not individually cross-tested; new model tests separate
+QFT,129,Anomali U(1)^3,PASS,True,not individually cross-tested; new model tests separate
+QFT,130,Karışık gravitasyon U(1) anomalisi,PASS,True,not individually cross-tested; new model tests separate
+QFT,131,CKM iki aile örneği,PASS,True,not individually cross-tested; new model tests separate
+QFT,132,Nötrino iki tat salınımı,PASS,True,not individually cross-tested; new model tests separate
+QFT,133,Muon bozunması,EVAL,True,not individually cross-tested; new model tests separate
+QFT,134,Breit–Wigner tepe,PASS,True,not individually cross-tested; new model tests separate
+QFT,135,Eşik hız faktörü,PASS,True,not individually cross-tested; new model tests separate
+QFT,136,Proton elektron oranı,EVAL,True,not individually cross-tested; new model tests separate
+QFT,137,Proton yük yarıçapı,OPEN,True,not individually cross-tested; new model tests separate
+QFT,138,Nötron ömrü,OPEN,True,not individually cross-tested; new model tests separate
+QFT,139,LHC pp çarpışma verisi,OPEN,True,not individually cross-tested; new model tests separate
+QFT,140,Karanlık madde EFT fenomenolojisi,OPEN,True,not individually cross-tested; new model tests separate
+QFT,141,Konformal KG modu,PASS,True,not individually cross-tested; new model tests separate
+QFT,142,DeWitt a0,PASS,True,not individually cross-tested; new model tests separate
+QFT,143,DeWitt a1,PASS,True,not individually cross-tested; new model tests separate
+QFT,144,DeWitt a2 sabit eğrilik,PASS,True,not individually cross-tested; new model tests separate
+QFT,145,Unruh sıcaklığı,PASS,True,not individually cross-tested; new model tests separate
+QFT,146,Hawking sıcaklığı,PASS,True,not individually cross-tested; new model tests separate
+QFT,147,Bekenstein entropisi,PASS,True,not individually cross-tested; new model tests separate
+QFT,148,Bogoliubov normalizasyonu,PASS,True,not individually cross-tested; new model tests separate
+QFT,149,Off-shell adyabatik renormalizasyon,OPEN,True,not individually cross-tested; new model tests separate
+QFT,150,Yarı klasik geri tepme,OPEN,True,not individually cross-tested; new model tests separate
+QFT,151,KMS osilatör oranı,PASS,True,not individually cross-tested; new model tests separate
+QFT,152,Matsubara bozon,PASS,True,not individually cross-tested; new model tests separate
+QFT,153,Matsubara fermiyon,PASS,True,not individually cross-tested; new model tests separate
+QFT,154,Stefan–Boltzmann,PASS,True,not individually cross-tested; new model tests separate
+QFT,155,Radyasyon basıncı,PASS,True,not individually cross-tested; new model tests separate
+QFT,156,Termal fermiyon enerji,PASS,True,not individually cross-tested; new model tests separate
+QFT,157,Termal entropi,PASS,True,not individually cross-tested; new model tests separate
+QFT,158,Bose partition,PASS,True,not individually cross-tested; new model tests separate
+QFT,159,Termal skaler kütle,EVAL,True,not individually cross-tested; new model tests separate
+QFT,160,Sonlu sıcaklık QCD geçişi,OPEN,True,not individually cross-tested; new model tests separate
+QFT,161,Sarma sayısı,PASS,True,not individually cross-tested; new model tests separate
+QFT,162,Hopf sınıfı örneği,PASS,True,not individually cross-tested; new model tests separate
+QFT,163,Aharonov–Bohm fazı,PASS,True,not individually cross-tested; new model tests separate
+QFT,164,Instanton eylemi ölçeği,PASS,True,not individually cross-tested; new model tests separate
+QFT,165,ABJ iz yapısı,PASS,True,not individually cross-tested; new model tests separate
+QFT,166,Derrick Skyrme ölçek dengesi,PASS,True,not individually cross-tested; new model tests separate
+QFT,167,CPT genel teoremi,OPEN,True,not individually cross-tested; new model tests separate
+QFT,168,Spin-istatistik ve Finkelstein–Rubinstein,OPEN,True,not individually cross-tested; new model tests separate
+QFT,169,Weinberg–Witten teoremi,OPEN,True,not individually cross-tested; new model tests separate
+QFT,170,Weinberg kozmolojik sabit no-go,OPEN,True,not individually cross-tested; new model tests separate
+QFT,171,Kafes dispersiyonu,PASS,True,not individually cross-tested; new model tests separate
+QFT,172,Kafes Fourier Laplasyeni,PASS,True,not individually cross-tested; new model tests separate
+QFT,173,Trotter birinci mertebe,PASS,True,not individually cross-tested; new model tests separate
+QFT,174,Strang ikinci mertebe,PASS,True,not individually cross-tested; new model tests separate
+QFT,175,Kraus CPTP,PASS,True,not individually cross-tested; new model tests separate
+QFT,176,Lindblad iz korunumu,PASS,True,not individually cross-tested; new model tests separate
+QFT,177,Dephasing kanal,PASS,True,not individually cross-tested; new model tests separate
+QFT,178,Choi pozitiflik,PASS,True,not individually cross-tested; new model tests separate
+QFT,179,Projeksiyon bilgi kaybı,PASS,True,not individually cross-tested; new model tests separate
+QFT,180,Lattice QCD continuum,OPEN,True,not individually cross-tested; new model tests separate
+QFT,181,İki alan kütle karışımı,PASS,True,not individually cross-tested; new model tests separate
+QFT,182,Kritik kuplaj,PASS,True,not individually cross-tested; new model tests separate
+QFT,183,Tachyonik özdeğer,PASS,True,not individually cross-tested; new model tests separate
+QFT,184,Duffing enerji,PASS,True,not individually cross-tested; new model tests separate
+QFT,185,Hartree etkin kütle,PASS,True,not individually cross-tested; new model tests separate
+QFT,186,Yüksek frekans türev ortalaması,PASS,True,not individually cross-tested; new model tests separate
+QFT,187,Aynı anda doğrusal/nonlinear profil,PASS,True,not individually cross-tested; new model tests separate
+QFT,188,Magnus sıralama,PASS,True,not individually cross-tested; new model tests separate
+QFT,189,Zamana bağlı baz bağlantısı,PASS,True,not individually cross-tested; new model tests separate
+QFT,190,Geri besleme kararlılık örneği,PASS,True,not individually cross-tested; new model tests separate
+QFT,191,Vakum kesme enerjisi,PASS,True,not individually cross-tested; new model tests separate
+QFT,192,Casimir 1B zeta,PASS,True,not individually cross-tested; new model tests separate
+QFT,193,Casimir 3B ideal plaka,PASS,True,not individually cross-tested; new model tests separate
+QFT,194,Sonsuz mod sayı yakınsaklığı,PASS,True,not individually cross-tested; new model tests separate
+QFT,195,Sonsuz mod enerji ıraksaması,EVAL,True,not individually cross-tested; new model tests separate
+QFT,196,Kritik log ölçek,PASS,True,not individually cross-tested; new model tests separate
+QFT,197,UV-IR çakışan limit,PASS,True,not individually cross-tested; new model tests separate
+QFT,198,Kozmolojik sabit problemi,OPEN,True,not individually cross-tested; new model tests separate
+QFT,199,Tam 4B etkileşen QFT inşası,OPEN,True,not individually cross-tested; new model tests separate
+QFT,200,GR-QFT tam birleşim,OPEN,True,not individually cross-tested; new model tests separate

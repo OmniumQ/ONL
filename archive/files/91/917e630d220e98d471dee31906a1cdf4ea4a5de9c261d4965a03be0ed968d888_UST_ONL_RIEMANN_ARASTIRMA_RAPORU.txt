@@ -1,0 +1,153 @@
+# UST–ONL–Riemann Hipotezi: kaynak incelemesi, kesin bağıntılar, koşullu modeller ve kanıt boşluğu
+
+**Tarih:** 27 Kasım 2026. **Statü:** Araştırma notu; Riemann Hipotezi kanıtı değildir.
+
+## 0. Kaynak kapsamı, statü ve terminoloji
+
+UST projesinin erişilebilir Kütüphane envanterindeki **22 TXT dosyasının** tamamında Riemann/zeta/asal ve ONL konuları için tam-dosya terim araması yapıldı; ilgili pasajlar ve kısa dosyaların içerikleri incelendi. Temel kaynaklar `UST_Constitution_v1_tex.pdf`, `UST_Core_Mathematics_tex.pdf` ve `Yapıştırılan metin*.txt` notlarıdır. `UST_ERKEN_DONEM_32_SAYFA_TAM_METIN.txt` 3768 satır; `Yapıştırılan metin(8).txt` 14968 satır; `(9).txt` 18494 satırdır; çok uzun transkriptler için her satırın bağımsız bilimsel doğrulaması yapılmadı. Hedefli sorguda "Riemann" çoğunlukla **Riemann eğriliği** için kullanılmaktadır; hipotezin sıfırlarını ONL'den çıkaran kaynak-tabanlı bir teorem bulunmadı.
+
+Temel ONL tanımı (Core Mathematics Bölüm 2):
+
+\[\operatorname{ONL}=\mathbb R^-\cup\{-0\}\cup\{\Omega_0\}\cup\{+0\}\cup\mathbb R^+.\]
+
+`−0` ve `+0` standart aritmetik 0 sayısından ayrı yönlü **sınır tohumlarıdır**; `Ω₀` ontolojik kaynak ve geçiş elemanıdır, sıradan reel sayı değildir. `Ω₀`, fiziksel `|O⟩` sıfır modu ve etkin `Φ_Ω(x)` alanı özdeş değildir. `Source Number` da ontolojik Omnium ile özdeş ilan edilemez.
+
+UST kök hiyerarşisi korunmuştur: `U∞ → Ω₀ → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR+QFT → ...`. 17 proje postülatıdır; klasik Riemann Hipotezi'nin bir varsayımı değildir. Daha eski TXT dosyalarında `ONL ≅ P¹(R)` gibi bir yorum vardır; fakat klasik projektif doğru yalnız bir sonsuz nokta ekler ve burada üç ayrık yönlü/sınır elemanın korunması için ek ayrık/dallı yapı gerekir. `Ω₀=∞` otomatik değildir.
+
+## 1. Problem
+
+\[\zeta(s)=\sum_{n\ge1}n^{-s}\quad (\Re s>1),\qquad \zeta(s)=\prod_p(1-p^{-s})^{-1}\quad (\Re s>1).\]
+
+Meromorfik devamı yapılan zeta fonksiyonunun kritik şeritteki `0 < Re s < 1` bütün sıfırları için Riemann Hipotezi `Re ρ = 1/2` önermesidir. `Riemann` eğrilik tensörü `R^α_{ βμν}` ile bu iddia farklı problemlerdir. 
+
+\[\xi(s)=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s),\quad \xi(s)=\xi(1-s).\]
+
+Xi tüm düzlemde analitiktir ve sıfırları zeta'nın gayri-trivial sıfırlarına eşittir.
+
+## 2. ONL'nin matematiksel temsil adayı (mevcut UST teoremi değildir)
+
+Pozitif `x` değişkeni için `u=ln x` koyalım. `u<0` Kanal C'nin (-0 tarafı), `u>0` Kanal Q'nun (+0 tarafı), `u=0` ise **yalnız temsil koordinatı olarak** bağlantı yüzeyi seçilir. `u=0` sayısını ontolojik `Ω₀` ile özdeşleştirmiyoruz. Kanal değişimi `u ↦ −u`, eşdeğer biçimde `x ↦ 1/x` olsun. Böylece ONL'nin yönlü sınır yapısını Mellin analizinin iki yarısına temsil eden matematiksel harita vardır.
+
+Jacobi theta:
+\[\vartheta(x)=\sum_{n\in\mathbb Z}e^{-\pi n^2x},\qquad \vartheta(x)=x^{-1/2}\vartheta(1/x),\quad x>0.\]
+
+Bu eşitlik **Poisson toplam formülünden gelen klasik teoremdir**, UST'den türetilmiş yeni bir fiziksel yasa değildir.
+
+\[\pi^{-s/2}\Gamma(s/2)\zeta(s)=\tfrac12\int_0^\infty(\vartheta(x)-1)x^{s/2-1}\,dx\quad (\Re s>1).\]
+
+`x∈(0,1)` (ONL-C) ve `x∈(1,∞)` (ONL-Q) parçalarını ayıralım. Birinci aralıkta `x↦1/x` ve theta dönüşümü kullanıldığında, analitik devam olarak:
+
+\[\boxed{\Lambda(s)=\frac1{s(s-1)}+\sum_{n=1}^\infty\int_1^\infty e^{-\pi n^2x}[x^{s/2-1}+x^{(1-s)/2-1}]\,dx}.\]
+
+Burada `Λ(s)=π^(−s/2)Γ(s/2)ζ(s)`; integral ifadesi kutuplar dışında analitik devam verir.
+
+**Yönlü kanal tanımı:**
+\[\mathcal Q(s)=\sum_{n\ge1}\int_1^\infty e^{-\pi n^2x}x^{s/2-1}\,dx,\qquad \mathcal C(s)=\mathcal Q(1-s).\]
+
+Sayılar bakımından hesaplanabilir tam özel-fonksiyon gösterimi:
+\[\mathcal Q(s)=\sum_{n=1}^\infty(\pi n^2)^{-s/2}\Gamma\!\left(\frac s2,\pi n^2\right).\]
+
+Buradaki `Γ(a,z)` üst eksik Gamma fonksiyonudur. Sonuç:
+
+\[\boxed{\xi(s)=\frac12+\frac{s(s-1)}2[\mathcal Q(s)+\mathcal C(s)]}\quad\text{ve}\quad \mathcal C(s)=\mathcal Q(1-s).\]
+
+**Böylece zeta'nın tam bir iki-kanallı integral ayrışımı türetildi.** Bunun kaynağı Jacobi theta özdeşliği; `Q/C` adlandırması ONL ile bir **yorum/eşleme**. Matematiksel açıdan klasik özdeşlik yeniden yazılmıştır. `N_b`, `T_Om` ve `17` sabitlerinin bu özdeşlikte görünmemesi önemli: henüz UST'ye özgü bir aritmetik düzeltme türetilmedi.
+
+## 3. Kritik doğru üzerindeki kesin kanal dengesi
+
+`s=1/2+it` için `1−s=conj(s)` olduğundan ve integral gerçek çekirdekli olduğundan `C(s)=conj(Q(s))`:
+
+\[\Xi(t):=\xi(\tfrac12+it)=\frac12-(t^2+\tfrac14)\Re\mathcal Q(\tfrac12+it).\]
+
+Böylece **kritik doğru üzerindeki bir sıfırın eşdeğer koşulu**:
+
+\[\boxed{\Re\mathcal Q(\tfrac12+it)=\frac1{2(t^2+1/4)}.}\]
+
+Bu sıfır koşulu zeta sıfırlarını *arama* için kullanışlıdır; bütün sıfırların doğru üzerinde olduğunu ispatlamaz, çünkü `Re s≠1/2` bölgesinde ilave kök olmadığını dışlamaz.
+
+## 4. Sayısal doğrulama
+
+`ust_onl_riemann_checks.py` 65 ondalık duyarlıklı `mpmath` ile `Q(s)` için üst eksik Gamma toplamını (`n≤8`) değerlendirir; doğrudan `xi(s)` ile kıyaslar; ilk 10 zeta sıfırını `zetazero(k)` ile yeniden hesaplar. `xi` değerlerinde örnek `t∈{0,1,5,10,14,14.134725...,21.022039...}` karşılaştırmalarında mutlak fark `< 6.3×10^−67` düzeyindedir (kesme hatası burada çok daha küçüktür; kayan nokta duyarlılığı baskın). İlk 10 kritik doğru sıfırında dengedeki sayısal kalıntılar ~`10^−66` veya altında elde edildi. Bu **yeni bir sıfır doğrulama teoremi değil**, klasik özdeşliğin yüksek hassasiyetli kontrolüdür. Ayrıntılar `results.json`, `xi_samples.csv`, `first_ten_zeros.csv`.
+
+## 5. ONL kaynaklı Q–Omnium–C Hamiltonyeni ve 17 iç mod
+
+Kaynakla ilişkili üç sektörlü örnek:
+\[H_3/(\hbar\omega)=\begin{pmatrix}0&N_b&0\\N_b&0&C_{cb}\\0&C_{cb}&0\end{pmatrix}.\]
+
+\[N_b=(3-\sqrt3)/2-\alpha/17=0.6335453401820731,\quad C_{cb}=1-N_b=0.3664546598179269,\quad T_{Om}=e^{-2\pi N_bC_{cb}}=0.2325291346755397.\]
+
+\[\operatorname{spec}(H_3/\hbar\omega)=\{-\lambda,0,+\lambda\},\quad\lambda=\sqrt{N_b^2+C_{cb}^2}=0.7318939238500968.\]
+
+Başlangıç `|Q⟩` ve `u=ωt` için:
+\[A_Q=(C_{cb}^2+N_b^2\cos\lambda u)/\lambda^2,\quad A_O=-i(N_b/\lambda)\sin\lambda u,\quad A_C=(N_bC_{cb}/\lambda^2)(\cos\lambda u-1).\]
+
+\[P_Q+P_O+P_C=1,\quad P_{C,max}=4N_b^2C_{cb}^2/\lambda^4=0.7513863887116022\quad(u=\pi/\lambda=4.2924152684).\]
+
+**Önemli model varyantı:** `Ccb` kuplajı ayrıca `T_Om` ile çarpılırsa aynı formülden maksimum `P_C≈0.069811577` çıkar. `T_Om`'un geçiş *genliği* veya *olasılığı* statüsü ve Hamiltonyene nasıl girdiği source registry'de sabitlenmelidir. Yukarıdaki üç mod özspektrumu zeta sıfırları değildir.
+
+17 düğümlü halka Laplasyeni `L17=2I−S−S†` için:
+\[\lambda_k(L_{17})=4\sin^2(\pi k/17),\quad k=0,...,16,\quad \operatorname{Tr}L_{17}=34,\quad\operatorname{Tr}L_{17}^2=102.\]
+
+17×17 **sonlu** Hermisyen matrisin yalnız 17 özdeğeri vardır. Zeta'nın gayri-trivial sıfırları sonsuz adettir. Dolayısıyla tek başına `L17`, `H3` veya herhangi bir sabit sonlu boyutlu matris, tüm zeta sıfırlarına bire bir eşlenemez. Sayısal 17 örüntüsü asal sayıların global dağılımını kanıtlamaz.
+
+## 6. Duruma bağlı nonlineer geçiş hesabı
+
+Koşullu Kerr benzeri etkin model:
+\[i\dot\psi=H_3\psi/(\hbar\omega)+\chi\,\operatorname{diag}(|\psi_Q|^2,|\psi_O|^2,|\psi_C|^2)\psi.\]
+
+Bu **klasik etkileşimli amplitüd yaklaşımı**, tam lineer kuantum teorisinin temel durum evrimini değiştiren kanıtlanmış UST kanunu değildir. `|Q⟩` başlangıcı ve `u=4.2924152684` için:
+
+| χ | P_Q | P_O | P_C |
+|---:|---:|---:|---:|
+| 0 | 0.2486136 | ~0 | 0.7513864 |
+| 0.2 | 0.2515713 | 0.00092846 | 0.7475002 |
+| 1 | 0.3231829 | 0.06680875 | 0.6100083 |
+| 3 | 0.8060902 | 0.1494071 | 0.0445028 |
+
+Sonuç: nonlineer kanal dinamiği geçiş olasılıklarını etkiler. Ancak nonlinear `χ` değerleri Riemann Hipotezi hakkında bir kısıt üretmez. Zeta'nın fonksiyonel denklemine müdahale eden bir deforme modelde önce analitik devam, Euler çarpımı ve simetri yeniden kanıtlanmalıdır.
+
+## 7. Simetrinin tek başına yeterli olmaması — açık karşı örnek
+
+Bir fonksiyonda `F(s)=F(1−s)` olması, köklerinin `Re s=1/2` üzerinde bulunmasını zorunlu kılmaz.
+
+Örneğin:
+\[F(s)=(s-\tfrac12)^2-(\tfrac15)^2\quad\Rightarrow\quad F(s)=F(1-s),\quad F(0.3)=F(0.7)=0.\]
+
+Dolayısıyla ONL'nin yansıma simetrisi tek başına RH ispatı oluşturmaz.
+
+## 8. Asal sayılar, Euler çarpımı, gerekli spektral iz
+
+\[-\zeta'(s)/\zeta(s)=\sum_{n\ge1}\Lambda(n)n^{-s}=\sum_p\sum_{k\ge1}(\ln p)p^{-ks},\quad \Re s>1.\]
+
+Burada `Λ(n)` von Mangoldt fonksiyonudur. Bu seri kritik şeritte terim terim doğrudan kullanılamaz; analitik devam/dağılımsal iz teoremi gerekir. RH ile asal sayı sayımının güçlü kalan hata kestirimleri arasındaki bağlantı NIST DLMF §25.16'da verilmiştir:
+\[\mathrm{RH}\iff \forall\varepsilon>0:\quad \psi(x)=x+O(x^{1/2+\varepsilon}).\]
+
+**Hilbert–Pólya için gereklilik:** UST kaynaklı, iyi tanımlı sonsuz boyutlu bir kendine eşlenik `H_UST` ve normalize spektral determinant `D(s)` bulunmalı; `D(s)=h(s)ξ(s)` (`h` tüm düzlemde sıfırsız) **ispatlanmalı**. `H` kendine eşlenikse özdeğerler gerçektir ve `s=1/2+i E` otomatik doğru üzerindedir. Fakat `D(s)=hξ` ispatı olmadan herhangi bir Hermisyen matristen bu sonuç çıkarılamaz. Ayrıca Riemann–von Mangoldt sayım yasasına uygun sonsuz spektrum gereklidir:
+\[N(T)=\frac{T}{2\pi}\ln\frac T{2\pi}-\frac T{2\pi}+O(\ln T).\]
+
+17 iç modla tensörlenmiş sonsuz boyutlu dış Hilbert uzayı bir aday olabilir; ancak sınır koşulları, öz-eşleniklik, ölçeklenebilir enerji özdeğerleri ve asal iz formülü eksiktir.
+
+## 9. Dört Kasa ve NEFİ–RA–GÖK–Nİ'nin olası konumu
+
+Dört Kasa: K1 mikro durum/kuantum transfer, K2 ölçüm referansı, K3 makro/kozmik dinamik, K4 toplam korunum ve ölçek senkronizasyonu. Riemann Hipotezi saf matematiksel iddiadır; ek kozmolojik değişkenlerin kullanılması matematiksel zorunluluk değildir.
+
+NEFİ (mühürleme), RA (işleme/kodlama), GÖK (iletim), Nİ (yeniden oluşturma) kaynakta fiziksel bilgi döngüsüdür; Jacobi theta `x↦1/x` simetrisine eşitlenmesi kaynaklarda kanıtlı değildir. İlişki kurulacaksa ayrıca doğrulama gerekir.
+
+## 10. Kanıtın kapanması için somut teknik problemler
+
+1. **Topoloji:** ONL için açık topoloji, uygun ölçü, sınır izleri ve `−0/+0/Ω₀` temsil fonksiyonları tanımlanmalı.
+2. **Öz-eşleniklik:** C/Q iki yarıdaki diferansiyel operatör için doğru eşleşme/sınır koşulları ve kendine eşleniklik ispatlanmalı.
+3. **Zeta eşlenmesi:** Elde edilecek seküler determinantın `ξ(s)` ile sıfırsız çarpana kadar aynı olduğunu ispat etmek zorunludur.
+4. **Asal iz:** İz formülü, özellikle bütün asal kuvvetler için ağırlıkları ve `ln p` periyotlarını tam üretmeli.
+5. **Tüm sıfırlar:** Yalnız kritik doğru üzerindeki sıfırları tespit etmek değil, **dışarıda sıfır olmadığını** ispatlamak gerekir.
+6. **İleri model:** Nonlineer alan, 17 postülatı veya `T_Om` zorunluysa theta fonksiyonel denklemine ve zeta analitik devamına zarar vermemeli; hiçbir sabit keyfi seçilmemeli.
+
+**Son karar:** ONL üzerine kurulabilen kesin theta–Mellin iki-kanal özdeşliği vardır; ilk 10 sıfırda yüksek duyarlıkla doğrulandı. Bu UST'nin çözümü değil, klasik özdeşliğin ONL-geometrisi yorumudur. Şu aşamada RH hakkında yeni ispat, sıfır dışlama teoremi veya UST kaynaklı asal dağılım teoremi elde edilmedi. İlerleme için en kuvvetli araştırma ekseni, ONL üzerinde kendine eşlenik *sonsuz boyutlu* operatör ve zeta'yla tam eşdeğer determinant inşasıdır.
+
+## 11. Kaynak envanteri
+
+Birincil UST: `UST_Constitution_v1_tex.pdf`, `UST_Core_Mathematics_tex.pdf` (Core Bölüm 2–3), `UST_L.pdf` ve erken dönem kayıtlar. 22 TXT: `ust.txt`, `UST_ERKEN_DONEM_32_SAYFA_TAM_METIN.txt`, `UST_MASTER17_OMNIUM_HERYERDE_HESAP_CIKTISI.txt`, `Yapıştırılan metin.txt`, `(1).txt`, `(2).txt` (iki ayrı adlandırma), `(3).txt`, `(4).txt`, `(5).txt`, `(6).txt`, `(7).txt`, `(8).txt`, `(9).txt`, `(10).txt`, `Yapıştırılan metin (2)(1).txt`, `Yapıştırılan metin(20261123-195414).txt`, `(...-200430).txt`, `(...-202725).txt`, `(...-213446).txt`, `(...20261124-135006).txt`, `(...20261124-143512).txt`. Kaynak iddialarının teorem, postülat ve hesap ayrımı için eski TXT yanıtları doğrudan kanıt sayılmadı.
+
+Haricî kaynaklar: Clay Mathematics Institute (RH problem sayfası, 27 Kasım 2026); NIST DLMF §25.10, §25.16; Jacobi theta/Poisson toplamı ve klasik Riemann–von Mangoldt sonuçları.
+
+**Yeniden üretim:** `python ust_onl_riemann_checks.py` (numpy, scipy, mpmath gerekir), `results.json`, `xi_samples.csv`, `first_ten_zeros.csv`, `channel_nonlinear.csv`.

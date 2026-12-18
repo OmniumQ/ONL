@@ -1,0 +1,7 @@
+model,h,condition,d_before,d_after,policy_before,policy_after,h_after,metric_norm_squared
+ONL,0,0,1,1,0,0,0,1.25
+ONL,1,0,2,2,1,1,1,2.111111111111111
+OMNL,0,0,1,1,0,0,0,1.25
+OMNL,1,0,2,2,1,1,1,2.111111111111111
+OONL,0,0,1,1,0,0,0,1.25
+OONL,1,0,2,2,1,1,1,2.111111111111111

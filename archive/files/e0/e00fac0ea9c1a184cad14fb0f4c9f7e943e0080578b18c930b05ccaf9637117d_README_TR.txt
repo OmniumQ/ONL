@@ -1,0 +1,19 @@
+ONL-SIM R02 — Kaynak referanslı karşılaştırmalı dört işlem tabloları
+9 Aralık 2026 | Yeni sonlu aday gerçekleştirim, ONL/OMNL/OONL kurucu yasalarının evrensel ispatı değildir.
+
+Önceki kaynaklar (yerel özgün arşivler):
+- ONL_SIM_DINAMIK_R01/README.md, model.py
+- ONL_KAYNAK_SIFIRI_GOSTERIM_KURALI_20261208.md
+- ONL_GITHUB_RESEARCH_2026-12-08_COMPLETE_TR_EN.zip / core/ONL_AR/README_TR.md
+- ONL_UPPER_GITHUB_2026-12-08/OMNL/docs/ARASTIRMA_TR.md
+- OONL_ORNEK_R01/check.py
+
+Ortak boyutsuz koordinat: u=(x-o_Omega)/h_Omega, o=10, h=2 örnek kesit. u=n, theta=0. 9 giriş etiketi: -3,-2,-1,-0,Omega,+0,+1,+2,+3. Üç sıfır izdüşümlü etiket aynı kaynak merkezinin durumlarını gösterir. Negatif ve pozitif sıfır yön etiketleri ayrıdır; cebirsel katsayıları aynı olabilir. İşlem sonucu bu dokuz etiketten biriyle sınırlı değildir. Yeni katsayıları otomatik olarak tek etikete indirgemiyoruz.
+
+Standart: nI. Standart kuantum operatör cebiri: nI+e_n (n!=0), 0I (n=0). e_-3=-X,e_-2=e_-1=-Z,e_1=e_2=Z,e_3=X. ONL: n+bE, E²=0; b=-1 negatif ve -0, b=+1 kaynak, +0 ve pozitif. OMNL: aynı katsayılar, E²=1 (önceden kullanılan split/parite cebiri; OMNL'nin bütün dinamiği değil). OONL: aynı Pauli operatörleri ve sıfır izdüşümünde -Z,Y,Z. Bu seçimler örnek koşullardır; ONL ve OMNL belirli tau değerlerine zorunlu değildir. İki ek kontrol: standart kuantum cebirinde OONL ile özdeş girdiler (quantum_matched); ONL-AR tau=-1. Pauli matrisleri fiziksel durumlar değil, operatörlerdir. Skaler izdüşüm Tr(A)/2, fiziksel ölçüm beklentisi değildir.
+
+İşlemler: A+B, A-B, AB, AB^{-1} (sağ bölüm). E²=tau için AB=(ac+tau bd)+(ad+bc)E; ters payda c²-tau d². Genel matris tersinde determinant sıfırsa UNDEFINED. ONL-LAW-001 ayrı kaynak özdeşliği burada bölme ile özdeşleştirilmedi. Gerçek cebirsel sıfırın tersi hiçbir modelde yoktur. Seçilmiş kaynak temsilinin terslenebilir olması sıfıra bölme çözümü değildir. OONL geometrisi için bu örnekte Pauli doğrultuları kullanılmış, küresel durum uzayının genel dinamiği veya tam UCM evrimi çalıştırılmamıştır. Kapalı deneyler yeniden açılmadı.
+
+28 tablo, her tablo 9x9: 2268 hücre (5 ana model + 2 kontrol). 2115 tanımlı işlem, 153 terslenemez payda. Toplama/çıkarma geri kazanımı ve tanımlı bölümün B ile sağdan çarpılınca A'yı geri vermesi kesin sembolik aritmetikte kontrol edildi. Çarpımın doğrudan matris hesabı kullanıldı (bağımsız ispat sayılmaz). Tablolarda 1,2 gibi sabitler I ile çarpılmış skalerleri ifade eder. I harfi SymPy çıktılarında sanal birim i anlamındadır; matris birimi örtük. X,Y,Z Pauli üreteçleri. E kaynak cebiri üreteci. all_results.csv tam hücre verisi, summary.json özet, *_tables.txt okunabilir dört tablo, *_add.csv vb. tekil tablolar.
+
+Yeniden üretim: Python 3 + sympy; python calculate.py. Fiziksel kuantum donanımı veya performans deneyi yok. Yalnız koordinat referansını değiştirmek işlemlerin sonuçlarını değiştirmez; farklar içsel durum ve çarpım yasasından doğar. Aynı girdilerde OONL ve standart matris cebiri tamamen eşleşir.

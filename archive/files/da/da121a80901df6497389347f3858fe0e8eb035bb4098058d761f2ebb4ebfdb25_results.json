@@ -1,0 +1,27 @@
+{
+  "AR_transport_exact": 17500,
+  "AR_untransported": {
+    "tests": 30625,
+    "fail": 16800
+  },
+  "MT_transport": {
+    "valid": 4725,
+    "singular": 175
+  },
+  "AR_SORT_naive": {
+    "tests": 4375,
+    "fail": 2800
+  },
+  "SR_RAD_QD": {
+    "tests": 401,
+    "rank_drop": 1,
+    "max_isometry_error": 2.220446049250313e-16,
+    "max_QD_error": 0.0,
+    "max_inverse_norm": 199.99999999999983
+  },
+  "AS_scalar_only": {
+    "tests": 100,
+    "unsafe": 50
+  },
+  "SIM_SORT_jet_transport": 3125
+}

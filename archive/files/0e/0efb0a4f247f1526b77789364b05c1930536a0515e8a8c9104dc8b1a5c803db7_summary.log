@@ -1,0 +1,48 @@
+FITS
+  method  ratio   N  exact  censored  lower_bound_ols_bits_per_var  tobit_bits_per_var  tobit_sigma                                                                 model
+guarded   3.00 210     72       138                      0.085656            0.314381     0.691070 Gaussian log2(peak), censor at log2(1025); descriptive not asymptotic
+guarded   4.00 210     98       112                      0.130946            0.283021     0.850489 Gaussian log2(peak), censor at log2(1025); descriptive not asymptotic
+guarded   4.26 210    119        91                      0.142061            0.230547     0.875491 Gaussian log2(peak), censor at log2(1025); descriptive not asymptotic
+guarded   5.00 210    153        57                      0.165820            0.202549     0.807267 Gaussian log2(peak), censor at log2(1025); descriptive not asymptotic
+guarded   6.00 210    189        21                      0.163768            0.171744     0.750668 Gaussian log2(peak), censor at log2(1025); descriptive not asymptotic
+WIDTH
+    method  exact_with_width  all_with_width  exact_spearman  lower_bound_spearman  median_gap_width_minus_logpeak  bound_violations
+  guarded               631             631        0.617570              0.617570                       15.726204                 0
+mindegree               122            1050        0.012633              0.510976                        8.780941                 0
+  minfill               115            1050        0.016718              0.495996                        8.719229                 0
+  natural               160            1050        0.134127              0.577424                        9.029895                 0
+SUMMARY
+  method  n  ratio    N  exact  capped  peak_p10_lower  peak_median_lower  peak_p90_lower  transitions_median_lower  observed_runtime_median_ms  exact_runtime_median_ms
+guarded 20   4.26 30.0   30.0     0.0            37.3               70.5           102.6                    1107.0                    0.468267                 0.468267
+guarded 25   4.26 30.0   30.0     0.0            72.2              120.5           234.0                    2082.0                    1.098465                 1.098465
+guarded 30   4.26 30.0   30.0     0.0           122.8              280.0           755.0                    4997.0                    3.130465                 3.130465
+guarded 35   4.26 30.0   20.0    10.0           329.0              672.0          1025.0                   10565.5                    9.143130                 9.170605
+guarded 40   4.26 30.0    8.0    22.0           616.0             1025.0          1025.0                    6473.0                    9.715505                13.396600
+guarded 45   4.26 30.0    1.0    29.0          1025.0             1025.0          1025.0                    5205.5                   10.713150                22.004700
+guarded 50   4.26 30.0    0.0    30.0          1025.0             1025.0          1025.0                    5026.0                   13.633750                      NaN
+METHODS
+                 N  exact  capped  peak_p10_lower  peak_median_lower  peak_p90_lower  transitions_median_lower  observed_runtime_median_ms  exact_runtime_median_ms
+method                                                                                                                                                            
+guarded    1050.0  631.0   419.0            57.9              557.0          1025.0                    4790.0                    5.714580                 2.258280
+mindegree  1050.0  122.0   928.0           785.4             1025.0          1025.0                    3071.0                    6.506615                 2.194230
+minfill    1050.0  115.0   935.0           906.8             1025.0          1025.0                    3071.0                    6.467200                 2.186460
+natural    1050.0  160.0   890.0           614.7             1025.0          1025.0                    3071.0                    5.628095                 1.885235
+portfolio  1050.0  631.0   419.0           906.8             1025.0          1025.0                   13587.0                   21.059500                12.747000
+BASELINES {'EXACT': 1143, 'UNKNOWN_CAP': 3} {'NOT_RUN': 671, 'EXACT': 389, 'UNKNOWN_CAP': 86}
+DPLL v BDD exact both 386 mismatch 0
+new exact DP rows 2072 validated independently 2072 SAT witnesses 1061
+paired guard/DPLL median 9.625942990513433 719
+exact all by family
+ method       guarded  mindegree  minfill  natural  portfolio
+family                                                      
+bandwidth3        10         12       12       12         12
+chain             12         12       12       12         12
+disjoint3         12         12       12       12         12
+matching          12         12       12        3         12
+planar_grid       12          4        6       12         12
+random3          631        122      115      160        631
+tree              12          9        9       10         12
+xor_chain          6         12       12       12         12
+xor_random        12          2        2        4         12
+portfolio rescue 8
+BDD paired guard 379 0.0906335392007224

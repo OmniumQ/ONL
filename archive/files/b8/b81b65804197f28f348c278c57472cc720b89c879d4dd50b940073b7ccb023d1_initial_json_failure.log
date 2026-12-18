@@ -1,0 +1,48 @@
+{
+  "exact": 48,
+  "norm": 48,
+  "large": 48,
+  "r2": 12,
+  "nonlinear": 60,
+  "dynamic": 36,
+  "hadamard": 8,
+  "max_r2_error": 9.416302227141675e-17,
+  "max_norm_error": 1.887379141862766e-15,
+  "max_dynamic_error": 1.6213865591180214e-16,
+  "max_norm_drift": 9.992007221626409e-16,
+  "max_hadamard_error": 4.522690705743559e-16,
+  "max_resolvent_residual": 1.704199346108038e-15
+}
+{
+  "exact": 48,
+  "norm": 48,
+  "large": 48,
+  "r2": 12,
+  "nonlinear": 60,
+  "dynamic": 36,
+  "hadamard": 8,
+  "max_r2_error": 9.416302227141675e-17,
+  "max_norm_error": 1.887379141862766e-15,
+  "max_dynamic_error": 1.6213865591180214e-16,
+  "max_norm_drift": 9.992007221626409e-16,
+  "max_hadamard_error": 4.522690705743559e-16,
+  "max_resolvent_residual": 1.704199346108038e-15,
+  "global_residual": 48,
+  "certificates": 6,
+  "max_finite_reference_ratio": 0.5267976996740615
+}
+Traceback (most recent call last):
+  File "/mnt/data/ONL_X2_R6/run.py", line 252, in <module>
+    save('scaled_degree.csv',scaled);summary.update(scaled_degree=len(scaled),underflow_count=sum(x['ordinary_underflow'] for x in scaled),min_log10_degree_norm_sq=min(x['log10_norm_sq'] for x in scaled));(D/'summary.json').write_text(json.dumps(summary,indent=2));print(json.dumps(summary,indent=2))
+                                                                                                                                                                                                                                           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/usr/lib/python3.13/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.13/json/encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "/usr/lib/python3.13/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type int64 is not JSON serializable

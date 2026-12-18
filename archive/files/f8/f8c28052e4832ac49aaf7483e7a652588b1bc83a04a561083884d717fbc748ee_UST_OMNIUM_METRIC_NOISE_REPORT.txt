@@ -1,0 +1,42 @@
+# UST–17: Omnium–metrik geri etkisi ve qubit gürültü spektrumu
+
+Tarih: 2026-11-24. Bu rapor doğrudan önceki `UST_17_REZERVUAR_KORELASYONU_MIKRO_TURETIM.md` ve `UST_MASTER17_KUANTUM_GEOMETRI_TAM_GERI_ETKI_TEK_EYLEM_2026-11-24.md` dosyalarıyla tutarlı bir **koşullu EFT/gürültü modeli** kurar. UST'nin deneysel spektrumu elde edilmiş değildir. GUHCT kullanılmamıştır.
+
+## 1. Korunan ayrımlar ve temel sistem
+Ontolojik Ω0, 17 iç uzayın tekil sıfır özmodu |O>, yerel skaler alan ΦΩ(x), ve gözlemciye bağlı metrik gμν(x) özdeş değildir. 17 boyut fiziksel ek uzay-zaman boyutu değildir. 17 postülattır; 17 olması kendiliğinden spektral 1/17 gürültü bastırması vermez. Dört Kasa farklı sektörlere ait dört ayrı fiziksel enerji kaynağı değildir.
+
+Korunan etkili eylem: S=∫√−g {F(Φ)R/2 − (∇X)^2/2 − X^TK(Φ,δ,h)X/2 − (∇Φ)^2/2 − V(Φ,δ,ϑ,h)+L_SM + L_device + L_bath}; F=M_P²−(8/51)Φ². Q–C geçişleri H_QOC, 17×17 frekans-kare K ve dinamik metrik aynı ortak sistemdedir. Metriğin QFT kaynaklı dalgalanmalarını **saf klasik genel görelilikten otomatik** elde etmiş saymıyoruz.
+
+## 2. Qubit enerji aralığının pertürbasyonu
+H_q=ℏ[ωq+δω(t)]σz/2 + H_transverse. δω=β_B+λΩ δΦΩ + λg δG. δG lokal qubit saatinin ölçtüğü metrik pertürbasyonunun ölçülebilir bileşimidir; çıplak h00 gauge-bağımsız gürültü gözlemlenebilir değildir. Qubit alan etkileri ilk ilkelerden λΩ,λg verilmeden sayısal saptanamaz.
+
+Simetrik klasik durağan gürültü için S_ab(ω)=∫dτ e^{iωτ}⟨β_a(τ)β_b(0)⟩. Gürültü vektörü v=(1,λΩ,λg) ve S_total=v† S(ω) v. Açılım: S_BB+λΩ²S_ΩΩ+λg²S_gg+2λΩ Re S_BΩ+2λg Re S_Bg+2λΩ λg Re S_Ωg. S(ω)≥0 ve |S_BΩ|²≤S_BB S_ΩΩ. Bağımsız yeni alanlar => çapraz terimler 0 ve ek gürültü negatif olamaz.
+
+Kuantum termal banyo için S_>(ω)=∫dt e^{iωt}⟨B(t)B(0)⟩ ve S_>(−ω)=e^{−βℏω}S_>(+ω) (termal denge ve tek işaret konvansiyonu). Enerji gevşemesi ve ısı yükü için bu asimetrik spektrum kullanılmalıdır; saf dephasing hesabı ısı salınımı anlamına gelmez.
+
+## 3. Omnium ve geometrinin spektral propagatör kaynağı
+D_R(ω,k)=[(ω+i0+)² I17−k²I17−K(Φ,δ,h)−Σ_R(ω,k)]^{-1}. Yerel Omnium izdüşümünün spektral yoğunluğu projeksiyondan elde edilir: ρΩ=−2 Im [o† D_R o] (retarded propagatör işaret konvansiyonu uygun tutulmak şartıyla). Alanın Hadamard / Keldysh korelatörü ve rezervuarın hazırlanan durumu S_ΩΩ'yi verir; tek başına retarded D_R veya 17 özdeğer gürültü gücünü belirlemez.
+
+Lineerleştirilmiş metrik hμν için D_g,R = [D_g,0,R^−1−Π_gg,R−Π_gΩ,R(D_Ω,0,R^−1−Π_ΩΩ,R)^−1Π_Ωg,R]^−1, yalnız ilgili ölçülebilir, gauge-sabitlenmiş doğrusal altblokta ve gerekli kısıtlar ile. Stokastik gravitasyonda N_μναβ(x,y)=1/2⟨{δT_μν(x),δT_αβ(y)}⟩_ren ve h-h korelasyonu retarded metrik Green fonksiyonlarıyla N'nin konvolüsyonundan gelir (ayrıca içsel metrik dalgalanmaları olabilir). S_Ωg için karma kuantum alan–enerji-momentum iki nokta korelatörü gerekir. 17 iç mod hiçbir şekilde tek başına bu karma korelatörü zorunlu olarak negatif yapmaz.
+
+## 4. Koşullu ve yeniden üretilebilir sayısal deney
+Boyutsuz spektral fonksiyonlar seçildi: S_BB(ω)=1/[1+(ω/0.6)²], S_ΩΩ=S_BB, S_gg=1/[1+(ω/0.12)²]. λΩ=0.6, λg=0.2. Bath-Omnium normalize çapraz korelasyonu r_BΩ=−0.8, diğerleri 0 olarak **harici mühendislik hipotezi**. Korelasyon matrisi [[1,−0.8,0],[-0.8,1,0],[0,0,1]] ve özdeğerleri (0.2,1.0,1.8) olduğundan PSD pozitiftir. Bir karşılaştırmada korelasyonlar 0 alınmıştır.
+
+S_corr=0.40 S_BB+0.04 S_gg; S_indep=1.36 S_BB+0.04 S_gg; S_base=S_BB.
+
+Türetilmiş değerler `results.json` ve `spectra.csv` dosyalarındadır. ω=0 için (baseline, independent, correlated)=(1,1.4,0.44); ω=1 için (0.264706,0.360568,0.106450).
+
+Gauss, durağan, klasik saf dephasing modelinde χ(t)=(1/2π)∫₀∞dω S(ω)4sin²(ωt/2)/ω², W(t)=exp[−χ(t)]. t=10 için W_base=0.015472, W_indep=0.003173, W_corr=0.173596. Bu sadece **seçilen boyutsuz varsayımsal korelasyonlara** aittir; T₂, watt veya sıcaklık ölçümü değildir. Yakınsak integral 0–200 aralığında hesaplanmış; yüksek frekans kuyruk katkısı bu hassasiyette ihmal edilmiştir.
+
+## 5. İki vites, fazlar, dört Kasa
+İki vites fiziksel kontrol hızı/frekans ölçeğini değiştirerek kontrol filtre fonksiyonu Y_v(ω,t) ve qubitin ωq frekansını değiştirebilir; iki hızın kendiliğinden frekans spektrumunu yok ettiği türetilmez. NEFİ–RA–GÖK–Nİ dört işlem olarak korunur, faz açıları zaman/alan bağımlıdır. Ölçülen dephasing χ_v=(1/2π)∫₀∞dω S_UST(ω)|Y_v(ω,t)|². Gerçek kapı hatası ve T1 için transvers etkileşim ve asimetrik kuantum spektrumu gerekir.
+
+Kasa 1: 17 mod, Φ, Q–C kuplajı, iki-nokta korelatörleri; Kasa 2: sezyum laboratuvar saatine göre kalibre S(ω), T1,T2 ve soğutma; Kasa 3: GR/FLRW ve kozmik madde–Omnium–karanlık sektör geri etkisi; Kasa 4: aynı çözümün global korunumu ve gözlemciler arası uzlaştırma. Dört kez enerji eklenmez, saat değişimi fiziksel gürültü azaltması değildir.
+
+## 6. Isı bilançosu
+Qubit H_q(t) için d⟨H_q⟩/dt=Tr(ρ̇ H_q)+Tr(ρ Ḣ_q). Rezervuar ısı akışı geçişlerde ℏωq[Γ_down P_exc−Γ_up P_ground] (işaret banyo içine pozitif). Sadece longitudinal saf dephasing (σz) durağan H_q ile, [H_q,σz]=0 => qubit enerjisi değişmez; faz bilgisinin kaybı ısı boşaltılmasıyla eşdeğer değildir. E→C→L düzeltmesi için ℏΔ Γ_corr P_error yakınsaması ancak hızlı C eliminasyonu ve iş kaynaklarının doğru ayrılması altında geçerlidir.
+
+## 7. Karar
+UST'nin gürültü azaltıcı fiziksel sonucu değil, *olası bir seçici gürültü spektrumu tasarım koşulu* bulundu. Önce λΩ,λg ve S_BΩ ile S_Ωg korelatörleri eylemden veya gerçek spektroskopi verisinden çıkarılmalı; ardından çapraz korelasyonun işareti ve büyüklüğü ölçülmeli. Mevcut sonuçlar Omnium'un gürültüyü kendiliğinden bastırdığını ya da toplam ısıyı azalttığını kanıtlamaz.
+
+Kaynaklar: Hu–Verdaguer arXiv:0802.0658; Cywiński ve diğerleri / noise spectroscopy arXiv:1705.02262; önceki UST mikroskobik türetim raporu.

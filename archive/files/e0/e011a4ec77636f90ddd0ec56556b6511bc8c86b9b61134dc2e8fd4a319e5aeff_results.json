@@ -1,0 +1,96 @@
+{
+  "contexts": 12,
+  "models": {
+    "Klasik": {
+      "adjunction": 786432,
+      "union": 786432,
+      "meet_fail": 115584,
+      "invariance": 12288
+    },
+    "ONL": {
+      "adjunction": 786432,
+      "union": 786432,
+      "meet_fail": 277200,
+      "invariance": 12288
+    },
+    "OMNL": {
+      "adjunction": 786432,
+      "union": 786432,
+      "meet_fail": 277200,
+      "invariance": 12288
+    },
+    "OONL": {
+      "adjunction": 786432,
+      "union": 786432,
+      "meet_fail": 367686,
+      "invariance": 12288
+    },
+    "ONNL+": {
+      "adjunction": 786432,
+      "union": 786432,
+      "meet_fail": 313418,
+      "invariance": 12288
+    }
+  },
+  "differences": [
+    [
+      0,
+      2304,
+      2304,
+      2487,
+      2542
+    ],
+    [
+      2304,
+      0,
+      576,
+      1641,
+      2336
+    ],
+    [
+      2304,
+      576,
+      0,
+      1632,
+      2319
+    ],
+    [
+      2487,
+      1641,
+      1632,
+      0,
+      1629
+    ],
+    [
+      2542,
+      2336,
+      2319,
+      1629,
+      0
+    ]
+  ],
+  "angular_distinct_relations": 24,
+  "radial_distinct_relations": 3,
+  "calibration": {
+    "angular": {
+      "tasks": 256,
+      "heldout": 3584,
+      "forced": 3132,
+      "forced_correct": 3132,
+      "ambiguous": 452,
+      "midpoint_correct": 3509,
+      "feasible": 256
+    },
+    "radial": {
+      "tasks": 256,
+      "heldout": 3584,
+      "forced": 3584,
+      "forced_correct": 3584,
+      "ambiguous": 0,
+      "midpoint_correct": 3584,
+      "feasible": 256
+    }
+  },
+  "two_evidence_adjoint": 4096,
+  "seed": 20261215
+}

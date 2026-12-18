@@ -1,0 +1,4 @@
+Görsel kaynakları / Figure provenance
+
+ONL ailesi 11 Aralık 2026 PDF, sayfa 3 (OMNL) ve sayfa 5 (OONL): vektör görselleri kırpılarak kullanılmıştır. İngilizce OMNL eşdeğer çizimi yeniden hazırlanmıştır. Number lines ve SIM grafikleri, MASTER arşivindeki onaylı gösterim ve indeks tanımları üzerinden yeniden çizilmiştir. 8 Aralık özgün GitHub ZIP dosyalarının ikili içerikleri erişilebilir olmadığından onların birebir kopyası olarak sunulmaz.
+ONL family PDF dated 11 December 2026, pages 3 and 5: vector figures cropped from the archive. The English OMNL figure is redrawn. Number-line and SIM figures are redrawn from archived approved notation and indexing definitions. The binary contents of the original 8 December GitHub ZIP files were not available; these are not represented as exact copies.

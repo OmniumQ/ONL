@@ -1,0 +1,221 @@
+# UST–MASTER17/QG-1: Tek kovaryant eylemden karşılıklı kuantum–geometri geri etkisi
+
+**Tarih:** 24 Kasım 2026. **Yöntem:** Kurucu 17 postülatı altında, Lorentzian 4B alan eylemi → ADM/lapse indirgeme → 17 kuantize homojen alan modunun Heisenberg/Gauss denklemleri → aynı Einstein-Hamilton kısıtına kuantum enerji kaynağı → eşzamanlı sayısal çözüm.  
+**Statü:** Sonlu modlu, yarı-klasik, doğrulanabilir *etkin araştırma gerçekleştirimidir*. Bütün 4B kuantum alan ilmekleri renormalize edilmiş, kuantum gravitasyonu UV-tamamlanmış veya fiziksel evren kalibre edilmiş değildir.
+
+## 1. Kaynaklara sadık kavramsal ayrım
+
+Referans UST raporları: `UST_MASTER17_TUM_MODELLER_BIRLIKTE_GRQFT_DENETIM_RAPORU_2026-11-24.md`, `UST_MASTER17_KANAL_C_KASA1_KOZMOLOJI_BIRLESIK_RAPORU_2026-11-24.md`, `UST_MASTER17_ANA_ZINCIR_BIRLESIK_TURETIM_2026-11-24.md`, `UST_MASTER17_0_ELEMENT_HERYERDE_GRQFT_LORENTZ_UNITERLIK_2026-11-24.md`. Bu belgeler, eski testte yalnızca klasik alanların metriği kaynakladığını ve kuantum `ψ` vektörünün *test-prob* kaldığını açıkça belirtiyor. O açık, aşağıda 17 gerçek alanın kuantize modlarının **beklenen enerji-momentumunu gerçekten metrik kaynağına katarak** gideriliyor.
+
+- Ontolojik `Ω₀`, iç sıfır mod `o`, yerel Omnium skaler alan `φ(x)`, 17 bileşenli QFT alanı `X_j(x)` **birbirinin aynı nesnesi değildir**. Burada `φ`, Omnium'un yerel skaler temsilidir; `X` kuantize edilen ayrı 17 bileşenli kolektif alandır. Sıfır mod `o=(1,...,1)/√17`, `P_O=ooᵀ`.
+- `H_17 ≅ C^17=C^16⊕C_O`; UST'nin iç Hilbert boyutudur, fiziksel uzay-zamanın 17 boyutlu olduğu iddiası değildir.
+- 25 Standart Model etiketinin farklı kaynaklarda farklı sayılması (12+12+1 ile 16+8+1) bu testte 25 bağımsız kuantum alanı içerildiği gibi yorumlanmıyor. Tam `L_SM` sembolik ana eylemde yer alır, sayısal kesitte kapalıdır.
+- `ξ=8/51` kaynakta seçilmiş UST kuplajıdır; genel QFT'de değişmez Seeley–DeWitt teoremi değildir. `N_b=(3−√3)/2−α/17`, `C_cb=1−N_b`, `T_Om=e^(−2πN_b C_cb)`, `κ₁=πN_b`, `κ₂=2κ₁` korunur.
+- İptal edilmiş Kasa-1 zamansal gölge/Floquet → üç fermiyon nesli hipotezi ana eyleme konmamıştır.
+
+## 2. Ortak dört boyutlu kurucu eylem
+
+Metrik işareti `(−,+,+,+)` ve `c=ħ=1`. `M̄_P²=1` sayısal birimidir. `F(φ)=1−ξφ²` ve `F>0` tanım bölgesidir. QFT alanı `X=(X₀,...,X₁₆)ᵀ` ve klasik arka plan alanları `Y=(φ,δ,ϑ,h)` (Higgs'in yalnızca radyal nötr örnek serbestlik derecesi) için:
+
+```
+S = ∫_{M4} d⁴x √−g {
+       1/2 F(φ) R
+     − 1/2 g^{μν} [∂μφ∂νφ+∂μδ∂νδ+∂μϑ∂νϑ+∂μh∂νh]
+     − V(φ,δ,ϑ,h)
+     − 1/2 g^{μν} ∂μ Xᵀ ∂ν X
+     − 1/2 Xᵀ K(φ,δ,h) X
+     + L_SM[g,ψ_SM,A,H, ...]
+   }
+```
+
+`L_SM` ve diğer 4B uzamsal modlar, *genel eylemin tanımı içinde* yer almakla birlikte, sayısal kesitte kapatıldı. Higgs `h` sayısal kesitte tek nötr skaler ile temsil edilir; bu, tam ayar-değişmez Standart Model'in nümerik integrasyonu değildir. 4 Kasa geometrik öz-zamanı, kendi ayrı bağımsız enerjisi olan dört skaler olarak sayılmaz; dört Kasa ortak çözümden türetilen saat/raporlama haritalarıdır.
+
+Seçilen **koşullu** potansiyel:
+
+```
+V= (mφ²/2)φ² + Λ_lock[1−cos(17δ−4ϑ)]
+   + (λ_h/4)(h²−v_h²)² + (λ_hφ/2)h²φ².
+```
+
+Burada `cos(17δ−4ϑ)` kaynakların son MASTER17 eşzamanlı eylem örneğiyle aynı *ansatz sınıfıdır*, 17 postülatından zorunlu sonuç değildir. `h²φ²` Higgs/Omnium portalına karşılık gelen nötr skaler kesittir. Çift kanallı matris:
+
+```
+L₁₇ = 2I−S−S†,
+o_j=1/√17,
+q_j(δ)=√(2/17)cos(2πj/17−δ),
+c_j(δ)=√(2/17)cos(4πj/17−2δ),
+W(δ)=C_cb(|q⟩⟨o|+h.c.)+N_b(|c⟩⟨o|+h.c.),
+A₁₇(δ)=(N_b/T_Om)L₁₇+κ_g W(δ), κ_g=g π N_b,
+B(δ)=s_A A₁₇(δ),
+K(φ,δ,h)=m₀² I+B(δ)²+(g_φ φ²+g_h h²)P_O.
+```
+
+Bu `K`, gerçek simetrik ve seçilen örnek kuplajlar için **pozitif tanımlıdır**; alanların frekans-kare matrisidir. `K`'nin kaynak Hamiltonyeni `A₁₇` ile bağı, önceki rapordaki pozitif kütle-matris haritalamasının **model alternatifi**dir. `m₀`, `s_A`, `g_φ`, `g_h` örnek kuplajları **ilk ilkelerden türetilmiş UST parametreleri değildir**. `g=1,2` iki UST vitesidir; kendiliğinden geçişin fiziksel tetiklenmesi açık kalır.
+
+## 3. Bir eylemden elde edilen alan ve Einstein denklemleri
+
+`S` üzerinde bağımsız `g`, `φ`, `δ`, `ϑ`, `h`, `X` varyasyonları yapılır. Heisenberg kuantum alanı için:
+
+```
+□_g X − K X=0.
+```
+
+Kaynak beklentisi (`U_{ij}=1/2⟨{X_i,X_j}⟩`):
+
+```
+□_g φ + (F'(φ)/2)R − V_φ − 1/2 Tr(K_φ U)=0,
+□_g δ − V_δ − 1/2 Tr(K_δ U)=0,
+□_g ϑ − V_ϑ=0,
+□_g h − V_h − 1/2 Tr(K_h U)=0.
+```
+
+Bu denklemlerde `□_g` zaman benzeri homojen alanda `−∂_t²−3H∂_t` olur; eşitlikler yukarıdaki işaret konvansiyonuyla okunmalıdır. **Kuantum mod kovaryansı**, Omnium ve açı alanlarını doğrudan geri etkiler.
+
+Einstein denklemi:
+
+```
+F(φ) G_{μν}=T_{μν}^{φ,δ,ϑ,h}+⟨T_{μν}^{X}⟩
+                    + ∇_μ∇_ν F − g_{μν}□F.
+```
+
+**Önemli:** `X` içinde C dahilse aynı C'nin `T_{μν}^C` tensörünü ayrı bir kez daha toplamaya izin yoktur. Sektörlere enerji ayrıştırmak için iç projektörler kullanılabilir ama toplam tensör bir kez hesaplanır. 4B sürekli teoride `⟨T_{μν}^X⟩_ren` için düzenleme ve kovaryant karşı-terimler gerekir; burada *sonlu ve homojen modal kesitte*, sonlu `⟨T_{μν}⟩` doğrudan hesaplanır. Bu, genel 4B renormalizasyon ispatı değildir.
+
+## 4. FLRW ve ADM: tek eylemin Hamiltonyen indirgemesi
+
+Düz FLRW `ds²=−N(t)²dt²+a(t)²d\mathbf x²`, birim koordinat hücresinde ve sınır terimleri çıkarıldıktan sonra klasik minisuperspace eylemi:
+
+```
+L_cl = −3aF(φ) ȧ²/N −3a²F'(φ)ȧ φ̇/N
+       + a³/(2N)(φ̇²+δ̇²+ϑ̇²+ḣ²) − N a³ V.
+```
+
+Kuantum alan için `X_j(t)` homojen modlarının kanonik Hamiltonyeni (birim koordinat hücresinde):
+
+```
+Ĥ_X(a,Y)= (1/(2a³)) Σ_j P_j² + (a³/2) Xᵀ K(Y)X,
+[X_i,P_j]=i ħ_eff δ_ij.
+```
+
+`ħ_eff=ħ/V_c` şeklinde, **koordinat hücresinin fiziksel birim normalizasyonu ile gelen hesaplama parametresidir**; doğanın Planck sabiti değiştirilmiyor. Kullanılan örnekte `ħ_eff=0.025` (boyutsuz normalize). Kuantum durum için Dirac–Frenkel eylemi:
+
+```
+S_joint = ∫dt { L_cl + (iħ_eff/2)(⟨ψ|ψ̇⟩−⟨ψ̇|ψ⟩)
+                   − N⟨ψ|Ĥ_X|ψ⟩ }.
+```
+
+Bu Hamiltonyenle tutarlı alan eylemi indirgemesidir. **Lapse N**, Einstein kısıtını üretir. `N=1` yalnız varyasyonlardan sonra seçilir.
+
+Klasik değişkenler `q_cl=(a,φ,δ,ϑ,h)` ve momenta `p_cl=(p_a,p_φ,p_δ,p_ϑ,p_h)` olsun. Kinetik matris:
+
+```
+G(a,φ)=[[-6aF, -3a²F'],[-3a²F', a³]],
+(p_a,p_φ)ᵀ=G(a,φ)(ȧ,φ̇)ᵀ.
+```
+
+**Kuantum kaynaklı tek toplam kısıt:**
+
+```
+C = 1/2 (p_a,p_φ) G⁻¹ (p_a,p_φ)ᵀ
+    + (p_δ²+p_ϑ²+p_h²)/(2a³) + a³ V
+    + ⟨Ĥ_X(a,φ,δ,h)⟩ = 0.
+```
+
+Son terim **önceki probe-only modellerinde yoktu**. Şimdi `a,φ,δ,h` değişince kuantum Hamiltonyeni değişir; `⟨Ĥ_X⟩` de *hem genişlemeyi hem alan hareketini* geri etkiler.
+
+## 5. Kuantum alanı gerçekten çözme: 17×17 kovaryans dinamiği
+
+`U=1/2⟨{X,Xᵀ}⟩`, `P=1/2⟨{P_X,P_Xᵀ}⟩`, `C_{ij}=1/2⟨X_iP_j+P_jX_i⟩` (ortalama alan sıfır seçilmiştir). Gaussian durumlarda Hamiltonyen kuadratik olduğu için **bu 3 matrisin sistemi tam kapalıdır**:
+
+```
+Ů = (C+Cᵀ)/a³,
+Ċ = P/a³ − a³ U K,
+Ṗ = −a³(K C + Cᵀ K).
+```
+
+Bu üç denklem 17 alanın tüm 2-nokta kuantum korelasyonunu, bütün eşzamanlı kanal kuplajlarıyla birlikte taşır. `U` ve `P` simetrik, `C` genelde simetrik olmak zorunda değildir. Kuantum enerji ve basınç:
+
+```
+ρ_X = Tr(P)/(2a⁶) + Tr(KU)/2,
+p_X = Tr(P)/(2a⁶) − Tr(KU)/2,
+⟨Ĥ_X⟩=a³ ρ_X.
+```
+
+Kuantum kaynak akısı doğrudan Hamiltonyenden çıkar:
+
+```
+ρ̇_X + 3H(ρ_X+p_X)
+   = 1/2 Tr(K_φ U) φ̇ + 1/2 Tr(K_δ U) δ̇
+     + 1/2 Tr(K_h U) ḣ.
+```
+
+Sağ taraf, **Omnium ve Higgs ile kuantum alan arasında çift yönlü iş/enerji aktarımı**dır. Bunlara karşılık gelen klasik alan kaynakları ters işaretle enerji bütçesinde bulunur. Toplam geometrik kısıt korunur. Ayrı bir `C → Ω` akımı ekleyip enerji çifte sayılmaz.
+
+Kanonik Einstein–alan hareketi:
+
+```
+q̇_cl = ∂C/∂p_cl,
+ṗ_cl = −∂C/∂q_cl,
+Ů, Ċ, Ṗ yukarıdaki Heisenberg denklemleridir.
+```
+
+**Bütün hareket aynı `C` ve aynı eylemden çıkar:** hiçbir zaman adımında Q, C, Omnium veya Higgs önce ayrı, sonra GR ayrı çalıştırılmaz. Kuantum ve klasik bütün değişkenler aynı ODE integratöründedir.
+
+### Einstein 00 denklemi ve doğrudan kuantum kaynak
+
+Bu eylem için 00 bileşeni:
+
+```
+3F H² = 1/2(φ̇²+δ̇²+ϑ̇²+ḣ²) + V + ρ_X −3H Ḟ.
+```
+
+Dolayısıyla `ρ_X` **sıfır seçilmedikçe** Omnium/Metrik değişimini etkiler. İkinci Friedmann/Raychaudhuri denklemi de aynı kısıt ve Hamilton hareketinden çıkar:
+
+```
+−2F Ḣ = (φ̇²+δ̇²+ϑ̇²+ḣ²)
+          + (ρ_X+p_X)+ F̈−H Ḟ.
+```
+
+## 6. 17 düğüm ve açıların rolü
+
+Grid iç durum açısı `2π/17`; dört evre `0, π/2, π, 3π/2` ve sürekli iç kanal açısı `δ(t)` birbirinden ayrıdır. `17:4` kilit potansiyeli bu ikisini bir modelde bir araya getirir. `δ(t)` çözümle değişir; sürekli 90 derece olmak zorunda değildir. Dört Kasa aynı kozmik çözümün çeşitli mikrofizik ve saat-ölçekli gözlem haritalarıdır; Kasa 1 (`tP/T_Om`), Kasa 2 (`0.6s`, erken kaynak seçimi), Kasa 3 (FLRW öz-zamanı), Kasa 4 (koordinat/metrik kıyası) sayısal ODE'de **farklı mutlak saniyeler aynı değişkenmiş gibi** karıştırılmaz.
+
+Altın oran `ϕ=(1+√5)/2`, asal/ikiz asal ve alternatif aritmetik grid modifikasyonları bu deneyin sabit `L17` yapısına **kanıtlanmış tekil kuplaj** olarak yerleştirilmedi. Daha önce hazırlanmış `UST_MASTER17_25_PHI_HIGGS_KOVARYANT_YENIDEN_KURULUS.md` aritmetik bağlantı ansatzları ayrı karşılaştırma sınıfıdır. Bunların tek eylemle varyasyonel tanımlanan `K` içinde ayrıca sınanması mümkündür; ama mevcut geri-etki sonucuna kanıtsız katsayı eklenmedi.
+
+## 7. Sayısal deney ve parametre kaydı
+
+**Boyutsuz hesap birimleri** `M̄_P=1, τ_ref=1`, `α=0.0072973525693`, `N=17`, `ξ=8/51`; örnek `m₀=.55`, `s_A=.12`, `g_φ=.65`, `g_h=.30`, `m_φ=.15`, `m_h=.12` (etiket; doğrudan kullanılmıyor), `v_h=.10`, `λ_h=.1`, `λ_hφ=.04`, `Λ_lock=.004`, `ħ_eff=.025`; başlangıç `a=1`, `φ=.17`, `δ=π/34`, `ϑ=.005`, `h=.11` ve sıfır başlangıç skaler momentumu. `p_a` kısıttan bulunan genişleyen daldır. Bu sayıların **hiçbiri kozmolojik ölçümden çıkarılmış evrensel tahmin değildir**; yeni örnek parametreler açıkça etiketlenmiştir.
+
+Başlangıç Gaussian kuantum durum, seçilen `K` matrisinin pozitif frekanslı *anlık normal mod vakumu*:
+
+```
+U(0)=ħ_eff K(0)^(−1/2)/2,
+P(0)=ħ_eff K(0)^(+1/2)/2,
+C(0)=0.
+```
+
+Kuantum geri etki **açık** ve **kapalı** modeller ayrı ayrı aynı başlangıç konfigürasyonuyla çalıştırılır; her koşunun kendi Hamiltonyen kısıtıyla tutarlı genişleyen başlangıç `p_a` değeri seçilir. Bu karşılaştırma, geometrik farkın kuantum stresinden kaynaklandığını ortaya koyar.
+
+| Koşu | a(t=.35) | Omnium φ | H | ρ_X | p_X | en büyük |C| |
+|---|---:|---:|---:|---:|---:|---:|
+| vites 1, **geri etki açık** | 1.089005862 | 0.156581357 | 0.231229940 | 0.156203277 | −0.035479245 | 2.78×10^-16 |
+| vites 1, geri etki kapalı | 1.013256503 | 0.167671540 | 0.037583512 | 0.188191803 | −0.006746862 | 6.94×10^-18 |
+| vites 2, **geri etki açık** | 1.089399846 | 0.156541779 | 0.232168413 | 0.157508089 | −0.035921289 | 3.33×10^-16 |
+| vites 2, geri etki kapalı | 1.013256503 | 0.167671540 | 0.037583512 | 0.189917228 | −0.006808846 | 6.94×10^-18 |
+
+Pozitif kovaryans matrisi korunuyor. En küçük simplektik özdeğer tüm dört koşuda `ħ_eff/2=0.0125` (yazdırılan hassasiyette) ile eşittir. Kısıt artığı 10^-16 düzeyindedir. **Bu test matematiksel kapanışın sonlu modal ve sayısal anlamda sağlandığına dair doğrudan kanıttır.** Gerçek renormalize 4B `⟨T_{μν}⟩` hesaplanmadığından genel kuantum gravitasyon ispatı değildir.
+
+## 8. Kalan P0 ve P1 şartları
+
+1. **P0-1:** Tek 4B eylemden ve lapse/Schrödinger varyasyonundan çıkan hesaplanmış *minisuperspace kesit* sağlandı. Tam SM, inhomojen momentum modları ve 4B 2PI etkin eylem çözümü henüz yok.
+2. **P0-2:** 17 iç mod kullanıldı. ONL ontolojisinden bu iç temsilin ve `K` etkileşimlerinin zorunlu çıkarımı henüz açık.
+3. **P0-3:** İlk kez gerçek kuantum Gauss kovaryansı Einstein kaynağı oldu; kontrol deneyinde kapatılıp nicel fark gösterildi. Ancak sonsuz modlu 4B `⟨Tμν⟩_ren` ve 2PI düzenleme yok; bu **sonlu modda** P0-3 kapanışıdır.
+4. **P0-4:** Gaussian pozitiflik, simplektik belirsizlik ve tek kısıtın koruması sağlandı. Uzaysal ADM kısıtlarının kuantum anomalisi, fiziksel spin-2 üniterlik ve mikro-nedensellik henüz ispatlanmadı.
+5. **P1:** Parametreler seçildiğinden ayırt edici a priori ölçülebilir tahmin üretilmedi. Önceki `r=2/(N_b N_e²)` formülünün `N_e=60` için doğru sayısal değeri `r≈0.0008769` olup 0.00318 değildir.
+
+**Son hüküm:** *UST'nin 17'li kuantize alan modları ile Omnium–Higgs–faz sektörü ve dinamik FLRW geometrisinin tamamı aynı eylem ve aynı Hamiltonyen kısıt altında gerçek karşılıklı geri-etkili biçimde çalıştırıldı.* Kaynaklardaki probe-only açığı bu sonlu modele ait olarak kapandı. **Tam GR+QFT birleşmesi ve UV-tamamlanma henüz kanıtlanmadı**; bunlar aynı modelin inhomojen/renormalize/kuantum geometrik uzantıları için açık fiziksel matematik problemleridir.
+
+## 9. Yeniden üretilebilirlik
+
+- `ust_master17_quantum_geometry_backreaction.py`: kaynak kod, 17×17 korelasyon matrisli tek ODE, kısıt ve simplektik denetim.
+- `UST17_QUANTUM_GEOMETRY_BACKREACTION_RESULTS.csv`: dört kontrol koşusu, bütün ana değişkenler.
+- `UST17_QUANTUM_GEOMETRY_BACKREACTION_RESULTS.json`: tam sayısal sonuçlar.

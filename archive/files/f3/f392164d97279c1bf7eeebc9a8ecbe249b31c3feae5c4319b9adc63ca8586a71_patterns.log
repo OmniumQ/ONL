@@ -1,0 +1,400 @@
+{
+  "models": {
+    "ONL": {
+      "cases": 12288,
+      "classic_equal": 5968,
+      "geometry_effect": 8448,
+      "empty_cases": 2187,
+      "empty_generated": 1269,
+      "empty_generated_without_latent": 810,
+      "commutative": 12288,
+      "fixed_monotonic_checks": 36864,
+      "feedback_changed": 5440,
+      "same_shadow_hidden_change": 2772,
+      "metric_triangle": 1536,
+      "certified_edges": 192,
+      "edges": 192,
+      "finite_infinite_agreement": 12288,
+      "fixed_boolean_checks": 24576,
+      "dynamic_nonmonotonic": 11424
+    },
+    "OMNL": {
+      "cases": 12288,
+      "classic_equal": 6480,
+      "geometry_effect": 6784,
+      "empty_cases": 2187,
+      "empty_generated": 1053,
+      "empty_generated_without_latent": 486,
+      "commutative": 12288,
+      "fixed_monotonic_checks": 36864,
+      "feedback_changed": 5472,
+      "same_shadow_hidden_change": 2724,
+      "metric_triangle": 1536,
+      "certified_edges": 192,
+      "edges": 192,
+      "finite_infinite_agreement": 12288,
+      "fixed_boolean_checks": 24576,
+      "dynamic_nonmonotonic": 11408
+    },
+    "OONL": {
+      "cases": 12288,
+      "classic_equal": 8976,
+      "geometry_effect": 2048,
+      "empty_cases": 2187,
+      "empty_generated": 729,
+      "empty_generated_without_latent": 0,
+      "commutative": 12288,
+      "fixed_monotonic_checks": 36864,
+      "feedback_changed": 5440,
+      "same_shadow_hidden_change": 1044,
+      "metric_triangle": 1536,
+      "certified_edges": 192,
+      "edges": 192,
+      "finite_infinite_agreement": 12288,
+      "fixed_boolean_checks": 24576,
+      "dynamic_nonmonotonic": 12096
+    },
+    "ONNL+": {
+      "cases": 12288,
+      "classic_equal": 8976,
+      "geometry_effect": 2048,
+      "empty_cases": 2187,
+      "empty_generated": 729,
+      "empty_generated_without_latent": 0,
+      "commutative": 12288,
+      "fixed_monotonic_checks": 36864,
+      "feedback_changed": 5440,
+      "same_shadow_hidden_change": 1044,
+      "metric_triangle": 1536,
+      "certified_edges": 192,
+      "edges": 192,
+      "finite_infinite_agreement": 12288,
+      "fixed_boolean_checks": 24576,
+      "dynamic_nonmonotonic": 12096
+    }
+  },
+  "examples": {
+    "ONL": {
+      "A": [
+        [
+          2,
+          -1,
+          1,
+          1,
+          0.3
+        ]
+      ],
+      "B": [
+        [
+          4,
+          -1,
+          1,
+          0.5,
+          2
+        ]
+      ],
+      "result": [
+        [
+          2,
+          -1,
+          1,
+          1,
+          0.3
+        ],
+        [
+          4,
+          -1,
+          1,
+          0.5,
+          2
+        ]
+      ]
+    },
+    "OMNL": {
+      "A": [
+        [
+          2,
+          -1,
+          1,
+          1,
+          0.3
+        ]
+      ],
+      "B": [
+        [
+          4,
+          -1,
+          1,
+          0.5,
+          2
+        ]
+      ],
+      "result": [
+        [
+          2,
+          -1,
+          1,
+          1,
+          0.3
+        ],
+        [
+          4,
+          -1,
+          1,
+          0.5,
+          2
+        ]
+      ]
+    },
+    "OONL": {
+      "A": [],
+      "B": [],
+      "result": []
+    },
+    "ONNL+": {
+      "A": [],
+      "B": [],
+      "result": []
+    }
+  },
+  "pairwise": {
+    "ONL / OMNL": {
+      "events": 3584,
+      "visible": 512
+    },
+    "ONL / OONL": {
+      "events": 8192,
+      "visible": 3008
+    },
+    "ONL / ONNL+": {
+      "events": 8192,
+      "visible": 3008
+    },
+    "OMNL / OONL": {
+      "events": 6400,
+      "visible": 2496
+    },
+    "OMNL / ONNL+": {
+      "events": 6400,
+      "visible": 2496
+    },
+    "OONL / ONNL+": {
+      "events": 0,
+      "visible": 0
+    }
+  },
+  "contraction": {
+    "8": {
+      "residual": 1.4513737894400392e-17,
+      "norm": 0.6092067956882254,
+      "tail_bound": 0.058925565098878974
+    },
+    "16": {
+      "residual": 1.457435518963317e-17,
+      "norm": 0.609593280311548,
+      "tail_bound": 0.003682847818679936
+    },
+    "32": {
+      "residual": 1.4579232465952533e-17,
+      "norm": 0.6095993989849257,
+      "tail_bound": 1.43861242917185e-05
+    },
+    "64": {
+      "residual": 1.4579232468279928e-17,
+      "norm": 0.6095993990039312,
+      "tail_bound": 2.195148359942398e-10
+    }
+  },
+  "weights": {
+    "ONL": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "OMNL": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "OONL": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "ONNL+": [
+      1,
+      1,
+      2,
+      2
+    ]
+  },
+  "threshold": 1.05,
+  "events": [
+    [
+      0,
+      -1,
+      -1,
+      0.5,
+      0
+    ],
+    [
+      2,
+      -1,
+      1,
+      1,
+      0.3
+    ],
+    [
+      2,
+      1,
+      -1,
+      2,
+      1.2
+    ],
+    [
+      4,
+      -1,
+      1,
+      0.5,
+      2
+    ],
+    [
+      4,
+      1,
+      -1,
+      1,
+      3
+    ],
+    [
+      6,
+      1,
+      1,
+      2,
+      4
+    ],
+    [
+      2,
+      1,
+      1,
+      0.5,
+      0.6
+    ],
+    [
+      4,
+      -1,
+      -1,
+      2,
+      2.6
+    ]
+  ],
+  "scope": "finite rooted candidate; no absolute consistency proof"
+}
+{
+  "threshold_scan": {
+    "0": {
+      "thresholds": 185,
+      "OONL_ONNLplus_distinct_adjacency": 116,
+      "max_directed_edge_difference": 10
+    },
+    "1": {
+      "thresholds": 195,
+      "OONL_ONNLplus_distinct_adjacency": 112,
+      "max_directed_edge_difference": 8
+    },
+    "2": {
+      "thresholds": 197,
+      "OONL_ONNLplus_distinct_adjacency": 104,
+      "max_directed_edge_difference": 8
+    }
+  },
+  "witnesses": {
+    "0": {
+      "threshold": 3.115594793441365,
+      "event_indices": [
+        0,
+        2
+      ],
+      "distances": [
+        3.0310996355798907,
+        3.204304136753025
+      ]
+    },
+    "1": {
+      "threshold": 2.345080995937587,
+      "event_indices": [
+        0,
+        1
+      ],
+      "distances": [
+        2.323948096846207,
+        2.3671786491169415
+      ]
+    },
+    "2": {
+      "threshold": 1.3724266693895562,
+      "event_indices": [
+        2,
+        6
+      ],
+      "distances": [
+        1.3163113659858727,
+        1.487506508296214
+      ]
+    }
+  },
+  "associativity": {
+    "ONL": {
+      "checks": 1536,
+      "failures": 72,
+      "witness": {
+        "c": 0,
+        "indices": [
+          1,
+          3,
+          4
+        ],
+        "left": [
+          3,
+          4
+        ],
+        "right": [
+          1,
+          3
+        ]
+      }
+    },
+    "OMNL": {
+      "checks": 1536,
+      "failures": 12,
+      "witness": {
+        "c": 2,
+        "indices": [
+          1,
+          3,
+          7
+        ],
+        "left": [
+          3,
+          7
+        ],
+        "right": [
+          1,
+          3
+        ]
+      }
+    },
+    "OONL": {
+      "checks": 1536,
+      "failures": 0,
+      "witness": null
+    },
+    "ONNL+": {
+      "checks": 1536,
+      "failures": 0,
+      "witness": null
+    }
+  }
+}

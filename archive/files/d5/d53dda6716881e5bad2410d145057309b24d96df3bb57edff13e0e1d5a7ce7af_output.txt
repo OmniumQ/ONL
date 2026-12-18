@@ -1,0 +1,592 @@
+40 pairs: 40
+{
+  "GR_pp_wave": {
+    "F_cos": 0.5,
+    "F_harmonics_a04": 0.8200000000000001,
+    "phase_modulated_sin": 0.8842272763113499,
+    "relative_harmonic_increase": 0.6400000000000001
+  },
+  "GR_core": {
+    "rho_over_Mp2": "3*b/(b + r**3)**2",
+    "p_t_over_Mp2": "3*b*(-b + 2*r**3)/(b + r**3)**3",
+    "rho_plus_pt": "9*b*r**3/(b + r**3)**3",
+    "K_center": "24/b**2",
+    "critical_l": 0.5291336839893999,
+    "rows": [
+      {
+        "l": 0.1,
+        "horizons": [
+          0.03214360164761129,
+          0.9989979929698563
+        ],
+        "K_center": 23999999.999999993
+      },
+      {
+        "l": 0.3,
+        "horizons": [
+          0.18163914943335863,
+          0.9713858941837261
+        ],
+        "K_center": 32921.81069958849
+      },
+      {
+        "l": 0.5,
+        "horizons": [
+          0.5000000000000007,
+          0.8090169943749457
+        ],
+        "K_center": 1536.0
+      },
+      {
+        "l": 0.53,
+        "horizons": [],
+        "K_center": 1082.819390115343
+      },
+      {
+        "l": 0.6,
+        "horizons": [],
+        "K_center": 514.4032921810701
+      }
+    ]
+  },
+  "QFT_hartree": [
+    {
+      "gear": 1,
+      "lambda_Om": 0,
+      "portal": 0,
+      "var": 0.3146577321512794,
+      "G0": 0.40356185640448794,
+      "min_mass2": 1.1859081912700842,
+      "weight_sum": 0.9999999999999984,
+      "residual": 7.815970093361102e-13,
+      "poles": [
+        [
+          1.452449644688077,
+          0.651810319187377
+        ],
+        [
+          2.4590477113494673,
+          0.28157029103452985
+        ],
+        [
+          1.1777784427038032,
+          0.06661930243609085
+        ]
+      ]
+    },
+    {
+      "gear": 1,
+      "lambda_Om": 0,
+      "portal": 0.05,
+      "var": 0.3102882337688416,
+      "G0": 0.39293807094540917,
+      "min_mass2": 1.1857854515134865,
+      "weight_sum": 0.9999999999999996,
+      "residual": 7.958078640513122e-13,
+      "poles": [
+        [
+          1.4674122798483116,
+          0.6528141649387534
+        ],
+        [
+          2.4629262835371493,
+          0.2884496138519552
+        ],
+        [
+          1.1795312747789892,
+          0.05873613226062795
+        ]
+      ]
+    },
+    {
+      "gear": 1,
+      "lambda_Om": 1,
+      "portal": 0,
+      "var": 0.27170707776873615,
+      "G0": 0.3037967648788429,
+      "min_mass2": 1.1847118266943424,
+      "weight_sum": 0.9999999999999993,
+      "residual": 7.176481631177012e-13,
+      "poles": [
+        [
+          1.6209661801188533,
+          0.6053891038210365
+        ],
+        [
+          2.51248780650292,
+          0.3747359857800583
+        ],
+        [
+          1.190152253594026,
+          0.01987479883890756
+        ]
+      ]
+    },
+    {
+      "gear": 1,
+      "lambda_Om": 1,
+      "portal": 0.05,
+      "var": 0.2692322916358755,
+      "G0": 0.2983882173102311,
+      "min_mass2": 1.1846436426467657,
+      "weight_sum": 1.0,
+      "residual": 7.105427357601002e-13,
+      "poles": [
+        [
+          1.6320056299947239,
+          0.5991048399628361
+        ],
+        [
+          2.5169794673037167,
+          0.38232024010356097
+        ],
+        [
+          1.190620096463004,
+          0.018574806126100116
+        ]
+      ]
+    },
+    {
+      "gear": 1,
+      "lambda_Om": 10,
+      "portal": 0,
+      "var": 0.17687021536897687,
+      "G0": 0.12853916273016372,
+      "min_mass2": 1.1821753033043552,
+      "weight_sum": 1.0000000000000004,
+      "residual": 6.892264536872972e-13,
+      "poles": [
+        [
+          3.0379436294344884,
+          0.8513430528833342
+        ],
+        [
+          2.0429875488594575,
+          0.14716527844413602
+        ],
+        [
+          1.1999150256037177,
+          0.001488849895811945
+        ]
+      ]
+    },
+    {
+      "gear": 1,
+      "lambda_Om": 10,
+      "portal": 0.05,
+      "var": 0.17630755378974022,
+      "G0": 0.1277127770969714,
+      "min_mass2": 1.1821608031870219,
+      "weight_sum": 1.0000000000000002,
+      "residual": 6.892264536872972e-13,
+      "poles": [
+        [
+          3.045000500203715,
+          0.8538285653095721
+        ],
+        [
+          2.0447817371990284,
+          0.1447036128534307
+        ],
+        [
+          1.199942931954025,
+          0.001464719652834034
+        ]
+      ]
+    },
+    {
+      "gear": 2,
+      "lambda_Om": 0,
+      "portal": 0,
+      "var": 0.17374239559656804,
+      "G0": 0.12866624399038504,
+      "min_mass2": 1.1814124806977777,
+      "weight_sum": 0.9999999999999993,
+      "residual": 7.602807272633072e-13,
+      "poles": [
+        [
+          2.626409463542029,
+          0.5864136901357684
+        ],
+        [
+          3.733496114291019,
+          0.3913675756361936
+        ],
+        [
+          1.1942962913189337,
+          0.022218498343815025
+        ]
+      ]
+    },
+    {
+      "gear": 2,
+      "lambda_Om": 0,
+      "portal": 0.05,
+      "var": 0.17301805447408353,
+      "G0": 0.12756324791404322,
+      "min_mass2": 1.181389935782716,
+      "weight_sum": 1.0000000000000009,
+      "residual": 8.029132914089132e-13,
+      "poles": [
+        [
+          2.6338752810376382,
+          0.582330911004909
+        ],
+        [
+          3.7370374977770866,
+          0.39585808179794457
+        ],
+        [
+          1.1949104017424448,
+          0.021810768639436588
+        ]
+      ]
+    },
+    {
+      "gear": 2,
+      "lambda_Om": 1,
+      "portal": 0,
+      "var": 0.16851328287597123,
+      "G0": 0.12081202491578086,
+      "min_mass2": 1.1812502498788244,
+      "weight_sum": 0.9999999999999998,
+      "residual": 9.663381206337363e-13,
+      "poles": [
+        [
+          2.680753609634494,
+          0.5548720303091741
+        ],
+        [
+          3.761037442083116,
+          0.4257248863552451
+        ],
+        [
+          1.198644242263112,
+          0.019402826345782324
+        ]
+      ]
+    },
+    {
+      "gear": 2,
+      "lambda_Om": 1,
+      "portal": 0.05,
+      "var": 0.16787227604461932,
+      "G0": 0.11986657454034338,
+      "min_mass2": 1.1812304472454302,
+      "weight_sum": 0.9999999999999992,
+      "residual": 9.734435479913373e-13,
+      "poles": [
+        [
+          2.687476250323642,
+          0.5506685546583672
+        ],
+        [
+          3.764750994474344,
+          0.43025353871317235
+        ],
+        [
+          1.1991636649494266,
+          0.019077646732408384
+        ]
+      ]
+    },
+    {
+      "gear": 2,
+      "lambda_Om": 10,
+      "portal": 0,
+      "var": 0.14076651666727857,
+      "G0": 0.0833790824918205,
+      "min_mass2": 1.1804107597254927,
+      "weight_sum": 1.0000000000000018,
+      "residual": 7.105427357601002e-13,
+      "poles": [
+        [
+          4.026125203648166,
+          0.6777055353506026
+        ],
+        [
+          2.964779630112422,
+          0.31353236038003235
+        ],
+        [
+          1.2185271379753961,
+          0.008761566557252243
+        ]
+      ]
+    },
+    {
+      "gear": 2,
+      "lambda_Om": 10,
+      "portal": 0.05,
+      "var": 0.14044023176140077,
+      "G0": 0.08298152731224681,
+      "min_mass2": 1.1804011122661486,
+      "weight_sum": 1.0000000000000009,
+      "residual": 7.034373084024992e-13,
+      "poles": [
+        [
+          4.030970896410831,
+          0.6810298429151037
+        ],
+        [
+          2.9677998599073674,
+          0.3102968896498922
+        ],
+        [
+          1.2187305349602715,
+          0.008672722381827185
+        ]
+      ]
+    }
+  ],
+  "QFT_UV": [
+    {
+      "k": 1,
+      "positive_spectrum": 0.41,
+      "higher_derivative": 0.9900990099009901
+    },
+    {
+      "k": 10,
+      "positive_spectrum": 0.9815308453922315,
+      "higher_derivative": 0.5
+    },
+    {
+      "k": 100,
+      "positive_spectrum": 0.9998100549801077,
+      "higher_derivative": 0.009900990099009901
+    },
+    {
+      "k": 1000,
+      "positive_spectrum": 0.9999981000054998,
+      "higher_derivative": 9.999000099990002e-05
+    }
+  ],
+  "QFT_floquet": [
+    {
+      "k2m2": 0.8,
+      "omega": 1.0,
+      "growth": 0.049941570198351645,
+      "det_error": 1.6542323066914832e-13
+    },
+    {
+      "k2m2": 0.8,
+      "omega": 2.0,
+      "growth": 0.0,
+      "det_error": 2.4347190930029683e-13
+    },
+    {
+      "k2m2": 0.8,
+      "omega": 10.0,
+      "growth": 0.0,
+      "det_error": 3.774758283725532e-15
+    },
+    {
+      "k2m2": 1.0,
+      "omega": 1.0,
+      "growth": 0.0,
+      "det_error": 9.869882688917642e-14
+    },
+    {
+      "k2m2": 1.0,
+      "omega": 2.0,
+      "growth": 0.0,
+      "det_error": 1.8107737531636303e-13
+    },
+    {
+      "k2m2": 1.0,
+      "omega": 10.0,
+      "growth": 0.0,
+      "det_error": 5.440092820663267e-15
+    },
+    {
+      "k2m2": 1.2,
+      "omega": 1.0,
+      "growth": 0.0,
+      "det_error": 7.349676423018536e-14
+    },
+    {
+      "k2m2": 1.2,
+      "omega": 2.0,
+      "growth": 0.0,
+      "det_error": 1.0913492332065289e-13
+    },
+    {
+      "k2m2": 1.2,
+      "omega": 10.0,
+      "growth": 0.0,
+      "det_error": 5.551115123125783e-15
+    },
+    {
+      "k2m2": 3.8,
+      "omega": 1.0,
+      "growth": 0.0004658361300604518,
+      "det_error": 1.2688738948440914e-12
+    },
+    {
+      "k2m2": 3.8,
+      "omega": 2.0,
+      "growth": 0.0249981692664803,
+      "det_error": 1.2501111257279263e-13
+    },
+    {
+      "k2m2": 3.8,
+      "omega": 10.0,
+      "growth": 0.0,
+      "det_error": 3.141931159689193e-14
+    },
+    {
+      "k2m2": 4.0,
+      "omega": 1.0,
+      "growth": 0.0,
+      "det_error": 1.1018963519404679e-12
+    },
+    {
+      "k2m2": 4.0,
+      "omega": 2.0,
+      "growth": 0.0,
+      "det_error": 2.55351295663786e-13
+    },
+    {
+      "k2m2": 4.0,
+      "omega": 10.0,
+      "growth": 0.0,
+      "det_error": 3.3861802251067274e-14
+    },
+    {
+      "k2m2": 4.2,
+      "omega": 1.0,
+      "growth": 0.0,
+      "det_error": 9.472422846101836e-13
+    },
+    {
+      "k2m2": 4.2,
+      "omega": 2.0,
+      "growth": 0.0,
+      "det_error": 2.8910207561239076e-13
+    },
+    {
+      "k2m2": 4.2,
+      "omega": 10.0,
+      "growth": 0.0,
+      "det_error": 3.5416114485542494e-14
+    }
+  ],
+  "branches": [
+    {
+      "area": "Özel görelilik",
+      "equation": "m=M eps^alpha, v/c=1-eps",
+      "result": [
+        [
+          0,
+          707106.7811867243
+        ],
+        [
+          0.5,
+          0.7071067811867242
+        ],
+        [
+          1,
+          7.071067811867243e-07
+        ]
+      ],
+      "interpretation": "Değişmez kütle ölçeklenmesi varsayımı"
+    },
+    {
+      "area": "Klasik mekanik",
+      "equation": "x=eps cos(t/eps), m=1; mean K",
+      "result": 0.25,
+      "interpretation": "Sonlu kinetik enerji; sürücü/kuvvet gerekir"
+    },
+    {
+      "area": "Elektromanyetizma",
+      "equation": "plane wave E=cos phase, B=E, c=epsilon0=1; mean u",
+      "result": 0.5,
+      "interpretation": "Alan genliği sabit; potansiyel O(eps)"
+    },
+    {
+      "area": "Optik",
+      "equation": "two slit phase θ=eps, I/Imax=cos²(θ/2)",
+      "result": 2.4999999999997914e-13,
+      "interpretation": "I kaybı; küçük faz korunur"
+    },
+    {
+      "area": "Termodinamik",
+      "equation": "two level gap/T=ln(1/eps); excited p eps=1e-6",
+      "result": 9.99999000001e-07,
+      "interpretation": "Gibbs modeli; yeni termodinamik yasa değil"
+    },
+    {
+      "area": "İstatistiksel fizik",
+      "equation": "N=1e6, p=1e-6; event probability",
+      "result": 0.632120742768355,
+      "interpretation": "Bağımsız olaylar"
+    },
+    {
+      "area": "Akışkanlar mekaniği",
+      "equation": "u=eps sin(y/eps), nu=1; mean viscous dissipation",
+      "result": 0.5,
+      "interpretation": "Verilen kesme akışı; sürücü gerekir"
+    },
+    {
+      "area": "Katı hal",
+      "equation": "2-band avoided crossing H=[[k,eps],[eps,-k]], k=0 eps=1e-4",
+      "result": 0.0002,
+      "interpretation": "gap; projeksiyonda kapanır"
+    },
+    {
+      "area": "Atom fiziği",
+      "equation": "Stark-like 2-level weak perturbation: H=[[0,eps],[eps,1]], eps=1e-4",
+      "result": -9.999999900000002e-09,
+      "interpretation": "ground energy shift"
+    },
+    {
+      "area": "Nükleer fizik",
+      "equation": "WKB barrier transmission exponent S/hbar=10",
+      "result": 2.061153622438558e-09,
+      "interpretation": "seçilmiş bariyer; nükleer etkileşim türetilmedi"
+    },
+    {
+      "area": "Parçacık fiziği",
+      "equation": "two body threshold sqrt(s)=2m(1+eps), eps=1e-6, beta",
+      "result": 0.0014142125017139397,
+      "interpretation": "kinematik faz uzayı"
+    },
+    {
+      "area": "Plazma fiziği",
+      "equation": "Langmuir dispersion omega²=1+3k², k=eps=1e-3",
+      "result": 3e-06,
+      "interpretation": "sıcak plazma uzun dalga yaklaşımı"
+    },
+    {
+      "area": "Kozmoloji",
+      "equation": "rapid oscillations V~phi^n, a doubles",
+      "result": [
+        [
+          2,
+          0.0,
+          0.125
+        ],
+        [
+          4,
+          0.3333333333333333,
+          0.0625
+        ],
+        [
+          6,
+          0.5,
+          0.04419417382415922
+        ]
+      ],
+      "interpretation": "adiyabatik virial ortalaması"
+    },
+    {
+      "area": "Kuantum bilgi/QEC",
+      "equation": "common coherent phase eps=1e-6, N=1e6",
+      "result": [
+        0.22984884706593015,
+        2.4999993750005207e-07
+      ],
+      "interpretation": "same vs independent sign; not QEC logical rate"
+    }
+  ]
+}

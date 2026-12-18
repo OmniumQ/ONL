@@ -1,0 +1,7 @@
+{
+  "union": 1024,
+  "intersection_inclusion": 1024,
+  "intersection_strict": 60,
+  "monotone": 144,
+  "adjunction": 256
+}

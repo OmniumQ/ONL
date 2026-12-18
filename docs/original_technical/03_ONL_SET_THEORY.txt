@@ -1,0 +1,26 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+ONL — KÜMELER TEORİSİ (DENey 20, R01–R07)
+
+R01 kayıt gösterimi: A_k=Ω₀[A,Ψ,χ,G,H]. Bileşenler gerçekleşen küme, içsel durum, koşul, geometri ve iz kaydıdır; bu gösterim tek başına üretim operatörü değildir. Bir koşulda E_k taşıyıcı, V_k görünür değer uzayı, p_k:E_k→V_k izdüşümdür. A⊆E_k, A_x=A∩p_k⁻¹({x}). Kaynak üyeliği ile görünür üyelik farklıdır.
+
+Sabit koşulda birleşim, kesişim, fark, simetrik fark, tümleyen, kuvvet kümesi ve Kartezyen çarpım standart küme tanımlarıyla çalışır.
+p(A∪B)=p(A)∪p(B)
+p(A∩B)⊆p(A)∩p(B)
+Arşiv örneği: A={(0,−)}, B={(0,+)}. Kaynak kesişimi ∅, görünür kesişim {0}. Bu, izdüşümün ayrımı silebildiğini gösteren klasik küme teorisi örneğidir.
+
+R02 koşullu geçiş: T_c(A,B)={(a,b):a∈A,b∈B,R_c(a,b)}. Klasik kesişimin boş olması koşullu ilişkinin boş olmasını zorunlu kılmaz. Geçiş, standart kesişimle özdeş değildir. Dinamik ilişki ve eşiklerin seçimi açık araştırmadır.
+
+R05: her klasik A için yerel F(A) durum ailesi; π(A,h)=A. Boş gerçekleşimin kardinalitesi 0'dır, F(∅) sonsuz seçilebilir. Kaynak nesnesi ile gözlenen küme farklı türlerdir. Ω₀ tüm kümelerin kümesi değildir. Sayılabilir ONL adayı N×{0,1}, OMNL adayı N×N×{0,1}; OONL için sonlu destekli ikili diziler sayılabilir, tüm ikili diziler sayılamaz. Bunlar standart bijeksiyon ve Cantor köşegen argümanının örnekleridir.
+
+İz: sonlu liflerde p(A)=V için olası A sayısı ∏_{x∈V}(2^{m_x}−1). Ayırt etmek için en kötü durumda ceil(log₂ M) bit gerekir. Geri kazanım kayıtlı ek bilgiye bağlıdır.
+
+R07 endpoint operatörü F_K(A,B), her iki kümede karşılıklı tanığı olan olayların birleşimidir. Simetrik K için iki girdide monoton ve simetriktir. F_K∪F_J=F_(K∪J); kesişimde eşitlik ortak tanık yoksa zorunlu değildir. Sonlu birikimli S'=S∪F güncellemesi sınırlı koşullarda durur; sonsuz dinamik için genel sonuç değildir.
+
+Arşiv sonuçları: R01 524.352/524.352 iz geri kazanımı (kod kitabı/ek veri kullanılarak); R07 196.608 klasik izdüşüm üyelik denetimi sıfır ihlal; açısal/radyal/bütün endpoint testlerinde sırasıyla 56.320/48.192/27.900 hata. Bunlar bağımsız teorem sayısı değildir.
+
+Açık: genel ayırma, yerine koyma, seçim, temel ve sonsuzluk aksiyomları; değişken taşıyıcılar, dinamik üyelik ve özdeşlik, kaynak üretimi, genel tutarlılık ve maliyet.
+
+Kaynak: RAPOR_TR(20261215-175951).md, (20261215-181034).md, (20261215-182144).md, (20261215-201704).md.

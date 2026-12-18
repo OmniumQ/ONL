@@ -1,0 +1,242 @@
+% !TeX program = pdflatex
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\captionsetup{font=small,labelfont=bf,hypcap=false}
+\graphicspath{{figures/}}
+\hypersetup{pdfauthor={Niyazi Ocal},pdftitle={ONL Arithmetic and Source-Based Ordering}}
+\begin{document}
+\renewcommand{\figurename}{Şekil}
+\renewcommand{\refname}{Kaynakça}
+\begin{center}\Large\bfseries ONL Aritmetiği ve Kaynak Tabanlı Sıralama: Sonsuz Dinamik Kaynak Uzaylarında Koşullu Cebir, Kuantumsal Bölüm ve Adaptif Hesaplama\par\vspace{12pt}\normalsize Niyazi ÖCAL\par\normalfont Bağımsız Araştırmacı\par ORCID: 0009-0003-6379-1479\par 8 Aralık 2026\end{center}
+\section*{Özet}
+Bu çalışma ONL kaynak mimarisinde koşullu aritmetik, kaynak özdeşliği, sıfır izdüşümlü nesneler, kuantumsal bölüm ve kaynak tabanlı kararlı sıralamayı inceler. İkinci dereceden kaynak cebirinde dört işlem ve terslenebilirlik koşulları, kaynak lifleri ve tamamlayıcı kanallarla geri kazanım formüle edilir. Sonlu sıralama modelinde jetler, nonlineer etkileşimler, geometrik ve topolojik anahtarlar ve kuantum durum etiketleri kullanılır. Ön ek rafinasyonu tam sözlük sıralamasıyla eşdeğerdir. Arşivde 4.665 doğruluk testi ve 72 performans senaryosu yer alır; tam anahtarlı referansa göre anahtar hesapları yüzde 36,234 azalırken önbellekli karşılaştırıcı aynı azaltımı sağlar. Sonsuz boyutlu kaynaklarda belirli kuyruk hata sertifikaları sunulur. Bulgular belirtilen matematiksel modellerle sınırlıdır; klasik sıfıra bölüm veya evrensel hız üstünlüğü iddiası değildir.\par\textbf{Anahtar kelimeler:} ONL, Kaynak Sayı, koşullu aritmetik, kuantumsal bölüm, kaynak sıralaması, adaptif hesaplama, sonsuz boyut.
+\clearpage
+\section{Matematiksel ön bilgiler ve notasyon}
+ONL, tek geometrik merkez $\Omega_0$ ile aynı merkeze ait iki yönlü içsel durum $-0,+0$ üzerinden tanımlanan kaynak mimarisidir \cite{first,found}. Aşağıdaki ayrışım sıralı gözlem etiketlerini gösterir; üç ayrı geometrik merkez tanımlamaz. $K$ katsayı cismi, $A,B$ kaynak nesneleri, $\chi$ koşul, $\Psi$ durum, $O$ işlem ve $\pi$ seçilen izdüşümdür. $I$ operatör veya cebir birimini, $\rho$ yoğunluk matrisini, $\dagger$ eşlenik transpozu gösterir. Kaynak nesnesi ile gözlenen değer aynı türden olmak zorunda değildir. Standart matematiksel sonuçlar, ONL içindeki gerçekleştirimleri ve aday kurucu tanımlar ayrı tutulur.
+\begin{equation}\operatorname{ONL}=\mathbb R^-\cup\{-0\}\cup\{\Omega_0\}\cup\{+0\}\cup\mathbb R^+.\end{equation}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{01_architecture_tr.png}\captionof{figure}{ONL arşiv görseli: Matematiksel ön bilgiler ve notasyon.}\end{center}
+\clearpage
+\section{Sonsuz Kaynak Sayı ve dinamik kaynak uzayı}
+Kaynak Sayı, izinli sayı ve temsil türlerinin genişletilebilir ailesidir. $\mathcal T$ tür indeksleri, $K_\tau$ ilgili taşıyıcı uzaydır. Doğal, tam, rasyonel, irrasyonel, reel, kompleks, hiperkompleks, operatör ve tensör temsilleri kendi tür koşullarına göre seçilir. Hilbert ve Banach uzayları da temsil ailesine dahil edilebilir. Geometrik boyut, cebirsel derece ve rank birbirinden farklıdır. Sonsuz kaynak kapasitesi, bir hesaplamada sonsuz işlemin ücretsiz gerçekleştirilmesi değildir. Etkin kaynak kümesi $S_a$ ve pasif küme $S_p$ problem, durum ve hata bütçesine bağlıdır. \cite{found,rad}
+\begin{equation}\mathcal S=\bigsqcup_{\tau\in\mathcal T}\{\tau\}\times K_\tau,\qquad S_p=\mathcal S\setminus S_a.\end{equation}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{02_source_tr.png}\captionof{figure}{ONL arşiv görseli: Sonsuz Kaynak Sayı ve dinamik kaynak uzayı.}\end{center}
+\clearpage
+\section{Boyutsal kaynak temsilleri}
+Bir, iki ve üç boyutta yönler tek kaynağa bağlıdır. Dört ve beş boyutlu temsiller düzlemsel izdüşümlerdir; sonsuz boyut görseli sonlu sayıda modu gösterir. Bu görseller geometrik modelin temsilidir, fiziksel uzayın ölçümü değildir. \cite{found}
+\begin{equation}z_j=\sqrt{1-r^2}\,r^j,\quad 0<r<1,\quad\|(I-P_N)z\|=r^N.\end{equation}
+\begin{center}
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_1d.png}\hfill
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_2d.png}\hfill
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_3d.png}\par
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_4d.png}\hfill
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_5d.png}\hfill
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_infinite.png}\par
+\captionof{figure}{Boyut atlası: 1B, 2B, 3B, 4B, 5B ve sonsuz boyut. Mevcut arşiv çizimleri.}\end{center}
+\clearpage
+\section{ONL-LAW-001: Kurucu işlem yasası}
+Aday yasa, sonucu kaynak, koşul, durum ve işlem ile birlikte tanımlar. Kaynak özdeşliği rejimi, eş kaynak girdisini kendisine eşleyen ayrı bir işlemdir. Bu rejimde sıfır ile kendisinin işlemi sıfırdır; klasik çarpımsal ters eleman tanımının yerine geçmez. Standart bölüm rejiminde $b\ne0$ gereklidir. İki rejim tek bir cisim işlemi olarak birleştirilirse $A/A=I$ ile $A\oslash_{\chi_{id}}A=A$ genel olarak çelişir; bu yüzden rejim etiketi korunur. \cite{law}
+\begin{align}R&=D_{\Omega_0}(A,B,\chi,\Psi,O),\\ A\oslash_{\chi_{id}}A&=A,\\0\oslash_{\chi_{id}}0&=0,\\\Omega_0\oslash_{\chi_{id}}\Omega_0&=\Omega_0,\\a\oslash_{\chi_{class}}b&=a/b\quad(b\ne0).\end{align}
+\clearpage
+\section{ONL-AR: Temel aritmetik}
+Reel veya rasyonel katsayılı ikinci dereceden kaynak cebirinde dört işlem aşağıdaki biçimde gerçekleştirilir. Toplamsal sıfır $(0,0)$, çarpımsal birim $(1,0)$, toplamsal ters $(-a,-b)$ olur. Eşitlik her iki katsayının eşitliğidir. Skaler gömme $a\mapsto aI$ standart aritmetiği korur. $A=6+2E$, $B=3+E$, $\tau=1$ için sonuçlar sırasıyla $9+3E$, $3+E$, $20+12E$, $2$ olur. R1 arşivi kesin kesirlerle çalışır. \cite{ar}
+\begin{align}\mathcal A_\tau&=K[E]/(E^2-\tau),\quad A=a+bE,\quad B=c+dE,\\A+B&=(a+c)+(b+d)E,\\A-B&=(a-c)+(b-d)E,\\AB&=(ac+\tau bd)+(ad+bc)E,\\AB^{-1}&=\frac{(ac-\tau bd)+(bc-ad)E}{c^2-\tau d^2},\quad c^2-\tau d^2\ne0.
+\end{align}
+\begin{center}\includegraphics[width=.97\linewidth,height=95mm,keepaspectratio]{division_tr.png}\captionof{figure}{ONL merkezli koşullu bölüm; her panel ayrı koşuldur.}\end{center}
+\clearpage
+\section{ONL-AR: Terslenebilirlik ve cebirsel ispat}
+\textbf{Teorem 1.} $K=\mathbb R$ veya $\mathbb Q$ olsun. $B$ terslenebilir ancak ve ancak $c^2-\tau d^2\ne0$. Norm çarpımsaldır; birleşme ve dağılma bölüm halkasının yasalarından gelir. \textbf{İspat.} Eşlenik dönüşüm $E\mapsto-E$ cebir otomorfizmidir. $B\bar B$ skaler normdur. Norm sıfır değilse açık ters elde edilir. Ters varsa normların çarpımı birimdir ve norm sıfır olamaz. Reel katsayılarda $\tau<0$ kompleks, $\tau=0$ dual, $\tau>0$ split-complex tipini verir. $\tau>0$ iken sıfır bölenler vardır. Örneğin $\tau=9$ için $3+E$ tekildir. \par \textbf{Koşul geçişi.} $E_\tau\mapsto sE_\eta$ ancak $s^2\eta=\tau$, $s\ne0$ olduğunda izomorfiktir. Koordinatların aynı tutulması genel olarak çarpımı korumaz. R1'de 30.625 koordinat geçişinin 16.800'ünde çarpım uyuşmazlığı, 12.500 izomorfik taşıma kontrolü raporlanmıştır. \cite{ar}
+\begin{align}\bar B&=c-dE,\qquad \mathcal N(B)=B\bar B=c^2-\tau d^2,\\\mathcal N(AB)&=AB\overline{AB}=A\bar A B\bar B=\mathcal N(A)\mathcal N(B),\\ B^{-1}&=\bar B/\mathcal N(B).\end{align}
+\clearpage
+\section{ONL-AR: Kare-sıfır cebiri ve analitik uyumluluk}
+\textbf{Tanım.} $K$ bir cisim, $W$ bir $K$-vektör uzayı olsun. $K\oplus W$ üzerinde $(a,u)(b,v)=(ab,av+bu)$ ve bileşensel toplama tanımlanır. Burada içsel bileşenlerin çarpımı sıfırdır. Bu, tek üreteçli $E^2=0$ modelinin vektör uzayı genelleştirmesidir. $\pi(a,u)=a$, $\iota(a)=(a,0)$ olsun.
+\par\textbf{Uyumluluk teoremi.} Bu cebir birleşmeli, değişmeli ve birimlidir; $\pi\iota=\mathrm{id}$ ve $\pi$ cebir homomorfizmasıdır. $a\ne0$ ise ters $(a^{-1},-a^{-2}u)$ olur. Uygun analitik Taylor açılımında $F_{\mathrm{ONL}}(a,u)=(f(a),f'(a)u)$.
+\par\textbf{İspat.} Üçlü çarpım her iki parantezlemede $(abc,ab w+ac v+bc u)$ verir. Birim $(1,0)$, ters ise doğrudan çarpılarak doğrulanır. $u^2=0$ olduğundan Taylor açılımında ikinci ve daha yüksek içsel terimler yok olur. Birinci bileşenin seçilmesi aşağıdaki özdeşliği verir. Bu ispat yalnız belirtilen cebirsel ve analitik gerçekleştirimler içindir. \cite{found}
+\begin{equation}\boxed{\pi\circ F_{\mathrm{ONL}}=F_{\mathrm{std}}\circ\pi.}\end{equation}
+\clearpage
+\section{ONL-MT: Dinamik çarpım}
+Sabit $\chi$ koşulunda $T_\chi(a)=a+\chi$ koordinat taşıması tanımlanır. Toplama, çıkarma, çarpma ve bölüm bu dönüşümle taşınır. Toplamsal sıfır $-\chi$, çarpımsal birim $1-\chi$ olur. \textbf{Önerme ve ispat.} $T_\chi$ birebir ve örten olup her taşınmış işlemin sonucu dönüşüm altında klasik işlemin sonucuna eşittir; böylece sabit koşulda cebir izomorfizmi elde edilir. Koşul değişirse $T_{\chi\to\eta}$ kullanılmalıdır. Arşivde 9.317 sabit üçlü, 55.902 karışık üçlü ve 46.200 karışık birleşme hatası kaydedilmiştir; açık taşımada hata yoktur. \cite{law}
+\begin{align}a\oplus_\chi b&=a+b+\chi,\\a\ominus_\chi b&=a-b-\chi,\\a\otimes_\chi b&=(a+\chi)(b+\chi)-\chi,\\a\oslash_\chi b&=(a+\chi)/(b+\chi)-\chi,\quad b+\chi\ne0,\\T_{\chi\to\eta}(a)&=a+\chi-\eta.\end{align}
+\begin{center}\includegraphics[width=.97\linewidth,height=95mm,keepaspectratio]{multiplication_tr.png}\captionof{figure}{ONL merkezli dinamik çarpım; sabit koşul panelleri.}\end{center}
+\clearpage
+\section{ONL-AR: Kaynak merkezli toplama ve çıkarma}
+Sabit $\chi$ altında dört işlem $T_\chi(a)=a+\chi$ ile taşınır. R04 görsellerinde $A,B=-1,\ldots,5$ ve $\chi=-1,1,2$ kullanılır. Kesin CSV envanterinde $A,B=-2,\ldots,10$ ve $\chi=-1,0,1,2$ için dört işlemden 2704 kayıt vardır; 2652 tanımlı, 52 tekil bölüm. \cite{r04} Halkalar ve sektörler görsel indekslerdir, yeni metrik veya fiziksel yasa değildir. $2\oplus_1 2=5$, $5\ominus_1 2=2$, $2\otimes_1 2=8$, $3\oslash_1 2=1/3$.
+\begin{center}\includegraphics[width=.97\linewidth,height=75mm,keepaspectratio]{addition_tr.png}\captionof{figure}{ONL kaynak toplama.}\end{center}
+\begin{center}\includegraphics[width=.97\linewidth,height=75mm,keepaspectratio]{subtraction_tr.png}\captionof{figure}{ONL kaynak çıkarma.}\end{center}
+
+\clearpage
+\section{ONL-NULL: Sıfır ve kaynak durumları}
+$\pi(a+bE)=a$ seçildiğinde sıfır izdüşümlü, sıfır olmayan kaynaklar bulunur. Bu kaynaklar seçili cebirde terslenebilir olabilir. $N=3E$, $\tau=2$ için $N^{-1}=E/6$ ve $6/N=E$; doğrulama $E(3E)=6I$ olur. $\tau=0$ durumunda sıfır olmayan $bE$ nilpotenttir ve terslenemez. Dolayısıyla bütün NULL durumlarına bir ters atamak mümkün değildir. Skaler izdüşüm toplamsaldır ancak $\tau\ne0$ için çarpımsal değildir. Tam kaynak kaydı saklandığında skaler gösterimde bulunmayan bileşen sistemden silinmez. \cite{ar,null}
+\begin{align}N&\ne0,\quad\pi(N)=0,\\N^2&=b^2\tau I,\qquad N^{-1}=E/(b\tau)\quad(b\tau\ne0).\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{05_null_tr.png}\captionof{figure}{ONL arşiv görseli: ONL-NULL: Sıfır ve kaynak durumları.}\end{center}
+\clearpage
+\section{Omnium sıfırı: araştırma hipotezi}
+Görünür $0$ işaretinin belirli koşullarda korunmuş içsel kaynak durumunu, yani Omnium sıfırını temsil edebileceği bir araştırma hipotezidir. $N\ne0_{\mathcal A}$ ve $\pi_\chi(N)=0_K$ ayrımı bu olasılığın mevcut bir gerçekleştirimini açıklar. $\Omega_0$ tek merkez, $-0,+0$ içsel yön etiketleridir. Bu hipotez yeni bir aksiyom, zorunlu gösterim değişikliği veya gerçek toplamsal sıfırın çarpımsal tersinin ispatı değildir. Mevcut aritmetik yasaları aynen korunur.
+\begin{center}\includegraphics[width=.97\linewidth,height=115mm,keepaspectratio]{16_omnium_zero_tr.png}\captionof{figure}{Omnium sıfırı hipotezi; kavramsal kaynak şeması.}\end{center}
+
+\clearpage
+\section{Kaynak lifleri ve yüksek mertebeli etkileşim}
+\textbf{Teorem 2.} $F:X\to Z$ hedefi yalnız $\pi:X\to Y$ üzerinden hesaplanabilir ancak ve ancak $F$ her $\pi$-lifinde sabittir. \textbf{İspat.} $F=f\circ\pi$ ise aynı izdüşüm aynı sonucu verir. Tersine $f(y)=F(x)$, $\pi(x)=y$ olacak biçimde $\pi(X)$ üzerinde tanımlanır. Lif sabitliği bu tanımı seçimden bağımsız kılar. Bu ölçüt, hangi kaynak bilgisinin gerekli olduğunu belirler. Kesilmiş simetrik cebirde derece sıfır izdüşümünün çekirdeği yüksek mertebeleri taşır. Örneğin $\varepsilon^3=0$ iken $(2\varepsilon)(3\varepsilon)=6\varepsilon^2$; birinci mertebe sıfır olsa bile ikinci mertebe etkileşim vardır. Sonlu momentler her hedef için yeterli değildir. \cite{null}
+\begin{align}\pi(A)=\pi(B)&\not\Rightarrow A=B,\\\mathcal A_m(E)&=\bigoplus_{j=0}^m\operatorname{Sym}^j_K(E),\\K_r(A)&=(\pi(A),M_1(A),\ldots,M_r(A)).\end{align}
+\clearpage
+\section{ONL-QD: Kuantumsal bölüm ve Pauli örneği}
+Sonlu boyutlu operatörlerde sağ bölüm $AB^{-1}$, sol bölüm $B^{-1}A$ olarak tanımlanır. Beklenti değerlerinin bölümü ile bölüm operatörünün beklentisi farklıdır. $|+y\rangle=(1,i)^T/\sqrt2$ için Pauli $X,Z$ beklentileri sıfırdır; $X^2=Z^2=I$ olduğundan tersleri vardır. $XZ=-iY$ ve $ZX=iY$; $Y|+y\rangle=|+y\rangle$. Böylece sağ ve ters sıralı ürün beklentileri $-i,+i$ elde edilir. Hermit olmayan bölüm doğrudan tek bir reel gözlemlenebilir değildir. Gerçek sıfır operatörü terslenemez. \cite{qd}
+\begin{align}\operatorname{QD}_\rho(A,B)&=\operatorname{Tr}(\rho AB^{-1}),\\\langle X\rangle=\langle Z\rangle&=0,\\\langle XZ^{-1}\rangle&=-i,\qquad\langle ZX^{-1}\rangle=+i.\end{align}
+\clearpage
+\section{ONL-QD: Dört boyutlu koşullu bölüm}
+\textbf{Teorem 3.} $L>0$, $k=L+1$, $0\le\alpha\le1$ olsun. Aşağıdaki $A,B,p$ için her iki beklenti sıfır, bölüm beklentisi $L(2\alpha-1)$ olur. \textbf{İspat.} $p$ normalize ve negatif değildir. $B$ köşegeninin ağırlıklı toplamında her işaretli çift birbirini götürür. $A$ köşegeni $(-L,L/k,L/k,-L)$ olduğundan ağırlıklı toplam sıfırdır. $AB^{-1}$ köşegeni $(-L,-L,L,L)$; ilk iki olasılığın toplamı $1-\alpha$, son ikisinin toplamı $\alpha$'dır. Böylece verilen beklenti ve varyans elde edilir. Örnek $L=6,\alpha=3/4$: beklenti 3, tek ölçüm $\pm6$. \cite{qd}
+\begin{align}B&=\operatorname{diag}(1,-1/k,1/k,-1),\quad A=I-kB^2,\\p&=\frac{(1-\alpha,k(1-\alpha),k\alpha,\alpha)}{k+1},\\Q&=AB^{-1},\qquad \langle Q\rangle=L(2\alpha-1),\\\operatorname{Var}(Q)&=L^2-L^2(2\alpha-1)^2.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{07_quantum_division_tr.png}\captionof{figure}{ONL arşiv görseli: ONL-QD: Dört boyutlu koşullu bölüm.}\end{center}
+\clearpage
+\section{ONL-QD: Ters filtre ve serbest alan}
+$K=B^{-1}/k$ kontraksiyon, $R=(I-K^2)^{1/2}$ ise aşağıdaki blok matris üniterdir; köşegen bloklar $K^2+R^2=I$, çapraz bloklar sıfırdır. Yardımcı sistemde sıfır ölçümü normalize ters filtre durumunu üretir; bölüm beklentisini doğrudan ölçmez. Başarı olasılığı $(k^2-k+1)/k^2$ olur. Koşul sayısı $k$ ile artar. Serbest Gauss skaler alan örgüsünde işaret operatörleri $N_j$ için sıfır beklenti ve $N_j^2=I$ elde edilir. Standart iki değişkenli Gauss işaret korelasyonu aşağıdaki bölüm beklentisini verir. 48 örgü senaryosu; maksimum kovaryans farkı $1.88\times10^{-14}$, kuadratür farkı $5.69\times10^{-16}$. Etkileşimli QFT veya fiziksel QPU deneyi değildir. \cite{qd,ucm}
+\begin{align}U&=\begin{pmatrix}K&R\\R&-K\end{pmatrix},\quad U^\dagger U=I,\\N_j&=\operatorname{sgn}(\phi_j),\\\langle N_iN_j^{-1}\rangle&=\frac{2}{\pi}\arcsin\frac{C_{ij}}{\sqrt{C_{ii}C_{jj}}}.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{08_qft_tr.png}\captionof{figure}{ONL arşiv görseli: ONL-QD: Ters filtre ve serbest alan.}\end{center}
+\clearpage
+\section{ONL-QD: Gauss alanı bölümünün analitik türetimi}
+Normalize ortak Gauss değişkenlerini $X=U$, $Y=rU+\sqrt{1-r^2}V$ olarak yazalım; $U,V$ bağımsız standart Gauss ve $r$ korelasyon olsun. Düzlemde izotropik açı nedeniyle işaretlerin farklı olma olasılığı $\arccos(r)/\pi$'dir. Böylece $\mathbb E[\mathrm{sgn}(X)\mathrm{sgn}(Y)]=1-2\arccos(r)/\pi=2\arcsin(r)/\pi$. Uç değerler süreklilikle elde edilir.
+\begin{equation}r=\frac{C_{ij}}{\sqrt{C_{ii}C_{jj}}},\qquad \langle N_iN_j^{-1}\rangle=\frac{2}{\pi}\arcsin(r).\end{equation}
+Bu analitik sonuç Gauss dağılımı ve işaret operatörünün terslenebilirliği koşullarını kullanır. Genel etkileşimli alanlar için yalnız kovaryansın verilmesi işaret korelasyonunu belirlemeye yeterli değildir. $N_i,N_j$ operatörlerinin sıfır olmayan spektral değerleri, alan beklentisinin sıfır olmasıyla çelişmez. \cite{ucm}
+\clearpage
+\section{ONL-SR: Bilgi korunumu ve geri kazanım}
+\textbf{Teorem 4.} $F$ kontraksiyon ise $D=(I-F^\dagger F)^{1/2}$ ile $J=(F,D)^T$ izometridir. \textbf{İspat.} $J^\dagger J=F^\dagger F+D^\dagger D=I$. Dolayısıyla iki kanalı birlikte koruyan temsil sol ters $J^\dagger$ ile kaynağı geri verir. $F_\xi$ tekil olduğunda da bu geçerlidir. $\xi=0$ için $F$ ilk bileşeni yok eden ana kanal, $D$ ise onu saklayan tamamlayıcı kanaldır. Yalnız ana kanalın terslenmesi ile genişletilmiş geri kazanım farklı işlemlerdir. Tamamlayıcı kayıt ek bellek ve işlem maliyeti gerektirir. \cite{rad,null}
+\begin{align}J(A)&=(\pi(A),\kappa(A)),\quad J^{-1}J(A)=A\quad\text{(injective $J$)},\\F_\xi&=-i\begin{pmatrix}0&1\\\xi&0\end{pmatrix},\quad D_\xi=\operatorname{diag}(\sqrt{1-\xi^2},0),\\J_\xi&=\begin{pmatrix}F_\xi\\D_\xi\end{pmatrix},\quad J_\xi^\dagger J_\xi=I,\quad |\xi|\le1.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{06_recovery_tr.png}\captionof{figure}{ONL arşiv görseli: ONL-SR: Bilgi korunumu ve geri kazanım.}\end{center}
+\clearpage
+\section{ONL-SIM: Kaynak indeksleme}
+Kaynak etiketi, başlangıç, tamamlanan adım, sıra, kesirli ilerleme, adım büyüklüğü, dönem ve sözleşme birlikte tutulur. Sıfır tabanlı ilerleme ve bir tabanlı sıra ayrıdır. Kapalı uçlu $N$ noktalı ağda $h=L/(N-1)$; $L/N$ kullanılırsa son nokta $L-L/N$ olur. Blok sayısı için $\lceil L/16\rceil$; GPS haftası için $W=1024q+r$ ve $0\le r<1024$ kullanılır (burada $r$ dönem içi sayaçtır). Arşivde 4.097 blok, 4.096 hafta, 1.000 ağ kontrolü, toplam 9.193 aritmetik kontrol bulunmaktadır. Daha önce bildirilen 9.208 toplamı kullanılmaz. Kaybolmuş dönem bilgisi dış referans olmadan genel olarak geri getirilemez. \cite{null}
+\begin{align}\mathcal I&=(S,o,n,r,\theta,h,q,\chi),\\r&=n+1,\qquad x=o+(n+\theta)h,\quad 0\le\theta<1.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{09_indexing_tr.png}\captionof{figure}{ONL arşiv görseli: ONL-SIM: Kaynak indeksleme.}\end{center}
+\clearpage
+\section{ONL-SORT: Tam kaynak anahtarı}
+Sonlu girdi kayıtları tamsayı katsayılı iki polinom $p,q$, ortak boyutlu tamsayı kafes vektörü $v$, altı bilinen tek-kübit saf durum etiketi ve kaynak kimliğinden oluşur. Ortak koşul $t$ sabittir. Jet çarpımı $\mathbb Z[\varepsilon]/(\varepsilon^3)$ içinde kesilmiş konvolüsyondur. Altı anahtar: skaler değer; türev katsayıları; nonlineer etkileşim; Öklid ve Lorentz norm kareleri; Manhattan-1 kafes bağlı bileşeninin sözlük minimumu ve vektör; Pauli beklenti üçlüsü. Son eşitliklerde özgün girdi sırası korunur. Geometri, topoloji ve anahtar öncelikleri seçilen modelin sözleşmesidir. \cite{sort}
+\begin{align}p(t)&=a+bt+ct^2,\quad J_t(p)=(p(t),p'(t),p''(t)/2),\\M_t(p,q)&=J_t(p)J_t(q)+J_t(q)^2,\\K_t(r)&=(p(t),(p'(t),c),M_t(p,q),\\&\hspace{6mm}(\|v\|^2,\|v\|^2-2v_0^2),(\ell(v),v),\mathbf b(r)).\end{align}
+\begin{center}\includegraphics[width=.97\linewidth,height=95mm,keepaspectratio]{sorting_trace_tr.png}\captionof{figure}{ONL-SORT: eşit skaler kaynakların kaynak anahtarıyla ayrıştırılması.}\end{center}
+\clearpage
+\section{ONL-SORT: Algoritma ve doğruluk ispatı}
+\textbf{Algoritma.} Başlangıçta tek grup oluştur. Altı anahtarın her biri için, yalnız birden çok kayıt içeren gruplarda anahtarı hesapla; eşit değerleri aynı alt gruba ayır ve alt grupları artan anahtar sırasıyla yerleştir. Tekil grupları değiştirme. Son grupları birleştir. \par\textbf{Teorem 5.} Sabit koşulda algoritma tam sözlük anahtarına göre kararlı sıralamayla aynı sonucu verir ve bütün kaynak kimliklerini bir kez korur. \textbf{İspat.} Başlangıçta boş ön ek bütün kayıtları eşit kılar. $j$ aşaması sonunda grupların eşit $j$-ön ek sınıfları olduğunu varsayalım. Bir sonraki anahtar, her sınıfı eşit $j+1$-ön ek sınıflarına ayırır. Önceki sınıfların sırası değişmez; yeni alt sınıflar doğru sözlük sırasındadır. Tekil sınıf daha ileri anahtarla değişemez. Eşit alt sınıflarda kararlılık korunur. İndüksiyon sonucu ispatlar. \par Örnek: $p_0=(0,2,0)$, $p_1=(0,-1,3)$, $t=0$ için iki skaler sıfır, türevler $2,-1$ olduğundan sıralama $[1,0]$ olur. Kaynak kayıtları değiştirilmez. \cite{sort}
+\begin{equation}i\prec_t j\iff (K_t(r_i),i)<_{\rm lex}(K_t(r_j),j).\end{equation}
+\clearpage
+\section{ONL-SORT: Uygulama ve kaynak anahtarının açılması}
+Kaynak kodunda her girdi $r=(p,q,v,s,\Omega_0)$ olarak saklanır. $s$ etiketi, $(0,0,\pm1)$, $(\pm1,0,0)$, $(0,\pm1,0)$ Bloch vektörleri arasından seçilir. $x,y\in\mathbb{Z}^3$ için kesilmiş çarpım açık olarak
+\begin{equation}(x*y)_k=\sum_{i=0}^k x_i y_{k-i},\qquad k=0,1,2.\end{equation}
+Örnek: $p_0=0$, $p_1=t$ ve $t=0$ iken skaler anahtarlar eşit, jetler $(0,0,0)$ ve $(0,1,0)$ olur. Nonlineer anahtarı sınamak için $p=0$, $q=0$ veya $q=1$ alınır: jet anahtarları eşit iken $M_t$ sırasıyla $(0,0,0)$ ve $(1,0,0)$ olur. Böylece farklı kaynaklar skaler sıralamada aynı sınıfta kalsalar bile bir sonraki gerekli anahtarla ayrılır. Bu örnekler özgün additional.json ile uyumludur. \cite{sort}
+\par\textbf{Özgün algoritmanın özeti (Python).}
+\begin{verbatim}
+groups = [list(range(len(rows)))]
+for k in range(6):
+    next_groups = []
+    for g in groups:
+        if len(g) < 2:
+            next_groups.append(g)
+            continue
+        buckets = defaultdict(list)
+        for i in g:
+            buckets[key(i,k)].append(i)
+        next_groups.extend(buckets[x] for x in sorted(buckets))
+    groups = next_groups
+    if all(len(g) < 2 for g in groups):
+        break
+return [i for g in groups for i in g]
+\end{verbatim}
+\clearpage
+\section{ONL-SORT: Karmaşıklık ve ölçülen sonuçlar}
+Sabit anahtar sayısı, boyut ve kelime maliyeti, beklenen sabit hash erişimi altında her aşama $O(n\log n)$ üst sınırına sahiptir; grup büyüklüklerinin toplamı $n$ olduğundan toplam $O(n\log n)$, ek alan $O(n)$ olur. Değişken boyut ve bit uzunluğu ayrıca maliyetlendirilmeli; topoloji tüm girdi üzerinden kurulabilir. Koşul değişiminde yeniden değerlendirme gerekir. 4.665 küçük doğruluk testi ve 72 performans senaryosunda tam anahtar ile eşit sonuçlar; 224.256 kayıt. Tam referans 1.345.536, ONL 857.992 anahtar hesabı (\%36,234 azalma). Önbellekli kısa devre karşılaştırıcı da 857.992 hesap yapmıştır. Medyan zaman oranları referans/ONL: 1,20 ve 1,55; sırasıyla 64/72 ve 72/72 durumda ONL hızlıdır. Tek makine, üç tekrar medyanı; bellek ölçülmedi. Sadece skaler hedefte ONL daha yavaştır. \cite{sort}
+\begin{equation}\sum_g |g|\log|g|\le n\log n.\end{equation}
+\begin{center}\includegraphics[width=.97\linewidth,height=95mm,keepaspectratio]{sorting_stages_tr.png}\captionof{figure}{72 arşiv senaryosunun altı kaynak anahtarı aktivasyonu.}\end{center}
+\clearpage
+\section{ONL-SORT: Kaynak aktivasyonunun ayrıntılı sonuçları}
+Aşağıdaki tablo benchmark kayıtlarının dört veri ailesine ayrımını gösterir. Tam anahtar hesabı her aile için 336.384'tür. ONL, benzersiz skalerlerde sonraki anahtarların çoğunu etkinleştirmez; eşit kaynaklarda altı anahtarın tamamı gerekir. Bu farklılık verinin dağılımına bağlıdır. Kaynak kaydı korunur; yalnız anahtar hesaplarının bir kısmı yapılmaz. \cite{sort}
+\begin{center}\begin{tabular}{lrrr}\toprule Family & Full & ONL & Reduction (\%)\\\midrule
+Unique & 336384 & 56064 & 83.33\\
+Mixed & 336384 & 164343 & 51.15\\
+NULL & 336384 & 301201 & 10.46\\
+Equal & 336384 & 336384 & 0.00\\\midrule
+Total & 1345536 & 857992 & 36.234\\\bottomrule\end{tabular}\end{center}
+\textbf{Karşı örnek.} Skaler anahtar dışında bilgi istenmediğinde ek kaynak yönetimi maliyetlidir. additional.json içindeki 128, 1024 ve 8192 kayıtlı deneylerde ONL'nin sırf skaler sıralama maliyeti standart Python sorted yönteminin sırasıyla 11,60, 8,43 ve 4,29 katıdır. Bu nedenle ONL-UCM-N kaydı, hedef fonksiyonun hangi kaynak bilgilerini gerektirdiğini açıkça belirtir. Her sıralama problemi tam kaynak anahtarını gerektirmez.
+\clearpage
+\section{ONL-SORT: Kuantumsal sıralama temsili}
+R6, klasik olarak hesaplanmış kaynak ranklarını dört girdili, beş karşılaştırıcılı tersinir ağda kodlar. Sekiz veri ve beş bayrak biti kullanılır; 13 kübit eşdeğeri durum vektörü simülasyonu gerçekleştirilmiştir. Bayraklar saklandığında ters ağ özgün girdiyi geri verir. 8.192 baz permütasyonu, 256 sıfır bayraklı girdi, 1.296 önceden rank kodlu ONL girdisi, sekiz süperpozisyon raporlanmıştır; maksimum sayısal hata $1.11\times10^{-15}$. Bu temsil uçtan uca kuantum sıralama hızlanması değildir; ranklar önceden klasik hesaplanmıştır. Karşılaştırmalı sıralama alt sınırı aşılmamıştır. \cite{sort,sortbound,revsort}
+
+\clearpage
+\section{ONL-AS: Adaptif kaynak seçimi}
+Ortogonal ayrışımda $y=\sum_i y_i$ ve $P_S$ seçilen kaynakların projektörü olsun. \textbf{Önerme 6.} Atılan kaynakların hata normunun karesi, atılan ortogonal bileşenlerin kare normları toplamıdır. \textbf{İspat.} $y-P_Sy=\sum_{i\notin S}y_i$ ve çapraz iç çarpımlar sıfırdır. Eşit maliyet ve $x=(3,2,1)$, $\epsilon=1$ örneğinde ilk iki kaynağı tutmak yeterlidir; tek kaynak tutmak yeterli değildir. Zamansal seçim, referans yol ve ayrık hata bütçesi altında dinamik programlama ile çözülebilir; psödo-polinomsal maliyet genel polinomsal garanti değildir. \cite{found}
+\begin{align}\|y-P_Sy\|^2&=\sum_{i\notin S}\|y_i\|^2,\\S^*&=\arg\min_{S\in\mathcal A}\{C(S):\|y-P_Sy\|\le\epsilon\}.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{12_adaptive_tr.png}\captionof{figure}{ONL arşiv görseli: ONL-AS: Adaptif kaynak seçimi.}\end{center}
+\clearpage
+\section{ONL-AS: Sertifikalı zamansal kaynak optimizasyonu}
+Sonlu $n$ kaynak, $M$ zaman adımı, ikili aktivasyon $s_{ik}$, kaynak maliyeti $c_{ik}$ ve geçiş maliyeti $\gamma_{ik}$ verilsin. Sertifikalı toplamsal hata $r_{ik}(p,s)$, başlangıç etkinliği ve kabul edilebilir bütçe $B_\epsilon$ tanımlı olsun. Ayrık bütçede $h>0$, $\widehat r=\lceil r/h\rceil$, $B=\lfloor B_\epsilon/h\rfloor$. Aşağıdaki dinamik programlama, her kaynağın son durumu ve harcanan bütçesi için minimum maliyeti tutar. Sonraki birleştirme bütçeyi kaynaklar arasında dağıtır.
+\par\textbf{Optimalite ispatı.} Her çizelgenin son adımı önceki bir çizelge ve bir geçişten oluşur. İlk yineleme tüm geçişleri kapsar; ikinci yineleme tüm bütçe dağılımlarını kapsar. İndüksiyonla yuvarlanmış bütçede minimum bulunur. Yukarı yuvarlama gerçek hata sınırını sağlar, fakat bazı kabul edilebilir gerçek çizelgeleri dışlayabilir. $O(nMB+nB^2)$ işlem sayısı psödo-polinomsaldır; bit maliyetleri ayrıca değerlendirilir. \cite{found}
+\begin{align}C&=\sum_{i,k}(c_{ik}s_{ik}+\gamma_{ik}|s_{ik}-s_{i,k-1}|),\\D_{i,k}(s,b)&=\min_{p\in\{0,1\}}\left[D_{i,k-1}(p,b-\widehat r_{ik}(p,s))\right.\\&\qquad\left.+c_{ik}s+\gamma_{ik}|s-p|\right],\\A_i(b)&=\min_sD_{i,M}(s,b),\\V_i(b)&=\min_{0\le q\le b}[V_{i-1}(b-q)+A_i(q)].\end{align}
+Başlangıç $D_{i,0}(s_{i0},0)=0$, diğer durumlar $+\infty$; $V_0(0)=0$, geçersiz bütçeler sonsuzdur. Sonuç $\min_{b\le B}V_n(b)$; uygun çizelge yoksa problem bu bütçe altında çözümsüzdür.
+\clearpage
+\section{ONL-RAD: Dinamik rank ve hata kontrolü}
+$Y=USV^\dagger$ düşük ranklı temsilinde $U,V$ ortonormal sütunludur. Normal kusur mevcut teğet uzayın dışındaki yönleri belirler; rank genişletme adayları üretir. \textbf{Hata önermesi 7.} $F$ Lipschitz sabiti $L$ olan akış, yerel yöntem hatası $\eta_k$ ve kesme hatası $\delta_k$ altında aşağıdaki yinelemeyi sağlar. \textbf{İspat.} Grönwall eşitsizliği iki kesin akış arasındaki farkı $e^{Lh}e_k$ ile sınırlar. Üçgen eşitsizliği ile yöntem ve kesme hataları eklenir. R2 arşivinde 492 kayıt vardır: 120 sonsuz boyut, 108 nonlineer koordinat, 60 stiff, 144 midpoint, 48 tensör, 12 normal kusur. 32/48 tensör eşleşmesinde daha düşük hata, 16 benzer sonuç; genel üstünlük gösterilmemiştir. \cite{rad}
+\begin{align}\dot Y&=F(t,Y),\quad N=(I-UU^\dagger)F(I-VV^\dagger),\\e_{k+1}&\le e^{Lh}e_k+\eta_k+\delta_k.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{13_rank_tr.png}\captionof{figure}{ONL arşiv görseli: ONL-RAD: Dinamik rank ve hata kontrolü.}\end{center}
+\clearpage
+\section{ONL-RAD: Sonsuz boyutlu kuyruk sertifikası}
+Sonsuz boyutlu diyagonal ısı modeli için $t\ge0$, $p>1/2$ olsun. \textbf{Teorem 8.} Aşağıdaki kesme hata sınırı geçerlidir. \textbf{İspat.} $0\le1-e^{-j^2t}\le1$ olduğundan kuyruk normunun karesi $\sum_{j>N}j^{-2p}$ ile sınırlıdır. Azalan fonksiyon için integral karşılaştırması $\int_N^\infty x^{-2p}dx=N^{1-2p}/(2p-1)$ verir. Karekök sonucu tamamlar. Bu, belirli sonsuz boyutlu model için analitik sertifikadır. Genel kuplajlı sonsuz boyutlu akış veya sonsuz girdi sıralaması ispatı değildir. \cite{rad}
+\begin{align}u_j(t)&=j^{-p}(1-e^{-j^2t}),\\\|(I-P_N)u(t)\|&\le\frac{N^{1/2-p}}{\sqrt{2p-1}},\quad p>1/2.\end{align}
+\begin{center}\includegraphics[width=.97\linewidth,height=95mm,keepaspectratio]{16_infinite_tr.png}\captionof{figure}{ONL-RAD R2: sektörler (p,t) koşullarını, sektör içindeki açılar artan N değerlerini gösterir; radyal uzaklık ortak merkez ofsetiyle hata büyüklüğünü kodlar.}\end{center}
+\clearpage
+\section{ONL-RAD: Faktörlü normal kusur hesabı}
+$F=LR^T$ düşük ranklı kaynak faktörlerinden oluşsun. Normal kusur, yoğun matrisi oluşturmadan iki izdüşümlü faktörün çarpımı ile elde edilir. İnce QR ve küçük SVD kullanımı için arşivde verilen işlem maliyeti $O(nrk+nk^2+k^3)$ düzeyindedir; $n$ matris boyutu, $r$ mevcut rank, $k$ faktör genişliğidir. Bu bir çekirdek maliyetidir; kaynak oluşturma ve uçtan uca zamanlama dahil değildir. R2'de 12 faktör kaydı yer alır. $n=512,k=6$ için yaklaşık 180 kat çekirdek hızlanması tek koşuya aittir. Yoğun RK4+SVD yönteminin medyan hata/süre sonucu daha iyi olabilmektedir. \cite{rad}
+\begin{equation}N=((I-UU^T)L)((I-VV^T)R)^T.\end{equation}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{14_defect_tr.png}\captionof{figure}{ONL-RAD R2, defect.csv.}\end{center}
+\clearpage
+\section{Birleşik geometri ve hesaplama}
+Lineer cebir kaynak jetleri ve operatörler; nonlineer matematik kaynak çarpımı ve etkileşimleri; Öklidyen geometri normlar; Lorentz geometrisi belirsiz işaretli metrikler; ayrık topoloji kafes bağlı bileşenleri ile gerçekleştirilir. $k=(1,1,0,0)$ ve $l=(1,-1,0,0)$ için Lorentz imzası $(-,+,+,+)$ altında her ikisi null, çapraz etkileşim sıfır değildir. Projektif geometri yerel koordinatlar ve tekillik temsilleri; diferansiyel geometri yerel türevler, hareketli koordinatlar ve metrikler; hiperbolik, eliptik, küresel, Riemann, afin, cebirsel ve simplektik geometriler araştırma kapsamındadır. Bunların tümü ONL-SORT üzerinde gerçekleştirilmiş değildir. Sonlu ayrık Lorentz anahtarı sürekli eğri manifold üzerinde fiziksel sıralama ispatı değildir. \cite{found,null,sort}
+\begin{align}g(k,k)&=g(l,l)=0,\\g(ak+bl,ak+bl)&=-4ab,\\\|v\|^2&=\sum_j v_j^2,\quad g(v,v)=\|v\|^2-2v_0^2.\end{align}
+\clearpage
+\section{ONL-UCM: Birleşik hesaplamalı matematik}
+ONL-UCM, kaynak, aritmetik, içsel durum, çarpım, geri kazanım, bölüm, indeksleme, sıralama, adaptif seçim ve rank bileşenlerini aynı araştırma mimarisinde toplar. Aşağıdaki şema bir mimari bileşimdir, aritmetik toplam değildir. ONL-UCM-P geçerli matematiksel sonuçları, ONL-UCM-N karşı örnekleri ve sınırları saklar. Dinamik geri besleme, ancak doğrulanmış koşullar altında kaynak ve yöntem seçiminin güncellenmesini ifade eder. Tüm modüllerin ortak evrensel aksiyomatik teorem oluşturduğu gösterilmemiştir. \cite{found,ucm}
+
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{15_feedback_tr.png}\captionof{figure}{ONL arşiv görseli: ONL-UCM: Birleşik hesaplamalı matematik.}\end{center}
+\clearpage
+\section{Analitik ve hesaplamalı sonuçlar}
+Aşağıdaki sayımlar özgün raporlardaki kayıt türleridir; bazıları örtüşür ve tek bir bağımsız deney toplamı olarak toplanamaz. R1 kesin cebir ve rasyonel kontrolleri, R2 fiziksel modelin nümerik kontrollerini içerir. Kuantumsal bölüm, kaynak seçimi ve sıralama testleri ayrı veri kümeleridir. ONL-UCM uygulamasında 840 kesin polinom, 525 nonlineer hesap, 9.592 asal, 1.224 ikiz asal, 76.736 asal-koşul çifti ve 1.344 kök kontrolü kayıtlıdır. Bunlar yeni asal dağılımı teoremi değildir. \cite{ar,qd,ucm,sort}
+\begin{center}\small\begin{tabular}{lr}\toprule Record / Kayıt & $n$\\\midrule AR R1 triples & 109375\\AR R1 binary pairs & 4375\\AR R1 valid / singular divisions & 3900 / 475\\AR R1 quantum pair-state records & 45927\\AR R2 basic operations & 67500\\AR R2 valid divisions & 20800\\AR R2 propagators / Lindblad & 1476 / 4428\\QD valid / singular algebra cases & 29498 / 1715\\QD exact states & 636\\SIM arithmetic checks & 9193\\SORT correctness / benchmark cases & 4665 / 72\\RAD R2 records & 492\\\bottomrule\end{tabular}\end{center}
+\clearpage
+\section{ONL-AR R2: Fiziksel operatör modeli}
+Rezonansta tek uyarımlı Jaynes--Cummings modeli ve Markov tipi foton kaybı için $u=2g/\omega_{ref}$, $v=\kappa/(2\omega_{ref})$ seçilir. Pauli antikomütasyonu $XZ+ZX=0$ olduğundan $E^2=(u^2-v^2)I$. Böylece ONL-AR dört işlemi bu etkin operatör için uygulanır. $|+y\rangle$ durumunda $\langle E\rangle=0$. Tekil değerler $|u+v|,|u-v|$ olduğundan kritik noktada ters başarısızdır. Propagatör, üstel serinin çift ve tek kuvvetleri ayrılarak elde edilir; $\tau=0$ için sinüs oranı sonlu limite sahiptir. Tam Lindblad evriminde kayıp olasılığı taban durumunda tutulur. 36 parametre çifti, 41 zaman ve üç başlangıç durumu raporlanmıştır. \cite{ar}
+\begin{align}E&=uX-ivZ,\qquad \tau=u^2-v^2,\\K(t)&=e^{-\kappa t/4}\left[\cos(\sqrt\tau\,\omega_{ref}t/2)I\right.\\&\hspace{12mm}\left.-i\frac{\sin(\sqrt\tau\,\omega_{ref}t/2)}{\sqrt\tau}E\right].\end{align}
+\clearpage
+\section{Sonuç ve matematiksel değerlendirme}
+ONL aritmetiği, koşul etiketleri, kaynak temsilleri ve açık terslenebilirlik koşulları altında dört işlem sağlar. Kaynak özdeşliği ile klasik bölümün ayrılması, sıfır izdüşümlü fakat terslenebilir nesneler ve tamamlayıcı kanal geri kazanımı matematiksel olarak ayrı sonuçlardır. ONL-SORT, kaynak nesnelerinin tam anahtar sırasını kararlı biçimde hesaplar; gereksiz sonraki anahtarları etkinleştirmez. Seçili örneklerde ölçülen kazançlar vardır, ancak önbellekli standart yöntem aynı anahtar hesabı azaltımını sağlar. Sonsuz kaynak uzaylarında belirli kesme sertifikaları mevcuttur; genel sonsuz boyutlu sıralama ve genel kuplajlı sistemler açık kalır. Bu çalışma standart cebir, operatör teorisi ve algoritmalarla uyumlu gerçekleştirimleri bütünleştirir; gerçek aritmetik sıfırın tersini, evrensel performans üstünlüğünü veya yeni fizik yasasını ispatlamaz. Bağımsız akademik doğrulama ve daha güçlü karşılaştırmalı deneyler gereklidir.
+
+\clearpage
+\section{Yeniden üretilebilirlik ve teknik ekler}
+Ekteki kaynak klasörleri özgün rapor, CSV, JSON ve Python dosyalarını korur. Aritmetik R1 için \texttt{python check.py}; R2 için \texttt{python verify.py}; kuantumsal bölüm için \texttt{python check.py}; sıralama için \texttt{python experiment.py} ve \texttt{python additional.py} kullanılır. Her komut ilgili kaynak dizininde çalıştırılır. ONL-SORT Python 3.13.5 ve deneylerde NumPy 2.3.5 kullanmıştır. Diğer bağımlılıklar kaynak raporlarında belirtilir. Bu makale hazırlanırken kapalı deneyler yeniden yürütülmemiş, mevcut sonuçlar aktarılmış ve matematiksel türetimler metne dahil edilmiştir. Grafikler mevcut GitHub paketinden alınmıştır; kaynak merkezli şemalar kavramsal, sayısal grafikler arşiv verilerinin görselleştirmesidir. Kaynakça yerel arşiv tanımlayıcılarıyla izlenebilirlik sağlar.
+
+\clearpage
+\section{Teknik ek: ONL radyal işlem haritaları}
+$\chi=1$ için taşınmış çarpım $(a+1)(b+1)-1$, bölüm $(a+1)/(b+1)-1$ olur. $b=-1$ tekildir. R04 kesin işlem kayıtları figures/exact\_operations.csv dosyasındadır. Kaynak özdeşliği ayrı rejimdir.
+\begin{center}\includegraphics[width=.97\linewidth,height=86mm,keepaspectratio]{03_multiplication_tr.png}\captionof{figure}{Koşullu çarpım, kaynak merkezli kesin değerler.}\end{center}
+\begin{center}\includegraphics[width=.97\linewidth,height=86mm,keepaspectratio]{04_division_tr.png}\captionof{figure}{Koşullu bölüm, kaynak merkezli kesin değerler.}\end{center}
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{first} Niyazi ÖCAL. Mevcut Bilimsel Birikimi Koruyarak Yeni Bir Sayı Doğrusu ve Yeni Bir Element ile Matematik ve Fizikte Ne Kadar İleri Gidebiliriz? Zenodo, DOI: \url{https://doi.org/10.5281/zenodo.24746131}.
+\bibitem{found} N. ÖCAL. ONL research archive: \path{core/FOUNDATIONS_TR.md}; \path{theorems/PROOFS_TR.md}.
+\bibitem{law} N. ÖCAL. ONL-LAW-001 / MT. Original archive \path{ONL_LAW001_MT/README.md}, \path{results.json}.
+\bibitem{ar} N. ÖCAL. ONL-AR R1 and R2. Original archives \path{ONL_AR_R1}, \path{ONL_AR_R2}.
+\bibitem{null} N. ÖCAL. ONL-UCM source supplement. \path{ONL_UCM_KAYNAK_EKI_20261207}.
+\bibitem{qd} N. ÖCAL. Quantum source division. \path{ONL_QUANTUM_DIVISION}.
+\bibitem{sort} N. ÖCAL. ONL-SORT v1.0, R1--R8. \path{ONL_DENEY10_FINAL}, \path{onl_sort.py}, \path{benchmark.csv}, \path{results.json}.
+\bibitem{rad} N. ÖCAL. ONL-RAD R1--R2. Original archives \path{ONL_RAD_R1}, \path{ONL_RAD_R2}.
+\bibitem{ucm} N. ÖCAL. ONL-UCM application R1. \path{ONL_UCM_UYGULAMA_R1}.
+\bibitem{sortbound} OpenDSA. Sorting lower bound. \url{https://opendsa.cs.vt.edu/ODSA/Books/rutgers/21:198:335/spring-2025/01/html/SortingLowerBound.html} (reference recorded in ONL-SORT archive).
+\bibitem{revsort} Reversible comparison and sorting reference recorded in ONL-SORT archive. \url{https://www.nature.com/articles/s41534-018-0071-5}.
+\bibitem{r04} N. ÖCAL. ONL GitHub R04, 2026-12-08. \path{OPERATIONS_SORT_TR.md}, \path{OPERATIONS_SORT_EN.md}, \path{figures/operations_R04/exact_operations.csv}, \path{core/ONL_NULL/OMNIUM_ZERO_TR.md}.
+\end{thebibliography}
+\end{document}

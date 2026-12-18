@@ -1,0 +1,25 @@
+{
+  "direction_pairs": 16384,
+  "conditions": 4,
+  "nodes": 65536,
+  "micro_examples": 262144,
+  "arithmetic_evaluations": 1048576,
+  "maximum_local_error": 3.552713678800501e-15,
+  "maximum_macro_error": 5.637851296924623e-18,
+  "incorrect_independence_max_local_error_by_op": [
+    1.7763568394002505e-15,
+    6.661338147750939e-16,
+    1.0502200963462434,
+    0.16033078273292456
+  ],
+  "incorrect_independence_macro_error_by_op": [
+    5.637851296924623e-18,
+    1.734723475976807e-18,
+    0.0010837815917027222,
+    0.00012621320709831058
+  ],
+  "max_correlation": 0.9862350000916087,
+  "enumeration_median_ms": 155.9022469999718,
+  "moment_reduction_median_ms": 18.209839000007833,
+  "speedup": 8.561429181219271
+}

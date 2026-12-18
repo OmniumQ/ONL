@@ -1,0 +1,110 @@
+{
+  "nodes": 16384,
+  "descriptor_bytes": 120,
+  "models": {
+    "ONL": {
+      "macro_scalar": [
+        5.007715422299072,
+        -0.9980327884665888,
+        6.02174156359118,
+        0.6688368605273428
+      ],
+      "max_stream_vs_batched": 0.0,
+      "max_vs_ordinary_stream": 0.0,
+      "sample_quadrature_error": 7.105427357601002e-15,
+      "fused_emulator_ms": 24.759326000094006,
+      "ordinary_stream_ms": 21.079476000068098,
+      "ordinary_batch_ms": 5.438351000066177
+    },
+    "OMNL": {
+      "macro_scalar": [
+        5.007715422299072,
+        -0.9980327884665888,
+        6.021707836417133,
+        0.6960832821322696
+      ],
+      "max_stream_vs_batched": 0.0,
+      "max_vs_ordinary_stream": 0.0,
+      "sample_quadrature_error": 7.105427357601002e-15,
+      "fused_emulator_ms": 26.98539199991501,
+      "ordinary_stream_ms": 23.384468999893215,
+      "ordinary_batch_ms": 6.330490999971516
+    },
+    "ONL_tau_minus1": {
+      "macro_scalar": [
+        5.007715422299072,
+        -0.9980327884665888,
+        6.02177529076523,
+        0.6452379230346805
+      ],
+      "max_stream_vs_batched": 0.0,
+      "max_vs_ordinary_stream": 0.0,
+      "sample_quadrature_error": 7.105427357601002e-15,
+      "fused_emulator_ms": 24.877901000081692,
+      "ordinary_stream_ms": 21.576424999921073,
+      "ordinary_batch_ms": 5.478901000060432
+    },
+    "OONL": {
+      "macro_scalar": [
+        5.007715422299072,
+        -0.9980327884665888,
+        6.021736052778774,
+        0.6960794573511668
+      ],
+      "max_stream_vs_batched": 0.0,
+      "max_vs_ordinary_stream": 0.0,
+      "sample_quadrature_error": 7.105427357601002e-15,
+      "fused_emulator_ms": 24.974531999987448,
+      "ordinary_stream_ms": 27.07156000019495,
+      "ordinary_batch_ms": 6.244204000040554
+    }
+  },
+  "control_checks": {
+    "MT": 2.6645352591003757e-15,
+    "matched_matrix": 3.552822097363439e-15,
+    "QD": 4.441103851688971e-16,
+    "rotation": 3.8907662958441084e-16,
+    "Born": 2.7755575615628914e-16,
+    "unitarity": 4.441096172083855e-16
+  },
+  "feedback_trace_checks": {
+    "feedback_min": 0.04724766879798002,
+    "feedback_max": 0.14849865508349103,
+    "feedback_final": 0.13641739762767538,
+    "dominance_switches": 4584,
+    "SIM_error": 1.3322676295501878e-15,
+    "density_lower_bound": 0.04980620683830554,
+    "denominator_spectral_margin": 1.563950499643589
+  },
+  "assumptions": "Trace replay with R03 reference; 15 float64 descriptor; 16 complex128 coefficients per local four-operation output; local outputs are not externally written in fused logical traffic model; no cache or clock assumptions; all models simulated on current CPU.",
+  "feedback_replay_error": 0.0,
+  "traffic": {
+    "descriptor_read": 1966080,
+    "local_output_bytes": 4194304,
+    "macro_write": 65536,
+    "materialized_total": 10420224,
+    "fused_total": 2031616,
+    "reduction_fraction": 0.8050314465408805,
+    "factor": 5.129032258064516,
+    "matched_standard_fused_total": 2031616,
+    "materialized_peak_explicit_arrays": 6225920,
+    "streamed_peak_explicit_arrays_if_descriptors_resident": 2048000,
+    "streamed_peak_explicit_arrays_if_inputs_streamed": 89600
+  },
+  "schedule": {
+    "lanes": 16,
+    "term_count_fixed": 196608,
+    "term_count_adaptive": 157012,
+    "fixed_abstract_steps": 12288,
+    "masked_original_order_steps": 10794,
+    "sorted_within_macro_step_steps": 10058,
+    "perfect_load_balance_lower_bound": 9814,
+    "masked_factor": 1.1384102279043913,
+    "local_sorted_factor": 1.2217140584609267,
+    "ideal_factor": 1.252088852659466,
+    "max_analytic_bound": 9.999681775646686e-11,
+    "excluded": "field generation, selector, sort, load/store, interconnect, reduction, clock rate and hardware resource cost. Identical scheduling available to conventional accelerator."
+  },
+  "reference_quadrature_ms": 403.8892189998933,
+  "reference_analytic_ms": 6.18517700013399
+}

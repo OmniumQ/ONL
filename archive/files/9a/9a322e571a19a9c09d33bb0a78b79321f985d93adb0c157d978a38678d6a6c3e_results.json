@@ -1,0 +1,80 @@
+{
+  "chart": {
+    "counts": {
+      "add": 2601,
+      "sub": 2601,
+      "mul": 2601,
+      "div": 2448,
+      "undefined_div": 153,
+      "SIM": 765
+    },
+    "max_error": "0"
+  },
+  "translations": {
+    "composition_and_inverse_cases": 4913
+  },
+  "fiber": {
+    "reversible_two_step_lifts": 36,
+    "inverse_tests": 108,
+    "distinct_center_endpoint_pairs_for_fixed_start": 9,
+    "multiplicity_per_pair": [
+      4
+    ],
+    "fixed_start_and_end_0_lifts": 12,
+    "one_three_one": {
+      "injections_1_to_3": 3,
+      "functions_3_to_1": 1,
+      "bijections_1_to_3": 0,
+      "roundtrip_0_to_1_to_0_recovered_states": 1
+    }
+  },
+  "tau_0": {
+    "cases": 2401,
+    "projection_equal": 2401,
+    "projection_different": 0,
+    "max_projection_difference": 0
+  },
+  "tau_1": {
+    "cases": 2401,
+    "projection_equal": 637,
+    "projection_different": 1764,
+    "max_projection_difference": 9
+  },
+  "tau_-1": {
+    "cases": 2401,
+    "projection_equal": 637,
+    "projection_different": 1764,
+    "max_projection_difference": 9
+  },
+  "trace_2": {
+    "cases": 1000,
+    "projection_equal": 36,
+    "projection_different": 964,
+    "max_projection_difference": "20"
+  },
+  "trace_3": {
+    "cases": 1000,
+    "projection_equal": 15,
+    "projection_different": 985,
+    "max_projection_difference": "70/3"
+  },
+  "trace_4": {
+    "cases": 1000,
+    "projection_equal": 13,
+    "projection_different": 987,
+    "max_projection_difference": "165/8"
+  },
+  "trace_8": {
+    "cases": 1000,
+    "projection_equal": 1,
+    "projection_different": 999,
+    "max_projection_difference": "1501/64"
+  },
+  "zero_witness": {
+    "dual_E_squared": 0,
+    "split_E_squared": 1,
+    "matrix_Z_squared": "I",
+    "same_scalar_zero": "all",
+    "reconstructed_multiplication_unique_from_scalar_only": false
+  }
+}

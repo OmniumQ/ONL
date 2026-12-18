@@ -1,0 +1,17 @@
+A,B,AND,OR,J
+B: kanıt yok,B: kanıt yok,B: kanıt yok,B: kanıt yok,D: destek
+B: kanıt yok,D: destek,B: kanıt yok,D: destek,D: destek
+B: kanıt yok,Y: itiraz,Y: itiraz,B: kanıt yok,Ç: ikisi
+B: kanıt yok,Ç: ikisi,Y: itiraz,D: destek,Ç: ikisi
+D: destek,B: kanıt yok,B: kanıt yok,D: destek,B: kanıt yok
+D: destek,D: destek,D: destek,D: destek,D: destek
+D: destek,Y: itiraz,Y: itiraz,D: destek,Y: itiraz
+D: destek,Ç: ikisi,Ç: ikisi,D: destek,Ç: ikisi
+Y: itiraz,B: kanıt yok,Y: itiraz,B: kanıt yok,D: destek
+Y: itiraz,D: destek,Y: itiraz,D: destek,D: destek
+Y: itiraz,Y: itiraz,Y: itiraz,Y: itiraz,D: destek
+Y: itiraz,Ç: ikisi,Y: itiraz,Ç: ikisi,D: destek
+Ç: ikisi,B: kanıt yok,Y: itiraz,D: destek,B: kanıt yok
+Ç: ikisi,D: destek,Ç: ikisi,D: destek,D: destek
+Ç: ikisi,Y: itiraz,Y: itiraz,Ç: ikisi,B: kanıt yok
+Ç: ikisi,Ç: ikisi,Ç: ikisi,Ç: ikisi,D: destek

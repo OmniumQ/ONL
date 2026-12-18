@@ -1,0 +1,33 @@
+# DENEY 2 – Revizyon 3 | Tek merkezli ONL bütünsel yöntem denetimi
+
+Tek geometrik kaynak merkezi Ω0; -0 ve +0 merkezdeki farklı yön etiketleri/kompleks içsel durumlarıdır. Geometrik taban R, içsel uzay C^n veya l²; çoklu kaynak vektörleri çoklu geometrik merkez anlamına gelmez. UST özel fiziksel değerleri ve varsayımları dışarıda. Boyutsuz matematiksel örnekler ve standart fizik referansları kullanılır. Deney 1 yeniden açılmadı.
+
+## Sonuç ve kapsam
+- R3: 499 yeni, temsilî denetim; 499 kendi toleransını sağladı. Denetimler bağımsız teorem sayısı değildir. Bazıları aynı modelin farklı parametreleri veya norm kontrolleridir.
+- R2: 491 denetim bu revizyonda yeniden çalıştırıldı; 491 geçti. Toplam 990 yeni/yeniden çalıştırılan denetim. Ayrı olarak, eski 100 MAT + 200 GR + 200 QFT envanterindeki 500 kayıt yeniden üretildi, 500 kayıt eşleşti. Eski QFT kayıtlarında 23 OPEN, 13 EVAL, 164 PASS bulunmaktadır; OPEN kayıtlarının yeniden üretilmesi problem çözümü değildir. Eski MAT sınıfları D=76, B=8, M=16 korunur.
+- R3 doğrudan/temsilî ilişki: MAT 24/100, GR 21/200, QFT 25/200. R2 ile birleşik (tekrarsız) MAT 35, GR 24, QFT 29 = 88/500. 412 başlık tek merkezli modelde temsilî sınama bekliyor. Harita bir testin birden fazla başlıkla ilgili olmasını içerir, başlıkların tamamının ispatı değildir.
+
+## Yöntemler
+1. Sabit yerel kaynak: x⊕_a y=x+y-a; x⊗_a y=a+(x-a)(y-a). Rasyonel aritmetikte tam doğrulama, standart cisimle izomorf.
+2. Dinamik kaynak: x=s(t)+A(t)u; u'=A^{-1}(F(t,s+Au)-s'-A'u). 2–32 boyut, lineer ve nonlinear. Bağlantı terimi atılmış hatalı model de saklanır. A tersinir, ortogonal olması gerekmez. Kaynak koordinatı geometrik merkezin çoğalması değildir.
+3. Ortak limit: epsilon=1-v/c, theta=epsilon^q, s/E²=4[epsilon(2-epsilon)+(1-epsilon)^2 sin²(theta/2)]. 220 basamak referans, double hassasiyeti ve doğrudan formül hatası. Bu kinematik örnek, fiziksel GR–QFT birleşimi değildir.
+4. Çoklu içsel kaynak: K=VV†, z†Kz=||V†z||²; rank≤min(n,r); fazlı kompleks durum, koherens ve dephased beklenti. Genel bir nonlinear operatör süperpozisyon ilkesine uymak zorunda değildir.
+5. Eşzamanlı dinamik model: dz=-i[H(t)z+lambda |z|²z]dt-i diag(sigma)z ∘dW_t (Stratonovich, tek Wiener sürücüsü, ortak ama farklı katsayılı faz gürültüsü). H(t)=H0+sum_j [0.3+0.2 sin((j+1)t+0.4j)] v_j v_j†; 3 kaynak, Hermitian H. Faz–lineer–faz simetrik splitting. Deterministik DOP853 referansı, stokastik ortak Brownian yolunda 512 adımlı sayısal referans (kesin çözüm değil). Norm kontrolü çözüm doğruluğundan ayrıdır. 4 boyut kombinasyonunda 128 yol.
+6. Birleşik tek merkezli alan: iki [0,1] kolu, dış Dirichlet sınırları, merkezde iki ayrı iz ve atomlu kütle. Kütle yığmalı FEM, y=M^{1/2}u, H=M^{-1/2}KM^{-1/2}; nonlinear yerel drift |y|² y/M ve merkezde faz gürültüsü. 4,8,16 hücre/kol, zaman adımları 32–256, referans 512 adım stokastik; deterministik DOP853. Uzay ağ yakınsaklığı bu nonlinear stokastik PDE için ispatlanmadı; R2 lineer spektral uzay yakınsaklığı ayrı.
+7. Stokastik standart kıyas: GBM, Euler–Maruyama / Milstein, aynı 4096 Wiener yolu, 3 sigma ve 5 adım sayısı. Ham artımlar NPZ içinde. Milstein ve EM mevcut yöntemlerdir; ONL üstünlüğü değildir.
+8. Sonsuz lif: z_j=sqrt(1-r²)r^j, j≥0, ||z||=1; ilk N moddan sonrası l² normu r^N. N=ceil(log(tol)/log(r)), r=0.2…0.99. Dinamik boyut: r(t)=0.6+0.35sin²t, 41 an × 3 tolerans; sonsuz uzay sabit, değişen şey sayısal kesim boyutudur. Bu temsil ailesi bağımsız dinamik fizik yasası değildir.
+9. Adaptif projeksiyon: 8–64 boyut, Hermitian yakın komşu zincir, hopping 0.2; U(t) üniter. Duhamel: ||full-y||≤int ||(I-P)Hy||dt. t=2, ilk m bileşen için Taylor/Dyson üst sınırı 0.2*t*exp(0.4*t)*(0.4*t)^(m-1)/(m-1)!, tam boyutta 0. Karşılaştırma tam expm. Yoğun matris maliyet göstergesi (m/n)^3, ölçülen süre değildir; standart seyrek yöntem daha ekonomik olabilir.
+10. Koşula bağlı kaynak ve maliyet: tam tamsayı 12 basamak maliyetleri, aralık elemesi, ties korunur, basamak isteği maliyet göstergesi. Yakın değerlerde daha pahalı olabilir. 100 deneme. Zamanla değişen seçim: 30 deneme, 6 zaman × 3 aday, geçiş maliyeti 20, DP ve exhaustive aynı optimum. Greedy/sabit model karşılaştırması.
+11. Yön/faz ve integral: z=cos(wt)+a cos(2wt)+i sin(wt), a=0…0.8; winding 1, doğrusal ortalama 0, kübik ortalama 3a/4. 12 denetim; nonlinear ortalama ile doğrusal ortalamanın yer değiştirmemesi bilinen matematiksel mekanizmadır.
+12. R2 yeniden denetimi: homoloji, dinamik düğüm koşulu, spektral yakınsaklık, saçılma, koherens, projeksiyon, dağılımsal eğrilik; kendi README.md ve kodu R2_recheck altında.
+
+## Dosyalar ve yeniden üretim
+`run_all.sh`: R3 run.py, graph.py, dynamic_dimension.py, R2 tekrar, legacy tekrar, assemble.py. Python ve NumPy, SciPy, pandas, mpmath, sympy; ortam sürümleri environment.txt. Tohumlar sabit; ham Brownian artımları ve referans durumlar NPZ dosyalarında. NPZ dosyaları NumPy `np.load(path, allow_pickle=False)` ile okunabilir. Hafif arşivde NPZ yoktur, run_all ile yeniden üretilebilir. R3 test kayıtları all_tests.csv, R2+R3 combined_tests.csv, geçmiş 500 kaydın kapsamı inventory500.csv, özet summary_all.json. Testlerin family sütunu karşılaştırma türünü; error sütunu ilgili tolerans testinin artığını gösterir; her satırın asıl çözüm hatası olmayabilir. Ayrıntı tablolarında gerçek çözüm hataları saklanır. Her bir stokastik yol bağımsız yeni araştırma başlığı değildir. Legacy recheck altındaki kaynaklar eski haliyle saklandı; bu, eski fizik sonuçlarının doğrulanması değil, kayıtların tekrarlanabilirliğinin kontrolüdür.
+
+## Karşılaştırma literatürü
+- Higham (2001), An Algorithmic Introduction to Numerical Simulation of Stochastic Differential Equations, https://doi.org/10.1137/S0036144500378302
+- Self-adjoint extensions of quantum graphs with eigenparameter-dependent vertex conditions, https://www.aimspress.com/article/doi/10.3934/math.2026714
+- Dynamical Model Reduction Method for Solving Parameter-Dependent Dynamical Systems, https://doi.org/10.1137/16M1071493
+
+## Bilimsel sınırlama
+Bütün talep edilen hesaplama yöntemi aileleri için çalıştırılabilir örnekler mevcuttur; tüm olası sistemler veya 500 başlığın tamamı yeni modelle çözülmedi. Merkezi Hilbert uzayı, kaynak fonksiyonları, kuplajlar, boyutlar, gürültü ve maliyet modeli araştırma amaçlı seçilmiştir. Tam, aynı anda adaptif boyutlu nonlinear stokastik GR–QFT alan çözümü yoktur. Sayısal fayda bazı örneklerde vardır; mevcut en iyi algoritmalara karşı evrensel üstünlük, bağımsız yeni teorem veya GR–QFT birleşimi kanıtlanmadı. Norm korunumu fiziksel enerji korunumu değildir; zamanla değişen Hamiltonyen enerji alışverişine izin verir. Geometrik kaynak merkezi ve kuantum durum uzayı fiziksel gerçeklik iddiası değil, matematiksel modeldir.

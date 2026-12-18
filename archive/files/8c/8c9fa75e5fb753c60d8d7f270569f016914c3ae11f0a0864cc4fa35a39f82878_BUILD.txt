@@ -1,0 +1,5 @@
+Derleme: XeLaTeX (iki kez). Görsel yollarını koruyun. Kaynakça ana .tex içinde de yer almaktadır; references.bib dışa aktarım içindir.
+xelatex -interaction=nonstopmode -halt-on-error Source_Number_TR.tex
+xelatex -interaction=nonstopmode -halt-on-error Source_Number_TR.tex
+
+Font: DejaVu Serif (install via system package if absent). TeX Live / MiKTeX with XeLaTeX and standard packages.

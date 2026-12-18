@@ -1,0 +1,1076 @@
+{
+  "models": {
+    "Klasik": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 0,
+      "different_exact_events": 10080,
+      "median_batch_ms": 0.31569599923386704,
+      "relation_true_edges": 114
+    },
+    "ONL": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 8928,
+      "different_exact_events": 4608,
+      "median_batch_ms": 0.317869000355131,
+      "relation_true_edges": 40
+    },
+    "OMNL": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 8928,
+      "different_exact_events": 4608,
+      "median_batch_ms": 0.33756799894035794,
+      "relation_true_edges": 40
+    },
+    "OONL": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 10080,
+      "different_exact_events": 0,
+      "median_batch_ms": 0.3375979995325906,
+      "relation_true_edges": 28
+    },
+    "ONNL+": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 10080,
+      "different_exact_events": 0,
+      "median_batch_ms": 0.3411429988773307,
+      "relation_true_edges": 28
+    }
+  },
+  "tasks": {
+    "scalar": {
+      "train_selected": "Klasik",
+      "train_errors": 0,
+      "test_errors": 0,
+      "single_selected": "Klasik",
+      "single_test_errors": 0,
+      "test_cases": 4096,
+      "all_scores": [
+        [
+          0,
+          1,
+          "Klasik",
+          0
+        ],
+        [
+          5952,
+          1,
+          "ONL",
+          2976
+        ],
+        [
+          5952,
+          1,
+          "OMNL",
+          2976
+        ],
+        [
+          6720,
+          1,
+          "OONL",
+          3360
+        ],
+        [
+          6720,
+          1,
+          "ONNL+",
+          3360
+        ],
+        [
+          0,
+          3,
+          "Klasik union ONL",
+          0
+        ],
+        [
+          5952,
+          3,
+          "Klasik intersection ONL",
+          2976
+        ],
+        [
+          0,
+          3,
+          "Klasik union OMNL",
+          0
+        ],
+        [
+          5952,
+          3,
+          "Klasik intersection OMNL",
+          2976
+        ],
+        [
+          0,
+          3,
+          "Klasik union OONL",
+          0
+        ],
+        [
+          6720,
+          3,
+          "Klasik intersection OONL",
+          3360
+        ],
+        [
+          0,
+          3,
+          "Klasik union ONNL+",
+          0
+        ],
+        [
+          6720,
+          3,
+          "Klasik intersection ONNL+",
+          3360
+        ],
+        [
+          4928,
+          3,
+          "ONL union OMNL",
+          2464
+        ],
+        [
+          6592,
+          3,
+          "ONL intersection OMNL",
+          3296
+        ],
+        [
+          5952,
+          3,
+          "ONL union OONL",
+          2976
+        ],
+        [
+          6720,
+          3,
+          "ONL intersection OONL",
+          3360
+        ],
+        [
+          5952,
+          3,
+          "ONL union ONNL+",
+          2976
+        ],
+        [
+          6720,
+          3,
+          "ONL intersection ONNL+",
+          3360
+        ],
+        [
+          5952,
+          3,
+          "OMNL union OONL",
+          2976
+        ],
+        [
+          6720,
+          3,
+          "OMNL intersection OONL",
+          3360
+        ],
+        [
+          5952,
+          3,
+          "OMNL union ONNL+",
+          2976
+        ],
+        [
+          6720,
+          3,
+          "OMNL intersection ONNL+",
+          3360
+        ],
+        [
+          6720,
+          3,
+          "OONL union ONNL+",
+          3360
+        ],
+        [
+          6720,
+          3,
+          "OONL intersection ONNL+",
+          3360
+        ]
+      ],
+      "oracle_best_test_errors": 0
+    },
+    "event": {
+      "train_selected": "ONNL+",
+      "train_errors": 0,
+      "test_errors": 0,
+      "single_selected": "ONNL+",
+      "single_test_errors": 0,
+      "test_cases": 4096,
+      "all_scores": [
+        [
+          6720,
+          1,
+          "Klasik",
+          3360
+        ],
+        [
+          3072,
+          1,
+          "ONL",
+          1536
+        ],
+        [
+          3072,
+          1,
+          "OMNL",
+          1536
+        ],
+        [
+          0,
+          1,
+          "OONL",
+          0
+        ],
+        [
+          0,
+          1,
+          "ONNL+",
+          0
+        ],
+        [
+          6720,
+          3,
+          "Klasik union ONL",
+          3360
+        ],
+        [
+          3072,
+          3,
+          "Klasik intersection ONL",
+          1536
+        ],
+        [
+          6720,
+          3,
+          "Klasik union OMNL",
+          3360
+        ],
+        [
+          3072,
+          3,
+          "Klasik intersection OMNL",
+          1536
+        ],
+        [
+          6720,
+          3,
+          "Klasik union OONL",
+          3360
+        ],
+        [
+          0,
+          3,
+          "Klasik intersection OONL",
+          0
+        ],
+        [
+          6720,
+          3,
+          "Klasik union ONNL+",
+          3360
+        ],
+        [
+          0,
+          3,
+          "Klasik intersection ONNL+",
+          0
+        ],
+        [
+          4608,
+          3,
+          "ONL union OMNL",
+          2304
+        ],
+        [
+          1024,
+          3,
+          "ONL intersection OMNL",
+          512
+        ],
+        [
+          3072,
+          3,
+          "ONL union OONL",
+          1536
+        ],
+        [
+          0,
+          3,
+          "ONL intersection OONL",
+          0
+        ],
+        [
+          3072,
+          3,
+          "ONL union ONNL+",
+          1536
+        ],
+        [
+          0,
+          3,
+          "ONL intersection ONNL+",
+          0
+        ],
+        [
+          3072,
+          3,
+          "OMNL union OONL",
+          1536
+        ],
+        [
+          0,
+          3,
+          "OMNL intersection OONL",
+          0
+        ],
+        [
+          3072,
+          3,
+          "OMNL union ONNL+",
+          1536
+        ],
+        [
+          0,
+          3,
+          "OMNL intersection ONNL+",
+          0
+        ],
+        [
+          0,
+          3,
+          "OONL union ONNL+",
+          0
+        ],
+        [
+          0,
+          3,
+          "OONL intersection ONNL+",
+          0
+        ]
+      ],
+      "oracle_best_test_errors": 0
+    },
+    "upper": {
+      "train_selected": "OMNL",
+      "train_errors": 3072,
+      "test_errors": 1536,
+      "single_selected": "OMNL",
+      "single_test_errors": 1536,
+      "test_cases": 4096,
+      "all_scores": [
+        [
+          4032,
+          1,
+          "Klasik",
+          2016
+        ],
+        [
+          5440,
+          1,
+          "ONL",
+          2720
+        ],
+        [
+          3072,
+          1,
+          "OMNL",
+          1536
+        ],
+        [
+          4992,
+          1,
+          "OONL",
+          2496
+        ],
+        [
+          4992,
+          1,
+          "ONNL+",
+          2496
+        ],
+        [
+          4032,
+          3,
+          "Klasik union ONL",
+          2016
+        ],
+        [
+          5440,
+          3,
+          "Klasik intersection ONL",
+          2720
+        ],
+        [
+          4032,
+          3,
+          "Klasik union OMNL",
+          2016
+        ],
+        [
+          3072,
+          3,
+          "Klasik intersection OMNL",
+          1536
+        ],
+        [
+          4032,
+          3,
+          "Klasik union OONL",
+          2016
+        ],
+        [
+          4992,
+          3,
+          "Klasik intersection OONL",
+          2496
+        ],
+        [
+          4032,
+          3,
+          "Klasik union ONNL+",
+          2016
+        ],
+        [
+          4992,
+          3,
+          "Klasik intersection ONNL+",
+          2496
+        ],
+        [
+          3968,
+          3,
+          "ONL union OMNL",
+          1984
+        ],
+        [
+          4736,
+          3,
+          "ONL intersection OMNL",
+          2368
+        ],
+        [
+          5440,
+          3,
+          "ONL union OONL",
+          2720
+        ],
+        [
+          4992,
+          3,
+          "ONL intersection OONL",
+          2496
+        ],
+        [
+          5440,
+          3,
+          "ONL union ONNL+",
+          2720
+        ],
+        [
+          4992,
+          3,
+          "ONL intersection ONNL+",
+          2496
+        ],
+        [
+          3072,
+          3,
+          "OMNL union OONL",
+          1536
+        ],
+        [
+          4992,
+          3,
+          "OMNL intersection OONL",
+          2496
+        ],
+        [
+          3072,
+          3,
+          "OMNL union ONNL+",
+          1536
+        ],
+        [
+          4992,
+          3,
+          "OMNL intersection ONNL+",
+          2496
+        ],
+        [
+          4992,
+          3,
+          "OONL union ONNL+",
+          2496
+        ],
+        [
+          4992,
+          3,
+          "OONL intersection ONNL+",
+          2496
+        ]
+      ],
+      "oracle_best_test_errors": 1536
+    },
+    "angle": {
+      "train_selected": "ONNL+",
+      "train_errors": 3072,
+      "test_errors": 1536,
+      "single_selected": "ONNL+",
+      "single_test_errors": 1536,
+      "test_cases": 4096,
+      "all_scores": [
+        [
+          5952,
+          1,
+          "Klasik",
+          2976
+        ],
+        [
+          4352,
+          1,
+          "ONL",
+          2176
+        ],
+        [
+          4352,
+          1,
+          "OMNL",
+          2176
+        ],
+        [
+          3072,
+          1,
+          "OONL",
+          1536
+        ],
+        [
+          3072,
+          1,
+          "ONNL+",
+          1536
+        ],
+        [
+          5952,
+          3,
+          "Klasik union ONL",
+          2976
+        ],
+        [
+          4352,
+          3,
+          "Klasik intersection ONL",
+          2176
+        ],
+        [
+          5952,
+          3,
+          "Klasik union OMNL",
+          2976
+        ],
+        [
+          4352,
+          3,
+          "Klasik intersection OMNL",
+          2176
+        ],
+        [
+          5952,
+          3,
+          "Klasik union OONL",
+          2976
+        ],
+        [
+          3072,
+          3,
+          "Klasik intersection OONL",
+          1536
+        ],
+        [
+          5952,
+          3,
+          "Klasik union ONNL+",
+          2976
+        ],
+        [
+          3072,
+          3,
+          "Klasik intersection ONNL+",
+          1536
+        ],
+        [
+          4608,
+          3,
+          "ONL union OMNL",
+          2304
+        ],
+        [
+          3584,
+          3,
+          "ONL intersection OMNL",
+          1792
+        ],
+        [
+          4352,
+          3,
+          "ONL union OONL",
+          2176
+        ],
+        [
+          3072,
+          3,
+          "ONL intersection OONL",
+          1536
+        ],
+        [
+          4352,
+          3,
+          "ONL union ONNL+",
+          2176
+        ],
+        [
+          3072,
+          3,
+          "ONL intersection ONNL+",
+          1536
+        ],
+        [
+          4352,
+          3,
+          "OMNL union OONL",
+          2176
+        ],
+        [
+          3072,
+          3,
+          "OMNL intersection OONL",
+          1536
+        ],
+        [
+          4352,
+          3,
+          "OMNL union ONNL+",
+          2176
+        ],
+        [
+          3072,
+          3,
+          "OMNL intersection ONNL+",
+          1536
+        ],
+        [
+          3072,
+          3,
+          "OONL union ONNL+",
+          1536
+        ],
+        [
+          3072,
+          3,
+          "OONL intersection ONNL+",
+          1536
+        ]
+      ],
+      "oracle_best_test_errors": 1536
+    },
+    "radial": {
+      "train_selected": "ONNL+",
+      "train_errors": 3072,
+      "test_errors": 1536,
+      "single_selected": "ONNL+",
+      "single_test_errors": 1536,
+      "test_cases": 4096,
+      "all_scores": [
+        [
+          5952,
+          1,
+          "Klasik",
+          2976
+        ],
+        [
+          4352,
+          1,
+          "ONL",
+          2176
+        ],
+        [
+          4352,
+          1,
+          "OMNL",
+          2176
+        ],
+        [
+          3072,
+          1,
+          "OONL",
+          1536
+        ],
+        [
+          3072,
+          1,
+          "ONNL+",
+          1536
+        ],
+        [
+          5952,
+          3,
+          "Klasik union ONL",
+          2976
+        ],
+        [
+          4352,
+          3,
+          "Klasik intersection ONL",
+          2176
+        ],
+        [
+          5952,
+          3,
+          "Klasik union OMNL",
+          2976
+        ],
+        [
+          4352,
+          3,
+          "Klasik intersection OMNL",
+          2176
+        ],
+        [
+          5952,
+          3,
+          "Klasik union OONL",
+          2976
+        ],
+        [
+          3072,
+          3,
+          "Klasik intersection OONL",
+          1536
+        ],
+        [
+          5952,
+          3,
+          "Klasik union ONNL+",
+          2976
+        ],
+        [
+          3072,
+          3,
+          "Klasik intersection ONNL+",
+          1536
+        ],
+        [
+          4608,
+          3,
+          "ONL union OMNL",
+          2304
+        ],
+        [
+          3584,
+          3,
+          "ONL intersection OMNL",
+          1792
+        ],
+        [
+          4352,
+          3,
+          "ONL union OONL",
+          2176
+        ],
+        [
+          3072,
+          3,
+          "ONL intersection OONL",
+          1536
+        ],
+        [
+          4352,
+          3,
+          "ONL union ONNL+",
+          2176
+        ],
+        [
+          3072,
+          3,
+          "ONL intersection ONNL+",
+          1536
+        ],
+        [
+          4352,
+          3,
+          "OMNL union OONL",
+          2176
+        ],
+        [
+          3072,
+          3,
+          "OMNL intersection OONL",
+          1536
+        ],
+        [
+          4352,
+          3,
+          "OMNL union ONNL+",
+          2176
+        ],
+        [
+          3072,
+          3,
+          "OMNL intersection ONNL+",
+          1536
+        ],
+        [
+          3072,
+          3,
+          "OONL union ONNL+",
+          1536
+        ],
+        [
+          3072,
+          3,
+          "OONL intersection ONNL+",
+          1536
+        ]
+      ],
+      "oracle_best_test_errors": 1536
+    },
+    "all_endpoints": {
+      "train_selected": "Klasik",
+      "train_errors": 6132,
+      "test_errors": 3066,
+      "single_selected": "Klasik",
+      "single_test_errors": 3066,
+      "test_cases": 4096,
+      "all_scores": [
+        [
+          6132,
+          1,
+          "Klasik",
+          3066
+        ],
+        [
+          7620,
+          1,
+          "ONL",
+          3810
+        ],
+        [
+          7620,
+          1,
+          "OMNL",
+          3810
+        ],
+        [
+          7812,
+          1,
+          "OONL",
+          3906
+        ],
+        [
+          7812,
+          1,
+          "ONNL+",
+          3906
+        ],
+        [
+          6132,
+          3,
+          "Klasik union ONL",
+          3066
+        ],
+        [
+          7620,
+          3,
+          "Klasik intersection ONL",
+          3810
+        ],
+        [
+          6132,
+          3,
+          "Klasik union OMNL",
+          3066
+        ],
+        [
+          7620,
+          3,
+          "Klasik intersection OMNL",
+          3810
+        ],
+        [
+          6132,
+          3,
+          "Klasik union OONL",
+          3066
+        ],
+        [
+          7812,
+          3,
+          "Klasik intersection OONL",
+          3906
+        ],
+        [
+          6132,
+          3,
+          "Klasik union ONNL+",
+          3066
+        ],
+        [
+          7812,
+          3,
+          "Klasik intersection ONNL+",
+          3906
+        ],
+        [
+          7364,
+          3,
+          "ONL union OMNL",
+          3682
+        ],
+        [
+          7780,
+          3,
+          "ONL intersection OMNL",
+          3890
+        ],
+        [
+          7620,
+          3,
+          "ONL union OONL",
+          3810
+        ],
+        [
+          7812,
+          3,
+          "ONL intersection OONL",
+          3906
+        ],
+        [
+          7620,
+          3,
+          "ONL union ONNL+",
+          3810
+        ],
+        [
+          7812,
+          3,
+          "ONL intersection ONNL+",
+          3906
+        ],
+        [
+          7620,
+          3,
+          "OMNL union OONL",
+          3810
+        ],
+        [
+          7812,
+          3,
+          "OMNL intersection OONL",
+          3906
+        ],
+        [
+          7620,
+          3,
+          "OMNL union ONNL+",
+          3810
+        ],
+        [
+          7812,
+          3,
+          "OMNL intersection ONNL+",
+          3906
+        ],
+        [
+          7812,
+          3,
+          "OONL union ONNL+",
+          3906
+        ],
+        [
+          7812,
+          3,
+          "OONL intersection ONNL+",
+          3906
+        ]
+      ],
+      "oracle_best_test_errors": 3066
+    }
+  },
+  "bridges": {
+    "event_identity_roundtrip": 768,
+    "scalar_unique": 8,
+    "max_fiber": 15,
+    "min_trace_bits": 4,
+    "collision_pairs": 420
+  },
+  "feedback": {
+    "cases": 4096,
+    "fixed": 4096,
+    "max_steps": 2,
+    "nonempty": 3421,
+    "different_initial_consensus": 0,
+    "rule": "accumulation + context from cardinality; no loss permitted in this candidate"
+  },
+  "sensitivity": {
+    "Klasik": {
+      "scale": 0,
+      "origin": 0,
+      "resolution": 0
+    },
+    "ONL": {
+      "scale": 4608,
+      "origin": 3840,
+      "resolution": 0
+    },
+    "OMNL": {
+      "scale": 4608,
+      "origin": 0,
+      "resolution": 0
+    },
+    "OONL": {
+      "scale": 0,
+      "origin": 0,
+      "resolution": 0
+    },
+    "ONNL+": {
+      "scale": 0,
+      "origin": 0,
+      "resolution": 0
+    }
+  },
+  "axioms": {
+    "priority_differences": {
+      "Klasik": 3456,
+      "ONL": 3072,
+      "OMNL": 0,
+      "OONL": 0,
+      "ONNL+": 0
+    },
+    "boolean_checks": 8192,
+    "scalar_oracle_checks": 12288,
+    "source_event_count": 8,
+    "selectable_events": 6,
+    "latent_events_not_activated": 2,
+    "all_fields_preserved": true,
+    "scope": "candidate finite relational realization, not all 64 axioms proved"
+  },
+  "runtime_seconds": 0.7893297249993338
+}

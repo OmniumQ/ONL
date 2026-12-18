@@ -1,0 +1,115 @@
+﻿test,description,actual,reference,scaled_error,pass_,limitation
+T01,Üç merkez değerinin projeksiyon kusuru: rank ve nullity,"[2, 1]","[2, 1]",0.0,True,
+T02,Yönlü sign fonksiyonu; sıfır öncesi ve sonrası ayrı sınır,"[-1.0, 1.0]","[-1, 1]",0.0,True,Standart dışı analiz için yalnızca klasik limit karşılaştırması
+T03_split,"Hücresel homoloji: b0,b1","[3, 0]","[3, 0]",0.0,True,
+T03_circle,"Hücresel homoloji: b0,b1","[1, 1]","[1, 1]",0.0,True,
+P01_0.01,"Projektif kart geçişi, çember metriği","[1.0, 3.9992001199840024, 0.9999999999999999]","[1.0, 3.999200119984003, 1.0]",1.1104450803323115e-16,True,
+P01_0.2,"Projektif kart geçişi, çember metriği","[1.0, 3.6982248520710055, 0.9999999999999999]","[1.0, 3.698224852071005, 1.0]",1.2008172234345697e-16,True,
+P01_1.0,"Projektif kart geçişi, çember metriği","[1.0, 1.0, 1.0]","[1.0, 1.0, 1.0]",0.0,True,
+P01_4.0,"Projektif kart geçişi, çember metriği","[1.0, 0.01384083044982699, 1.0]","[1.0, 0.01384083044982699, 1.0]",0.0,True,
+P01_100.0,"Projektif kart geçişi, çember metriği","[1.0, 3.999200119984002e-08, 0.9999999999999999]","[1.0, 3.999200119984002e-08, 1.0]",1.1102230246251565e-16,True,
+P02,Möbius çapraz oranı,1.2,1.2,0.0,True,
+A01,Sektör idempotenti ve sıfır bölen,"[0.0, 0.0]","[0, 0]",0.0,True,Fonksiyon cebiri cisim değildir; genel ONL sayı işlemleri tanımlanmamış
+H01_0.01,Atomlu ölçü: norm ve integral ayrışımı,1.0035999999999998,1.0036,2.2124811172282912e-16,True,
+H01_1,Atomlu ölçü: norm ve integral ayrışımı,1.3599999999999999,1.3599999999999999,0.0,True,
+H01_100,Atomlu ölçü: norm ve integral ayrışımı,37.0,37.0,0.0,True,
+H02,Merkez olasılıkları: projeksiyon entropi kaybı,1.4854752972273344,1.4854752972273344,0.0,True,Klasik dağılım; genel kuantum entropisi değil
+U01_0,"Öz-eşleniklik, üniterlik, toplam olasılık ve enerji","[0.0, 3.6949763922170093e-16, 1.0, 0.0]","[0, 0, 1, 0]",3.6949763922170093e-16,True,
+U02_0,Feshbach / Schur rezolventi,"[[(0.4687621487758303-0.30240530603839866j), (0.023327850334850388-0.1465033015840557j)], [(0.02332785033485038-0.1465033015840557j), (0.4687621487758304-0.3024053060383987j)]]","[[(0.46876214877583033-0.30240530603839866j), (0.023327850334850377-0.1465033015840557j)], [(0.02332785033485038-0.1465033015840557j), (0.4687621487758304-0.3024053060383987j)]]",5.551115123125783e-17,True,
+U03_0,Erken projeksiyon kusuru,"[[(1+0j), 0j, (1+0j)], [0j, 0j, 0j], [(1+0j), 0j, (1+0j)]]","[[(1+0j), 0j, (1+0j)], [0j, 0j, 0j], [(1+0j), 0j, (1+0j)]]",0.0,True,
+U04_0,Üç seviyeli spektrum,"[-1.4142135623730951, -8.066464163292153e-17, 1.4142135623730954]","[-1.4142135623730951, 0.0, 1.4142135623730951]",1.570092458683775e-16,True,Üç seviyeli örnek; iki alan kütle matrisi ayrı test
+U01_1,"Öz-eşleniklik, üniterlik, toplam olasılık ve enerji","[0.0, 5.255900647702742e-16, 1.0000000000000002, -5.551115123125783e-17]","[0, 0, 1, 0]",5.255900647702742e-16,True,
+U02_1,Feshbach / Schur rezolventi,"[[(0.4469705308752867-0.16195433134813145j), (0.0076811621715337595-0.030261634468942297j)], [(0.007681162171533759-0.0302616344689423j), (0.4838401092986487-0.30721017679905444j)]]","[[(0.44697053087528676-0.16195433134813148j), (0.00768116217153376-0.030261634468942315j)], [(0.007681162171533761-0.030261634468942318j), (0.4838401092986488-0.30721017679905455j)]]",1.5700924586837752e-16,True,
+U03_1,Erken projeksiyon kusuru,"[[(0.04000000000000001+0j), 0j, (0.2+0j)], [0j, 0j, 0j], [(0.2+0j), 0j, (1+0j)]]","[[(0.04000000000000001+0j), 0j, (0.2+0j)], [0j, 0j, 0j], [(0.2+0j), 0j, (1+0j)]]",0.0,True,
+U04_1,Üç seviyeli spektrum,"[-0.8392304845413261, -2.432920159127306e-18, 1.2392304845413262]","[-0.8392304845413265, 0.0, 1.2392304845413264]",3.5835884880965655e-16,True,Üç seviyeli örnek; iki alan kütle matrisi ayrı test
+U01_2,"Öz-eşleniklik, üniterlik, toplam olasılık ve enerji","[0.0, 4.6681922717393115e-16, 1.0, 0.0]","[0, 0, 1, 0]",4.6681922717393115e-16,True,
+U02_2,Feshbach / Schur rezolventi,"[[(0.394058150941068-0.7102684587746614j), (-0.007706422124986792-0.08315496814804778j)], [(-0.0077064221249867875-0.08315496814804776j), (0.44427833512223197-0.16837524967655015j)]]","[[(0.3940581509410679-0.7102684587746613j), (-0.007706422124986806-0.08315496814804776j)], [(-0.00770642212498681-0.08315496814804778j), (0.44427833512223197-0.16837524967655015j)]]",1.5700924586837752e-16,True,
+U03_2,Erken projeksiyon kusuru,"[[(4+0j), 0j, (0.6+0j)], [0j, 0j, 0j], [(0.6+0j), 0j, (0.09+0j)]]","[[(4+0j), 0j, (0.6+0j)], [0j, 0j, 0j], [(0.6+0j), 0j, (0.09+0j)]]",0.0,True,
+U04_2,Üç seviyeli spektrum,"[-2.4024375751773794, 3.3306690738754696e-16, 1.7024375751773793]","[-2.402437575177379, 0.0, 1.7024375751773788]",1.8484942728107065e-16,True,Üç seviyeli örnek; iki alan kütle matrisi ayrı test
+U01_3,"Öz-eşleniklik, üniterlik, toplam olasılık ve enerji","[0.0, 2.776652975518141e-16, 1.0000000000000002, 0.0]","[0, 0, 1, 0]",2.776652975518141e-16,True,
+U02_3,Feshbach / Schur rezolventi,"[[(0.4454342984409799-0.15590200445434296j), 0j], [0j, (0.4936315867638843-0.27178025615094664j)]]","[[(0.4454342984409799-0.15590200445434296j), 0j], [0j, (0.4936315867638843-0.27178025615094664j)]]",0.0,True,
+U03_3,Erken projeksiyon kusuru,"[[0j, 0j, 0j], [0j, 0j, 0j], [0j, 0j, (1+0j)]]","[[0j, 0j, 0j], [0j, 0j, 0j], [0j, 0j, (1+0j)]]",0.0,True,
+U04_3,Üç seviyeli spektrum,"[-1.0, 0.0, 1.0]","[-1.0, 0.0, 1.0]",0.0,True,Üç seviyeli örnek; iki alan kütle matrisi ayrı test
+S01_0_0,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[2.4673961458225833, 9.869525129639868]","[2.4674011002723395, 9.869604401089358]",8.031877091364225e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_0_1,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[3.373084518834368, 9.869525129618026]","[3.37308928662621, 9.869604401089358]",8.031879304429998e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_0_5,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[5.6674601533340425, 9.869525129636525]","[5.667468162405888, 9.869604401089358]",8.031877430091435e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_0.1_0,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[2.2383973761592597, 9.86952512961983]","[2.238401839923011, 9.869604401089358]",8.0318791215677e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_0.1_1,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[3.1105691982122647, 9.869525129622044]","[3.1105736489199707, 9.869604401089358]",8.031878897309408e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_0.1_5,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[5.443416101874584, 9.869525129635687]","[5.443422914256335, 9.869604401089358]",8.031877515043212e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_1_0,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[1.1596558765451788, 9.869525129612049]","[1.159657582395075, 9.869604401089358]",8.031879910071371e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_1_1,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[1.7070508221610459, 9.869525129622456]","[1.7070529755509227, 9.869604401089358]",8.03187885555345e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_1_5,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[3.6498495341502917, 9.869525129637566]","[3.6498522093340555, 9.869604401089358]",8.031877324621646e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_10_0,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[0.18735103350531218, 9.869525129599838]","[0.1873510888077202, 9.869604401089358]",8.03188114727161e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_10_1,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[0.2809120691285145, 9.8695251296303]","[0.2809121506703408, 9.869604401089358]",8.031878060750387e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+S01_10_5,Atomlu Sturm–Liouville: en ince ağ özdeğerleri,"[0.6543468122657031, 9.8695251296053]","[0.6543469892022497, 9.869604401089358]",8.031880593825184e-06,True,"Sonlu aralık, Dirichlet dış sınırlar; FEM kütle yığma"
+SC_-10_0.01,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.999996000016+0.0019999920000320004j), (3.999984000064e-06+0.0019999920000320004j), (3.557593017642863e-19+0j)]","[(-0.9999960000159999+0.001999992000032j), (3.999984000064e-06+0.001999992000032j), 0j]",1.1102314949223176e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_-10_0.1,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.9996001599360256+0.019992003198720514j), (0.00039984006397441024+0.019992003198720514j), (3.2996543074783054e-19+0j)]","[(-0.9996001599360256+0.019992003198720514j), (0.00039984006397441024+0.019992003198720514j), 0j]",3.2996543074783054e-19,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_-10_1,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.9615384615384616+0.1923076923076923j), (0.038461538461538464+0.1923076923076923j), (3.080752601826809e-17+0j)]","[(-0.9615384615384615+0.1923076923076923j), (0.038461538461538464+0.1923076923076923j), 0j]",1.1102230246251565e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_-10_10,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.2+0.4j), (0.8+0.4j), (3.1958613942591706e-16+0j)]","[(-0.2+0.4j), (0.8+0.4j), 0j]",3.1958613942591706e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_-10_100,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.0024937655860350107+0.04987531172069826j), (0.9975062344139651+0.04987531172069826j), (2.7600981028421895e-16+0j)]","[(-0.0024937655860349127+0.04987531172069826j), (0.9975062344139651+0.04987531172069826j), 0j]",2.7600981028421895e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_-1_0.01,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.9996001599360256+0.019992003198720514j), (0.0003998400639744103+0.019992003198720514j), (2.943067180085398e-19+0j)]","[(-0.9996001599360256+0.019992003198720514j), (0.0003998400639744103+0.019992003198720514j), 0j]",2.943067180085398e-19,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_-1_0.1,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.9615384615384616+0.1923076923076923j), (0.038461538461538464+0.1923076923076923j), (3.080752601826809e-17+0j)]","[(-0.9615384615384615+0.19230769230769232j), (0.03846153846153847+0.19230769230769232j), 0j]",1.1443916996305594e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_-1_1,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.19999999999999996+0.4j), (0.8+0.4j), (3.555089455595819e-16+0j)]","[(-0.2+0.4j), (0.8+0.4j), 0j]",3.555089455595819e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_-1_10,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.0024937655860348684+0.04987531172069826j), (0.9975062344139651+0.04987531172069826j), (1.252945622718958e-16+0j)]","[(-0.0024937655860349127+0.04987531172069825j), (0.997506234413965+0.04987531172069825j), 0j]",1.252945622718958e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_-1_100,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-2.4999375015681834e-05+0.004999875003124922j), (0.9999750006249845+0.004999875003124922j), (3.5327484809456963e-16+0j)]","[(-2.4999375015624612e-05+0.004999875003124922j), (0.9999750006249843+0.004999875003124922j), 0j]",3.5327484809456963e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_0_0.01,Delta sınır etkileşimi: saçılma ve üniterlik,"[-0j, (1+0j), 0j]","[0j, (1+0j), 0j]",0.0,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_0_0.1,Delta sınır etkileşimi: saçılma ve üniterlik,"[-0j, (1+0j), 0j]","[0j, (1+0j), 0j]",0.0,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_0_1,Delta sınır etkileşimi: saçılma ve üniterlik,"[-0j, (1+0j), 0j]","[0j, (1+0j), 0j]",0.0,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_0_10,Delta sınır etkileşimi: saçılma ve üniterlik,"[0j, (1+0j), 0j]","[0j, (1+0j), 0j]",0.0,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_0_100,Delta sınır etkileşimi: saçılma ve üniterlik,"[0j, (1+0j), 0j]","[0j, (1+0j), 0j]",0.0,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_1_0.01,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.9996001599360256-0.019992003198720514j), (0.0003998400639744103-0.019992003198720514j), (2.943067180085398e-19+0j)]","[(-0.9996001599360256-0.019992003198720514j), (0.0003998400639744103-0.019992003198720514j), 0j]",2.943067180085398e-19,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_1_0.1,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.9615384615384616-0.1923076923076923j), (0.038461538461538464-0.1923076923076923j), (3.080752601826809e-17+0j)]","[(-0.9615384615384615-0.19230769230769232j), (0.03846153846153847-0.19230769230769232j), 0j]",1.1443916996305594e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_1_1,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.19999999999999996-0.4j), (0.8-0.4j), (3.555089455595819e-16+0j)]","[(-0.2-0.4j), (0.8-0.4j), 0j]",3.555089455595819e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_1_10,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.0024937655860348684-0.04987531172069826j), (0.9975062344139651-0.04987531172069826j), (1.252945622718958e-16+0j)]","[(-0.0024937655860349127-0.04987531172069825j), (0.997506234413965-0.04987531172069825j), 0j]",1.252945622718958e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_1_100,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-2.4999375015681834e-05-0.004999875003124922j), (0.9999750006249845-0.004999875003124922j), (3.5327484809456963e-16+0j)]","[(-2.4999375015624612e-05-0.004999875003124922j), (0.9999750006249843-0.004999875003124922j), 0j]",3.5327484809456963e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_10_0.01,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.999996000016-0.0019999920000320004j), (3.999984000064e-06-0.0019999920000320004j), (3.557593017642863e-19+0j)]","[(-0.9999960000159999-0.001999992000032j), (3.999984000064e-06-0.001999992000032j), 0j]",1.1102314949223176e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_10_0.1,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.9996001599360256-0.019992003198720514j), (0.00039984006397441024-0.019992003198720514j), (3.2996543074783054e-19+0j)]","[(-0.9996001599360256-0.019992003198720514j), (0.00039984006397441024-0.019992003198720514j), 0j]",3.2996543074783054e-19,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_10_1,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.9615384615384616-0.1923076923076923j), (0.038461538461538464-0.1923076923076923j), (3.080752601826809e-17+0j)]","[(-0.9615384615384615-0.1923076923076923j), (0.038461538461538464-0.1923076923076923j), 0j]",1.1102230246251565e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_10_10,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.2-0.4j), (0.8-0.4j), (3.1958613942591706e-16+0j)]","[(-0.2-0.4j), (0.8-0.4j), 0j]",3.1958613942591706e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+SC_10_100,Delta sınır etkileşimi: saçılma ve üniterlik,"[(-0.0024937655860350107-0.04987531172069826j), (0.9975062344139651-0.04987531172069826j), (2.7600981028421895e-16+0j)]","[(-0.0024937655860349127-0.04987531172069826j), (0.9975062344139651-0.04987531172069826j), 0j]",2.7600981028421895e-16,True,Standart nokta etkileşimi; optik teorem 4B değil
+K_0.001,Isı izi farkı: çember ile iki Dirichlet yarım çember,1.000000000000007,1,7.105427357601002e-15,True,1B serbest Laplasyen; 4B ısı çekirdeği katsayıları değil
+K_0.01,Isı izi farkı: çember ile iki Dirichlet yarım çember,1.0,1,0.0,True,1B serbest Laplasyen; 4B ısı çekirdeği katsayıları değil
+K_0.1,Isı izi farkı: çember ile iki Dirichlet yarım çember,1.0,1,0.0,True,1B serbest Laplasyen; 4B ısı çekirdeği katsayıları değil
+K_1,Isı izi farkı: çember ile iki Dirichlet yarım çember,1.0,1,0.0,True,1B serbest Laplasyen; 4B ısı çekirdeği katsayıları değil
+K_10,Isı izi farkı: çember ile iki Dirichlet yarım çember,1.0,1,0.0,True,1B serbest Laplasyen; 4B ısı çekirdeği katsayıları değil
+GR_0.1_0.1,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-0.3980148760839957,-0.3980148760839957,0.0,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_0.1_0.01,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-0.399980001499875,-0.39998000149987506,5.551115123125783e-17,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_0.1_0.001,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-0.39999980000015,-0.39999980000015,0.0,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_0.1_0.0001,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-0.399999998,-0.399999998,0.0,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_0.5_0.1,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-1.9900743804199783,-1.9900743804199785,1.1157603309187458e-16,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_0.5_0.01,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-1.9999000074993751,-1.9999000074993754,1.1102785343886783e-16,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_0.5_0.001,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-1.99999900000075,-1.99999900000075,0.0,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_0.5_0.0001,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-1.99999999,-1.99999999,0.0,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_1_0.1,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-3.9801487608399566,-3.980148760839957,1.1157603309187458e-16,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_1_0.01,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-3.9998000149987503,-3.9998000149987507,1.1102785343886783e-16,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_1_0.001,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-3.9999980000015,-3.9999980000015,0.0,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+GR_1_0.0001,GR ürün metriği: düzenlileştirilmiş eğrilik yoğunluğu integrali,-3.99999998,-3.99999998,0.0,True,"Örnek arayüz metriği, Schwarzschild/FLRW çözümü değil"
+N_2,Projektif kutup yakınında ters kart,1.0,1,0.0,True,ONL ve standart ters kart aynı algoritma
+N_6,Projektif kutup yakınında ters kart,1.0,1,0.0,True,ONL ve standart ters kart aynı algoritma
+N_12,Projektif kutup yakınında ters kart,1.0,1,0.0,True,ONL ve standart ters kart aynı algoritma
+N_16,Projektif kutup yakınında ters kart,1.0,1,0.0,True,ONL ve standart ters kart aynı algoritma
+N_20,Projektif kutup yakınında ters kart,1.0,1,0.0,True,ONL ve standart ters kart aynı algoritma
+N_50,Projektif kutup yakınında ters kart,1.0,1,0.0,True,ONL ve standart ters kart aynı algoritma
+N_100,Projektif kutup yakınında ters kart,1.0,1,0.0,True,ONL ve standart ters kart aynı algoritma
+NG_3,Sonlu üniter matris: bloklar arası toplam geçiş simetrisi,0.569860585515504,0.569860585515504,0.0,True,CPTP açık sistem veya sonsuz boyut için aynı sonuç otomatik değil
+NG_5,Sonlu üniter matris: bloklar arası toplam geçiş simetrisi,1.4156123852337876,1.4156123852337876,0.0,True,CPTP açık sistem veya sonsuz boyut için aynı sonuç otomatik değil
+NG_10,Sonlu üniter matris: bloklar arası toplam geçiş simetrisi,1.8926432994966114,1.8926432994966127,7.039190268470196e-16,True,CPTP açık sistem veya sonsuz boyut için aynı sonuç otomatik değil
+NG_20,Sonlu üniter matris: bloklar arası toplam geçiş simetrisi,5.039719304866912,5.039719304866914,3.524713842068154e-16,True,CPTP açık sistem veya sonsuz boyut için aynı sonuç otomatik değil
+SP_0,Sektör lift: Pauli cebiri ve Hermitiklik,"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]]","[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]]",0.0,True,
+SP_1,Sektör lift: Pauli cebiri ve Hermitiklik,"[[(1+0j), 0j, 0j, 0j, 0j, 0j], [0j, (1+0j), 0j, 0j, 0j, 0j], [0j, 0j, (1+0j), 0j, 0j, 0j], [0j, 0j, 0j, (1+0j), 0j, 0j], [0j, 0j, 0j, 0j, (1+0j), 0j], [0j, 0j, 0j, 0j, 0j, (1+0j)]]","[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]]",0.0,True,
+SP_2,Sektör lift: Pauli cebiri ve Hermitiklik,"[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]]","[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]]",0.0,True,
+W_-3,Projektif çember faz sarma sayısı,-3.0,-3,0.0,True,
+W_-1,Projektif çember faz sarma sayısı,-1.0,-1,0.0,True,
+W_0,Projektif çember faz sarma sayısı,0.0,0,0.0,True,
+W_1,Projektif çember faz sarma sayısı,1.0,1,0.0,True,
+W_3,Projektif çember faz sarma sayısı,3.0,3,0.0,True,
+MX_0,İki alan kütle matrisi ve kritik kararlılık,"[1.0, 4.0]","[1.0, 4.0]",0.0,True,
+MX_0.5,İki alan kütle matrisi ve kritik kararlılık,"[0.9188611699158102, 4.08113883008419]","[0.9188611699158102, 4.08113883008419]",0.0,True,
+MX_1,İki alan kütle matrisi ve kritik kararlılık,"[0.6972243622680053, 4.302775637731995]","[0.6972243622680054, 4.302775637731995]",2.5802484677317692e-17,True,
+MX_2,İki alan kütle matrisi ve kritik kararlılık,"[0.0, 5.0]","[0.0, 5.0]",0.0,True,
+MX_3,İki alan kütle matrisi ve kritik kararlılık,"[-0.8541019662496848, 5.854101966249685]","[-0.8541019662496847, 5.854101966249685]",1.896487336616036e-17,True,
+MET_0.01,GR kart metriği: determinant ve ters,"[-3.999200119984002, 1.1102230246251565e-16]","[-3.999200119984002, 0.0]",2.7761127008307793e-17,True,
+MET_0.2,GR kart metriği: determinant ve ters,"[-3.6982248520710055, 0.0]","[-3.698224852071005, 0.0]",1.2008172234345697e-16,True,
+MET_1,GR kart metriği: determinant ve ters,"[-1.0, 0.0]","[-1.0, 0.0]",0.0,True,
+MET_4,GR kart metriği: determinant ve ters,"[-0.01384083044982699, 0.0]","[-0.01384083044982699, 0.0]",0.0,True,
+MET_100,GR kart metriği: determinant ve ters,"[-3.9992001199839956e-08, 0.0]","[-3.999200119984002e-08, 0.0]",6.617444900424221e-23,True,

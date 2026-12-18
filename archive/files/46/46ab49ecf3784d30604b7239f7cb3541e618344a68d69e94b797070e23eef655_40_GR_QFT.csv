@@ -1,0 +1,41 @@
+﻿no,area,GR_test,GR_result,QFT_test,QFT_result,classification,note
+1,Aritmetik,"source shifted radial coordinate n=sqrt(2), r=n+eps; r-n",epsilon,"complex field n=2+3i, phi=n+eps²; phi-n",epsilon**2,Kovaryant/değişmez,
+2,Kümeler,4D local source fiber cardinality,81,2 complex coordinates =4 real coordinates; sign fiber,81,Temsil/ölçek,"Only labels, not physical states"
+3,Kombinatorik,4D symmetric metric independent entries,10,4 real scalar symmetric mass matrix entries,10,Kovaryant/değişmez,
+4,Soyut cebir,Lorentz L^T eta L-eta,"Matrix([[0, 0], [0, 0]])",rotation of Pauli commutator at t=1,1.1102230246251565e-16,Kovaryant/değişmez,
+5,Sayılar teorisi,prime coordinate labels translated sqrt(2); distinct,25,prime Fourier labels shifted by integer 5 and recovered,25,Kovaryant/değişmez,Number labels only
+6,Modüler aritmetik,angular chart theta+2pi*3; cos difference,0,periodic momentum labels under translation by 8 lattice sites,(1-7.347880794884119e-16j),Kovaryant/değişmez,
+7,Lineer cebir,"moving flat metric rank at t=1,u=1",2,"unitary rotation of diag(1,eps,eps²); rank over extension",3,Kovaryant/değişmez,
+8,Matris teorisi,moving flat metric determinant,-(t**2 + 1)**2,"source-dependent two-mode mass matrix determinant, k=.2",2.9000000000000004,Ek fiziksel dinamik/istatistik,GR coordinate density; QFT physical spring coupling
+9,Reel analiz,Schwarzschild lapse at r=1±eps,"(epsilon/(epsilon - 1), epsilon/(epsilon + 1))",source-local mass-shell denominator ±eps,"(-1/epsilon, 1/epsilon)",Temsil/ölçek,
+10,Diferansiyel hesap,"x=n+a*u, u=t, xdot at t=2",17,"quartic expansion about source sqrt(2), V"" at source",7,Kovaryant/değişmez,
+11,İntegral,"volume integral x² dx [0,1] moving chart t=1",1/3,unit L² force resonant occupation,1.5707963267948963,Ek fiziksel dinamik/istatistik,QFT driven oscillator
+12,Sayısal analiz,gamma near light speed eps=1e-18 stable,707106781.1865475,energy difference sqrt(1+eps²)-1 eps=1e-10,5e-21,Temsil/ölçek,
+13,Trigonometri,arbitrary angle theta=t+1.3sin(t); derivative at pi,-3/10,phase rotation generator at t=1,0.4060045020397328,Temsil/ölçek,
+14,Projektif geometri,r=1/eps; Schwarzschild invariant,12*epsilon**6,UV massive Euclidean propagator,epsilon**2/(epsilon**2 + 1),Temsil/ölçek,
+15,Topoloji,translated split 4D source chart components,81,continuous direction sphere S³ vs 81 discrete labels,81,Temsil/ölçek,Changing physical topology requires independent assumption
+16,Cebirsel topoloji,sphere S² Euler characteristic,2,complex nonzero phase circle Euler characteristic,0,Kovaryant/değişmez,
+17,Kompleks analiz,horizon logarithm jump,2*I*pi,mass shell +/- i eps at pole,"(-I/epsilon, I/epsilon)",Temsil/ölçek,
+18,Olasılık,"independent rare events 1e-6, N=1e6",0.632120742768355,resonantly driven coherent vacuum P(n>=1),0.7921204236492381,Ek fiziksel dinamik/istatistik,
+19,İstatistik,"hypothetical binary observational classifier p=.01, dynamic threshold",0.002784805961667904,same Gaussian likelihood threshold (not quantum law),1.1487799625336474,Ek fiziksel dinamik/istatistik,
+20,Bilgi teorisi,"source label entropy [.2,.5,.3]",1.4854752972273344,pure coherent state von Neumann entropy (finite exact density),0,Temsil/ölçek,No physical storage capacity inferred
+21,Ölçü teorisi,pullback measure sqrt(abs(det g)),sqrt(t**4 + 2*t**2 + 1),"positive spectral measure .7δ1+.3δ4, G(0)",0.7749999999999999,Kovaryant/değişmez,
+22,Fonksiyonel analiz,"L2 normalized function translation, norm squared",1.2533141373155003,unitary basis transformed norm error,5.351274978693255e-13,Kovaryant/değişmez,
+23,ODE,"two homogeneous fields k=1,lambda=0 expansion",1.7463592395210938,driven oscillator exact vs ODE occupation discrepancy,1.1079537287628227e-10,Ek fiziksel dinamik/istatistik,
+24,PDE,wave equation pulled back x=u+t²,0,KG mode omega²=k²+m² with m=1,0,Kovaryant/değişmez,
+25,Dinamik sistemler,"coupled field potential stationary at origin, Hessian k=1",[1.44575236 3.80424764],quartic double well stationary points,"[-1, 0, 1]",Ek fiziksel dinamik/istatistik,
+26,Graf teorisi,cyclic lattice relabeling norm residual,0.0,same periodic graph Laplacian zero mode,-6.591949208711867e-17,Kovaryant/değişmez,Discretization only
+27,Spektral analiz,null ray stress spectrum d=3 isotropic vs beam,"([0.3333333333333333, 0.3333333333333333, 0.3333333333333333], [1, 0, 0])",two-mode coupled mass eigenvalues k=1,[1.44575236 3.80424764],Ek fiziksel dinamik/istatistik,
+28,Fourier analizi,fast source derivative mean square,0.5,equal-intensity resonant vs off-resonant drive,"[(0.5, 1.1317684842090332), (1, 1.5707963267948963), (1.1, 1.5347455009717255), (2, 2.2081289697033477e-32), (5, 1.1238645685521854e-31), (10, 2.8727077208043428e-30), (50, 3.2035169652927763e-29)]",Ek fiziksel dinamik/istatistik,
+29,Dağılımlar,delta(x-n) test exp(-(x-n)^2) evaluated at n=2,1.0,Lorentzian delta regularization integral eps=.001,1.0000000000000009,Kovaryant/değişmez,
+30,Konveks analiz,positive coupled potential Hessian k=1,[1.44575236 3.80424764],V=phi²/2+phi⁴/4 minimum curvature,1,Kovaryant/değişmez,
+31,Optimizasyon,"Schwarzschild photon sphere derivative f/r², rs=1",[3/2],ground state quadratic coupled potential min,"{x: 0, y: 0}",Kovaryant/değişmez,
+32,Mantık,null invariant st(eps²)=0 but eps² nonzero,True,nonzero amplitude eps² yields probability eps^4,epsilon**4,Temsil/ölçek,
+33,Kategori teorisi,"translations commute with composition, n1=2,n2=sqrt2",0,unitary composition U†U-I norm,1.4295773755954642e-17,Kovaryant/değişmez,
+34,Tensör cebiri,4D de Sitter Ricci-3g,"Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])",rank tensor product two invertible 2x2 matrices,4,Kovaryant/değişmez,
+35,Stokastik süreçler,phenomenological two-regime CTMC p1 AB vs BA,"(np.float64(0.26252801542357984), np.float64(0.6266688262140864))",Markovian qubit phase rate .01 over t=1,0.004975083125416002,Ek fiziksel dinamik/istatistik,Not derived from GR or QFT
+36,İnterpolasyon,"linear scalar sampled x=2,3 in moving chart",5.2222,same physical interpolation after complex source subtract,(5.2222+3j),Kovaryant/değişmez,
+37,Diferansiyel geometri,moving flat R; moving de Sitter R,"(0, 12)",time dependent unitary basis excitation with/without connection,"(5.4771259761956164e-27, 0.6813523329354874)",Kovaryant/değişmez,Omitting connection is not equivalent physics
+38,Asimptotik analiz,eps sin(t/eps) derivative squared period avg,1/2,infinite modes alpha_j=j^-1: particle number finite energy grows,"[(10, 1.5497677311665408, 2.9289682539682538), (100, 1.6349839001848931, 5.187377517639621), (1000, 1.6439345666815601, 7.485470860550345), (10000, 1.6448340718480599, 9.787606036044382), (100000, 1.6449240668982266, 12.090146129863431)]",Temsil/ölçek,
+39,Tekillik teorisi,horizon vs center Kretschmann rs=1,"(12/(epsilon + 1)**6, 12/epsilon**6)",positive free propagator UV p²G ->,1,Temsil/ölçek,
+40,Algoritmalar,"exact moving coordinate inversion at t=2,u=3",3,Schrodinger integration error vs exact basis connection,2.7806068150294906e-13,Kovaryant/değişmez,

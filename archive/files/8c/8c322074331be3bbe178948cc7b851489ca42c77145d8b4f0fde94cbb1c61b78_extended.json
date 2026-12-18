@@ -1,0 +1,78 @@
+{
+  "tasks": {
+    "scalar": {
+      "selected": [
+        "Klasik",
+        0
+      ],
+      "train_errors": 0,
+      "test_errors": 0,
+      "test_cases": 131072,
+      "best_fixed_threshold_test_errors": 0
+    },
+    "event": {
+      "selected": [
+        "ONL",
+        0.0
+      ],
+      "train_errors": 0,
+      "test_errors": 0,
+      "test_cases": 131072,
+      "best_fixed_threshold_test_errors": 64512
+    },
+    "upper": {
+      "selected": [
+        "OMNL",
+        2.0
+      ],
+      "train_errors": 0,
+      "test_errors": 0,
+      "test_cases": 131072,
+      "best_fixed_threshold_test_errors": 39872
+    },
+    "angle": {
+      "selected": [
+        "OONL",
+        3.0
+      ],
+      "train_errors": 52896,
+      "test_errors": 56320,
+      "test_cases": 131072,
+      "best_fixed_threshold_test_errors": 58240
+    },
+    "radial": {
+      "selected": [
+        "ONNL+",
+        2.0
+      ],
+      "train_errors": 80384,
+      "test_errors": 48192,
+      "test_cases": 131072,
+      "best_fixed_threshold_test_errors": 71040
+    },
+    "all_endpoints": {
+      "selected": [
+        "ONL",
+        3.0
+      ],
+      "train_errors": 27900,
+      "test_errors": 27900,
+      "test_cases": 131072,
+      "best_fixed_threshold_test_errors": 98292
+    }
+  },
+  "candidate_context_task_cases": 58195968,
+  "candidate_context_outputs": 9699328,
+  "bridge": {
+    "roundtrip": 256,
+    "max_fiber": 63,
+    "trace_bits": 6
+  },
+  "feedback": {
+    "cases": 65536,
+    "fixed": 65536,
+    "max_steps": 4,
+    "changed_vs_initial": 5428
+  },
+  "scalar_projection_checks": 196608
+}

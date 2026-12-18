@@ -1,0 +1,5 @@
+Build: run XeLaTeX twice. Preserve figure paths. The bibliography is embedded in the main .tex; references.bib is provided for export.
+xelatex -interaction=nonstopmode -halt-on-error Zero_Element_EN.tex
+xelatex -interaction=nonstopmode -halt-on-error Zero_Element_EN.tex
+
+Font: DejaVu Serif (install via system package if absent). TeX Live / MiKTeX with XeLaTeX and standard packages.

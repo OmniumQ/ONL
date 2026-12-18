@@ -1,0 +1,79 @@
+# UST–17: Mantıksal Bilgiyi Koruyan Seçici C-Kanalı Kurtarma Operatörü
+
+**Tarih:** 24.11.2026. **Durum:** Matematiksel olarak tutarlı koşullu hata-düzeltme operatörü; fiziksel UST/GR+QFT türetimi veya deneysel doğrulama değil.
+
+## 1. Kaynak sadakati
+
+Kaynak TXT `Yapıştırılan metin (2)(1).txt` NEFİ=mühürleme, RA=hasat/kodlama, GÖK=iletim, Nİ=geri oluşturma rollerini tanımlıyor. `Yapıştırılan metin(20261123-195414).txt` Q/O/C temel Hamiltonyenlerini ve sabit 90° ideal sınırını veriyor. `Yapıştırılan metin(20261123-200430).txt` GÖK'ün sıfır olmayan Q–C kuplajında tam matris üsteline dikkat çekiyor. `UST_KASA4_FAZ_2026/ust_case_phase.py` önceki 17 mod + dış rezervuar modelidir ve hatayı değil herhangi C popülasyonunu boşaltıyordu. Dört Kasa: K1 mikro, K2 laboratuvar/ölçüm, K3 kozmolojik dinamik, K4 toplam-senkronizasyon; dört ayrı enerji kopyası değil. Belgelerdeki eski sıfır gecikme/UV tamlık iddiaları bu çalışma için alınmamıştır.
+
+## 2. Özel UST kısıtı: Omnium O1 boyutu
+
+17 iç boyut bir UST postülatıdır. Bu hesap için seçilen temsili ayrışım
+
+H17 = HL(2) ⊕ HE(2) ⊕ HC(2) ⊕ HO(1) ⊕ Hother(10).
+
+Bu ayrışımın 2D C alanı, UST'nin önceden deneysel doğrulanmış bir altuzayı değil, kurtarma operatörü için *gerekli aday tasarım*dır. Tek bir O1 moduna bütün bilinmeyen `alpha |0> + beta |1>` amplitüdlerini üniter ve kayıpsız aktaracak izometri yoktur: 2D->1D dönüşümde V†V=I2 koşulu rank(V†V)=2 iken rank(V†V)≤1 olur, çelişki. Omnium tekliğinin bilgiye doğrudan köprü olması durumunda ek fiziksel serbestlik derecesi veya taşıyıcı gerekir. Burada O, ortak faz/kuplaj/geri-etki rolündedir; 2D bilgi C'nin iki modunda taşınır.
+
+## 3. Seçici izometrik operatör
+
+D = |0L><c0| + |1L><c1| ; Lsel = sqrt(kappa) D.
+
+D†D = PC, DD† = PL, D PL = 0, ve D |psi_C> = |psi_L> her |psi> = alpha|0>+beta|1> için.
+
+Master equation: dot rho = -(i/hbar)[H(t),rho] + kappa D[D]rho, D[D]rho = D rho D† - (PC rho +rho PC)/2.
+
+Bu tek kolektif Lindblad sıçraması 0/1 mantıksal yolunu çevreye açığa vurmaz. Ayrı L0=sqrt(kappa)|0L><c0|, L1=sqrt(kappa)|1L><c1| kanalları ise atlama kayıtlarında 0/1 ayırır ve koherensi bozar. Bu iki durum fiziksel olarak eşdeğer değildir. Başka error veya sıcaklık kanalları korunmuş değildir.
+
+Otomatik düzeltilebilen hata E: E_j = |ej><jL|, toplam E†E=PL, Knill-Laflamme P E†E P=PL. Yalnızca tanımlanan hata sendromu koşuluyla. Birleştirilmiş tam hata kümesinde P E†_i E_j P=cij P ayrıca denetlenmelidir.
+
+## 4. Q↔C ve dört faz
+
+Hec(t)= hbar*g(t)[exp(i phi(t))(|c0><e0|+|c1><e1|)+ h.c.]. Bu Hermisyendir, Q(error) ↔ C çift yönlüdür ve mantıksal etiketleri değiştirmez.
+
+NEFİ: hata sendromunun işaretlenmesi/ayrılması; RA: hatalı altuzaydan C'ye koherent aktarım; GÖK: C içindeki iletimi ve göreli fazı koruma; Nİ: kolektif ve seçici C->kod geri kazanımı. Bilgi ve fazla enerji ayrı nesnelerdir. Nİ yalnızca ölçüm değildir; çevreye enerji ve sendrom bırakır. Harmonik örnek `phi(t)=0.6 sin(2 pi t) +0.25 sin(4 pi t)`, yalnız karşılaştırma, UST zorunlu faz yasası değil. Faz çevrimi ve vites hızları model tercihidir. 90°/360° kilidi yoktur.
+
+## 5. Kapanış ve süperpozisyon/dolanıklık ispatı
+
+H_L code üzerinde Hec=0, D PL=0. Dolayısıyla saf kod bilgisi için bütün kod altuzayı sabit noktadır.
+
+|Psi>_RC=(|0R 0L>+|1R 1L>)/sqrt(2) ve |Psi>_RCbuffer=(|0R c0>+|1R c1>)/sqrt(2) için kolektif sıçrama
+(I_R⊗D)|Psi_RCbuffer>=|Psi_RC>. Yani referansla dolanıklık *korunabilir*. Ortam olayları yalnızca *hangi sendrom* bilgisini taşır, hangi mantıksal 0/1 bilgisini taşımaz.
+
+İdeal doğrudan düzeltmede başlangıçta p hata payı varsa: F_Bell(t)=1-p exp(-kappa t). p=0.25, kappa t=12 için F=0.9999984639469, hatanın düzeltilmiş oranı=0.2499984639469. Ayrı ayrı 0/1 sıçramaları kullanılırsa ideal uzun zamanda F=(1-p)+p/2=0.875; iki yol ayrımından dolayı tam Bell dolanıklığı korunmaz. *Bu karşılaştırma gürültünün tamamen ortadan kaldırıldığını göstermez.*
+
+## 6. Enerji/ısı bilançosu
+
+Bare energies E_code=0, E_error=E_C=Delta>0 alınırsa ve kaynak aktarımı bu enerji farkını korursa, kolektif sıçramanın rezervuara enerji hızı: Qdot_bath = kappa Delta Tr(PC rho). İdeal eksiksiz düzeltmede Q_bath/Delta = p (1-exp(-kappa t)). Bu açık sistemin çevresine bırakılan enerji; ısı yok olmaz. Gerçek donanımda kontrol işi, zaman-bağımlı H iş gücü, sonlu sıcaklıkta ters sıçrama ve kriyojenik maliyet eklenmelidir. Bir bilgi silme sürecinde Landauer maliyeti ancak tanımlanan mantıksal ve sendrom entropileri/çevre sıcaklığıyla karşılaştırılabilir; sıfır toplam entropi otomatik çıkmaz.
+
+## 7. Sonlu fazlı 8 senaryo: yöntem ve sonuç
+
+`ust_selective.py` çalıştırılarak 3D yol yoğunluk matrisi çözüldü. Bu, iki mantıksal bileşene özdeş etki eden ve 17D fiziksel uzaya gömülebilen operatörün 3D etkin bloğudur. Başlangıçta doğru kod ağırlığı 0.75, düzeltilebilir hata 0.25. 4 işlem penceresi eşit boyutsuz çeyrek; κ=12 sadece Nİ sırasında açık; v=1 ve v=2; harmoni ve ek çift yönlü tünelleme açık/kapalı. Tablodaki p_code geri kazanım başarı olasılığı ve bu özel durumda kod altuzayındaki ağırlıklandırılmamış Bell sadakatidir. Qbath/Delta, tek düzeltme tipi nedeniyle p_code-0.75'e eşittir.
+
+| Vites | Harmonik faz | Ek tünel | p_kod | p_hata | p_C | Q_bath/Delta |
+|---:|---|---|---:|---:|---:|---:|
+| 1 | yok | yok | .981811 | .006603 | .011586 | .231811 |
+| 1 | yok | var | .962505 | .028159 | .009335 | .212505 |
+| 1 | var | yok | .968471 | .020857 | .010672 | .218471 |
+| 1 | var | var | .948187 | .043415 | .008399 | .198187 |
+| 2 | yok | yok | .773517 | .222150 | .004333 | .023517 |
+| 2 | yok | var | .841875 | .145661 | .012464 | .091875 |
+| 2 | var | yok | .773001 | .223026 | .003973 | .023001 |
+| 2 | var | var | .836632 | .151931 | .011437 | .086632 |
+
+Seçilen sürüş sürelerinde v=2 RA evresi aşırı rotasyon yaptığı için başarı v=1'den düşüktür; bunun evrensel yüksek vites yasası olduğu iddia edilemez. Harmonik fazın etkisi koşullara bağlı ve bu parametrelerde olumsuz. κ ve sürüş kontrolü yeniden optimize edilebilir.
+
+Sınamalar: max |Tr rho -1| = 6.67e-16; en küçük özdeğer 2.69e-12.
+
+## 8. Dört Kasa ve GR+QFT eşlemesi
+
+Kasa 1: E/C geçişlerinin spektral türetimi, hata sendromu ve mikrokorelasyonlar; Kasa 2: deneysel T1/T2, entanglement fidelity, enerji tüketimi ve bağlantı sıcaklıkları; Kasa 3: GR/FLRW arka planı/alan geri etkisi, eğer gerçek koşullarda ölçülebilir ise; Kasa 4: toplam enerji, entropi, no-signalling ve bütün ölçeklerin uzlaştırılması. Aynı enerji 4 kez sayılmaz. Kozmolojik C alanı ile mühendislik rezervuarı aynı şey olarak varsayılamaz.
+
+Tam mikroskobik EFT için Lsel kontrol rezervuarına giden etkileşimden türetilmelidir: H_SB = sum_a (S_a⊗B_a + h.c.); simetrik spektral yoğunluk, ayırt edilemeyen mantıksal çıkış ve doğru Lamb-shift gerektirir. Omnium ve dinamik gμν bu korelasyonları/κ'yı değiştirecekse ilgili kanıt ve gözlem gerekir. Aynı eylemden bu κ türetilmediği için hesap GR+QFT tam çözümü değildir.
+
+## 9. Referanslar
+
+- Knill & Laflamme, *A Theory of Quantum Error-Correcting Codes*: https://arxiv.org/abs/quant-ph/9604034
+- Knill, Laflamme & Viola, *Theory of Quantum Error Correction for General Noise*: https://arxiv.org/abs/quant-ph/9908066
+- *Theory of Decoherence-Free Fault-Tolerant Universal Quantum Computation*: https://arxiv.org/abs/quant-ph/0004064
+- *Autonomous quantum error correction beyond break-even and its metrological application*: https://arxiv.org/abs/2509.26042
+- Bounds on Autonomous Quantum Error Correction: https://arxiv.org/abs/2308.16233

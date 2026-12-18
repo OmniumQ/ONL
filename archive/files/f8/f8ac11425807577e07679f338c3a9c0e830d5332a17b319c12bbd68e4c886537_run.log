@@ -1,0 +1,93 @@
+{
+  "null_norm": 0.0,
+  "logical_max_error": 0.0,
+  "gate_commutator_max": 0.0,
+  "ideal_idle": {
+    "F_e": 1.0,
+    "leakage": 0.0,
+    "trace_error": 0.0,
+    "choi_min": 0.0,
+    "switches": 0,
+    "rotation_rad": 0.0,
+    "elapsed": 2.0,
+    "axis_rmse_rad": 0.0
+  },
+  "ideal_gate": {
+    "F_e": 0.9999999999999998,
+    "leakage": 2.220446049250313e-16,
+    "trace_error": 2.220446049250313e-16,
+    "choi_min": -9.913363250958875e-17,
+    "switches": 0,
+    "rotation_rad": 0.0,
+    "elapsed": 2.0,
+    "axis_rmse_rad": 0.0
+  },
+  "lab_vs_comoving_fidelity_error": 2.220446049250313e-16,
+  "lab_vs_comoving_leakage_error": 1.1102230246251565e-16,
+  "dynamic_max_trace_error": 2.2204460492503166e-15,
+  "dynamic_min_choi_eigenvalue": 0.0015833578132207781,
+  "fractional_half_order_max_256": 5.551115123125783e-15,
+  "rank_max_bound_violation": 2.5115431466230024e-16
+}
+                                  F_e  leakage  switches  elapsed
+scenario       task method                                       
+isotropic      gate adaptive  0.38286  0.41333       8.0     4.32
+                    bare      0.47893  0.00000       0.0     4.00
+                    fixed     0.41276  0.40452       0.0     4.00
+                    guard     0.41276  0.40452       0.0     4.00
+                    oracle    0.41276  0.40452       0.0     4.00
+               idle adaptive  0.43137  0.35494       8.0     4.32
+                    bare      0.47894  0.00000       0.0     4.00
+                    fixed     0.46047  0.34666       0.0     4.00
+                    guard     0.46047  0.34666       0.0     4.00
+                    oracle    0.46047  0.34666       0.0     4.00
+jump           gate adaptive  0.81819  0.13778       8.0     4.32
+                    bare      0.48308  0.00000       0.0     4.00
+                    fixed     0.48759  0.35592       0.0     4.00
+                    guard     0.82268  0.13476       7.0     4.28
+                    oracle    0.82296  0.13458       7.0     4.28
+               idle adaptive  0.81914  0.13707       8.0     4.32
+                    bare      0.49205  0.00000       0.0     4.00
+                    fixed     0.51898  0.31878       0.0     4.00
+                    guard     0.82359  0.13406       7.0     4.28
+                    oracle    0.82385  0.13389       7.0     4.28
+local_dominant gate adaptive  0.20160  0.49332       8.0     4.32
+                    bare      0.42945  0.00000       0.0     4.00
+                    fixed     0.19911  0.55848       0.0     4.00
+                    guard     0.20585  0.49069       6.0     4.24
+                    oracle    0.20376  0.49273       7.0     4.28
+               idle adaptive  0.21161  0.49355       8.0     4.32
+                    bare      0.43115 -0.00000       0.0     4.00
+                    fixed     0.20409  0.55834       0.0     4.00
+                    guard     0.21564  0.49092       6.0     4.24
+                    oracle    0.21376  0.49296       7.0     4.28
+rotate         gate adaptive  0.81829  0.13913       8.0     4.32
+                    bare      0.48820  0.00000       0.0     4.00
+                    fixed     0.54238  0.32225       0.0     4.00
+                    guard     0.82277  0.13615       7.0     4.28
+                    oracle    0.82305  0.13589       7.0     4.28
+               idle adaptive  0.81918  0.13842       8.0     4.32
+                    bare      0.49417  0.00000       0.0     4.00
+                    fixed     0.55854  0.30146       0.0     4.00
+                    guard     0.82361  0.13546       7.0     4.28
+                    oracle    0.82389  0.13520       7.0     4.28
+slow           gate adaptive  0.81821  0.14172       8.0     4.32
+                    bare      0.52754  0.00000       0.0     4.00
+                    fixed     0.64862  0.27978       0.0     4.00
+                    guard     0.82691  0.13726       5.0     4.20
+                    oracle    0.82296  0.13847       7.0     4.28
+               idle adaptive  0.81907  0.14100       8.0     4.32
+                    bare      0.53441  0.00000       0.0     4.00
+                    fixed     0.66739  0.26288       0.0     4.00
+                    guard     0.82786  0.13636       5.0     4.20
+                    oracle    0.82378  0.13778       7.0     4.28
+static         gate adaptive  0.81823  0.14618       8.0     4.32
+                    bare      0.48795  0.00000       0.0     4.00
+                    fixed     0.85479  0.12203       0.0     4.00
+                    guard     0.85479  0.12203       0.0     4.00
+                    oracle    0.85479  0.12203       0.0     4.00
+               idle adaptive  0.81900  0.14547       8.0     4.32
+                    bare      0.55687  0.00000       0.0     4.00
+                    fixed     0.85535  0.12140       0.0     4.00
+                    guard     0.85535  0.12140       0.0     4.00
+                    oracle    0.85535  0.12140       0.0     4.00

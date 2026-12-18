@@ -1,0 +1,203 @@
+# UST-MASTER-17 — ONL 360° / 90°, 0. Element, çift yönlü kütle–enerji–bilgi, Dört Kasa ve kozmoloji
+
+**Tarih:** 23 Kasım 2026  
+**Sürüm:** UST-360-01 — yeni etkin model, otomatik hesap doğrulaması  
+**Yeniden hesaplama:** `ust_master17_360_birlesik_hesap.py`  
+**Temel sayısal çıktı:** `UST_360_MASTER17_SONUC.json`  
+
+## Kapsam ve kaynak hiyerarşisi
+
+`UST_Constitution_v1_tex`, `UST_Core_Mathematics_tex`, erken dönem `ust.txt`, önceki `UST_MASTER17_*` raporları ve son `Yapıştırılan metin(10).txt` birlikte incelendi. Son TXT 1861 fiziksel satırda yazılı, metin gösteriminde denklemler birçok tek karakterli satıra bölünmüş. UST hiyerarşisi değişmedi:
+
+`U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR+QFT → (w0, wa, S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle`.
+
+**Kurucu kabuller (UST):** 17 postülat; Omnium 0. Element ve fiziksel uzay-zaman gridinin kurucu unsuru; Kaynak Sayı durum/koşul referansı olarak değişebilir; ONL'nin etiketli −0, Ω0, +0 elemanları; Kanal Q ve C'nin Omnium üzerinden her anda etkileşebilmesi; koşula göre lineer/nonlineer dinamik; evrenin sonsuz/sınırsız olup bir dış hacme yerleştirilmemesi; Dört Kasa ve 1 tık = 60 kronometre salisesi = 0,6 SI saniyesi. **Bu ön kabuller deneysel doğrulama olarak sunulmaz.**
+
+**Durum sınıfları:** `K` = cebirsel veya sayısal olarak hesaplanan, `M` = açıkça yeni matematiksel/fiziksel model varsayımı, `A` = deneysel fiziksel açıklaması açık.
+
+## 1. ONL, Kaynak Sayı ve 0. Element — rol ayrımı
+
+`ONL=R^- ∪{−0}∪{Ω0}∪{+0}∪R^+` özgün ontolojisi, matematiksel *etiketli sınır noktalarıyla* temsil edilir. Reel sayılarda `−0=+0=0` olduğundan bu üç nesnenin ayrılığı geleneksel reel sayı yapısından değil **eklenen topolojik etiketlerden** çıkar. ONL'nin daha önce kurulan bağlantılı genişletmesinde aralıklar `−0 ↔ Ω0 ↔ +0` bulunur. `Ω0` ontolojik kök nokta; `ΦO(x)` dinamik Omnium alanı; `r(t)` ise Kaynak Sayı için yerel referans koordinatı olup **aynı nesne değildir**. Referans kayması `y=x−r(t)` için `dy/dt=dx/dt−dr/dt` çıkar. Referans kayması tek başına fiziksel enerji üretemez.
+
+Sonsuz kaynak için bir örnek tutarlı gerçekleştirim: uzaysal kesit `Σ≅R³` ve her sonlu kompakt bölgede sonlu, pozitif enerji yoğunluğu `ε(x,t)` alınır. `∫Σ ε d³x` sonsuz olabilse bile `∫_K ε d³x<∞` her kompakt `K` için sağlanır. Böylece **sonsuz toplam kaynak** ile **her düğümde sonlu akı/güç** aynı anda mümkün olabilir. Bu, sınırsız güç veya enerji yaratımı teoremi değildir.
+
+## 2. 360°/90° — dört faz, dört kasa, 17 ve yeni harmonik seçilimi
+
+Dört faz `φ_j=2πj/4` (`j=0,1,2,3`); saat operatörü `U4|j⟩=|j+1 (mod 4)⟩`. Kesin olarak `U4^4=I`, `spec(U4)={1,i,−1,−i}`. Bu **işlem fazı**dır; zorunlu fiziksel ışın yönü değildir.
+
+**Yeni temsil (M):** `H17=(C⁴_faz ⊗ C⁴_kasa) ⊕ C_O`; `dim H17=4×4+1=17`. Bu `Q16⊕O1`'in matematiksel gerçekleşmesi olabilir; `Cl(1,3)`'ün 16 cebirsel bazıyla fiziksel özdeşlik **gösterilmedi**. İki dört durumlu saatin `U_f^4=U_t^4=I` olduğu ve uygun etki altında `[U_f,U_t]=0` olduğu görülür. Dört işlem fazı ile dört zaman kasası kavramsal olarak farklıdır.
+
+**Başka bir yeni açısal model (M):** İç 17 durum ayrıca çemberde eşit aralıklı `2πk/17` fazlarıyla gösterilirse dört çeyrek fazın oluşturduğu altgrubun ortak tekrar mertebesi `EKOK(4,17)=68` olur. Fourier harmonikleri için:
+
+`Σ_{j=0}³ Σ_{k=0}¹⁶ exp[2πim(j/4+k/17)] = 68` eğer `68|m`, aksi halde 0. **İspat:** İki geometrik dizi birbirinden bağımsızdır; birincisi ancak `4|m`, ikincisi ancak `17|m` iken sıfır olmaz. Fiziksel 68'li bir mod tayfı değil; **eşit faz/eşit ağırlık varsayımının** matematiksel seçilim kuralıdır.
+
+Dört eşit genlikte `0,90,180,270°` kaynağında `Σ e^{iφ_j}=0`, fakat `Σ|e^{iφ_j}|²=4`. Genliklerin karşılıklı iptali, toplam fiziksel enerjinin yok olması değildir. Bu dört yön uzamsal 2D yönlere yorumlanırsa `⟨n_an_b⟩=δ_ab/2` fakat `⟨cos4φ⟩=1`; **dördüncü mertebe anizotropi** bulunur. Dört yönlü 2D çeyrek örüntüsü tek başına 3D izotropik genişleme değildir.
+
+## 3. Sabitler ve kaynak kodu sürüm farkları
+
+- `α=0.0072973525693`, `N_b=(3−√3)/2−α/17=0.6335453401820732`.
+- `C_cb=1−N_b=0.3664546598179268`; `Δ=2N_b−1=0.2670906803641464`.
+- `T_Om=exp(−2πN_b C_cb)=0.2325291346755397`; `T_Om²=0.0540697984729553`.
+- `m_f=πN_b C_cb=0.7293698756864968` **boyutsuzdur**, `T_Om=exp(−2m_f)`.
+- `κ1=πN_b=1.9903413864320476`, `κ2=2κ1=3.980682772864095`.
+- `N_m=0.63353522` (eski kodda verilen, mekanizması kaynakta tam belirlenmeyen Manifest sayısı); `RA=N_b−N_m≈1.0120182×10⁻⁵`. Eski koddaki `9.38e−6` yorum satırı, güncel `N_b` değeriyle uyuşmaz.
+
+`T_Om` kaynakta **genlik** kabul edilirse `T_Om²` olasılıktır; `%23,2529` genliği `%23,2529` olasılık olarak kullanmak matematiksel hatadır.
+
+## 4. C–Omnium–Q üç durumlu aktarım (HΩ), iki vites ve nonlineerlik
+
+Baz sırası `(|Q⟩,|Ω⟩,|C⟩)` ve `K=[[0,b,0],[b,0,a],[0,a,0]]`, `a=N_b`, `b=C_cb` olsun. İki vitesin **seçilmiş** zaman ölçeği `τ=0,6s` ile Hamiltonyeni:
+
+`H_j=(ℏ κ_j/τ)K`, `u=t/τ`, `i dψ/du=κ_jKψ`.
+
+Özdeğerler `spec(K)={−λ,0,+λ}`, `λ=√(a²+b²)=0.7318939238500968`. Başlangıç `ψ(0)=|Q⟩` için **tam analitik çözüm**:
+
+`A_Q=(a²+b²cos x)/λ²`, `A_Ω=−i(b/λ)sin x`, `A_C=(ab/λ²)(cos x−1)`, `x=κ_jλu`.
+
+`P_Q=|A_Q|²`, `P_Ω=|A_Ω|²`, `P_C=|A_C|²` ve `P_Q+P_Ω+P_C=1` özdeşliği çıkar. Tam maksimum `P_{Q→C,max}=4a²b²/(a²+b²)²=0.7513863887116021`.
+
+**Bir tık sonunda hesap:**
+
+| Mod | `P_Q` | `P_Ω` | `P_C` |
+|---|---:|---:|---:|
+| Vites 1 / kaynak Hamiltonyen | 0.6050388478 | 0.2474458298 | 0.1475153224 |
+| Vites 2 / kaynak Hamiltonyen | 0.2551344356 | 0.0128249545 | 0.7320406099 |
+| Vites 1 / **koşullu** WKB kapısı `H→T_Om H` | 0.9717128248 | 0.0276806585 | 0.0006065167 |
+| Vites 2 / **koşullu** WKB kapısı `H→T_Om H` | 0.8923422415 | 0.0984970781 | 0.0091606804 |
+
+Son iki satırdaki `H→T_Om H` **yeni etkin bariyer varsayımıdır** ve kaynak Hamiltonyeninden zorunlu olarak çıkmaz; WKB faktörünün tekrar uygulanması çifte sayım olmamalıdır.
+
+Yalnızca `H2=2H1` ise `[H1,H2]=0` ve vites değişimi sadece zaman ölçeklemesidir. Yeni `D=diag(−1,0,1)` ile `H2=κ2 K+κ2 RA D` örneği verildiğinde `||[κ1K,H2]||_F=8.29920722×10⁻⁵ ≠0` çıkar. Bu, gerçek durum-bağımlı faz/vites farkı için hesaplanabilir örnek modeldir.
+
+**Nonlineer örnek (M):** `i dψ/du=[κ_jK+diag(g_Q|q|²,g_O|o|²,g_C|c|²)]ψ`, `g=(0.20,−0.15,0.10)` alınır. Hermisyenlikten norm, zaman-bağımsız enerji fonksiyonundan enerji korunur. Sayısal çözümler:
+
+| Vites | `P_Q` | `P_Ω` | `P_C` |
+|---|---:|---:|---:|
+| 1, nonlineer | 0.606033820 | 0.246728961 | 0.147237220 |
+| 2, nonlineer | 0.255560258 | 0.013190359 | 0.731249383 |
+
+Norm ve enerji denetim hataları sırasıyla `10⁻¹²` ve `10⁻¹³` mertebesindedir. Bu model hesaplanabilirdir, ancak genelde temel kuantum evrimin üniter iç çarpım korunumuna otomatik eşdeğer değildir; etkin/ortalama-alan tanımı olarak kullanılmalıdır.
+
+**Her an etkileşim (UST):** Kuplaj matris elemanları sürekli sıfırdan farklı tutulabilir. Bununla birlikte başlangıçta `|Q⟩` durumundan C'ye dolaylı geçiş kısa zamanda `P_C(t)∝t⁴` olduğundan C popülasyonunun **tam ilk anda** sonlu bir sıçrama yapması gerekmez. C ve Q, Omnium üzerinden yerel sürekli etkileşim içinde olabilir; uzak noktalara sıfır zamanda iletişim bundan çıkmaz.
+
+## 5. Kütlenin enerjiye dönüşümü, hız ve bilgi sınırları
+
+**Standart kinematik (K):** Parçacığın değişmez durgun kütlesi `m0`; `E=γm0c²`, `p=γm0v`, `E²=p²c²+m0²c⁴`, `γ=(1−v²/c²)^(−1/2)`. Hız kütleyi değil toplam enerjiyi değiştirir. Kütle↔başka enerji biçimleri dönüşümünde `ΔE=c²Δm`, diğer parçacıklar ve alanlar dahil toplam enerji-momentum korunmalıdır.
+
+`1 kg ×c²=8.987551787×10¹⁶ J`. Tam dönüşüm `0.6s` içinde yapılabilseydi **ortalama** `1.497925298×10¹⁷ W` güç gerekirdi; bu UST tarafından sağlanan bir güç değildir. Elektron+pozitronun durgun durumdaki kütle enerjisi `1.021998 MeV`'dir; fotonlara dönüşümün fiziksel örneğidir. Tek elektronun boşlukta tek bir fotona dönüşmesi dört-momentum korunumu ile mümkün değildir.
+
+**İki yönlü UST madde sektörü için yeni model:** Elektrik yükü ve diğer simetrilerle uyumlu *nötr* Q ve C alanları ve aracı Omnium alanı seçilerek Hermisyen üçlü karışım kurulur. `m_Q(Φ_O)`, `m_C(Φ_O)` ve aracı kuplajlar fiziksel kütle özdurumlarını etkileyebilir. Enerji aktarılan parçacık veya alanla birlikte hesaplanmalıdır; **bilginin tek başına doğrudan fiziksel kütleye dönüşmesi** kabulü bu eylemden çıkmaz.
+
+**Bilgi ve enerji (K):** `S_vN(ρ)=−Tr(ρ lnρ)` üniter kapalı sistem için zamanla değişmez. `S_vN(ρ_Q)` kısmi izde artabilir ve korelasyonlar C'de bulunabilir. Noether yükü, termodinamik entropi ve kuantum entropisi farklı niceliklerdir. Geri döndürülemez bir bit silmenin Landauer alt sınırı `k_B T ln2`'dir; örnek `T=2.72548 K` için `2.608265×10⁻²³ J/bit`, `T=300 K` için `2.870979×10⁻²¹ J/bit`. Tünelleme veya tersinir faz aktarımı, her bit için zorunlu Landauer silme maliyeti anlamına gelmez.
+
+Klasik/kuantum mikronedensellik altında kontrol edilebilir Q_x→C→Q_y mesajı, uzaysal ayrık noktalarda `|x−y|/c` alt zaman sınırını aşamaz. `C`'de “zaman donmuş” demek, uzaktaki Q gözlemcisine ışıktan hızlı haberleşme ispatı değildir.
+
+## 6. Ayrık Omnium gridi ve ışık hızı
+
+Yerel bir boyutlu ağ için `ℓ` bağlantı uzaklığı ve yerel düğüm alanı `φ_j`:
+
+`φ̈_j=(c²/ℓ²)(φ_{j+1}−2φ_j+φ_{j−1})`.
+
+Düzlem-dalga denemesinden `ω²=(4c²/ℓ²)sin²(kℓ/2)` ve `|v_g|=c|cos(kℓ/2)|≤c`. `ℓ=ℓ_P` ve mikro güncelleme `Δt=t_P` seçimi altında `ℓ/Δt=c`; **Planck ağı varsayılmıştır, kanıtlanmamıştır**. Düğümler arası yerel sürekli etkileşim, anlık uzak bilgi aktarımı değildir. Kısa dalgaboylarında hız/dağılım değişimi için Lorentz simetrisi ve gözlemsel sınırlar ayrıca test edilmelidir.
+
+## 7. Mikro, insan, makro ve Kasa 4 Z-denetimi
+
+**Bir tık** kullanıcı seçimiyle `0.6 s` ve tam `5,515,579,062` Cs-133 periyodudur. Planck süresi `t_P=5.39124644666×10⁻⁴⁴ s`, bir tıkta `0.6/t_P=1.112915178×10⁴³` adet Planck süresi vardır (**birim oranı, fiziksel ayrık tık sayısı kanıtı değil**).
+
+Üç fiziksel saat ve bir kozmik referans (Dört Kasa): `dτ_i/dt=N_i√(1−v_i²/c²)` yerel yavaş hareket/lapse yaklaşımı. Kasa 1 örnek `v=.9c` → `0.261533937s`; Kasa 2 ideal Cs → `0.6s`; Kasa 3 örnek `.01c` → `0.599969999s`. Kasa 4, FLRW eşhareketli referans → `0.6s`. Bunlar **örnek hızlar**, evrensel saat hızları değildir. Fiziksel kırmızıya kayma `1+z=(k·u)_em/(k·u)_obs`; FLRW eşhareketli kaynaklar için `1+z=a_0/a_e`.
+
+**Kasa 4 rapor koşulu:** `Z_i=[Δτ_{i,ölç}−∫N_i√(1−β_i²)dt]/σ_i` ancak bağımsız gerçek ölçüm `Δτ_i` ve belirsizliği `σ_i` varsa deneysel Z skoru olur. Şimdilik tablolar simülasyon denetimidir.
+
+**Kuramoto Q↔C mikrofazı:** `δ'=A−B sinδ`, `A=πΔ=0.83909011927`, `B=2T_Om=0.46505826935`, `u=t/0.6s`. `A>B`, sabit nokta yok. Tam faz kayma periyodu `T_δ=2π/√(A²−B²)=8.996261507 tık=5.397756904s`. Gerçek zamanla ağırlıklı ortalama `⟨sinδ⟩=(A−√(A²−B²))/B=0.302474574927`. **Faz yönüne göre çift yönlü alışveriş süresi:** `sinδ>0` turların `%68.6991`'inde, `sinδ<0` `%31.3009`'unda geçerlidir. Bu yalnızca akının işaretini `sinδ` ile tanımlayan yeni model için çift yönlülük demektir.
+
+`θ_Q+θ_C=πu+Σ₀` olduğundan *faz toplamı korunmaz*; `θ_Q+θ_C−πu` korunur. Dinamik Omnium fazıyla `R=θ_Q+θ_C−2θ_O` için `R'=(π−2ω_O)−κ sinR` seçimi, `|π−2ω_O|<κ` olduğunda orta fazın kilitlenebildiği, δ'nın ise akabildiği yeni modeli verir. Sabit Omnium fazında bu parametrelerle kalıcı kilitlenme **çıkmaz**.
+
+**Kozmik saat ayrı:** Koşullu `T_cycle=t0/N_b²` ve gözlem girdisi `t0=13.8Gyr` ile `T_cycle=34.381410Gyr`, `χ(t0)=2πN_b²=2.521943 rad`. Mikro fazın ortalama frekansının bu makro faz frekansına oranı `2.01008457×10¹⁷`; bu iki zamanın aynı değişken olarak kullanılması hatalıdır. TXT'nin `t_hidden=(2N_b/π)T_cycle=13.866967842Gyr` eşleşmesinin `t_hidden/t0=2/(πN_b)=1.004852742` olması **önceden seçilen döngü yaşından çıkan cebirdir**, bağımsız kozmik buluş tarihi kanıtı değildir.
+
+## 8. 17D geometriden 4D etkin GR+QFT eylemi — yeni ortak model
+
+17 postulatına uyumlu ama fiziksel doğrulanması açık geometrik aday `M17=M4×K13` seçilirse ve `F17=Q16⊕O1` sonlu iç durum yapısı kullanılırsa bunlar **iki ayrı boyut** bildirimidir. Onları aynılaştırmak için ek fermiyon temsili/bağlantı gerekir. 4D Clifford cebiri 16 bazlıdır ama Dirac spinörü 4 kompleks bileşenlidir.
+
+4D düşük enerjili tek etkin eylem adayı (doğal birimler):
+
+```
+S_eff = ∫d⁴x√−g [
+    (M_Pl²/2) F(Φ_O) R + β R²
+  − ½(∂Φ_O)² − V_O(Φ_O)
+  − (f²/2)Σ_{i∈{Q,C,O}}(∂θ_i)²
+  − ε_lock [1−cos(θ_Q+θ_C−2θ_O)]
+  − Λ_4⁴[1−cos(4ϑ)]
+  − (D X)†(D X) − X† M_X²(Φ_O) X
+  − ½λ(Φ_O)(X†X)²
+  + L_SM + L_local_portal
+].
+```
+
+Burada `X=(X_Q,X_Ω,X_C)`, Q/C **nötr kolektif alanlar**, `ϑ` ise dört işlem fazının *ayrı* kontrol açısıdır. `Λ_4` potansiyeli dört minimum üretir fakat kendiliğinden ardışık geçiş veya anlık madde yaratımı yaratmaz. `M_X²`'nin üçlü matrisi önceki bölümdeki geçiş Hamiltonyenini uygun düşük enerjili limitte verir; parametreler **yeni modelin girdileridir**, birinci ilkelerden türetilmiş değildir. Mikro Kuramoto sürtünmesi bu tersinir eylemden tek başına doğmaz; indirgenmiş/açık sistem veya başka bir etkin çevre gerekir.
+
+Metrik varyasyonundan:
+
+`M_Pl² [F G_{μν} +(g_{μν}□−∇_μ∇_ν)F] + 2β H^{(R²)}_{μν} = T^{UST}_{μν}`,
+
+`H^{(R²)}_{μν} = 2R R_{μν} − (1/2)g_{μν}R² + 2(g_{μν}□−∇_μ∇_ν)R`.
+
+Faz varyasyonlarından homojen FLRW ve eşit kanonik katsayı varsayımında:
+
+`R̈_phase+3H Ṙ_phase + (6 ε_lock/f²) sin R_phase=0`.
+
+Bu ortak yapı GR'nin eğriliğini, kuantum/etkin madde alanlarını, faz kilidini ve koşullu nonlineerliği **aynı etkin eylemde** tanımlar. `βR²` etkisiyle erken dönemde enflasyon alanı üretilebilir. Ancak **tam UV kuantum kütleçekimi ve 17 boyutlu ilk-ilke çıkarımı değildir**.
+
+## 9. Madde–enerji Q/C/Omnium ve genişleyen evrenin çift yönlü denklemleri
+
+Düz ve sınırsız FLRW uzaysal kesit `Σ=R³` seçilebilir; bu uzayın dışsal bir kabı ya da dışarıdan şekli olmak zorunda değildir. `H²=(8πG/3c²) ε_total` (SI enerji yoğunluğu `ε` J/m³) ve kovaryant toplam süreklilik geçerlidir.
+
+Baryon ve radyasyonun korunmasını örnek modelde bozmamak için Q'nun aktif *nötr* alt-akışkanı `X` ayrıca seçildi. `C` karanlık madde, `O` etkin karanlık enerji adayıdır: bunlar gözlemsel olarak saptanmış kimlikler değildir.
+
+İşaret tanımı: `J_XC>0` Q_X→C, `J_OC>0` Omnium→C. Mikro fazı bütün bir kozmolojik hacim/uzun zaman üzerinde *ortalama* edersek:
+
+`J_XC = 3H ξ_XC [ε_X ε_C/(ε_X+ε_C)] ⟨sinδ⟩`,  `J_OC=3H ξ_OC ε_O`.
+
+```
+ε̇_b +3H ε_b = 0
+ε̇_r +4H ε_r = 0
+ε̇_X +3H ε_X = −J_XC
+ε̇_C +3H ε_C = J_XC+J_OC
+ε̇_O = −J_OC          [w_O=−1 varsayımı]
+```
+
+Toplanınca `ε̇_total+3H(ε_b+ε_X+ε_C)+4Hε_r=0` özdeş olarak çıkar. **Bu toplam yerel enerji-momentum dengesidir; evrenin global toplam enerjisinin tanımlı/sonlu olduğunun ya da S=0 bilgi yasasının ispatı değildir.** `sinδ` işaret değiştirdiği için *anlık* iki-yönlü X↔C transferi mümkündür; kozmik ortalamada pozitif net akı bulunması, anlık negatif akıyı ortadan kaldırmaz.
+
+**Bugün kullanılan UST-fenomenolojik başlangıç oranları:** `Ω_C=Δ/(1+α)=0.2651557454`, `Ω_b=(C_cb/2)Ω_C=0.0485837792`, `Ω_r=0.000092`, ek nötr Q akışkanı `Ω_X=0.001`, kapanıştan `Ω_O=0.6851684754`. Bu yüzdeler gözlemsel eşlemeye dayalı yeni fenomenolojidir. Tek kuplaj örnekleri `ξ_XC=0.001`, `ξ_OC=0.0005`. Bugün için `H0=67.4 km/s/Mpc`, `ε_crit=3H0²c²/(8πG)`.
+
+**Sayısal integrasyon** (`x=ln a`):
+
+| Kızılakayma `z` | Q baryon % | Q radyasyon % | Q_X % | C % | O % | `H/H0` | `H` farkı, % |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 4.8584 | 0.0092 | 0.1000 | 26.5156 | 68.5168 | 1.0000 | 0.0000 |
+| 1 | 12.1351 | 0.0460 | 0.2499 | 66.1545 | 21.4146 | 1.7897 | −0.0263 |
+| 10 | 15.3782 | 0.3203 | 0.3172 | 83.8207 | 0.1635 | 20.5060 | −0.0539 |
+| 1100 | 11.6875 | 24.3673 | 0.2421 | 63.7031 | ≈0 | 23554 | −0.0412 |
+| 10⁶ | 0.0526 | 99.6594 | 0.0011 | 0.2868 | ≈0 | 9.608×10⁹ | −0.00019 |
+
+`H` farkı aynı bugünkü yoğunlukları kullanan **etkileşimsiz referansa** göredir. Bunlar veri uydurması/parametre kalibrasyonu değil, **örnek açık parametrelerle yapılan model simülasyonu** olup deneysel UST öngörüsü sayılamaz.
+
+Bir UST tıkında günümüzde `Δa/a≈H0 τ=1.310571×10⁻¹⁸`.
+`⟨J_XC⟩≈1.51433×10⁻³³ J m⁻³ s⁻¹`, `J_OC≈1.72161×10⁻³⁰ J m⁻³ s⁻¹`. Bir tıkta akıların eşdeğer *kütle yoğunluğu* için `Δρ_mass=Jτ/c²`; bunlar küçük ve **seçilen ξ katsayılarına bağlıdır**. GR'de bu yerel eşdeğer kütle enerjisinin korunumu `E=mc²` ile ifade edilir; C veya O'da yeni bir atom yaratıldığını ispatlamaz.
+
+Önemli genel teorem: Eğer Q ve C ikisi de basınçsızsa ve yalnızca kendi aralarında `J` alışverişi yaparsa `ε_Q+ε_C ∝a⁻³`, dolayısıyla toplam maddenin arka plan genişleme yasası değişmez. `J_OC` ise etkin karanlık enerjiye bağlı olduğu için **H(z)** tarihini değiştirebilir. Gözlemsel CMB, yapı büyümesi, `S8`, `w0,wa` ayrıca sınanmalıdır.
+
+## 10. Enflasyon, döngüsel zaman, gizli birleşme ve örüntü statüsü
+
+`β R²` etkin kütleçekim modeli için Einstein çerçevesinde Starobinsky tipi enflasyon alınabilir. **Örnek N=55 e-katlanma**: `a_end/a_start=e^55=7.6948×10²³`, başat yavaş-yuvarlanma `n_s≈1−2/55=0.963636`, `r≈12/55²=0.003967`. Bu sonuçlar bilinen R² modelinden çıkar; `N_b`, `T_Om` veya 17 postülatından tekil olarak türetilmedi. Enflasyonun ardından sıcak yeniden ısıtma, madde/radyasyon dağılımı ve geç de Sitter benzeri genişleme ayrı çözümler gerektirir.
+
+**Döngüsel evren** postulatı ve `T_cycle=t0/N_b²` hesabı bu bölümde korunur, fakat düz GR+pozitif enerjili standart akışkanlar tek başına düzgün büzülme–sıçrama üretmez. Kurucu eylemin Omnium/kuantum düzeltme terimlerinden bir sıçrama koşulu `H=0, Ḣ>0` çıkarılmadığı için *34.381 Gyr bir zorunlu çevrim dönemi değildir*. Son TXT'deki “13.87 Gyr'lık gizli birleşme” yakınlığı, `t_hidden/t0=2/(πN_b)=1.004852742` oranından hesaplanır; bugünün gözlemine bağımsız erişim sağlamaz.
+
+## 11. GR+QFT sonucu ve fiziksel sınama programı
+
+**Gerçekleştirilen:** ONL ve 0. Element ontolojisiyle uyumlu topolojik/alan temsil adayları; `Z4×Z4⊕1` ile 17'li sonlu durum; `Z4/Z17` koşullu 68 harmonik seçilim; iki vitesin üç sektörde tam analitik olasılıkları; doğrusal ve seçilmiş nonlineer norm/enerji denetimi; mikro ve makro zaman kasalarının farklı referansları; çift yönlü enerji akışıyla FLRW bütçe korunumu; konformal-skaler/`R²` tabanlı düşük enerjili GR+QFT **etkin model**.
+
+**Henüz gerçekleşmeyen:** Kurucu `M17` ve F17'nin tek kuantum-geometrik ilkeden zorunlu türetilmesi; Omnium'dan bağımsız ve ölçülmüş C/Q enerjisi; `T_Om`'un eylemdeki hesaplanan tünelleme potansiyeli; temel Lorentz simetrisinin tam geri kazanılması; 17 modunun fiziksel spektrumu, hayaletsizlik/anomali iptali ve tüm ilmeklerde üniter UV tamamlanma; veriyle sınanmış döngü ve `S=0` bilgi teoremi.
+
+**Hesap dosyaları:** `UST_360_MASTER17_SONUC.json`, `UST_360_KOZMOLOJIK_Z_ENERJI.csv`, `UST_360_CIFT_VITES_KANAL.csv`, `UST_360_DORT_KASA_Z_RAPORU.csv`, `UST_360_FAZ_SECIM_17_4.csv`, `ust_master17_360_birlesik_hesap.py`. Bu dosyalar model varsayımlarını değiştirilip tekrar hesaplamak için kullanılabilir.
+
+**Doğrulanabilir dış referanslar:** BIPM SI saniyesi: https://www.bipm.org/en/si-base-units/second ; Planck 2018 kozmolojik parametreler: https://iris.uniroma1.it/handle/11573/1470083 ; GR düşük enerji kuantum etkin alan teorisi: https://journals.aps.org/prd/abstract/10.1103/PhysRevD.50.3874 .

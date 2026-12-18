@@ -1,0 +1,11 @@
+               n        Fe
+profile mode              
+focused OONL  26  0.986024
+grouped MIX   26  0.978725
+uniform MIX   26  0.980081
+checks encoded        True
+ideal_error     0.0
+leak            0.0
+unitary         0.0
+dtype: object
+n 546

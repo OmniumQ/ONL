@@ -1,0 +1,96 @@
+{
+  "models": {
+    "Klasik": {
+      "edges": 304,
+      "adjunction": 524288,
+      "union": 524288,
+      "meet_fail": 77056
+    },
+    "ONL": {
+      "edges": 160,
+      "adjunction": 524288,
+      "union": 524288,
+      "meet_fail": 178176
+    },
+    "OMNL": {
+      "edges": 160,
+      "adjunction": 524288,
+      "union": 524288,
+      "meet_fail": 178176
+    },
+    "OONL": {
+      "edges": 168,
+      "adjunction": 524288,
+      "union": 524288,
+      "meet_fail": 244704
+    },
+    "ONNL+": {
+      "edges": 116,
+      "adjunction": 524288,
+      "union": 524288,
+      "meet_fail": 169344
+    }
+  },
+  "pairwise_transport_differences": [
+    [
+      0,
+      448,
+      448,
+      840,
+      1304
+    ],
+    [
+      448,
+      0,
+      640,
+      964,
+      1352
+    ],
+    [
+      448,
+      640,
+      0,
+      948,
+      1352
+    ],
+    [
+      840,
+      964,
+      948,
+      0,
+      1128
+    ],
+    [
+      1304,
+      1352,
+      1352,
+      1128,
+      0
+    ]
+  ],
+  "tasks": {
+    "angle": {
+      "edge_checks": 512,
+      "edge_errors": 0,
+      "logic_checks": 6266904,
+      "logic_errors": 0
+    },
+    "radial": {
+      "edge_checks": 512,
+      "edge_errors": 0,
+      "logic_checks": 6266904,
+      "logic_errors": 0
+    },
+    "joint": {
+      "edge_checks": 512,
+      "edge_errors": 0,
+      "logic_checks": 6266904,
+      "logic_errors": 0
+    }
+  },
+  "propositions": 511,
+  "contexts": 8,
+  "harmonic_certified": 512,
+  "harmonic_uncertain": 0,
+  "composition_checks": 1024
+}

@@ -1,0 +1,58 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+ONL — KURUCU MADDELER VE STATÜLER
+
+Bu metin özgün aksiyom listesinin tamamı değildir. Aşağıdaki A01–A40, R02 raporunun madde bazlı izlenebilirlik özetidir; kelimesi kelimesine kurucu metin değildir. A41–A88 için erişilemeyen numaralı metinlerin yerine yeni maddeler yazılmamıştır.
+
+A01 ortak sabit
+A02 ontolojik kapasite, klasik kardinalite önermesi değil
+A03 dört model etiketi/ortak semantik
+A04 her türde kaynak referansı
+A05 referans ve eşitlik ayrımı
+A06 boş ve tanımsız durumları ayrı tipler
+A07 S türü
+A08 keyfî E
+A09 R toplam türü
+A10 birlikte gerçekleşim için çarpım ve kanıt kümeleri
+A11 ayrıştırılamayan bileşik durum örneği
+A12 kanıt kutbu geometrik işaretten ayrı
+A13 C indeksli işlemler
+A14 Z(t)
+A15 ortak H
+A16 ayrık daralma örneği (genel sürekli dinamik açık)
+A17 eşzamanlı eski durumdan güncelleme
+A18 iz
+A19 metrik özellik haritası
+A20 Hilbert örneği
+A21 tüm geometri sınıfları açık, mevcut metrik adayları sınırlı
+A22 taşıma ve işlem ayrı
+A23 kanıt kümeleri
+A24 üyelik ve geçerlilik ayrımı
+A25 eşitlik türleri
+A26 çoktan bire görüntü
+A27 fiber indeksi
+A28 kapalı çekirdek/ayrı sonuç türü
+A29 açık işlemler (XOR=(p∧Nq)∨(Np∧q))
+A30 değişmesiz operatör örneği
+A31 bağlam ayrımı
+A32 devre eşdeğerliği
+A33 residüasyon
+A34 patlama karşı modeli
+A35 keyfî sabit alan niceleme ve bağlam haritası
+A36 dinamik karşı örnek
+A37 sentez
+A38 Boole alt bölgesi
+A39 kuantum matematiksel referans (fiziksel model değil)
+A40 model/kanıt kapsamı
+
+A41–A64: R07 raporu bu grubun model uygunluğu ilkeleriyle eşleştiğini kaydeder. Ortak ontoloji, klasik bağımsız referans, yönsel organizasyon, model seçimi, birleştirme, geri besleme, köprü, ölçek, çözünürlük, referans, öncelik, maliyet, örüntü ve tutarlılık araştırma kapsamındadır. Her numaranın özgün karşılığı erişilebilir değildir.
+
+A65–A80: R05 raporunda A65–A72 henüz öneri statüsündedir. Daha sonraki konuşma kararı A65–A80'in kurucu çerçeveye kabul edildiğini bildirir. Açık mantıksal işlem uzayı, operatörler, geometrik mantık, dinamik bileşke, devre gerçekleştirimi, klasik/kuantum/ONL birlikteliği, tanık ve bilgi korunumu, kuantum geçerliliği, maliyet ve bağımsız doğrulama bu grubun bilinen kapsamıdır. Özgün 16 madde metni doğrulanmadı.
+
+A81–A88: sonraki çalışma önerileri/planı olarak anılmıştır. Tam numaralı metin ve kabul statüsü doğrulanmadığından yürürlükteki aksiyomlar olarak sunulmaz.
+
+80 kurucu maddenin kabulü, 80 bağımsız matematiksel aksiyomun ispatı değildir. Ontolojik kabuller, araştırma ilkeleri ve biçimsel şemalar farklı statüler taşır.
+
+Kaynak: RAPOR_TR(20261215-200116).md (A01–A40 izlenebilirlik), (20261215-201704).md (R07), (20261215-203216).md (R05); 15 Aralık 2026 konuşma kararlarının erişilebilir özetleri.

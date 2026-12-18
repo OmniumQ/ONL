@@ -1,0 +1,153 @@
+{
+  "checks": 296,
+  "runs": 21,
+  "depth_rows": 147,
+  "summary": [
+    {
+      "domain": "Z",
+      "paths": 6561,
+      "full_states": 2584,
+      "values": 2247,
+      "enum_ops": 9837,
+      "merged_ops": 5214,
+      "tv_mean": 0.25560128029263834,
+      "missing": 549,
+      "spurious": 0
+    },
+    {
+      "domain": "Q",
+      "paths": 6561,
+      "full_states": 5538,
+      "values": 5179,
+      "enum_ops": 9837,
+      "merged_ops": 8667,
+      "tv_mean": 0.2912665752171925,
+      "missing": 1433,
+      "spurious": 0
+    },
+    {
+      "domain": "Q(sqrt2)",
+      "paths": 6561,
+      "full_states": 4037,
+      "values": 3704,
+      "enum_ops": 9837,
+      "merged_ops": 7347,
+      "tv_mean": 0.21582075903063558,
+      "missing": 551,
+      "spurious": 0
+    },
+    {
+      "domain": "Z[i]",
+      "paths": 6561,
+      "full_states": 3303,
+      "values": 2652,
+      "enum_ops": 9837,
+      "merged_ops": 6528,
+      "tv_mean": 0.26215515927450084,
+      "missing": 600,
+      "spurious": 0
+    },
+    {
+      "domain": "Quaternion_Z",
+      "paths": 6561,
+      "full_states": 5651,
+      "values": 5449,
+      "enum_ops": 9837,
+      "merged_ops": 9147,
+      "tv_mean": 0.08474317939338516,
+      "missing": 414,
+      "spurious": 0
+    },
+    {
+      "domain": "F17",
+      "paths": 6561,
+      "full_states": 135,
+      "values": 51,
+      "enum_ops": 9837,
+      "merged_ops": 1356,
+      "tv_mean": 0.20652339582380733,
+      "missing": 3,
+      "spurious": 0
+    },
+    {
+      "domain": "F31",
+      "paths": 6561,
+      "full_states": 250,
+      "values": 93,
+      "enum_ops": 9837,
+      "merged_ops": 1983,
+      "tv_mean": 0.18320377991159886,
+      "missing": 6,
+      "spurious": 0
+    }
+  ],
+  "witnesses": [
+    {
+      "domain": "Z",
+      "same_value_different_context_tv": 1.0
+    },
+    {
+      "domain": "Q",
+      "same_value_different_context_tv": 1.0
+    },
+    {
+      "domain": "Q(sqrt2)",
+      "same_value_different_context_tv": 0.6666666666666666
+    },
+    {
+      "domain": "Z[i]",
+      "same_value_different_context_tv": 0.6666666666666666
+    },
+    {
+      "domain": "Quaternion_Z",
+      "same_value_different_context_tv": 1.0
+    },
+    {
+      "domain": "F17",
+      "same_value_different_context_tv": 1.0
+    },
+    {
+      "domain": "F31",
+      "same_value_different_context_tv": 1.0
+    }
+  ],
+  "coupled_checks": 72,
+  "coupled_summary": [
+    {
+      "domain": "Z[i]",
+      "paths": 2187,
+      "independence_tv_mean": 0.9986144589270807,
+      "enum_ops": 3276,
+      "merged_ops": 3276,
+      "joint_values": 2186,
+      "independent_support": 1585600
+    },
+    {
+      "domain": "Quaternion_Z",
+      "paths": 2187,
+      "independence_tv_mean": 0.9986282578875172,
+      "enum_ops": 3276,
+      "merged_ops": 3276,
+      "joint_values": 2187,
+      "independent_support": 1594323
+    },
+    {
+      "domain": "F17",
+      "paths": 2187,
+      "independence_tv_mean": 0.3113860867590821,
+      "enum_ops": 3276,
+      "merged_ops": 2784,
+      "joint_values": 721,
+      "independent_support": 867
+    },
+    {
+      "domain": "F31",
+      "paths": 2187,
+      "independence_tv_mean": 0.516160150734826,
+      "enum_ops": 3276,
+      "merged_ops": 3090,
+      "joint_values": 1326,
+      "independent_support": 2883
+    }
+  ]
+}

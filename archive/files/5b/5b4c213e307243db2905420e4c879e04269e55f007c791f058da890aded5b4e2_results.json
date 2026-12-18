@@ -1,0 +1,69 @@
+{
+  "memory": {
+    "queries": 2400,
+    "events": 12960,
+    "methods": {
+      "last_mention": {
+        "correct": 836,
+        "false_activation": 351,
+        "missed_active": 0,
+        "wrong_active": 1213,
+        "records_examined": 36060
+      },
+      "window8_authorized": {
+        "correct": 1011,
+        "false_activation": 0,
+        "missed_active": 1389,
+        "wrong_active": 0,
+        "records_examined": 17922
+      },
+      "full_history_authorized": {
+        "correct": 2400,
+        "false_activation": 0,
+        "missed_active": 0,
+        "wrong_active": 0,
+        "records_examined": 83294
+      },
+      "source_indexed": {
+        "correct": 2400,
+        "false_activation": 0,
+        "missed_active": 0,
+        "wrong_active": 0,
+        "records_examined": 2400
+      }
+    }
+  },
+  "evidence": {
+    "total": 256,
+    "optimal_scalar_correct": 227,
+    "two_channel_correct": 256,
+    "zero_projection_states": {
+      "neither": 1,
+      "both": 15
+    }
+  },
+  "arithmetic": {
+    "total": 3388,
+    "classic_correct": 558,
+    "source_correct": 3388,
+    "nonclass_total": 2904,
+    "nonclass_classic_correct": 74,
+    "undefined": 77,
+    "classic_false_defined": 66,
+    "classic_false_undefined": 66,
+    "gate_rejects": 2830
+  },
+  "identity": {
+    "total": 441,
+    "scalar_false_identity": 42,
+    "typed_correct": 441
+  },
+  "seed": 161215,
+  "limitations": [
+    "Synthetic event records, not natural-language or actual LLM runs",
+    "Source indexed controller is conventional versioned key-value storage",
+    "Two channels equal a conventional four-valued evidence encoding",
+    "MT is transported arithmetic, no novel theorem",
+    "No model weights changed; no actual quantum hardware; no full LAW-001 or UCM integration"
+  ]
+}

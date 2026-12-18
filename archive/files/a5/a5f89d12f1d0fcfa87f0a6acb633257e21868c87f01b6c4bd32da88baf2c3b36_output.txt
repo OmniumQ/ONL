@@ -1,0 +1,343 @@
+{
+  "geometry": {
+    "flat_metric": "Matrix([[(2*t*u + 2*t)**2 - 1, (t**2 + 1)*(2*t*u + 2*t)], [(t**2 + 1)*(2*t*u + 2*t), (t**2 + 1)**2]])",
+    "flat_R": "0",
+    "flat_Gamma_u_tt": "2*(u + 1)/(t**2 + 1)",
+    "deSitter_R": "12",
+    "deSitter_Ricci_residual": "Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])",
+    "deSitter_det": "-exp(6*t)"
+  },
+  "quantum_basis": {
+    "True": {
+      "excited_probability": 5.4771259761956164e-27,
+      "norm_error": 5.351274978693255e-13,
+      "state_error": 2.7806068150294906e-13
+    },
+    "False": {
+      "excited_probability": 0.6813523329354874,
+      "norm_error": 3.042011087472929e-14,
+      "state_error": 0.9507754778928095
+    }
+  },
+  "driven_mode": [
+    {
+      "omega": 0.5,
+      "source_L2": 1,
+      "occupation": 1.1317684842090332,
+      "energy_classical": 1.1317684840982378,
+      "residual": 1.1079537287628227e-10
+    },
+    {
+      "omega": 1,
+      "source_L2": 1,
+      "occupation": 1.5707963267948963,
+      "energy_classical": 1.5707963266946938,
+      "residual": 1.0020251295372873e-10
+    },
+    {
+      "omega": 1.1,
+      "source_L2": 1,
+      "occupation": 1.5347455009717255,
+      "energy_classical": 1.5347455008934954,
+      "residual": 7.823008907337226e-11
+    },
+    {
+      "omega": 2,
+      "source_L2": 1,
+      "occupation": 2.2081289697033477e-32,
+      "energy_classical": 2.1331909756251644e-23,
+      "residual": 2.1331909734170353e-23
+    },
+    {
+      "omega": 5,
+      "source_L2": 1,
+      "occupation": 1.1238645685521854e-31,
+      "energy_classical": 1.3387215447111625e-24,
+      "residual": 1.3387214323247056e-24
+    },
+    {
+      "omega": 10,
+      "source_L2": 1,
+      "occupation": 2.8727077208043428e-30,
+      "energy_classical": 6.271765036468857e-26,
+      "residual": 6.271477765696777e-26
+    },
+    {
+      "omega": 50,
+      "source_L2": 1,
+      "occupation": 3.2035169652927763e-29,
+      "energy_classical": 2.655861325479284e-26,
+      "residual": 2.652657808513991e-26
+    }
+  ],
+  "direction_stress": [
+    {
+      "d": 2,
+      "isotropic_pressure": 0.5,
+      "beam_trace": 1.0,
+      "isotropic_trace": 1.0,
+      "beam_anisotropy": 0.7071067811865476
+    },
+    {
+      "d": 3,
+      "isotropic_pressure": 0.3333333333333333,
+      "beam_trace": 1.0,
+      "isotropic_trace": 1.0,
+      "beam_anisotropy": 0.816496580927726
+    },
+    {
+      "d": 4,
+      "isotropic_pressure": 0.25,
+      "beam_trace": 1.0,
+      "isotropic_trace": 1.0,
+      "beam_anisotropy": 0.8660254037844386
+    },
+    {
+      "d": 10,
+      "isotropic_pressure": 0.1,
+      "beam_trace": 1.0,
+      "isotropic_trace": 1.0,
+      "beam_anisotropy": 0.9486832980505139
+    },
+    {
+      "d": 100,
+      "isotropic_pressure": 0.01,
+      "beam_trace": 1.0,
+      "isotropic_trace": 0.9999999999999999,
+      "beam_anisotropy": 0.99498743710662
+    },
+    {
+      "d": 1000,
+      "isotropic_pressure": 0.001,
+      "beam_trace": 1.0,
+      "isotropic_trace": 1.0000000000000004,
+      "beam_anisotropy": 0.9994998749374615
+    }
+  ],
+  "conservative_two_fields": [
+    {
+      "kappa": 0,
+      "lam": 0,
+      "a_final": 1.5475510731489082,
+      "rho_ratio": 0.28350860421796215,
+      "source_field_energy_fraction": 0.0,
+      "constraint": 2.053563713353763e-09,
+      "max_source_amplitude": 0.0
+    },
+    {
+      "kappa": 0,
+      "lam": 1,
+      "a_final": 1.5498240763116227,
+      "rho_ratio": 0.28198509771817715,
+      "source_field_energy_fraction": 0.00020262068648495775,
+      "constraint": 1.619602622780412e-09,
+      "max_source_amplitude": 0.00181515894212953
+    },
+    {
+      "kappa": 0.2,
+      "lam": 0,
+      "a_final": 1.5952031216981766,
+      "rho_ratio": 0.2547076677636795,
+      "source_field_energy_fraction": 0.04158703908369918,
+      "constraint": 8.852464877346684e-10,
+      "max_source_amplitude": 0.028487810897839336
+    },
+    {
+      "kappa": 0.2,
+      "lam": 1,
+      "a_final": 1.5973342229840797,
+      "rho_ratio": 0.25287522327332684,
+      "source_field_energy_fraction": 0.04257665249885053,
+      "constraint": 8.97687120037736e-10,
+      "max_source_amplitude": 0.029526331146484546
+    },
+    {
+      "kappa": 1,
+      "lam": 0,
+      "a_final": 1.7463592395210938,
+      "rho_ratio": 0.1870949383702805,
+      "source_field_energy_fraction": 0.29914329030435755,
+      "constraint": 2.7112387646511717e-09,
+      "max_source_amplitude": 0.08380587778759088
+    },
+    {
+      "kappa": 1,
+      "lam": 1,
+      "a_final": 1.7479730979603105,
+      "rho_ratio": 0.18650841260259138,
+      "source_field_energy_fraction": 0.3121081361596768,
+      "constraint": 2.7256059388925844e-09,
+      "max_source_amplitude": 0.08419426445886015
+    },
+    {
+      "kappa": 4,
+      "lam": 0,
+      "a_final": 2.1104564024583925,
+      "rho_ratio": 0.105729572481088,
+      "source_field_energy_fraction": 0.04586250934354923,
+      "constraint": 7.173525587960694e-09,
+      "max_source_amplitude": 0.09331622511080512
+    },
+    {
+      "kappa": 4,
+      "lam": 1,
+      "a_final": 2.111303737968257,
+      "rho_ratio": 0.10558367858396348,
+      "source_field_energy_fraction": 0.04170324167205724,
+      "constraint": 7.171917421320528e-09,
+      "max_source_amplitude": 0.09342850000235225
+    }
+  ],
+  "infinite_modes": [
+    {
+      "p": 0.5,
+      "N": 10,
+      "number": 2.9289682539682538,
+      "energy": 10.0
+    },
+    {
+      "p": 0.5,
+      "N": 100,
+      "number": 5.187377517639621,
+      "energy": 100.0
+    },
+    {
+      "p": 0.5,
+      "N": 1000,
+      "number": 7.485470860550345,
+      "energy": 1000.0
+    },
+    {
+      "p": 0.5,
+      "N": 10000,
+      "number": 9.787606036044382,
+      "energy": 10000.0
+    },
+    {
+      "p": 0.5,
+      "N": 100000,
+      "number": 12.090146129863431,
+      "energy": 100000.0
+    },
+    {
+      "p": 0.75,
+      "N": 10,
+      "number": 1.9953364933456017,
+      "energy": 5.0209978992926665
+    },
+    {
+      "p": 0.75,
+      "N": 100,
+      "number": 2.4128740987037163,
+      "energy": 18.589603824784156
+    },
+    {
+      "p": 0.75,
+      "N": 1000,
+      "number": 2.549145602917575,
+      "energy": 61.80100876524323
+    },
+    {
+      "p": 0.75,
+      "N": 10000,
+      "number": 2.5923758486729884,
+      "energy": 198.54464544952376
+    },
+    {
+      "p": 0.75,
+      "N": 100000,
+      "number": 2.6060508091765002,
+      "energy": 630.9967586623787
+    },
+    {
+      "p": 1,
+      "N": 10,
+      "number": 1.5497677311665408,
+      "energy": 2.9289682539682538
+    },
+    {
+      "p": 1,
+      "N": 100,
+      "number": 1.6349839001848931,
+      "energy": 5.187377517639621
+    },
+    {
+      "p": 1,
+      "N": 1000,
+      "number": 1.6439345666815601,
+      "energy": 7.485470860550345
+    },
+    {
+      "p": 1,
+      "N": 10000,
+      "number": 1.6448340718480599,
+      "energy": 9.787606036044382
+    },
+    {
+      "p": 1,
+      "N": 100000,
+      "number": 1.6449240668982266,
+      "energy": 12.090146129863431
+    },
+    {
+      "p": 1.25,
+      "N": 10,
+      "number": 1.321920835716551,
+      "energy": 1.9953364933456017
+    },
+    {
+      "p": 1.25,
+      "N": 100,
+      "number": 1.3408255697514642,
+      "energy": 2.4128740987037163
+    },
+    {
+      "p": 1.25,
+      "N": 1000,
+      "number": 1.3414661912046497,
+      "energy": 2.549145602917575
+    },
+    {
+      "p": 1.25,
+      "N": 10000,
+      "number": 1.3414865906342486,
+      "energy": 2.5923758486729884
+    },
+    {
+      "p": 1.25,
+      "N": 100000,
+      "number": 1.3414872361692243,
+      "energy": 2.6060508091765002
+    },
+    {
+      "p": 2,
+      "N": 10,
+      "number": 1.0820365834937566,
+      "energy": 1.197531985674193
+    },
+    {
+      "p": 2,
+      "N": 100,
+      "number": 1.0823229053444732,
+      "energy": 1.2020074006596775
+    },
+    {
+      "p": 2,
+      "N": 1000,
+      "number": 1.0823232333783048,
+      "energy": 1.2020564036593444
+    },
+    {
+      "p": 2,
+      "N": 10000,
+      "number": 1.082323233710805,
+      "energy": 1.2020568981600945
+    },
+    {
+      "p": 2,
+      "N": 100000,
+      "number": 1.082323233711138,
+      "energy": 1.2020569031095947
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+group,algorithm,tests,passed,status,failures
+Sorting,Bubble Sort,12,12,direct,0
+Sorting,Selection Sort,12,12,direct,0
+Sorting,Insertion Sort,12,12,direct,0
+Sorting,Merge Sort,12,12,direct,0
+Sorting,Quick Sort,12,12,direct,0
+Sorting,Heap Sort,12,12,direct,0
+Sorting,Radix Sort,12,12,direct,0
+Sorting,Counting Sort,12,12,direct,0
+Sorting,Bucket Sort,12,12,direct,0
+Sorting,TimSort,12,12,direct,0
+Sorting,Shell Sort,12,12,direct,0
+Sorting,Cocktail Shaker Sort,12,12,direct,0
+Search,Linear Search,24,24,direct,0
+Search,Binary Search,24,24,direct,0
+Search,Jump Search,24,24,direct,0
+Search,Interpolation Search,24,24,direct,0
+Search,Exponential Search,24,24,direct,0
+Search,Ternary Search,24,24,direct,0
+Search,Fibonacci Search,24,24,direct,0
+Graph,BFS,6,6,direct,0
+Graph,DFS,6,6,direct,0
+Graph,Dijkstra,6,6,direct,0
+Graph,A*,6,6,direct,0
+Graph,Bellman-Ford,6,6,direct,0
+Graph,Floyd-Warshall,6,6,direct,0
+Graph,Kruskal,6,6,direct,0
+Graph,Prim,6,6,direct,0
+Graph,Boruvka,6,6,direct,0
+Graph,Tarjan,6,6,direct,0
+Graph,Kosaraju,6,6,direct,0
+Graph,Kahn,6,6,direct,0
+Graph,Ford-Fulkerson,6,6,baseline,0
+Graph,Edmonds-Karp,6,6,direct,0
+Graph,Dinic,6,6,direct,0
+Graph,PageRank,6,6,direct,0
+DP,Knapsack,12,12,direct,0
+DP,LCS,12,12,direct,0
+DP,LIS,12,12,direct,0
+DP,Levenshtein,12,12,direct,0
+DP,Matrix Chain,12,12,direct,0
+DP,Viterbi,12,12,direct,0
+DP,CYK,12,12,baseline,0
+String,KMP,12,12,direct,0
+String,Rabin-Karp,12,12,direct,0
+String,Boyer-Moore,12,12,direct,0
+String,Z,12,12,direct,0
+String,Aho-Corasick,12,12,direct,0
+String,Manacher,12,12,direct,0
+String,Suffix Array / Suffix Tree (Ukkonen),12,12,partial,0
+Math,Euclid,12,12,direct,0
+Math,Eratosthenes,12,12,baseline,0
+Math,FFT (Cooley-Tukey),12,12,direct,0
+Math,Karatsuba,12,12,baseline,0
+Math,Strassen,12,12,baseline,0
+Math,Miller-Rabin,12,12,baseline,0
+Math,Pollard Rho,12,12,baseline,0
+Math,Monte Carlo,32,32,baseline+direct,0
+Math,Las Vegas,12,12,partial,0
+Crypto,RSA,4,4,baseline,0
+Crypto,AES,4,4,direct,0
+Crypto,DES / 3DES,4,4,partial,0
+Crypto,Diffie-Hellman,4,4,partial,0
+Crypto,ECC,4,4,baseline,0
+Crypto,SHA-256 / SHA-3,4,4,direct,0
+Crypto,MD5,4,4,direct,0
+Crypto,Argon2,4,4,baseline,0
+Crypto,bcrypt,4,4,baseline,0
+Compression,Huffman,12,12,baseline,0
+Compression,LZW,12,12,baseline,0
+Compression,LZ77 / LZ78,24,24,partial,0
+Compression,DEFLATE,12,12,direct,0
+Compression,RLE,12,12,direct,0
+Compression,BWT,12,12,baseline,0
+Compression,Arithmetic Coding,12,12,direct,0
+Heuristic,GA,12,12,direct,0
+Heuristic,Simulated Annealing,12,12,direct,0
+Heuristic,ACO,8,8,partial,0
+Heuristic,PSO,12,12,direct,0
+Heuristic,Tabu Search,12,12,direct,0
+Heuristic,Hill Climbing,12,12,direct,0
+ML,"Gradient Descent (SGD, Adam)",15,15,direct+partial,0
+ML,Backpropagation,3,3,baseline,0
+ML,Linear / Logistic Regression,3,3,direct,0
+ML,SVM,3,3,direct,0
+ML,Random Forest,3,3,direct,0
+ML,XGBoost / LightGBM,3,3,direct,0
+ML,KNN,3,3,direct,0
+ML,K-Means,3,3,direct,0
+ML,DBSCAN,3,3,direct,0
+ML,Naive Bayes,3,3,direct,0
+ML,PCA,3,3,direct,0
+ML,Q-Learning,3,3,direct,0
+ML,Minimax / Alpha-Beta,3,3,direct,0
+Distributed,Paxos,12,12,partial,0
+Distributed,Raft,12,12,partial,0
+Distributed,PBFT,12,12,partial,0
+Distributed,MapReduce,12,12,direct,0
+Distributed,Chandy-Lamport,12,12,partial,0
+Distributed,Lamport Timestamps,12,12,direct,0
+Distributed,Consistent Hashing,12,12,baseline,0
+Distributed,Gossip,12,12,partial,0

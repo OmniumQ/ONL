@@ -1,0 +1,22 @@
+{
+  "table_families": 13,
+  "comparison_rows": 87,
+  "comparison_cells": 435,
+  "full_logic_rows": 16,
+  "additional_checks": 159,
+  "rows_per_table": {
+    "01_us": 7,
+    "02_kok": 8,
+    "03_log": 9,
+    "04_mod": 6,
+    "05_esitlik": 5,
+    "06_siralama": 5,
+    "07_sonsuz": 7,
+    "08_null_nan": 6,
+    "09_mantik": 6,
+    "10_kumeler": 9,
+    "11_turev_integral": 6,
+    "12_geometri": 7,
+    "13_donusum": 6
+  }
+}

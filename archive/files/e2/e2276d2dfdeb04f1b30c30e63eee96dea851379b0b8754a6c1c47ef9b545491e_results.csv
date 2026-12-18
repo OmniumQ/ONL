@@ -1,0 +1,17 @@
+test,checks,max_error,note
+AR diagonal multiplication,1875,0.0,exact integer checks
+exchange mean,75,2.220446049250313e-16,real symmetric exchange
+AR nonlinear covariance identity,75,1.3322676295501878e-15,exact identity numerical evaluation
+unitary norm,75,4.440892098500626e-16,dimensionless time
+matrix exponential comparison,25,4.2632780985489057e-14,closed form vs scipy expm
+D11 financial quadratic mean correction,20,9.020562075079397e-17,existing Riccati RHS; not market forecast
+SIM SORT jet shift,625,0.0,exact integer test; same shift each layer
+ZERO SR RAD isometry,401,2.220446049250313e-16,existing formula in each layer; xi=0 not invertible
+D3 positive support,192,0.0,"finite Boolean supports, not general SAT solver"
+D4 reported Hecke polynomial identities,8,0.0,"archived reported data, not independent LMFDB verification"
+D2 AS orthogonal tail,16,7.105427357601002e-15,three layer coefficients
+D1 D8 finite Hamiltonian synchronized reduction,27,2.112040242296287e-15,"historical toy model, not GR QFT or physical element"
+D9 Schur block synchronized reduction,12,1.5039978633715768e-13,"representative matrices, not original full D9 network"
+D6 radial polynomial synchronized RHS,18,0.0,not limit cycle certificate rerun
+D7 Fourier divergence exact,12,0.0,original helpers; synchronized layer coupling zero; no regularity proof
+D5 finite zero moment readout,64,0.0,archived ordinates; not new zeta zero verification

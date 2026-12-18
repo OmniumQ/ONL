@@ -1,0 +1,164 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array}
+\usepackage{hyperref}
+\usepackage{caption}
+\hypersetup{hidelinks,unicode=true}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.2}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\fig}[3]{\begin{center}\includegraphics[width=#3\linewidth,height=0.48\textheight,keepaspectratio]{figures/#1}\captionof{figure}{#2}\end{center}}
+\newcommand{\topic}[1]{\clearpage\section{#1}\thispagestyle{empty}}
+\begin{document}
+\renewcommand{\figurename}{Şekil}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{32mm}
+{\Huge\bfseries 0. Element — Omnium (Om)\par}
+\vspace{9mm}
+{\Large Fiziksel durum, Higgs bozonu ve karanlık sektör üzerine kuramsal araştırma\par}
+\vspace{21mm}
+{\large\bfseries Niyazi Öcal\par}
+Bağımsız Araştırmacı\par
+\vspace{4mm}
+ORCID: \href{https://orcid.org/0009-0003-6379-1479}{0009-0003-6379-1479}\par
+\url{https://github.com/OmniumQ}\par
+\url{https://fromhomosapienstohomodata.com}\par
+\vspace{16mm}
+12 Aralık 2026 • R01 • Kuramsal araştırma makalesi\par
+\end{titlepage}
+\topic{Özet}
+Bu makale, Unified Source Theory (UST) içinde geliştirilen 0. Element (Omnium, Om) önerisini bağımsız bir kuramsal fizik araştırması olarak tanımlar. Periyodik tablonun tamamını kapsayan ve klasik baryonik atomik yapı biçiminde doğrudan gözlemlenmediği varsayılan bir kök durum önerilmektedir. Öneri, atom numarası, parçacık içeriği ve gözlemlenebilir nicelikler için tarihsel sıfır koşullarını korurken, bunların ölçüm değil model tanımları olduğunu vurgular.
+
+Omnium'un uzay-zaman dokusu, karanlık sektör ve Higgs bozonuyla olası ilişkileri, farklı fiziksel ölçeklerdeki durum değişimleri ve Kaynak Element (SE) ile koşula bağlı geçiş hipotezi ele alınır. SE, sıfır olarak tanımlanmayan ayrı bir kaynak yapıdır; Omnium onun olası özel durumlarından biri olarak araştırılabilir. Higgs alanı ve bozonunun standart fizik içindeki ilişkisi korunur. Karanlık sektör tarafındaki mekanizmalar bilinmemektedir.
+
+Çalışma bir keşif ilanı veya tamamlanmış dinamik kuram değildir. Mevcut verilerle ayırt edilebilir bir bağlaşım, eylem, gözlenebilir ve yanlışlama ölçütü oluşturulması gereklidir. Tarihsel arşivler ve güncel literatür kavramsal bağlam için incelenmiş, yeni deney veya fiziksel türetim yapılmamıştır.
+\topic{Anahtar kelimeler}
+0. Element; Omnium; Kaynak Element; UST; Higgs bozonu; Higgs alanı; uzay-zaman dokusu; karanlık madde; karanlık enerji; koşula bağlı fiziksel durum; gözlemlenebilirlik; yanlışlanabilirlik.
+
+\textbf{Kapsam:} Kuramsal parçacık fiziği, kozmoloji ve fiziksel model geliştirme. Matematiksel Kaynak Sayı yalnızca tarihsel ve kavramsal bağlamda ele alınır; ayrı bir matematik araştırmasıdır.
+
+\textbf{Belge türü:} Kavramsal araştırma makalesi (ön baskı taslağı).
+\topic{Giriş}
+Standart kimyada atom numarası çekirdekteki proton sayısıyla belirlenir. IUPAC periyodik tablosu hidrojenle başlar ve 118 tanınmış elementi kapsar \cite{iupac}. Atom numarası sıfır olan, proton içermeyen bir yapı bu tanım altında yeni bir kimyasal element değildir. Omnium adlandırması bu sınırı değiştiren bir kimyasal sınıflandırma değil, madde öncesi kök duruma ilişkin bir araştırma önerisidir.
+
+Modern fizik, parçacık etkileşimlerini Standart Model; büyük ölçekli geometrik ve kütleçekimsel süreçleri genel görelilik çerçevesinde tanımlar. Karanlık madde ve karanlık enerjinin mikrofiziksel doğası açık araştırma konularıdır \cite{pdg,nasa,desi}. Bu durum Omnium'un varlığına kanıt oluşturmaz; önerinin sınanabileceği bağlamı belirler.
+
+Araştırma sorusu, mevcut gözlenebilirlerle tutarlı fakat ek fiziksel durumları temsil edebilen bir yapının tanımlanıp tanımlanamayacağıdır. Bilinen fizik yasaları, geçerli oldukları rejimlerde korunur.
+\topic{Tarihsel ve kuramsal köken}
+UST kurucu belgelerinde (özellikle Constitution v1, bölümler 1.5, 4.2--4.4) Omnium, baryonik madde öncesi bir kök durum ve uzay-zamanın kurucu altyapısıyla ilişkili bir öneri olarak ortaya çıkmıştır \cite{ust,passages}. İlk metinler Omnium, Kaynak Element ve ONL merkezi arasında örtüşen adlandırmalar kullanmıştır.
+
+9 Aralık ONL-MASTER kaydı, SE ve özel sıfır parametreli $E_0$ durumunu ayıran tarihsel Deney 8'i kaydeder \cite{master}. 12 Aralık 2026 tarihli güncel araştırma tanımı bu ayrımı açık hale getirir: Omnium 0. Element'tir; SE ise başlangıçta sıfır olmayan, koşula bağlı kaynak yapı önerisidir. Matematiksel kaynak merkezi $\Omega_0$ bir fiziksel parçacık olarak kabul edilmez.
+
+Bu makale eski UST fiziksel kabullerinin tamamını yeniden etkinleştirmez. Arşivdeki kapalı deneyler korunur; yeni araştırma sonuçları iddia edilmez.
+\topic{0. Element’in temel tanımı}
+Omnium (Om), gözlemlenebilir klasik madde biçiminde tezahür etmediği varsayılan, tarihsel olarak sıfır parametreli bir fiziksel kök durum önerisidir. Sembol $E_0$ fiziksel durum hipotezini, Om adı ise araştırma adlandırmasını belirtir. Bu nesne ne aritmetik sıfır ne de mutlak yoklukla özdeşleştirilir \cite{ust,passages}.
+
+Sıfır koşullarının anlamı niceliklere göre değişir. Proton sayısının sıfır olması atomik çekirdek yokluğu ile ilgili bir varsayımdır; gözlemlenebilir kütlenin sıfır olarak tanımlanması ise henüz ölçülmüş değişmez kütle değildir. Gözlemlenebilir uzay ve zamanın sıfır olması klasik koordinatların fiziksel olarak yok edildiğini ispatlamaz.
+
+Bir modelin fiziksel durum uzayında bu parametrelerin nasıl temsil edileceği, hangi gözlem prosedürleriyle sınanacağı ve hangi koşulların $E_0$ durumunu seçtiği açık bırakılır.
+\topic{Periyodik element tablosu ve Omnium}
+Şekil, bilinen elementleri yerlerinde bırakarak Omnium'u bütün tabloyu kapsayan bir kavramsal arka plan olarak gösterir. Bu düzen bir atom numarası sıralaması, ölçülmüş fiziksel hacim veya IUPAC sınıflandırması değildir \cite{iupac,github}.
+\fig{periodic.png}{Onaylanan özgün periyodik tablo temsili: Omnium, hipotetik kapsayıcı katman.}{0.97}
+Standart elementler proton sayısı ile ayırt edilir. Omnium'un tablonun temelinde yer alması, diğer elementlerin fiziksel olarak Omnium'dan üretildiği sonucunu tek başına vermez. Böyle bir üretim mekanizması ancak korunma yasaları ve deneysel verilerle uyumlu bir dinamik modelle değerlendirilebilir.
+\topic{Kuramsal fiziksel özellikler}
+Tarihsel sıfır parametreleri aşağıda gösterilmektedir. Bunlar fiziksel ölçüm sonucu değil, UST'nin tanımlayıcı kabulleridir \cite{ust,passages}.
+\begin{center}\begin{tabularx}{\linewidth}{X l}\toprule Nicelik & Önerilen değer\\\midrule Ad / sembol & Omnium / Om\\ Atom numarası $Z$ & 0\\ Proton, nötron, elektron sayısı & 0, 0, 0\\ Gözlemlenebilir kütle & 0\\ Elektrik yükü & 0\\ Spin & 0\\ Gözlemlenebilir uzay & 0\\ Gözlemlenebilir zaman & 0\\\bottomrule\end{tabularx}\end{center}
+Spin ve yük gibi sıfır değerleri tek başlarına ayırt edici değildir; bilinen nötr veya spin-sıfır durumlar da vardır. Sıfırın ölçüm belirsizliği içindeki bir üst sınır mı, kesin model değeri mi olduğu her nicelik için ayrı tanımlanmalıdır. Enerjiye dair yeni bir sayısal değer burada atanmaz.
+\topic{Fiziksel gerçeklik ve gözlemlenebilirlik}
+Öneriye göre Omnium mevcut algı ve ölçüm ölçeklerimizde doğrudan gözlemlenemeyebilir. Bu kabul, hiçbir fiziksel etkisinin bulunmadığı sonucunu gerektirmez. Olası etkiler, mevcut ölçümlerde ayrıştırılamayan katkılar veya deneysel duyarlılık altında kalan sinyaller olarak araştırılabilir.
+
+Bununla birlikte görünmezlik, fiziksel varlığın pozitif kanıtı değildir. Gözlenebilir bir sinyal önerilmedikçe hipotez ile Omnium içermeyen model arasında deneysel ayrım yapılamaz. Ölçüm koşulu, sistemin hazırlanması, etkileşim kanalı, dedektör yanıtı ve istatistiksel belirsizlik ayrı ayrı belirtilmelidir \cite{pdg}.
+
+Araştırma hedefi doğrudan algı iddiası yerine, nicel ve tekrarlanabilir gözlenebilirlerin tanımlanmasıdır. Henüz ölçülmüş bir Omnium sinyali yoktur.
+\topic{Uzay-zaman dokusuyla olası ilişki}
+Genel görelilikte uzay-zaman geometrisi metrik tensörle temsil edilir; standart alan kuramları bu geometriyle ilişkilendirilebilir. UST'nin tarihsel Omnium önerisi, uzay-zaman altyapısına ilişkin ek bir kök yapı araştırmasıdır \cite{ust,master}.
+
+Güncel hipotez, Omnium'un uzay-zaman dokusuyla ve karanlık sektörle ilişkili henüz tanımlanmamış bir etkileşim bölgesinde bulunabileceğini ileri sürer. Bu ifade dokunun kesin olarak Omnium'dan oluştuğunu veya katmanın ayrı bir uzaysal yüzey olduğunu kabul etmez. Bu makalede iptal edilmiş uzay-zaman görseli kullanılmamıştır.
+
+Kuramsal ilerleme için geometri, boyut, nedensellik, yerel simetriler ve varsa enerji-momentum katkısının tanımlanması gerekir. Omnium için doğrulanmış bir metrik veya eylem bulunmamaktadır.
+\topic{Karanlık madde ve karanlık enerji}
+Standart kozmolojik bağlamda karanlık madde (\%27) ve karanlık enerji (\%68) günümüz evreninin toplam kütle-enerji bütçesindeki yaklaşık paylardır \cite{nasa}. Bunlar hacim oranları değildir. Planck ölçümleri ve DESI DR2 sonuçları kozmolojik parametreleri seçilen model ve veri birleşimleri altında sınırlar \cite{planck,desi}.
+
+Omnium hipotezi bu bileşenlerin arasındaki kesin bir uzaysal sınırı değil, fiziksel ilişkileri henüz belirlenmemiş bir araştırma alanını önerir. Omnium karanlık madde veya karanlık enerjiyle özdeş değildir; ona ayrı bir kozmolojik bolluk oranı atanmaz.
+
+Karanlık sektörle olası etkileşimin doğası bilinmemektedir. Gözlemlenebilir tarafta önerilen durum koşulları bu sektöre otomatik olarak genellenmez. Yeni veriler geldikçe araştırma genişletilebilir.
+\topic{Higgs bozonuyla olası etkileşim}
+Higgs bozonu, Standart Model'deki Higgs alanının kuantum uyarımıdır. CERN'deki 2012 keşfi ve ATLAS/CMS'in sonraki ölçümleri yaklaşık 125 GeV kütleli bozonun Standart Model ile uyumunu araştırmaktadır \cite{cern,cms,pdg}. Higgs mekanizması temel parçacıkların kütleleriyle ilişkilidir; proton kütlesinin büyük bölümünü doğrudan Higgs bağlaşımıyla açıklamaz.
+
+Omnium için araştırma odağı bozon düzeyinde olası bir etkileşimdir. SE için ise alan düzeyindeki olası etkileşim ayrı bir araştırma konusudur. Bu ayrım, bozon ve alanın standart fizik içindeki bağlantısını ortadan kaldırmaz.
+
+Henüz Omnium için alan içeriği, bağlaşım sabiti, simetri dönüşümü veya bozunma kanalı tanımlanmamıştır. Standart Model'e yapılacak her ekleme ölçülmüş Higgs üretim ve bozunma oranlarıyla karşılaştırılmalıdır; mevcut Higgs sonuçları Omnium'u doğrulamaz.
+\topic{Dinamik ve koşula bağlı fiziksel davranış}
+Omnium'un fiziksel davranışının duruma ve yerel koşullara göre değişebileceği ileri sürülür. Sıfır parametreleri $E_0$ özel durumuna aittir; farklı durumlarda hangi niceliklerin değiştiği ve aynı adlandırmanın korunup korunmayacağı henüz tanımlanmamıştır.
+
+Kütle, enerji, hareket hızı, uzay-zaman geometrisi, kuantum durumları ve alan etkileşimleri eşzamanlı olarak ele alınabilir. Standart özel görelilikte değişmez kütle $m$, enerji $E$ ve momentum $p$ arasındaki bağıntı
+\[ E^2=p^2c^2+m^2c^4 \]
+şeklindedir. Hız değişimi tek başına değişmez kütlenin arttığını göstermez. Bir sistemin iç enerjisi veya parçacık içeriği değişirse farklı fiziksel durumların kütleleri farklı olabilir.
+
+Bu bağıntı Omnium'a ilişkin yeni bir dinamik yasa değildir. Fiziksel dönüşümün nasıl gerçekleştiği ayrıca belirlenmelidir.
+\topic{Kaynak Element ile ilişkisi ve ayrımı}
+SE, fiziksel özellikleri başlangıçta sıfır olarak tanımlanmayan dinamik kaynak yapı önerisidir. Uygun koşullarda SE'nin $E_0$ durumuna geçebileceği ve koşullar değiştikçe başka fiziksel durumların sıralı biçimde ortaya çıkabileceği ileri sürülür. Bu bir dönüşüm hipotezidir; atom numaralarının zorunlu olarak artacağı veya bütün elementlerin üretildiği ispatlanmış değildir.
+\fig{se.png}{SE araştırmasındaki onaylanan tampon bölge temsili. Katman kalınlıkları ölçüm değildir.}{0.92}
+Omnium'un odağı Higgs bozonu, SE'nin odağı Higgs alanıdır. ONL'deki Kaynak Sayı yaklaşımı koşula bağlı durum fikrine matematiksel benzerlik sağlar, fakat fiziksel SE veya Omnium ile özdeş değildir \cite{master,github}.
+\topic{Mikroskobik, makroskobik ve kozmolojik ölçekler}
+Araştırma tek bir kütle, enerji veya boyut aralığıyla sınırlandırılmaz. Mikroskobik süreçler küçük kütleleri, kuantum durumlarını ve yerel yüksek enerji yoğunluklarını; makroskobik süreçler bileşik sistemleri ve çevre koşullarını; kozmolojik süreçler büyük ölçekli geometriyi ve kütle-enerji dağılımını kapsar.
+
+Küçük kütle düşük enerjiyle zorunlu olarak özdeş değildir. Büyük toplam enerji de tek başına yeni bir parçacık üretildiğini göstermez. Etkileşim eşiği, yerel enerji yoğunluğu, momentum aktarımı, simetriler ve sistemin ilgili serbestlik dereceleri birlikte değerlendirilmelidir.
+
+Ölçekler arası bağlantılar, varsa, etkili kuramlar ve uygun sınır rejimleriyle açıklanmalıdır. Gözlemlenebilir taraftaki bu araştırma kapsamı karanlık sektör tarafında henüz bilinmeyen SE/Omnium davranışını belirlemez.
+\topic{Mevcut fizik teorileriyle ilişkisi}
+Standart Model, genel görelilik ve kuantum alan kuramı bu araştırmanın karşılaştırma temelidir. Örneğin genel göreliliğin standart alan denklemi
+\[G_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{8\pi G}{c^4}T_{\mu\nu}\]
+metrik geometrisini enerji-momentumla ilişkilendirir. Omnium için ek bir katkı önerilirse boyutsal tutarlılık, kovaryans ve korunma koşulları denetlenmelidir.
+
+Kuantum alan kuramında yeni bir parçacık veya alanın tanımlanabilmesi için serbestlik dereceleri, simetri özellikleri, etkileşimler ve geçerlilik ölçeği gerekir. Omnium'un sıfır gözlemlenebilir parametreleri bu gereklilikleri tek başına karşılamaz.
+
+UST'deki tarihsel GR--QFT birleştirme çalışmaları kapalıdır. Bu makale yeni bir birleştirme eylemi ileri sürmez ve önceki adayları doğrulanmış kuram olarak kullanmaz \cite{master}.
+\topic{Deneysel sınanabilirlik}
+Gelecekteki bir model için sıfır hipotezi Omnium içermeyen standart fizik, alternatif hipotez ise açık biçimde tanımlanmış Omnium etkileşimi olmalıdır. Bu iki model arasında ayırt edici gözlenebilir, parametre aralığı ve belirsizlik bütçesi önceden belirlenmelidir.
+
+Higgs ölçümleri için üretim/bozunma oranları, eksik enerji aramaları veya diğer ölçülebilir dağılımlar aday inceleme sınıfları olabilir; bunlar Omnium'a özgü öngörüler değildir. Kozmolojide CMB, BAO, kütleçekimsel merceklenme ve büyüme ölçümleri ancak model nicel bir etki öngörüyorsa kullanılabilir \cite{pdg,planck,desi}.
+
+Uyumlu sonuçlar, standart hipoteze göre anlamlı iyileşme ve bağımsız doğrulama göstermedikçe keşif sayılmaz. Bir hipotez belirli öngörülerde başarısız olursa ilgili parametre bölgesi veya model reddedilmelidir.
+\topic{Açık problemler ve bilimsel sınırlamalar}
+Araştırmanın başlıca eksikleri şunlardır: fiziksel durum uzayının tanımı; $E_0$ için operasyonel sıfır koşulları; SE--Omnium geçiş yasası; Higgs bozonuyla bağlaşım; enerji-momentum ve yük korunumu; karanlık sektörle ilişkiler; ayırt edici gözlenebilirler ve hata sınırları.
+
+Omnium'un atom numarası sıfır olması yeni kimyasal element statüsü kazandırmaz. Hiçbir sayısal değer deneysel olarak ölçülmüş değildir. Görseller fiziksel geometrinin doğrulanmış temsilleri değil, araştırma kavramlarını açıklayan çizimlerdir.
+
+Tarihsel kaynaklar yazarın araştırma kayıtlarıdır; bağımsız hakemli doğrulama yerine geçmez. Dış literatür yalnızca yerleşik bilimsel bağlamı ve karşılaştırma gerekliliklerini destekler.
+\topic{Gelecekteki araştırmalar}
+İlk aşamada Omnium ve SE için birbirinden ayrı fakat ilişkilendirilebilir durum tanımları oluşturulmalıdır. Ardından bir dönüşüm mekanizmasının hangi fiziksel koşullarda izinli olduğu, hangi korunma yasalarına tabi olduğu ve hangi ölçülebilir sonuçları doğurduğu belirlenmelidir.
+
+İkinci aşamada uygun bir etkili model, mevcut Higgs ve kozmoloji verileriyle karşılaştırılabilir. Model karmaşıklığının etkisi, alternatif açıklamalar ve veri seçimi açıkça raporlanmalıdır. Karanlık sektör tarafına ilişkin bilinmeyenler yeni sonuçlar doğrultusunda ele alınmalı, gözlemlenebilir taraftan zorunlu genelleme yapılmamalıdır.
+
+Bu araştırma planı yeni bir deneyin başlatıldığı anlamına gelmez. Kapalı çalışmalar ancak açık yeni araştırma talimatı ile yeniden ele alınacaktır.
+\topic{Sonuç}
+Omnium, periyodik tablonun tamamını kapsayan kavramsal bir temsil ve sıfır parametreli fiziksel kök durum hipotezi olarak tanımlanmıştır. Kaynak Element sıfır olarak tanımlanmayan ayrı bir yapı olup uygun koşullarda Omnium durumuyla ilişkili olabilir. Higgs bozonu ve Higgs alanı araştırma odakları birbirinden ayrılmıştır.
+
+Karanlık sektörle etkileşim, ölçekler arası dinamikler ve doğrudan gözlemlenememe açık araştırma problemleridir. Mevcut bilimsel sonuçlar önerinin fiziksel varlığını kanıtlamaz. Bir sonraki bilimsel gereklilik, açık tanımlar, tutarlı dinamikler ve yanlışlanabilir nicel öngörülerdir.
+
+Bu çalışma özgün araştırma önerisini sistematik biçimde belgeler; herhangi bir kimyasal element keşfi, GR--QFT birleşimi veya deneysel doğrulama iddia etmez.
+\clearpage
+\renewcommand{\refname}{Kaynakça}
+\begin{thebibliography}{99}
+\small
+\bibitem{iupac} IUPAC. Periodic Table of Elements. Resmî kaynak. \url{https://iupac.org/what-we-do/periodic-table-of-elements/}.
+\bibitem{pdg} Particle Data Group. Review of Particle Physics. 2026. Int. J. Mod. Phys. A 41, 2630011. \url{https://pdg.lbl.gov/2026/}.
+\bibitem{nasa} NASA Science. Building Blocks of the Universe. Günümüz kütle-enerji bileşiminin yaklaşık değerleri. \url{https://science.nasa.gov/universe/overview/building-blocks/}.
+\bibitem{desi} DESI Collaboration. DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints. 2025. Phys. Rev. D 112, 083515. \url{https://doi.org/10.1103/tr6y-kpc6}.
+\bibitem{ust} Niyazi Öcal. UST Constitution v1; UST.pdf. 2026. Tarihsel iç belgeler, bölümler 1.5, 4.2--4.4 ve UST.pdf bölüm 1.1; kaynak pasajları üzerinden incelenmiştir.
+\bibitem{passages} Niyazi Öcal. ONL OMNIUM KAYNAK PASAJLARI. 2026. 2 Aralık tarihli iç kaynak derlemesi, Omnium ve Element Zero.
+\bibitem{master} Niyazi Öcal. ONL MASTER YENI SOHBET TALIMATI, MASTER-HANDOFF-20261209-R01. 2026. 9 Aralık tarihli iç araştırma arşivi; bölümler 3, 5--7.
+\bibitem{github} Niyazi Öcal. OmniumQ: Research repositories. 2026. Yazarın araştırma deposu; bağımsız doğrulama değildir. \url{https://github.com/OmniumQ}.
+\bibitem{planck} Planck Collaboration. Planck 2018 results. VI. Cosmological parameters. 2020. Astron. Astrophys. 641, A6. \url{https://doi.org/10.1051/0004-6361/201833910}.
+\bibitem{cern} CERN. The Higgs boson. Standart fizik bağlamı. \url{https://home.cern/science/physics/higgs-boson}.
+\bibitem{cms} CMS Collaboration. A portrait of the Higgs boson by the CMS experiment ten years after the discovery. 2022. Nature 607, 60--68. \url{https://doi.org/10.1038/s41586-022-04892-x}.
+\end{thebibliography}
+\end{document}

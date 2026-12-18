@@ -1,0 +1,4 @@
+model,full_atoms,exhaustive_slice_atoms,triples,classical_law_checks,source_law_checks,full_random_law_checks,full_random_operation_checks,feedback_checks,elapsed_s
+ONL,6,6,262144,4194304,4194304,32000,8000,12000,4.066
+OMNL,18,6,262144,4194304,4194304,32000,8000,12000,11.259
+OONL,18,6,262144,4194304,4194304,32000,8000,12000,10.67

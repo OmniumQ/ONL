@@ -1,0 +1,83 @@
+{
+  "Maxwell_pure_gauge_F": "Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])",
+  "Clifford_anticommutators_pass": true,
+  "FLRW_continuity_residual": "0",
+  "QFT_phi4_RG": [
+    {
+      "mu_over_mu0": 1,
+      "lambda_1loop": 0.1
+    },
+    {
+      "mu_over_mu0": 10,
+      "lambda_1loop": 0.10043936064679611
+    },
+    {
+      "mu_over_mu0": 100,
+      "lambda_1loop": 0.10088259908664794
+    },
+    {
+      "mu_over_mu0": 1000,
+      "lambda_1loop": 0.1013297668851634
+    },
+    {
+      "mu_over_mu0": 1000000.0,
+      "lambda_1loop": 0.1026953759876411
+    }
+  ],
+  "bilinear_portal": [
+    {
+      "offdiag_mass2": 0,
+      "eigenvalues": [
+        1.0,
+        4.0
+      ],
+      "stable_positive": true
+    },
+    {
+      "offdiag_mass2": 0.1,
+      "eigenvalues": [
+        0.9966703621627091,
+        4.003329637837291
+      ],
+      "stable_positive": true
+    },
+    {
+      "offdiag_mass2": 0.5,
+      "eigenvalues": [
+        0.9188611699158102,
+        4.08113883008419
+      ],
+      "stable_positive": true
+    },
+    {
+      "offdiag_mass2": 1.0,
+      "eigenvalues": [
+        0.6972243622680053,
+        4.302775637731995
+      ],
+      "stable_positive": true
+    },
+    {
+      "offdiag_mass2": 2.0,
+      "eigenvalues": [
+        0.0,
+        5.0
+      ],
+      "stable_positive": false
+    },
+    {
+      "offdiag_mass2": 2.1,
+      "eigenvalues": [
+        -0.08069758011278816,
+        5.080697580112789
+      ],
+      "stable_positive": false
+    }
+  ],
+  "Schur_inverse_expansion": "-g**2*p2**2/M**6 - g**2/M**2 + p2*(1 + g**2/M**4) + m**2 + O(p2**3)",
+  "nonminimal_Einstein_frame_Z": "(6*phi**2*xi**2 - phi**2*xi + 1)/(phi**2*xi - 1)**2",
+  "F_and_Z_phi_sqrt_Nb_xi_8_51": {
+    "F": 0.9006203387949689,
+    "Z": 1.2256605941338072
+  }
+}

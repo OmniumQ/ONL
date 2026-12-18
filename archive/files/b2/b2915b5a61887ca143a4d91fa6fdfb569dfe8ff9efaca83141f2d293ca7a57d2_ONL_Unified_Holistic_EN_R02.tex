@@ -1,0 +1,188 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=21mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array,graphicx,xcolor,tikz,caption}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage[normalem]{ulem}
+\newcommand{\keypoint}[1]{{\bfseries\uline{#1}}}
+\definecolor{sourcegold}{RGB}{217,119,6}
+\definecolor{lineblue}{RGB}{37,99,235}
+\definecolor{lineink}{RGB}{51,65,85}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus 0.5pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.32}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false,hypcap=false}
+\pagestyle{empty}
+\raggedbottom
+\newcommand{\plainline}[1]{\begin{tikzpicture}[x=1cm,y=1cm,>=stealth]
+\draw[<->,lineink,line width=.65pt] (0,0)--(14.7,0);
+#1
+\end{tikzpicture}}
+\newcommand{\onlLine}{\plainline{\foreach \x/\lab in {2/-2,3.8/-1,5.6/-0,9.1/+0,10.9/+1,12.7/+2}{\fill[lineink] (\x,0) circle(1.5pt);\node[above=4pt] at (\x,0){$\lab$};}\node[draw=sourcegold,rounded corners=2pt,fill=sourcegold!10,inner sep=4pt,text=sourcegold] at (7.35,0){$\boldsymbol{\Omega}_0$};\node at (.8,.35){$\cdots$};\node at (13.9,.35){$\cdots$};}}
+\newcommand{\stdLine}{\plainline{\foreach \x/\lab in {2/-2,4.675/-1,7.35/0,10.025/+1,12.7/+2}{\fill[lineink] (\x,0) circle(1.5pt);\node[above=4pt] at (\x,0){$\lab$};}\node at (.8,.35){$\cdots$};\node at (13.9,.35){$\cdots$};}}
+\newcommand{\omnlFallback}{\plainline{\foreach \x/\lab in {2/-2^-,3.8/-1^-,5.6/-0^-,9.1/+0^+,10.9/+1^+,12.7/+2^+}{\fill[lineink] (\x,0) circle(1.5pt);\node[above=4pt] at (\x,0){$\lab$};}\node[draw=sourcegold,rounded corners=2pt,fill=sourcegold!10,inner sep=5pt,text=sourcegold] at (7.35,0){$\boldsymbol{\Omega}_0$};\node at (.8,.35){$\cdots$};\node at (13.9,.35){$\cdots$};}}
+\newcommand{\oonlFallback}{\plainline{\foreach \x/\lab in {2/-2,3.78/-1,5.56/-0,9.14/+0,10.92/+1,12.7/+2}{\shade[ball color=lineblue!85] (\x,0) circle(.58);\draw[white,opacity=.65] (\x,0) ellipse(.58 and .20);\draw[white,opacity=.65] (\x,0) ellipse(.22 and .58);\node[white,font=\small\bfseries] at (\x,0){$\lab$};\node[white,font=\scriptsize] at (\x-.24,.31){$-$};\node[white,font=\scriptsize] at (\x+.24,.31){$+$};}\shade[ball color=sourcegold] (7.35,0) circle(.65);\draw[white,opacity=.65] (7.35,0) ellipse(.65 and .23);\draw[white,opacity=.65] (7.35,0) ellipse(.25 and .65);\node[white,font=\bfseries] at (7.35,0){$\Omega_0$};\node[white,font=\scriptsize] at (7.10,.34){$-$};\node[white,font=\scriptsize] at (7.60,.34){$+$};\node at (.8,.35){$\cdots$};\node at (13.9,.35){$\cdots$};}}
+\newcommand{\archline}[2]{\IfFileExists{#1}{\includegraphics[width=\linewidth]{#1}}{\resizebox{\linewidth}{!}{#2}}}
+
+\hypersetup{pdftitle={Unified and Holistic Updating of Scientific Thought and Computational Paradigms: The Source Number, the ONL Family, and Quantum Thinking},pdfauthor={Niyazi ÖCAL}}
+\begin{document}
+\renewcommand{\figurename}{Figure}
+\renewcommand{\tablename}{Table}
+\begin{center}{\LARGE\bfseries Unified and Holistic Updating of Scientific Thought and Computational Paradigms: The Source Number, the ONL Family, and Quantum Thinking\par}\vspace{12pt}{\large Niyazi ÖCAL\par}\vspace{3pt}Computer Programmer and Independent Researcher\par ORCID: 0009-0003-6379-1479\par 9 December 2026 --- Ankara, Türkiye\end{center}\vspace{5pt}
+
+This paper continues the earlier investigation introducing the Source Number, the Omnium Number Line (ONL), and Omnium [1]. That study asked how far mathematics and physics might advance through a new number line and new mathematical representations without discarding established scientific knowledge. The present subject is the more general idea underlying that question: can scientific thought, mathematical representation, physical modelling, and computational technologies be updated in a unified and holistic manner, so that each can change the others? ONL, the Omnium Master Number Line (OMNL), the Omnium Omega Number Line (OONL), and the ONL Unified Computational Model (ONL-UCM) are complementary realizations of this research. The paper claims neither a discovery of new laws of nature nor a proof of general computational superiority; it describes the foundational idea, computable examples, limitations, and development method of the ongoing investigation.
+
+Scientific and technological progress is not merely an accumulation of knowledge. The objects used to define a problem, the relations taken as fundamental, the information retained during operations, and the computational tools available jointly determine which results can be reached. Mathematics shapes the representation of physical systems; physical problems generate mathematical questions; computing technologies alter the scale and resolution of systems that can be investigated. These relations do not form a one-way developmental sequence. Scientific thought and its instruments continually interact. Yet the emergence of new instruments does not automatically update every foundational assumption used in their application. The possibilities offered by the age of quantum computing provide a reason to reconsider the researcher's habits of thought and representation as well.
+
+The terms \emph{Holistic} and \emph{Unified} are used here in the methodological language of the investigation. Holistic denotes an approach already present in established science: considering parts together with their relations as a whole. Unified expresses the foundational emphasis of the ONL family: mathematical objects, internal states, resource selection, geometry, scale, physical models, and computational mechanisms influence one another's dynamics within a common operational structure. By design, the ONL family aims to incorporate both approaches; the proposed methodology is therefore called \keypoint{Unified + Holistic}. This usage does not claim that all unified scientific approaches throughout history are unique to ONL. Its emphasis is on representing wholeness not only in observation and interpretation, but also in the operation of a shared computational structure. \keypoint{A variable or mechanism may be defined separately for analytical purposes; such separation need not imply independence in the actual behaviour of the system.}
+
+One of the fundamental questions to be asked is why humanity continually develops its scientific and technological capacity without necessarily updating the mental and mathematical paradigms behind that capacity to the same extent.
+
+The human mind is not independent of the educational system in which it develops, accumulated historical scientific knowledge, mathematical representations, or accepted methods of thought. When confronted with a new scientific problem, we generally seek a solution using our existing intellectual tools. This is an important part of scientific progress; however, it may lead us to overlook the possibility that the representations and ways of thinking we use also contribute to the formulation of the research problem itself.
+
+Perhaps one reason for the impasses encountered today in certain areas of mathematics, physics, and computational science is that \keypoint{we have approached problems for a long time from the same intellectual reference point and paradigmatic perspective.} Continually seeking new solutions under the same foundational assumptions may leave us within existing boundaries in some problems, regardless of how much our computational capacity improves.
+
+We may therefore need to change not only our methods of solution but also \keypoint{our perspective on the problems themselves.} The fact that a problem remains unsolved within an established paradigm does not mean that it cannot be reformulated within a different mathematical and intellectual paradigm.
+
+This situation also relates to intellectual and scientific differences between generations. Each generation is shaped by the scientific knowledge, technological capabilities, educational system, and intellectual paradigms of the period in which it grows up. The way one generation evaluates scientific reality need not correspond to the technological and scientific reality encountered by the next.
+
+It is understandable that earlier generations remain attached to paradigms they have adopted and developed over many years and within which they have achieved scientific success. \keypoint{Under some conditions, however, this attachment may create intellectual and institutional resistance to the consideration of alternative ways of thinking and new mathematical approaches.}
+
+Such resistance is not unique to older individuals. Younger generations can inherit the intellectual assumptions of earlier generations through existing educational systems and remain within the same paradigmatic boundaries despite using new technologies. \keypoint{Generational change alone therefore does not guarantee a change in intellectual paradigm.}
+
+Updating scientific thought should not mean rejecting the knowledge and experience of earlier generations. On the contrary, combining scientific knowledge accumulated across generations with the technological capabilities and alternative ways of thinking of newer generations may support more comprehensive scientific development.
+
+Contemporary technologies provide much broader computational possibilities than those available in earlier periods. \keypoint{Yet growth in computational capacity and development of intellectual paradigms need not occur synchronously.} Developing quantum computers does not mean that human thought automatically evolves to encompass the multiple states and dynamic relationships of quantum systems.
+
+As humanity develops quantum technologies, it should also question the extent to which the intellectual paradigms used to develop and evaluate them have been updated. Using new technologies under older intellectual assumptions may leave some of their potential mathematical and scientific opportunities insufficiently explored.
+
+More powerful computers, more advanced algorithms, and greater computational capacity may not, by themselves, be sufficient to extend the boundaries of scientific thought. As we update our computational tools, we must also reconsider which problems we address with them, \keypoint{under which mathematical assumptions, and from which perspective.}
+
+Perhaps what needs to be reconsidered is not merely mathematical problems, physical equations, or technological limitations, but \keypoint{the intellectual and mathematical frame of reference from which we view them all.}
+
+This is one of the reasons for the emergence of ONL and the ONL family. The aim is not merely to develop a new computational method within the established scientific paradigm, but \keypoint{to make the intellectual assumptions underlying computation a dynamic component of the investigation itself.}
+
+\keypoint{The Unified + Holistic approach is therefore more than a form of mathematical organization.} It is a unified research perspective in which scientific thought, mathematics, physics, technology, scientific knowledge accumulated across generations, and the researcher's own intellectual paradigm can update one another.
+
+Under ordinary circumstances, the development, understanding, and adoption of a new mathematical paradigm may take decades or even centuries. Applying reverse engineering to contemporary scientific and technological knowledge, examining established knowledge and new foundational ideas in relation to one another, and using computational capabilities may accelerate this process.
+
+Rather than simply waiting for generations to change, humanity should investigate how the intellectual and mathematical paradigms transmitted across generations can be \keypoint{deliberately updated to support scientific development.}
+
+It is not possible to assert that all scientific impasses originate in the established intellectual paradigm. However, without investigating the possible role of our paradigmatic perspective in these impasses, we must question whether attempting to advance solely by improving existing methods is sufficient.
+
+\keypoint{Humanity may not necessarily need a scientific revolution.} Yet it should seriously consider whether an intellectual, mathematical, and computational paradigm update is needed to take its existing scientific and technological capabilities further.
+
+As a researcher, I situate myself within the tension between the established scientific paradigm and the paradigm I am attempting to develop. On the one hand, I use contemporary mathematical language, education, and technologies; on the other, I question the assumptions under which they developed and the alternative representations they might constrain. For me, this is not a completed transformation of thought, but the investigation itself. There is no necessary contradiction between drawing on established knowledge and reconsidering its foundational assumptions. When the tools of an existing mode of thought are used to investigate the possibilities of a new one, the researcher's own mental paradigm also changes. The development of ONL cannot therefore be reduced to the production of formulas independently of the researcher. The selection of research problems, definition of concepts, and interpretation of results belong to the same updating process.
+
+\keypoint{Quantum thinking in this paper is not a claim that the brain physically operates like a quantum computer.} It denotes a problem-solving approach that considers multiple possibilities, internal states, linear and nonlinear relations, directions, scales, and geometries together with their interdependencies. Rather than investigating a problem through only one representation, the representation itself may change with the conditions of the problem. Classical and quantum computation, deterministic and probabilistic methods, and finite- and infinite-dimensional representations need not be treated as mutually exclusive choices in advance. The conditions under which they can be used together are investigated. The relation of this approach to concepts such as superposition, entanglement, or measurement in quantum mechanics should first be understood methodologically, not as a physical equivalence. Physical equivalences require explicit mathematical models and experimental results.
+
+One of the basic questions motivating ONL is whether a scalar result and the mathematical state producing it are the same thing. Zero is indispensable in established mathematics. It plays different roles as an additive identity, a coordinate origin, a limiting value, a zero eigenvalue of an operator, or a measurement outcome. These roles do not all constitute the same mathematical problem. Nevertheless, when a computation retains only a scalar value, internal information that might be needed in the next operation can be lost. The zero barrier investigated by ONL concerns the extent to which such information loss and singular operational conditions can be addressed through source-centred representations. An object with a zero projection need not be the algebraic zero object:
+\[
+\pi_\chi(A)=0_K,\qquad A\ne 0_{\mathcal A}.
+\]
+This distinction seeks neither to eliminate zero nor to define the inverse of the true algebraic zero. It seeks to identify the type of zero encountered in a computation and the information still available. It has not been shown that every problem involving limits, differential equations, loss of rank, a zero determinant, or physical singularities can be resolved in this way. Their relationships can, however, be investigated within a new computational approach.
+
+\keypoint{The Source Number is neither a particular finite number nor a new name for classical zero.} The foundational proposal is that of a source encompassing infinite families of numbers. The relevant number type, internal state, algebra, and representation can be selected according to computational conditions. This does not mean that an uncomputable value can be obtained at no computational cost. Source capacity is not identical to the computational resources that can actually be used. The mathematical law, access cost, and error conditions governing selection from a finite or infinite source family must be specified. ONL has one common source centre, $\Omega_0$. The labels $-0$ and $+0$ are directional internal states of that centre, not separate physical or geometrical centres. The notation $\mathsf{0}_{\Omega}[\chi;\Psi]$ for source zero, adopted in the archive, identifies the condition and the retained internal state [2]. The source centre itself is not identical to every algebraic element represented by this notation.
+
+\begin{center}\begin{minipage}{\linewidth}
+\small\textbf{OONL}\par\noindent\archline{figures/oonl_number_line.png}{\oonlFallback}\par\vspace{4pt}
+\textbf{OMNL}\par\noindent\archline{figures/omnl_number_line.png}{\omnlFallback}\par\vspace{4pt}
+\textbf{ONL}\par\vspace{5pt}\noindent\resizebox{\linewidth}{!}{\onlLine}\par\vspace{6pt}
+\textbf{Standard number line}\par\vspace{5pt}\noindent\resizebox{\linewidth}{!}{\stdLine}
+\captionof{figure}{ONL family representations. Archived OMNL and OONL drawings; ONL and the standard number line in the same visual notation. Direction labels are not separate source centres.}\end{minipage}\end{center}
+
+The number lines in Figure 1 illustrate the development of the investigation. ONL incorporates source and directional information into numerical representation. OMNL introduces the idea of top-down computational priority together with bottom-up feedback. OONL proposes a dynamic internal-state geometry for every number, including the Source Number. The spherical depiction indicates that a number need not be represented by only one direction or one value; it does not imply spherical physical particles, a restriction to three dimensions, or that every mathematical state is a physical qubit. These three models are not disconnected alternatives. They are related mathematical realizations of a shared source concept, intended for different conditions. Geometry, direction, angle, rank, algebraic degree, and dimension are related but are not identical quantities. The holistic approach of the ONL family requires preserving their relations in the common dynamics, not ignoring their distinctions.
+
+The four-operation results in the ONL-SIM R02 archive dated 9 December 2026 illustrate how this approach enters computation [3]. Tables 1--4 present selected common examples from the original nine-label dataset. The column labels $2$, $3$, and $\Omega_0$ have the same scalar projections across rows but do not denote identical algebraic objects. They are represented by $2,3,0$ in standard algebra; $2I+Z,3I+X,0$ in the quantum algebra comparison; $2+E,3+E,E$ in the ONL and OMNL examples; and $2I+Z,3I+X,Y$ in OONL. The selected conditions are $E^2=0$ for ONL and $E^2=1$ for OMNL. Here $X,Y,Z$ are Pauli matrices, $I$ is the identity operator, and $i$ is the imaginary unit. Scalar terms in operator rows implicitly multiply $I$. These choices do not define the entire models; they are finite algebraic representations of the source centre. Division is right multiplication by an inverse operator; it is undefined when that inverse does not exist. Results are taken from the archived symbolic arithmetic.
+
+\begin{center}\begin{minipage}{\linewidth}\small\setlength{\tabcolsep}{3pt}
+\captionof{table}{Addition table: selected common examples from the R02 archive.}
+\begin{tabularx}{\linewidth}{@{}l*{4}{>{\centering\arraybackslash}X}@{}}\toprule
+System & $2+3$ & $2+\Omega_0$ & $\Omega_0+2$ & $\Omega_0+\Omega_0$\\
+\midrule
+Standard & $5$ & $2$ & $2$ & $0$\\
+Quantum & $X + Z + 5$ & $Z + 2$ & $Z + 2$ & $0$\\
+ONL & $2 E + 5$ & $2 \left(E + 1\right)$ & $2 \left(E + 1\right)$ & $2 E$\\
+OMNL & $2 E + 5$ & $2 \left(E + 1\right)$ & $2 \left(E + 1\right)$ & $2 E$\\
+OONL & $X + Z + 5$ & $Y + Z + 2$ & $Y + Z + 2$ & $2 Y$\\
+\bottomrule\end{tabularx}\end{minipage}\end{center}
+\begin{center}\begin{minipage}{\linewidth}\small\setlength{\tabcolsep}{3pt}
+\captionof{table}{Subtraction table: selected common examples from the R02 archive.}
+\begin{tabularx}{\linewidth}{@{}l*{4}{>{\centering\arraybackslash}X}@{}}\toprule
+System & $2-3$ & $2-\Omega_0$ & $\Omega_0-2$ & $\Omega_0-\Omega_0$\\
+\midrule
+Standard & $-1$ & $2$ & $-2$ & $0$\\
+Quantum & $- X + Z - 1$ & $Z + 2$ & $- (Z + 2)$ & $0$\\
+ONL & $-1$ & $2$ & $-2$ & $0$\\
+OMNL & $-1$ & $2$ & $-2$ & $0$\\
+OONL & $- X + Z - 1$ & $- Y + Z + 2$ & $Y - Z - 2$ & $0$\\
+\bottomrule\end{tabularx}\end{minipage}\end{center}
+\begin{center}\begin{minipage}{\linewidth}\small\setlength{\tabcolsep}{3pt}
+\captionof{table}{Multiplication table: selected common examples from the R02 archive.}
+\begin{tabularx}{\linewidth}{@{}l*{4}{>{\centering\arraybackslash}X}@{}}\toprule
+System & $2\times3$ & $3\times2$ & $2\times\Omega_0$ & $\Omega_0\times\Omega_0$\\
+\midrule
+Standard & $6$ & $6$ & $0$ & $0$\\
+Quantum & $2 X + i Y + 3 Z + 6$ & $2 X - i Y + 3 Z + 6$ & $0$ & $0$\\
+ONL & $5 E + 6$ & $5 E + 6$ & $2 E$ & $0$\\
+OMNL & $5 E + 7$ & $5 E + 7$ & $2 E + 1$ & $1$\\
+OONL & $2 X + i Y + 3 Z + 6$ & $2 X - i Y + 3 Z + 6$ & $- i X + 2 Y$ & $1$\\
+\bottomrule\end{tabularx}\end{minipage}\end{center}
+\begin{center}\begin{minipage}{\linewidth}\small\setlength{\tabcolsep}{3pt}
+\captionof{table}{Division table: selected common examples from the R02 archive.}
+\begin{tabularx}{\linewidth}{@{}l*{4}{>{\centering\arraybackslash}X}@{}}\toprule
+System & $2\div3$ & $2\div\Omega_0$ & $\Omega_0\div2$ & $\Omega_0\div\Omega_0$\\
+\midrule
+Standard & $\frac{2}{3}$ & \textit{Undefined} & $0$ & \textit{Undefined}\\
+Quantum & $\frac{- 2 X - i Y + 3 Z + 6}{8}$ & \textit{Undefined} & $0$ & \textit{Undefined}\\
+ONL & $\frac{E + 6}{9}$ & \textit{Undefined} & $\frac{E}{2}$ & \textit{Undefined}\\
+OMNL & $\frac{E + 5}{8}$ & $2 E + 1$ & $\frac{2 E - 1}{3}$ & $1$\\
+OONL & $\frac{- 2 X - i Y + 3 Z + 6}{8}$ & $- i X + 2 Y$ & $\frac{- i X + 2 Y}{3}$ & $1$\\
+\bottomrule\end{tabularx}\end{minipage}\end{center}
+
+Addition and subtraction illustrate the combination or cancellation of internal states, whereas multiplication directly incorporates interactions specified by the selected algebra. For example, a source product may be nilpotent in the ONL realization, while the corresponding source product in the OMNL realization may produce the identity. In OONL, the product can depend on operand order because of the internal directions. These behaviours are established mathematical properties of dual, split-complex, and Pauli algebras. Rather than claiming them as new theorems, we investigate which structures can be activated under which conditions within a shared source-centred computation. When identical operator inputs and operation laws are used, all 324 cells of OONL and the matched standard quantum operator control agree, including undefined divisions. This agreement should not be concealed; it is a useful control of the model. Differences in the tables arise from internal representations and operation conditions, not merely from changing the label at the origin of the number line.
+
+The same initial state can produce linear, exponential, or periodic patterns under different algebraic conditions. If $E^2=0$, then $(1+E)^n=1+nE$; if $E^2=1$, then $(1+E)^n=2^{n-1}(1+E)$ for $n\geq1$. Under $E^2=-1$, powers of the generator form a four-step cycle. These are known algebraic behaviours. What matters for source mathematics is retaining the condition producing the pattern, allowing it to change when appropriate, and transmitting the effects of that change to the dynamics of the whole system. The 28 archived $9\times9$ operation tables contain 2,268 cells, 2,115 defined operations, and 153 undefined divisions. There are five main realizations and two controls. No inverse exists when source zero is represented by a nilpotent generator; certain divisions are defined when it is represented by an invertible operator. \keypoint{This does not resolve division by the true zero.} The complete tables and original data files are preserved in the source package accompanying this paper [3].
+
+Retention of zero-related source information is not limited to the four arithmetic operations. In the selected orthogonal-coordinate examples of the ONL-ZERO-R1 archive, removal of resources based only on scalar zero violated the prescribed error tolerance in 72 of 153 cases [4]. This is a result for a selected test family; it does not imply that every classical computational method would make the same error. In the SR realization, which retains complementary source information, there are examples in which information lost by a singular transformation can be preserved in an extended representation. This does not produce an inverse of the singular transformation itself. In differential mathematics, representing nonzero derivative information as an internal component despite a zero function value offers a related opportunity. The question for the ONL family is not merely how such information can be obtained in a separate calculation, but under which conditions it can be used jointly in resource selection and subsequent evolution.
+
+Information lost or misinterpreted in computation is not limited to the internal algebraic state. The origin, ordinal, index, period, number of turns, and scale can also affect results. For example, an ordinal label and the number of completed periods are not identical. Treating an ordinal as a coordinate can introduce a reference shift; using the correct conversion avoids that error. ONL-SIM R01 investigated a consistent representation of such information, with 42,635 successful exact-arithmetic checks recorded in the archive [5]. The source-centred proposal of R02 is to relate the reference and scale to the Source Number:
+\[
+ u_\Omega=\frac{x-o(\Omega_0,t)}{h(\Omega_0,t)},\qquad h(\Omega_0,t)>0.
+\]
+A zero value of this coordinate does not require all source components or physical quantities to be zero. If the reference and scale change with time, the coordinate dynamics carries these changes. Time, angle, and exponential scaling can be connected to this structure only when the appropriate model relations are specified. \keypoint{The R02 arithmetic tests used a fixed reference and scale; feedback integration of dynamic R02 into the entire UCM system has not yet been implemented.}
+
+ONL-UCM was developed so that these ideas would not remain isolated computational techniques. Source arithmetic (AR), source zero (NULL), conditional transformations (MT), complementary information recovery (SR), quantum division (QD), source ordering (SORT), adaptive selection (AS), dynamic rank (RAD), error control (X1/X2), and source referencing (SIM) are related mechanisms within a common research structure. In the current unified R01 realization, SORT influences update order, AS selects active resources, RAD controls tensor representation rank, and the error budget influences subsequent selection. The result of resource selection is passed to the next computational step [6]. The archive also makes clear that complementary SR information is stored rather than reinjected into the dynamics, and that the computation returns to a dense representation at each step. It therefore cannot be concluded that every mechanism operates universally and simultaneously. The distinction between the unified and holistic research objective and the present numerical realization must be retained.
+
+The unified UCM R01 record of 8 December contains nine scenarios, 36 solutions including references, and 1,800 time steps. Its largest finite state space has dimension 728. The recorded maximum fine-solution difference is approximately $5.15\times10^{-4}$, below the prescribed tolerance of 0.001. However, the calculated conservative theoretical upper bound is below that tolerance in none of the nine scenarios. The reported peak tensor coefficient counts in the three full models are 406, 436, and 432, compared with 728 in the dense representation. This reduction in representation does not establish a proportional reduction in actual memory consumption or runtime. In the OMNL priority experiments, small measured runtime differences with unchanged operation counts did not establish general algorithmic acceleration [7]. The 1,048,576-dimensional OONL operator evolution is also a realization of block-diagonal structure on a classical CPU, not a quantum hardware experiment [8]. Together, these records demonstrate the existence of implementable examples and identify the gaps that remain unresolved.
+
+To extend the unified approach to physics, the relationship between mathematical representation and physical realization must be established as part of the common dynamics. The existence of internal components in a state does not by itself establish physical quantum superposition. Likewise, a norm-preserving nonlinear computational equation is not by itself a new law of physical quantum evolution. The mathematical relations among measurement, probability, causality, energy, information, and observables must be considered together with physical experiments. ONL's mathematical approach is open to investigating quantum algebra, operators, dynamic geometry, noise, decoherence, error correction, and thermal load within a shared research programme. The closure status of earlier experiments in these areas is preserved; no solution of GR--QFT unification, the P--NP problem, or quantum error correction is claimed here. The aim is to understand the conditions under which new common models capable of expanding physical and computational possibilities can be developed.
+
+Another foundational aspect of the investigation is scientific and technological reverse engineering. The maturation of a completely new mathematical idea, the emergence of its applications, and its understanding by the scientific community may require long historical processes. Today, symbolic and numerical computation, artificial intelligence, high-performance computers, quantum simulators, physical quantum processors, and scientific data archives are available in ways that were not possible in earlier periods. These tools can be used to reconsider the foundational assumptions, operation laws, references, and scales through which established mathematical and physical realizations were produced. The relationships obtained can inform new realizations of the ONL family. This is not an approach that erases established scientific knowledge and starts from nothing. Established knowledge is reconsidered to accelerate the development of the new source-centred idea. At the same time, results of the new approach may lead to renewed examination of the instruments and assumptions initially used. Reverse engineering, computation, and the updating of thought are therefore parts of a shared feedback process.
+
+It is proposed that such a method could accelerate understanding and the construction of realizations in a research programme whose ordinary development might require decades or longer. This is not a measured result showing a reduction in research time. Temporal scaling is a methodological objective here. Its purpose goes beyond using existing technologies to compute faster: it enables new foundational ideas to be examined under many concrete conditions. Equations, code, and interpretations produced with the assistance of artificial intelligence cannot substitute for independent mathematical scrutiny. Original code, raw results, comparison conditions, error metrics, unsuccessful examples, and version decisions are therefore retained as part of the investigation. Rapid implementation of a computational model does not automatically establish its mathematical validity or physical accuracy. Efforts to accelerate research and the requirements of scientific validation should not be disconnected.
+
+Scientific evaluation belongs within this unified mode of thought. Judging a new mathematical approach solely by whether it conforms to the assumptions of the established paradigm can obscure the problem it is attempting to redefine. Conversely, proposing a new paradigm does not require accepting it as correct without examining its internal consistency, general operation laws, computational cost, or physical predictions. The fact that ONL, OMNL, and OONL can be realized through known algebras does not prove that their entire foundational idea is identical to those algebras. Likewise, a new ontological interpretation does not by itself prove a new mathematical theorem or an algorithmic advantage. Evaluation must preserve the relations among the approach's own assumptions, working realizations, equivalences with known mathematics, counterexamples, and physical evidence. \keypoint{The established scientific paradigm should be used to understand, test, and develop results, rather than to impose limits on new investigations in advance.}
+
+The central research objective of the ONL family is to consider source and internal state, mathematical operation conditions, geometry and time, scale, computational resources, and error control within the same development. This is more than a goal of performing additional mathematical operations. It asks which information is preserved during computation, when a mathematical representation should change, and how that change affects the rest of the system. The Source Number, ONL, OMNL, OONL, ONL-SIM, and ONL-UCM therefore belong to one research programme. Zero, infinity, differential mathematics, and computational scaling are topics through which this common perspective is investigated; no claim is made that all contemporary scientific problems can be reduced to a single cause.
+
+In conclusion, this paper proposes neither abandoning the established scientific paradigm nor accepting the new paradigm as correct in advance. It proposes that scientific thought, mathematics, physics, and technology should be able to update one another within a Unified + Holistic approach. \keypoint{A revolutionary outcome is not a prerequisite for this process.} The objective advocated by the researcher is to open computational thought, scaling, and mathematical representation to broader possibilities. Whether this becomes a genuine scientific gain will be determined by future proofs, matched comparisons, reproducible computations, and physical experiments. The ONL family is not a completed outcome of this idea but a mathematical realization under investigation. The research should remain open to the use of established scientific knowledge, development of new assumptions, preservation of negative results, and criticism and contributions from independent researchers.
+
+\medskip\hrule\medskip{\small
+Numbered sources in the text refer to the earlier manuscript and ONL-MASTER research records; [2]--[8] are not presented as independently peer-reviewed publications.
+
+[1] Öcal, N. (2026). \emph{How Far Can We Advance in Mathematics and Physics with a New Number Line and a New Element While Preserving Established Scientific Knowledge?}. Earlier research manuscript, 2 December.\par
+[2] Öcal, N. (2026). \emph{ONL-MASTER; ONL Kaynak Sıfırı Gösterim Kuralı / Source Zero Notation}. 8 December, ONL-NOT-20261208-01.\par
+[3] Öcal, N. (2026). \emph{ONL-SIM R02: Kaynak referanslı karşılaştırmalı dört işlem tabloları / Source-referenced comparative arithmetic tables}. 9 December; original CSV, JSON and calculation code.\par
+[4] Öcal, N. (2026). \emph{ONL-ZERO-R1}. 8 December; source-zero computational audit.\par
+[5] Öcal, N. (2026). \emph{ONL-SIM Dinamik R01 / Dynamic R01}. 9 December; README, exact arithmetic checks.\par
+[6] Öcal, N. (2026). \emph{ONL-UCM Bütünleşik / Unified R01}. 8 December; README, results.csv, certificate.csv.\par
+[7] Öcal, N. (2026). \emph{OMNL R01}. 8 December; priority comparison and results.\par
+[8] Öcal, N. (2026). \emph{OONL Kuantum SORT / Quantum SORT R02}. 8 December; operator and scaling example.\par
+}
+\end{document}

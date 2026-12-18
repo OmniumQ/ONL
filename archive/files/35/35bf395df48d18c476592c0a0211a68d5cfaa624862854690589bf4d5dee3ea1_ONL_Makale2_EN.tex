@@ -1,0 +1,241 @@
+% !TeX program = pdflatex
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\captionsetup{font=small,labelfont=bf}
+\graphicspath{{figures/}}
+\hypersetup{pdfauthor={Niyazi Ocal},pdftitle={ONL Arithmetic and Source-Based Ordering}}
+\begin{document}
+\begin{center}\Large\bfseries ONL Arithmetic and Source-Based Ordering: Conditional Algebra, Quantum Division, and Adaptive Computation in Infinite Dynamic Source Spaces\par\vspace{12pt}\normalsize Niyazi ÖCAL\par\normalfont Independent Researcher\par ORCID: 0009-0003-6379-1479\par 8 December 2026\end{center}
+\section*{Abstract}
+This study examines conditional arithmetic, source identity, zero-projection objects, quantum division and stable source-based ordering within ONL. Four operations and invertibility conditions in a quadratic source algebra, source fibres and complementary-channel recovery are formulated. The finite sorting model uses jets, nonlinear interactions, geometric and topological keys and quantum state labels. Prefix refinement is equivalent to complete lexicographic ordering. The archive contains 4,665 correctness tests and 72 performance scenarios; key evaluations decrease by 36.234 percent relative to the eager reference, while a cached comparator attains the same reduction. Specific tail error certificates are presented for infinite-dimensional sources. Findings are restricted to the stated mathematical models and do not claim classical division by zero or universal speed superiority.\par\textbf{Keywords:} ONL, Source Number, conditional arithmetic, quantum division, source ordering, adaptive computation, infinite dimensions.
+\clearpage
+\section{Mathematical preliminaries and notation}
+ONL is a source architecture with one geometric centre $\Omega_0$ and two directional internal states $-0,+0$ associated with that centre \cite{first,found}. The decomposition below denotes ordered observation labels, not three geometric centres. $K$ is the coefficient field, $A,B$ source objects, $\chi$ the context, $\Psi$ the state, $O$ the operation and $\pi$ the selected projection. $I$ denotes an algebraic or operator identity, $\rho$ a density matrix and $\dagger$ the adjoint. Source objects and observed values need not have the same type. Established mathematical results, their ONL realisations and candidate foundational definitions are distinguished.
+\begin{equation}\operatorname{ONL}=\mathbb R^-\cup\{-0\}\cup\{\Omega_0\}\cup\{+0\}\cup\mathbb R^+.\end{equation}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{01_architecture_en.png}\captionof{figure}{ONL archival figure: Mathematical preliminaries and notation.}\end{center}
+\clearpage
+\section{Infinite Source Number and dynamic source space}
+The Source Number is an extensible family of admissible numerical and representational types. $\mathcal T$ indexes types and $K_\tau$ denotes the corresponding carrier. Natural, integer, rational, irrational, real, complex, hypercomplex, operator and tensor representations are selected subject to their type constraints. Hilbert and Banach spaces may belong to the representation family. Geometric dimension, algebraic degree and rank are distinct. Infinite source capacity does not provide free infinite computation. The active set $S_a$ and passive set $S_p$ depend on the problem, state and error budget. \cite{found,rad}
+\begin{equation}\mathcal S=\bigsqcup_{\tau\in\mathcal T}\{\tau\}\times K_\tau,\qquad S_p=\mathcal S\setminus S_a.\end{equation}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{02_source_en.png}\captionof{figure}{ONL archival figure: Infinite Source Number and dynamic source space.}\end{center}
+\clearpage
+\section{Dimensional source representations}
+Directions in one, two and three dimensions share one source. Four- and five-dimensional representations are planar projections; the infinite-dimensional image depicts finitely many modes. These are representations of a mathematical model, not measurements of physical space. \cite{found}
+\begin{equation}z_j=\sqrt{1-r^2}\,r^j,\quad 0<r<1,\quad\|(I-P_N)z\|=r^N.\end{equation}
+\begin{center}
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_1d.png}\hfill
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_2d.png}\hfill
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_3d.png}\par
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_4d.png}\hfill
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_5d.png}\hfill
+\includegraphics[width=.30\linewidth,height=43mm,keepaspectratio]{onl_infinite.png}\par
+\captionof{figure}{Dimensional atlas: 1D, 2D, 3D, 4D, 5D and infinite dimension. Existing archival drawings.}\end{center}
+\clearpage
+\section{ONL-LAW-001: Foundational operation law}
+The candidate law defines the result together with the source, context, state and operation. The source-identity regime is a distinct operation mapping identical source operands to themselves. Its zero self-operation is zero; it does not replace the classical multiplicative inverse. The standard division regime requires $b\ne0$. Combining the two regimes as a single field operation would generally conflict with $A/A=I$; therefore the regime label must be retained. \cite{law}
+\begin{align}R&=D_{\Omega_0}(A,B,\chi,\Psi,O),\\ A\oslash_{\chi_{id}}A&=A,\\0\oslash_{\chi_{id}}0&=0,\\\Omega_0\oslash_{\chi_{id}}\Omega_0&=\Omega_0,\\a\oslash_{\chi_{class}}b&=a/b\quad(b\ne0).\end{align}
+\clearpage
+\section{ONL-AR: Basic arithmetic}
+The four operations in a quadratic source algebra over real or rational coefficients are given below. The additive zero is $(0,0)$, the multiplicative identity $(1,0)$ and the additive inverse $(-a,-b)$. Equality requires both coefficients to agree. The scalar embedding $a\mapsto aI$ preserves standard arithmetic. For $A=6+2E$, $B=3+E$, $\tau=1$, the results are $9+3E$, $3+E$, $20+12E$ and $2$, respectively. The R1 archive uses exact rational arithmetic. \cite{ar}
+\begin{align}\mathcal A_\tau&=K[E]/(E^2-\tau),\quad A=a+bE,\quad B=c+dE,\\A+B&=(a+c)+(b+d)E,\\A-B&=(a-c)+(b-d)E,\\AB&=(ac+\tau bd)+(ad+bc)E,\\AB^{-1}&=\frac{(ac-\tau bd)+(bc-ad)E}{c^2-\tau d^2},\quad c^2-\tau d^2\ne0.
+\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{04_division_en.png}\captionof{figure}{ONL-MT transported division table, $\chi=1$; a distinct realisation from the general ONL-AR inverse formula.}\end{center}
+\clearpage
+\section{ONL-AR: Invertibility and algebraic proof}
+\textbf{Theorem 1.} Let $K=\mathbb R$ or $\mathbb Q$. $B$ is invertible if and only if $c^2-\tau d^2\ne0$. The norm is multiplicative; associativity and distributivity follow from the quotient algebra. \textbf{Proof.} Conjugation $E\mapsto-E$ is an algebra automorphism. $B\bar B$ is the scalar norm. A nonzero norm gives the explicit inverse. If an inverse exists, the product of norms is one, so the norm cannot vanish. Over the reals, $\tau<0$, $\tau=0$ and $\tau>0$ yield complex, dual and split-complex types. For positive $\tau$ zero divisors exist. For example, $3+E$ is singular at $\tau=9$. \par \textbf{Context transition.} The mapping $E_\tau\mapsto sE_\eta$ is an isomorphism if $s^2\eta=\tau$, $s\ne0$. Retaining coordinates generally does not preserve products. R1 reports 16,800 product mismatches among 30,625 coordinate transitions and 12,500 isomorphic transport checks. \cite{ar}
+\begin{align}\bar B&=c-dE,\qquad \mathcal N(B)=B\bar B=c^2-\tau d^2,\\\mathcal N(AB)&=AB\overline{AB}=A\bar A B\bar B=\mathcal N(A)\mathcal N(B),\\ B^{-1}&=\bar B/\mathcal N(B).\end{align}
+\clearpage
+\section{ONL-AR: Square-zero algebra and analytic compatibility}
+\textbf{Definition.} Let $K$ be a field and $W$ a $K$-vector space. Define componentwise addition and multiplication $(a,u)(b,v)=(ab,av+bu)$ on $K\oplus W$. Products of internal components vanish. This generalises the single-generator model $E^2=0$ to a vector space. Set $\pi(a,u)=a$, $\iota(a)=(a,0)$.
+\par\textbf{Compatibility theorem.} This algebra is associative, commutative and unital; $\pi\iota=\mathrm{id}$ and $\pi$ is an algebra homomorphism. For $a\ne0$ the inverse is $(a^{-1},-a^{-2}u)$. With a valid analytic Taylor expansion, $F_{\mathrm{ONL}}(a,u)=(f(a),f'(a)u)$.
+\par\textbf{Proof.} A triple product gives $(abc,ab w+ac v+bc u)$ under either parenthesisation. The identity $(1,0)$ and the inverse are verified by multiplication. Because $u^2=0$, second and higher internal terms vanish in the Taylor expansion. Selecting the first component yields the following identity. This proof applies only to the specified algebraic and analytic realisations. \cite{found}
+\begin{equation}\boxed{\pi\circ F_{\mathrm{ONL}}=F_{\mathrm{std}}\circ\pi.}\end{equation}
+\clearpage
+\section{ONL-MT: Dynamic multiplication}
+At fixed $\chi$, define the coordinate transport $T_\chi(a)=a+\chi$. Addition, subtraction, multiplication and division are transported through this map. Additive zero is $-\chi$ and multiplicative identity is $1-\chi$. \textbf{Proposition and proof.} $T_\chi$ is bijective and maps each transported operation to the corresponding classical operation; hence it defines an algebra isomorphism at fixed context. For changing contexts use $T_{\chi\to\eta}$. The archive reports 9,317 fixed triples, 55,902 mixed triples and 46,200 mixed associativity failures, with no failures under explicit transport. \cite{law}
+\begin{align}a\oplus_\chi b&=a+b+\chi,\\a\ominus_\chi b&=a-b-\chi,\\a\otimes_\chi b&=(a+\chi)(b+\chi)-\chi,\\a\oslash_\chi b&=(a+\chi)/(b+\chi)-\chi,\quad b+\chi\ne0,\\T_{\chi\to\eta}(a)&=a+\chi-\eta.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{03_multiplication_en.png}\captionof{figure}{ONL archival figure: ONL-MT: Dynamic multiplication.}\end{center}
+\clearpage
+\section{ONL-NULL: Zero and source states}
+For $\pi(a+bE)=a$, nonzero sources with zero projection exist. Such sources can be invertible in the selected algebra. For $N=3E$, $\tau=2$, $N^{-1}=E/6$ and $6/N=E$, verified by $E(3E)=6I$. For $\tau=0$, nonzero $bE$ is nilpotent and not invertible. Hence not every NULL state admits an inverse. The scalar projection is additive but not multiplicative for $\tau\ne0$. When the complete source record is retained, components absent from the scalar representation are not deleted from the system. \cite{ar,null}
+\begin{align}N&\ne0,\quad\pi(N)=0,\\N^2&=b^2\tau I,\qquad N^{-1}=E/(b\tau)\quad(b\tau\ne0).\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{05_null_en.png}\captionof{figure}{ONL archival figure: ONL-NULL: Zero and source states.}\end{center}
+\clearpage
+\section{Source fibres and higher-order interactions}
+\textbf{Theorem 2.} A target $F:X\to Z$ can be computed solely through $\pi:X\to Y$ if and only if $F$ is constant on each fibre of $\pi$. \textbf{Proof.} If $F=f\circ\pi$, equal projections give equal outputs. Conversely define $f(y)=F(x)$ on $\pi(X)$ with $\pi(x)=y$. Fibre constancy makes the definition independent of the choice. This criterion determines which source information is needed. In a truncated symmetric algebra the kernel of the degree-zero projection contains higher-order terms. For example, if $\varepsilon^3=0$, then $(2\varepsilon)(3\varepsilon)=6\varepsilon^2$; a second-order interaction survives. Finite moments are not sufficient for every target. \cite{null}
+\begin{align}\pi(A)=\pi(B)&\not\Rightarrow A=B,\\\mathcal A_m(E)&=\bigoplus_{j=0}^m\operatorname{Sym}^j_K(E),\\K_r(A)&=(\pi(A),M_1(A),\ldots,M_r(A)).\end{align}
+\clearpage
+\section{ONL-QD: Quantum division and Pauli example}
+For finite-dimensional operators, right division is $AB^{-1}$ and left division $B^{-1}A$. The quotient of expectations differs from the expectation of the quotient operator. For $|+y\rangle=(1,i)^T/\sqrt2$, the Pauli $X,Z$ expectations vanish; $X^2=Z^2=I$ implies invertibility. Since $XZ=-iY$, $ZX=iY$, and $Y|+y\rangle=|+y\rangle$, the two ordered expectations are $-i,+i$. A non-Hermitian quotient is not directly a single real observable. The actual zero operator is not invertible. \cite{qd}
+\begin{align}\operatorname{QD}_\rho(A,B)&=\operatorname{Tr}(\rho AB^{-1}),\\\langle X\rangle=\langle Z\rangle&=0,\\\langle XZ^{-1}\rangle&=-i,\qquad\langle ZX^{-1}\rangle=+i.\end{align}
+\clearpage
+\section{ONL-QD: Four-dimensional conditional division}
+\textbf{Theorem 3.} Let $L>0$, $k=L+1$, $0\le\alpha\le1$. For the following $A,B,p$, both expectations vanish and the quotient expectation equals $L(2\alpha-1)$. \textbf{Proof.} $p$ is normalised and nonnegative. Each signed pair in the weighted diagonal of $B$ cancels. The diagonal of $A$ is $(-L,L/k,L/k,-L)$ and its weighted sum vanishes. The diagonal of $AB^{-1}$ is $(-L,-L,L,L)$; the first two probabilities sum to $1-\alpha$, the last two to $\alpha$. This proves the stated expectation and variance. Example: $L=6,\alpha=3/4$ yields expectation 3 and single outcomes $\pm6$. \cite{qd}
+\begin{align}B&=\operatorname{diag}(1,-1/k,1/k,-1),\quad A=I-kB^2,\\p&=\frac{(1-\alpha,k(1-\alpha),k\alpha,\alpha)}{k+1},\\Q&=AB^{-1},\qquad \langle Q\rangle=L(2\alpha-1),\\\operatorname{Var}(Q)&=L^2-L^2(2\alpha-1)^2.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{07_quantum_division_en.png}\captionof{figure}{ONL archival figure: ONL-QD: Four-dimensional conditional division.}\end{center}
+\clearpage
+\section{ONL-QD: Inverse filter and free field}
+For the contraction $K=B^{-1}/k$ and $R=(I-K^2)^{1/2}$, the block matrix below is unitary: diagonal blocks are $K^2+R^2=I$ and cross blocks vanish. Ancilla outcome zero produces the normalised inverse-filter state, not a direct quotient-expectation measurement. Success probability is $(k^2-k+1)/k^2$. The condition number increases with $k$. In a free Gaussian scalar lattice field, sign operators $N_j$ have zero expectation and satisfy $N_j^2=I$. The standard bivariate Gaussian sign correlation gives the quotient expectation below. Across 48 lattice scenarios, maximum covariance discrepancy is $1.88\times10^{-14}$ and quadrature discrepancy $5.69\times10^{-16}$. This is neither interacting QFT nor a physical QPU experiment. \cite{qd,ucm}
+\begin{align}U&=\begin{pmatrix}K&R\\R&-K\end{pmatrix},\quad U^\dagger U=I,\\N_j&=\operatorname{sgn}(\phi_j),\\\langle N_iN_j^{-1}\rangle&=\frac{2}{\pi}\arcsin\frac{C_{ij}}{\sqrt{C_{ii}C_{jj}}}.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{08_qft_en.png}\captionof{figure}{ONL archival figure: ONL-QD: Inverse filter and free field.}\end{center}
+\clearpage
+\section{ONL-QD: Analytic derivation of Gaussian field division}
+Write normalised jointly Gaussian variables as $X=U$, $Y=rU+\sqrt{1-r^2}V$, where $U,V$ are independent standard Gaussian variables and $r$ is the correlation. Isotropy of the planar angle gives a probability of opposite signs equal to $\arccos(r)/\pi$. Hence $\mathbb E[\mathrm{sgn}(X)\mathrm{sgn}(Y)]=1-2\arccos(r)/\pi=2\arcsin(r)/\pi$. Endpoint values follow by continuity.
+\begin{equation}r=\frac{C_{ij}}{\sqrt{C_{ii}C_{jj}}},\qquad \langle N_iN_j^{-1}\rangle=\frac{2}{\pi}\arcsin(r).\end{equation}
+This analytic result uses the Gaussian distribution and invertibility of the sign operator. In general interacting fields, covariance alone does not determine sign correlations. The nonzero spectral values of $N_i,N_j$ are consistent with zero field expectation. \cite{ucm}
+\clearpage
+\section{ONL-SR: Information preservation and recovery}
+\textbf{Theorem 4.} If $F$ is a contraction, then $D=(I-F^\dagger F)^{1/2}$ defines an isometry $J=(F,D)^T$. \textbf{Proof.} $J^\dagger J=F^\dagger F+D^\dagger D=I$. Thus the representation retaining both channels recovers the source by the left inverse $J^\dagger$. This remains valid when $F_\xi$ is singular. At $\xi=0$, the primary channel removes the first component while the complementary channel retains it. Inverting the primary channel alone differs from extended recovery. Complementary records incur additional storage and computational costs. \cite{rad,null}
+\begin{align}J(A)&=(\pi(A),\kappa(A)),\quad J^{-1}J(A)=A\quad\text{(injective $J$)},\\F_\xi&=-i\begin{pmatrix}0&1\\\xi&0\end{pmatrix},\quad D_\xi=\operatorname{diag}(\sqrt{1-\xi^2},0),\\J_\xi&=\begin{pmatrix}F_\xi\\D_\xi\end{pmatrix},\quad J_\xi^\dagger J_\xi=I,\quad |\xi|\le1.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{06_recovery_en.png}\captionof{figure}{ONL archival figure: ONL-SR: Information preservation and recovery.}\end{center}
+\clearpage
+\section{ONL-SIM: Source indexing}
+The source label, origin, completed step, ordinal, fractional progress, step size, period and convention are retained together. Zero-based progress and one-based ordinal differ. For a closed $N$-point grid, $h=L/(N-1)$; using $L/N$ ends at $L-L/N$. Block coverage uses $\lceil L/16\rceil$; GPS week representation uses $W=1024q+r$, $0\le r<1024$ (here $r$ is the within-period counter). The archive contains 4,097 block, 4,096 week and 1,000 grid checks, totalling 9,193 arithmetic checks. The earlier reported total 9,208 is not used. A lost period cannot generally be reconstructed without an external reference. \cite{null}
+\begin{align}\mathcal I&=(S,o,n,r,\theta,h,q,\chi),\\r&=n+1,\qquad x=o+(n+\theta)h,\quad 0\le\theta<1.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{09_indexing_en.png}\captionof{figure}{ONL archival figure: ONL-SIM: Source indexing.}\end{center}
+\clearpage
+\section{ONL-SORT: Complete source key}
+Finite input records contain two integer-coefficient polynomials $p,q$, an integer lattice vector $v$ of common dimension, one of six known pure single-qubit state labels and a source identity. The common context $t$ is fixed. Jet multiplication is truncated convolution in $\mathbb Z[\varepsilon]/(\varepsilon^3)$. The six keys are scalar value, derivative coefficients, nonlinear interaction, Euclidean and Lorentz squared norms, lexicographic minimum of the Manhattan-1 lattice connected component together with the vector, and the Pauli expectation triple. Remaining ties preserve input order. Geometry, topology and key priority are conventions of the selected model. \cite{sort}
+\begin{align}p(t)&=a+bt+ct^2,\quad J_t(p)=(p(t),p'(t),p''(t)/2),\\M_t(p,q)&=J_t(p)J_t(q)+J_t(q)^2,\\K_t(r)&=(p(t),(p'(t),c),M_t(p,q),\\&\hspace{6mm}(\|v\|^2,\|v\|^2-2v_0^2),(\ell(v),v),\mathbf b(r)).\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{10_sort_refinement_en.png}\captionof{figure}{ONL archival figure: ONL-SORT: Complete source key.}\end{center}
+\clearpage
+\section{ONL-SORT: Algorithm and correctness proof}
+\textbf{Algorithm.} Initialise one group. For each of the six keys, compute the key only in groups containing multiple records; partition into equal-value subgroups and place them in increasing key order. Leave singleton groups unchanged. Concatenate the final groups. \par\textbf{Theorem 5.} At fixed context, the algorithm returns the same stable order as the complete lexicographic key and preserves each source identity exactly once. \textbf{Proof.} Initially the empty prefix makes all records equivalent. Assume that after stage $j$ groups are equal-$j$-prefix classes. The next key partitions each class into equal-$(j+1)$-prefix classes. Earlier class order cannot change; new subclasses have the correct lexicographic order. A singleton cannot be altered by a later key. Stability within equal subclasses is retained. Induction proves the claim. \par Example: for $p_0=(0,2,0)$, $p_1=(0,-1,3)$, $t=0$, both scalars are zero, derivatives are $2,-1$, and the order is $[1,0]$. Source records remain unchanged. \cite{sort}
+\begin{equation}i\prec_t j\iff (K_t(r_i),i)<_{\rm lex}(K_t(r_j),j).\end{equation}
+\clearpage
+\section{ONL-SORT: Implementation and source-key expansion}
+In the source code each input is retained as $r=(p,q,v,s,\Omega_0)$. The label $s$ selects a Bloch vector from $(0,0,\pm1)$, $(\pm1,0,0)$, $(0,\pm1,0)$. For $x,y\in\mathbb{Z}^3$, truncated multiplication is explicitly
+\begin{equation}(x*y)_k=\sum_{i=0}^k x_i y_{k-i},\qquad k=0,1,2.\end{equation}
+Example: for $p_0=0$, $p_1=t$ at $t=0$, the scalar keys agree, whereas the jets are $(0,0,0)$ and $(0,1,0)$. To test the nonlinear key, choose $p=0$ and $q=0$ or $q=1$: jet keys coincide but $M_t$ is $(0,0,0)$ and $(1,0,0)$ respectively. Distinct sources that share a scalar class can therefore be separated by the next required key. These examples agree with the original additional.json. \cite{sort}
+\par\textbf{Original algorithm summary (Python).}
+\begin{verbatim}
+groups = [list(range(len(rows)))]
+for k in range(6):
+    next_groups = []
+    for g in groups:
+        if len(g) < 2:
+            next_groups.append(g)
+            continue
+        buckets = defaultdict(list)
+        for i in g:
+            buckets[key(i,k)].append(i)
+        next_groups.extend(buckets[x] for x in sorted(buckets))
+    groups = next_groups
+    if all(len(g) < 2 for g in groups):
+        break
+return [i for g in groups for i in g]
+\end{verbatim}
+\clearpage
+\section{ONL-SORT: Complexity and measured results}
+With fixed key count, dimension and word cost and expected constant hash access, each stage is bounded by $O(n\log n)$; group sizes sum to $n$, giving overall $O(n\log n)$ time and $O(n)$ extra space. Variable dimension and bit length need additional costs; topology may require the entire input. Context changes require reassessment. In 4,665 small correctness tests and 72 performance scenarios, results matched the complete key; 224,256 records. Eager reference: 1,345,536 key evaluations; ONL: 857,992 (36.234\% reduction). The cached short-circuit comparator also used 857,992. Median reference/ONL runtime ratios: 1.20 and 1.55; ONL was faster in 64/72 and 72/72 cases respectively. Single machine, median of three repetitions; memory not measured. For a scalar-only target ONL was slower. \cite{sort}
+\begin{equation}\sum_g |g|\log|g|\le n\log n.\end{equation}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{11_sort_activity_en.png}\captionof{figure}{ONL archival figure: ONL-SORT: Complexity and measured results.}\end{center}
+\clearpage
+\section{ONL-SORT: Detailed source activation results}
+The table separates the benchmark records into four data families. Eager key evaluation is 336,384 per family. ONL does not activate most subsequent keys for unique scalars; equal sources require all six keys. The difference depends on the data distribution. Source records are preserved; only some key calculations are omitted. \cite{sort}
+\begin{center}\begin{tabular}{lrrr}\toprule Family & Full & ONL & Reduction (\%)\\\midrule
+Unique & 336384 & 56064 & 83.33\\
+Mixed & 336384 & 164343 & 51.15\\
+NULL & 336384 & 301201 & 10.46\\
+Equal & 336384 & 336384 & 0.00\\\midrule
+Total & 1345536 & 857992 & 36.234\\\bottomrule\end{tabular}\end{center}
+\textbf{Counterexample.} When no information beyond the scalar key is required, source management incurs overhead. For 128, 1024 and 8192 records in additional.json, ONL's scalar-only sorting cost is respectively 11.60, 8.43 and 4.29 times that of standard Python sorted. The ONL-UCM-N record therefore states explicitly which source information the target requires. Not every sorting problem requires the complete source key.
+\clearpage
+\section{ONL-SORT: Quantum sorting representation}
+R6 encodes classically precomputed source ranks in a reversible four-input, five-comparator network. It uses eight data and five flag bits, simulated as a 13-qubit state vector. Keeping the flags allows the inverse network to recover the input. The archive reports 8,192 basis permutations, 256 zero-flag inputs, 1,296 pre-encoded ONL rank inputs and eight superpositions, with maximum numerical error $1.11\times10^{-15}$. This is not an end-to-end quantum sorting speedup: ranks were computed classically in advance. The comparison-sorting lower bound is not surpassed. \cite{sort,sortbound,revsort}
+
+\clearpage
+\section{ONL-AS: Adaptive source selection}
+For an orthogonal decomposition $y=\sum_i y_i$, let $P_S$ be the selected-source projector. \textbf{Proposition 6.} The squared residual norm is the sum of squared norms of discarded orthogonal components. \textbf{Proof.} $y-P_Sy=\sum_{i\notin S}y_i$ and cross inner products vanish. With equal costs, $x=(3,2,1)$ and $\epsilon=1$, retaining the first two sources suffices; one source does not. Temporal selection can use dynamic programming under a reference path and discrete error budget; pseudo-polynomial cost is not a general polynomial guarantee. \cite{found}
+\begin{align}\|y-P_Sy\|^2&=\sum_{i\notin S}\|y_i\|^2,\\S^*&=\arg\min_{S\in\mathcal A}\{C(S):\|y-P_Sy\|\le\epsilon\}.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{12_adaptive_en.png}\captionof{figure}{ONL archival figure: ONL-AS: Adaptive source selection.}\end{center}
+\clearpage
+\section{ONL-AS: Certified temporal source optimisation}
+Let $n$ finite sources, $M$ time steps, binary activations $s_{ik}$, source costs $c_{ik}$ and transition costs $\gamma_{ik}$ be given. Assume a certified additive error $r_{ik}(p,s)$, initial activation and admissible budget $B_\epsilon$. For discretisation $h>0$, set $\widehat r=\lceil r/h\rceil$, $B=\lfloor B_\epsilon/h\rfloor$. The dynamic programme below retains the minimum cost for each source's terminal state and consumed budget. The second recurrence distributes the budget among sources.
+\par\textbf{Optimality proof.} Every schedule ends in a previous schedule and one transition. The first recurrence covers all transitions; the second covers every allocation of budget. Induction establishes the minimum for the rounded budget. Upward rounding certifies the actual error bound but may exclude some feasible unrounded schedules. The $O(nMB+nB^2)$ operation count is pseudo-polynomial; bit costs require separate treatment. \cite{found}
+\begin{align}C&=\sum_{i,k}(c_{ik}s_{ik}+\gamma_{ik}|s_{ik}-s_{i,k-1}|),\\D_{i,k}(s,b)&=\min_{p\in\{0,1\}}\left[D_{i,k-1}(p,b-\widehat r_{ik}(p,s))\right.\\&\qquad\left.+c_{ik}s+\gamma_{ik}|s-p|\right],\\A_i(b)&=\min_sD_{i,M}(s,b),\\V_i(b)&=\min_{0\le q\le b}[V_{i-1}(b-q)+A_i(q)].\end{align}
+Initialise $D_{i,0}(s_{i0},0)=0$, all other states to $+\infty$; $V_0(0)=0$, invalid budgets to infinity. The result is $\min_{b\le B}V_n(b)$; if no admissible schedule exists the problem is infeasible under that budget.
+\clearpage
+\section{ONL-RAD: Dynamic rank and error control}
+In the low-rank representation $Y=USV^\dagger$, $U,V$ have orthonormal columns. The normal defect identifies directions outside the current tangent space and supplies rank expansion candidates. \textbf{Error proposition 7.} For a flow with Lipschitz constant $L$, local method error $\eta_k$ and truncation error $\delta_k$, the recurrence below holds. \textbf{Proof.} Gronwall's inequality bounds the difference between exact flows by $e^{Lh}e_k$. The triangle inequality adds method and truncation errors. R2 contains 492 records: 120 infinite-dimensional, 108 nonlinear chart, 60 stiff, 144 midpoint, 48 tensor and 12 normal-defect records. Lower error in 32/48 tensor matches and similar results in 16; no general superiority is demonstrated. \cite{rad}
+\begin{align}\dot Y&=F(t,Y),\quad N=(I-UU^\dagger)F(I-VV^\dagger),\\e_{k+1}&\le e^{Lh}e_k+\eta_k+\delta_k.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{13_rank_en.png}\captionof{figure}{ONL archival figure: ONL-RAD: Dynamic rank and error control.}\end{center}
+\clearpage
+\section{ONL-RAD: Infinite-dimensional tail certificate}
+For the infinite-dimensional diagonal heat model let $t\ge0$, $p>1/2$. \textbf{Theorem 8.} The truncation error bound below holds. \textbf{Proof.} Since $0\le1-e^{-j^2t}\le1$, the squared tail norm is bounded by $\sum_{j>N}j^{-2p}$. The integral comparison for a decreasing function gives $\int_N^\infty x^{-2p}dx=N^{1-2p}/(2p-1)$. Taking the square root completes the proof. This is an analytic certificate for a specific infinite-dimensional model, not a proof for arbitrary coupled infinite-dimensional flows or sorting infinitely many inputs. \cite{rad}
+\begin{align}u_j(t)&=j^{-p}(1-e^{-j^2t}),\\\|(I-P_N)u(t)\|&\le\frac{N^{1/2-p}}{\sqrt{2p-1}},\quad p>1/2.\end{align}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{16_infinite_en.png}\captionof{figure}{ONL-RAD R2, infinite.csv: solid line, analytic certificate; dashed line, archived tail upper bound.}\end{center}
+\clearpage
+\section{ONL-RAD: Factorised normal-defect computation}
+Let $F=LR^T$ be represented by low-rank source factors. The normal defect can be obtained as a product of two projected factors without forming the dense matrix. Thin QR and small SVD give the archived operation cost $O(nrk+nk^2+k^3)$; $n$ is matrix dimension, $r$ current rank and $k$ factor width. This is a kernel cost, excluding source creation and end-to-end timing. R2 includes 12 factor records. The approximately 180-fold kernel speedup at $n=512,k=6$ is a single run. Dense RK4+SVD may have a better median error/runtime outcome. \cite{rad}
+\begin{equation}N=((I-UU^T)L)((I-VV^T)R)^T.\end{equation}
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{14_defect_en.png}\captionof{figure}{ONL-RAD R2, defect.csv.}\end{center}
+\clearpage
+\section{Combined geometry and computation}
+Linear algebra is realised by source jets and operators; nonlinear mathematics by source products and interactions; Euclidean geometry by norms; Lorentz geometry by indefinite metrics; discrete topology by lattice connected components. For $k=(1,1,0,0)$ and $l=(1,-1,0,0)$ with signature $(-,+,+,+)$ both are null but their cross interaction is nonzero. Projective geometry concerns local coordinates and singularity representations; differential geometry concerns derivatives, moving coordinates and metrics. Hyperbolic, elliptic, spherical, Riemannian, affine, algebraic and symplectic geometries are within the research scope. They are not all implemented in ONL-SORT. A finite discrete Lorentz key does not prove physical ordering on continuous curved manifolds. \cite{found,null,sort}
+\begin{align}g(k,k)&=g(l,l)=0,\\g(ak+bl,ak+bl)&=-4ab,\\\|v\|^2&=\sum_j v_j^2,\quad g(v,v)=\|v\|^2-2v_0^2.\end{align}
+\clearpage
+\section{ONL-UCM: Unified Computational Mathematics}
+ONL-UCM combines source, arithmetic, internal state, multiplication, recovery, division, indexing, sorting, adaptive selection and rank components in one research architecture. The diagram represents architectural composition, not arithmetic addition. ONL-UCM-P retains valid mathematical results; ONL-UCM-N retains counterexamples and limitations. Dynamic feedback denotes updating source and method selection under verified conditions. A universal axiomatic theorem encompassing every module has not been established. \cite{found,ucm}
+
+\begin{center}\includegraphics[width=.94\linewidth,height=100mm,keepaspectratio]{15_feedback_en.png}\captionof{figure}{ONL archival figure: ONL-UCM: Unified Computational Mathematics.}\end{center}
+\clearpage
+\section{Analytical and computational results}
+The counts below are record types in the original reports; some overlap and must not be summed as independent experiments. R1 contains exact algebra and rational checks, R2 numerical checks of a physical model. Quantum division, source selection and sorting use separate datasets. The ONL-UCM application records 840 exact polynomial and 525 nonlinear calculations, 9,592 primes, 1,224 twin-prime pairs, 76,736 prime-context pairs and 1,344 root checks. These do not establish a new prime-distribution theorem. \cite{ar,qd,ucm,sort}
+\begin{center}\small\begin{tabular}{lr}\toprule Record / Kayıt & $n$\\\midrule AR R1 triples & 109375\\AR R1 binary pairs & 4375\\AR R1 valid / singular divisions & 3900 / 475\\AR R1 quantum pair-state records & 45927\\AR R2 basic operations & 67500\\AR R2 valid divisions & 20800\\AR R2 propagators / Lindblad & 1476 / 4428\\QD valid / singular algebra cases & 29498 / 1715\\QD exact states & 636\\SIM arithmetic checks & 9193\\SORT correctness / benchmark cases & 4665 / 72\\RAD R2 records & 492\\\bottomrule\end{tabular}\end{center}
+\clearpage
+\section{ONL-AR R2: Physical operator model}
+For the resonant single-excitation Jaynes--Cummings model with Markovian photon loss, set $u=2g/\omega_{ref}$, $v=\kappa/(2\omega_{ref})$. Pauli anticommutation $XZ+ZX=0$ gives $E^2=(u^2-v^2)I$. The four ONL-AR operations therefore apply to this effective operator. For $|+y\rangle$, $\langle E\rangle=0$. Singular values are $|u+v|,|u-v|$, so inversion fails at the critical point. The propagator follows by separating even and odd powers in the exponential series; at $\tau=0$ the sine ratio has a finite limit. Full Lindblad evolution retains loss probability in the ground state. The archive reports 36 parameter pairs, 41 times and three initial states. \cite{ar}
+\begin{align}E&=uX-ivZ,\qquad \tau=u^2-v^2,\\K(t)&=e^{-\kappa t/4}\left[\cos(\sqrt\tau\,\omega_{ref}t/2)I\right.\\&\hspace{12mm}\left.-i\frac{\sin(\sqrt\tau\,\omega_{ref}t/2)}{\sqrt\tau}E\right].\end{align}
+\clearpage
+\section{Conclusion and mathematical assessment}
+ONL arithmetic provides four operations under context labels, source representations and explicit invertibility conditions. Distinguishing source identity from classical division, invertible objects with zero projection, and complementary-channel recovery are separate mathematical results. ONL-SORT computes the complete source-key order stably and avoids activating unnecessary later keys. Selected examples yield measured gains, but a cached standard method attains the same key-evaluation reduction. Specific truncation certificates exist for infinite source spaces; general infinite-dimensional sorting and coupled systems remain open. The work integrates realisations compatible with established algebra, operator theory and algorithms; it does not prove an inverse of arithmetic zero, universal performance superiority or a new physical law. Independent academic verification and stronger comparative experiments are required.
+
+\clearpage
+\section{Reproducibility and technical appendices}
+The accompanying source directories retain original reports, CSV, JSON and Python files. For arithmetic R1 use \texttt{python check.py}; R2 uses \texttt{python verify.py}; quantum division uses \texttt{python check.py}; sorting uses \texttt{python experiment.py} and \texttt{python additional.py}. Execute each command in its respective source directory. ONL-SORT used Python 3.13.5 and NumPy 2.3.5 for experiments. Other dependencies are specified in the source reports. Closed experiments were not rerun for this article; existing results were transcribed and mathematical derivations included. Figures were taken from the existing GitHub package; source-centred diagrams are conceptual and numerical plots visualise archival data. References supply traceability through local archive identifiers.
+
+\clearpage
+\section{Technical appendix: ONL multiplication and division tables}
+At $\chi=1$, transported multiplication is $(a+1)(b+1)-1$ and transported division is $(a+1)/(b+1)-1$. The tables are direct evaluations of these equations; division by $b=-1$ is undefined because it is the transported zero. The source-identity regime is distinct from these tables.
+\begin{center}\small\begin{tabular}{r|rrrrrr}\toprule $\otimes_1$ & 0&1&2&3&4&5\\\midrule
+0 & 0 & 1 & 2 & 3 & 4 & 5\\
+1 & 1 & 3 & 5 & 7 & 9 & 11\\
+2 & 2 & 5 & 8 & 11 & 14 & 17\\
+3 & 3 & 7 & 11 & 15 & 19 & 23\\
+4 & 4 & 9 & 14 & 19 & 24 & 29\\
+5 & 5 & 11 & 17 & 23 & 29 & 35\\
+\bottomrule\end{tabular}\par\medskip\begin{tabular}{r|rrrrrr}\toprule $\oslash_1$ & -1&0&1&2&3&4\\\midrule
+0 & -- & $0$ & $-1/2$ & $-2/3$ & $-3/4$ & $-4/5$\\
+1 & -- & $1$ & $0$ & $-1/3$ & $-1/2$ & $-3/5$\\
+2 & -- & $2$ & $1/2$ & $0$ & $-1/4$ & $-2/5$\\
+3 & -- & $3$ & $1$ & $1/3$ & $0$ & $-1/5$\\
+4 & -- & $4$ & $3/2$ & $2/3$ & $1/4$ & $0$\\
+5 & -- & $5$ & $2$ & $1$ & $1/2$ & $1/5$\\
+\bottomrule\end{tabular}\end{center}
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{first} Niyazi ÖCAL. Mevcut Bilimsel Birikimi Koruyarak Yeni Bir Sayı Doğrusu ve Yeni Bir Element ile Matematik ve Fizikte Ne Kadar İleri Gidebiliriz? Zenodo, DOI: \url{https://doi.org/10.5281/zenodo.24746131}.
+\bibitem{found} N. ÖCAL. ONL research archive: \path{core/FOUNDATIONS_TR.md}; \path{theorems/PROOFS_TR.md}.
+\bibitem{law} N. ÖCAL. ONL-LAW-001 / MT. Original archive \path{ONL_LAW001_MT/README.md}, \path{results.json}.
+\bibitem{ar} N. ÖCAL. ONL-AR R1 and R2. Original archives \path{ONL_AR_R1}, \path{ONL_AR_R2}.
+\bibitem{null} N. ÖCAL. ONL-UCM source supplement. \path{ONL_UCM_KAYNAK_EKI_20261207}.
+\bibitem{qd} N. ÖCAL. Quantum source division. \path{ONL_QUANTUM_DIVISION}.
+\bibitem{sort} N. ÖCAL. ONL-SORT v1.0, R1--R8. \path{ONL_DENEY10_FINAL}, \path{onl_sort.py}, \path{benchmark.csv}, \path{results.json}.
+\bibitem{rad} N. ÖCAL. ONL-RAD R1--R2. Original archives \path{ONL_RAD_R1}, \path{ONL_RAD_R2}.
+\bibitem{ucm} N. ÖCAL. ONL-UCM application R1. \path{ONL_UCM_UYGULAMA_R1}.
+\bibitem{sortbound} OpenDSA. Sorting lower bound. \url{https://opendsa.cs.vt.edu/ODSA/Books/rutgers/21:198:335/spring-2025/01/html/SortingLowerBound.html} (reference recorded in ONL-SORT archive).
+\bibitem{revsort} Reversible comparison and sorting reference recorded in ONL-SORT archive. \url{https://www.nature.com/articles/s41534-018-0071-5}.
+\end{thebibliography}
+\end{document}

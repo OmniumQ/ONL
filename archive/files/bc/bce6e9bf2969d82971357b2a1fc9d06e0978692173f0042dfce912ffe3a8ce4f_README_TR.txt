@@ -1,0 +1,9 @@
+ONL AİLESİ — KAPSAMLI TANIM / R01 — 11 Aralık 2026
+
+PDF: 24 A4 sayfa; OMNL, OONL, ROOT-A/B/C/D, UCM, gerçek sıfır, sonsuz boyut, kaynaklar ve kapsam sınırları.
+MD ve TEX: düzenlenebilir kaynaklar. figures/ dizini 12 vektör PDF şekli içerir.
+Derleme (paket açıldıktan sonra): pandoc ONL_AILESI_KAPSAMLI_TANIM_TR.md -s --pdf-engine=xelatex -o ONL_AILESI_KAPSAMLI_TANIM_TR.pdf
+Alternatif: xelatex ONL_AILESI_KAPSAMLI_TANIM_TR.tex (gerekirse iki kez).
+Onceki_Tanim/ : 11 Aralık UST–ONL Kaynak Sayı ve Gerçek Sıfır tanım belgesinin PDF ve MD kopyaları.
+Yeni deney veya model yoktur; özgün araştırma arşivleri değiştirilmemiştir.
+Arşiv dosyaları bu paketle otomatik olarak kalıcı ONL-MASTER klasörüne yazılmaz.

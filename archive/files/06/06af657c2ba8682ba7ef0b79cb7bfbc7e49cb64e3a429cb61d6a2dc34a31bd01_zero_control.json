@@ -1,0 +1,14 @@
+{
+  "N": 1024,
+  "source_label_vs_zero_label_max_error": 0.0,
+  "erasure_max_Frobenius_differences": {
+    "add": 1.4142135623730956,
+    "subtract": 1.4142135623730956,
+    "multiply": 3.6069920380855414
+  },
+  "true_zero_division_defined": 0,
+  "decorated_zero_division_defined": 1024,
+  "inverse_residual": 4.1650355150127854e-16,
+  "ordinary_inverse_identity_error": 4.1650355150127854e-16,
+  "source_identity_vs_ordinary_I_min_Frobenius_difference": 1.9999999999999996
+}

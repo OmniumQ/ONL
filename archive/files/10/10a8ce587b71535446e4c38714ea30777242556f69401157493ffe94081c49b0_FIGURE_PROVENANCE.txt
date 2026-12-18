@@ -1,0 +1,4 @@
+Görsel kaynakları / Figure provenance
+
+0. Element: 12 Aralık 2026 onaylı GitHub paketindeki periyodik tablo PNG/SVG ve ilgili SE R02 PNG/SVG dosyaları korunmuştur.
+Zero Element: the approved periodic table PNG/SVG and related SE R02 PNG/SVG are preserved.

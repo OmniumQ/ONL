@@ -1,0 +1,195 @@
+# UST–MASTER17: Dondurulmuş Matematiksel Referans Sürüm (27 Kasım 2026)
+
+**Kimlik:** `UST-MASTER17-REF-2026-11-27-v1`  
+**Görev:** UST'nin önceki çalışmalarını farklı eylemler üretmeden aynı çekirdekle hesaplamak; denklemlerin nereden çıktığını, sınama koşullarını, seçilmiş kuplajları ve kanıt kapsamını saklamak.
+
+## 1. Çekirdek, ontoloji ve sınır
+
+17 bir **UST postülatıdır**. Ontolojik \(\Omega_0\), iç uniform sıfır modu \(o\) ve 4B etkin alan \(\Phi_\Omega=o^TX\) birbirinin eşiti değildir. ONL'nin yönlü sıfırları, standart reel sayı doğrusunda aynı reel sıfıra indirgenmeyecek ayrı etiketli elemanlardır. Q ve C'nin iç mod temsilcileri SM'deki kuark, lepton ya da ayar yükleri değildir. İptal edilmiş Kasa-1 gölge/Floquet kaynaklı fermiyon nesli açıklaması dahil edilmemiştir. Dört Kasa'nın fiziksel zaman haritaları bu kütle-matrisli referansın dış gözlem haritalarıdır; dört ek fiziksel uzay-zaman boyutu değildir.
+
+17 halka üzerinde
+
+\[
+L_{17}=2I-S-S^\dagger,\quad
+|O\rangle=17^{-1/2}(1,\ldots,1)^T,
+\quad \lambda_k=4\sin^2(\pi k/17).
+\]
+
+\[
+N_b=\frac{3-\sqrt3}{2}-\frac\alpha{17},\quad b=1-N_b,\quad T_{Om}=\exp(-2\pi N_bb),\quad \kappa(\chi)=\pi N_b(1+\chi).
+\]
+
+\[
+\begin{split}
+W(\delta)&=b(|q_\delta\rangle\langle O|+\mathrm{h.c.})
++N_b(|c_\delta\rangle\langle O|+\mathrm{h.c.}),\\
+B_{17}(\chi,\delta)&=\frac{N_b}{T_{Om}}L_{17}+\kappa(\chi)W(\delta),\\
+M_{17}^2&=m_0^2 I_{17}+\mu^2B_{17}^2,\qquad \Phi_\Omega=o^T X.
+\end{split}
+\]
+
+\(\chi=0,1\) vites 1/2 ideal konumlarıdır. \(B\) boyutsuzdur, \(m_0^2\), \(\mu^2\) kütle boyutu 2'dir. Sonlu iç kuantum sistemi \(i\dot\psi=B_{17}(t)\psi\) Hermitlik nedeniyle normu korur. Fiziksel \(S^\dagger S=I\) bundan tek başına çıkmaz.
+
+## 2. Tek **Lorentzian** UST–GR–SM etkin eylemi
+
+\(\hbar=c=1\), metrik imzası \((-+++)\). 4B taban üzerinde aynı anda alanlar \(g_{\mu\nu},X_j,\delta,\theta,\chi,H,\psi_{SM},A_{SM}\). Aşağıdaki eylem bu sürüm için **kanonik tanımdır**:
+
+\[
+\boxed{\begin{aligned}
+S=\int d^4x\sqrt{-g}\{&\tfrac12 F(\Phi_\Omega)R-\rho_\Lambda
+-\tfrac12 (\nabla X)^2
+-\tfrac12 f_\delta^2(\nabla\delta)^2
+-\tfrac12 f_\theta^2(\nabla\theta)^2
+-\tfrac12 f_\chi^2(\nabla\chi)^2\\
+&-V_{UST}(X,H,\delta,\theta,\chi)
++\mathcal L_{SM}^{\rm kinetic+gauge+Yukawa}
++c_W C_{\mu\nu\rho\sigma}C^{\mu\nu\rho\sigma}
++c_R R^2+c_{Ric}R_{\mu\nu}R^{\mu\nu}+\mathcal L_{d>4}\},\\
+F(\Phi_\Omega)&=\bar M_P^2-\xi\Phi_\Omega^2,\quad\xi=8/51,\\
+V_{UST}&=\tfrac12 X^TM_{17}^2X+\frac{\lambda_X}{4}\sum_{j=0}^{16}X_j^4
++\lambda_{H\Omega}(H^\dagger H)\Phi_\Omega^2+V_{SM}(H)\\
+&\quad+\lambda_\chi\chi^2(1-\chi)^2
++\Lambda_{lock}^4[1-\cos(17\delta-4\theta)].
+\end{aligned}}
+\]
+
+Buradaki SM potansiyeli \(V_{SM}\) **yalnız bir kez** eklenir; \(\mathcal L_{SM}^{\rm kinetic+gauge+Yukawa}\) içinde ikinci kez sayılmaz. Bütün 17 skaler SM ayar singletidir; portal \(H^\dagger H\) gauge invarianttır. \(c_W,c_R,\lambda_{H\Omega}\) ve tüm benzer katsayılar seçim/renormalizasyon verisidir, 17 postülatının sabitlediği fiziksel değerler değildir. Spektral 102D KO6 gerçekleşimi yalnız ayrı yardımcı matematiksel kontrol olup yukarıdaki 17 skalerin 102 fiziksel alana dönüşmesi değildir.
+
+**Kinematik sınır:** \(F>0\). \(\lambda_X\sum_j X_j^4\), bütün Fourier faz dönüşümleri altında genel olarak aynı görünümü korumaz; `phase-independent spectrum` sonucu yalnızca \(B_{17}\) ve \(M_{17}^2\)'nin kuadratik sabit arka planına aittir.
+
+**Açık yüksek türevler:** \(c_W C^2\) terimi spin-2 kinetik operatöre katkı verir; spin-2 kutup normu, ayar sabitleme, CLOP ve tüm döngülerden üniterlik ispatı ayrıca gereklidir. \(\mathcal L_{d>4}\) EFT Wilson operatörlerini tutar. Spektral \(f\) fonksiyonunun momentleri sabitlenmediği için bu eylem ilk ilkelerden tekil olarak türetilmiş değildir.
+
+## 3. Doğrudan türetilmiş alan denklemleri ve Ward ilişkisi
+
+\[
+\Box_g X_j - \partial_{X_j}V_{UST}-\xi R\Phi_\Omega o_j=0.
+\]
+
+\[
+f_a^2\Box_g a-\partial_a V_{UST}=0,\quad a=\delta,\theta,\chi.
+\]
+
+\[
+\boxed{F G_{\mu\nu}=T_{\mu\nu}^{\rm canonical+SM}
+-\rho_\Lambda g_{\mu\nu}
++\nabla_\mu\nabla_\nu F-g_{\mu\nu}\Box F
++T_{\mu\nu}^{\rm higher\ curvature}}.
+\]
+
+Bütün Euler–Lagrange eşitlikleri birlikte sağlandığında difeomorfizm Ward kimliği nedeniyle toplam korunuma ulaşılır. \(X\), \(H\), faz ve vites sektörleri **ayrı ayrı korunmak zorunda değildir**. Kuantum anomalileri ve uygun \(T_{\mu\nu}^{ren}\) bunun dışındaki ilave koşullardır.
+
+Klasik homojen düz arka plan için (kodda önceden belirlenmiş sayısal test parametreleri) hareket denklemlerinin aynı potansiyelden türetilmesi enerji korunumu verir. `joint_classical_evolution()` 17 skaler + dört reel Higgs + üç açı/vites alanını ve 24 konjuge hızını eşzamanlı evriltir. Bu yalnız Minkowski'deki bu *homojen klasik altmodelin* testi olup kütleçekim alanının dinamik evrim denklemi değildir.
+
+FLRW'nin 2-türevli, düz, yüksek eğrilik terimleri kapalı altmodeli için
+
+\[
+\boxed{3F H^2+3H\dot F=\rho},\quad \dot F=-2\xi\Phi_\Omega\dot\Phi_\Omega,
+\]
+
+\[
+H=\frac{-3\dot F+\sqrt{9\dot F^2+12F\rho}}{6F},\quad F>0,
+\]
+
+seçilen genişleyen dalı verir. \(\rho\), konvansiyonla toplam dinamik madde, potansiyel ve vakum yoğunluğudur; yüksek türevli spin-2 etkileri bu denklemde henüz yer almaz.
+
+## 4. İkinci varyasyon ve 1-ilmek altsektörü
+
+\(H^\dagger H=h^Th/2\) dört reel Higgs bileşeni, \(p\) parametreler vektörü. Homojen potansiyelin \(X\oplus h\) Hessianı:
+
+\[
+\begin{aligned}
+(K_{XX})_{ij}&=(M^2)_{ij}+3\lambda_X X_i^2\delta_{ij}+\lambda_{H\Omega}(h^Th)o_io_j,\\
+(K_{hh})_{ab}&=(m_H^2+\lambda_Hh^Th+\lambda_{H\Omega}\Phi_\Omega^2)\delta_{ab}
++2\lambda_Hh_ah_b,\\
+(K_{Xh})_{ia}&=2\lambda_{H\Omega}\Phi_\Omega o_i h_a.
+\end{aligned}
+\]
+
+Koddaki sonlu fark testleri bu üç bloğu ve ayrıca faz/vites türevlerini bağımsız olarak kontrol eder. **Bu Hessian yalnız homojen skaler potansiyelin X–H blokudur; graviton, SM ayar/fermiyon/hayalet ve türevli bütün operatörler değildir.**
+
+Sabit \(X=H=0\), faz/vites konumunda ve düz iç bağlantıda 17-skaler Laplace operatörünün bir-ilmek yerel \(a_4\) katsayıları:
+
+\[
+\begin{split}
+a_4={}&\frac12\operatorname{Tr}(M^4)
++R\left[\xi\langle O|M^2|O\rangle-\frac16\operatorname{Tr}M^2\right]\\
+&+\boxed{\frac{4625}{20808}R^2+\frac{17}{120}C^2-\frac{17}{360}E_4}
+\end{split}
+\]
+
+üzerine toplam türev ve sınır terimleri eklenebilir. Bu bağıntı sabit arka plan ve belirtilen konvansiyondadır; tam SM+graviton 1-ilmek kutbu değildir. \(\Gamma_X^{(1)}=\tfrac12\operatorname{Tr}\log\Delta_X\). Dim. reg. \(d=4-2\epsilon\) kutup katsayısı tanımı ve işareti kullanılan konvansiyona göre açık tutulmalıdır.
+
+## 5. Üç bağımsız, yeniden üretilebilir temel sınama
+
+| Sınama | Test edilen kesin ifade | Kapsam |
+|---|---|---|
+| İç spektrum | \(\operatorname{rank}L_{17}=16\), \(\operatorname{Tr}L=34\), \(D_F^2=L\) | Sonlu 17 halka |
+| Eşzamanlı alan evrimi | \(\Delta E/E\to0\) homojen 17+Higgs+3-faz-vites sistemi | Klasik düz arka plan |
+| Skaler-tensör FLRW | \(3FH^2+3H\dot F-\rho=0\) | 2-türevli GR limitinin denklemi |
+
+Diğer testler: 17 modun dinamik normu, \(\partial_\delta B\), \(\partial_\chi B\), \(\partial_aM^2\), 21×21 homojen Hessian, Higgs ayar singleti, spektral Gram, Schur tamamlayıcısı, UST iki vites 1-ilmek katsayıları, 102D yardımcı KO6 gerçeklik/1st-order/yönlenebilirlik/dualitenin seçilen temsildeki testleridir.
+
+## 6. Kanıt, varsayım ve sürüm yönetimi
+
+**Doğrulanan:** 17-halka özdeşlikleri; sonlu modlarda Hermit evrim; nötr singlet portalının gauge invariantlığı; seçilmiş 17-skaler 1-ilmek eğrilik katsayıları; homojen potansiyel Hessianı/türevleri; kendi seçilmiş koşullarında homojen enerji ve FLRW kısıtı; yardımcı KO6 matris aksiyomları.
+
+**UST çalışma kabulleri:** 17 postülat, ONL/Omnium yorumu, -0/+0 farkı, iki vites, çift yönlü Q–C, dört Kasa tanımları, fazlar, S=0 bilgi korunumu, geniş kozmolojik zincir; 17^-100, CLOP, Lee–Wick ve spektral tamamlama mekanizmaları çalışmada kabul edilen hipotezlerdir fakat bağımsız UV ispatı değildir.
+
+**Bu referansta doğrulanmayan:** Tam SM fiziksel KO6 geometri ve fermiyon sayımının UST'den çıkması; tüm SM+graviton+hayalet 1-/2-ilmek katkıları; tam BRST ve ADM, tam Lorentzian nedensellik/üniterlik; RG UV sabit nokta; tüm Wilson katsayılarının tekilliği; fiziksel deney verileriyle bağımsız sonuç; Riemann hipotezi.
+
+Bu bölüm bilinen sınırı korur ve yeni çalışma yapılırken her şeyin yeniden tartışılmasını engeller: **yeni türetim yalnız kendi matematiksel hipotezi ve test kümesi üzerinden kabul edilir**. Sonuç yeni alan/terim gerektiriyorsa `PARAMETERS.json`, tek eylem, test ve kaynak hash kaydı birlikte güncellenir. Asla sessizce yeni bir sayı veya eylem değişikliği yapılmaz.
+
+## 7. Tek komutla yeniden üretim
+
+`python run_all.py`
+
+`master17.py`: operatörler, potansiyel, türevler, homojen dinamikler, skaler-tensör FLRW ve bir-ilmek ısı çekirdeği.  
+`ko6_auxiliary.py`: 102D **yardımcı** sonlu gerçek üçlü işaretlerini ve Poincaré dualitesini denetler.  
+`test_master17.py`: temel cebirsel/varyasyonel/sayısal koşulları bağımsız `unittest` ile test eder.  
+`results.json`, `ko6_results.json`: hesaplanan sayısal kayıtlar.  
+`MANIFEST.json`: sürüm ve SHA-256 imzaları.  
+`PARAMETERS.json`: zorunlu UST kabulleri ve serbest parametreler arasındaki resmî ayrım.
+
+**Sürüm değiştirme kuralı:** Önceki referans sürümü değiştirme; `v1` sabit kalır. Her yeni matematiksel ek, sürüm kimliği ve testlerin başarılı koşuluyla yeni kopyada geliştirilir.
+
+## 8. Önemli iki-ilmek normalizasyon ayrımı (bu sürümde düzeltildi)
+
+Önceki bir çalışmanın skaler çift-kabarcık sonucu şu **farklı** etkileşime aitti:
+
+\[
+V_A=\frac{\lambda}{4!}(X^TX)^2,
+\qquad
+\frac{V^{(2)}_{A}}{\lambda}
+=\frac{\left(\operatorname{Tr}I(M^2)\right)^2+2\operatorname{Tr}\bigl(I(M^2)^2\bigr)}{24}.
+\]
+
+Dondurulmuş MASTER17 eyleminde ise **bu değil**, site-bazı bileşen etkileşimi vardır:
+
+\[
+V_B=\frac{\lambda_X}{4}\sum_{j=0}^{16}X_j^4,
+\qquad
+\boxed{\frac{V_B^{(2)}}{\lambda_X}=\frac34\sum_{j=0}^{16}[I(M^2)_{jj}]^2}.
+\]
+
+\(I(M^2)=M^2[\ln(M^2/\mu_R^2)-I]/(16\pi^2)\) bu sürümde \(\overline{\mathrm{MS}}\) sonlu tadpole *matris fonksiyonudur*. Site indeksi \(j\) önemlidir: burada tam \(\operatorname{Tr}I^2\) değil, köşegen girişlerin kareleri toplamı bulunur. \(m_0^2=\mu^2=\mu_R^2=1\) sayısal referansında:
+
+| İki-ilmek tek-köşeli vakum katkısı / ilgili bağlaşım | Vites 1 | Vites 2 |
+|---|---:|---:|
+| **Doğru kanonik \(\sum_jX_j^4/4\)** | 11.7601302582 | 11.9890057971 |
+| Önceki farklı \((X^TX)^2/4!\) etkileşimi | 13.9572 (yaklaşık) | 14.1741 (yaklaşık) |
+| Kanonik Higgs–Omnium portalı | −0.0000445036443 | −0.0006187113582 |
+
+Portal \(V=\lambda_{H\Omega}(H^\dagger H)\Phi_\Omega^2\) için dört reel Higgs alanının eşit kütleli testinde
+
+\[
+\boxed{\frac{V_{H\Omega}^{(2)}}{\lambda_{H\Omega}}=2 I_H\langle O|I(M^2)|O\rangle}.
+\]
+
+Bu ifadeler **iki-ilmek diyagramlarından yalnızca çift-kabarcık altkümeleridir**. Tam renormalize iki-ilmek etkin potansiyel; sunset, SM ayar/Yukawa, graviton/hayalet, karışık alanlar ve karşı-terim altgraf katkıları içerir. Buradaki sayılar fiziksel vakum enerjisi değildir.
+
+## 9. Önceki sonuçları yeniden çalıştırma ve kaynak bütünlüğü
+
+- `SOURCES_SHA256.json`, açılmış referans rapor/kod sürümlerinin içerik özetlerini içerir; bütün 222 dosyanın tam bağımsız denetimi iddiası yoktur.
+- `MANIFEST.json`, **bu paketin** kodu ve raporunun SHA-256 özetini içerir. `python run_all.py` sonucu yeniden üretir.
+- Önceki 40/40 kaynak çekirdeği kendi klasöründe yeniden çalıştırılmıştır; yeni paketteki test sayısı farklıdır. 40 veya 35 testin geçmesi 1/2-ilmek tüm GR+QFT genliklerinin kanıtı değildir.
+- Bu paket esas alınacak referans; sonraki genişletmelerde kaynak güncellemesi ile birlikte test ve kanıt kapsamı yeniden yayınlanır. Test verileri ve serbest benchmark parametreleri evrensel UST sabitleri diye sunulmaz.

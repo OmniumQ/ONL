@@ -1,0 +1,26 @@
+CONST a, b, T, kappa, mu, tau1 = 0.6335453401820732 0.3664546598179268 0.2325291346755397 1.9903413864320476 2.724584775435099 2.31852537856071e-43
+PROJECTOR: ||[L, P_O]|| = 0.0
+RANK: L17 = 16
+COMBINED MICRO H3, dimensionless:
+[[ 3.67970271e-01  7.29369876e-01 -1.52655666e-16]
+ [ 7.29369876e-01 -5.55111512e-16  1.26097151e+00]
+ [-3.33066907e-16  1.26097151e+00  1.42218466e+00]]
+EXACT-INVARIANT-EMBEDDING ERROR: 5.363237868447373e-15
+t/tau1: 0.25 P(Q,O,C): [9.67410222e-01 3.17863915e-02 8.03386491e-04] 17-to-3 error: 7.466508593664969e-16 unitarity residual: 1.7797825132579883e-15
+t/tau1: 0.5 P(Q,O,C): [0.87716576 0.11101484 0.0118194 ] 17-to-3 error: 8.339312117051852e-16 unitarity residual: 3.2653564294568493e-15
+t/tau1: 0.75 P(Q,O,C): [0.74920529 0.19885298 0.05194173] 17-to-3 error: 8.808176958018221e-16 unitarity residual: 3.745549113716292e-15
+t/tau1: 1.0 P(Q,O,C): [0.60929397 0.2565141  0.13419193] 17-to-3 error: 1.0499687586313066e-15 unitarity residual: 5.059056303824987e-15
+MIN eigenvalue A = -1.0293227485590504
+MIN eigenvalue dimensionless scalar mass^2 = -1.8963997039378455e-14
+ALL 17 normal-mode frequencies* tau1: [1.24951947e-15 1.39729302e+00 1.61206765e+00 2.45150741e+00
+ 3.26605553e+00 4.04958842e+00 4.04958842e+00 5.97570636e+00
+ 5.97570636e+00 7.96972833e+00 7.96972833e+00 9.76235061e+00
+ 9.76235061e+00 1.11114696e+01 1.11114696e+01 1.18348794e+01
+ 1.18348794e+01]
+F(Phi0)/MbarP^2 = 0.9006203387949689
+Einstein-frame scalar kinetic factor = 1.2256605941338072
+effective tensor G/G_bare = 1.1103457882574594
+single-17-level information bits = 4.087462841250339
+RESULT: Exact finite-dimensional embedded evolution and positive quadratic
+scalar/tensor kinetic candidates only; Lorentzian quantum-gravity
+constraint algebra and full physical unitarity are not proved.

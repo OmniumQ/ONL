@@ -1,0 +1,144 @@
+# UST ONL–17, Weil tipi kuadratik form, asal iptali ve çift-vites/harmonikler
+
+**Tarih:** 27 Kasım 2026. **Statü:** Açık araştırma ve doğrulanmış hesaplar; Riemann Hipotezi'nin bağımsız ispatı değildir.
+
+## A. Kaynak temeli ve tanım
+
+`UST_Core_Mathematics_tex.pdf`, bölüm 2.2–2.8 ve 8.3–8.5: 
+\(ONL=\mathbb R^-\cup\{-0\}\cup\{\Omega_0\}\cup\{+0\}\cup\mathbb R^+\).
+\(-0,+0\) yönlü sınır germleridir; \(\Omega_0\notin\mathbb R\) şeklinde tanımlanmıştır. Ontolojik 0. Element, etkin fiziksel skaler \(\Phi_\Omega(x)\) veya iç Hilbert bazı \(|O\rangle\) ile doğrudan özdeş değildir. Kaynak üçlü Hamiltonyeni, baz sırası \(C,O,Q\) olmak üzere:
+
+\[
+B_3=\begin{pmatrix}0&N_b&0\\N_b&0&C_{cb}\\0&C_{cb}&0\end{pmatrix},\quad N_b=(3-\sqrt3)/2-\alpha/17,\;C_{cb}=1-N_b,\;T_{Om}=\exp(-2\pi N_bC_{cb}).
+\]
+
+Kaynak `ust.txt` vitesleri \(\omega_1=\pi N_b,\omega_2=2\pi N_b\) olarak tanımlar; bunun dışındaki sabitler (ring kuplajları .11, .07, Q–C eşleşmeleri \(T_{Om}/8\), faz genlikleri .6,.25 ve Kerr katsayısı .7) burada **deneysel test tercihleridir**. Projeye özgü 17 kabulü korunmuştur. İç modlar geçici olarak sekiz Q + sekiz C + bir Omnium şeklinde yerleştirilmiştir; ontolojik gereklilik değildir.
+
+## B. Aritmetik uzay ve asal kuvvetlerin eksiksiz korunumu
+
+\[
+\mathscr K=\ell^2(\{(p,k):p\text{ asal}, k\ge1\}),\quad A|p,k\rangle=k\log p\,|p,k\rangle,\quad W|p,k\rangle=\log p\,|p,k\rangle.
+\]
+
+\(A,W\) reel diagonal çarpma operatörleri olup doğal tanım bölgelerinde kendine eşleniktir. \(\operatorname{Re}s>1\) için
+\[
+\operatorname{Tr}(We^{-sA})=\sum_p\sum_{k\ge1}(\log p)p^{-ks}=-\zeta'(s)/\zeta(s).
+\]
+
+Kanal durumları için \(\mathscr K\otimes\mathbb C^{17}\), \(P_Q+P_C+P_O=I_{17}\), üniteryen \(U_{p,k}\) ve saf \(\rho_{p,k}=U_{p,k}|q_0\rangle\langle q_0|U_{p,k}^\dagger\):
+\[
+\log p\sum_{a=Q,C,O}\operatorname{Tr}(P_a\rho_{p,k})=\log p\quad\forall p,k.
+\]
+
+Bu bir ağırlık korunum teoremidir; asal iptali teoremi değildir. Çarpım uzayındaki \(A\otimes I_{17}\) öz-eşleniktir. Yukarıdaki Dirichlet izi aritmetiği baştan tanımlanmış girdi olarak içerir, zeta sıfırlarını bağımsız keşfetmez.
+
+## C. Weil–Riemann tam kuadratik form
+
+Test \(g\in C_c^\infty(\mathbb R_{>0})\). Mellin \(M g(s)=\int_0^\infty g(x)x^{s-1}dx\), \(g^\sharp(x)=x^{-1}\overline{g(1/x)}\), \(f=g*_M g^\sharp\). Böylece
+\[
+M f(s)=G(s)\overline{G(1-\bar s)},\qquad
+\mathcal W(g)=\sum_\rho G(\rho)\overline{G(1-\bar\rho)}.
+\]
+
+Weil açık formülü (kaynak: https://openmaths.org/courses/NT-EXPF/NT-EXPF-01.html ve https://openmaths.org/courses/NT-EXPF/NT-EXPF-04.html) şu normalizasyondadır:
+\[
+\mathcal W(g)=Mf(0)+Mf(1)-\mathcal P(f)-\mathcal A(f),
+\]
+\[
+\mathcal P(f)=\sum_{n\ge2}\Lambda(n)[f(n)+f^\sharp(n)],
+\]
+\[
+\mathcal A(f)=(\log4\pi+\gamma)f(1)
++\int_1^\infty\frac{f(x)+f^\sharp(x)-2x^{-1}f(1)}{x-x^{-1}}\,dx.
+\]
+
+*Weil kriteri*: Bu kuadratik formun tüm uygun testler üzerinde pozitifliği RH'ye denktir. Dolayısıyla aynı formun yalnızca UST isimleriyle yazılması veya sınırlı test ailesinde pozitif bulunması bağımsız ispat değildir. Üstelik tam form için Gamma/Arşimet katkısı şarttır.
+
+**Tam sayısal kontrol**: \(g_a(e^u)=\exp(-u/2-u^2/(2a^2))\), hızlı azalan ama kompakt destekli olmayan Gauss. \(G_a(s)=\sqrt{2\pi}a\exp[(a^2/2)(s-1/2)^2]\); \(f_a(e^u)=\sqrt\pi a\exp(-u/2-u^2/(4a^2))\). Pole + prime + arch hesaplaması, \(a=0.10,0.12,0.15,0.18\) için sırasıyla 0.01881160689647504, 0.010522858308548823, 0.003169642105395522, 0.000628992784440572 değerlerini verdi. İlk 35 bilinen ordinatların pozitif toplamıyla fark \(\le2.7\cdot10^{-18}\) oldu. Bu bir sayısal kimlik denetimidir ve genel RH ispatı değildir. Hesaplama `gaussian_weil_check.py` içinde.
+
+### ONL-17'nin Weil testine dahil edilmesi ve belirleyici engel
+
+17 bileşenli test vektörü \(g_j(x)=v_j(\log x)g(x)\) olsun, \(\sum_j|v_j(u)|^2=1\). Şu kuadratik formu kurabiliriz:
+\[
+\mathcal W_{17}[v,g]=\sum_{j=0}^{16}\mathcal W[g_j].
+\]
+
+Her \(g_j\) için **asal kuvvet + Gamma + kutup** katkılarını aynen uygulamak gerekir. Eğer \(v(u)\) sabitse, homojenlikten
+\[
+\mathcal W_{17}[v,g]=\mathcal W[g].
+\]
+
+Dolayısıyla **sabit üniter ONL kanal karışımı Weil formunda yeni pozitiflik üretmez**. Eğer \(v(u)\) değişkense, aritmetik terimlerin evrişim çekirdeğinde \(\langle v(t-u),v(t)\rangle\) ortaya çıkar; hem asal hem de Arşimet terimleri değişir. Bu değişimin her test için pozitif olduğunu gösteren ONL kökenli bir ispat mevcut değildir.
+
+**ONL kanal varyasyon eşitsizliği (koşullu, standart Cauchy–Schwarz temelli)**: \(\|v'(t)\|\le L\) ise, log-uzay evrişim çekirdekleri için
+\[
+|h_v(u)-h_0(u)|\le L|u|\int_{\mathbb R}|g(e^t)g(e^{u-t})|e^{-(u-t)}dt.
+\]
+
+İspat: \(\|v(t)-v(t-u)\|\le L|u|\) ve \(|\langle v(t-u),v(t)\rangle-1|\le\|v(t-u)-v(t)\|\). Bu, asal terim perturbasyonuna sonlu bir üst sınır verir; tek başına \(O(x^{1/2+\varepsilon})\) vermez. İlk kez bu UST test inşasında yazılmış olmakla birlikte kullanılan matematik standart norm eşitsizliğidir; literatürde yeni bir teorem iddia edilmez.
+
+## D. Sabit vites ve sabit sonlu harmoniklere ilişkin iptal-engeli
+
+Önce en yalın ama **kesin** sonuç: Eğer \(U_k\) yalnız asal kuvvet mertebesi \(k\)'ye bağlıysa ve \(c_k=\langle q|U_k^\dagger(P_Q-P_C)U_k|q\rangle\) ise:
+\[
+S_c(x)=\sum_{p^k\le x}(\log p)c_k=c_1\theta(x)+O(\sqrt x\log^2x)
+\]
+
+çünkü \(|c_k|\le1\), \(k\ge2\) asal kuvvetlerinin toplamı kaba biçimde \(O(\sqrt x\log^2x)\) ile sınırlanır. Asal Sayı Teoremi \(\theta(x)\sim x\) verdiğinden
+\[
+S_c(x)=c_1x+o(x).
+\]
+
+\(c_1\ne0\) olduğunda \(S_c(x)=O_\varepsilon(x^{1/2+\varepsilon})\) mümkün değildir (\(0<\varepsilon<1/2\)). Eğer \(c_1=0\) seçilirse esas asal katkısı kaldırılır; böyle bir durumda sonuç orijinal von Mangoldt toplamını kontrol etmez. Dolayısıyla **k-sayısına bağlı üniter vites/harmonik ayarlaması kendi başına RH sınırı üretemez**.
+
+Daha güçlü sonuç: Sabit, sonlu log-harmonik fonksiyon \(b(u)=\sum_{j=1}^r c_j e^{i\omega_j u}\) için Asal Sayı Teoremi ve kısmi toplama:
+\[
+\sum_{p\le x}(\log p)b(\log p)
+=x\sum_{j=1}^r\frac{c_j e^{i\omega_j\log x}}{1+i\omega_j}+o(x).
+\]
+
+Frekanslar ayrık ve \(c_j\)'ler sıfırdan farklıysa sağdaki trigonometri polinomu identik sıfır değildir ve tüm \(x\) için o(\(x\)) olamaz. **Altın oranla oluşturulan irrasyonel frekans oranları bile bu engeli kaldırmaz.** Bu sonuç yalnızca sabit, sonlu harmoniklerin basit log-faz ağırlıklandırması içindir; büyüyen frekans sayısı, x'e bağlı filtreleme veya farklı nonlineer dinamikler kapsam dışıdır.
+
+## E. İki vites, 17 mod, çift yön, altın oran ve harmonik sayısal deney
+
+\(\omega_1=\pi N_b\), \(\omega_2=2\pi N_b\), \(\varphi=(1+\sqrt5)/2\), \(T_{Om}=e^{-2\pi N_bC_{cb}}\).
+\(B_{17}(t)\) üzerinde Q–O ve C–O çift yönlü, Hermisyen eşlenik kuplajların fazları \(\pm\vartheta(t)\), Q–C köprü fazı \(2\vartheta(t)\) seçildi.
+
+- Faz kapalı: \(\vartheta=0\).
+- Tamsayı harmonik: \(\vartheta=.6\sin(\omega_v t)+.25\sin(2\omega_v t)\).
+- Altın oran harmonik: \(\vartheta=.6\sin(\omega_v t)+.25\sin(\varphi\omega_v t)\).
+
+Her adım için 0–1 protokolü tekrar başlatılır ve \(U_{17}\) elde edilir. Bu nedenle altın oran frekansı adım *içinde* kullanılır, süresiz kesintisiz Floquet/quasiperiyodik akışın çözümü olduğu iddia edilmez. Boyutsuz parametreler deneysel tercihtir. Bir adım için \(|Q\rangle\) durumundan P_Q,P_C,P_O hesaplandı. Sayısal detaylar `six_channel_scenarios.csv` ve `nonlinear_scenarios.csv`.
+
+İlk güçteki asal katkısı kanal kontrastı \(c_1=P_Q(1)-P_C(1)\) olarak ölçüldü. Altı lineer senaryoda \(c_1=0.86554,0.87247,0.87632,0.79188,0.79706,0.80480\) (vites 1 ve vites 2, faz kapalı/tamsayı/altın oran sırasıyla). Hiçbirinde \(c_1=0\) değildir. x=1e6'da gözlenen \(S_c(x)/x\) 0.86510,0.87202,0.87586,0.79161,0.79680,0.80454. Asimptotik engelle uyumludur.
+
+Test edilen Kerr nonlineerliği: \(i\dot\psi=\omega_v B_{17}(t)\psi+\chi\operatorname{diag}(|\psi_j|^2)\psi\), \(\chi=.7\). Bu yapı normu analitik olarak korur, sayısal hata 4 adım sonunda \(<2\cdot10^{-10}\). Nonlineer modlar Q,C,O arasında farklı dağılım üretir ama asal kuvvetlerin verilmiş pozitif ağırlıklarını veya ispat yükünü değiştirmez.
+
+Sabit log-frekansların asal sums testinde \(x=10^6\) için \(|\sum_{p\le x}\log p\,p^{i\omega}|/x\):
+\(\omega=0:0.99848\), \(\omega=\pi N_b:0.44853\), \(\omega=2\pi N_b:0.24346\), \(\omega=\varphi\pi N_b:0.29629\). Bunlar sıfıra değil Asal Sayı Teoremi'nin \(1/\sqrt{1+\omega^2}\) sabitine yakınsar; daha büyük \(\omega\) küçük **sabit** ön-çarpan yaratır, büyüklük mertebesini \(x\)'ten \(\sqrt x\)'e indiremez.
+
+## F. Frekans-ortalamasıyla gerçek, ancak sınırlı iptal eşitsizliği
+
+Her sonlu \(X\), \(S_X(t)=\sum_{n\le X}\Lambda(n)b_n e^{it\log n}\), \(|b_n|\le1\) için:
+\[
+\frac1{2T}\int_{-T}^T|S_X(t)|^2dt
+=\sum_n|\Lambda(n)b_n|^2+\sum_{n\ne m}\Lambda(n)\Lambda(m)b_n\bar b_m\frac{\sin(T\log(n/m))}{T\log(n/m)}.
+\]
+
+Bunun kesin üst sınırı:
+\[
+\boxed{\frac1{2T}\int_{-T}^T|S_X(t)|^2dt\le \sum_n\Lambda(n)^2+\sum_{n\ne m}\Lambda(n)\Lambda(m)\min(1,1/(T|\log(n/m)|)).}
+\]
+
+Aynı formül \(b_n\bar b_m\) yerine \(\langle v_m,v_n\rangle\) alınan 17 boyutlu vektörler için de doğrudur; noktasal iççarpım normu 1'i aşmaz. Bu **kanıtlanmış** bir frekans ortalaması eşitsizliğidir; \(T\) arttığında diyagonal toplam açığa çıkar. Bununla birlikte \(x\) değişkeninde belirli noktalarda \(G(x)\)'i karekökten sınırlamaz.
+
+## G. Gerçek çözümün eksik koşulu
+
+Aritmetik Weil kuadratik formunun **her** uygun test için, ONL sınır eyleminden başlayarak bağımsız pozitifliğinin ispatı gerekir. Tam asalların izlerinin yanı sıra kutup ve Gamma katkıları denetlenmeli; UST’nin 17'li kuplajlarının genel test fonksiyonlarında bu pozitifliği neden sağlayacağı açık olmalıdır. Bu gösterilemedi. Alpöge–Claude çözümünün ispatı bu çalışmadan türemedi.
+
+## H. Kaynaklar
+
+- UST_Core_Mathematics_tex.pdf, UST_Constitution_v1_tex.pdf, UST_ONL17_ARITMETIK_TRANSFER_RAPORU.md ve onun sayısal kaynak kodu (yerel proje kayıtları).
+- Weil explicit formula: https://openmaths.org/courses/NT-EXPF/NT-EXPF-01.html
+- Weil positivity: https://openmaths.org/courses/NT-EXPF/NT-EXPF-04.html
+- Michael Rubinstein, Alpöge–Claude GRH proof verification: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/

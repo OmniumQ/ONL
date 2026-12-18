@@ -1,0 +1,10 @@
+linear exact checks 576
+formulas 44 exact q inequalities 766 previous SAT ratios checked 20
+max recorded ratio 1.5146797923801911 max q sum 1.972318339100346
+3-CNF max q sum 1.5 3-CNF max envelope 2.0650750180064263
+{'n': 16, 'ratio_bound': 4.194585550765197, 'success_upper': 6.400429612373653e-05, 'min_iterations_lower': 51}
+{'n': 32, 'ratio_bound': 4.3314621023708035, 'success_upper': 1.0084971092573375e-09, 'min_iterations_lower': 12855}
+{'n': 64, 'ratio_bound': 4.404786515218754, 'success_upper': 2.387839554567514e-19, 'min_iterations_lower': 835452579}
+{'n': 128, 'ratio_bound': 4.442774213379476, 'success_upper': 1.3056139974516265e-38, 'min_iterations_lower': 3572868038005129320}
+{'n': 256, 'ratio_bound': 4.462113620887041, 'success_upper': 3.853556534196328e-77, 'min_iterations_lower': 65764800564740785206849594542654354949}
+{'n': 500, 'ratio_bound': 4.47163668285491, 'success_upper': 1.3660565506812213e-150, 'min_iterations_lower': 349293123412074374747392718007093646894916137261863816225445720174658394050}

@@ -1,0 +1,125 @@
+# UST-MASTER-17 — Spin(10) ve Pati–Salam İndirgemesi: Matematiksel Denetim
+
+**Tarih:** 23 Kasım 2026  
+**Kapsam:** Kullanıcının verdiği F17=Q16⊔O1 → Spin(10) → Pati–Salam → Standart Model önermesinin doğrulanması ve UST kapsamında tamamlama koşulları.
+
+## 1. Geçerli temsil, otomatik olmayan grup seçimi
+
+UST'nin **17 postulatı** değişmemiştir. Fiziksel bir model seçimi olarak
+
+\[
+\mathcal H_{17}=\mathbb C^{16}\oplus\mathbb C|O\rangle,\qquad
+\rho:\operatorname{Spin}(10)\to SU(16)
+\]
+
+tanımlanabilir. Burada 16, Spin(10)'un kompleks kiral spinör gösterimidir; bir adet Omnium iç durumu Spin(10) singletidir. Eğer kaynakta O1=R1 seçilirse kompleks Hilbert uzayına geçiş ayrı bir işlem olarak belirtilmelidir. Spin(10) ve SO(10) aynı global grup değildir; 16 spinör gösterimi için Spin(10) kullanılmalıdır.
+
+Yalnızca O1'in ayrılması U(16)'yı SU(16)'ya indirgemez. Q16 üzerinde determinantı farklı herhangi bir üniter matris O1'e dokunmadan etki edebilir. SO(10) kırılması için ilave Clifford yapısı ya da başka belirleyici kısıtlar gereklidir. E8 kök izdüşümünün somut haritası verilmediği sürece Vites 1'in bu indirgemeyi ürettiği söylenemez.
+
+## 2. Pati–Salam dallanması ve boyut sayımı
+
+\[
+\mathbf{16}\downarrow_{SU(4)_C\times SU(2)_L\times SU(2)_R}
+=(\mathbf4,\mathbf2,\mathbf1)\oplus(\overline{\mathbf4},\mathbf1,\mathbf2).
+\]
+
+Boyutlar 8+8=16'dır. Lie cebiri boyutları: SU(16) 255, Spin(10) 45, Pati–Salam 21, Standart Model 12. Spin(10)→Pati–Salam 24; Pati–Salam→SM 9 üreteç kırılması içerir. 17−12=5, **bir temsil boyutundan bir grup Lie cebiri boyutu çıkarttığından** fiziksel özgürlük sayısı değildir. Tetrad, yerel Lorentz simetrisi ve gerçek graviton dereceleri ayrıca sayılmalıdır.
+
+## 3. Hiperyük doğruluğu
+
+\[
+T_{15}={\operatorname{diag}(1,1,1,-3)\over2\sqrt6},\quad
+B-L={2\sqrt6\over3}T_{15},\quad
+Y=2T_R^3+(B-L)
+\]
+
+eşitlikleri \(Q_{\rm elektrik}=T_L^3+Y/2\) hiperyük konvansiyonunda doğrudur. Tüm alanlar aynı *sol-el Weyl* konvansiyonunda yazılırsa:
+
+| Alan | Çokluk | Y |
+|---|---:|---:|
+| \(Q_L\) | 6 | \(1/3\) |
+| \(u_L^c\) | 3 | \(-4/3\) |
+| \(d_L^c\) | 3 | \(2/3\) |
+| \(L_L\) | 2 | \(-1\) |
+| \(e_L^c\) | 1 | \(2\) |
+| \(\nu_L^c\) | 1 | \(0\) |
+
+Toplam 16'dır. Bu, bir fermiyon neslinin tam iç temsilidir; **üç neslin ortaya çıkışı** henüz türetilmiş değildir.
+
+## 4. Doğrudan anomali denetimi
+
+\[
+A_{SU(3)^2Y}\propto 2/3-4/3+2/3=0,
+\quad
+A_{SU(2)^2Y}\propto 3/3-1=0,
+\]
+\[
+A_{Y^3}=6(1/3)^3+3(-4/3)^3+3(2/3)^3+2(-1)^3+2^3=0,
+\]
+\[
+A_{\mathrm{grav}^2Y}=6/3-4+2-2+2=0.
+\]
+
+SU(3)'ün kübik anomalisi iki triplet ve iki antitriplet nedeniyle sıfırdır; SU(2) için renkleriyle birlikte 3 kuark çiftleti ve 1 lepton çiftleti = 4 çiftlet bulunduğundan Witten anomalisi yoktur. Sonuç, bilinen kiral SM tek-nesil anomaly cancellation'dır; Omnium'un kendi başına yeni bir teoremi değildir.
+
+## 5. Fiziksel simetri kırılması için gereken alanlar
+
+Soyut grup zinciri doğrudur, fakat fiziksel kırılma için eylemde Higgs temsilleri ve vakum beklenti değerleri gerekir. Bir örnek:
+
+\[
+\operatorname{Spin}(10)\xrightarrow{\langle210_H\rangle}
+G_{422}\xrightarrow{\langle(15,1,1)\rangle}
+SU(3)_C\times SU(2)_L\times SU(2)_R\times U(1)_{B-L}
+\xrightarrow{\langle\Delta_R\rangle}G_{\rm SM}.
+\]
+
+\(SU(3)_C\times SU(2)_L\times SU(2)_R\times U(1)_{B-L}\) altında \(\Delta_R\sim(1,1,3,+2)\) seçilirse \(T_R^3=-1\) bileşeninin Y yükü \(2(-1)+2=0\)'dır. Böylece diğer kombinasyon kırılırken Y korunabilir. 126/126bar Higgs temsilleri uygun konvansiyonda bu yapıyı içerir.
+
+Sayısal kanal asimetrisi \(\Delta=2N_b-1\), kırıcı Higgsin yerine geçmez; bir gauge singleti yalnızca potansiyel parametrelerini kontrol edebilir. UST için **yeni, koşullu** bir etkileşim adayı:
+
+\[
+V(\Delta_R,\varphi_O)=
+-[\mu_R^2-\lambda_{O\Delta}\varphi_O^2]|\Delta_R|^2
++\lambda_\Delta|\Delta_R|^4+V_O(\varphi_O)
+\]
+
+olarak seçilebilir. Sabit Omnium arka planında \(|\langle\Delta_R\rangle|^2=[\mu_R^2-\lambda_{O\Delta}\langle\varphi_O\rangle^2]/(2\lambda_\Delta)\) koşullu sonucu çıkar. Katsayılar henüz UST temel gridinden türetilmiş değildir.
+
+## 6. 17 açısal durum ile 16+1 ayrışımının sınanması
+
+17 durum üzerindeki tek-adım permütasyon \(S_{17}\), \(P_O=|O\rangle\langle O|\) projektörü ile değişmeli değildir:
+
+\[
+\|[S_{17},P_O]\|_F=\sqrt2.
+\]
+
+Dolayısıyla **bütün 17 durumun aynı çevrimsel simetriyle birbirine taşınması** ve **Omniumun tam korunmuş ayrı singlet olması**, birlikte ek kırılma veya kontrol protokolü olmaksızın tam simetri olarak sürdürülemez. Bu, UST'nin önceki 17-düğümlü grid ve Spin(10) önerileri arasındaki yeni, açık bir uyumluluk şartıdır.
+
+## 7. Seesaw ölçeğinin bağımsız testi
+
+\(\nu_R\), Spin(10)'un 16 bileşeni içinde bulunmaktadır. Ayrı \(O_1\) durumuyla aynı değildir. Gauge değişmez Majorana kütlesi için genellikle 126_H tipi sağ kırıcı alan kullanılır; \(m_\nu\simeq m_D^2/M_R\).
+
+UST'nin eski yüksek enerji ansatzı \(M_O=(\sqrt{17/\alpha}N_b)E_P\simeq30.5787337 E_P\simeq3.73333\times10^{20}\,\mathrm{GeV}\) ile **ek olarak \(M_R=M_O\)** denirse:
+
+- \(m_D=174.104\,\mathrm{GeV}\): \(m_\nu=8.11935\times10^{-8}\,\mathrm{eV}\).
+- \(m_\nu=0.05\,\mathrm{eV}\): \(m_D=136625.9\,\mathrm{GeV}\), etkin Yukawa \(m_D/174.104\simeq784.7\).
+- \(m_D=174.104\,\mathrm{GeV}\), \(m_\nu=0.05\,\mathrm{eV}\): gereken \(M_R\simeq6.06244\times10^{14}\,\mathrm{GeV}\).
+
+Bu nedenle metnin “\(M_{\nu_R}\sim M_O\) doğal olarak 0.05 eV verir” sonucu mevcut parametrelerle **çıkmıyor**. Ayrıca Omnium kütle ansatzı, önceki kafesin eksen-bileşen enerji kesmesinden 15.36 kat büyüktür.
+
+## 8. Hüküm
+
+**Doğrulanan:** Spin(10)'un 16 kiral spinörü, Pati–Salam dallanması, hiperyük üreteci, bir neslin 16 Weyl alanla kapanışı, SM yerel anomalilerinin ve SU(2) global anomalinin iptali.
+
+**Yeni UST model adayı:** \(Q_{16}\) üzerinde Spin(10), \(O_1\) üzerinde singlet, Omnium arka planının kırıcı Higgsin potansiyelini kontrol etmesi.
+
+**Açık:** 17 postulatından Spin(10)'un zorunlu seçimi; \(S=0\)'ın determinant üzerinde fiziksel kısıt oluşturması; E8 ve iki vitesin ayrıntılı kök haritası; 17-düğüm çevrimiyle 16+1 uyumu; VEV ve fermiyon kütlelerinin UST grid eyleminden hesaplanması; üç nesil ve GR+QFT'nin tam birleşmesi.
+
+## Başvurulabilir kaynaklar
+
+- https://link.springer.com/article/10.1140/epjc/s10052-020-8308-9
+- https://link.springer.com/article/10.1140/epjc/s10052-023-11696-4
+- https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2017.00043/full
+- https://academic.oup.com/ptep/article/2017/6/061B01/3904563
+
+Ek hesaplar: `UST_SPIN10_SAYISAL_DENETIM_2026-11-23.json` ve `UST_SPIN10_ANOMALI_TABLOSU_2026-11-23.csv`.

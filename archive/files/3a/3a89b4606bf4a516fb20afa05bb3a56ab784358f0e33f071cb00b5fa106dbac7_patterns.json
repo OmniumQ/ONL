@@ -1,0 +1,106 @@
+{
+  "threshold_scan": {
+    "0": {
+      "thresholds": 185,
+      "OONL_ONNLplus_distinct_adjacency": 116,
+      "max_directed_edge_difference": 10
+    },
+    "1": {
+      "thresholds": 195,
+      "OONL_ONNLplus_distinct_adjacency": 112,
+      "max_directed_edge_difference": 8
+    },
+    "2": {
+      "thresholds": 197,
+      "OONL_ONNLplus_distinct_adjacency": 104,
+      "max_directed_edge_difference": 8
+    }
+  },
+  "witnesses": {
+    "0": {
+      "threshold": 3.115594793441365,
+      "event_indices": [
+        0,
+        2
+      ],
+      "distances": [
+        3.0310996355798907,
+        3.204304136753025
+      ]
+    },
+    "1": {
+      "threshold": 2.345080995937587,
+      "event_indices": [
+        0,
+        1
+      ],
+      "distances": [
+        2.323948096846207,
+        2.3671786491169415
+      ]
+    },
+    "2": {
+      "threshold": 1.3724266693895562,
+      "event_indices": [
+        2,
+        6
+      ],
+      "distances": [
+        1.3163113659858727,
+        1.487506508296214
+      ]
+    }
+  },
+  "associativity": {
+    "ONL": {
+      "checks": 1536,
+      "failures": 72,
+      "witness": {
+        "c": 0,
+        "indices": [
+          1,
+          3,
+          4
+        ],
+        "left": [
+          3,
+          4
+        ],
+        "right": [
+          1,
+          3
+        ]
+      }
+    },
+    "OMNL": {
+      "checks": 1536,
+      "failures": 12,
+      "witness": {
+        "c": 2,
+        "indices": [
+          1,
+          3,
+          7
+        ],
+        "left": [
+          3,
+          7
+        ],
+        "right": [
+          1,
+          3
+        ]
+      }
+    },
+    "OONL": {
+      "checks": 1536,
+      "failures": 0,
+      "witness": null
+    },
+    "ONNL+": {
+      "checks": 1536,
+      "failures": 0,
+      "witness": null
+    }
+  }
+}

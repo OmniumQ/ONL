@@ -1,0 +1,9 @@
+{
+  "offline": 6992011.0,
+  "greedy": 7770757.0,
+  "local": 7417107.0,
+  "fixed": 14133456.0,
+  "switch_ns_model": 100000.0,
+  "offline_switches": 7,
+  "greedy_switches": 16
+}

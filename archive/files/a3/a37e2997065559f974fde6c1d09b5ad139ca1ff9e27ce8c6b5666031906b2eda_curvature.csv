@@ -1,0 +1,16 @@
+metric,d,radial_K,tangential_K,scalar_R
+flat,2,0,NA,0
+flat,3,0,0,0
+flat,4,0,0,0
+flat,5,0,0,0
+flat,8,0,0,0
+positive,2,1/4,NA,1/2
+positive,3,1/4,-sin(r/2)**2/(2*cos(r) - 2),3/2
+positive,4,1/4,-sin(r/2)**2/(2*cos(r) - 2),3
+positive,5,1/4,-sin(r/2)**2/(2*cos(r) - 2),5
+positive,8,1/4,-sin(r/2)**2/(2*cos(r) - 2),14
+negative,2,-1/4,NA,-1/2
+negative,3,-1/4,-sinh(r/2)**2/(2*cosh(r) - 2),-3/2
+negative,4,-1/4,-sinh(r/2)**2/(2*cosh(r) - 2),-3
+negative,5,-1/4,-sinh(r/2)**2/(2*cosh(r) - 2),-5
+negative,8,-1/4,-sinh(r/2)**2/(2*cosh(r) - 2),-14

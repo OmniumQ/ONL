@@ -1,0 +1,15 @@
+region,origin_utc,place,magnitude,scale,depth_km,lat_deg,lon_deg,sun_moon_angle_deg,tidal_frobenius_s^-2,tidal_rate_frobenius_s^-3,oonl_max_eigen,local_fault_stress_Pa,actual_reservoir_load_Pa,earthquake_probability,status
+TR,2026-12-12T06:00:23Z,Göksun (Kahramanmaraş),2.7,ML,9.7,37.9710,36.2745,34.892132149423304,2.461754740703657e-13,7.506857652815102e-19,0.9174931020162307,,,,secondary_event_sample_no_controls
+TR,2026-12-12T05:51:40Z,Ege Denizi (Karaburun),2.9,ML,8.0,38.6733,26.4523,34.82741813915062,2.462864779008046e-13,7.5072266381965025e-19,0.9177856831493689,,,,secondary_event_sample_no_controls
+TR,2026-12-12T14:37Z,Ayrancı (Karaman),1.9,ML,6.8,,,38.73273579444934,2.3939207854427656e-13,7.4892483957710875e-19,0.8993675600308716,,,,secondary_event_sample_no_controls
+TR,2026-12-12T13:46Z,Göksun (Kahramanmaraş),1.5,ML,7.2,,,38.35314008125225,2.4007851093574433e-13,7.490592568330985e-19,0.9012237735209845,,,,secondary_event_sample_no_controls
+TR,2026-12-12T13:39Z,Afşin (Kahramanmaraş),1.4,ML,7.0,,,38.301046584090216,2.401724591507867e-13,7.490783582435113e-19,0.9014774354767136,,,,secondary_event_sample_no_controls
+TR,2026-12-12T13:11Z,Kale (Malatya),1.2,ML,7.0,,,38.092691514418334,2.4054759634948944e-13,7.491566507324748e-19,0.9024893837295798,,,,secondary_event_sample_no_controls
+TR,2026-12-12T12:31Z,Merkez (Bingöl),2.6,ML,7.0,,,37.79509382862617,2.410816655858079e-13,7.492731214350809e-19,0.903927496464686,,,,secondary_event_sample_no_controls
+TR,2026-12-12T14:54Z,Sındırgı (Balıkesir),1.5,ML,5.2,,,38.85929018208482,2.3916251384558976e-13,7.488820481710688e-19,0.8987456698193347,,,,secondary_event_sample_no_controls
+TR,2026-12-12T14:51Z,Saimbeyli (Adana),1.3,ML,9.0,,,38.83695623635093,2.392030523633776e-13,7.488895596556072e-19,0.8988555292046382,,,,secondary_event_sample_no_controls
+GLOBAL,2026-12-11T15:53:29Z,104 km east of Tomioka Japan,5.0,unknown,30,,,28.618728102825642,2.563383376355695e-13,7.552415171583411e-19,0.9437258829047135,,,,secondary_event_sample_no_controls
+GLOBAL,2026-12-11T12:58:23Z,77 km northeast of Mutsu Japan,5.0,unknown,89,,,27.32563267118928,2.5826791999754647e-13,7.563985202062193e-19,0.9485728961125723,,,,secondary_event_sample_no_controls
+GLOBAL,2026-12-11T02:17:07Z,Buin Bougainville Papua New Guinea,5.0,unknown,35,,,22.605729421737344,2.647685654218427e-13,7.611373402577667e-19,0.9645360507285732,,,,secondary_event_sample_no_controls
+GLOBAL,2026-12-11T19:14:52Z,90 km northeast of Tauranga New Zealand,5.3,unknown,295,,,30.107744512982666,2.540425694049362e-13,7.539945796017343e-19,0.9379008818261578,,,,secondary_event_sample_no_controls
+GLOBAL,2026-12-12T11:20Z,199 km NW of Tobelo Indonesia,5.4,unknown,,,,37.26700903311735,2.4202419179982064e-13,7.494932039069943e-19,0.9064581519232078,,,,unconfirmed_secondary_event_no_controls

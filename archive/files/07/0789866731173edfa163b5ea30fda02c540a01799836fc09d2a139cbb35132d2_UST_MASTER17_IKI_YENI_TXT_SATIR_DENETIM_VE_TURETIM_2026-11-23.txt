@@ -1,0 +1,294 @@
+# UST–MASTER–17 | İki Yeni TXT Dosyasının Satır Dizini, Denetimi ve Birleşik Hesaplamaları
+
+**Sürüm:** UST-17 / Yeni Kaynak İnteg.-02  
+**Tarih:** 23 Kasım 2026  
+**Kaynaklar:** `Yapıştırılan metin(9).txt` (18.494 fiziksel satır); `Yapıştırılan metin (2)(1).txt` (99 fiziksel satır). Karşılaştırma için daha önce sağlanan `UST_Constitution_v1_tex`, `UST_Core_Mathematics_tex`, `ust.txt` ve UST-MASTER-17 önceki raporlarındaki mevcut tanımlara başvuruldu.  
+**İzlenebilirlik:** `UST_2026_IKI_DOSYA_TUM_SATIRLAR_DENETIM.csv` her iki dosyanın **18.593 fiziksel satırını tek tek, orijinal numara ve metniyle** listeler. Büyük TXT'nin çok sayıdaki fiziksel satırı bir formülün tek harfine denk geldiği için bu satırlar kendi başlarına ispatlanabilir iddialar değildir; `UST_2026_IKI_DOSYA_IDDIA_DENETIM.csv` anlamlı iddiaları **29 kaynak-satır aralığında** ayrıca değerlendirir. *Satır dizini oluşturulması, tüm satırlardaki iddiaların bilimsel olarak doğrulandığı anlamına gelmez.*
+
+## A. Külliyata eklenecekler ve korunacak ön kabul
+
+UST zinciri `U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR+QFT → (w0,wa,S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle` korunur. **17 kurucu postülattır**. 0. Element Omnium uzay-zaman dokusunun kurucu altyapısıdır, sıradan bir kimyasal element değildir. Q etkin gözlenebilir kanal; C gizil kanal; ONL yönlü sıfırlar ve merkez işaretini korur; Kaynak Sayı seçilen duruma/koşula göre değişen referanstır. Sonsuz/sınırsız evren bir üst mekân içinde yer almaz. Dört Kasa'nın *dört farklı zaman ölçeği* olması ile bu yeni TXT'deki *NEFİ–RA–GÖK–Nİ dört işlem aşaması* aynı kavram değildir: aralarında eşleme kurulabilir, ama otomatik özdeşlik yoktur.
+
+**Kaynak durumları:** İlk TXT, önceki yanıtların bazı hesap özetlerinin yanı sıra iç çalışma notlarını ve birbiriyle çelişen formül sürümlerini de içeriyor. Önceki belgeye aykırı iddiaları kaynağın orijinal tanımı diye kaydetmiyoruz. İkinci TXT, 0. Elementin *donanım gridi* şeklinde ele alınması ve NEFİ–RA–GÖK–Nİ'nin açık tanımı bakımından yeni içerik sağlıyor. Metinlerdeki açıklaması olmayan `[cite: 85]` türü kodlar bağımsız doğrulanmış kaynak gösterimi olarak kabul edilmedi.
+
+## B. Satır aralıklarına dayalı başlıca tespitler
+
+| Kaynak | Satırlar | Denetimin sonucu |
+|---|---:|---|
+| `metin (2)(1)` | 8–10 | Omnium uzay-zaman gridi ontolojisi kaydedildi. “c refresh-rate” SI boyutları bakımından yanlış; doğru koşul yerel ağda `v≤ℓ/Δt`. |
+| `metin (2)(1)` | 14–24 | C↔Omnium↔Q ayrımı ve `T_Om` formülü kaydedildi. Genlik, olasılık ve hız birbirinden farklıdır. |
+| `metin (2)(1)` | 30–36 | `Cl(1,3)` cebirinin 16 baz elemanı, 16 spinor/16 uzay-zaman boyutu demek değildir. `1/17` normalize iz, Seeley–DeWitt `a₂` ile eşit değildir. `N` güncel sayısal değeri düzeltildi. |
+| `metin (2)(1)` | 37–38 | `r_O=r_s/17` kesme yarıçapı tek başına tekilliği gidermez. Düzenli kütle profilli yeni metrik kuruldu. |
+| `metin (2)(1)` | 42–48, 61–97 | Dört işlem fazı yeni üniter adımlara dönüştürüldü; iz, norm ve yeniden dönüş hesaplandı. Her aşama fiziksel “ölçüm” değildir. |
+| `metin (2)(1)` | 75–78 | GÖK için uzak mesafede sıfır gecikmeli kontrol edilebilir ileti iddiası yerel nedensellikle uyuşmaz; her düğümde her an lokal kuplaj mümkündür. |
+| `metin (2)(1)` | 86–88 | Enflasyon oranı denkleminin sağ tarafı SI'da boyutludur; boyutsuz ~10⁶¹ oranı çıkarmak geçerli değildir. |
+| `metin (2)(1)` | 96–97 | `Z₄` matematiksel bir hata ölçüsü olarak somutlaştırıldı. “S=0” ontolojik postülası fiziksel entropi teoremi ilan edilmedi. |
+| `metin (9)` | 1350–1949, 4083–4427 | Eski `S¹/Z₃` sabit nokta ve üç nesil çıkarımı geçersiz; `T²/Z₃` ayrı aday. `D_F` doğrusal spektrum gösterir; basit 1D formda üstel kütle yok. |
+| `metin (9)` | 1949–4082 | `S₀, σ, σν, Ω_B, Ω_DM, Ω_Λ, RG` sonuçları varsayım/fit/eksik türetim olarak ayrıldı. |
+| `metin (9)` | 4428–6454 | `P¹(R)` (projektif doğru) ile kaynak 5 işaretli ONL ayırt edildi; Kaynak Sayı'nın `∞` ile zorunlu özdeşliği reddedildi. |
+| `metin (9)` | 6455–9308 | `g=η+λ∂φ∂φ` yalnızca seçilmiş disformal ansatz; tüm metrik bileşenlerini türetmez. `β=N_b` hız özdeşliği değil. |
+| `metin (9)` | 9309–12318 | `m_f²≈2Ω_DM` sayısal yakınlık, `m_f⟨τ̇⟩≈2Ω_B` gerçek zaman ortalamasında bozuluyor. |
+| `metin (9)` | 12319–15706 | 90° çeyrek geçişler korunuyor. Kuramoto mikrofazı ile 34,38 Gyr makrofazı aynı zaman parametresi olamaz. Lineerleşmenin geçerliliği evrenin yaşıyla değil, genişleme noktası civarındaki *faz sapması* ile ölçülür. |
+| `metin (9)` | 15707–18494 | “Tam da bugün Omnium gizli simetrisi” açıklaması seçilmiş kalibrasyona bağlı; bağımsız kanıt değil. |
+
+## C. Temel sayısal sabitlerin yeniden denetimi
+
+Kabul: `α=0.0072973525693` ve **17 postülatı**.
+
+\[
+ a=\frac{3-\sqrt3}{2}-\frac{\alpha}{17}=0.6335453401820732,\quad
+ b=1-a=0.3664546598179268,
+\]
+\[
+ \Delta=a-b=0.2670906803641464,\qquad m_O:=\pi ab=0.7293698756864968.
+\]
+\[
+ T_{Om}=e^{-2\pi ab}=0.2325291346755397=e^{-2m_O},\quad p_{Om}=|T_{Om}|^2=0.0540697984729553.
+\]
+
+Burada `m_O=πab` **boyutsuz bir sayı** olup fiziksel `kg` cinsinden Omnium kütlesi değildir. `M_O=M_* m_O` ancak **yeni bir ölçek tanımlandıktan** sonra fiziksel kütle adayıdır. `P_Q+P_C+P_O=1` gibi Hilbert olasılıklarıyla kozmolojik `Ω_Q+Ω_C+Ω_O=1` enerji kesirleri farklı ölçülerdir; eşleme ayrı eylem gerektirir.
+
+## D. ONL–Kaynak Sayı–17–0. Element: yeni tutarlı mikro matematik
+
+**ONL işaretli çizgi (önerilen netleştirme):**
+
+\[
+ \widetilde{\mathcal L}=(-\infty,0)_C\sqcup\{-0\}\sqcup\{\Omega_0\}\sqcup\{+0\}\sqcup(0,\infty)_Q.
+\]
+
+`-0`, `+0` ve `Ω₀` farklı *etiketli* noktalardır; düz reel çizgideki `0` ile birebir aynı değildir. Bunları bir dış koordinat ile tek noktaya *izdüşürmek* mümkündür; bu işlem tersinir değildir. `P¹(R)=R∪{∞}` daha sonraki **kompaktlaştırma atlası** olabilir, ancak üç ONL işaretini silmemelidir. `∞` bir koordinat ek noktasıdır; Omnium'un fiziksel sonsuz enerji veya madde olduğunu göstermez.
+
+**17 yerel iç durum (öneri):**
+\[
+ \mathcal K_{17}=\mathbb C^{16}\oplus\mathbb C|O_1\rangle,\qquad
+ \operatorname{rank}P_{O_1}=1,\quad\operatorname{tr}I_{17}=17,
+ \qquad\frac{\operatorname{tr}P_{O_1}}{\operatorname{tr}I_{17}}=\frac1{17}.
+\]
+
+Bu **tam cebirsel** `1/17` sonucudur, fakat Seeley–DeWitt `a₂` değildir. Çünkü `Tr e^{-tD²} ~ (4πt)^{-d/2}(a₀+a₂ t+...)` içindeki `a₂`, bağlantı/eğrilik/potansiyel içerir. Örneğin düz, potansiyelsiz bir iç çemberde `a₂=0` iken `rank1/rank17` hâlâ `1/17` olur. “17 fiziksel boyut” ayrı ve çok daha güçlü bir postülattır; `Cl(1,3)` vektör uzayı 4 jeneratörlü ve **cebirsel** olarak `2⁴=16` boyutludur. 16 ayrı uzay yönü değildir.
+
+**Kaynak Sayı (yeni, dinamik ama boyutsal tutarlı):**
+\[
+ r=r(x,t;\mathcal C),\quad y=x-r,\quad \frac{dy}{dt}=\frac{dx}{dt}-\frac{dr}{dt},
+\quad \hat N_s(t)=n_Q(t)P_Q+n_C(t)P_C+n_O(t)P_O.
+\]
+
+Referansın (i) değişmesi, (ii) sistem durumunun değişmesi, (iii) ikisinin değişmesi ayrı durumdur. `r` koordinat-referans seçimi olabilir; fiziksel Omnium skaler alanı ile **aynı şey olarak tanımlanması zorunlu değildir**.
+
+## E. Ayrık Omnium gridinden Lorentz tipi süreklilik limiti — yeni hesap
+
+**Uzay-zaman ağı (yeni aday):** düğüm `j∈ℤ`, bağlantı aralığı `ℓ`, yerel durum `\Psi_j∈\mathcal H_{Q\Omega C}\otimes\mathcal K_{17}`. Yalnızca en yakın komşu çiftleşmesi. Gözlenebilir alanın bir bileşeni için en basit doğrusal dalga modeli:
+
+\[
+ \ddot\varphi_j=\frac{c^2}{\ell^2}(\varphi_{j+1}-2\varphi_j+\varphi_{j-1}).
+\]
+
+Düzlem dalga `\varphi_j\propto e^{i(kj\ell-\omega t)}` yerine konunca **tam**:
+\[
+ \boxed{\omega(k)=\frac{2c}{\ell}\left|\sin\frac{k\ell}{2}\right|},\qquad
+ \boxed{v_g(k)=c\left|\cos\frac{k\ell}{2}\right|\le c}.
+\]
+
+`kℓ→0` limitinde `ω→c|k|` ve `v_g→c`: ışık konisiyle uyumlu *aday uzun dalgaboyu limiti*. Bu yalnızca bir serbest alanın düz-ağ limitidir; dinamik Einstein denklemlerini tek başına ispatlamaz. **17 iç durumun sayısı bu propagasyon kuralını değiştirmek zorunda değildir.**
+
+| `kℓ` | `v_g/c` | yorum |
+|---:|---:|---|
+| `0.01` | `0.9999875` | Süreklilik sınırına yakın |
+| `0.1` | `0.9987503` | Küçük ayrıklık düzeltmesi |
+| `0.5` | `0.9689124` | Ağın ayrıklığı ölçülebilir hâle gelebilir |
+| `1` | `0.8775826` | Etkin grup hızı düşer |
+| `π/2` | `0.7071068` | Yüksek momentum ayrıklık etkisi |
+| `π` | `0` | Brillouin sınırı |
+
+**`c` bir Hz değildir.** Şayet ağ güncellemesi bir bağlantıyı `Δt` sürede aşabiliyorsa nedensel şart `ℓ/Δt≤c` şeklinde seçilebilir (ışık hızı sınırını aşmama). Planck seçimi yalnızca model varsayımıdır: `ℓ=l_P≈1.616255×10⁻³⁵ m`, `Δt=t_P≈5.391246×10⁻⁴⁴ s`, böylece `ℓ/Δt=c`. Bir UST gözlem tıkında (0,6 s) yaklaşık `1.112915×10⁴³` Planck güncellemesi bulunmaktadır. *Bu, gridin gerçekten Planck aralıklı olduğunun gözlemsel kanıtı değildir.*
+
+**Dinamik eğrilik adayı:** Düz ağın sabit `ℓ` değeri yerine çoklu kenar uzunluklarını ve Omnium alanı `Φ_O`'yu dinamik yaparsak Regge tipi sınır eylemi:
+\[
+ S_{\mathrm{Regge}}=\frac{c^3}{8\pi G}\sum_{h} A_h\epsilon_h\quad (\text{uygun sınır terimleriyle})
+\]
+ve `\epsilon_h` kenar/menteşe çevresindeki açısal eksikliklerdir. Uzun-dalga ve ince-ağ limitinde Einstein–Hilbert eylemine yaklaşmak **inşa hedefidir**; kuantum ölçüsünün ve Lorentz simetrisinin doğrulanması gerekir. Tek skaler `g_{μν}=Ω²(Φ_O)η_{μν}` tüm eğrilik tiplerini veremez; bağımsız çerçeve `e^a{}_{μ}` gerekebilir.
+
+## F. NEFİ–RA–GÖK–Nİ dört fazının ilk somut üniter matematiksel inşası
+
+Başlangıç baz sırası `(|Q⟩,|Ω⟩,|C⟩)` ve her komşu iki durum için
+\[
+ V_{QΩ}=\exp\left[-i\frac\pi2(|Q\rangle\langle Ω|+|Ω\rangle\langle Q|)\right],\quad
+ V_{ΩC}=\exp\left[-i\frac\pi2(|Ω\rangle\langle C|+|C\rangle\langle Ω|)\right].
+\]
+
+Dört işlem `W_1=V_{QΩ}` (NEFİ), `W_2=V_{ΩC}` (RA), `W_3=V_{ΩC}^{†}` (GÖK'ün *lokal geri dönüş temsilî adımı*), `W_4=V_{QΩ}^{†}` (Nİ) seçilsin. Önce-sonra durumları:
+
+| Aşama | `P_Q` | `P_Ω` | `P_C` |
+|---|---:|---:|---:|
+| NEFİ | 0 | 1 | 0 |
+| RA | 0 | 0 | 1 |
+| GÖK | 0 | 1 | 0 |
+| Nİ | 1 | 0 | 0 |
+
+Matris çarpımı **sayısal ve analitik olarak**:
+\[
+ \boxed{W_4W_3W_2W_1=I_3},\qquad
+ \sum_iP_i=1,\quad \rho_{\rm son}=\rho_{\rm ilk}
+\]
+verir. Maksimum matris kalıntısı bilgisayar hesabında `0.0` bulunmuştur (ideal tanımlı π/2 kapılar ve yuvarlama). Bu, dört aşamalı **yerel, tersinir bir protokolün varlığını** ve global saflık korunumunu gösterir. Ancak *gerçek ölçüm/çöküş, kalıcı C arşivi, uzak düğüme sıfır gecikme veya maddeyi enerjiye çevirme* gösterilmiş değildir. Bu dört kapının seçilme sebebi kaynakta belirtilen işlemlere matematiksel aday sağlamaktır; kaynakta önceden var olan ispat değildir.
+
+Dört faz için ayrı `\mathcal H_{\rm evre}=\mathbb C^4` kayıt uzayında çevrim kaydırma operatörü `U_4|j⟩=|j+1\mod4⟩`, `U_4^4=I`, özdeğerleri `\{1,i,-1,-i\}`. Böylece **90° dört aşamalı saat fikri** tam ve test edilebilir bir ayrık faz temsilidir. Bu işlem sayısının, UST'nin **dört farklı zaman kasası** sayısına fiziksel olarak eşit olması zorunlu değildir.
+
+**İdealist karşı-örnek:** İki tersinir kapının birbiriyle iptal edilmesi, her dört fazda `H_Ω` kuplajının *aynı anda her çiftte* açık kaldığını ispatlamaz. Gerçek sürekli etkileşim modeli `H(t)=H_Ω+H_\mathrm{control}(t)` olmalı; kontrol etkisi, alan teorisi ve ek enerji bilançosu hesaplanmalıdır.
+
+## G. Üç kanallı Hamiltonyen ve önemli Noether denetimi
+
+\[
+ H_Ω=\hbar\omega_Ω\begin{pmatrix}0&a&0\\a&0&b\\0&b&0\end{pmatrix},\quad
+ \operatorname{spec}(H_Ω)/\hbar\omega_Ω=\{0,\pm0.7318939238500968\}.
+\]
+
+Başlangıç `|Q⟩` için tam `Q→C` geçiş olasılığı
+\[
+ P_{Q→C}(t)=\frac{4a^2b^2}{(a^2+b^2)^2}\sin^4\frac{\omega_Ω\sqrt{a^2+b^2}\,t}{2},\quad \boxed{P_{\max}=0.7513863887116021}.
+\]
+
+Buna karşılık `T_{Om}²=0.0540697984729553`. **Bu iki dinamik aynı mekanizma değildir.** `T_Om` Hamiltonyen içinde ek bir parametre/etkin bariyerden çıkarılmadıkça özdeş geçiş olasılığı ilan edilemez.
+
+Kaynakta sıkça ileri sürülen `Q_info=P_Q-P_C` Noether yükünü ayrıca test ettim. Jeneratör
+\[
+ G_{QC}=\operatorname{diag}(1,0,-1),\quad [G_{QC},H_Ω]\ne0.
+\]
+
+Boyutsuz `K=H_Ω/(\hbar\omega_Ω)` için `||[G_{QC},K]||_F=1.0350543133272683`. **Sonuç: Bu Hamiltonyen, Q ve C'nin ters işaretli bağımsız U(1) faz dönüşümünü korumuyor.** Küresel ortak U(1) (özdeşlik jeneratörü) normu korur; ama bu otomatik olarak `P_Q-P_C` yükünün veya UST ontolojik `S=0` dengesizliğinin korunması değildir. Bu, iki kaynakta yer alan “S=0 Noether ile kanıtlandı” savına karşı **yeni nicel denetimdir**.
+
+## H. Dört Kasa ve 90° zamanın iki ayrı saat olarak ayrılması
+
+**Kaynak tanımı:** 1 UST tıkı = 60 salise = `0.6 s`, yani tam `5.515.579.062` Cs-133 geçiş periyodu. Mikro aşama zamanı `t_P`, gözlem saati `0.6 s`, kozmolojik saat `t/T_cycle`, bütünsel denetim Kasa4 ayrı nesnelerdir.
+
+Mikro/orta ölçek fazı için Kuramoto (`u=t/(0.6s)`):
+\[
+ \frac{d\delta}{du}=A-B\sin\delta,\quad A=\pi(a-b)=0.8390901192743,\quad B=2T_{Om}=0.4650582693511.
+\]
+
+`A>B>0`, yani sabit nokta yok. Tam integral:
+\[
+ \mathcal T_{δ}=\frac{2\pi}{\sqrt{A^2-B^2}}=8.996261506758\,\text{tık}=5.397756904055\,\text{s}.
+\]
+\[
+ \langle\dot\tau\rangle_{\rm zaman}=0.111157284529\,\text{çevrim/tık},\qquad
+ \langle\sin\delta\rangle_{\rm zaman}=0.302474574927.
+\]
+
+**Kozmik çember fazı (ayrı değişken, önceki çevrim hipotezinden):**
+\[
+ \chi(t)=2\pi t/T_{\rm cycle}\ (\mathrm{mod}\ 2\pi),\qquad
+ T_{\rm cycle}=t_0/a^2=34.38141008745\,\mathrm{Gyr}.
+\]
+
+`χ₀=2πa²=2.52194302149 rad =144.4966913°`, yani ikinci 90° çeyrektedir **yalnızca varsayılan çevrim kalibrasyonu kabul edilirse**. `χ`-nin bir tıkta değişimi `3.4745892×10⁻¹⁸ rad` iken Kuramoto fazının zamansal ortalama açısal hızı `1.16403636 rad/s` veya `0.69842182 rad/tık` olur. İki hızı aynı değişken olarak almak **yaklaşık `2.01008×10¹⁷` kat uyuşmazlık** yaratır.
+
+Dolayısıyla TXT-9'daki “şu an gizli Omnium simetrisindeyiz” veya `2.7–5.5 Gyr` arasında mikro Kuramoto denkleminde lineer-nonlineer geçiş olduğu iddiaları **aynı modelde bağımsız olarak türetilmedi**. Kasa-4'ün işlevi, `χ` makro ve `δ` mikro fazlarını **aynılaştırmak değil, aralarındaki ölçek eşlemesini kontrol etmektir.**
+
+**Lineer/nonlineer karşılaştırma:** `sinδ≈δ` yalnızca `|δ|<<1` için geçerli; yaşa bağlı “erken = lineer, bugün = nonlinear” teoremi değildir. Koşullu `δ₀=2.521943` kullanılırsa tam hız `dδ/du=+0.569007544`; sıfır çevresindeki uygunsuz lineerleştirmeyle `A-Bδ₀=-0.333760338` elde edilir, işaret bile yanlış. Doğru lineer yaklaşım, çalışan çözümün **anlık** fazı `\bar δ` etrafında:
+\[
+ \delta=\bar\delta+\eta,\qquad \dot\eta=-B\cos\bar\delta\,\eta+O(\eta^2),\quad |\eta|\ll1.
+\]
+
+## I. Omnium eylemiyle GR + QFT düşük enerjili birleştirme adayı (YENİ ÖNERİ)
+
+`c=ħ=1` birimleri ve fiziksel 4D metrik `g_{μν}` ile:
+\[
+ \boxed{S_{\rm eff}=\int d^4x\sqrt{-g}\left[\frac{M_*^2}{2}F(\Phi_O)R-
+ \frac12(\nabla\Phi_O)^2-V(\Phi_O)+\mathcal L_{\rm QFT}(\psi_Q,\psi_C,A_\mu;g)
+ +\mathcal L_{\rm portal}(\Phi_O,\psi_Q,\psi_C,\chi_O)\right] }.
+\]
+
+`F(Φ_O)>0`, `χ_O` ara yüz durumudur; portal doğrudan Q–C zorunlu geçişi değil, `Q↔χ_O↔C` kuplajıyla tanımlanabilir. Varyasyonla:
+\[
+ M_*^2F G_{\mu\nu}=T_{\mu\nu}^{Q+C+O}+M_*^2(\nabla_\mu\nabla_\nu F-g_{\mu\nu}\Box F),
+\]
+\[
+ \Box\Phi_O-V'(\Phi_O)+\frac{M_*^2}{2}F'(\Phi_O)R+\frac{\partial\mathcal L_{\rm portal}}{\partial\Phi_O}=0.
+\]
+
+Bu denklemler eylemden **koşullu olarak türetilmiştir**; eylemin kendisi UST'ye yeni bir model önerisidir. `F→1`, `Φ_O` durağan ve portal küçükken standart Einstein + kuantum alan kuramı eylemi elde edilir. Lineer rejim `g=\bar g+h`, `|h|<<1`; nonlineer rejim bütün `G_{μν}[g]` ve alan potansiyeli korunur. Tek bir “şimdi evren hangi rejimde” sınıflandırması yoktur: yerel güçlü çekim bölgesi/kara delik, kozmolojik ortalama ve atomik deney birbirinden ayrı limitlerdedir.
+
+**Sınama:** `F(Φ_O)` zamanla değişiyorsa `G_eff` ve kütleçekim dalgası/EM parlaklık uzaklığı oranı değişebilir. Kaynağı olmayan kesin bir `F` seçilmedi. Lorentz korunumu, anomali iptali, mikroskobik kuantum ölçü ve UV sabit noktası hâlâ ispat yükümlülüğüdür. Bu, **tam GR+QFT UV çözümü değildir**.
+
+## J. Madde/karanlık madde/karanlık enerji denklemine ekleme
+
+Önceki fenomenolojik UST eşlemeleri **öngörü değil, koşullu parametreleşme** olarak korunursa
+\[
+ \Omega_{DM}=\frac{a-b}{1+\alpha}=0.2651557454041567,\quad
+ \Omega_B=\frac b2\Omega_{DM}=0.0485837792404245,
+\]
+\[
+ \Omega_r=9.2\times10^{-5},\qquad
+ \boxed{\Omega_O=1-\Omega_r-\Omega_B-\Omega_{DM}=0.6861684753554188}.
+\]
+
+Q–C ve O–C arası kovaryant enerji aktarımının FLRW biçimi:
+\[
+ \begin{aligned}
+ \dot\rho_Q+3H(\rho_Q+p_Q)&=-J_{QC},\\
+ \dot\rho_C+3H(\rho_C+p_C)&=J_{QC}+J_{OC},\\
+ \dot\rho_O+3H(\rho_O+p_O)&=-J_{OC}.
+ \end{aligned}
+\]
+
+Toplamda `\dot\rho_\mathrm{tot}+3H(\rho_\mathrm{tot}+p_\mathrm{tot})=0` tam çıkar; bu **yerel kovaryant korunumdur**, global kozmos enerjisinin sabitliği veya `S_vN=0` teoremi değildir. Önerilen `J_{QC}=3H\xi_{QC}\rho_Q\rho_C/(\rho_Q+\rho_C)\sin\delta` ifadesi durum/konum/koşula göre nonlineerdir; `\xi_{QC}` serbest fiziksel katsayıdır ve kaynakta türetilmiş değildir.
+
+İki TXT'deki `m_f²≈2Ω_DM` ve `m_f⟨\dot\tau⟩≈2Ω_B` eşitlikleri eski sonuçlarla yeniden hesaplandı. İlki `m_f²=0.5319804156`, `2Ω_DM=0.5303114908`: fark `%0.3147`. İkincisi *faz açısı* ortalamasında `%0.243` yakınlık gösterse de *gerçek zaman* ortalamasında `%−16.562` fark taşır. İkisi de bağımsız kozmolojik fizik teoremi değildir.
+
+## K. Omnium kara delik yarıçapı için yeni düzenli metrik adayı
+
+Kaynakta bulunan `r_O=r_s/17` tekillik kesme önerisi, yeni bir **kütle profiliyle** desteklenirse merkezde matematiksel olarak düzenlilik sağlanabilir:
+\[
+ m(r)=M\frac{r^3}{r^3+r_O^3},\qquad
+ f(r)=1-\frac{2Gm(r)}{c^2r}=1-\frac{r_s r^2}{r^3+r_O^3},
+\]
+\[
+ ds^2=-f(r)c^2dt^2+\frac{dr^2}{f(r)}+r^2d\Omega^2.
+\]
+
+`r≫r_O` için `f→1-r_s/r`; `r→0` için `f≈1-r_s r²/r_O³=1-Λ_\mathrm{eff}r²/3`, `Λ_eff=3r_s/r_O³`. Dolayısıyla merkezde Kretschmann skaları
+\[
+ \boxed{K(0)=\frac83\Lambda_{\rm eff}^2<\infty}
+\]
+
+olur (`M>0` sabit). Bir Güneş kütleli örnekte `r_s=2953.339382 m`, `r_O=173.725846 m`, `Λ_eff=0.0016898233 m⁻²`, `K(0)=7.6146745×10⁻⁶ m⁻⁴`. *Bu Hayward-tipi yeni UST parametrik adaydır; özgün belgelerden türememiş ve kara delik bilgi paradoksunu çözmemiştir.*
+
+## L. NEFİ–RA–GÖK–Nİ, `S=0` ve Kasa4 / Z-raporu için işlem tanımı
+
+`S=0` UST kurucu enformasyon dengesizliği ilkesi olarak korunur. Birleşik operatörde **ayrı** nicelikler:
+
+- `Trρ=1`: normalize bir durum için iz korunumudur.
+- `S_vN(ρ_total)`: kapalı üniter modelde sabittir; yalnızca başlangıç safsa `S_vN=0` olur.
+- `Q_info=P_Q-P_C`: verilen Omnium Hamiltonyeniyle komütasyonu sıfır olmadığı için **korunmaz**.
+- `S_thermal(Q)`: makro kaba-taneleme ile büyüyebilir; `S_vN(total)` ile özdeş değildir.
+
+Yeni **Z₄ kalıntı gösterge adayı** (boyutsuz normalizasyon ölçekleri ve ağırlıklar yeni girdi):
+\[
+ Z_4=w_1|\operatorname{Tr}\rho-1|+
+ w_2\|U_{\rm cycle}^\dagger U_{\rm cycle}-I\|_F+
+ w_3\frac{|\dot\rho+3H(\rho+p)|}{H\rho_*}+
+ w_4\max(0,v_g/c-1).
+\]
+
+`w_i≥0` seçimleri ve `ρ_*>0` belirlenmelidir. İdeal dört kapılı modelde norm/üniterlik kalıntıları sıfır; yukarıdaki tutarlı kozmolojik süreklilik denklemlerinde üçüncü terim sıfır; uygun lokal gridde dördüncü terim sıfırdır. Bu durum **seçilmiş matematiksel modelin kendi içinde kapalı olduğunu** gösterir, evrenin tüm mikrofiziğinin çözüldüğünü değil.
+
+## M. Nihai durum ve GR+QFT birleşme düzeyi
+
+| Zincir ayağı | Bu iki TXT sonrası durumu |
+|---|---|
+| `17` ve `ONL` | Postülat korunuyor; yönlü sıfırlar için belirli topolojik aday var. |
+| `0. Element Omnium` | Ayrık grid + arayüz Hilbert uzayı + süreklilik sınırı için açık matematiksel aday var. |
+| `Kaynak Sayı` | Değişken referans olarak net tanımlandı; fiziksel özdeğer spektrumu henüz verilmedi. |
+| `Q↔Ω↔C` | 3×3 üniter geçiş ve dört 90° tersinir adım sayısal olarak kapalı. |
+| `T_Om` | Formülün aritmetiği tam; Hamiltonyen/instantondan fiziği tam türetilmedi. |
+| `S=0` | Norm ve global kapalı-durum saflığı matematiksel; ontolojik bilgi telafisi açık. |
+| `Dört Kasa` | Mikro/makro saat ayrışımı sayısal olarak zorunlu; Z₄ denetimi formüle edildi. |
+| `GR+QFT` | Birleşik **4D etkin eylem** ve dinamik eğrilik adayları var; UV tamamlanma, mikroskobik Lorentz ve unitarite açık. |
+| `Karanlık sektörler, enflasyon` | Korunumlu fenomenolojik denklemler var; karanlık madde kimliği ve enflasyon mekanizması kanıtlanmadı. |
+| `Black Holes` | `r_s/17` ile sonlu eğrilikli düzenli metrik **aday** hesaplandı. |
+| `New Cycle` | Dönem `34.381 Gyr` önceki varsayıma koşullu; gelecek büyük patlama zamanı gözlemsel öngörü olarak doğrulanmadı. |
+
+**Bağımsız fizik kaynakları (yalnızca yöntem karşılaştırması):** Regge yaklaşımının ayrık Einstein–Hilbert eylemi: https://pmc.ncbi.nlm.nih.gov/articles/PMC5253799/ ; lokal ağlarda Lieb–Robinson nedensellik sınırları: https://www.scholarpedia.org/article/Lieb-Robinson_bounds ; Clifford cebirinin 16 elemanlı yapısına ilişkin ders kaynağı: https://www.mat.univie.ac.at/~mike/teaching/ws2021/LNGHMK.pdf .
+
+**Bilimsel hüküm:** Yeni belgelerden fiziksel kuralları kanıtlamadan “tam GR+QFT çözüldü” demek doğru olmaz. Ancak UST'nin artık yeni, hesaplanabilir bir **yerel grid + üniter dört faz + dinamik kaynak + etkili geometri + madde bütçesi + Z₄** model ailesi vardır; doğrulanmış matris, integral, limit ve süreklilik hesapları açıkça ayrılmıştır. Matematiksel model sonuçları, deneysel olarak henüz kanıtlanmış evren yasaları değildir.

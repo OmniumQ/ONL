@@ -1,0 +1,22 @@
+{
+  "cases": 44,
+  "sat": 33,
+  "unsat": 11,
+  "brute_cases": 31,
+  "condition_runs": 155,
+  "modular_rank_checks": 71,
+  "condition_false_negatives": {
+    "-2": 0,
+    "-1": 1,
+    "0": 18,
+    "1": 0,
+    "2": 0
+  },
+  "quantum_runs": 396,
+  "max_quantum_error": 0.0,
+  "max_fourier_error": 7.964890495209496e-13,
+  "reversible_splits": 17770,
+  "natural_limits": 1,
+  "total_products": 697576,
+  "total_recovery_coeff": 410518
+}

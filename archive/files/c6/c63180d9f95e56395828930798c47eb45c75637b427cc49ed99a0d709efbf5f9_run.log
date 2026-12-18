@@ -1,0 +1,66 @@
+profile                mode  period  pair       Fe  cycles  control_pJ   Tq_peak
+    R04                none    0.50 0.000 0.410150       0        6.00 13.851265
+    R04               fixed    0.10 0.000 0.361207     299       14.97 13.886510
+    R04               fixed    0.25 0.000 0.756869     119        9.57 13.865340
+    R04               fixed    0.50 0.000 0.817510      59        7.77 13.858263
+    R04               fixed    1.00 0.000 0.758526      29        6.87 13.854688
+    R04               fixed    2.00 0.000 0.672699      14        6.42 13.852836
+    R04               fixed    4.00 0.000 0.589104       7        6.21 13.851844
+    R04            adaptive    0.50 0.000 0.860737      44        7.32 13.864751
+    R04 adaptive_stationary    0.50 0.000 0.894022      54        7.08 13.863198
+    R04          stationary    0.50 0.000 0.820480      59        7.18 13.855930
+    R04                none    0.50 0.005 0.386168       0        6.00 13.851265
+    R04               fixed    0.10 0.005 0.341095     299       14.97 13.886510
+    R04               fixed    0.25 0.005 0.665490     119        9.57 13.865340
+    R04               fixed    0.50 0.005 0.715696      59        7.77 13.858263
+    R04               fixed    1.00 0.005 0.668055      29        6.87 13.854688
+    R04               fixed    2.00 0.005 0.598536      14        6.42 13.852836
+    R04               fixed    4.00 0.005 0.530972       7        6.21 13.851844
+    R04            adaptive    0.50 0.005 0.749217      47        7.41 13.864816
+    R04 adaptive_stationary    0.50 0.005 0.777191      57        7.14 13.863210
+    R04          stationary    0.50 0.005 0.718133      59        7.18 13.855930
+   long                none    0.50 0.000 0.288928       0        6.00 13.610785
+   long               fixed    0.10 0.000 0.359254     299       14.97 13.646065
+   long               fixed    0.25 0.000 0.734951     119        9.57 13.624875
+   long               fixed    0.50 0.000 0.769761      59        7.77 13.617791
+   long               fixed    1.00 0.000 0.677877      29        6.87 13.614212
+   long               fixed    2.00 0.000 0.550517      14        6.42 13.612359
+   long               fixed    4.00 0.000 0.457498       7        6.21 13.611778
+   long            adaptive    0.50 0.000 0.796641      70        8.10 13.623856
+   long adaptive_stationary    0.50 0.000 0.833581      95        7.90 13.621670
+   long          stationary    0.50 0.000 0.772481      59        7.18 13.615456
+   long                none    0.50 0.005 0.283187       0        6.00 13.610785
+   long               fixed    0.10 0.005 0.339524     299       14.97 13.646065
+   long               fixed    0.25 0.005 0.647841     119        9.57 13.624875
+   long               fixed    0.50 0.005 0.677164      59        7.77 13.617791
+   long               fixed    1.00 0.005 0.602733      29        6.87 13.614212
+   long               fixed    2.00 0.005 0.498924      14        6.42 13.612359
+   long               fixed    4.00 0.005 0.423206       7        6.21 13.611778
+   long            adaptive    0.50 0.005 0.697990      72        8.16 13.623919
+   long adaptive_stationary    0.50 0.005 0.728441      97        7.94 13.621721
+   long          stationary    0.50 0.005 0.679400      59        7.18 13.615456
+  rapid                none    0.50 0.000 0.477159       0        6.00 12.000000
+  rapid               fixed    0.10 0.000 0.363283     299       14.97 12.000000
+  rapid               fixed    0.25 0.000 0.782884     119        9.57 12.000000
+  rapid               fixed    0.50 0.000 0.884721      59        7.77 12.000000
+  rapid               fixed    1.00 0.000 0.893991      29        6.87 12.000000
+  rapid               fixed    2.00 0.000 0.850529      14        6.42 12.000000
+  rapid               fixed    4.00 0.000 0.770782       7        6.21 12.000000
+  rapid            adaptive    0.50 0.000 0.900848      44        7.32 12.000000
+  rapid adaptive_stationary    0.50 0.000 0.910854      48        6.96 12.000000
+  rapid          stationary    0.50 0.000 0.888042      59        7.18 12.000000
+  rapid                none    0.50 0.005 0.442865       0        6.00 12.000000
+  rapid               fixed    0.10 0.005 0.342787     299       14.97 12.000000
+  rapid               fixed    0.25 0.005 0.686738     119        9.57 12.000000
+  rapid               fixed    0.50 0.005 0.770713      59        7.77 12.000000
+  rapid               fixed    1.00 0.005 0.779343      29        6.87 12.000000
+  rapid               fixed    2.00 0.005 0.745312      14        6.42 12.000000
+  rapid               fixed    4.00 0.005 0.681918       7        6.21 12.000000
+  rapid            adaptive    0.50 0.005 0.782788      45        7.35 12.000000
+  rapid adaptive_stationary    0.50 0.005 0.791876      49        6.98 12.000000
+  rapid          stationary    0.50 0.005 0.773439      59        7.18 12.000000
+matched [{'mode': 'fixed', 'profile': 'R04', 'pair': 0.0, 'Fe_diff': 5.551115123125783e-16, 'distribution_L1': np.float64(1.3729590923362844e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'adaptive', 'profile': 'R04', 'pair': 0.0, 'Fe_diff': 7.327471962526033e-15, 'distribution_L1': np.float64(7.311466427954716e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'stationary', 'profile': 'R04', 'pair': 0.0, 'Fe_diff': 1.7763568394002505e-15, 'distribution_L1': np.float64(2.164077700676434e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'fixed', 'profile': 'R04', 'pair': 0.005, 'Fe_diff': 5.88418203051333e-15, 'distribution_L1': np.float64(7.316040405869889e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'adaptive', 'profile': 'R04', 'pair': 0.005, 'Fe_diff': 1.1102230246251565e-16, 'distribution_L1': np.float64(1.5732891606255045e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'stationary', 'profile': 'R04', 'pair': 0.005, 'Fe_diff': 3.552713678800501e-15, 'distribution_L1': np.float64(5.888417195249601e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'fixed', 'profile': 'long', 'pair': 0.0, 'Fe_diff': 8.881784197001252e-16, 'distribution_L1': np.float64(1.7036441430761523e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'adaptive', 'profile': 'long', 'pair': 0.0, 'Fe_diff': 8.326672684688674e-15, 'distribution_L1': np.float64(8.54597967912818e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'stationary', 'profile': 'long', 'pair': 0.0, 'Fe_diff': 6.661338147750939e-16, 'distribution_L1': np.float64(6.576973666204411e-16), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'fixed', 'profile': 'long', 'pair': 0.005, 'Fe_diff': 1.1657341758564144e-14, 'distribution_L1': np.float64(1.509216877989758e-14), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'adaptive', 'profile': 'long', 'pair': 0.005, 'Fe_diff': 1.5543122344752192e-15, 'distribution_L1': np.float64(2.060282283319892e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'stationary', 'profile': 'long', 'pair': 0.005, 'Fe_diff': 3.774758283725532e-15, 'distribution_L1': np.float64(5.174571708621567e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'fixed', 'profile': 'rapid', 'pair': 0.0, 'Fe_diff': 6.328271240363392e-15, 'distribution_L1': np.float64(6.696750901209747e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'adaptive', 'profile': 'rapid', 'pair': 0.0, 'Fe_diff': 7.105427357601002e-15, 'distribution_L1': np.float64(7.557065325076995e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'stationary', 'profile': 'rapid', 'pair': 0.0, 'Fe_diff': 6.661338147750939e-16, 'distribution_L1': np.float64(7.593684253452693e-16), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'fixed', 'profile': 'rapid', 'pair': 0.005, 'Fe_diff': 4.3298697960381105e-15, 'distribution_L1': np.float64(5.922074896441698e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'adaptive', 'profile': 'rapid', 'pair': 0.005, 'Fe_diff': 3.3306690738754696e-16, 'distribution_L1': np.float64(1.3580038786195625e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}, {'mode': 'stationary', 'profile': 'rapid', 'pair': 0.005, 'Fe_diff': 4.218847493575595e-15, 'distribution_L1': np.float64(5.391977961127434e-15), 'cycles_diff': 0, 'Tq_diff': np.float64(0.0)}]
+balance 3.895994638014599e-12 2.6478819137309983e-14 4.063416270128073e-14
+memory none 0.5536121169999408
+memory adaptive 0.6783609050095429
+memory stationary 0.6577297253549693

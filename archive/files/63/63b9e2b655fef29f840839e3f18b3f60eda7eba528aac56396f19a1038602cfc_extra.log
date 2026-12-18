@@ -1,0 +1,168 @@
+{
+  "root": "Ω₀",
+  "events": 672,
+  "sets": 64,
+  "structural": {
+    "subset": 4096,
+    "classical_pair": 12288,
+    "extensionality": 4096,
+    "powerset": 64,
+    "complement": 128,
+    "pairing": 16,
+    "union_axiom": 16
+  },
+  "shadow_distinct": 8,
+  "shadow_equal_distinct_pairs": 468,
+  "relations": 512,
+  "functions": 27,
+  "models": {
+    "ONL": {
+      "bijection_events": 2016,
+      "cardinality_preservation": 192,
+      "subset_transport": 12288,
+      "boolean_transport": 24576,
+      "coupled_intersections": 12288,
+      "visible_diff": 9539,
+      "empty_classical": 2187,
+      "empty_generated": 243,
+      "feedback_visible": 2716,
+      "feedback_hidden": 30,
+      "membership_changes": 18205,
+      "geometry_checks": 2352,
+      "examples": {
+        "activation": {
+          "A": [],
+          "B": [],
+          "condition": 2,
+          "result": [
+            [
+              "+1",
+              1,
+              1,
+              "i",
+              2
+            ],
+            [
+              "−1",
+              -1,
+              -1,
+              "i",
+              6
+            ]
+          ]
+        }
+      }
+    },
+    "OMNL": {
+      "bijection_events": 2016,
+      "cardinality_preservation": 192,
+      "subset_transport": 12288,
+      "boolean_transport": 24576,
+      "coupled_intersections": 12288,
+      "visible_diff": 9539,
+      "empty_classical": 2187,
+      "empty_generated": 243,
+      "feedback_visible": 2716,
+      "feedback_hidden": 30,
+      "membership_changes": 18205,
+      "geometry_checks": 2352,
+      "examples": {
+        "activation": {
+          "A": [],
+          "B": [],
+          "condition": 2,
+          "result": [
+            [
+              "+1",
+              1,
+              1,
+              "i",
+              2
+            ],
+            [
+              "−1",
+              -1,
+              -1,
+              "i",
+              6
+            ]
+          ]
+        }
+      }
+    },
+    "OONL": {
+      "bijection_events": 2016,
+      "cardinality_preservation": 192,
+      "subset_transport": 12288,
+      "boolean_transport": 24576,
+      "coupled_intersections": 12288,
+      "visible_diff": 9889,
+      "empty_classical": 2187,
+      "empty_generated": 243,
+      "feedback_visible": 2704,
+      "feedback_hidden": 42,
+      "membership_changes": 18811,
+      "geometry_checks": 2352,
+      "examples": {
+        "activation": {
+          "A": [],
+          "B": [],
+          "condition": 2,
+          "result": [
+            [
+              "+1",
+              1,
+              1,
+              "i",
+              2
+            ],
+            [
+              "−2",
+              -1,
+              -1,
+              "i",
+              6
+            ]
+          ]
+        }
+      }
+    },
+    "ONNL+": {
+      "bijection_events": 2016,
+      "cardinality_preservation": 192,
+      "subset_transport": 12288,
+      "boolean_transport": 24576,
+      "coupled_intersections": 12288,
+      "visible_diff": 10101,
+      "empty_classical": 2187,
+      "empty_generated": 243,
+      "feedback_visible": 2650,
+      "feedback_hidden": 96,
+      "membership_changes": 19549,
+      "geometry_checks": 2352,
+      "examples": {
+        "activation": {
+          "A": [],
+          "B": [],
+          "condition": 2,
+          "result": [
+            [
+              "+1",
+              1,
+              1,
+              "i",
+              2
+            ],
+            [
+              "−2",
+              -1,
+              -1,
+              "i",
+              6
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

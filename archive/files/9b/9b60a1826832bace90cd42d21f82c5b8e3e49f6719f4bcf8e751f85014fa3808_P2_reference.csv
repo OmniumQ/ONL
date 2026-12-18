@@ -1,0 +1,11 @@
+parameter,value,unit,type,source
+Global ocean volume,1338000000,km3,reference estimate,https://www.usgs.gov/faqs/how-much-natural-water-there
+Global ocean mass,1.37145e21,kg,derived using assumed mean density 1025 kg/m3,https://www.usgs.gov/faqs/how-much-natural-water-there
+Gulf Stream typical maximum surface speed,2.5,m/s,reference typical not instantaneous,https://oceanservice.noaa.gov/facts/gulfstreamspeed.html
+Atatürk reservoir capacity,48.7,km3,nominal capacity not actual water,https://www.barajguvenligi.com/genel-bilgi/7/turkiye-deki-yuksek-barajlar
+Keban reservoir capacity,31,km3,nominal capacity not actual water,https://www.barajguvenligi.com/genel-bilgi/7/turkiye-deki-yuksek-barajlar
+Karakaya reservoir capacity,9.58,km3,nominal capacity not actual water,https://www.barajguvenligi.com/genel-bilgi/7/turkiye-deki-yuksek-barajlar
+Regional Eurasia relative plate motion low,20,mm/year,1988-2005 GPS estimate,https://doi.org/10.1029/2005JB004051
+Regional Eurasia relative plate motion high,30,mm/year,1988-2005 GPS estimate,https://doi.org/10.1029/2005JB004051
+GDW reservoir polygons,35295,count,inventory v1,https://www.globaldamwatch.org/database
+GDW aggregate capacity,7405,km3,inventory capacity not water content,https://www.globaldamwatch.org/database

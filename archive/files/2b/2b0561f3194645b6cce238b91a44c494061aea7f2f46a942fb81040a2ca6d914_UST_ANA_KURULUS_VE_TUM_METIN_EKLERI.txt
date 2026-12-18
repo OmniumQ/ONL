@@ -1,0 +1,1000 @@
+<PARSED TEXT FOR PAGE: 1 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 1
+BÜTÜNSEL KAYNAK TEORİSİ (UST)
+Ana Kuruluş, Bütün Modeller ve Erişilebilir Kaynakların Eksiksiz Metinsel Arşivi
+UST–MASTER17 | 27 Kasım 2026
+321 özgün dosya | 268 metin kaydı | 917 denklem bloğu indeksi
+Uyarı: Tam tarihsel sohbet transkriptine erişim bulunmadığından bu belge erişilebilir dosya külliyatıdır; bütün 
+eski sohbet mesajlarının kelimesi kelimesine kopyası değildir.
+<PARSED TEXT FOR PAGE: 2 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 2
+1. BELGE KAPSAMI VE TAMLIK SINIRI
+Bu külliyat, 27 Kasım 2026 itibarıyla bu çalışma ortamında doğrudan açılabilen kaynakların her birini özgün 
+dosya olarak saklar. Metin tabanlı TXT, Markdown, Python, JSON ve CSV dosyaları ayrı eklerde satır sırasıyla 
+tekrar basılmıştır. PDF dosyalarının orijinalleri değiştirilmeden muhafaza edilmiş ve metin katmanları ayrıca 
+çıkarılmıştır. ZIP paketleri orijinal baytlarıyla korunmuştur. Bu kaynaklar arasında mükerrer sürümler, 
+birbirleriyle çelişen hesap iddiaları ve iptal edilen fikirler de bulunur; hiçbir dosya bu nedenle silinmemiştir.
+ÖNEMLİ KAPSAM SINIRI: Sohbet uygulamasının tarihsel konuşma arşivindeki bütün mesajlar, bu çalışma 
+ortamında sözcüğü sözcüğüne tam transkript olarak sağlanmamıştır. Bu nedenle külliyat, erişilemeyen mesajların 
+eksiksiz dökümü olarak sunulamaz. Kullanıcının bu konuşmadaki açık kararları ve erişilebilen eski yapıştırma 
+dosyaları ana kuruluşun bağlamını verir. PDF metin çıkarımı sayfa geometrisini, matematik dizgisini ve resimleri 
+bire bir yeniden üretmez; özgün PDF dosyası bunun için muhafaza edilir.
+Kullanım ilkesi: Eklerde özgün kaynakların ifadeleri düzeltilmez. Ana sentezde aynı simgenin değişen tanımları, 
+koşullu iddialar ve matematiksel tutarlılık notları izlenir. İptal edilmiş çalışma da tarihsel kaynak olarak korunur 
+ama etkin MASTER17 postülatı sayılmaz.
+2. UST HİYERARŞİSİ VE 17 POSTÜLAT
+U Ω₀ ONL Q₁₆ O₁ F₁₇ M₁₇ HΩ Δ T_Om ΦΩ GR + QFT (w₀, wₐ, S₈) CMB Black Holes ∞ → → → ⊕ → → → → → → → → → → →
+Four Cases Cosmic Calendar New Cycle → →
+17 UST'nin kurucu postülatıdır; otomatik olarak 17 fiziksel uzay-zaman koordinatı veya 17 bağımsız parçacık 
+anlamına gelmez. 17 postülatın tam kaynak metni erişilebilir kurucu belgelere bırakılmıştır: postülatları yeni 
+ifadelerle uydurup yeniden numaralandırmıyoruz.
+3. ONTOLOJİ: SOURCE NUMBER, U∞, Ω₀, ONL
+ONL = R⁻ { 0} {Ω₀} {+0} R⁺. Burada yönlü sıfırlar ayrı etiketli ontolojik elemanlardır; standart reel sayı ∪ − ∪ ∪ ∪
+sistemi içindeki +0 ve -0 ile bire bir özdeş oldukları varsayılmaz. Source Number ile U arasında otomatik eşitlik ∞
+kurulmamalıdır. Ω₀ Omnium/0. Element olup iç uniform vektör |O ve 4D etkin skaler ΦΩ birbirinden ayrılır. Q ve ⟩
+C çift yönlü kuantum/kanal ayrımlarının rolleridir. S=0 ilkesi kaynakların korunum isteğidir; bunu doğrudan tüm 
+karışık durumların von Neumann entropisinin sıfır olduğu teoremine dönüştürmek doğru değildir.
+4. 4D + 17 İÇ MOD: SPEKTRAL ÇEKİRDEK
+M₄ dört boyutlu Lorentzian manifold; F₁₇ 17 bileşenli iç durum alanıdır. L₁₇=2I S S†, o=(1,…,1)/ 17, − − √
+λk=4sin²(πk/17); rank(L₁₇)=16, ker(L₁₇)=span{o}. Q₁₆ O₁ ayrımı iç alan ayrımıdır. N_b=(3 3)/2 α/17; ⊕ −√ −
+C_cb=1 N_b; T_Om=exp( 2π N_b C_cb). qδ(j)= (2/17)cos(2πj/17 δ); cδ(j)= (2/17)cos(4πj/17 2δ). Wδ=C_cb(|qδ o| − − √ − √ − ⟩⟨
++h.c.)+N_b(|cδ o|+h.c.). B₁₇(χ,δ)=(N_b/T_Om)L₁₇+πN_b(1+χ)Wδ. M₁₇²=m₀² I+μ²B₁₇². İki vites χ=0 ve χ=1 ideal ⟩⟨
+konumlar olarak tanımlıdır; χ aradaki dinamik geçiş alanıdır. L₁₇ o=0 iken Wδ o≠0 olabilir: o, tam B₁₇ 
+operatörünün zorunlu çekirdek vektörü değildir.
+5. Q↔OMNIUM↔C, İKİ VİTES VE HARMONİKLER
+Tüm modlar aynı anda etkileşir; iptal edilen Kasa1 gölge/Floquet üç fermiyon ailesi mekanizması kullanılmaz. 
+360°/90° faz şartları, altın oran φ=(1+ 5)/2, asal örüntüler, iki vitesin sayısal frekansları ve dinamik δ,θ alanları √
+eski çalışmaların tümünde eklerde özgün biçimde muhafaza edilir. V_lock=Λ_lock⁴[1 cos(17δ 4θ)] harmonik faz − −
+kilitleme terimidir. δ fazı yalnız önceden verilmiş sürüş olarak ele alındığında hesaplanan olasılıklar, tam geri-
+<PARSED TEXT FOR PAGE: 3 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 3
+etkili alan çözümlerinin yerine konulmaz. Dinamik bir χ için tüm sürüşler ortak V(X,H,δ,θ,χ) potansiyelinden 
+türetilmelidir.
+6. MASTER17 TEK KOVARYANT EYLEM
+S_UST= d⁴x ( g){½F(ΦΩ)R ρΛ ½( X)² ½Σ_{a=δ,θ,χ} f_a²( a)² V_UST+L_SM^(kin+gauge+Yukawa)+c_W C²+c_R ∫ √ − − − ∇ − ∇ −
+R²+c_Ric R_{μν}R^{μν}+L_{d>4}}. F(ΦΩ)=M̄_P² ξΦΩ²; ξ=8/51; ΦΩ=oᵀX. V_UST=½ Xᵀ(m₀²I+μ²B₁₇²)X+(λ_X/4)Σ_j −
+X_j⁴+λ_{HΩ}(H†H)ΦΩ²+V_SM(H)+λχ χ²(1 χ)²+Λ_lock⁴[1 cos(17δ 4θ)]. UST'nin geçerli referansı olarak kaynak − − −
+dosya UST_MASTER17_REFERANS_2026_11_27/REFERENCE.md korunmuştur; eski varyant eylemler tarihsel 
+eklerdedir. Bütün fiziksel kütle, karışım, QFT determinantı ve geometri hesabı bu eylemle izlenir.
+7. ALAN DENKLEMLERİ, VAKUM VE İKİNCİ VARYASYON
+□ − ∂ ∂ − □ − ∂ ∂ − _g X_j V/ X_j ξRΦΩ o_j=0; f_a² _g a V/ a=0 (a=δ,θ,χ). F G_{μν}=T^{UST+SM}_{μν} ρΛ g_{μν}
++ _μ _νF g_{μν} F+T^{higher}_{μν}. Homojen durağan vakum için türevler sıfırken V'nin X,χ,δ,θ ve Higgs'e göre ∇ ∇ − □
+tam gradyanlarıyla Einstein kısıtının birlikte sıfırlanması gerekir. Tam kuadratik K_AB=δ²S/δΨ_AδΨ_B|
+background; etkileşimler δ³S ve δ⁴S ile tanımlanır. En küçük modların genel karışımı, sadece B₁₇'nin çekirdeğine 
+bakılarak belirlenemez.
+8. KUANTUM HİLBERT, FOCK, SPIN(10)
+H_total=H₁₇ F_QFT iç durum ve çok parçacıklı Fock uzayını ayırır. Spin(10) kompleks kiral 16 temsilindeki Weyl ⊗
+fermiyon ailesi, 17 gerçek skaler halka modunun kendisi değildir. BRST fiziksel uzayı ker(Q_BRST)/im(Q_BRST) ve 
+pozitif norm koşuluyla denetlenir. Lee–Wick yüksek türevli spin-2 kutbu ile Faddeev–Popov ayar hayaletleri ayrı 
+mekanizmalardır. Q/C ayrımında yalnız Q altuzayına indirgenen evrim Q C geçişi varsa üniter olmak zorunda →
+değildir; Q+C toplamının norm korunumu ayrıca değerlendirilir.
+9. FEHSBACH, SPEKTRAL YOĞUNLUK VE BOZUNMA
+ΣΩ(E)=H_{ΩR}(E H_RR+i0)⁻¹H_{RΩ}; ΓΩ(E)= 2 ImΣΩ^R(E) normalizasyonuna ve kullanılan rezolvente bağlıdır. − −
+Ayrık 17 iç mod, 4D sürekli momentumlu QFT son durumlarına bağlanabilir. Serbest skaler C modu için birim 
+hacim başına ρ_C(E)=E (E² m_C²)/(2π²) Θ(E m_C). Genel fiziksel genişlik Γ=Σ_f (1/(2M)) dΦ_f |M_{Ω f}|²; √ − − ∫ →
+önerilen Γ_C=M T_Om özdeşliği, matris elemanı ve spektral yoğunlukla türetilmediği sürece ayrıca model 
+varsayımıdır. λ_X ΣX_j⁴/4 için skaler tepe g_{abb}=6λ_XΣ_j X_{0j}u_{ja}u_{jb}² ve özdeş skaler bozunması 
+Γ(a bb)=|g_{abb}|²/(32πM_a) (1 4m_b²/M_a²). → √ −
+10. UV, RG, EINSTEIN VE DÖNGÜ HESAPLARI
+Spin-2 test yayıcısında D(p) 1/p² 1/(p²+M_O²) işaretli kalıntıdan ötürü optik teoremin tamamı otomatik çıkmaz. ∝ −
+D=4L 4I+Σ_vd_v genel güç sayımıdır; dört-türevli tüm köşeler için D=4; kendiliğinden tüm-ilmek sonluluk sonucu −
+çıkmaz. Bir-ilmek Γ^(1)=(i/2)STr lnK doğru başlangıçtır; determinantta eksi kalıntı ikinci log determinantını 
+otomatik eksiltmez. Beta fonksiyonunun örnek ansatz β_g=2g Bg² ve g_*=2/B, B 3.11548 verirse g_*=0.64195 olur; − ≃
+tam UST beta katsayıları için bağımsız türetim statüsü kaynaklara göre ayrılmalıdır. 17 skaler için ilgili C² 
+katsayısı 17/120, E₄ katsayısı 17/360 olarak örnek hesaplarda geçer. Karşı-terimler ve norm reçeteleri bütün −
+sürümlerde aynı değildir; tarihsel farklılıklar silinmedi.
+<PARSED TEXT FOR PAGE: 4 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 4
+11. DÖRT KASA, KOZMOLOJİ, CMB
+Kasa1 mikro/parçacık zamanı; Kasa2 sezyum/laboratuvar; Kasa3 kozmik/FLRW; Kasa4 toplam/Z-rapor. F4=1+Nb 
+Ccb² 1.08507818. H0^candidate=67.4×F4 73.13 km s 1 Mpc 1 aritmetik eşleme; gerçek gözlemsel H0 dinamik ≈ ≈ − −
+saat-metrik-ışık yayılımı ve Friedmann çözümünden hesaplanmalıdır. CPL w(a)=w0+wa(1 a), S8, CMB ve ΩΛ −
+eşlemeleri eski modellerde ayrı açıklanmaktadır; eklerde bütün varyantları korunur. 17^ 100 mekanizması −
+vakum enerjisi için önerilmiş bir basamak modeli olup Seeley–DeWitt a₂ teriminden doğrudan zorunlu iterasyon 
+teoremi değildir.
+12. KARA DELİK, BİLGİ VE KOZMİK DÖNGÜ
+Kanal C hafıza ve bilgi korunumu yorumları; Schwarzschild/FLRW iç geometri, seçilmiş omnium yarıçapı 
+r_Om=r_s/17, Hawking ve Page eğrisi, 4 Kasa kozmik takvim ve yeni çevrim kaynakları tarihsel eklere aynen 
+alınmıştır. r_s/17 bir UST ölçek önerisidir; eğrilik tensörü ve düzenlilik koşulları ek çözüm olmadan bir ispat 
+sayılmaz. S=0 postülatı, iz korunumu, tam üniter evrim ve sıfır makroskopik entropinin birbirinden ayrı nicelikler
+olduğunu koruyacak biçimde yorumlanır.
+13. TARİHSEL VARYANTLAR, İPTAL EDİLEN MODELLER
+Arşivde 25 iç mod ve 25/φ/Higgs çalışması, 4D+17D karşılaştırmaları, KO6/102D yardımcı spektral model, 
+ONL/Riemann/Weil/asal/ikiz asal operatörleri, selektif operatör, mikro rezervuar türetimleri, sonsuz+1 kanal 
+kıyasları, dört Kasa modelleri, gürültü/kuantum bilgisayar uygulamaları ve bütün karşı-teori audit dosyaları 
+korunmuştur. Sonsuz+1 aktif UST postülatı değildir; sonsuz Fock çok-parçacık uzayı ile karıştırılmaz. Kasa1-Kasa2 
+zaman gölgesi/17 Floquet hücresi/üç nesil hipotezi iptal edilmiş tarihsel nottur. Geçmişte iddia edilen güçlü ispat 
+sonuçları arşivden çıkarılmaz; ana referansa geçişte hesap öncülleriyle birlikte sınıflandırılır.
+14. KAYNAK VE HESAP DOĞRULAMA PRENSİBİ
+Her özgün dosya SHA-256 özetiyle listelenir; ZIP kaynakları aynen korunur, PDF'ler orijinal ve metin çıkarımıyla 
+birlikte saklanır. TXT, Markdown, Python, CSV ve JSON metinleri harf harf özdeş arşiv baytları şeklinde ORIJINAL 
+klasöründe tutulur; bu külliyattaki metin eklerinde karakter kodlaması çözülmüş metin bir daha gösterilir. Tüm 
+yazar/yardımcı tarafından yazılmış kodların mevcut olması, her sonucun yeniden üretildiği anlamına gelmez. 
+İndeksler ayrı saklanır. Yeni bilimsel sonuç üretmek yerine kayıtların tamamı şeffaf biçimde korunur.
+<PARSED TEXT FOR PAGE: 5 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 5
+KAYNAK DOSYALARI DİZİNİ
+001. GUHCT_UST_434_SAYFA_DENETIM.zip — 95932 bayt — SHA-256 
+926d74785a93f632c080a0d49ecad3997eb6fb9727812bf041161d360336af02
+002. GUHCT_UST_434_SAYFA_DENETIM/GUHCT_434_SAYFA_AYRINTILI_DENETIM.md — 148738 bayt — SHA-256 
+397a7d46e1309bd077fd9b7cab6e0e91b9efe1b743be65cbb69b3cefd12ab83f
+003. paper_page12.png — 123176 bayt — SHA-256 
+6070d14d96a331b5d2a9fbf2a65f00b8da2caa7b3752dbe227b05b5083b0b614
+004. user-1Vf8K8t4gmZjPTo7hArh9SYb/83ddadf7467348feb36176de690734bc/mnt/data/
+GUHCT_UST_434_SAYFA_DENETIM/inceleme_sayfa_356.png — 138738 bayt — SHA-256 
+11e03b1349dadf63f55f4cb206d8669890585c12e6e4710ba17b3e02606c738b
+005. UST17_ESZAMANLI_4MEKANIZMA_2026.zip — 7170 bayt — SHA-256 
+fd73d6751a7437d57ca3f7b5d25e15b703836fc668d5ce0ce544c7a94f84b1e4
+006. UST17_ESZAMANLI_4MEKANIZMA_2026/hesapla.py — 2701 bayt — SHA-256 
+9c45ee76a6e83ef2178b5ccc6f2f9f3b50c38dc8599e79d55760d9ece2458a36
+007. UST17_ESZAMANLI_4MEKANIZMA_2026/SONUCLAR.json — 3718 bayt — SHA-256 
+6b53a882a1af31a954b13fb81cf247e92a1452c111deb54422c4c8d9379dc034
+008. UST17_ESZAMANLI_4MEKANIZMA_2026/TEKNIK_RAPOR.md — 7453 bayt — SHA-256 
+5bdc164860e13cec081acf475dc1742cbd2f7386f5ebee42898c0bdeebef804d
+009. UST17_QUANTUM_GEOMETRY_BACKREACTION_RESULTS.csv — 2058 bayt — SHA-256 
+5c650b5cea566d82a9852045e3c0d5180c2ac83855630de5c771f557acc1ca57
+010. UST_10_YAKLASIM_2026.zip — 11810 bayt — SHA-256 
+fb938351d8a79b144a27ed39ff462e70c5423e3739da8896fd54ed21a7e03dcd
+011. UST_10_YAKLASIM_2026/ANA_RAPOR.md — 17035 bayt — SHA-256 
+0c283283dd8c599ae7cabc85770bf74a407d5f2b22119bb6446b0ef86b0de1d7
+012. UST_10_YAKLASIM_2026/hesap.py — 2768 bayt — SHA-256 
+9728f4b5f482c259d316607372e32a8395c8b93d3b8398939dd09b411683ca53
+013. UST_10_YAKLASIM_2026/sonuclar.json — 3513 bayt — SHA-256 
+969d82ece70865abb99bf0455a8bc4d823f72bddc2f2d1bceb64be1a9f62d42b
+014. UST_10_YAKLASIM_2026/spektral_boyut.csv — 810 bayt — SHA-256 
+1e9241bc9aa65024903c19629c24fb7ac155ed766ef239afc8561807be299e5f
+015. UST_4D17_GRQFT_TEK_EYLEM_2026.zip — 12284 bayt — SHA-256 
+f6027c88bd2ec76a437ad8dd61f0f04ccdd35720117004302cc0e28b6dc96fc0
+016. UST_4D17_GRQFT_TEK_EYLEM_2026/five_mode_evolution.csv — 357 bayt — SHA-256 
+61ecbe15123797c34cc0003922617fad8ba045d551636ddadee04a821c739777
+017. UST_4D17_GRQFT_TEK_EYLEM_2026/MANIFEST.json — 512 bayt — SHA-256 
+731714faf4e1792babadac40ffdf8f693c74b13f6e719ff2ea8e33840fb543a5
+018. UST_4D17_GRQFT_TEK_EYLEM_2026/matching.csv — 731 bayt — SHA-256 
+1ede3ba4b0d81b79a0c13dddb62f42e8c99315a2fe574ad11f65a14a1630f57e
+019. UST_4D17_GRQFT_TEK_EYLEM_2026/results.json — 5347 bayt — SHA-256 
+f195e39e2179d95e58d157b45f4c2ac3f4fb0dcaf80c24426ad0b4905118c57a
+020. UST_4D17_GRQFT_TEK_EYLEM_2026/TEKNIK_RAPOR.md — 10582 bayt — SHA-256 
+e8ed58ab852d3d3c2664c78f67892a90460ac068ff96458455947fe53caa300c
+021. UST_4D17_GRQFT_TEK_EYLEM_2026/verify.py — 7051 bayt — SHA-256 
+85d776202a35ee7f739150e96e6b59f36d90be1d7c9454a05b4d7b8bd1958a79
+<PARSED TEXT FOR PAGE: 6 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 6
+022. UST_4D_17D_KARSILASTIRMA_2026.zip — 7967 bayt — SHA-256 
+c3282a7ec81025846ef42e4dee2ef158cd81e698562c4937c9722e32e738e41e
+023. UST_4D_17D_KARSILASTIRMA_2026/compare.py — 3613 bayt — SHA-256 
+5fc9c22dc9ed6d724bc60b1272a4b98610cc9cfe723d3d4c4b0a22fea70b48de
+024. UST_4D_17D_KARSILASTIRMA_2026/evolution.csv — 1780 bayt — SHA-256 
+ad38de8a80950be94615f3e7855d41823ecb2056e107367a84940bc587ae2578
+025. UST_4D_17D_KARSILASTIRMA_2026/invariance.csv — 1040 bayt — SHA-256 
+173e052386eea362c5978064c2c4598481b491110bbc3a3990a905d7a99ec055
+026. UST_4D_17D_KARSILASTIRMA_2026/results.json — 8811 bayt — SHA-256 
+9d0b8077275bfb48a215b911659d348eb8a52e22b1667188f2494ad52cd8c23d
+027. UST_4D_17D_KARSILASTIRMA_2026/ring4.csv — 256 bayt — SHA-256 
+d1ec7bbea3c3e054af1c51d91e796e88e88a865509c3228f04a5843ac4588587
+028. UST_4D_17D_KARSILASTIRMA_2026/TEKNIK_RAPOR.md — 5348 bayt — SHA-256 
+ab09aa086b06cfda15514d33d70354bf1902b9d9b599a5d23032e628ee456c5d
+029. UST_ALTI_MADDE_TAM_DENETIM_2026.zip — 76644 bayt — SHA-256 
+062e07e4e08dd057879f0a8ba280b3037debc1c03772458467296fa0e7108e32
+030. UST_ALTI_MADDE_TAM_DENETIM_2026/__pycache__/master17.cpython-313.pyc — 21831 bayt — SHA-256 
+7a3253abf38c0d62db0131ac155cea9ed8968db723e89ad086c36af4262dcf71
+031. UST_ALTI_MADDE_TAM_DENETIM_2026/ANA_TEKNIK_RAPOR.md — 20397 bayt — SHA-256 
+178fdd41a87d0a9ebdabe33aab43f06e6e31be91f7aba94be2fb125d86a9625b
+032. UST_ALTI_MADDE_TAM_DENETIM_2026/hesapla.py — 9483 bayt — SHA-256 
+f12800b17d55abac35184d070b8deb8ef55ffd74bec901b931f716cd92c84064
+033. UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261124-135006).txt — 14523 bayt 
+— SHA-256 1d639e94bb2f495c24b2bff79c505a7cd8ddf3f5566d2110d01379b2c3fbd053
+034. UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261124-143512).txt — 11660 bayt 
+— SHA-256 6906e6784eca834332b808e712c8d93829e32f81ff1b2a49764024095c724bee
+035. UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261127-101416).txt — 13064 bayt 
+— SHA-256 e63cc57e205d033b1b858d2dc5978e7fbc0ed85dd1bb03376366f247e702e353
+036. UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261127-102908).txt — 10712 bayt 
+— SHA-256 2d3ef0ac4d326ada4a52c26053cf38633f81fcdc137b461d2e54a2d905e4b1cd
+037. UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261127-103357).txt — 13645 bayt 
+— SHA-256 e28e389645062d044dcd0067b5a48e77bb4eeeed191c3763463cc22b16a62043
+038. UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261127-134436).txt — 13481 bayt 
+— SHA-256 ad6a1744c09712d809405047d0f8349d9bfe2ab3dc18cc4b78bf3f378fc64a9d
+039. UST_ALTI_MADDE_TAM_DENETIM_2026/KUADRATIK_SPEKTRUM.csv — 460 bayt — SHA-256 
+f85a485f5827c9b08ecf63ee27ae0fb2cff23784f2697486822f5b5cdcec34ee
+040. UST_ALTI_MADDE_TAM_DENETIM_2026/MANIFEST.json — 1885 bayt — SHA-256 
+4ce218d959f1d9a4a029155bfd4950ab1930a67a59218b5f3032569cfa9c93e9
+041. UST_ALTI_MADDE_TAM_DENETIM_2026/master17.py — 9292 bayt — SHA-256 
+46c84f19ce7113bae2cd1ea55a2b0b8ef18efd6d127be94f24411dbe13c7526a
+042. UST_ALTI_MADDE_TAM_DENETIM_2026/MASTER17_DONDURULMUS_REFERANS.md — 12299 bayt — 
+SHA-256 884abb1c5ebfe25de54d3844876fb8572fdd8fd11185070dee228562aa73b6ab
+043. UST_ALTI_MADDE_TAM_DENETIM_2026/README.md — 1306 bayt — SHA-256 
+5f05ad0f74f2366fe54453199c77002c0cf3e4109fcea35bf441c42c4f957194
+<PARSED TEXT FOR PAGE: 7 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 7
+044. UST_ALTI_MADDE_TAM_DENETIM_2026/requirements.txt — 36 bayt — SHA-256 
+3f484a4dacdced916b753b4e69799a63f2ecb22d9e197779fd274abb400dd8e8
+045. UST_ALTI_MADDE_TAM_DENETIM_2026/SONUCLAR.json — 11789 bayt — SHA-256 
+2c8847a0685431480c656b906fa0177811a1e7925f07b43985f01b4bb221bad0
+046. UST_ALTI_MADDE_TAM_DENETIM_2026/TEST_KAYDI.txt — 4676 bayt — SHA-256 
+1900b3bbde73cb917e99e43a3b64bbac183795064a2e5792abb58a28a2a02a6d
+047. UST_ALTI_MADDE_TAM_DENETIM_2026/UV_GRAFIKLER.csv — 137 bayt — SHA-256 
+d3b421efa80a040079de5ef73c95894cc577b449640cd47fb93ab97f5408da74
+048. UST_arXiv/UST_17_KOZMOLOJI_KARSILASTIRMA.csv — 373 bayt — SHA-256 
+2eabf744a218bcb827a2fae32d93f0177c3191ec25ed6ff448559a89b4811fa2
+049. UST_arXiv/UST_arXiv_GR_QFT_Kaynak_Haritasi_2026-11-24.md — 4163 bayt — SHA-256 
+8e41c369f93a587ecb830a60e2d90540f1c041b7e2e48dc2c9bcb8066c7c1771
+050. UST_arXiv/ust_arxiv_integrated_calculations.py — 4252 bayt — SHA-256 
+56bc31bb298db645bcd5e4e5400e2d6d61d011ec8d2cc78806a3ba8c6b89934a
+051. UST_arXiv/UST_MASTER17_ARXIV_UYARLAMA_HESAP_PAKETI.zip — 9941 bayt — SHA-256 
+d3822351aebed2a09f9098f10fc01b4f6c194de587b4b0247a63cd066756f9cc
+052. UST_arXiv/UST_MASTER17_ARXIV_UYARLAMA_SAYISAL_ARASTIRMA_2026-11-24.md — 9675 bayt — SHA-256
+4021611738c6dddaa69dc8e0b7019ed6acf0cf09b778c9260cb6d2c368d33023
+053. UST_BAGIMSIZ_GR_QFT_KARSILASTIRMALI_ARASTIRMA_2026-11-24.zip — 13068 bayt — SHA-256 
+5d9701143e96de93a2f869c92711a6191143149ffd7549fab2d55941b2433613
+054. UST_FIZIK_MATEMATIK_CIFT_DENETIM_PLUGIN.zip — 4959 bayt — SHA-256 
+b980fdf3596678229b0e5e358ead1f4415e9edd10371a38d964dd62900a6b13f
+055. UST_FOCK_4D17_2026.zip — 10875 bayt — SHA-256 
+0ac85b40b3f97bf45c99814edc56cbd22a7d41c4cf1ae8fe6326df75920358e3
+056. UST_FOCK_4D17_2026/channels_fock.csv — 1113 bayt — SHA-256 
+9450b0500f06b613453577ee1efe39ed693872b0d75aa98a167fa8d171800232
+057. UST_FOCK_4D17_2026/README.md — 441 bayt — SHA-256 
+1984380200170f5dbd820a52e06f480f9c3004bea8a9efd6754ce775605e6917
+058. UST_FOCK_4D17_2026/results.json — 4146 bayt — SHA-256 
+59edb49ac6b2816717b30504e46e4ebe16106071b20454f886f3543897278f74
+059. UST_FOCK_4D17_2026/TEKNIK_RAPOR.md — 10321 bayt — SHA-256 
+e4c1eb5b42bcde160eacd90974602f8475b2221f1395db199699f2106f665fde
+060. UST_FOCK_4D17_2026/tensor_background.csv — 520 bayt — SHA-256 
+03372cf724868d73804a29f2b7b384165946f3bd1912ef4453ee65cab021976f
+061. UST_FOCK_4D17_2026/verify.py — 3423 bayt — SHA-256 
+22dd2ee4f1950051bdd155f4f746c935119201113eeb05c90526e722878906fe
+062. UST_FOCK_UV_TEOREM_DENETIM_2026.zip — 7723 bayt — SHA-256 
+71f5743f8663ea8a72c68d2a874a0c871cc028c722cda0e05a5d8e9bf11c582b
+063. UST_FOCK_UV_TEOREM_DENETIM_2026/README.md — 507 bayt — SHA-256 
+05d76eefa92b06d724443597b01823821a06784bbf6b9955b030cf966b0fdd57
+064. UST_FOCK_UV_TEOREM_DENETIM_2026/results.json — 717 bayt — SHA-256 
+cc3fab51244ee36376157e8c7d8b5520ae4016357147a3731d75a7115c305d66
+065. UST_FOCK_UV_TEOREM_DENETIM_2026/TEKNIK_RAPOR.md — 8387 bayt — SHA-256 
+1d08f2a2fbbc73c5a417d62059391ded2fa510d911ccbf71ac36f0e8287d832c
+<PARSED TEXT FOR PAGE: 8 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 8
+066. UST_FOCK_UV_TEOREM_DENETIM_2026/verify.py — 2715 bayt — SHA-256 
+f22b2a3241193d808a06304dd4ecfffc95b54dd61d5a6808a9b80f29320734dd
+067. UST_GRQFT_PATTERN_AUDIT.zip — 6875 bayt — SHA-256 
+e4c6167625c310ada35adabfd76af670c795519b30a390df2d10b1432fff0d30
+068. UST_GRQFT_PATTERN_AUDIT/calc.py — 2112 bayt — SHA-256 
+4cf61ec939a12129e2df3e621c4f7971ba3a6df5e38a560a5604de5f0e7ef71f
+069. UST_GRQFT_PATTERN_AUDIT/RAPOR.md — 6161 bayt — SHA-256 
+7d5169c2f1b1b3aa555799fec9307c4be52d0dad5a8ab461d0bb2d806ca42232
+070. UST_GRQFT_PATTERN_AUDIT/results.json — 5906 bayt — SHA-256 
+bb5fa0d93f680729f516042952343f90e8e6575f47676acc28fe0f2181873721
+071. UST_GRQFT_PATTERN_AUDIT/scenarios.csv — 1317 bayt — SHA-256 
+5cdf836f1be3753a33d92927005b3ece91c22f1f2e88889532398d83c57d7f73
+072. UST_KASA4_FAZ_2026/ust_16_senaryo.csv — 2891 bayt — SHA-256 
+69aef5cc3b44478e3926db7cdf4f0a6ff75bb6c2fdb184f5485f102f8c9d7fb0
+073. UST_KASA4_FAZ_2026/ust_case_phase.py — 4628 bayt — SHA-256 
+999bc2d3654c7a1130d155228a02cf5e7410f9a3e9816aed6cd59e44ec3c9047
+074. UST_KASA4_FAZ_2026/UST_DORT_KASA_FAZ_TUNEL_ISI_TEK_INCELEME.md — 6569 bayt — SHA-256 
+4d5662723c6afc6c229e339e9dc994727420c26132523db4645fb65482d99ab2
+075. UST_KASA4_FAZ_2026_PAKET.zip — 140574 bayt — SHA-256 
+00f17c70d077b8f52076ce94ccec10e264adff60ceb85c2f5569eee0d5599cfb
+076. UST_L.pdf — 182237 bayt — SHA-256 
+63e19f9307a07cb6e3fbb0923226d7b3f211fe0a5e6227dc60a64b2d21a8ae6b
+077. UST_LIF_BAGLANTISI_DUZELTILMIS_2026.zip — 5951 bayt — SHA-256 
+f3e67613e4f2d663a8d3752a9c3eb8de416354b8bbbc3ddf2d151410fe261cb7
+078. UST_LIF_BAGLANTISI_DUZELTILMIS_2026/results.json — 1462 bayt — SHA-256 
+34bfbd2cef8e0da64e746a1d33dcc037b0913fed8b7121dc21feffe173381773
+079. UST_LIF_BAGLANTISI_DUZELTILMIS_2026/TEKNIK_RAPOR.md — 5625 bayt — SHA-256 
+18b3be645332ff2403b72d70e4acb6d4bcb9bb63fae8bd5d66402507ae6b2c33
+080. UST_LIF_BAGLANTISI_DUZELTILMIS_2026/verify.py — 3017 bayt — SHA-256 
+a5bb2f52c3b19f1cf26ed70c87288566e1b8f88f0a1b81f4de129be88c3863fe
+081. UST_LITERATUR_2026_11_24/ust_crosscheck.py — 3867 bayt — SHA-256 
+128214d33f194b197e79b2ad2479df64059978bf03037176565011ab57948081
+082. UST_LITERATUR_2026_11_24/UST_KARSILASTIRMALI_MATEMATIKSEL_FIZIK_ARASTIRMA_RAPORU.md — 
+17624 bayt — SHA-256 0815002c819ab1555c6d9ae655c6420c3ec76f0a2b44e8a4289d3d106bbbc52f
+083. UST_MASTER17_25_PHI_ESZAMANLI.py — 5267 bayt — SHA-256 
+af62b0cd4d4f291caf0983931cb79260f3e85d01c52320824c96aed9c38c3205
+084. UST_MASTER17_25_PHI_HIGGS_KOVARYANT_YENIDEN_KURULUS.md — 21109 bayt — SHA-256 
+45ae273a6ed64e3d155e20d78a0922c5dda618edddf643dd81a3c4e045fbf1fa
+085. UST_MASTER17_25_PHI_HIGGS_TAM_ARASTIRMA_PAKETI.zip — 731444 bayt — SHA-256 
+716bc8bae4d506ee9288cce4d4965f4cd6c0e1b2ddcb606065d2d27210090806
+086. UST_MASTER17_25_PHI_KARSILASTIRMA.csv — 1994 bayt — SHA-256 
+a35418b3891798a68cd87a2b20cfcc340a9823735734dcabef17fc1945b20256
+087. UST_MASTER17_7_BILESEN_DENETIM_PAKETI.zip — 6357 bayt — SHA-256 
+ab88da8061ba56dd417bd03de99ee24bc479731e4b029b98072274576efe4f1e
+<PARSED TEXT FOR PAGE: 9 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 9
+088. ust_master17_7_bilesen_kontrol.py — 1712 bayt — SHA-256 
+8cb67d217627e2465a61e25fd072121616b65368e1fcabdfa0ad95cc53036e50
+089. UST_MASTER17_7_BILESEN_KOVARYANT_KONTROL_2026-11-24.md — 7539 bayt — SHA-256 
+c30bf351958ee06805c5ce40492ac6a5e621d4d4f7c768b2c95015fe969154e2
+090. UST_MASTER17_BIRLESIK_KAYNAK_DENETIM_VE_SIMULASYON_2026-11-24.zip — 18570 bayt — SHA-256 
+9d47ebaab37529c5e9311f9f336e29ba3b4f55cb8eeecf855efbebc60bbd7aa0
+091. UST_MASTER17_BUTUN_MODELLER_BIRLESIK_KURULUS_2026-11-24.md — 30156 bayt — SHA-256 
+de06a51e2de0804c190d6bb28cbfe185adf4af608ca7a72f2da4ddd771d802da
+092. UST_MASTER17_es_zamanli_ornek_simulasyon.py — 5168 bayt — SHA-256 
+ee782a0cb1356d8dec4b26ca74238ee1ca655fe74aeea976ed02fa55b83028bf
+093. UST_MASTER17_KAPANIS_V1.zip — 14303 bayt — SHA-256 
+f0ba331b24866e736175aad33bbfa95d800b760671ce5027caa772f9ffdd4641
+094. UST_MASTER17_KAPANIS_V1/ANA_RAPOR.md — 7658 bayt — SHA-256 
+3f3463cfc3f204d0e929b6da3cfd532b54d52243e3a6a8aafa25aca5d93cd935
+095. UST_MASTER17_KAPANIS_V1/einstein_cercevesi.csv — 196 bayt — SHA-256 
+35e65a85758f393e06d721d12ad6f06d033d092d6953efae73c5819ba078479e
+096. UST_MASTER17_KAPANIS_V1/iki_vites.csv — 453 bayt — SHA-256 
+51bec36254443d60bcd4a4f349e1c8c884ac6944bffbe83efa5d915a9e71e34b
+097. UST_MASTER17_KAPANIS_V1/kanal_evrimi.csv — 721 bayt — SHA-256 
+daeddd0dd7ae33e567519a7a4490800b3db29f5904cb11843e955ac04f3c7232
+098. UST_MASTER17_KAPANIS_V1/master17_closure.py — 8408 bayt — SHA-256 
+6f677d2905232e86038af61a28bff8858cf407104e41c6a9ea00267db03b510f
+099. UST_MASTER17_KAPANIS_V1/sonuclar.json — 11909 bayt — SHA-256 
+5234380430342a0f0a604cba60a13beac6922fb54edfc599193eed92822c5b12
+100. UST_MASTER17_KAPANIS_V1/spektral_metrik.csv — 836 bayt — SHA-256 
+5b6c5a70b0b9f2cc04ca401bd7d9171a039ef4febd1907e66af4055c7843d8ef
+101. UST_MASTER17_KAPANIS_V1/testler.csv — 1878 bayt — SHA-256 
+e8713c300ebeb61a27b39b285cba9e17f383c5e4ca6836cd522de6fef54e21fa
+102. UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026.zip — 10133 bayt — SHA-256 
+b38682b5ef52d8796f1d51f281cdd51d3d361a5cc7772671c1dcb77c21323871
+103. UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/hesap.csv — 1455 bayt — SHA-256 
+19a6953d171b7dd6c48d314db3d33755be9c778c634501562a6d1802dd922545
+104. UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/hesap.py — 1573 bayt — SHA-256 
+386a9e1a24bcdb9ca262639aeba4139b7aca2ebf248a13cc605f4eaadced7714
+105. UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/sonuclar.json — 3122 bayt — SHA-256 
+448454c5d409d0998d4409fccaeaaaf20f91a59ee31bfa86eb13be8c4cfaf697
+106. UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/TEKNIK_RAPOR.md — 13596 bayt — SHA-256 
+7d54acf27323c5b3e1d00c91eec78fab09c2d70d51eb8da7b90468a075266937
+107. UST_MASTER17_PHI_ASAL_GRID_ORUNTUSU.png — 658788 bayt — SHA-256 
+1ec280dabb476598917f63cd304f75d98a32af1fc7dbd820fb7690d9212e44fc
+108. UST_MASTER17_PHI_ASAL_KANAL_C_KARSILASTIRMA.png — 57729 bayt — SHA-256 
+483edfbf22c8b9b7b720c922788c40644eac8098d6e1ed8ba92bce92b37a702e
+109. UST_MASTER17_QC_MUHENDISLIK/UST_MASTER17_KUANTUM_BILGISAYAR_TEK_SISTEM_RAPORU.md — 
+9625 bayt — SHA-256 976d9bc3617fc54a85857fc6276a6dc14ad149f675891df66b149b9471eb2013
+<PARSED TEXT FOR PAGE: 10 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 10
+110. UST_MASTER17_QC_MUHENDISLIK/UST_MASTER17_QC_PHASE_ENTANGLEMENT_REPORT.zip — 19231 bayt 
+— SHA-256 52dcaf3cce2ca3f2521986f641f39a5d6fae695b04d7d0519379855875864dd8
+111. UST_MASTER17_QC_MUHENDISLIK/ust_qc_phase_sim.py — 7423 bayt — SHA-256 
+a717fe551c9652224d875bca81f7afd222c3cd4d7d27a549963800d7bb17ce6b
+112. UST_MASTER17_QG1_CALCULATIONS.zip — 12491 bayt — SHA-256 
+34a0119d466d8b226a4a0b09fb31d694a042e3930074c199813551d5bfa6fd22
+113. UST_MASTER17_QG1_TECHNICAL_REPORT.md — 14320 bayt — SHA-256 
+53a3c716585ca349297b9bc25fca6ab6a95739306f3d8ed50aa9efdff6da9820
+114. UST_MASTER17_QG_4KASA_V2.zip — 41490 bayt — SHA-256 
+cd9875ea0bfbb9a2d1df93459b103370f4a34c38ce9e06318ff2ecfbcaf922bd
+115. UST_MASTER17_QG_4KASA_V2/__pycache__/master17.cpython-313.pyc — 21824 bayt — SHA-256 
+bccb70003dd191c1c60a105a3e97da666408d2b306fe28aba33acde09f9ca97a
+116. UST_MASTER17_QG_4KASA_V2/__pycache__/ust_qg_v2.cpython-313.pyc — 21529 bayt — SHA-256 
+88bd04e14cab501bff975231853f1f3eec9e4ef2320cd5878802348b1ccd244b
+117. UST_MASTER17_QG_4KASA_V2/flrw.csv — 3603 bayt — SHA-256 
+8c0f02afb6d5a226197a47da39d539dd88395dfb3116d201cc5e7ebccc2ee87c
+118. UST_MASTER17_QG_4KASA_V2/hiz_kutle.csv — 1109 bayt — SHA-256 
+ae2d42271f2ccb66c1c41bfd8330d6783166a885dfdac6819fe3a1b92eae28cc
+119. UST_MASTER17_QG_4KASA_V2/kanal_hiz_gecis.csv — 14940 bayt — SHA-256 
+e69f7ebbe1699d2f60d24022ae7dc5e29838fb328a0d935b52dcb549341ab8e1
+120. UST_MASTER17_QG_4KASA_V2/kanallar.csv — 1661 bayt — SHA-256 
+df676703f805f5ec1016fb3ef5b6575e57c340b4af2cc8370cbd1cb21e76429d
+121. UST_MASTER17_QG_4KASA_V2/MANIFEST.json — 1181 bayt — SHA-256 
+f8886fa6e14baa7c77cadfbb389e70d56beeb906c1df1fe671c135f821b5a989
+122. UST_MASTER17_QG_4KASA_V2/master17.py — 9292 bayt — SHA-256 
+46c84f19ce7113bae2cd1ea55a2b0b8ef18efd6d127be94f24411dbe13c7526a
+123. UST_MASTER17_QG_4KASA_V2/run_all.py — 272 bayt — SHA-256 
+e3e1f0eea68a4ccc94bf55f223c505836d5d8ad8421283fdc01c4ce782b796ca
+124. UST_MASTER17_QG_4KASA_V2/sonuclar.json — 57220 bayt — SHA-256 
+4db23ac94aaa66e014c199c28a9cc206ecb6e7193e3847f97607586e8b977d50
+125. UST_MASTER17_QG_4KASA_V2/TEKNIK_RAPOR.md — 17357 bayt — SHA-256 
+1ed7be707c3b57f01cafed2b93af3f5469e1a9b79fbcbcabed77325653b12467
+126. UST_MASTER17_QG_4KASA_V2/test_qg_v2.py — 2864 bayt — SHA-256 
+1f249c9aac91c5511cd7b8df9ca15f1e9d133fff07d852311aa765ed631dffe3
+127. UST_MASTER17_QG_4KASA_V2/ust_qg_v2.py — 12036 bayt — SHA-256 
+68321b8e5273c1bdaf575f8ed107a76c4dde08f1f7cfaa39891d2f9d45c7230b
+128. UST_MASTER17_REFERANS_2026_11_27.zip — 23165 bayt — SHA-256 
+b89170a504660bba82330a65311b25cbe946088af38059c9726e46c73cef4fe8
+129. UST_MASTER17_REFERANS_2026_11_27/__pycache__/master17.cpython-313.pyc — 21832 bayt — SHA-256 
+704a1d9fe15f9749f6bfda2134b80816201fb19745b3de6a19d69cbf1ca8d427
+130. UST_MASTER17_REFERANS_2026_11_27/ko6_auxiliary.py — 2616 bayt — SHA-256 
+d4261770d49c640bc0d09d7034c87451945085d97f56cb19643c1fc193270333
+131. UST_MASTER17_REFERANS_2026_11_27/ko6_results.json — 1732 bayt — SHA-256 
+4bddbfee9c4d2abd236a751666c9c7d26fab9ff6bee461eb8f373820197cf094
+<PARSED TEXT FOR PAGE: 11 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 11
+132. UST_MASTER17_REFERANS_2026_11_27/MANIFEST.json — 3967 bayt — SHA-256 
+bc6edc79e131978f2a193cc949a0d476d295415487e000f2140bc3d2c28ac34a
+133. UST_MASTER17_REFERANS_2026_11_27/master17.py — 9292 bayt — SHA-256 
+46c84f19ce7113bae2cd1ea55a2b0b8ef18efd6d127be94f24411dbe13c7526a
+134. UST_MASTER17_REFERANS_2026_11_27/PARAMETERS.json — 2556 bayt — SHA-256 
+e8fa1fc4781587576b56829df7b0b355f232900e396e17e9215ab11ba1ecd664
+135. UST_MASTER17_REFERANS_2026_11_27/REFERENCE.md — 12299 bayt — SHA-256 
+884abb1c5ebfe25de54d3844876fb8572fdd8fd11185070dee228562aa73b6ab
+136. UST_MASTER17_REFERANS_2026_11_27/results.json — 8015 bayt — SHA-256 
+4c39f1466f131401c02194bed1e7abf273eb0df2bae955cf615f83a0ab355bee
+137. UST_MASTER17_REFERANS_2026_11_27/run_all.py — 1216 bayt — SHA-256 
+fab2220eaf7de3c447e3fb6ccd151001b02044d4ec649b2c65bca042bbc951db
+138. UST_MASTER17_REFERANS_2026_11_27/SOURCES_SHA256.json — 2146 bayt — SHA-256 
+e484b0ce255cb95bfa9d6854d50251c8189b9e922d4767c584c1792d338ca242
+139. UST_MASTER17_REFERANS_2026_11_27/test_master17.py — 7665 bayt — SHA-256 
+4cfeff3b50bc0f3bbc0b3d9cac5bf80bf09355229a7d9e677915f680137ed6ca
+140. UST_MASTER17_TEK_CEKIRDEK_2026.zip — 14036 bayt — SHA-256 
+4e85720787e392b2f24bd417273cb495495d5f77084479d0f5dc69e5efdab04c
+141. UST_MASTER17_TEK_CEKIRDEK_2026/ANA_RAPOR.md — 8805 bayt — SHA-256 
+6287e8f39f9e9765e35e2eb67cedd1bdfc4c92873f35323136ddb7973a2a6726
+142. UST_MASTER17_TEK_CEKIRDEK_2026/kanal_donguler.csv — 2019 bayt — SHA-256 
+829e9653a021b3099806c4171326b07296f65724e57430ae0d441b3d609597a8
+143. UST_MASTER17_TEK_CEKIRDEK_2026/master17.py — 8599 bayt — SHA-256 
+465b5c46b52daaa574c7c02c04cb82d71c06ce2250c395a1f6ce149b6c7a259a
+144. UST_MASTER17_TEK_CEKIRDEK_2026/README.txt — 512 bayt — SHA-256 
+654f0b9f51d4cd732c42fabb8767205adffa693851bccebe0a8ca27eb941a809
+145. UST_MASTER17_TEK_CEKIRDEK_2026/sonuclar.json — 6335 bayt — SHA-256 
+9daa7d320746a5ff3d2398ae75b08c9f50ca7a7f13e764da48f01e4cd46e4673
+146. UST_MASTER17_TEK_CEKIRDEK_2026/testler.csv — 1053 bayt — SHA-256 
+e761722bc80c0d47de1aa503ccef08e0ab292dac432f8ec88415388a18c0a671
+147. UST_MASTER17_TEK_CEKIRDEK_2026/zaman_evrimi.csv — 675 bayt — SHA-256 
+71b9be08bf4700005977fb3372ff51202134c1b2c34d53154d37e35f2f922b26
+148. UST_MASTER17_TEKILLIK_VE_HESAP_2026.zip — 11059 bayt — SHA-256 
+d8aed16d63f9bf46f95fa29aabf8e28efeb6beea69252ff83e0dfb37de737b8c
+149. UST_MASTER17_TEKILLIK_VE_HESAP_2026/ANA_RAPOR.md — 8826 bayt — SHA-256 
+cb3838b27289c7a45f438844090604a3307f2e942ce1427cb5ee4df7b3eb64e8
+150. UST_MASTER17_TEKILLIK_VE_HESAP_2026/belirlenebilirlik.csv — 152 bayt — SHA-256 
+ff30e78581b42dae0df3013f2b92799e7d40e1ec27ba8e720d98292285b076be
+151. UST_MASTER17_TEKILLIK_VE_HESAP_2026/sonuclar.json — 5948 bayt — SHA-256 
+988218257eeef82101e032aec00f5bcd2bd74cc8557d09fd7e7b9b42b9871123
+152. UST_MASTER17_TEKILLIK_VE_HESAP_2026/tekillik_testi.py — 7018 bayt — SHA-256 
+1f4a1afeeaf284ab3b5beb823066686a6ba3558d692d0456fa2785028d31f373
+153. UST_MASTER17_TEKILLIK_VE_HESAP_2026/testler.csv — 858 bayt — SHA-256 
+5fd922a52e28bb63c040b45a7ce2788a6853bf2d4a97d4328b2e49903b39db75
+<PARSED TEXT FOR PAGE: 12 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 12
+154. UST_MASTER_SENTEZ_2026.zip — 10346 bayt — SHA-256 
+365edbfa02176b28deb500d16d9d28da651c7d2babf4f35b485f178552cef407
+155. UST_MASTER_SENTEZ_2026/hesap_kontrol.py — 1597 bayt — SHA-256 
+ca07342bd341cb2171452bab3c211cb79c072798227989bfb2fdc1910053da27
+156. UST_MASTER_SENTEZ_2026/sayisal_kontrol.json — 1398 bayt — SHA-256 
+c79c608730d821136fdc52ecc751c174284017e8663ae79b2f363cafa8881322
+157. UST_MASTER_SENTEZ_2026/UST_MASTER17_BUTUN_KAYNAKLAR_SENTEZ.md — 16225 bayt — SHA-256 
+8e94a6b49a82533c5a8812a4e2d759a199229399cae058a47e9456adb2f96221
+158. UST_MICRO_DERIVATION/12_scenario_results.csv — 2458 bayt — SHA-256 
+339441d8f39076fd9a03ad65163e93d21dc4689d034a91d4f02184bdcd9371bf
+159. UST_MICRO_DERIVATION/derive_ust17.py — 4619 bayt — SHA-256 
+a5746223320864cf01d1801fd82224281a0bc4aeb742c07d607997360762c16b
+160. UST_MICRO_DERIVATION/UST_17_REZERVUAR_KORELASYONU_MIKRO_TURETIM.md — 9877 bayt — 
+SHA-256 e896537e99df1447c20a3e71558bdb06442b820f5855d0e988e06580e0156dd8
+161. UST_MICRO_DERIVATION_2026.zip — 46057 bayt — SHA-256 
+c4269e9b1528a09ea49f56dd8d47857efa514f8d180d15e39e8f77901f5bb0eb
+162. UST_NCG_KO6_SM_GR_TWO_LOOP_2026.zip — 11976 bayt — SHA-256 
+b975f88fb59357870bb026f50da1bc539e597e950f4f9efbca108a7e5790ef2c
+163. UST_NCG_KO6_SM_GR_TWO_LOOP_2026/hesap.py — 5101 bayt — SHA-256 
+b5f68bebfc20e567e5ef2bf878c0652bd46727d7e4efb7087a7ab04a3505fd3c
+164. UST_NCG_KO6_SM_GR_TWO_LOOP_2026/sm_iki_ilmek_beta.csv — 350 bayt — SHA-256 
+f80d846a7f1be34065134caee529bd6e5b1e2dc262ead16c843c891e5234cc67
+165. UST_NCG_KO6_SM_GR_TWO_LOOP_2026/sonuclar.json — 3014 bayt — SHA-256 
+399054b686f97ea08d0829ac0a5ab62816d2a11e5bee022c232db9c4fe4f8b52
+166. UST_NCG_KO6_SM_GR_TWO_LOOP_2026/TEKNIK_RAPOR.md — 13359 bayt — SHA-256 
+be18db021dae54eddb7c74c73095d8ceee96a3529e08995fded18695d3cfb4c7
+167. UST_NCG_KO6_SM_GR_TWO_LOOP_2026/vites_donguler.csv — 581 bayt — SHA-256 
+27583d4136ce511583fdbbffc4e75e1d5edf5eab871bb55a73c44c79482ab725
+168. UST_NONLINEAR_FOCK_UV_2026.zip — 8409 bayt — SHA-256 
+0ee2e4d8e05989ccfcd24114faaa4714286135ca199acde80e701bf4ed591bce
+169. UST_NONLINEAR_FOCK_UV_2026/README.md — 556 bayt — SHA-256 
+b71441c0ae3d487ea1f6ac0e0e02fc8b76ca6f4eae5e678e7fe1afbf7fd00f38
+170. UST_NONLINEAR_FOCK_UV_2026/results.json — 1546 bayt — SHA-256 
+45cff98b1372c1b63db736f3c0d1c165db5134b1ee51bbc99bb7f003cae4b212
+171. UST_NONLINEAR_FOCK_UV_2026/TEKNIK_RAPOR.md — 8245 bayt — SHA-256 
+c74697e6d24885e9a46b4658a6eca88cd4735579c0f1c62c815bf57e16cf3e21
+172. UST_NONLINEAR_FOCK_UV_2026/verify.py — 3899 bayt — SHA-256 
+5fa7a4ad25d7688d6c063bb183f3f3a291d27523114a0057bdd5a5421f7fc55d
+173. UST_ONL17_PRIME_POWER_TEST.zip — 12933 bayt — SHA-256 
+de0525d40d358a6e49984f1657e3cc27ba8d05068962f37de3e7a4b4c1f43c9a
+174. UST_ONL17_PRIME_POWER_TEST/prime2_channel_steps.csv — 846 bayt — SHA-256 
+f9df0c9e8daac444fd4d6edaf65a25e3cbaa3949892ed5ce05fd195052726fa0
+175. UST_ONL17_PRIME_POWER_TEST/prime_ramp.csv — 676 bayt — SHA-256 
+e36a9c69feddc29e1c5a8629c1eb95b18e8e450315690924dd806dbc895e515b
+<PARSED TEXT FOR PAGE: 13 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 13
+176. UST_ONL17_PRIME_POWER_TEST/results.json — 6624 bayt — SHA-256 
+5cb7f141f5808eda88267a95dacc13d56a8ea677138080f80d081c6cb33374fa
+177. UST_ONL17_PRIME_POWER_TEST/run_log.json — 6625 bayt — SHA-256 
+26494b40d91a44a113cc86fbe79f64dd6eb1f55de9bd1edec84a8e94637d9440
+178. UST_ONL17_PRIME_POWER_TEST/spectral_traces.csv — 773 bayt — SHA-256 
+98434db5210ec4ffa5ee20131add386a82eadeacf7160cd38ba44e9828d75a1c
+179. UST_ONL17_PRIME_POWER_TEST/UST_ONL17_ARITMETIK_TRANSFER_RAPORU.md — 8355 bayt — SHA-256 
+280839974224e2ce5c0cc3c946bae24fa9c971ce34bcaa23a5d85806457428d1
+180. UST_ONL17_PRIME_POWER_TEST/ust_onl17_prime_transfer.py — 5222 bayt — SHA-256 
+525df01575aec56bac18c427ca2c736e454963d5e382fed19a176a552da6803d
+181. UST_ONL17_WEIL_HARMONIK_2026.zip — 18288 bayt — SHA-256 
+1f172a8e3cecc4f109788384740f98cfe46e17cc3a449e47ecbbf189a307c193
+182. UST_ONL17_WEIL_HARMONIK_2026/fixed_frequency_prime_sums.csv — 2550 bayt — SHA-256 
+04aad9651cfbf4d6c17e8d899b296f1feea0dec017d5ac1ee59004eb4f1e9d8c
+183. UST_ONL17_WEIL_HARMONIK_2026/gaussian_weil.csv — 623 bayt — SHA-256 
+40066f05eadbc03fc362664f08b1bc204f3da6ac42333fecbfb1c1f50f598324
+184. UST_ONL17_WEIL_HARMONIK_2026/gaussian_weil.json — 1148 bayt — SHA-256 
+ecf0c1c2cd91e9a2500c59fa262288e2767f158fc6584fdf3327afd0812028aa
+185. UST_ONL17_WEIL_HARMONIK_2026/gaussian_weil_check.py — 1745 bayt — SHA-256 
+46f5d2a15c64e71059b024e4524a5773ef1013e9f93f305aab528ae6833948cb
+186. UST_ONL17_WEIL_HARMONIK_2026/gram_checks.csv — 320 bayt — SHA-256 
+8efa8621c9698c2a88d0f599650b339938f5069d6047f4fcbdbe708ef0cb0e2e
+187. UST_ONL17_WEIL_HARMONIK_2026/nonlinear_scenarios.csv — 1538 bayt — SHA-256 
+5ba2886b269918e0d32dd39f1986bde3ed72bbcbe2d5f110b5b88d9600455e64
+188. UST_ONL17_WEIL_HARMONIK_2026/prime_contrast.csv — 2811 bayt — SHA-256 
+aed90fd90abbc5bdad7eea5dfe083dc4a15e7b24f5dea0bd06f8fbd012f07e73
+189. UST_ONL17_WEIL_HARMONIK_2026/README.md — 157 bayt — SHA-256 
+f3038d378e95de7b3f589424b95ca716555c3c04985a6da2d7b0875c2a398d2f
+190. UST_ONL17_WEIL_HARMONIK_2026/results.json — 14065 bayt — SHA-256 
+08b05bfcfbd0c1f3b2e9dea425abf423967a28da3383a0c04330a64a66b8839c
+191. UST_ONL17_WEIL_HARMONIK_2026/six_channel_scenarios.csv — 1751 bayt — SHA-256 
+08eccd936409325560d21ac7151ac98a65de763ce7bfa3dd37dc46154ef1111c
+192. UST_ONL17_WEIL_HARMONIK_2026/ust_weil_harmonic.py — 5739 bayt — SHA-256 
+2c616b5ad22ea5c5a8aaba9328e7b3944f8ba84eb59e013f6589890d6cb7608c
+193. UST_ONL17_WEIL_HARMONIK_2026/UST_WEIL_ONL17_MATEMATIKSEL_DENETIM.md — 10576 bayt — 
+SHA-256 c82a54dc4c44da97cd04ee3e9d43eb38b5fc37011082b9695c1b9e1df3596de5
+194. UST_ONL_ARITMETIK_ARASTIRMA/aritmetik_deney.py — 3213 bayt — SHA-256 
+5a92b5f9862f61efcd337dada8c263039ff68c691a5637a2e0b8be64e619a538
+195. UST_ONL_ARITMETIK_ARASTIRMA/prime_ramp.csv — 679 bayt — SHA-256 
+322a2d05b51aa504ff5630da3131adb03c1e099de83db2251bf18c58432759c9
+196. UST_ONL_ARITMETIK_ARASTIRMA/README.md — 328 bayt — SHA-256 
+c2ce2ff9b7f7e55cacbb4720b2213a1922eba29e110284f9d821812da12cb79f
+197. UST_ONL_ARITMETIK_ARASTIRMA/results.json — 2257 bayt — SHA-256 
+1e06f653a464e51fcc375e5df141221d0136e67af7a1c7fcfd052e64ca5b0e38
+<PARSED TEXT FOR PAGE: 14 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 14
+198. UST_ONL_ARITMETIK_ARASTIRMA/UST_ONL_ASAL_OPERATOR_DENETIM_RAPORU.md — 7586 bayt — 
+SHA-256 e7a5b84985e8c91aff867bac2c705bfee00ef3ebe2b7a9876c27d2da86b37f66
+199. UST_ONL_ARITMETIK_ARASTIRMA_2026.zip — 8137 bayt — SHA-256 
+b49238225985512c98e95e04a8b5ee37bcf029284ea4d6866f0f4266f3e12275
+200. UST_ONL_NONLINEAR_SPECTRA/spectrum_matrix.csv — 2678192 bayt — SHA-256 
+a4c96af856f3b1bfa149e264b01c1a2d37d2cb69214cf7f6c32fd00ca8b61438
+201. UST_ONL_NONLINEAR_SPECTRA/UST_ONL_NONLINEAR_GURULTU_RAPORU.md — 7116 bayt — SHA-256 
+afca0c5e5b9c55875df03c348611e61c076925433a9bc0abf8df750d5088a6dc
+202. UST_ONL_NONLINEAR_SPECTRA/ust_onl_spectral.py — 5845 bayt — SHA-256 
+1085475f8efd3168ee6a205e2a039efa3ea70d8821df5ddfe283580d1c66fd92
+203. UST_ONL_NONLINEAR_SPECTRA_2026.zip — 929561 bayt — SHA-256 
+a1d3304060dcda0230eadbdaada22853d9470808981e354caf3bc1b45110d923
+204. UST_ONL_RIEMANN_2026/channel_nonlinear.csv — 379 bayt — SHA-256 
+04786a407e8f014392beef886283a80476d78099a46d551f8bd7aa8722706596
+205. UST_ONL_RIEMANN_2026/first_ten_zeros.csv — 662 bayt — SHA-256 
+28f7311d2763490f056899051fb68dd44761a9e24503404ccd03d8dbc12c1455
+206. UST_ONL_RIEMANN_2026/results.json — 6101 bayt — SHA-256 
+7bd263f672389a62d0f5f368d1a232f5eb67224fd57b67858bc0639aa87e48aa
+207. UST_ONL_RIEMANN_2026/UST_ONL_RIEMANN_ARASTIRMA_RAPORU.md — 13182 bayt — SHA-256 
+68b937930654f43862af2c4dc2e485776cb23355b03a4987faa53a97564d0d8d
+208. UST_ONL_RIEMANN_2026/ust_onl_riemann_checks.py — 3761 bayt — SHA-256 
+e5ecb8346be966a2eaea1aa87b2022d0561abf9e1ba838338ba62a5148897fb4
+209. UST_ONL_RIEMANN_2026/xi_samples.csv — 1148 bayt — SHA-256 
+18199e3838ec6ad54875f7d7519154ace579e731c3f2d97899cef3f5d245f01f
+210. UST_ONL_RIEMANN_2026_PAKET.zip — 11738 bayt — SHA-256 
+5265163d2505d18006b25812e385eb0370bbbd3ac154a66c457cb606b864940a
+211. UST_P0_P1_BAGIMSIZ_HESAP_SONUCLARI.csv — 1070 bayt — SHA-256 
+1f8f1e75eabcf02a2cf15d3ea03848b1836f6442cd3b3bef8087967450efa2cf
+212. UST_P0_P1_DOKTORA_DUZEYI_BAGIMSIZ_DENETIM_2026-11-24.md — 13802 bayt — SHA-256 
+a0427665938ccad1a00c736e9e3ae71be5547a47b5e10598203eae6410d2424c
+213. UST_P0_P1_KANIT_DENETIM_PAKETI_2026-11-24.zip — 10009 bayt — SHA-256 
+461b12d1b6b0334ed6418ec167a91bf9f5571f142795d555424400c732d85a54
+214. ust_p0p1_verify.py — 1704 bayt — SHA-256 
+7b5528ccee042923d260565dc8deac52b5d0890dfd6fd9944eb7bafffee9cd02
+215. UST_QC_4KASA/UST_4KASA_C_Q_TUNNEL_ISI_NOTU.md — 7349 bayt — SHA-256 
+60948c21345edfa24efd02cb2f0f8c7e335df9e2d15b8797837c0ae90acc32ab
+216. UST_QC_4KASA_TEST_PAKETI.zip — 5940 bayt — SHA-256 
+ab6f37c13f502b52003188ff819603561844d7bd4e6f77445aae1fce11be4c3a
+217. ust_run/gear1_backreaction.csv — 18851 bayt — SHA-256 
+101834b249d4fc3911ee4dcf7244685c6bc47d66c968a116cbbcf8b2e4a0b990
+218. ust_run/gear1_probe.csv — 18944 bayt — SHA-256 
+31c4bd34c3a337d8d339b93492286654f2516fe978beb4a453ae5b06493312c0
+219. ust_run/gear2_backreaction.csv — 18855 bayt — SHA-256 
+5efab65c5b2ffaec31bf4ebb180f36313a5112255b25db83e23013dd7fed4811
+<PARSED TEXT FOR PAGE: 15 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 15
+220. ust_run/gear2_probe.csv — 18932 bayt — SHA-256 
+e908715a6d9fd8e27cf09a61b28a5fb2fee57bf46d3f3ba37de5b8b5eca7da51
+221. UST_SELECTIVE_OPERATOR.zip — 144173 bayt — SHA-256 
+6d716ee0088d01a802b041dac9909dce70012a59e9621fc604ade00985c589d5
+222. UST_SELECTIVE_OPERATOR/8_senaryo.csv — 1128 bayt — SHA-256 
+23ed921ae95f2f606824fc8cfd0e6433a4e01afcae44be45372316d1f7997d8b
+223. UST_SELECTIVE_OPERATOR/UST_17_SECICI_QC_OPERATOR_RAPORU.md — 7953 bayt — SHA-256 
+e22496afc8dabc484e1900c09949082e097f40fba5fb07edd5ace0844fa41460
+224. UST_SELECTIVE_OPERATOR/ust_selective.py — 5315 bayt — SHA-256 
+0ff033263b855e9bf117ba934e024917d7d174465a7873b8010a7c85a9fe03eb
+225. UST_SM_ONL17_SPEKTRAL_2026.zip — 9812 bayt — SHA-256 
+a089c3450ca3999913104b9872440b6dbab8e6e0b385a505dc7add2bf1a46882
+226. UST_SM_ONL17_SPEKTRAL_2026/ANA_RAPOR.md — 10486 bayt — SHA-256 
+089dfdc881dcb6cf369e46c5fcbbc564f0d60eafd9577425b67301ebd8917ab7
+227. UST_SM_ONL17_SPEKTRAL_2026/harmonik_kanallar.csv — 812 bayt — SHA-256 
+2b3c9cfb819a79901559b21b76cc7d439b7605d09d32f59e6ceb78198e0fe591
+228. UST_SM_ONL17_SPEKTRAL_2026/hesap.py — 3594 bayt — SHA-256 
+dbe86c430661a8462e757da88d5af1c7723883e919f01eee4e7de45db5256daa
+229. UST_SM_ONL17_SPEKTRAL_2026/sonuclar.json — 1739 bayt — SHA-256 
+48e193ca9a696c6c34dda7ad609cc144ee11b5ccffe8883b5f2851d162c3a727
+230. UST_SM_ONL17_SPEKTRAL_2026/vitesler.csv — 691 bayt — SHA-256 
+fe07ec928912e7966bbffd0fde231d2dfbeae1bf95726a69c9c5be969749702e
+231. UST_SON_SUPERIZ_TAM_DENETIM_2026.zip — 8257 bayt — SHA-256 
+9ce5a310b797ffa1900ca93e06967d2f88771e74c016a5369e3de8fc1779f19d
+232. UST_SON_SUPERIZ_TAM_DENETIM_2026/hesapla.py — 4716 bayt — SHA-256 
+9fb3ff5e1a230a847fd7743bfb0a2c6a02856080fd3f7ee97d956c8a2c9fc781
+233. UST_SON_SUPERIZ_TAM_DENETIM_2026/MANIFEST.json — 380 bayt — SHA-256 
+ff6f5c7c66b01b6f04c2463f89bb4758b85a1325e8564cc777dfcf8198d63e52
+234. UST_SON_SUPERIZ_TAM_DENETIM_2026/SONUCLAR.json — 2868 bayt — SHA-256 
+58c31d47b0da7ac7f3ab7a25b4722471924ea5c3bbf651dcf84da5b2d9c9e7f9
+235. UST_SON_SUPERIZ_TAM_DENETIM_2026/TEKNIK_RAPOR.md — 8463 bayt — SHA-256 
+118360b562b4db75dda4379e5b833bae9d7d116e4a648f246d00eda5e791864f
+236. UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026.zip — 107930 bayt — SHA-256 
+32f0b0fc45885b8664d03c39126533ac582dad8f1b58fa8572cd8d61f3ff9fa5
+237. UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/hesapla.py — 8042 bayt — SHA-256 
+d00b38cddc9ef3291cc99d967f8be06d7eb1c2a10a7a41e5e1486201dc1d05b0
+238. UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/KANAL_2VITES_3HARMONIK_N.csv — 7967 bayt — 
+SHA-256 77d7b1d17482f6d25e35aa859e18717f183420e3e97d779cc0140f4b2575f470
+239. UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/README.md — 667 bayt — SHA-256 
+4c20b106ebda0e81d2c059a665dc0f0d8d5c42699960c39ef95dbc1cbfa5595f
+240. UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/SONUCLAR.json — 20388 bayt — SHA-256 
+f360ae1d9cea778107f6942e8c2fa3b25ae0a147753a74080fab90610b8d1f12
+241. UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/TEKNIK_RAPOR.md — 9653 bayt — SHA-256 
+bad7ab7d0c976c37e62ed53fe9c525b192d0910505676b1e5602cf05585d6185
+<PARSED TEXT FOR PAGE: 16 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 16
+242. UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/UST17_REFERANS_ALTISENARYO.csv — 826 bayt — 
+SHA-256 a2d54ad3dc4756e7c9031e8c966b363df39d7b9f4a08448d88fb58e6c49ddff5
+243. UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/ZAMAN_SERILERI.csv — 227932 bayt — SHA-256 
+af39d31395095a4cd9784f6e8b00e11432151f1bc7f0230b3208b0527d36cc47
+244. UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026.zip — 9484 bayt — SHA-256 
+e62cf9ef15bc8bc23d3f4c646ed02d193a2a366314be951896f167cd083b9cf7
+245. UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/hesapla.py — 2556 bayt — SHA-256 
+f44f0a72d7d679dbf26b6e83100a87793f2eb5b2b188a03d8f8830b92630dd8f
+246. UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/KAYNAK_TARAMA_ENVANTERI.csv — 513 bayt — 
+SHA-256 832751a5ffc613e9cebc129f65587ac9812ae6f66ddfdafa6fb91ece199ee485
+247. UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/SONLU_N_KARSILASTIRMA.csv — 1650 bayt — SHA-256 
+f7d2d2021b46d4cb4123ebc5b8fab9743e6555fd28f5822782e00d32f6f3ece8
+248. UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/SONUCLAR.json — 4344 bayt — SHA-256 
+6a3ad61e1251e8ad9d41afc2c33a9067d8446af66f1ffe7ec41f74f0facb8c6a
+249. UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/TEKNIK_RAPOR.md — 7846 bayt — SHA-256 
+457646c126311239196ba4f506b4d55b7a109accf9f4e8896a9551b2ece03e5f
+250. UST_SPECTRAL_NOISE_2026.zip — 6326 bayt — SHA-256 
+f5675cc627888014e051f71fd4d8e8d5c29fd2d33d26af8fd8d42bfad2bc9b4d
+251. UST_SPECTRAL_NOISE_2026/spectra.csv — 407 bayt — SHA-256 
+936338e4a8ed0b5cd42431f2b325485e13d94bb052175db8569ba559a6ae0ebe
+252. UST_SPECTRAL_NOISE_2026/spectral_test.py — 1606 bayt — SHA-256 
+6acf8244bfcd365f1e9abc8287afa17930e51c5e55785fe1d419d912e1a27203
+253. UST_SPECTRAL_NOISE_2026/UST_OMNIUM_METRIC_NOISE_REPORT.md — 6397 bayt — SHA-256 
+8f7e4a91bece22bd4098b6d2fa9a3275749bb77fb75d98207801ff3d80cf07f3
+254. UST_TAM_KARISIK_2ILMEK_2026.zip — 9239 bayt — SHA-256 
+ef7cee8c84252b694a54467e733d18c29803edfc4637ead304fe3750912c6de7
+255. UST_TAM_KARISIK_2ILMEK_2026/hesap.py — 2637 bayt — SHA-256 
+225760c42903dc794600786010e2588c336755475e51da410573e8dfa6a778f8
+256. UST_TAM_KARISIK_2ILMEK_2026/kanal_iki_ilmek.csv — 1454 bayt — SHA-256 
+62f2cdb9d3a093ad6581b8845344bd6533a13c60c2d7d6cd72140c43fa23cdd7
+257. UST_TAM_KARISIK_2ILMEK_2026/sonuclar.json — 4271 bayt — SHA-256 
+1466be94b3401eeeb0c12f506d18801a67af7a02e60939176a64fe297e537814
+258. UST_TAM_KARISIK_2ILMEK_2026/TEKNIK_RAPOR.md — 11545 bayt — SHA-256 
+094ab1c6da4c3aa0c749f380d3b8788d439fac732c92ccd9fd0a083c05302972
+259. UST_TAM_KAYNAK_EKLERI/UNIFIED SOURCE THEORY (UST).pdf — 109240 bayt — SHA-256 
+14f0eef3a8d5c08cd76bf2d5806eaf4691f3b290a1bff7527969c028e8030fb7
+260. UST_TAM_KAYNAK_EKLERI/ust.txt — 20952 bayt — SHA-256 
+83f8d04da3f6102cb09999ea5296b786503e4bf7dd433672a7230dbedc138a9a
+261. UST_TAM_KAYNAK_EKLERI/UST_1_40T_Aciklamalar.pdf — 263260 bayt — SHA-256 
+a57bf3b672f05ab06c19bf2f339173268b6e2d630fa76bf6b86cbf6003de5931
+262. UST_TAM_KAYNAK_EKLERI/UST_Constitution_v1_tex.pdf — 579878 bayt — SHA-256 
+4410b5636beba93b0f295bf7c82b856bb9a74783bd9856afb2dfb21947624fcb
+263. UST_TAM_KAYNAK_EKLERI/UST_Core_Mathematics_tex.pdf — 410345 bayt — SHA-256 
+2b284d267ffe8a43f3155c2adc8fb9c8b8a157a9a15be683282225a76f9897ed
+<PARSED TEXT FOR PAGE: 17 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 17
+264. UST_TAM_KAYNAK_EKLERI/UST_Eng_Smmry.pdf — 248836 bayt — SHA-256 
+800e4040f52fd98073181014f05986585044e7c8b2be2e640ed042b06c453002
+265. UST_TAM_KAYNAK_EKLERI/UST_ERKEN_DONEM_32_SAYFA_TAM_METIN.txt — 119900 bayt — SHA-256 
+a8a07beef3cb6aca0eb6a14ce944b70d847527e52e194654e615ff27676a4410
+266. UST_TAM_KAYNAK_EKLERI/UST_ERKEN_DONEM_32_SAYFA_TAM_METIN_2.txt — 119900 bayt — SHA-256 
+a8a07beef3cb6aca0eb6a14ce944b70d847527e52e194654e615ff27676a4410
+267. UST_TAM_KAYNAK_EKLERI/UST_MASTER17_OMNIUM_HERYERDE_HESAP_CIKTISI.txt — 1802 bayt — 
+SHA-256 014a1001cd652e9d95d5e93292dc69db431f056f15e0536e94a5485950d08093
+268. UST_TAM_KAYNAK_EKLERI/UST_T29_T32_v2.pdf — 128220 bayt — SHA-256 
+ab550d6012eb5f1dda0328ff832664cb8423b1671e98b3b273af900a97b222c1
+269. UST_TAM_KAYNAK_EKLERI/UST_Theorem_Table.pdf — 215330 bayt — SHA-256 
+53c0e954e0b574e027a508b57a8ab80e3efdb37ffeadd69030048a9f61ee954d
+270. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin (2)(1).txt — 10751 bayt — SHA-256 
+e266b9457c71325dc0f529dc76b4960cf1b89bfc93888c601bd8d85e22bcb447
+271. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin (2).txt — 11535 bayt — SHA-256 
+22bf40729a4d45e2278b80aff2d560516ada9fae23867a4d32d04d23f117b909
+272. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(1).txt — 12731 bayt — SHA-256 
+19a136dce91457182a20371876e9097425f2198acf1f9e465ff8c6b8c8379a61
+273. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(10).txt — 5880 bayt — SHA-256 
+d75024d6b91716589092fb8de91b86463b294ada9f9481b6ce9fad1e2595badc
+274. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(2).txt — 17067 bayt — SHA-256 
+0d830ba229ce42643c89e20bfe2197c93ddac1284fdeaa13273fad924bbc80d2
+275. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261123-195414).txt — 17611 bayt — SHA-256 
+e52d329d0dbc7c3bd34d95cab7d2dd3bf373dfe7fa243f7fec4b717009b120fe
+276. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261123-200430).txt — 19690 bayt — SHA-256 
+86dae04ede4dbf06e9162490423b0855d64b7a7fc87e1770c8e2d9a5be4f6f6f
+277. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261123-202725).txt — 10774 bayt — SHA-256 
+f08527f6a6f1962c1dcd46fcbd77ed78fdb36582b354a920c2276eca35d44a11
+278. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261123-213446).txt — 11788 bayt — SHA-256 
+7bdb568ade58d9f83c287397bc7996c12298d94c4425d985def47091adae5f8a
+279. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261124-135006).txt — 14523 bayt — SHA-256 
+1d639e94bb2f495c24b2bff79c505a7cd8ddf3f5566d2110d01379b2c3fbd053
+280. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261124-135006)_2.txt — 14348 bayt — SHA-256 
+0420074fcaa82a164040ba724d3eba274a8ed4a88b39f2005504c9c4b48c9958
+281. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261124-143512).txt — 11660 bayt — SHA-256 
+6906e6784eca834332b808e712c8d93829e32f81ff1b2a49764024095c724bee
+282. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261124-143512)_2.txt — 11660 bayt — SHA-256 
+6906e6784eca834332b808e712c8d93829e32f81ff1b2a49764024095c724bee
+283. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-101416).txt — 13064 bayt — SHA-256 
+e63cc57e205d033b1b858d2dc5978e7fbc0ed85dd1bb03376366f247e702e353
+284. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-101416)_2.txt — 12896 bayt — SHA-256 
+23ec95b40e73b8b47ebe6e2c8d5a5e52adf57613a4166bd256d120bad5031ea7
+285. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-102908).txt — 10712 bayt — SHA-256 
+2d3ef0ac4d326ada4a52c26053cf38633f81fcdc137b461d2e54a2d905e4b1cd
+<PARSED TEXT FOR PAGE: 18 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 18
+286. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-102908)_2.txt — 10712 bayt — SHA-256 
+2d3ef0ac4d326ada4a52c26053cf38633f81fcdc137b461d2e54a2d905e4b1cd
+287. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-103357).txt — 13645 bayt — SHA-256 
+e28e389645062d044dcd0067b5a48e77bb4eeeed191c3763463cc22b16a62043
+288. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-103357)_2.txt — 13645 bayt — SHA-256 
+e28e389645062d044dcd0067b5a48e77bb4eeeed191c3763463cc22b16a62043
+289. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-134436).txt — 13481 bayt — SHA-256 
+ad6a1744c09712d809405047d0f8349d9bfe2ab3dc18cc4b78bf3f378fc64a9d
+290. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-134436)_2.txt — 13346 bayt — SHA-256 
+48db94f1eb42e6bca0b482c117ad15bb15af0615f58a2fdfc122bf1d89e2663d
+291. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(3).txt — 27104 bayt — SHA-256 
+df797c5b9a6df6a3491e1f1e84b26cca478cc26cbcb1055c8a367e307618e448
+292. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(3)_2.txt — 27104 bayt — SHA-256 
+df797c5b9a6df6a3491e1f1e84b26cca478cc26cbcb1055c8a367e307618e448
+293. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(4).txt — 25643 bayt — SHA-256 
+ca6c54db541f44bcab5398ecc63086fa3787c21f2315bc4964a564c545a2db58
+294. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(5).txt — 26141 bayt — SHA-256 
+30f1ffd799ce9bd0b2a332bde981f7ec084851c41754f83f8b25865c790f5083
+295. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(6).txt — 10657 bayt — SHA-256 
+8f110131cef3a537025b78ec02121bcc627ba9c485774d5e910fd4e02e0058b5
+296. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(7).txt — 10386 bayt — SHA-256 
+65f74edfdb5deba15405ce2974db3011951d548f2b1f5119ab3bd2279520b9c6
+297. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(8).txt — 6757 bayt — SHA-256 
+0bd3ea8b1aab01577e5fbe0ea3bf530a5ecb06c296eae0c16e1b7f319f5716dd
+298. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(9).txt — 9375 bayt — SHA-256 
+8385413f420267ca6c2fbacd4e6f0f8185b669614411951d7bbe48904984d459
+299. UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin.txt — 19577 bayt — SHA-256 
+6e9f24c9f8b925b5394c5ce3fa3fb7a452aa1cced4b783851ea062051d6365b3
+300. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026.zip — 36654 bayt — SHA-256 
+56851e7f6c4a724396f02c58a954ab7ca4fc8da09c7279e8357ce6879aeede3c
+301. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/ANA_TEKNIK_RAPOR.md — 25177 bayt — SHA-256 
+21c6fd3583c1949122f2bd6912dde04e563b7c19d3416a5670666870cc6862df
+302. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/FOCK16_WEYL.csv — 2148 bayt — SHA-256 
+e7f4b77ffec176b95d33ae9063194b77df90f487afde8537dd66ad11c6e52ec4
+303. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/hesapla.py — 12295 bayt — SHA-256 
+6fe0294b443ff29824cf3c3331e8a7e24675639c170b1cbe60ab440f98fe69b7
+304. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/HIZ_KUTLE.csv — 379 bayt — SHA-256 
+eccf6399e8970c54aae3f44b882baa6d720296f2ba06f21c17eb6328e01c42c0
+305. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/KANAL_FOCK.csv — 874 bayt — SHA-256 
+3c015d45ddb3dbdf635630ce209db9c866acb8d3543b36e8a0bfacfd4d2099e5
+306. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/KAYNAK_ENVANTERI.json — 33716 bayt — SHA-256 
+82b464616d76254b01efaa9204389471d2d6eb770bffe15aaafd883f96be6c89
+307. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/README.md — 1433 bayt — SHA-256 
+66d89ba554a51e993c6b716eb3f8003e0a0849aab1a1b942596a00e60c46894f
+<PARSED TEXT FOR PAGE: 19 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 19
+308. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/SONUCLAR.json — 8870 bayt — SHA-256 
+2919f3342b8865459795e158bd75686ac5e44506c8596bcbbb03a5c62a7f751c
+309. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/UV_GUC_SAYIMI.csv — 102 bayt — SHA-256 
+d5b92cff442d24a9d3771f54561c2f8e497c5ad3b306f6a11ef5947003a69fdc
+310. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/VAKUM_BIR_ILMEK.csv — 211 bayt — SHA-256 
+2bdd5a2a91a44b3604879829f42ed0f5f25c3ea36ee16fe344655fd1330be510
+311. UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/YENIDEN_CALISTIRMA_KAYDI.txt — 3019 bayt — SHA-256 
+7d4c68e666944a732ab770b9f589bee816380c7525679a794b391a753afed3d9
+312. UST_UV_UNITARITY_AUDIT_2026.zip — 6401 bayt — SHA-256 
+ab5baa8f40a44bbf940dd073b86f582595242ff8c6799f97183023a2a0ce0742
+313. UST_UV_UNITARITY_AUDIT_2026/results.json — 1303 bayt — SHA-256 
+3fa45f9ce2562ac5bf9d97b96441e98d414a2f61842d9d467585e06caa2e69b2
+314. UST_UV_UNITARITY_AUDIT_2026/TEKNIK_RAPOR.md — 6981 bayt — SHA-256 
+c4ecae868e6f50bee29dd4196936d8d38fccf91c1a8834577948ab5b12ce3f61
+315. UST_UV_UNITARITY_AUDIT_2026/verify.py — 2406 bayt — SHA-256 
+bc95cb3f72925927b2f483ba76ab9db128bc9d5d007e0579e7ab4f0a009a6f1f
+316. Yapıştırılan metin(20261124-135006).txt — 14523 bayt — SHA-256 
+1d639e94bb2f495c24b2bff79c505a7cd8ddf3f5566d2110d01379b2c3fbd053
+317. Yapıştırılan metin(20261124-143512).txt — 11660 bayt — SHA-256 
+6906e6784eca834332b808e712c8d93829e32f81ff1b2a49764024095c724bee
+318. Yapıştırılan metin(20261127-101416).txt — 13064 bayt — SHA-256 
+e63cc57e205d033b1b858d2dc5978e7fbc0ed85dd1bb03376366f247e702e353
+319. Yapıştırılan metin(20261127-102908).txt — 10712 bayt — SHA-256 
+2d3ef0ac4d326ada4a52c26053cf38633f81fcdc137b461d2e54a2d905e4b1cd
+320. Yapıştırılan metin(20261127-103357).txt — 13645 bayt — SHA-256 
+e28e389645062d044dcd0067b5a48e77bb4eeeed191c3763463cc22b16a62043
+321. Yapıştırılan metin(20261127-134436).txt — 13481 bayt — SHA-256 
+ad6a1744c09712d809405047d0f8349d9bfe2ab3dc18cc4b78bf3f378fc64a9d
+<PARSED TEXT FOR PAGE: 20 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 20
+KAYNAKLARIN TAM METİN EKLERİ
+EK 001 — GUHCT_UST_434_SAYFA_DENETIM/GUHCT_434_SAYFA_AYRINTILI_DENETIM.md
+# GUHCT (434 sayfa) UST MASTER17: sayfa indeksli bağımsız matematiksel denetim →
+**Kaynak:** Anthony Jordon, *The Grand Unified Harmonic Collapse Theory: A Comprehensive Mathematical Framework*, PDF dosyası; dosyada 
+27 Mayıs 2025 tarihi yazıyor. **Kapsam:** Tam 434 PDF sayfası metin olarak işlendi. Sayfa dizini her sayfanın gerçek metninden otomatik 
+çıkarılmış temsilî alıntıyı içerir; her satırın baştan sona insan yorumuyla doğrulandığı iddia edilmez. Derin matematiksel denetim aşağıdaki 
+seçilmiş kritik eşitliklerde yapıldı. PDF sayfası ile basılı sayfa arasında başlangıçta 12 sayfalık fark vardır.
+## Yönetici sonucu
+Bu çalışma **UST denklemleri için güvenilir temel fizik türetimi olarak toptan benimsenmemelidir**. 17’li UST için kullanılabilir ana araçlar: (i) 
+sonlu graf Hilbert uzayı ve öz-spektrumu, (ii) tam pozitif koşullu kuantum araçları, (iii) gerçek grup-temsil ve ayar hesabı için kıyaslanabilir yapı, 
+(iv) kovaryant eylem ve Ward/Noether kontrol listesi, (v) matematiksel ispat yükümlülüğü tablosu. GUHCT’nin kendi Ontoloji/LQT/MCL 
+aksiyomlarını UST’ye otomatik olarak dahil etmiyoruz.
+## I. Seçilmiş ana denklemler: doğrudan inceleme ve açık karşı örnekler
+### HCL+MCL — PDF 14–15 ve 24–28
+HCL dinamiği i dψ/dt=H_w ψ; MCL, e^{-β H_w} ve w w 1 projeksiyonu kullanır. H Hermit ise exp( iHt) üniterdir; β gerçelken exp( βH) genel → − − −
+olarak üniter DEĞİLDİR. UST’de test edilebilecek tek şey uygun açık sistem/ölçüm dinamiğidir; UST’nin önceki üniter H17 cebrinin yerine 
+koyulmamalıdır.
+### Born olasılığı — PDF 28–29 ve 51
+Metin, farklı ağırlıklar için P_i |c_i|²/w_i ve enerjiye dayalı P_i |c_i|² exp( 2βE_i) önerir. Örnek Born P=(0.8,0.2), w=(1,2): ağırlıklı ∝ ∝ −
+P=(0.888889,0.111111); Born kuralı ancak eşit ağırlıklı veya özel limitte geri gelir. “Born kuralı genel türetildi” iddiası geçerli değildir.
+### U(1) faz–SO(3) operatörleri — PDF 24–26
+Bağımsız U(1) faz koordinatı θ ile SO(3) açı türevleri tanımlandığında [θ, i φ_i]=0 çıkar, belgede yazılan i ε_ijk R_k değil. Bileşen arası faz bağlantısı − ∂
+ayrıca belirtilmediğinden iddia edilen komütatör formülü tanımlarından çıkmıyor.
+### Ağırlık fonksiyonu — PDF 26–28 ve 44–47
+Ağırlık w(C)=log₂ (C/C0)^γ ise genel olarak tamsayı değildir: C/C0=3, γ=1 w=log₂3 1.58496. Logaritmanın dışına tavan konmalı ya da tanım ⌈ ⌉ ⇒ ≈
+değişmeli. Bu yüzden tamsayı ağırlık ve sabit w düzeyi teoremleri yanlış tanımla tutarsız.
+### Üstten sınırlılık — PDF 26–27
+Knot crossing number c(K) ve Turing kompleksitesi s(C) tüm mümkün durumlar boyunca sınırsız büyüyebilir; sonlu bir küme/kesme konmadan 
+global bir maksimum w_max yoktur.
+### SM ayar grupları — PDF 119–121 ve 317–321
+U(1)×SO(3) × düğüm dönüşümleri ile SU(3)×SU(2)×U(1) özdeş değildir. SO(3) ile SU(2) arasında Spin çift örtüsü ve spinor temsilleri ayrıca gerekir. 
+SU(3) izomorfizmi açık ve sadık bir operatör temsilinin kurulmasıyla kanıtlanmalıdır.
+### Metrik–kaynak denklemi — PDF 131–132
+h_{μν}(x)= 16πG d⁴x′ T_{μν}(x′)/|x x′| ifadesi dört boyutlu Lorentzian retardasyonlu Green fonksiyonunun yerine geçmez. Geciktirilmiş sınır − ∫ −
+koşulları, iz tersleme ve ² dalga operatörü gerekir. ∂
+### Birleşik eylem ve varyasyon — PDF 355–357
+Belge K.13 etrafında R/(16πG) ve kısmi türevli alan eylemini birleştiriyor; kendi varyasyonunda bir yerde ½ Ξ teriminden sonra faktör ½ − □
+kayboluyor. Standart kovaryant madde için işaret, tetrad, ölçü, kısıt, kaynağın doğru metrik varyasyonu gösterilmeden tam GR+QFT elde edilmiş 
+sayılmaz.
+### Kozmolojik sabit — PDF 362
+Λ θc β² ℏ c⁵, θc=0.5, β=0.23 ifadesi sayısal olarak 0.02645 çarpan verir; doğal birimlerde gözlenen ~10⁻¹²² Planck ölçekli nicelikle tutarlı olduğu ≈
+iddiası boyut ve ~120 mertebe açısından gösterilmemiştir.
+### Biçimsel ispat iddiası — PDF 388–403
+Lean/Coq benzeri teorem iskeleti metinleri fiilen çalışan çekirdek denetimli ispat sertifikası değildir. Aksiyomlardan sonsuz fiziksel olgunun 
+çıktığını gösteren kapalı formal çıkarım zinciri yoktur.
+### Jones–düğüm ağırlığı — PDF 410–411
+<PARSED TEXT FOR PAGE: 21 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 21
+Düğüm polinomunun ilk sıfırdan farklı türev derecesini hesaplamak topolojik polinom bir özelliktir; fiziksel hesaplama maliyeti veya parçacık 
+elektrik yüküne eşit olduğunu tek başına kanıtlamaz.
+### Kod / simülasyon iddiası — PDF 384–401
+apply_hcl_rules, find_most_stable_config gibi tanımsız yordam içeren şema, ölçülen parçacık saçılma kesitlerini üreten tam yeniden üretilebilir 
+simülasyon değildir.
+## II. 17-postülatıyla bağımsız hesaplar
+17-kapalı halka graf Laplasyeni L=2I S S†. Özgül spektrum λₙ=4sin²(πn/17), n=0,…,16. Sayısal eigvalsh kontrolü: λ₀ 3.19e-16, ilk pozitif − − ≈
+λ=0.135055541191, maksimum λ=3.965946199368. Tr L=34, Tr L²=102. Kirchhoff ağaç teoremi: (1/17) ₙ₌₁¹⁶ λₙ=17. ∏
+Spektral ısı izi K₁₇(t)=Tr exp( tL): t=0.1 için 14.057955377784, t=1 için 5.244641483412, t=10 için 1.529039918552. Bunlar GUHCT kaynaklarındaki −
+sayılardan türetilmedi; UST 17 grafı üzerinde önerilen transfer yönteminin **yeni, tam hesaplarıdır**. İç graf spektral izi 4B Seeley–DeWitt 
+katsayılarıyla özdeş değildir.
+### UST’ye fiziksel olarak meşru bir kuantum haritası aktarımı
+Belgedeki MCL ağırlıklı seçimi yalnızca *karşılaştırma modeli* olarak, her sonuç için bir Kraus işleci Kᵢ= qᵢ|i i| biçiminde seçmek mümkündür; √ ⟩⟨
+ama ᵢ Kᵢ†Kᵢ ∑ √ −∑ ∈ ≠I ise tamamlayıcı başarısızlık sonucu K_fail= (I Kᵢ†Kᵢ) gerekir. Bu ancak qᵢ [0,1] ise mümkündür. Böyle bir araç (instrument) tutarlı 
+olasılık tanımlar, fakat özgün GUHCT çöküş haritasının UST fiziksel postülatı olduğuna kanıt değildir. Gravitasyonel geri etki için durum 
+güncellemesinin enerji-momentum kaynağı ve gürültü hesabı ayrıca gerekir.
+## III. UST aktarım kararı
+**Aktar (matematiksel araç):** Finite graf ve özmod spektral yöntemi; CP/Kraus harita ve Lindblad açık sistem kıyasları; gauge ve temsil tutarlılık 
+testleri; birleştirilmiş eylemin Noether-Ward-Bianchi kontrol listesi; denklemin formal ispatı için modelleme disiplini.
+**Yalnız karşılaştırma:** LQT, HCL, MCL; düğüm polinomu/hesaplama ağırlığı; fenomenolojik çökme; grafik sürekli metrik limitleri. →
+**UST’ye fizik yasası olarak aktarma:** kanıtsız SU(3) kökeni, tüm parçacık kütlelerinin hesaplandığı iddiası, 0.026 Planck Λ’nin gözleme uyduğu 
+iddiası, yanlış Born türetimi, evrensel sıfır sapmalı UV sonluluk ve bütün enerjilerde teorik tamlık.
+## IV. 434 sayfanın tam sayfa bazlı içerik indeksi
+Her giriş ilgili PDF sayfasının **gerçek metninden çıkarılmış kısa içerik özeti/alıntısı** ve konu etiketlerinden oluşur. Kaynağın tüm matematiksel 
+önermelerinin doğruluğunu garanti eden bir doğrulama değil; sayfa sayfa inceleme arama haritasıdır. Kritik kanıtlar yukarıda ve seçilmiş 
+sayfalarda ayrıca denetlenmiştir.
+### Kapak
+- **PDF s.1** (basılı ön kısım): The Grand Unified Harmonic Collapse Theory (GUHCT): A Comprehensive Mathematical Framework Anthony Jordon 
+May 27, 2025 **[Etiketler:** çökme haritası**]
+### Özet
+- **PDF s.2** (basılı ön kısım): This treatise presents the Grand Unified Harmonic Collapse Theory (GUHCT), a comprehen- sive mathematical 
+framework proposing a re-envisioning of fundamental reality as an active, **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, 
+tamlık iddiası, kuantum alan**]
+### İçindekiler
+- **PDF s.3** (basılı ön kısım): 1 Introduction: The Quest for a Theory of Everything 1 1.4.1 Limitations of Current Unification Approaches . . . . . . . . . .
+. . . 6 **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, tamlık iddiası**]
+- **PDF s.4** (basılı ön kısım): 4.1 LQT Configurations and Their Hilbert Spaces . . . . . . . . . . . . . . . . . . 70 8.2.3 Derivation of Fermion Masses and 
+Mixing Angles . . . . . . . . . . . 113 **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, Einstein varyasyonu, ayar simetrisi, çökme haritası**]
+- **PDF s.5** (basılı ön kısım): 10.3.3 Derivation of Electroweak Symmetry Breaking . . . . . . . . . . . . . 135 11.1.1 Mathematical Structure of the Pre￾Geometric Phase . . . . . . . . . . . 139 **[Etiketler:** Einstein varyasyonu, Lagranjiyen, kozmolojik uygulama, kara delik, karanlık madde**]
+- **PDF s.6** (basılı ön kısım): 12.4.2 Predictions for the Matter Power Spectrum . . . . . . . . . . . . . . . 158 12.4.3 Potential Deviations from Standard 
+Cosmology . . . . . . . . . . . . . 159 **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, kara delik, Lorentz invariansı**]
+- **PDF s.7** (basılı ön kısım): 15.4.1 Consciousness as a High-Weight Phenomenon . . . . . . . . . . . . . 187 15.5 Unifying Framework for Cross Domain 
+Applications . . . . . . . . . . . . . . 188 **[Etiketler:** MCL/Born bağlantısı, çökme haritası, Lorentz invariansı, düğüm topolojisi**]
+- **PDF s.8** (basılı ön kısım): D.6 Wave-Particle Duality and Double-Slit Experiment . . . . . . . . . . . . . . . 231 D.8 Quantum Tunneling and the Quantum 
+<PARSED TEXT FOR PAGE: 22 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 22
+Zeno Effect . . . . . . . . . . . . . . . . 236 **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, Lagranjiyen, tamlık iddiası**]
+- **PDF s.9** (basılı ön kısım): H.1 Emergence of the Hilbert Space Structure . . . . . . . . . . . . . . . . . . . . 290 H.2.1 The HCL Evolution Equation at Weight 
+Level . . . . . . . . . . 292 = 1 **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, Higgs**] 𝑤
+- **PDF s.10** (basılı ön kısım): J.1 From Pre-Geometric Substrate to Continuous Spacetime . . . . . . . . . . . . 323 J.2 Emergence of the Einstein Field 
+Equations . . . . . . . . . . . . . . . . . . . . 326 **[Etiketler:** Einstein varyasyonu, Lagranjiyen, kozmolojik uygulama, kara delik, Lorentz invariansı**]
+- **PDF s.11** (basılı ön kısım): L.3.2 DNA Replication and Transcription in GUHCT . . . . . . . . . . . . . 364 L.4.1 Consciousness as an Emergent 
+Phenomenon . . . . . . . . . . . . . . 367 **[Etiketler:** çökme haritası, tamlık iddiası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.12** (basılı ön kısım): N.4 Proofs for Spacetime and General Relativity Emergence . . . . . . . . . . . . 406 N.4.1 Derivation of the Einstein Field 
+Equations . . . . . . . . . . . . . . . . 406 **[Etiketler:** Einstein varyasyonu, ayar simetrisi, Lagranjiyen, ispat iddiası, Higgs**]
+### Giriş
+- **PDF s.13** (basılı 1): The pursuit of a Theory of Everything (ToE) represents the pinnacle of theoretical physics—a single, coherent framework 
+capable of describing all fundamental forces and particles of nature, **[Etiketler:** Einstein varyasyonu, tamlık iddiası, karanlık madde, karanlık 
+enerji**]
+- **PDF s.14** (basılı 2): GUHCT draws inspiration from these approaches while introducing novel elements. It is 1. The remarkable effectiveness of 
+mathematics in describing physical reality suggests a **[Etiketler:** çökme haritası, tamlık iddiası, düğüm topolojisi**]
+- **PDF s.15** (basılı 3): where each term corresponds to dynamics in a different component of the LQT state space, and represents interactions 
+between these components. ( ) **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, Einstein varyasyonu, ayar simetrisi, çökme 𝐻 𝑖𝑛𝑡 𝑤
+haritası**]
+- **PDF s.16** (basılı 4): This treatise is organized to provide a comprehensive exposition of GUHCT, from its mathe- matical foundations to its 
+empirical predictions and philosophical implications: **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, ayar simetrisi, çökme haritası, 
+Lagranjiyen**]
+- **PDF s.17** (basılı 5): physics, particularly at the Planck scale where quantum effects of gravity become significant, is the central challenge 
+addressed by candidate ToEs. **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, tamlık iddiası, karanlık madde**]
+- **PDF s.18** (basılı 6): for the observed pattern of particle masses and mixing angles, requires approximately 19 arbi- trary parameters to be 
+input by hand, fails to account for dark matter and dark energy (which **[Etiketler:** Einstein varyasyonu, ayar simetrisi, Lagranjiyen, 
+renormalizasyon, Yukawa**]
+- **PDF s.19** (basılı 7): 2. Loop Quantum Gravity (LQG): LQG provides a background-independent quantization of spacetime geometry but 
+struggles to incorporate matter fields naturally and recover the **[Etiketler:** olasılık normlaması, üniterlik, çökme haritası, renormalizasyon, 
+kuantum alan**]
+- **PDF s.20** (basılı 8): The mathematical inconsistency between these two processes can be formalized as follows. Let be the unitary evolution 
+operator from time to and the projection ( 2, 1) 1 2, beoperator corresponding to measurement outcome Then: 𝑖. **[Etiketler:** MCL/Born 𝑡 𝑡 𝑡 𝑡 𝑖 𝑖
+bağlantısı, üniterlik, çökme haritası, Lagranjiyen, renormalizasyon**]
+- **PDF s.21** (basılı 9): GUHCT provides a framework for addressing these questions through its hierarchical struc- ture, with LQTs as the 
+fundamental entities from which all higher-level structures and dynamics **[Etiketler:** kozmolojik uygulama, kara delik, tamlık iddiası, ispat 
+iddiası, karanlık madde**]
+- **PDF s.22** (basılı 10): The need for a new theoretical framework in physics arises from the limitations of cur- rent theories and approaches. The 
+Standard Model, while highly successful, contains **[Etiketler:** MCL/Born bağlantısı, çökme haritası, tamlık iddiası, düğüm topolojisi**]
+- **PDF s.23** (basılı 11): The LQT state space has several important mathematical properties: Σ 1. is a product space with both continuous and 
+discrete components Σ **[Etiketler:** olasılık normlaması, tamlık iddiası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.24** (basılı 12): The Harmonic Computational Language (HCL) provides the mathematical formalism for de- scribing the dynamics of 
+LQTs. HCL is defined by a set of operators and evolution equations **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.25** (basılı 13): The derivative how the phase changes under infinitesimal rotations, which is capturesgiven by rotations around the 𝜕𝜃 𝜕𝜙𝑖
+Therefore: for -axis. The remaining commutation relations can be proven through similar explicit calculations. **[Etiketler:** üniterlik, ispat 𝜖𝑖𝑗𝑘 𝑘
+iddiası**]
+- **PDF s.26** (basılı 14): The interaction term also constructed to be Hermitian by ensuring that for each term ̂𝐻𝑖𝑛𝑡is there is a corresponding 
+term , with = .Part Energy Boundedness. For the Hamiltonian to be physically meaningful, it should have a ground state (lowest e 𝛾𝑖̂𝑂̂𝑂𝑗 𝛾𝑗̂𝑂̂𝑂𝑖 𝛾𝑖𝑗 𝛾∗𝑗𝑖
+**[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, tamlık iddiası, ispat iddiası**]
+- **PDF s.27** (basılı 15): 4. Complexity Correspondence: Higher weight corresponds to higher complexity Part Positivity. Each component weight 
+function is constructed to be strictly positive: **[Etiketler:** ispat iddiası**]
+- **PDF s.28** (basılı 16): • increases with the crossing number of the knot ( ) • increases with the space complexity of the computational state 𝑤𝐾 𝐾
+𝑤𝐶 𝐶( ) **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, tamlık iddiası, ispat iddiası**]
+- **PDF s.29** (basılı 17): This recovers the Born rule of standard quantum mechanics as a special case of MCL. Part Post-Collapse Evolution. After 
+collapse, the system evolves unitarily according to the **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, kozmolojik uygulama, tamlık 
+iddiası**]
+- **PDF s.30** (basılı 18): 3. Möbius Collapse Logic (MCL): This describes the non-unitary, irreversible process by which complex LQT configurations
+collapse. MCL introduces a hierarchical struc- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, Einstein varyasyonu, ayar 
+simetrisi**]
+- **PDF s.31** (basılı 19): • Chapter 6: Cosmological Applications: We apply GUHCT to cosmology, deriving the inflationary potential, explaining the 
+nature of dark matter and dark energy, and predicting **[Etiketler:** MCL/Born bağlantısı, kozmolojik uygulama, karanlık madde, karanlık 
+enerji**]
+<PARSED TEXT FOR PAGE: 23 / 1640>
+UST–MASTER17 | Tam Külliyat | Sayfa 23
+### Postülatlar ve matematiksel temel
+- **PDF s.32** (basılı 20): In this chapter, we present the fundamental axioms that form the foundation of the Grand Uni- fied Harmonic Collapse 
+Theory (GUHCT). These core postulates are the irreducible principles **[Etiketler:** çökme haritası, kozmolojik uygulama, tamlık iddiası, ispat 
+iddiası**]
+- **PDF s.33** (basılı 21): To prove uniqueness, assume there exist two distinct LQT configurations and ′ thatdescribe the same physical system 𝒞𝒮 𝒞 𝒮
+Then, by the invertibility of we would have: . Φ, But since is a bijection (as we construct it to be), this implies contradicting our Φ = ′ ,assump 𝒮 𝒞𝒮 𝒞 𝒮
+**[Etiketler:** düğüm topolojisi**]
+- **PDF s.34** (basılı 22): The space of knots of all possible knots and links up to ambient isotopy. A knot consistsis a closed, non-self-intersecting 𝒦
+curve embedded in three-dimensional space, while a link is a collection of knots that may be intertwined. Two knots or links are considered equiv 
+**[Etiketler:** düğüm topolojisi**]
+- **PDF s.35** (basılı 23): • The HOMFLY-PT polynomial A two-variable generalization of both the Jones ( , ): and Alexander polynomials, 𝑃𝐾 𝑎 𝑧
+defined by the skein relation: • The Kauffman polynomial Another two-variable polynomial defined using ( , ): the Kauffman bracket: 𝐹𝐾 𝑎 𝑥
+**[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.36** (basılı 24): Another important measure is the writhe of a knot, defined as the sum of the signs of all Definition 2.1.7 (Writhe): The 
+writhe of a knot a fixed diagram defined as: with is **[Etiketler:** ayar simetrisi, ispat iddiası, düğüm topolojisi**] 𝐾 𝐷
+- **PDF s.37** (basılı 25): where the space of all Turing machines, and the space of all possible configura- ℳis Σ istions of Turing machine . A 𝒯 𝑀 𝑀
+computational state be characterized by several important measures: can Definition 2.1.10 (Time Complexity): The time complexity of a 𝐶∈𝒞
+computational **[Etiketler:** ispat iddiası**]
+- **PDF s.38** (basılı 26): The specific values of these constants are derived from the fundamental parameters of where and the fundamental 
+parameters introduced in the MCL formalism. , , , are **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**] 𝜂𝜆𝑤 𝛾 𝛽
+- **PDF s.39** (basılı 27): The space of all possible LQT configurations is denoted by : Definition 2.1.16 (Weight Function): The weight function a 𝒞
+natural ℕassignsnumber to each LQT configuration based on its complexity: **[Etiketler:** ispat iddiası**] 𝑤 → ∶𝒞
+- **PDF s.40** (basılı 28): Part Discreteness. The ceiling function any real number the smallest integer maps togreater than or equal to ⌈𝑥⌉ 𝑥
+Therefore, all . ( ) ℕfor .Part Approximate Additivity. For non-interacting configurations and the total com- 1 2,plexity is: For large 𝑥 𝑤 𝐶 ∈ 𝐶∈ 𝐶 𝐶 𝒞
+values, when **[Etiketler:** metin/kaynak**]
+- **PDF s.41** (basılı 29): where is the Hilbert space associated with the LQT state ℋ( ) 𝑣𝑣 ( ). For a configuration with LQTs, each with state space 
+dimension this simplifies identical ,to: Proof. The Hilbert space the tensor product of the Hilbert spaces of the individual LQTs: ℋ is 𝑛 𝑑 𝐶
+**[Etiketler:** ispat iddiası**]
+- **PDF s.42** (basılı 30): Postulate 3: The unitary evolution of LQT configurations is governed by the Harmonic Com- putational Language (HCL), 
+which consists of a set of operators acting on the Hilbert { }spaces The time evolution of a state weight level given by the Schrödinger- {ℋ }. \| 𝐻𝑤 𝑤
+Ψ at **[Etiketler:** üniterlik, düğüm topolojisi**] 𝑤⟩ 𝑤
+- **PDF s.43** (basılı 31): Mathematically, these operators can be represented as: where is the knot obtained by applying the Reidemeister move to 
+knot and ( ) -th , is the knot sum of and 1# 2 1 2. **[Etiketler:** düğüm topolojisi**] 𝑅𝑖 𝐾 𝑖 𝐾 𝐾 𝐾 𝐾 𝐾
+- **PDF s.44** (basılı 32): Connection operators modify the graph structure of LQT configurations. They include: • Link creation: which establishes a 
+connection between two previously unconnected +, LQTs. **[Etiketler:** MCL/Born bağlantısı, çökme haritası, düğüm topolojisi**] 𝐿
+- **PDF s.45** (basılı 33): where the computational state of LQT is . The topological complexity can be defined using knot invariants: where is the 𝐶𝑣 𝑣
+Jones polynomial of the knot with LQT and a ( ) associated , 𝑉𝐾𝑣 𝑡 𝐾𝑣 𝑣 isconstant. **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.46** (basılı 34): Part Discreteness. The ceiling function the definition of ensures that it takes only in ( )integer values, so all ⌈⋅⌉ 𝑤 𝐶
+configurations ( ) ℤfor .Part Scale invariance. If we rescale the complexity measure by a factor that such ′( ) = and simultaneously rescale 𝑤 𝐶 ∈ 𝐶 𝐶 𝜆 𝒞
+the re **[Etiketler:** tamlık iddiası, ispat iddiası**]
+- **PDF s.47** (basılı 35): Raising a non-negative number to the power in a non-negative number. Therefore, results for all configurations ( ) 𝛾 𝑤 𝐶
+≥ 𝐶 𝑤 𝐶 0 . Thus, the weight function maps the continuous space of LQT configurations to the ( )discrete set of weight levels {0, 1, 2, …}. Postulate 5: 
+Each q **[Etiketler:** ispat iddiası**]
+- **PDF s.48** (basılı 36): Therefore, which implies 2 2 0, 0.Part Equality Condition. The Cauchy-Schwarz inequality becomes an ⟨𝐻 𝑤⟩−⟨𝐻𝑤⟩ ≥ 𝐼𝑤≥
+equality if and only if the vectors are linearly dependent. In this case, that means some constant \|Ψ = \|Ψ for which is precisely the 𝐻𝑤 𝑤⟩ 𝑤 ⟩
+condition for be an **[Etiketler:** metin/kaynak**]
+- **PDF s.49** (basılı 37): This expression shows that with the squared energy differences increases ( )2 weighted by the probabilities 𝐼𝑤 𝐸𝑖− 𝐸𝑗
+Therefore, with the spread of the energy \| \|2\| \|2. increasesdistribution. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, 𝑐 𝑖 𝑐 𝑗 𝐼𝑤
+çökme haritası, ispat iddiası**]
+- **PDF s.50** (basılı 38): Formally, if we define the weight operator that any state such \|Ψ = \|Ψ for \|Ψ at weight level then: , This 𝑊 𝑊 𝑣⟩ 𝑣 𝑣⟩ 𝑣⟩ 𝑣
+confirms that the collapsed state has weight level 1.Part Energy Selection. The factor the collapse operator preferentially selects lower- 𝑤−
+𝑒−𝐻𝑤inenergy c **[Etiketler:** olasılık normlaması, çökme haritası**]
+- **PDF s.51** (basılı 39): Part Emergence of the Born Rule. To show how the Born rule emerges from the MCL collapse mechanism, let’s consider a 
+special case where the state a superposition of \|Ψ isstates that project onto distinct states at weight level 1: **[Etiketler:** MCL/Born 𝑤⟩ 𝑤−
+bağlantısı, olasılık normlaması, çökme haritası**]

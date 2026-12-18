@@ -1,0 +1,74 @@
+{
+  "root_cycle": {
+    "A": {
+      "total": 32768,
+      "positive": 14351,
+      "negative": 14321,
+      "zero_projection": 4096,
+      "invertible": 28672,
+      "stable": 27596,
+      "zero_projection_stable": 0,
+      "unresolved": 4096,
+      "ill_conditioned": 1076,
+      "actually_zero": 4096,
+      "ledger_error": 0.0,
+      "inverse_residual": 1.1102230246251565e-16,
+      "final_q": 0.021857777002697646,
+      "direct_positive_negative_changes": 7612
+    },
+    "B": {
+      "total": 32768,
+      "positive": 14348,
+      "negative": 14324,
+      "zero_projection": 4096,
+      "invertible": 28672,
+      "stable": 26118,
+      "zero_projection_stable": 0,
+      "unresolved": 4096,
+      "ill_conditioned": 2554,
+      "actually_zero": 1024,
+      "ledger_error": 0.0,
+      "inverse_residual": 6.654604284453905e-16,
+      "final_q": 0.047524980219666564,
+      "direct_positive_negative_changes": 7604
+    },
+    "C": {
+      "total": 32768,
+      "positive": 14351,
+      "negative": 14321,
+      "zero_projection": 4096,
+      "invertible": 31744,
+      "stable": 26383,
+      "zero_projection_stable": 976,
+      "unresolved": 1024,
+      "ill_conditioned": 5361,
+      "actually_zero": 1024,
+      "ledger_error": 0.0,
+      "inverse_residual": 4.602757918445982e-16,
+      "final_q": 0.052341592546397586,
+      "direct_positive_negative_changes": 7607
+    },
+    "D": {
+      "total": 32768,
+      "positive": 14346,
+      "negative": 14326,
+      "zero_projection": 4096,
+      "invertible": 31744,
+      "stable": 29093,
+      "zero_projection_stable": 3072,
+      "unresolved": 1024,
+      "ill_conditioned": 2651,
+      "actually_zero": 1024,
+      "ledger_error": 0.0,
+      "inverse_residual": 2.180019127817829e-15,
+      "final_q": 0.13037285662078385,
+      "direct_positive_negative_changes": 7597
+    }
+  },
+  "quantum": {
+    "samples": 1024,
+    "unitarity_error": 4.441473019672654e-16,
+    "covariance_error": 7.106294666405892e-15,
+    "QD_expectation_error": 8.04127694572381e-15
+  }
+}

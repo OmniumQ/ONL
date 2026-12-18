@@ -1,0 +1,38 @@
+{
+  "ONL": {
+    "classical_embedding_checks": 49152,
+    "active_cases": 49152,
+    "projection_checks": 49152,
+    "inverse_checks": 49152,
+    "intersection_cases": 12288,
+    "empty_intersection": 3888,
+    "empty_intersection_generated": 2430,
+    "both_empty": 48,
+    "both_empty_generated": 30,
+    "max_hidden_pairs_same_empty_input_shadow": 16
+  },
+  "OMNL": {
+    "classical_embedding_checks": 49152,
+    "active_cases": 196608,
+    "projection_checks": 196608,
+    "inverse_checks": 196608,
+    "intersection_cases": 49152,
+    "empty_intersection": 15552,
+    "empty_intersection_generated": 9720,
+    "both_empty": 192,
+    "both_empty_generated": 120,
+    "max_hidden_pairs_same_empty_input_shadow": 64
+  },
+  "OONL": {
+    "classical_embedding_checks": 49152,
+    "active_cases": 786432,
+    "projection_checks": 786432,
+    "inverse_checks": 786432,
+    "intersection_cases": 196608,
+    "empty_intersection": 62208,
+    "empty_intersection_generated": 40824,
+    "both_empty": 768,
+    "both_empty_generated": 504,
+    "max_hidden_pairs_same_empty_input_shadow": 256
+  }
+}

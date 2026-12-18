@@ -1,0 +1,101 @@
+﻿no,alan,durum,referans,aciklama,kod
+1,Aritmetik,Doğrudan yöntem veya temsilî örnek,1-20,Aritmetik oran ve fark,D
+2,Temel Cebir,Doğrudan yöntem veya temsilî örnek,"49-53,61-76",Kökler ve polinom denklemleri,D
+3,Soyut Cebir,İlişkili; bağımsız uygulama yok,21-34,Yapı taşıma; soyut cebir genel uygulaması yok,R
+4,Lineer Cebir,Doğrudan yöntem veya temsilî örnek,"21-34,185-190","Matris, özdeğer, ters",D
+5,Çoklu Lineer Cebir,Doğrudan yöntem veya temsilî örnek,"22,33,121-124",Tensör ve dış çarpım,D
+6,Değişmeli Cebir,İlişkili; bağımsız uygulama yok,"63,76",Polinom halkaları; ideal ve lokalizasyon çalışılmadı,R
+7,Değişmesiz Cebir,Doğrudan yöntem veya temsilî örnek,"186-187,plane_wave_order.csv",Değişmesiz operatör çarpımı,D
+8,Homolojik Cebir,Açık / konu dışı,-,GR için zincir kompleksleri kurulmadı,O
+9,Grup Teorisi,İlişkili; bağımsız uygulama yok,"9,12,21-34",Lorentz dönüşümü; grup aksiyomları ayrı sınanmadı,R
+10,Halka Teorisi,İlişkili; bağımsız uygulama yok,"63,76",Polinomlar; halka teorisi ayrı sınanmadı,R
+11,Cisim Teorisi,Doğrudan yöntem veya temsilî örnek,"1-20,181-184",Reel cisimde işlemler,D
+12,Galois Teorisi,Açık / konu dışı,-,Galois grupları hesaplanmadı,O
+13,Temsil Teorisi,İlişkili; bağımsız uygulama yok,"149-151,159",Spin-2 dönüşümü; temsil sınıflandırması yapılmadı,R
+14,Kafes Teorisi,Açık / konu dışı,-,"Düzen kafesi değil, GR için özel kafes teorisi kurulmadı",O
+15,Evrensel Cebir,Açık / konu dışı,-,Evrensel cebir ayrı uygulanmadı,O
+16,Cebirsel Geometri,İlişkili; bağımsız uygulama yok,"63,76",Cebirsel sıfır kümeleri; şema ve demetler yok,R
+17,Aritmetik Geometri,Açık / konu dışı,-,Aritmetik geometrinin GR uygulaması tanımlanmadı,O
+18,Öklid Geometrisi,Doğrudan yöntem veya temsilî örnek,"35-40,149-151",Yerel Öklid uzayında norm ve alan,D
+19,Öklid Dışı Geometri,Doğrudan yöntem veya temsilî örnek,"35-40,96-97",Küresel ve sabit eğrilikli geometri,D
+20,Analitik Geometri,Doğrudan yöntem veya temsilî örnek,"21-24,49-54",Koordinatlar ve yörünge denklemleri,D
+21,Diferansiyel Geometri,Doğrudan yöntem veya temsilî örnek,"21-40,41-44",Bağlantı ve eğrilik,D
+22,Riemann Geometrisi,Doğrudan yöntem veya temsilî örnek,"35-40,96-99",Riemann geometri ve Lorentz imzalı benzeri,D
+23,Simplektik Geometri,Doğrudan yöntem veya temsilî örnek,plane_wave_order.csv,Simplektik transfer matrisi artığı,D
+24,Projektif Geometri,Açık / konu dışı,-,Projektif eşdeğer geodezikler hesaplanmadı,O
+25,Afin Geometri,Doğrudan yöntem veya temsilî örnek,"21-34,194-195",Afin hareketli koordinatlar,D
+26,Konveks Geometri,İlişkili; bağımsız uygulama yok,199,Sınırlı aday seçimi; konveks geometri testi yok,R
+27,Ayrık Geometri,İlişkili; bağımsız uygulama yok,198,Sonlu fark ağı; ayrık eğrilik yok,R
+28,Hesaplamalı Geometri,İlişkili; bağımsız uygulama yok,"21-24,photon.csv",Sayısal geometri; ağ algoritması yok,R
+29,Fraktal Geometri,Açık / konu dışı,-,Fraktal boyut veya kaotik saçılma taraması yok,O
+30,Trigonometri,Doğrudan yöntem veya temsilî örnek,"9-11,40,152-154,159",Trigonometrik ve hiperbolik fonksiyonlar,D
+31,Topoloji,İlişkili; bağımsız uygulama yok,"37,45-48",Koordinat tekilliği ve yüzey topolojisi; global ispat yok,R
+32,Genel Topoloji,Doğrudan yöntem veya temsilî örnek,"47,181-184,joint_limits.csv",Seçilen reel topolojide yakınsaklık,D
+33,Cebirsel Topoloji,İlişkili; bağımsız uygulama yok,37,Euler karakteristiği; homoloji hesaplanmadı,R
+34,Diferansiyel Topoloji,İlişkili; bağımsız uygulama yok,21-34,Tersinir düzgün koordinatlar; global diferansiyel topoloji yok,R
+35,Geometrik Topoloji,Açık / konu dışı,-,Global geometrik topoloji yok,O
+36,Düğüm Teorisi,Açık / konu dışı,-,Düğüm değişmezleri yok,O
+37,Manifold Teorisi,Doğrudan yöntem veya temsilî örnek,"21-34,35-40",Yerel manifold koordinatları,D
+38,Kalkülüs,Doğrudan yöntem veya temsilî örnek,"25-30,41-44,83,93,162",Türev ve integral,D
+39,Gerçel Analiz,Doğrudan yöntem veya temsilî örnek,"speed.csv,joint_limits.csv,photon.csv",Asimptotik limitler,D
+40,Karmaşık Analiz,Açık / konu dışı,-,Kompleks analitik uzatma ve rezidü hesabı yok,O
+41,Fonksiyonel Analiz,Doğrudan yöntem veya temsilî örnek,"186-190,200",Sonlu ve sonsuz operatör örnekleri; sentetik,D
+42,Harmonik Analiz,İlişkili; bağımsız uygulama yok,152-154,Harmonik ayrışım; genel harmonik analiz yok,R
+43,Fourier Analizi,Doğrudan yöntem veya temsilî örnek,152-154,Harmoniklerin periyot ortalaması,D
+44,Vektör Analizi,Doğrudan yöntem veya temsilî örnek,"116,194",Laplace ve gradyan,D
+45,Tensör Analizi,Doğrudan yöntem veya temsilî örnek,"22-30,121-130,141-151",Tensör işlemleri,D
+46,Ölçü Teorisi,İlişkili; bağımsız uygulama yok,"152-154,192",Ortalama ölçüsü; ölçü teorisi genel denetimi yok,R
+47,İntegral Teorisi,Doğrudan yöntem veya temsilî örnek,"37,93,100,166,photon.csv",İntegral yöntemleri,D
+48,Standart Dışı Analiz,İlişkili; bağımsız uygulama yok,"181-184,speed.csv",Sonsuz küçük mertebe; hiperreel model değil,R
+49,p-adik Analiz,Açık / konu dışı,-,p-adik GR modeli fiziksel olarak tanımlanmadı,O
+50,Global Analiz,İlişkili; bağımsız uygulama yok,37,Gauss-Bonnet örneği; global analiz sınırlı,R
+51,Adi Diferansiyel Denklemler,Doğrudan yöntem veya temsilî örnek,"131,162,plane_wave_order.csv",ODE ve transfer matrisi,D
+52,Kısmi Diferansiyel Denklemler,Doğrudan yöntem veya temsilî örnek,"147,188-193",Dalga denklemi ve sentetik PDE limitleri,D
+53,İntegral Denklemler,Açık / konu dışı,-,GR integral denklem çözümü yapılmadı,O
+54,Fark Denklemleri,İlişkili; bağımsız uygulama yok,198,Sonlu fark türevi; fark evrimi yok,R
+55,Varyasyonlar Hesabı,Doğrudan yöntem veya temsilî örnek,"field_equations.json,49-51",FLRW mini-süperuzay eylemi varyasyonu ve durağan yörünge,D
+56,Dinamik Sistemler,Doğrudan yöntem veya temsilî örnek,"110,131,plane_wave_order.csv",Dinamik akış,D
+57,Kaos Teorisi,Açık / konu dışı,-,Kaotik GR yörünge Lyapunov taraması yok,O
+58,Ergodik Teori,Açık / konu dışı,-,Ergodik GR modeli yok,O
+59,Sayılar Teorisi,Açık / konu dışı,-,Sayılar teorisi özel GR uygulaması yok,O
+60,Temel Sayılar Teorisi,Açık / konu dışı,-,Temel sayılar teorisi özel uygulaması yok,O
+61,Analitik Sayılar Teorisi,Açık / konu dışı,-,Analitik sayılar teorisi özel uygulaması yok,O
+62,Cebirsel Sayılar Teorisi,Açık / konu dışı,-,Cebirsel sayılar teorisi özel uygulaması yok,O
+63,Hesaplamalı Sayılar Teorisi,Açık / konu dışı,-,Hesaplamalı sayılar teorisi özel uygulaması yok,O
+64,Diofant Yaklaşımı,Açık / konu dışı,-,Diofant yaklaşımı yok,O
+65,Küme Teorisi,İlişkili; bağımsız uygulama yok,199,Aday kümeleri; küme teorisine özgü sonuç yok,R
+66,Aksiyomatik Küme Teorisi,Açık / konu dışı,-,GR aksiyomatik küme teorisi denetimi yok,O
+67,Matematiksel Mantık,İlişkili; bağımsız uygulama yok,"126-127,168,199",Mantıksal koşullar; biçimsel ispat sistemi yok,R
+68,Model Teorisi,Açık / konu dışı,-,Model teorisi yok,O
+69,İspat Teorisi,İlişkili; bağımsız uygulama yok,"21-30,41-44",Sembolik doğrulama; formal ispat denetleyicisi yok,R
+70,Özyineleme Teorisi,Açık / konu dışı,-,Hesaplanabilirlik teorisi özel sonucu yok,O
+71,Kategori Teorisi,İlişkili; bağımsız uygulama yok,185-187,Morfizm bileşimi benzerliği; kategori teoremi yok,R
+72,Tip Teorisi,Açık / konu dışı,-,Tip teorisiyle formel GR yok,O
+73,Bulanık Mantık,Açık / konu dışı,-,Bulanık GR modeli yok,O
+74,Kombinatorik,Açık / konu dışı,-,Kombinatorik GR modeli yok,O
+75,Sayma Kombinatoriği,Açık / konu dışı,-,Sayma kombinatoriği yok,O
+76,Ekstremal Kombinatorik,Açık / konu dışı,-,Ekstremal kombinatorik yok,O
+77,Cebirsel Kombinatorik,Açık / konu dışı,-,Cebirsel kombinatorik yok,O
+78,Çizge Teorisi,Açık / konu dışı,-,Graf tabanlı GR çözümü yok,O
+79,Matroid Teorisi,Açık / konu dışı,-,Matroid teorisi yok,O
+80,Ramsey Teorisi,Açık / konu dışı,-,Ramsey teorisi yok,O
+81,Düzen Teorisi,Doğrudan yöntem veya temsilî örnek,"125-128,168,199",Eşitsizlikler ve sıralama; basit örnek,D
+82,Olasılık Teorisi,İlişkili; bağımsız uygulama yok,138-139,Yön dağılımı ikinci momenti; stokastik örnekleme yok,R
+83,Stokastik Süreçler,Açık / konu dışı,-,Stokastik GR SDE çözümü yok,O
+84,İstatistik,Açık / konu dışı,-,Gözlemsel veri istatistiği yok,O
+85,Matematiksel İstatistik,Açık / konu dışı,-,İstatistiksel çıkarım yok,O
+86,Bayesci İstatistik,Açık / konu dışı,-,Bayes parametre çıkarımı yok,O
+87,Sayısal Analiz,Doğrudan yöntem veya temsilî örnek,"181-200,photon.csv,speed.csv,collision.csv",Hassasiyet ve kararlı integrasyon,D
+88,Optimizasyon Teorisi,Doğrudan yöntem veya temsilî örnek,"49,51,199",Kritik noktalar ve sınırlı seçim,D
+89,Doğrusal Programlama,Açık / konu dışı,-,LP GR modeli yok,O
+90,Doğrusal Olmayan Programlama,İlişkili; bağımsız uygulama yok,"49,51",Durağan noktalar; genel NLP çözümü yok,R
+91,Kontrol Teorisi,İlişkili; bağımsız uygulama yok,186-190,Kararlılık; aktif kontrol tasarlanmadı,R
+92,Yöneylem Araştırması,Açık / konu dışı,-,Yöneylem araştırması yok,O
+93,Oyun Teorisi,Açık / konu dışı,-,Oyun teorisi GR modeli yok,O
+94,Bilgi Teorisi,İlişkili; bağımsız uygulama yok,186-187,Projeksiyon bilgisi; Shannon ölçüsü yok,R
+95,Kodlama Teorisi,Açık / konu dışı,-,Kodlama teorisi GR uygulaması yok,O
+96,Kriptografi,Açık / konu dışı,-,Kriptografi GR uygulaması yok,O
+97,Matematiksel Fizik,Doğrudan yöntem veya temsilî örnek,"1-200,deep.py",Matematiksel fizik,D
+98,Matematiksel Biyoloji,Açık / konu dışı,-,Matematiksel biyoloji konu dışı,O
+99,Finansal Matematik,Açık / konu dışı,-,Finansal matematik konu dışı,O
+100,Aktüerya Matematiği,Açık / konu dışı,-,Aktüerya matematiği konu dışı,O

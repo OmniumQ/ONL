@@ -1,0 +1,106 @@
+{
+  "wide": {
+    "n": 250,
+    "mean_work": 11.448,
+    "fixed_work": 96,
+    "less": 250,
+    "more": 0,
+    "precision": {
+      "2": 149,
+      "1": 93,
+      "4": 8
+    }
+  },
+  "near": {
+    "n": 250,
+    "mean_work": 50.448,
+    "fixed_work": 96,
+    "less": 250,
+    "more": 0,
+    "precision": {
+      "8": 120,
+      "12": 130
+    }
+  },
+  "tie": {
+    "n": 250,
+    "mean_work": 61.72,
+    "fixed_work": 96,
+    "less": 250,
+    "more": 0,
+    "precision": {
+      "12": 250
+    }
+  },
+  "all_near": {
+    "n": 250,
+    "mean_work": 216,
+    "fixed_work": 96,
+    "less": 0,
+    "more": 250,
+    "precision": {
+      "12": 250
+    }
+  },
+  "all": {
+    "n": 1000,
+    "mean_work": 84.904,
+    "fixed_work": 96,
+    "less": 750,
+    "more": 250,
+    "precision": {
+      "2": 149,
+      "8": 120,
+      "12": 630,
+      "1": 93,
+      "4": 8
+    }
+  },
+  "path": {
+    "stable": {
+      "n": 67,
+      "mean_opt": 0.30306393709243284,
+      "mean_fixed": 0.30306393709243284,
+      "mean_greedy": 0.30306393709243284,
+      "max_regret": 0.0,
+      "max_gap": 6e-08,
+      "mean_work": 270,
+      "uniform": 216
+    },
+    "switching": {
+      "n": 67,
+      "mean_opt": 0.703170058677597,
+      "mean_fixed": 2.8464038372935074,
+      "mean_greedy": 0.703170058677597,
+      "max_regret": 0.0,
+      "max_gap": 6e-08,
+      "mean_work": 270,
+      "uniform": 216
+    },
+    "near": {
+      "n": 66,
+      "mean_opt": 3.0711999853099545,
+      "mean_fixed": 3.0711999853099545,
+      "mean_greedy": 3.7590787730914847,
+      "max_regret": 2.74e-10,
+      "max_gap": 6e-08,
+      "mean_work": 270,
+      "uniform": 216
+    },
+    "all": {
+      "n": 200,
+      "mean_opt": 1.350584383735245,
+      "mean_fixed": 2.068567699571575,
+      "mean_greedy": 1.57758438370315,
+      "max_regret": 2.74e-10,
+      "max_gap": 6e-08,
+      "mean_work": 270,
+      "uniform": 216
+    }
+  },
+  "prior_counts": {
+    "D": 76,
+    "B": 8,
+    "M": 16
+  }
+}

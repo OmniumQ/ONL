@@ -1,0 +1,165 @@
+{
+  "SAT": {
+    "residuation": true,
+    "MP": true,
+    "involution": true,
+    "DeMorgan": true,
+    "distributivity": true,
+    "associativity": true,
+    "equivalence_top": true,
+    "explosion": {
+      "p": true,
+      "m": true,
+      "q": false
+    },
+    "excluded_middle": {
+      "p": false,
+      "m": false
+    },
+    "material_MP": {
+      "p": true,
+      "m": true,
+      "q": false
+    },
+    "truth_order_transitive": true,
+    "negation_antitone": true,
+    "boolean_complement": true
+  },
+  "independence_partial": {
+    "involution": {
+      "(0, 0)": [
+        0,
+        0
+      ],
+      "(0, 1)": [
+        0,
+        0
+      ],
+      "(1, 0)": [
+        0,
+        0
+      ],
+      "(1, 1)": [
+        0,
+        0
+      ]
+    },
+    "DeMorgan": {
+      "(0, 0)": [
+        0,
+        0
+      ],
+      "(0, 1)": [
+        0,
+        1
+      ],
+      "(1, 0)": [
+        1,
+        0
+      ],
+      "(1, 1)": [
+        1,
+        1
+      ]
+    },
+    "residuation": {
+      "alternative": "constant bottom implication",
+      "witness": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "unary_synthesis_checks": 1024,
+  "binary_synthesis_checks": 4096,
+  "dynamic_quantifier_checks": 3456,
+  "models": {
+    "ONL": {
+      "pairs": 12288,
+      "source_returns": 63,
+      "trace_roundtrips": 192,
+      "context_inference_fail": 0,
+      "fixed_inference_fail": 0,
+      "dynamic_cycle_checks": 12288,
+      "max_period": 6,
+      "threshold_changes": 28
+    },
+    "OMNL": {
+      "pairs": 12288,
+      "source_returns": 63,
+      "trace_roundtrips": 192,
+      "context_inference_fail": 432,
+      "fixed_inference_fail": 0,
+      "dynamic_cycle_checks": 12288,
+      "max_period": 6,
+      "threshold_changes": 14
+    },
+    "OONL": {
+      "pairs": 12288,
+      "source_returns": 81,
+      "trace_roundtrips": 192,
+      "context_inference_fail": 0,
+      "fixed_inference_fail": 0,
+      "dynamic_cycle_checks": 12288,
+      "max_period": 6,
+      "threshold_changes": 6
+    },
+    "ONNL+": {
+      "pairs": 12288,
+      "source_returns": 81,
+      "trace_roundtrips": 192,
+      "context_inference_fail": 0,
+      "fixed_inference_fail": 0,
+      "dynamic_cycle_checks": 12288,
+      "max_period": 6,
+      "threshold_changes": 4
+    }
+  },
+  "hilbert": [
+    {
+      "d": 8,
+      "residual": 1.0546651518049198e-16,
+      "tail_bound": 0.125
+    },
+    {
+      "d": 16,
+      "residual": 1.0548943205090945e-16,
+      "tail_bound": 0.0078125
+    },
+    {
+      "d": 32,
+      "residual": 1.0548954008263399e-16,
+      "tail_bound": 3.0517578125e-05
+    },
+    {
+      "d": 64,
+      "residual": 1.0548954008408011e-16,
+      "tail_bound": 4.656612873077393e-10
+    }
+  ],
+  "quantum_reference": {
+    "commutator_frobenius": 0.7071067811865476,
+    "schmidt_rank": 2,
+    "marginal": [
+      [
+        0.4999999999999999,
+        0.0
+      ],
+      [
+        0.0,
+        0.4999999999999999
+      ]
+    ],
+    "norm": 0.9999999999999999
+  }
+}

@@ -1,0 +1,146 @@
+# UST–MASTER17: TÜM ERİŞİLEBİLİR MODEL AİLELERİNİN TEK SİSTEM SENTEZİ
+
+**Tarih:** 27 Kasım 2026  
+**Kapsam:** UST ontolojisi, eski-yeni TXT modelleri, ONL / 17 lif, Q–C / Omnium, iki vites, harmonikler, altın oran, 4 Kasa, GR+QFT, SM, Lee–Wick, Riemann/Weil, kozmoloji ve devinim.  
+**İlke:** 17 UST'nin kurucu postülatıdır. Matematiksel özdeşlik, proje içi fiziksel kabul, seçilmiş etkili eylem ve bağımsız ispat birbirinden ayrılır. Tarihsel olarak iptal edilen Kasa-1 'gölge/ortalama' 17-grid/Floquet üç nesil modeli kullanılmaz.
+
+## 1. KAYNAK ENVANTERİ VE YÖNTEM
+
+Projenin mevcut kütüphane listelemesinde **222 dosya:** 25 TXT, 8 PDF, 45 MD, 51 PY, 34 CSV, 22 JSON, 34 ZIP, 1 XLSX, 1 PNG, 1 JPG tespit edilmiştir (222 dosyanın toplamı). **Kaynak inceleme sınırı:** TXT'lerin ilk bölümleri, ilgili metin aramaları, temel PDF metin alıntıları ve ana sentez/hesap raporları karşılaştırılmıştır. Çok uzun (ör. 3768 satırlık erken dönem) TXT'lerin bütün satırları ve bütün ZIP üyeleri baştan sona bağımsız doğrulanmamıştır. Bu çalışma dosya envanterini tüm fiziksel iddiaların doğrulanmasıyla karıştırmaz.
+
+Öncelikli kaynak aileleri: `UST_Constitution_v1_tex.pdf`, `UST_Core_Mathematics_tex.pdf`, `UST_ERKEN_DONEM_32_SAYFA_TAM_METIN.txt`, `ust.txt`, `Yapıştırılan metin*.txt`, `UST_MASTER17_BUTUN_MODELLER_BIRLESIK_KURULUS_2026-11-24.md`, `UST_MASTER17_TUM_MODELLER_BIRLIKTE_GRQFT_DENETIM_RAPORU_2026-11-24.md`, `UST_MASTER17_0_ELEMENT_HERYERDE_GRQFT_LORENTZ_UNITERLIK_2026-11-24.md`, `UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/TEKNIK_RAPOR.md`, `UST_ONL_RIEMANN_ARASTIRMA_RAPORU.md`, `UST_WEIL_ONL17_MATEMATIKSEL_DENETIM.md`, `Yapıştırılan metin(20261127-101416).txt`, `(20261127-102908).txt`, `(20261127-103357).txt`.
+
+## 2. BİRLEŞİK ONTOLOJİK ZİNCİR
+
+`U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR + QFT → (w0,wa,S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle`.
+
+Zincir eşzamanlı fiziksel evrimi sıralı modüller halinde parçalamaz. *Source Number* sayısal/matematiksel düzeyde, `U∞` ontolojik kaynak düzeyindedir; aralarında özdeşlik belgelerde verilmemiştir. `Ω0` ontolojik 0. Element, `|O⟩` iç uzay sıfır modu, `ΦΩ(x)` fiziksel etkin skaler alan, `gμν` uzay-zaman metriğidir; bunlar farklı tipte matematiksel nesnelerdir.
+
+`ONL = R⁻ ∪ {−0} ∪ {Ω0} ∪ {+0} ∪ R⁺`, ±0 yönlü sınır germleridir; bunlar reel aritmetik sıfırından farklı sayısal değerler değildir. Projektif doğru `P¹(R)` ile ONL'nin özdeşliğine ilişkin eski metinler ayrı bir **alternatif topolojik modeldir**; yönlü germleri ayrıca korumadan otomatik homeomorfizm kurulamaz.
+
+## 3. 17 LİFİN KESİN CEBİRSEL YAPISI
+
+`S17|j⟩=|j+1 mod 17⟩`; `L17=2I17−S17−S17†`.
+
+- `λk=4 sin²(πk/17)`, `k=0,...,16`;
+- `|O⟩=17^(−1/2) Σj|j⟩` ve `L17|O⟩=0`;
+- `rank L17=16`, `Tr L17=34`, `Tr L17²=102`;
+- `C¹⁷=ker L17⊕(ker L17)⊥≅C⊕C¹⁶`.
+
+Omnium modu gridin her iç düğümüne eşit yayılan sıfır özvektörüdür. Her uzay-zaman noktasında alan taşıyabilir; bu, fiziksel uzay-zamanın 17 boyutlu olduğunu veya 17 tam SM parçacığına denk düştüğünü göstermez. Q ve C, 16'lık tamamlayıcının **seçilmiş** altprojektörleridir; modelde `P_Q+P_C+P_O+P_rest=I17` gereklidir. Sadece üç sektör kapsanıyorsa `P_rest=0` seçilebilir.
+
+## 4. SABİTLER, KANALLAR, İKİ VİTES VE HARMONİKLER
+
+`Nb=(3−√3)/2−α/17=0.6335453401820732`, `b=Ccb=1−Nb=0.3664546598179268`, `TOm=exp(−2πNb b)=0.2325291346755397`, `φg=(1+√5)/2=1.618033988749895`.
+
+Çekirdek `(C,O,Q)` matrisinde `B3=[[0,Nb,0],[Nb,0,b],[0,b,0]]`. Tam 17'li uygulamada `qδ,cδ,o` ortonormal iç modlarıyla
+
+`W(δ)=b(|qδ⟩⟨o|+|o⟩⟨qδ|)+Nb(|cδ⟩⟨o|+|o⟩⟨cδ|)`;
+
+`B17(χ,δ)=(Nb/TOm)L17 + κ(χ)W(δ)`, `κ(χ)=πNb(1+χ)`, `χ=0,1` iki ideal vites. Bu matris Hermisyendir; `U=exp(−iuB17)` üniterdir. Katsayılar ve operatör gömmesi bir **seçilmiş UST gerçekleştirimidir**; bütün kaynaklardaki vites tanımları birebir aynı değildir. `ust.txt` vites 2 `2πNb`, bazı sonraki TXT'lerde `πCcb` bulunur; bunlar sessizce özdeş kabul edilmez.
+
+Harmonik zaman sürücüleri `θ(t)=a sin(ωt)+b2 sin(2ωt)` veya `a sin(ωt)+b2 sin(φg ωt)` olarak denenebilir. Zaman-bağımsız yerel iç baz rotasyonu `RδB17(0)Rδ†` spektrumu değiştirmez; dinamik faz gradyanları ve kuplajlar ayrı fiziksel sorudur. Altın oran frekansı, küresel tek değerli iki-açılı periyodik potansiyelde keyfî irrasyonel dalga sayısı olarak kullanılamaz.
+
+## 5. TEK 4B KOVARYANT GR+QFT ETKİN EYLEM (UST İÇİ ANA ÇALIŞMA MODELİ)
+
+4B Lorentzian metrik `gμν`; 17 kolektif reel skaler `Xj`; `ΦΩ=oᵀX`; faz alanları `δ,θ`; vites `χ`; SM fermiyon, ayar ve Higgs alanları.
+
+`F(ΦΩ)=Mbar_P²−ξ ΦΩ²`, `ξ=8/51`, `Mbar_P²=(8πG)⁻¹`.
+
+```
+S_master = ∫ d⁴x √−g { [F(ΦΩ)/2] R − Mbar_P² Λ0
+ − 1/2 (∇X)ᵀ(∇X)
+ − (fδ²/2)(∇δ)² − (fθ²/2)(∇θ)² − (fχ²/2)(∇χ)²
+ − V(X,δ,θ,χ,H_SM) + L_SM(g,A,ψ,H)
+ + c_W CμνρσC^{μνρσ} + c_R R² + c_Ric RμνR^{μν}
+ + L_HD,scalar[ΦΩ,g] + Σ_{d>4} c_d O_d/M_*^{d−4} }.
+```
+
+Burada `V=1/2 XᵀM²(χ,δ)X + (λX/4)Σ_j Xj⁴ + λhΦ|H|²ΦΩ² + λχ χ²(1−χ)² + Λlock⁴[1−cos(17δ−4θ)]+V_SM(H)` ve `M²=m0² I+μ² B17²`. `m0²,μ²>0` olduğunda düz arka planda kütle-kare spektrumu pozitiftir. `c_W` boyutsuzdur; alternatif parametrizasyonda `c_W∝Mbar_P²/M_O²` olabilir fakat kesin normalizasyon spin projektörlerine bağlıdır. **Weyl²'nin katsayısını doğrudan `−1/(2M_O²)` seçmek boyutsal olarak hatalıdır.**
+
+`L_HD,scalar` opsiyonel/denetim amaçlı üst-türevli sektördür: seçilmiş kaynak regülatörünün alan düzeyindeki Hermisyenleştirilmiş biçimi `−[ΦΩ Dsym ΦΩ]/(2M_O²)`. Ham `D=□²−Rμν∇μ∇ν/17+R□/68`, genel eğri geometride resmi olarak öz-eşlenik değildir; mevcut `Dsym=(D+D†)/2` kullanılmalıdır. Dördüncü türevli terim temel yüksek enerji dinamiği sayılacaksa Lee–Wick kutuplarına ilişkin ayrı kuantizasyon reçetesi gereklidir.
+
+**Model statüsü:** Bu, UST kaynaklarında istenen bütün alan ailelerini aynı kovaryant fonksiyonelde tutabilen açık bir *EFT ansatzıdır*. Tüm Wilson katsayıları 17'den tekil olarak çıkarılmış değildir ve kuantum graviton + bütün SM 2-ilmek hesabının çözümü sayılmaz.
+
+## 6. EŞZAMANLI ALAN ve EINSTEIN DENKLEMLERİ
+
+`□X−∂XV−ξ R ΦΩ o=0`.
+
+`f_a² □a−∂aV=0`, `a∈{δ,θ,χ}`; `∂χM²=μ²{B,∂χB}`, `∂δM²=μ²{B,∂δB}`. (Antikomütatör `{A,B}=AB+BA`.)
+
+`F Gμν=Tμν^(X+δ+θ+χ+SM)−Mbar_P²Λ0 gμν+∇μ∇νF−gμν□F + Tμν^(curvature+HD)`.
+
+Difeomorfizm Ward özdeşliği alan denklemleri üzerinde toplam kovaryant enerji-momentum korunumu verir; Kanal Q'nun enerji-momentumunu tek başına koruması gerekmez, Q⇄O⇄C akımı toplamda kapanır. Dinamik Einstein alanının Hessian'ı, gauge-fixing/ghost ve bağlantı değişimi tam hesaplanmadan bütün ilmeklerde üniterlik söylenemez.
+
+## 7. 17 SKALERİN 1-İLMEK SPEKTRAL KATSAYILARI
+
+Sabit arka plan ve `X=H=0` testinde `D_E=−∇²I17 + M²+ξ R P_O`.
+
+`a0=17`, `a1=(17/6−ξ)R−Tr M²`. Tümleşik `a2` (toplam türevler ve dahili bağlantı eğriliği yok):
+
+`a2= (1/2)Tr M⁴ + R[ξ oᵀM²o−Tr M²/6] + R²[2/9+1/20808] + (17/180)(Riem²−Ric²)`.
+
+Bu katsayı yerel kovaryant karşı-terimleri belirler. Sayısal testte `m0²=μ²=1` (boyutsuz):
+
+- Vites 1: `Tr M²=778.4270033833`, `Tr M⁴=67138.5168764874`, `a2_const=33569.25843824`, `a2_R=−129.2481037691`.
+- Vites 2: `Tr M²=791.1591807821`, `Tr M⁴=67338.5284677325`, `a2_const=33669.26423387`, `a2_R=−130.3715311867`.
+- Değişim: `Δa2_const=100.0057956225`, `Δa2_R=−1.1234274175`, `Δa2_R²=0`.
+
+Bu **17 skaler bloğunun** bir-döngü denetimidir; tüm SM fermiyon/gauge, FP hayalet ve kuantize graviton bir-/iki-ilmek hesabı değildir. Bir-döngü ıraksamalarının yerel kovaryant karşı-terimlerle düzenlenmesi, tüm döngülerin sonlu olduğu anlamına gelmez. Dört-türevli köşeler de UV güç sayımına katılır.
+
+## 8. YÜKSEK TÜREV, KAFES, LEE–WICK ve ÜNİTERLİK: İÇ KABUL / HESAP AYRIMI
+
+UST iç araştırma kabulleri: Weyl² spin-2 düzenlemesi, skaler `Dsym`, CLOP/Lee–Wick reçetesi, Omnium Kanal C rezervuarı, dinamik tetrad/kafes ve `17^{-100}` vakum süzülmesi. Kuramın **programı** bakımından bunlar dışlanmaz; 'kanıtlandı' etiketli tarihsel metinler de korunur. Ama türetilmiş matematiksel sonuçlar ile programa ait hipotezler ayrı sınıflanır.
+
+- Spin-2 uygun dört-türevli operatörü `k²(1+k²/M_2²)` biçiminde ise yayılım `1/k²−1/(k²+M_2²)` olur; negatif kalıntılı kutup fiziksel Hilbert uzayından nasıl uzaklaştırıldığı ayrıca optik teoremle belirlenir.
+- `1/k⁴` her ilmeğin sonlu olduğu anlamına gelmez; örnek `∫d⁴k M²/[k²(k²+M²)] ∝ M² logΛ`.
+- İki-ilmek `D=0` hesaplanırsa bu logaritmik ıraksama ihtimali demektir; `Res Γ²=0` çıkarımı Bianchi özdeşliğinden tek başına çıkmaz.
+- `Tr(P_O)/Tr(I17)=1/17` cebirsel olarak doğru; `∫_0^∞ds Tr(P_O exp(−sD²))=1/17` değildir. Omnium sıfır modunda integral ıraksar.
+- `17^{-100}=9.0179508127×10^{-124}` matematiksel değer; `n=100` gözlenen kozmolojik sabit oranından belirlenirse bağımsız öngörü olmaz. `μdρ/dμ=−ρ/17` diferansiyel RG çözümü `ρ∝μ^{-1/17}` olur; bu, `n` kez `1/17` çarpılması ile doğrudan aynı denklem değildir.
+- Tetrad kimliği `gμν=eμ^a eν^bηab` geometrik kinematiktir; tek başına ayrık UV-doğrulanmış Regge kuantizasyonunu vermez. Lorentzian `g^{μν}pμpν` tüm momentum bileşenlerine kompakt kesme oluşturmaz.
+- Serbest yerel alanın eşzamanlı uzaysı komütatörü Pauli–Jordan yapısında sıfırdır. Bessel `K1` içeren pozitif iki-nokta fonksiyonu aynı komütatör değildir.
+
+## 9. 4 KASA ve KOZMOLOJİK GÖZLEM HARİTASI
+
+Kasa 1 mikro/parçacık zaman ölçeği; Kasa 2 sezyum esaslı gözlemci/laboratuvar zamanı; Kasa 3 galaktik/kozmolojik zaman; Kasa 4 toplam evrensel döngü/Z raporu. Bunlar aynı dört fiziksel zaman koordinatı olarak zorlanmaz; ortak Lorentzian geometride ilişkisel saat/gözlem haritalarıdır. `F4=1+Nb Ccb²=1.0850781814`; `67.4×F4=73.1342694 km/s/Mpc`, aritmetik köprü; bağımsız kozmolojik Hubble hesaplaması değildir.
+
+FLRW: `3F H²=ρ_X+ρ_SM+Mbar_P²Λ0−3H Fdot + (yüksek eğrilik katkıları)`; `R=6(Ḣ+2H²)` düz FLRW'de. C kanalının karanlık madde statüsü ayrı gözlemsel eşlemeye bağlı. Homojen, hareketsiz potansiyel-ağırlıklı skaler `w≈−1`; hızlı osilasyon yapan `V≈m²X²/2` skalerin zaman ortalaması `w≈0` verebilir.
+
+Kozmik zincirde `(w0,wa,S8)→CMB→Black Holes→Four Cases→Cosmic Calendar→New Cycle` sonraki gözlemsel sınama katmanlarıdır; 17 matrisinden zorunlu hesaplanan sayılar değildir. Karadelik tekilliği, bilgi kaybı ve enflasyon kapanışı için tam çözümler gereklidir.
+
+## 10. ASAL SAYILAR, ONL ve RİEMANN WEIL PROGRAMI
+
+Asal kuvvet Hilbert uzayı `K=ℓ²({(p,k):p asal,k≥1})` üzerinde `A|p,k⟩=k log p|p,k⟩`, `W|p,k⟩=log p|p,k⟩`. `Re s>1` için **tam kimlik**:
+
+`Tr(W exp(−sA)) = Σ_{p,k≥1} (log p) p^(−ks)=−ζ'(s)/ζ(s)`.
+
+Aritmetik ağırlığı koruyan her `U_{p,k}` üniter kanal akışında `Σ_{a∈{Q,C,O,...}}Tr(P_a ρ_{p,k})=1` ve `Λ(p^k)=log p` korunur. Ancak sabit Q–C genliği doğrudan ağırlığa çarpılırsa `p²` gibi kuvvetlerin katsayıları yanlışlıkla sıfırlanabilir. İç kanal normu ve aritmetik ağırlık ayrı taşınmalıdır.
+
+Klasik Mellin/θ özdeşliği ONL'nin iki yönlü logaritmik temsiliyle etiketlenebilir; ONL'den bağımsız yeni RH kanıtı değildir. Weil kuadratik formu `W[g]=Σ_ρ G(ρ) overline{G(1−overlineρ)}` ve asal/kutup/Gamma açık formülü, RH pozitiflik kriterinin matematiksel hedefidir. Sabit 17'li üniter karışım testin pozitifliğini değiştirmez; zamana/ölçeğe bağlı karışımda fark çekirdeği hesaplanır ama evrensel pozitiflik kanıtlanmadı.
+
+Sabit sonlu harmonikler `b(u)=Σ_j aj e^{iω_j u}` için Asal Sayı Teoremiyle `Σ_{p≤x}(log p)b(log p)=x Σ_j aj exp(iωj log x)/(1+iωj)+o(x)`. Genel durumda sırf sabit altın oran fazı `O(sqrt x)` iptali sağlamaz. UST'nin 17 ONL operatörü zeta sıfırlarına özdeş spektral determinant üretmedi; RH ispatı tamamlanmış değil.
+
+## 11. DOĞRULANMIŞ ORTAK ÖRÜNTÜLER
+
+1. `17` iç halka `16+1` spektral ayrışımı ve tek Omnium sıfır modu, cebirsel olarak kesin.
+2. `Q↔O↔C` Hermisyen kuplajı kapalı 17 iç sistemde normu korur; `TOm` geçiş genliği mi olasılık mı ayrımı normalizasyonu değiştirir.
+3. İki vites, `Tr(M²)`, `Tr(M⁴)` ve skaler bir-döngü `a2` katsayılarını değiştirir.
+4. Sabit harmonik ve altın oran fazı iç spektrumu yerel üniter eşdeğerlik halinde değiştirmez; dinamik geometrik/faz kuplajları ayrı durumdur.
+5. `ξ=8/51=(1/6)(1−1/17)` cebirsel kesin. Tek Omnium projektörüne ve bütün 17 alana aynı ξ'yı uygulamak farklı kuramlardır.
+6. Asal kuvvetlerin ağırlığı kanal normuna göre güvenle korunabilir; bu otomatik karekök iptali veya RH pozitifliği değildir.
+7. 17 alanın eğri 4B uzay-zamandaki bir-döngü etkisi ısı çekirdeğiyle hesaplanabilir; kuantum graviton/spektral UV kapanışı ayrı bir problemdir.
+8. `17^{-100}` çok büyük bir bastırma örüntüsü verir, fakat 100 aşamasının dinamik kökeni ve vakum enerjisinin karşı-terim dengesi kurulmalıdır.
+
+## 12. TEK ANA SİSTEMİN SONUÇ DURUMU
+
+**Program içinde korunan:** 17 postülat, U∞/Source Number/Ω0/ONL ayrımı, tüm 17 modun eşzamanlılığı, çift yön Q–C–O, iki vites, harmonikler, φ/asallar, 4 Kasa, kovaryant GR+QFT eylemi, yüksek türevli ve Lee–Wick test mekanizmaları, 17^{-100} vakum süzülmesi, kozmolojik zincir ve yeni döngü. İptal edilen eski Kasa gölge/Floquet nesil açıklaması devre dışıdır.
+
+**Türetilmiş:** 17 halka kimlikleri, Hermisyen/üniter iç akış, belirlenmiş kütle matrisi için pozitif düz-uzay skaler kütle spektrumu, seçilmiş EFT'nin klasik Euler–Lagrange denklemleri ve kovaryant korunum ilişkisi, sabit arka plan 17 skaler bir-döngü `a2` ısı katsayıları, asal kuvvet Dirichlet izinin doğru ağırlığı, bazı harmonik iptal engelleri.
+
+**Programatik veya henüz koşullu:** bütün SM sektörünün 17 liften zorunlu türetilmesi, üç fermiyon nesli, fiziksel graviton 1-/2-ilmek toplamları, ghost-free CLOP reçetesi, bütün mertebelerde UV sonluluk, gözlemsel kozmolojik sabit çözümü, karanlık madde/karanlık enerji, tam RH ispatı, kara deliklerin her rejimde tekilliksizliği.
+
+**Nihai bilimsel karar:** Belgelerin birlikte incelenmesi *UST'nin tek bir matematiksel araştırma mimarisi* olarak tutarlı bir çekirdeği olduğunu ve seçilmiş GR+QFT düşük-enerji etkin eyleminin açıkça yazılabildiğini gösteriyor. Mevcut veriler tam UV-tamamlanmış GR+QFT veya RH ispatı ortaya koymuyor. Önceki kaynaklarda 'ispatlandı' yazan kısımlar tarihsel çalışma kabulleri olarak korunur; bilimsel ispat statüleri bu ibareyle otomatik değişmez.
+
+## 13. KAYNAK GÖSTERİMİ
+
+Ana teori: `UST_Constitution_v1_tex.pdf`; `UST_Core_Mathematics_tex.pdf`. Erken veri: `UST_ERKEN_DONEM_32_SAYFA_TAM_METIN.txt`, `ust.txt`, `Yapıştırılan metin*.txt`. Ortak sistem: `UST_MASTER17_BUTUN_MODELLER_BIRLESIK_KURULUS_2026-11-24.md`, `UST_MASTER17_TUM_MODELLER_BIRLIKTE_GRQFT_DENETIM_RAPORU_2026-11-24.md`, `UST_MASTER17_0_ELEMENT_HERYERDE_GRQFT_LORENTZ_UNITERLIK_2026-11-24.md`. Kuantum alan: `UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/TEKNIK_RAPOR.md`. Riemann: `UST_ONL_RIEMANN_ARASTIRMA_RAPORU.md`, `UST_WEIL_ONL17_MATEMATIKSEL_DENETIM.md`. Son iddia güncellemeleri: `Yapıştırılan metin(20261127-101416).txt`, `Yapıştırılan metin(20261127-102908).txt`, `Yapıştırılan metin(20261127-103357).txt`. Yeniden hesap: eşlik eden `hesap_kontrol.py`, `sayisal_kontrol.json`.

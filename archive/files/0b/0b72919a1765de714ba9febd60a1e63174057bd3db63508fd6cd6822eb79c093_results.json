@@ -1,0 +1,307 @@
+{
+  "checks": [
+    {
+      "test": "AR diagonal multiplication",
+      "checks": 1875,
+      "max_error": 0.0,
+      "note": "exact integer checks"
+    },
+    {
+      "test": "exchange mean",
+      "checks": 75,
+      "max_error": 2.220446049250313e-16,
+      "note": "real symmetric exchange"
+    },
+    {
+      "test": "AR nonlinear covariance identity",
+      "checks": 75,
+      "max_error": 1.3322676295501878e-15,
+      "note": "exact identity numerical evaluation"
+    },
+    {
+      "test": "unitary norm",
+      "checks": 75,
+      "max_error": 4.440892098500626e-16,
+      "note": "dimensionless time"
+    },
+    {
+      "test": "matrix exponential comparison",
+      "checks": 25,
+      "max_error": 4.2632780985489057e-14,
+      "note": "closed form vs scipy expm"
+    },
+    {
+      "test": "D11 financial quadratic mean correction",
+      "checks": 20,
+      "max_error": 9.020562075079397e-17,
+      "note": "existing Riccati RHS; not market forecast"
+    },
+    {
+      "test": "SIM SORT jet shift",
+      "checks": 625,
+      "max_error": 0.0,
+      "note": "exact integer test; same shift each layer"
+    },
+    {
+      "test": "ZERO SR RAD isometry",
+      "checks": 401,
+      "max_error": 2.220446049250313e-16,
+      "note": "existing formula in each layer; xi=0 not invertible"
+    },
+    {
+      "test": "D3 positive support",
+      "checks": 192,
+      "max_error": 0.0,
+      "note": "finite Boolean supports, not general SAT solver"
+    },
+    {
+      "test": "D4 reported Hecke polynomial identities",
+      "checks": 8,
+      "max_error": 0.0,
+      "note": "archived reported data, not independent LMFDB verification"
+    },
+    {
+      "test": "D2 AS orthogonal tail",
+      "checks": 16,
+      "max_error": 7.105427357601002e-15,
+      "note": "three layer coefficients"
+    },
+    {
+      "test": "D1 D8 finite Hamiltonian synchronized reduction",
+      "checks": 27,
+      "max_error": 2.112040242296287e-15,
+      "note": "historical toy model, not GR QFT or physical element"
+    },
+    {
+      "test": "D9 Schur block synchronized reduction",
+      "checks": 12,
+      "max_error": 1.5039978633715768e-13,
+      "note": "representative matrices, not original full D9 network"
+    },
+    {
+      "test": "D6 radial polynomial synchronized RHS",
+      "checks": 18,
+      "max_error": 0.0,
+      "note": "not limit cycle certificate rerun"
+    },
+    {
+      "test": "D7 Fourier divergence exact",
+      "checks": 12,
+      "max_error": 0.0,
+      "note": "original helpers; synchronized layer coupling zero; no regularity proof"
+    },
+    {
+      "test": "D5 finite zero moment readout",
+      "checks": 64,
+      "max_error": 0.0,
+      "note": "archived ordinates; not new zeta zero verification"
+    }
+  ],
+  "dynamics": [
+    {
+      "k": 0,
+      "t": 0,
+      "real_difference_factor": 1.0,
+      "real_covariance_factor": 1.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 0,
+      "t": 0.001,
+      "real_difference_factor": 1.0,
+      "real_covariance_factor": 1.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 0,
+      "t": 0.01,
+      "real_difference_factor": 1.0,
+      "real_covariance_factor": 1.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 0,
+      "t": 0.1,
+      "real_difference_factor": 1.0,
+      "real_covariance_factor": 1.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 0,
+      "t": 1,
+      "real_difference_factor": 1.0,
+      "real_covariance_factor": 1.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1,
+      "t": 0,
+      "real_difference_factor": 1.0,
+      "real_covariance_factor": 1.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1,
+      "t": 0.001,
+      "real_difference_factor": 0.997004495503373,
+      "real_covariance_factor": 0.9940179640539353,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1,
+      "t": 0.01,
+      "real_difference_factor": 0.9704455335485082,
+      "real_covariance_factor": 0.9417645335842487,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1,
+      "t": 0.1,
+      "real_difference_factor": 0.7408182206817179,
+      "real_covariance_factor": 0.5488116360940264,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1,
+      "t": 1,
+      "real_difference_factor": 0.049787068367863944,
+      "real_covariance_factor": 0.0024787521766663585,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 10,
+      "t": 0,
+      "real_difference_factor": 1.0,
+      "real_covariance_factor": 1.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 10,
+      "t": 0.001,
+      "real_difference_factor": 0.9704455335485082,
+      "real_covariance_factor": 0.9417645335842487,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 10,
+      "t": 0.01,
+      "real_difference_factor": 0.7408182206817179,
+      "real_covariance_factor": 0.5488116360940264,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 10,
+      "t": 0.1,
+      "real_difference_factor": 0.049787068367863944,
+      "real_covariance_factor": 0.0024787521766663585,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 10,
+      "t": 1,
+      "real_difference_factor": 9.357622968840175e-14,
+      "real_covariance_factor": 8.75651076269652e-27,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 100,
+      "t": 0,
+      "real_difference_factor": 1.0,
+      "real_covariance_factor": 1.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 100,
+      "t": 0.001,
+      "real_difference_factor": 0.7408182206817179,
+      "real_covariance_factor": 0.5488116360940264,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 100,
+      "t": 0.01,
+      "real_difference_factor": 0.049787068367863944,
+      "real_covariance_factor": 0.0024787521766663585,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 100,
+      "t": 0.1,
+      "real_difference_factor": 9.357622968840175e-14,
+      "real_covariance_factor": 8.75651076269652e-27,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 100,
+      "t": 1,
+      "real_difference_factor": 5.148200222412013e-131,
+      "real_covariance_factor": 2.6503965530043108e-261,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1000,
+      "t": 0,
+      "real_difference_factor": 1.0,
+      "real_covariance_factor": 1.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1000,
+      "t": 0.001,
+      "real_difference_factor": 0.049787068367863944,
+      "real_covariance_factor": 0.0024787521766663585,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1000,
+      "t": 0.01,
+      "real_difference_factor": 9.357622968840175e-14,
+      "real_covariance_factor": 8.75651076269652e-27,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1000,
+      "t": 0.1,
+      "real_difference_factor": 5.148200222412013e-131,
+      "real_covariance_factor": 2.6503965530043108e-261,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 1000,
+      "t": 1,
+      "real_difference_factor": 0.0,
+      "real_covariance_factor": 0.0,
+      "unitary_difference_factor": 1.0
+    },
+    {
+      "k": 0,
+      "t": 0.05,
+      "financial_mean_difference": 1.2533633441093317e-05,
+      "financial_spread": 0.01357144513939383
+    },
+    {
+      "k": 1,
+      "t": 0.05,
+      "financial_mean_difference": 1.0839432109919361e-05,
+      "financial_spread": 0.011681045266578323
+    },
+    {
+      "k": 10,
+      "t": 0.05,
+      "financial_mean_difference": 4.0058232613181255e-06,
+      "financial_spread": 0.0030281903000455744
+    },
+    {
+      "k": 100,
+      "t": 0.05,
+      "financial_mean_difference": 4.259119955017654e-07,
+      "financial_spread": 4.151534161293521e-09
+    },
+    {
+      "k": 1000,
+      "t": 0.05,
+      "financial_mean_difference": 4.264477731011351e-08,
+      "financial_spread": 4.9065389333867974e-18
+    }
+  ]
+}

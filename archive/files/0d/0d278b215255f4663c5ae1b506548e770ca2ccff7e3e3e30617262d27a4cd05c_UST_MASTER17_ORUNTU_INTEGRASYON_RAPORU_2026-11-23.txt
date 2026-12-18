@@ -1,0 +1,222 @@
+# UST-MASTER-17 / ÖRÜNTÜ-01 — Matematiksel Türetim, ONL, Kaynak Sayı, Omnium, Zaman, Parçacıklar ve GR+QFT
+
+**Tarih:** 23 Kasım 2026 · **Çalışma durumu:** Matematiksel olarak doğrulanmış özdeşlikler + koşullu etkin fizik modelleri + tutarsızlık denetimi.
+
+## Kaynak durumu ve yöntem
+
+Bu dosya, kullanıcının `Yapıştırılan metin(8).txt` (~15 bin fiziksel satır), `ust.txt` erken dönem kodu, `UST_Constitution_v1_tex.pdf`, `UST_Core_Mathematics_tex.pdf`, `UST_MASTER17_TIME4_COSMO_Z_RAPORU_2026-11-23.md`, `UST_MASTER17_MADDE_ENERJI_BIRLESIK_RAPOR_2026-11-23.md` ve önceki UST analizlerini temel alır. TXT içinde iç değerlendirme notları, kullanıcı mesajı alıntıları, tekrarlar, cebirsel eşitlikler ve bazen çelişen varsayımlar birlikte bulunur; tüm ifadeler bilimsel iddia olarak kabul edilmemiştir. Yeni matematiksel tasarımlar belgeye atfedilmez.
+
+UST'nin temel kabulü: 17 postulatı; Omnium/0. Element uzay-zaman geometrisinin kurucu altyapısı; Kanal Q aktif/gözlemlenebilir ve C latent/koruyucu; S=0 bütünsel bilgi korunum postulatı; yerel, her an mevcut Q–Omnium–C etkileşimi; koşula bağlı lineer/nonlineer süreçler; 4 zaman kasası ve döngüsel, sonsuz/sınırsız evren. **Dışarıdan bir evren şekli veya kapsayıcı uzay tanımlanmamıştır.**
+
+### Notasyon ve sabitler
+
+\[
+ a=N_b=\frac{3-\sqrt3}{2}-\frac\alpha{17}=0.633545340182074,\quad b=C_{cb}=1-a=0.366454659817926,\quad \Delta=a-b=2a-1=0.267090680364148.
+\]
+\[
+ T_{Om}=\exp(-2\pi ab)=0.232529134675540,\quad
+ m_{O,\rm dimless}:=\pi ab=0.729369875686496,
+ \quad \kappa_1=\pi a=1.99034138643205,\ \kappa_2=2\kappa_1=3.98068277286410.
+\]
+Buradaki `m_O,dimless` sayısal ve **boyutsuz** bir katsayıdır; `m_f` adıyla fiziksel kütle diye kullanılacaksa örneğin `M_O = M_* m_O,dimless` gibi bir enerji ölçeği tanımlamak zorunludur. `α/17` bu çalışma açısından UST postulatına dayalı model girdisidir; standart QED hesabından henüz türememiştir.
+
+## I. Tam özdeşlik kümesi: Sabitler tek parametreye indirgeniyor
+
+\[
+ ab=\frac{1-\Delta^2}{4},\qquad
+ m_O=\frac\pi4(1-\Delta^2),\qquad
+ T_{Om}=e^{-2m_O}=\exp\!\left[-\frac\pi2(1-\Delta^2)\right].
+\]
+Bunların her biri verilen tanımlardan **tam** çıkar. Birçok görünen ayrı "örüntü" yalnızca aynı `a` parametresinin farklı cebirsel yazımıdır. Tam bağıntılar korelasyon olarak yeniden sayılmamalıdır.
+
+### Birleşik koşullu yoğunluk bağıntısı: T_Om → Δ → madde bütçesi
+
+TXT'nin fenomenolojik `Ω_DM=Δ/(1+α)`, `Ω_B=Ω_DM b/2` seçimleri ve düz toplam bütçe birlikte alınırsa, cebirsel parametre sayısı azalır:
+\[
+ \Delta(T)=\sqrt{1+\frac2\pi\ln T_{Om}},\qquad
+ \Omega_{DM}=\frac{\Delta(T)}{1+\alpha},\qquad
+ \Omega_B=\frac{\Delta(T)[1-\Delta(T)]}{4(1+\alpha)}.
+\]
+\[
+ \boxed{\Omega_O=1-\Omega_r-\frac{\Delta(T)[5-\Delta(T)]}{4(1+\alpha)}}.
+\]
+Bu **koşullu bir cebirsel sonuçtur**: üç kozmolojik yoğunluğun mikrofizikten ilk ilkelerle üretildiği anlamına gelmez; çünkü önceden varsayılmış yoğunluk eşlemeleri bulunmaktadır. Bağımsız üç `Ω` ansatzı artık aynı anda özgürce seçilemez. `T_{Om}` sayısı için karekökün gerçek olması `T_{Om}\geq e^{-\pi/2}` şartını gerektirir, `0≤Δ≤1` sektörü seçilmiştir.
+
+## II. Dört Kasa + Kuramoto: gerçek zaman ortalaması
+
+Kullanıcının tanımladığı **1 UST tıkı = 60 kronometre salisesi = 0.6 SI saniyesi**. Boyutsuz tık sayısı `u = t/(0.6 s)`; diğer eski `UST-s=N_b SI-s` tarihsel önerisi bu birimle karıştırılmaz.
+
+\[
+ \dot\delta=\pi\Delta-2T_{Om}\sin\delta=A-B\sin\delta,
+ \quad A=0.8390901192743075,\ B=0.4650582693510801.
+\]
+`A>B>0` olduğundan faz kilidi yoktur; bütün yerel zamanlarda `dδ/du>0`. **Zamanın termodinamik oku bunu tek başına izlemez.**
+
+Tam integral:
+\[
+ \mathcal T_u=\int_0^{2\pi}\frac{d\delta}{A-B\sin\delta}
+ =\frac{2\pi}{\sqrt{A^2-B^2}}=8.99626150675767\ \text{tık}=5.39775690405460\ \text{s}.
+\]
+İki farklı ortalama:
+\[
+ \left\langle\frac1{2\pi}\frac{d\delta}{du}\right\rangle_{\rm angle}=\Delta/2=0.133545340182074,\qquad
+ \left\langle\frac1{2\pi}\frac{d\delta}{du}\right\rangle_{\rm time}=1/\mathcal T_u=0.111157284528561.
+\]
+\[
+ \langle\sin\delta\rangle_{\rm time}=
+ \frac{\int_0^{2\pi}\sin\delta\,[A-B\sin\delta]^{-1}d\delta}
+ {\int_0^{2\pi}[A-B\sin\delta]^{-1}d\delta}
+ =\frac{A-\sqrt{A^2-B^2}}B=0.302474574927474.
+\]
+İntegral ile sayısal kuadratür sonuçları `1e-10` hassasiyet içinde örtüşüyor. Makro bir Hubble zamanına oran örneği `ω_phase/H0 ≈ 5.32914×10^17` (H0=67.4 km/s/Mpc): büyük ayrışım, uygun yavaş-değişim hipotezi altında faz ortalamasını kozmik akılara uygulamak için hesaplanabilir neden sağlar. Tık başına frekansın gerçekten fiziksel faz frekansı olduğu henüz deneysel olarak belirlenmedi.
+
+## III. TXT'nin iki "Omnium doku ↔ kozmoloji" örüntüsünün keskin testi
+
+TXT varsayımları `Ω_DM=Δ/(1+α)` ve `Ω_B=Ω_DM b/2`; bu **fenomenolojik eşleştirmeler** yerel alan dinamiğinden türemiş değildir.
+
+\[
+ Ω_{DM}=0.265155745404163,\qquad Ω_B=0.048583779240426.
+\]
+
+**Örüntü A:** `m_O² ≈ 2Ω_DM`: `m_O²=0.531980415559`, `2Ω_DM=0.530311490808`; göreli sapma **+0.3147065%**. Tam eşitlik için `a=0.633866516930` gerekir; oysa kaynak değeri `a=0.633545340182`. Sonuç bir özdeşlik değildir. Fiziksel kütle–yoğunluk bağlantısı da henüz kurulmamıştır.
+
+**Örüntü B:** `m_O <dτ/du> ≈ 2Ω_B`:
+
+- Faz açısına eşit ağırlık verildiğinde: `m_O×0.133545340182=0.0974039481671`, `2Ω_B=0.09716755848085`; fark **+0.24328%**.
+- Gerçek zaman ölçüsü kullanıldığında: `m_O×0.111157284529=0.0810747747982`; `2Ω_B=0.09716755848085`; fark **−16.56189%**.
+
+**Kesin bulgu:** Baryon bağıntısındaki `%0.24` yakınlık zaman ortalaması değil **faz-açısı ortalaması** kullanıldığı için oluşuyor. Gerçek saat zamanı kullanıldığında aynı bağıntı sağlanmıyor. Eğer UST farklı bir zaman ağırlığı istiyorsa ölçünün açıkça tanımlanması gerekir. Bu iki eşleştirme tam fiziksel türetim diye eklenmemelidir.
+
+## IV. ONL, 0. Element, Kaynak Sayı: mantıksal ayrımlar
+
+Kaynak belgelerde ONL `R^- ∪ {-0} ∪ {Ω_0} ∪ {+0} ∪ R^+`. `-0`, `Ω_0`, `+0` farklı matematiksel etiketlerdir. Son TXT'deki `ONL=P^1(R)=R∪{∞}` yapısı projeleştirilmiş **alternatif bir modeldir**, eski beşli yapıya otomatik olarak izomorf değildir; iki ayrı sıfır yönü ve merkez durumunu tekilleştirmeden tanımlamalıdır.
+
+Yeni koşullu Kaynak Sayı modeli:
+\[
+ r=r(x,t;\mathcal C),\qquad y=x-r,\qquad \dot y=\dot x-\dot r.
+\]
+Kaynağın sabitliği (`\dot r=0`), yer değiştirmesi (`\dot r≠0`) ve durumla ortak değişimi tanımlıdır. Bir referans koordinatını değiştirmek tek başına fiziksel enerji yaratmaz. Kaynak Sayı'nın dinamik *fiziksel* alan olması istenirse bağımsız kovaryant alan ve kinetik terim gerekir. `∞`, koordinat atlası için ek nokta olabilir; ontolojik Omnium ile ispat olmadan aynı değildir.
+
+Omnium doku için kurucu geometrik model: `g_{μν}=η_{AB}e^A_μe^B_ν` eş-çerçevesi ve bağımsız `φ_O` alanı; 4D etkin eylemde `F(φ_O) R`. Konformal / disformal eşlemeler yeni model seçeneğidir, onlardan doğrudan T_{μν} türetmek için eylem varyasyonu gerekir. `β=N_b` ya da `β=C_cb` doğrudan gerçek hız anlamına gelmez; durgun kütle Lorentz hızından değişmez, enerji `γm_0c²` olur.
+
+## V. 17D ve nesiller: orbifoldun önemli düzeltmesi
+
+TXT'deki `S¹/Z₃` dönüşümü `θ → θ+2π/3` **serbest** bir dönüşümdür; `S¹` üzerinde sabit nokta oluşturmaz. Dolayısıyla bu geometri tek başına 3 lokalize fermiyon nesli vermez. Kapanış için matematiksel olarak daha uygun yeni aday:
+\[
+ M_{17}=M_4\times (T^2/\mathbb Z_3)\times T^{11},\quad 4+2+11=17.
+\]
+Hexagonal torus `T²=C/(Z+ωZ)`, `ω=e^{2πi/3}` ve `z→ωz` dönüşümü için sabit nokta denklemi `(1-ω)z∈Λ`. Kafes indeksinden:
+\[
+ N_{\mathrm{fixed}}=|\det(I-R_{120})|=3.
+\]
+Temsilciler `z_j=j/(1-ω) (mod Λ), j=0,1,2` (alternatif eşdeğer temsilciler mümkündür). **Üç sabit nokta matematiksel olarak ispatlandı.** Ancak her sabit noktada tek fiziksel kiral nesil olduğu henüz ispat değildir; indeks teoremi, fermiyon demeti, kiralite ve anomali koşulları ayrıca ele alınmalıdır.
+
+1D kısmi toy modelde:
+\[
+ D=-\frac{i}{R}\partial_\theta+A_0+V_0\sin^2(3\theta/2),\qquad
+ \psi(\theta+2\pi/3)=e^{2\pi ik/3}\psi(\theta),
+\]
+kuaziperiyodik sınır koşulundan **tam** spektrum:
+\[
+ \lambda^{(k)}_n=A_0+\frac{3n+k}{R}+\frac{V_0}{2},\quad n\in\mathbb Z,\ k=0,1,2.
+\]
+Birinci dereceden skaler potansiyel yerel bir faz dönüşümüyle ortalamasına indirgenir. Dolayısıyla bu toy model kendiliğinden üstel kütle hiyerarşisi vermez. Fiziksel spinörler için iki bileşenli Dirac/domain wall veya iç Yukawa kuplajları gereklidir.
+
+Omnium geçiş kütle profili için yeni *koşullu* model: `m(y)=m_0 |sin(3y/(2R))|`, `0≤y≤2πR/3`. WKB benzeri üstelin boyutsuz eylemi:
+\[
+ S_{\rm wall}=\int_0^{2\pi R/3}|m(y)|dy=\frac{4m_0R}{3}.
+\]
+`e^{-S_wall}=T_Om` ile eşleşme `m_0 R=1.5m_O=1.09405481353` koşulunu gerektirir; **bu bir eşleştirme koşulu**, potansiyelin ilk ilkelerden türetimi değildir. Lepton e/τ oranını `e^{-2S}` ile eşleştirmek farklı `S≈4.077` gerektirir; tek bir engel parametresinin bütün kütleleri otomatik açıklamadığı gösteriliyor.
+
+Gaussian site örtüşmesi `I_ij=exp[-d_ij²/(4σ²)]` ise `|V_us|=0.225` değerinden `σ/d≈0.409388678445` geriye doğru hesaplanır. Bu, CKM tahmini değil gözlemsel CKM girdisiyle yapılan parametre kalibrasyonudur; fiziksel CKM için 3×3 Yukawa matrislerinin üniter diyagonalizasyonu gerekir.
+
+Bir ek kesin teorem: üç eşdeğer site için reel `C3`-simetrik ve eşit kuplajlı matris `M=m_0I+t(J-I)` özdeğerleri `m_0+2t` ve `m_0-t` (iki kat dejenere) olur; bu nedenle üç farklı lepton kütlesi için daha fazla fiziksel yapı veya simetri kırılması gerekir. Kompleks çevrim fazı eklendiğinde `m_j=m_0+2t cos(φ_CP+2πj/3)` üç farklı özdeğer oluşturabilir. `φ_CP` bilinmeyen fiziksel fazdır, altın oran `φ_g` değildir.
+
+## VI. Spektral 17 ve RG sınırlaması
+
+`\mathcal H_F=\mathbb C^{16}\oplus\mathbb C` ve iç 3×3 Omnium operatörü `D_F`+14 sıfır mod içeren model için:
+\[
+ \mathrm{Tr}\,e^{-sD_F^2}=15+2e^{-s\mu^2(a^2+b^2)};
+ \quad W_O(s)=\frac{e^{-s\mu^2(a^2+b^2)}}{15+2e^{-s\mu^2(a^2+b^2)}}.
+\]
+`W_O(0)=1/17`, fakat bu standart Seeley–DeWitt `a₂=1/17` değildir. 17D geometrinin Spin(17) Dirac spinörü boyutu kompleks olarak `2^8=256` iken, `Q16⊕O1` bağımsız 17 bileşenli iç uzay kabulüdür.
+
+`17^{-100}=9.017950812726e-124` doğru sayıdır. Eğer `ρ∼μ⁴` sadece boyutsal ölçekleme olarak alınırsa `n=4 ln(M_P/μ_IR)/ln17`: `μ_IR=2.3e-12 GeV` için `n≈99.881`, `μ_IR=2.13e-42 GeV (H₀)` için `n≈197.515`. Aynı türetim ikisini birden `n≈100` yapmaz. Ayrıca **birinci ilke RG beta fonksiyonu** ve 17'nin her gerçek adımda yarattığı fiziksel sönüm henüz türetilmedi; doğal anormal boyut `4/ln17` seçimi bu sorunu çözmez.
+
+## VII. Bütçe: Birbirleriyle aynı anda sağlanmayan üç kozmolojik ansatz
+
+TXT'nin `Ω_DM=Δ/(1+α)` ve `Ω_B=bΩ_DM/2` ansatzlarıyla radyasyon `Ω_r=0.000092` alınırsa tam düz-evren kapanışı:
+\[
+ \Omega_{O,\rm closure}=1-\Omega_{DM}-\Omega_B-\Omega_r=0.686168475355412.
+\]
+Farklı ansatzlar:
+\[
+ \Omega_{O,\rm inst}=\frac1{2\pi T_{Om}}=0.684451620714,
+ \quad \Omega_{O,\phi}=a+\frac{\Omega_{DM}}{\pi\phi_g}=0.685708456487.
+\]
+Geri kalan toplam hatası sırasıyla `−0.001716854641` ve `−0.000460018868`; yani **bu üç ifade kesin eşitlikler değil**. Ayrıca fiziksel kozmolojik yoğunluklar yerel alan enerjisi ve çözülmüş Friedmann denklemlerinden çıkmadıkça postdiction düzeyindedir.
+
+## VIII. Master eylem ve ölçek ayrımı
+
+Dört boyutlu **etkin model adayı** (doğal birimler):
+\[
+ S_4=\int d^4x\sqrt{-g}\left[\frac{M_{\rm Pl}^2}2F(\varphi_O)R+\beta R^2-\frac12(\nabla\varphi_O)^2-V_O(\varphi_O)
+ -(D\Xi)^\dagger D\Xi-\Xi^\dagger\mathsf M^2(n,\varphi_O)\Xi
+ -\frac{\lambda_O(\varphi_O)}2(\Xi^\dagger\Xi)^2+\mathcal L_{SM}+\mathcal L_{r}\right].
+\]
+`\Xi=(\Xi_C,\Xi_\Omega,\Xi_Q)` ve `\mathsf M²` Hermisyen. Başlangıç koşulları ve `F,V,λ` fonksiyonları seçildiğinde Euler–Lagrange denklemleri tanımlanır; `F>0` etkin graviton kinetiği için gereklidir. Omnium doku alanı `F(φ_O)R` ile geometriyi etkilemektedir. Özgün 17D anabünye `M17=M4×(T²/Z3)×T11` üzerinde benzer bir eylemden 4D indirgeme **koşullu** bir modeldir; skaler/KK modlarını ve sınır terimlerini otomatik olarak yok sayamayız.
+
+FLRW arka planda (β R²'nin etkisi ihmal edilebilir geç dönemde):
+\[
+ 3M_{\rm Pl}^2 F H^2=\rho_m+\rho_r+\frac{\dot\varphi_O^2}{2}+V_O-3M_{\rm Pl}^2H\dot F.
+\]
+`F R` türü saf konformal etkileşimi olan uygun modelde tensor modları `c_T=c` hızında yayılır; Omnium alanı ağırlıklı olarak dalga genliğinin sürtünme/yayılma davranışını değiştirebilir. Bu, eski UST kaynak kodundaki evrensel `v_GW=c(1-T_Om²/2)` formülünün kullanılmamasını gerektirir.
+
+**Yeni gözlemsel sınama (Omnium gridi ↔ kütleçekim dalgası):** Uygun yavaş değişen `F(φ_O)R` skaler–tensör modelinde ve konformal etkileşim sınırında, tensor modlarının lineer denklemi yaklaşık olarak
+\[
+ \ddot h_{ij}+\left(3H+\frac{\dot F}{F}\right)\dot h_{ij}+\frac{k^2}{a^2}h_{ij}=0,\qquad c_T=c
+\]
+şeklindedir. WKB'de `h∝[a√F]^{-1}` olduğundan (aynı kaynak modeli ve ekranlama varsayımlarında)
+\[
+ \boxed{\frac{d_L^{GW}(z)}{d_L^{EM}(z)}=\sqrt{\frac{F(\varphi_O(0))}{F(\varphi_O(z))}}}.
+\]
+Bu, Omnium'un uzay-zaman dokusu rolünü sınamaya aday, hesaplanabilir yeni UST **model öngörüsüdür**; bire bir ölçülmüş UST sonucu değildir. `F` sabitse oran 1 çıkar, `F` değişiyorsa kütleçekim dalgası genliği etkilenebilir; tensor hızı değiştirilmek zorunda değildir. `GW170817` ışık hızına yakın tensor yayılmasını çok sıkı biçimde sınırlar.
+
+Aynı etkin modelde mikro `C–Ω–Q` Hamiltonyeni ve doğrusal olmayan terimler bulunabilir. Mikrofizik `\omega_{phase}` ile günümüz Hubble frekansı arasındaki büyük ölçek farkı altında, **koşullu** yavaş-değişen kozmoloji için:
+\[
+ \bar J_{XC}=3H\xi_{XC}\frac{\rho_X\rho_C}{\rho_X+\rho_C}\underbrace{\langle\sin\delta\rangle_{time}}_{0.302474575},\qquad
+ J_{OC}=3H\xi_{OC}\rho_O.
+\]
+`X`, Q içinde varsayımsal baryon-dışı nötr aktif serbestliktir; ölçülmüş yeni parçacık değildir. Baryonlar ve radyasyon ayrı korunur; aktarım denklemleri toplam kovaryant enerji bilançosu korunacak şekilde kaynakları zıt işaretle taşır. **Etkileşim anlık yereldir**; uzak noktalara ışıktan hızlı bilgi iletimi kabul edilmez.
+
+### Örnek Z-kozmoloji hesaplaması
+
+`Ω_X0=0.001`, `ξ_XC=0.01`, `ξ_OC=0.001` değerleri *örnek varsayımlardır*. Düz toplamı 1 olacak şekilde başlangıç koşulları alınmış, `x=ln a` üzerinden `solve_ivp` ile 0≤z≤1100 için çözüldü. Yaklaşık sonuçlar:
+
+| z | Kanal C/DM | Omnium/DE | q | H/H_baseline − 1 |
+|---:|---:|---:|---:|---:|
+|0|0.265156|0.685168|−0.527707|0%|
+|1|0.661129|0.214482|0.178508|−0.05265%|
+|10|0.837964|0.001643|0.499139|−0.10782%|
+|1100|0.636589|~0|0.621937|−0.08246%|
+
+Bu bir **kalibrasyon senaryosu**, UST'nin gözlemsel öngörü ispatı değildir. Seçilen basınçsız C↔X akısı toplam basınçsız madde skalasını `a⁻³` bırakır; Omnium↔C aktarımı ise H(z)'yi değiştirebilir. Z tablolarında kaynakların toplamı sayısal olarak 1 korunmuştur.
+
+## IX. Dört Kasa ve fiziksel test sınırlaması
+
+Kasa 1 mikro Planck/ONL faz süreleri; Kasa 2 `0.6 s` tıkla ölçen yerel sezyum standardı; Kasa 3 yıldız/galaksi öz-zamanları; Kasa 4 hepsini ortak kozmik zaman ve ölçüm belirsizliğiyle karşılaştıran Z-denetimi. `dτ_i/dt` yerel metrik ve hıza bağlıdır. Faz `δ`nın monotonluğu fiziksel saatin veya entropi okunun *tek başına* kökeni değildir. Evrensel kozmik zaman referansı her uzay-zamanda gözlemciden bağımsız evrensel saat değildir; FLRW eşhareketli çerçevesine bağlıdır.
+
+## X. Son statü
+
+**Matematiksel olarak doğrulananlar:** tek parametreli Omnium özdeşlik kümesi; Kuramoto tam periyot ve gerçek zaman ortalaması; `m_f²` ile `2Ω_DM` farkı; baryon ilişkisinin zaman ölçüsünde bozulması; 1D skaler Dirac toy model spektrumu; `T²/Z3` üç sabit nokta; koşullu 4D etkin alan eyleminin formel varyasyon yapısı; seçilmiş enerji transfer modelinin toplam bilançosu.
+
+**Yeni fizik modelleri, henüz deneysel doğrulama değil:** 0. Element'in skaler-tensor geometriye etkisi; orbifold sabit noktalarının fiziksel nesiller olması; domain wall tabanlı `T_Om` tünellemesi; Q/C kozmik enerji akısı; phi üzerinden yoğunluklar; 17D KK indirgemesi.
+
+**Kanıtlanmamış:** temel 17 postulatından Standard Model parametrelerinin ve bütün kozmolojik sabitlerin parametresiz çıkışı; `S=0` ontolojik bilgi korunumunun yalnızca U(1) Noether yüküne eşitliği; UV-tamamlanmış kuantum kütleçekimi / tam GR+QFT; kozmik sıçramanın aynı eylemden çıkarılması; doğrudan 3 fiziksel nesil ve CKM/PMNS değerleri.
+
+## Yeniden hesaplama
+
+- `ust_oruntu_entegre_2026.py`: bütün sayısal denetimleri yeniden çalıştırır, kuadratür, analitik faz hesapları, `T²/Z₃` sabit nokta sayımı ve kozmolojik ODE integrasyonu içerir.
+- `UST_ORUNTU_17_DENETIM.csv`: örüntü/yanılgı/özdeşlik karşılaştırması.
+- `UST_ORUNTU_17_Z_BUTCE_2026.csv`: z=0,1,10,100,1100 için birleşik bütçe ve q.
+- `UST_ORUNTU_17_SONUCLAR_2026.json`: tam hassasiyette bütün giriş ve sonuçlar.

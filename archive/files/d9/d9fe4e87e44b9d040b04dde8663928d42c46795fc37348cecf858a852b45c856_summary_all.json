@@ -1,0 +1,68 @@
+{
+  "dynamic": {
+    "records": 54,
+    "passed": 54
+  },
+  "symmetric_dynamic": {
+    "records": 8,
+    "passed": 8
+  },
+  "source_Nk": {
+    "records": 6,
+    "passed": 6
+  },
+  "source_Nk_loose": {
+    "records": 6,
+    "passed": 6
+  },
+  "tt_dynamic": {
+    "records": 2,
+    "passed": 2
+  },
+  "wfa_residual": {
+    "records": 2,
+    "passed": 2
+  },
+  "stochastic": {
+    "records": 4
+  },
+  "ablation": {
+    "records": 12
+  },
+  "commutator": {
+    "records": 12,
+    "max_identity_error": 0.0
+  },
+  "degree": {
+    "records": 24,
+    "passed": 24
+  },
+  "tt": {
+    "records": 12,
+    "passed": 12
+  },
+  "wfa": {
+    "records": 6,
+    "passed": 6
+  },
+  "hankel": {
+    "records": 12,
+    "passed": 12
+  },
+  "selection": {
+    "records": 48,
+    "passed": 48
+  },
+  "exact_min": {
+    "records": 6,
+    "equivalent": 6
+  },
+  "approx_min": {
+    "records": 18,
+    "passed": 18
+  },
+  "angular": {
+    "records": 36,
+    "passed": 36
+  }
+}

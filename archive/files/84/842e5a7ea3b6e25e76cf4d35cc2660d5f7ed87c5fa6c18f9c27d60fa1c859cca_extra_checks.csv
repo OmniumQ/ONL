@@ -1,0 +1,265 @@
+group,test,error,tolerance,passed
+spectral_stable,rationalized Schur,1.5891106332592377e-16,1e-14,True
+spectral_stable,rationalized Schur,2.9290004315086663e-19,1e-14,True
+spectral_stable,rationalized Schur,3.5926952031928444e-17,1e-14,True
+spectral_stable,rationalized Schur,1.2883193769979627e-17,1e-14,True
+spectral_stable,rationalized Schur,8.736685742297767e-18,1e-14,True
+spectral_stable,rationalized Schur,3.9559334905757486e-17,1e-14,True
+spectral_stable,rationalized Schur,2.104033707465054e-17,1e-14,True
+spectral_stable,rationalized Schur,1.340843093878653e-16,1e-14,True
+spectral_stable,rationalized Schur,8.537768951667897e-17,1e-14,True
+spectral_stable,rationalized Schur,7.25698807876084e-17,1e-14,True
+spectral_stable,rationalized Schur,5.702105454474803e-17,1e-14,True
+spectral_stable,rationalized Schur,6.95221658020273e-17,1e-14,True
+spectral_stable,rationalized Schur,1.1641796754437655e-16,1e-14,True
+spectral_stable,rationalized Schur,8.626604080609936e-17,1e-14,True
+spectral_stable,rationalized Schur,1.3591767975133798e-17,1e-14,True
+spectral_stable,rationalized Schur,1.417989069690053e-17,1e-14,True
+spectral_stable,rationalized Schur,8.72191208145523e-17,1e-14,True
+spectral_stable,rationalized Schur,7.416289804496045e-18,1e-14,True
+spectral_stable,rationalized Schur,2.402725299267233e-17,1e-14,True
+spectral_stable,rationalized Schur,1.527305913025799e-16,1e-14,True
+spectral_stable,rationalized Schur,1.6042760797987088e-16,1e-14,True
+spectral_stable,rationalized Schur,8.576339243146709e-17,1e-14,True
+spectral_stable,rationalized Schur,3.1657844662578722e-18,1e-14,True
+spectral_stable,rationalized Schur,3.9968028886505634e-17,1e-14,True
+spectral_stable,rationalized Schur,8.118565595889528e-17,1e-14,True
+spectral_stable,rationalized Schur,1.0437067823892698e-16,1e-14,True
+spectral_stable,rationalized Schur,1.433748609385232e-16,1e-14,True
+spectral_stable,rationalized Schur,9.729220487357335e-17,1e-14,True
+spectral_stable,rationalized Schur,0.0,1e-14,True
+spectral_stable,rationalized Schur,1.176836406102666e-16,1e-14,True
+spectral_stable,rationalized Schur,1.958175796668063e-16,1e-14,True
+spectral_stable,rationalized Schur,5.512940591208165e-17,1e-14,True
+spectral_stable,rationalized Schur,2.557250341077192e-16,1e-14,True
+spectral_stable,rationalized Schur,4.1638456189611377e-17,1e-14,True
+spectral_stable,rationalized Schur,1.7763568394002505e-17,1e-14,True
+spectral_stable,rationalized Schur,7.105427357601002e-17,1e-14,True
+spectral_stable,rationalized Schur,5.731220671107475e-17,1e-14,True
+spectral_stable,rationalized Schur,3.0132264984725004e-17,1e-14,True
+spectral_stable,rationalized Schur,1.0379350006122138e-16,1e-14,True
+spectral_stable,rationalized Schur,1.0452978194971998e-16,1e-14,True
+spectral_stable,rationalized Schur,8.872990351261648e-17,1e-14,True
+spectral_stable,rationalized Schur,4.123214421157388e-17,1e-14,True
+spectral_stable,rationalized Schur,1.7078131720940602e-16,1e-14,True
+spectral_stable,rationalized Schur,2.3968501305181652e-17,1e-14,True
+spectral_stable,rationalized Schur,3.6969327489300264e-17,1e-14,True
+spectral_stable,rationalized Schur,4.9167601692390416e-17,1e-14,True
+spectral_stable,rationalized Schur,1.376676550535194e-16,1e-14,True
+spectral_stable,rationalized Schur,1.554312234475219e-16,1e-14,True
+spectral_stable,rationalized Schur,8.85901592016829e-17,1e-14,True
+spectral_stable,rationalized Schur,1.9013217047065638e-17,1e-14,True
+spectral_stable,rationalized Schur,1.75876914792104e-18,1e-14,True
+spectral_stable,rationalized Schur,6.640967083078918e-17,1e-14,True
+spectral_stable,rationalized Schur,2.242650509742816e-16,1e-14,True
+spectral_stable,rationalized Schur,8.881784197001253e-18,1e-14,True
+spectral_stable,rationalized Schur,4.143451843137035e-17,1e-14,True
+spectral_stable,rationalized Schur,1.1442740043617938e-16,1e-14,True
+spectral_stable,rationalized Schur,1.62656151332624e-17,1e-14,True
+spectral_stable,rationalized Schur,1.5481623108975909e-16,1e-14,True
+spectral_stable,rationalized Schur,1.5707127567795828e-17,1e-14,True
+spectral_stable,rationalized Schur,1.2574320023061475e-17,1e-14,True
+spectral_stable,rationalized Schur,1.0284327361699736e-16,1e-14,True
+spectral_stable,rationalized Schur,2.326889486012404e-16,1e-14,True
+spectral_stable,rationalized Schur,6.672550301068936e-17,1e-14,True
+spectral_stable,rationalized Schur,1.4113929189492526e-16,1e-14,True
+spectral_stable,rationalized Schur,1.5929479957321747e-16,1e-14,True
+spectral_stable,rationalized Schur,1.529332216421153e-16,1e-14,True
+spectral_stable,rationalized Schur,7.64673458174969e-17,1e-14,True
+spectral_stable,rationalized Schur,6.119962717447662e-17,1e-14,True
+spectral_stable,rationalized Schur,2.91146644746849e-17,1e-14,True
+spectral_stable,rationalized Schur,2.542235535235429e-16,1e-14,True
+spectral_stable,rationalized Schur,1.3318235403403378e-16,1e-14,True
+spectral_stable,rationalized Schur,1.1679546219056647e-17,1e-14,True
+spectral_stable,rationalized Schur,7.047707221240246e-17,1e-14,True
+spectral_stable,rationalized Schur,3.0425554380429965e-17,1e-14,True
+spectral_stable,rationalized Schur,4.949803270262927e-17,1e-14,True
+spectral_stable,rationalized Schur,1.839850019189877e-16,1e-14,True
+spectral_stable,rationalized Schur,9.013691883095331e-17,1e-14,True
+spectral_stable,rationalized Schur,5.0564613002729904e-17,1e-14,True
+spectral_stable,rationalized Schur,1.8405331116290756e-16,1e-14,True
+spectral_stable,rationalized Schur,1.0338018834371127e-16,1e-14,True
+spectral_stable,rationalized Schur,2.2433100481732867e-17,1e-14,True
+spectral_stable,rationalized Schur,1.627077677483679e-16,1e-14,True
+spectral_stable,rationalized Schur,2.2204460492503132e-17,1e-14,True
+spectral_stable,rationalized Schur,9.992007221626409e-17,1e-14,True
+spectral_stable,rationalized Schur,1.2875267100687511e-17,1e-14,True
+spectral_stable,rationalized Schur,1.8509359406412838e-17,1e-14,True
+spectral_stable,rationalized Schur,4.830019772478156e-17,1e-14,True
+spectral_stable,rationalized Schur,9.460322433686655e-17,1e-14,True
+spectral_stable,rationalized Schur,5.551115123125783e-17,1e-14,True
+spectral_stable,rationalized Schur,0.0,1e-14,True
+spectral_stable,rationalized Schur,6.14806048401571e-17,1e-14,True
+spectral_stable,rationalized Schur,1.470227514446956e-17,1e-14,True
+spectral_stable,rationalized Schur,3.0327448990289936e-17,1e-14,True
+spectral_stable,rationalized Schur,1.6152116331590813e-16,1e-14,True
+spectral_stable,rationalized Schur,4.5991813218135195e-17,1e-14,True
+spectral_stable,rationalized Schur,3.537324448756192e-17,1e-14,True
+spectral_stable,rationalized Schur,6.973465926072609e-17,1e-14,True
+spectral_stable,rationalized Schur,8.403164286906434e-17,1e-14,True
+spectral_stable,rationalized Schur,3.33110876616245e-17,1e-14,True
+spectral_stable,rationalized Schur,2.317086380054382e-16,1e-14,True
+spectral_stable,rationalized Schur,4.4408920985006264e-17,1e-14,True
+spectral_stable,rationalized Schur,2.242650509742816e-16,1e-14,True
+spectral_stable,rationalized Schur,1.5520284134330299e-16,1e-14,True
+spectral_stable,rationalized Schur,2.052391076030941e-17,1e-14,True
+spectral_stable,rationalized Schur,8.55641190463586e-17,1e-14,True
+spectral_stable,rationalized Schur,3.0108433585247364e-17,1e-14,True
+spectral_stable,rationalized Schur,8.43769498715119e-17,1e-14,True
+spectral_stable,rationalized Schur,1.376676550535194e-16,1e-14,True
+relativity,collision invariant,9.197190537389281e-17,1e-14,True
+relativity,collision invariant,1.3649047875126034e-16,1e-14,True
+relativity,collision invariant,2.1293699986557713e-16,1e-14,True
+relativity,collision invariant,1.2726394136372764e-16,1e-14,True
+relativity,collision invariant,2.4567916393054336e-17,1e-14,True
+relativity,collision invariant,2.1575740636748235e-16,1e-14,True
+relativity,collision invariant,9.385405181405106e-17,1e-14,True
+relativity,collision invariant,9.60325166765547e-17,1e-14,True
+relativity,collision invariant,1.0906863551882795e-16,1e-14,True
+relativity,collision invariant,6.317479777195202e-17,1e-14,True
+relativity,collision invariant,2.9422851481182354e-17,1e-14,True
+relativity,collision invariant,3.8276806948002937e-17,1e-14,True
+relativity,collision invariant,1.7121684880234832e-17,1e-14,True
+relativity,collision invariant,3.710265798465098e-16,1e-14,True
+relativity,collision invariant,2.875074010527594e-17,1e-14,True
+relativity,collision invariant,5.4842978545790426e-17,1e-14,True
+relativity,collision invariant,1.7188698586221634e-17,1e-14,True
+relativity,collision invariant,7.629950123996385e-17,1e-14,True
+relativity,collision invariant,1.2631082052777982e-16,1e-14,True
+relativity,collision invariant,7.616223705782343e-18,1e-14,True
+relativity,collision invariant,1.7188698586221634e-17,1e-14,True
+relativity,collision invariant,1.2631082052777982e-16,1e-14,True
+relativity,collision invariant,1.9991899802602885e-17,1e-14,True
+relativity,collision invariant,1.9991899802602885e-17,1e-14,True
+relativity,stable speed gap identity,0.0,1e-20,True
+relativity,stable speed gap identity,0.0,1e-20,True
+relativity,stable speed gap identity,0.0,1e-20,True
+relativity,stable speed gap identity,0.0,1e-20,True
+relativity,stable speed gap identity,0.0,1e-20,True
+relativity,stable speed gap identity,0.0,1e-20,True
+relativity,stable speed gap identity,0.0,1e-20,True
+relativity,stable speed gap identity,0.0,1e-20,True
+relativity,trace near source,0.0,1e-14,True
+relativity,trace near source,2.169489089515767e-16,1e-14,True
+relativity,trace near source,0.0,1e-14,True
+relativity,trace near source,0.0,1e-14,True
+relativity,trace near source,0.0,1e-14,True
+relativity,trace near source,0.0,1e-14,True
+relativity,trace near source,0.0,1e-14,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,8.881784197001252e-16,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,1.7763568394002505e-15,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,8.881784197001252e-16,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,7.105427357601002e-15,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+spectral_dimension,Poisson dual heat kernel,0.0,1e-10,True
+vacuum,high precision cancellation,3.1015368363214944e-171,1e-100,True
+vacuum,high precision cancellation,1.0035282495744076e-149,1e-100,True
+vacuum,high precision cancellation,3.1015368363214944e-171,1e-100,True
+vacuum,high precision cancellation,4.402029563155891e-149,1e-100,True
+vacuum,high precision cancellation,2.568488900258386e-170,1e-100,True
+vacuum,high precision cancellation,4.402029563155891e-149,1e-100,True
+vacuum,high precision cancellation,3.1887962675226847e-170,1e-100,True
+vacuum,high precision cancellation,4.402029563155891e-149,1e-100,True
+vacuum,high precision cancellation,3.1887962675226847e-170,1e-100,True
+vacuum,high precision cancellation,4.402029563155891e-149,1e-100,True
+vacuum,high precision cancellation,8.325774068039456e-170,1e-100,True
+vacuum,high precision cancellation,4.997399145414785e-148,1e-100,True
+vacuum,high precision cancellation,8.325774068039456e-170,1e-100,True
+vacuum,high precision cancellation,4.997399145414785e-148,1e-100,True
+unitarity,one way block identity,2.220446049250313e-16,1e-11,True
+unitarity,one way block identity,0.0,1e-11,True
+unitarity,one way block identity,4.440892098500626e-16,1e-11,True
+unitarity,one way block identity,0.0,1e-11,True
+unitarity,one way block identity,4.440892098500626e-16,1e-11,True
+unitarity,one way block identity,6.661338147750939e-16,1e-11,True
+unitarity,one way block identity,0.0,1e-11,True
+unitarity,one way block identity,0.0,1e-11,True
+unitarity,one way block identity,2.220446049250313e-16,1e-11,True
+unitarity,one way block identity,0.0,1e-11,True
+unitarity,one way block identity,0.0,1e-11,True
+unitarity,one way block identity,6.661338147750939e-16,1e-11,True
+unitarity,one way block identity,0.0,1e-11,True
+unitarity,one way block identity,7.105427357601002e-15,1e-11,True
+unitarity,one way block identity,0.0,1e-11,True
+probability,energy exchange ledger,0.0,1e-10,True
+probability,density positivity,1.3403661658826898e-12,1e-10,True
+probability,energy exchange ledger,4.5102810375396984e-17,1e-10,True
+probability,density positivity,0.0,1e-10,True
+probability,energy exchange ledger,3.3306690738754696e-16,1e-10,True
+probability,density positivity,0.0,1e-10,True
+probability,energy exchange ledger,1.1102230246251565e-16,1e-10,True
+probability,density positivity,0.0,1e-10,True
+probability,energy exchange ledger,1.1102230246251565e-16,1e-10,True
+probability,density positivity,0.0,1e-10,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,3.02196789673137e-17,1e-15,True
+infinite,Schur tail plus rounding,3.02196789673137e-17,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,3.7902548931558797e-17,1e-15,True
+infinite,Schur tail plus rounding,3.7902548931558797e-17,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,5.051908353609824e-18,1e-15,True
+infinite,Schur tail plus rounding,5.051908353609824e-18,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,1.2123742741477401e-18,1e-15,True
+infinite,Schur tail plus rounding,1.2123742741477401e-18,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,2.529003747358267e-17,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,6.132561637590972e-17,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,7.149276808388151e-18,1e-15,True
+infinite,Schur tail plus rounding,4.248179169949434e-17,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,1.1010026852930797e-18,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True
+infinite,Schur tail plus rounding,0.0,1e-15,True

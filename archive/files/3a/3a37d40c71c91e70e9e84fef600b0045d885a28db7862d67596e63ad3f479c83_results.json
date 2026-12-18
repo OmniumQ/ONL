@@ -1,0 +1,30 @@
+{
+  "AR": {
+    "source_zero_denominators": 78,
+    "source_zero_units": 72,
+    "source_zero_divisions": 3528,
+    "source_zero_singular": 294,
+    "algebra_zero_divisions": 637,
+    "valid": 29498,
+    "singular": 1715,
+    "add_sub_mul": 93639
+  },
+  "MT_cases": 1573,
+  "QD_states": 636,
+  "SR_RAD": {
+    "coordinates": 201,
+    "max_isometry_residual": 2.220446049250313e-16,
+    "critical_rank_F": 1,
+    "critical_rank_J": 2
+  },
+  "SIM_cases": 9193,
+  "SORT": {
+    "cases": 4665,
+    "different_from_scalar_only": 2643
+  },
+  "AS": {
+    "cases": 153,
+    "unsafe_scalar_only_removals": 72
+  },
+  "RAD_tail_cases": 120
+}

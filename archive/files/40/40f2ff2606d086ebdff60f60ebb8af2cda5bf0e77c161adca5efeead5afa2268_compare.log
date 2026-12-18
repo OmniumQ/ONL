@@ -1,0 +1,133 @@
+{
+  "large": {
+    "omnl_midpoint_candidates": 4950,
+    "omnl_twins": 89,
+    "dual_square_candidates": 19181,
+    "dual_proven_irreducibles": 2398,
+    "dual_extra_prime_power_roots": [],
+    "dual_witness_scalar": 1000000000000199814000000009981408649,
+    "dual_witness_internal": 1,
+    "split_prime_witness": [
+      500000000000049954,
+      500000000000049953
+    ],
+    "split_next_prime_witness": [
+      500000000000049955,
+      500000000000049954
+    ],
+    "shells": [
+      [
+        166666666666683317,
+        2,
+        0
+      ],
+      [
+        166666666666683317,
+        1,
+        1
+      ]
+    ],
+    "r2_difference": 2,
+    "radius_diff": "5.999999999999401e-18",
+    "angle_scalar_diff_deg": "1.031324031235276e-33",
+    "angle_internal_vectors_deg": "4.861708107247887e-16",
+    "cycle60": [
+      47,
+      49
+    ],
+    "gaussian_certified_irr_count": 1223,
+    "classic_even_prime_in_interval": 0
+  },
+  "holdout": {
+    "omnl_midpoint_candidates": 4947,
+    "omnl_twins": 83,
+    "dual_square_candidates": 19179,
+    "dual_proven_irreducibles": 2454,
+    "dual_extra_prime_power_roots": [],
+    "dual_witness_scalar": 1000000000002199458000001209403873441,
+    "dual_witness_internal": 1,
+    "split_prime_witness": [
+      500000000000549865,
+      500000000000549864
+    ],
+    "split_next_prime_witness": [
+      500000000000549866,
+      500000000000549865
+    ],
+    "shells": [
+      [
+        166666666666849954,
+        2,
+        0
+      ],
+      [
+        166666666666849954,
+        1,
+        1
+      ]
+    ],
+    "r2_difference": 2,
+    "radius_diff": "5.999999999993402e-18",
+    "angle_scalar_diff_deg": "1.031324031233213e-33",
+    "angle_internal_vectors_deg": "4.861708107243026e-16",
+    "cycle60": [
+      29,
+      31
+    ],
+    "gaussian_certified_irr_count": 1235,
+    "classic_even_prime_in_interval": 0
+  },
+  "root_c_hidden": {
+    "states": 1200,
+    "distinct_determinants": 944,
+    "example": {
+      "det": "120469963",
+      "a": "497",
+      "b": "-1",
+      "c": "1",
+      "d": "2",
+      "q": "-1"
+    }
+  },
+  "root_c_witness": {
+    "matrix": [
+      [
+        549,
+        -34,
+        -15
+      ],
+      [
+        -34,
+        449,
+        27
+      ],
+      [
+        -15,
+        27,
+        499
+      ]
+    ],
+    "det": 121953449,
+    "scalar": 499,
+    "q": -1,
+    "scalar_prime": true,
+    "phase60": 29
+  },
+  "even": {
+    "oonl_hermitian_integer_example": {
+      "a": 2,
+      "v": [
+        1,
+        1,
+        0
+      ],
+      "det": 2,
+      "note": "determinant prime only; 2 is not Gaussian prime"
+    },
+    "onl_dual_even_irreducible": [
+      4,
+      1
+    ],
+    "onl_zero_projection_prime_ideal": "(E), quotient Z"
+  }
+}

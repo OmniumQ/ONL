@@ -1,0 +1,81 @@
+{
+  "seed": 20261206,
+  "test_count": 346,
+  "passed": 346,
+  "families": {
+    "adaptive_projection": {
+      "count": 12,
+      "sum": 12
+    },
+    "common_limit": {
+      "count": 32,
+      "sum": 32
+    },
+    "coupled_deterministic": {
+      "count": 48,
+      "sum": 48
+    },
+    "coupled_stochastic": {
+      "count": 20,
+      "sum": 20
+    },
+    "deterministic_convergence": {
+      "count": 12,
+      "sum": 12
+    },
+    "direction_integral": {
+      "count": 12,
+      "sum": 12
+    },
+    "dynamic_selection": {
+      "count": 30,
+      "sum": 30
+    },
+    "fixed_source": {
+      "count": 8,
+      "sum": 8
+    },
+    "infinite_adaptive": {
+      "count": 20,
+      "sum": 20
+    },
+    "mixed_refinement": {
+      "count": 4,
+      "sum": 4
+    },
+    "moving_chart": {
+      "count": 12,
+      "sum": 12
+    },
+    "multi_source": {
+      "count": 18,
+      "sum": 18
+    },
+    "source_selection": {
+      "count": 100,
+      "sum": 100
+    },
+    "stochastic_exact": {
+      "count": 15,
+      "sum": 15
+    },
+    "stochastic_order": {
+      "count": 3,
+      "sum": 3
+    }
+  },
+  "coverage": {
+    "GR": {
+      "NOT_TESTED_R3": 179,
+      "REPRESENTATIVE_TEST": 21
+    },
+    "MAT": {
+      "NOT_TESTED_R3": 77,
+      "REPRESENTATIVE_TEST": 23
+    },
+    "QFT": {
+      "NOT_TESTED_R3": 175,
+      "REPRESENTATIVE_TEST": 25
+    }
+  }
+}

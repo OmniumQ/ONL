@@ -1,0 +1,30 @@
+{
+  "revision": "D15 R05 TRANSFER",
+  "status": "OPEN",
+  "csv_records": {
+    "controller.csv": 18,
+    "controller_history.csv": 5382,
+    "controller_matched.csv": 18,
+    "history.csv": 1800,
+    "matched.csv": 18,
+    "memory.csv": 72,
+    "memory_convergence.csv": 6,
+    "physical_checks.csv": 139,
+    "results.csv": 107,
+    "source_events.csv": 103,
+    "swap_noise.csv": 30
+  },
+  "csv_total": 7693,
+  "main_matched_max_Fe": 1.1657341758564144e-14,
+  "main_matched_max_L1": 1.509216877989758e-14,
+  "controller_matched_max_Fe": 5.551115123125783e-15,
+  "controller_decisions_matched": 5382,
+  "controller_decisions": 5382,
+  "energy_balance_max_pJ": 3.895994638014599e-12,
+  "versions": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  }
+}

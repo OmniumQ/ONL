@@ -1,0 +1,9 @@
+{
+  "ONL_AR_dual_Frechet_fd_max": 1.501962437358716e-11,
+  "OMNL_sector_recovery_max": 1.1102230246251565e-16,
+  "ONL_MT_translated_product_error": 6.938893903907228e-18,
+  "ONL_SIM_reparam_channel_error": 1.4432953873085697e-15,
+  "ONL_QD_order_difference_abs": 0.23016197799353733,
+  "ONL_SR_isometry_error": 1.6109397776962268e-17,
+  "OONL_Pauli_recovery_error": 1.316562550716263e-16
+}

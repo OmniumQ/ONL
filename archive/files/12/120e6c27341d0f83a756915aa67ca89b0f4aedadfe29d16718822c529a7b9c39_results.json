@@ -1,0 +1,88 @@
+{
+  "exact_records": {
+    "identity_records": 175,
+    "pair_records": 4375,
+    "triple_records": 109375,
+    "valid_divisions": 3900,
+    "undefined_divisions": 475,
+    "null_sources": 28,
+    "null_units": 24,
+    "null_projection_product_nonzero": 96,
+    "classical_records": 847,
+    "null_nonunits": 4,
+    "transition_records": 30625,
+    "coordinate_transition_product_mismatch": 16800,
+    "isomorphic_transport_records": 12500,
+    "table_records": 6776,
+    "exact_quantum_conditions": 121
+  },
+  "by_tau": [
+    {
+      "tau": -6,
+      "valid_divisions": 600,
+      "undefined_divisions": 25,
+      "null_sources": 4,
+      "null_units": 4,
+      "null_projection_product_nonzero": 16
+    },
+    {
+      "tau": -2,
+      "valid_divisions": 600,
+      "undefined_divisions": 25,
+      "null_sources": 4,
+      "null_units": 4,
+      "null_projection_product_nonzero": 16
+    },
+    {
+      "tau": -1,
+      "valid_divisions": 600,
+      "undefined_divisions": 25,
+      "null_sources": 4,
+      "null_units": 4,
+      "null_projection_product_nonzero": 16
+    },
+    {
+      "tau": 0,
+      "valid_divisions": 500,
+      "undefined_divisions": 125,
+      "null_sources": 4,
+      "null_nonunits": 4
+    },
+    {
+      "tau": 1,
+      "undefined_divisions": 225,
+      "valid_divisions": 400,
+      "null_sources": 4,
+      "null_units": 4,
+      "null_projection_product_nonzero": 16
+    },
+    {
+      "tau": 2,
+      "valid_divisions": 600,
+      "undefined_divisions": 25,
+      "null_sources": 4,
+      "null_units": 4,
+      "null_projection_product_nonzero": 16
+    },
+    {
+      "tau": 6,
+      "valid_divisions": 600,
+      "undefined_divisions": 25,
+      "null_sources": 4,
+      "null_units": 4,
+      "null_projection_product_nonzero": 16
+    }
+  ],
+  "quantum_numeric": {
+    "expectation_pair_state_records": 45927,
+    "zero_means_nonzero_product": 3940,
+    "valid_operator_division_pairs": 5508,
+    "zero_mean_denominator_state_pairs": 13770,
+    "zero_mean_denominator_nonzero_quotient": 12204,
+    "both_zero_means_nonzero_quotient": 3940,
+    "left_right_different": 4752,
+    "singular_denominator_pairs": 1053
+  },
+  "quantum_max_inverse_residual": 3.1401849173675503e-16,
+  "numpy": "2.3.5"
+}

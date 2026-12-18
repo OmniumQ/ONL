@@ -1,0 +1,11 @@
+{
+  "cases": 1604,
+  "max_residual": 3.9898639947466563e-17,
+  "critical_cases": 4,
+  "min_E_norm": 1.0,
+  "beta4_s0.1": {
+    "delta": 0.0375,
+    "blowup_time_y0": 4.055778675973611,
+    "angular_velocity": 0.3872983346207417
+  }
+}

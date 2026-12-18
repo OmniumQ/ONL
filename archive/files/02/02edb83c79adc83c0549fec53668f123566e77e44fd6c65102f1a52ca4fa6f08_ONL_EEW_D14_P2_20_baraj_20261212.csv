@@ -1,0 +1,21 @@
+﻿sample_id_not_world_rank,dam,country_or_reservoir_region,river,user_capacity_km3,user_installed_power_MW,derived_nominal_water_mass_kg_rho1000,official_alternative_capacity_km3,official_alternative_power_MW,official_source,actual_volume_km3,actual_timestamp_utc,verification_status
+1,Kariba,Zambiya/Zimbabve,Zambezi,180.6,2130,180600000000000,,,,,,user_input_not_individually_verified
+2,Bratsk,Rusya,Angara,169,4500,169000000000000,,,,,,user_input_not_individually_verified
+3,Akosombo,Gana,Volta,150,1020,150000000000000,,,,,,user_input_not_individually_verified
+4,Daniel-Johnson,Kanada,Manicouagan,141.8,2660,141800000000000,,,,,,user_input_not_individually_verified
+5,Guri,Venezuela,Caroní,135,10235,135000000000000,,,,,,user_input_not_individually_verified
+6,Asvan Yüksek,Mısır/Sudan,Nil,132,2100,132000000000000,,,,,,user_input_not_individually_verified
+7,GERD,Etiyopya,Mavi Nil,79,5150,79000000000000,74,,https://www.gerd.gov.et/about-the-dam,,,official_discrepancy
+8,W. A. C. Bennett,Kanada,Peace,74.3,2876,74300000000000,,,,,,user_input_not_individually_verified
+9,Krasnoyarsk,Rusya,Yenisey,73.3,6000,73300000000000,,,,,,user_input_not_individually_verified
+10,Zeya,Rusya,Zeya,68.4,1330,68400000000000,,,,,,user_input_not_individually_verified
+11,Atatürk,Türkiye,Fırat,48.7,2405,48700000000000,,,,,,user_input_not_individually_verified
+12,Üç Boğaz,Çin,Yangtze,39.3,22500,39300000000000,,,,,,user_input_not_individually_verified
+13,Keban,Türkiye,Fırat,31,1330,31000000000000,,,,,,user_input_not_individually_verified
+14,Longtan,Çin,Hongshui,29.9,6300,29900000000000,,,,,,user_input_not_individually_verified
+15,Danjiangkou,Çin,Han,29,900,29000000000000,,,,,,user_input_not_individually_verified
+16,Longyangxia,Çin,Sarı Nehir,27.6,1280,27600000000000,,,,,,user_input_not_individually_verified
+17,Nuozhadu,Çin,Lancang (Mekong),23.7,5850,23700000000000,,,,,,user_input_not_individually_verified
+18,Xin’anjiang,Çin,Xin’an,21.6,662.5,21600000000000,,,,,,user_input_not_individually_verified
+19,Ilısu,Türkiye,Dicle,10.4,1209,10400000000000,10.6,1200,https://www.dsi.gov.tr/Haber/Detay/15416,,,official_discrepancy
+20,Karakaya,Türkiye,Fırat,9.6,1800,9600000000000,,,,,,user_input_not_individually_verified

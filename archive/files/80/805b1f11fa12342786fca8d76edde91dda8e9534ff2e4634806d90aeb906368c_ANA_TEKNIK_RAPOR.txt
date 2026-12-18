@@ -1,0 +1,247 @@
+# UST–MASTER17: Altı Maddelik Tam Kaynak ve Hesap Denetimi
+
+**Tarih:** 27 Kasım 2026  
+**Sürüm:** `UST-4D17-SIXPOINT-AUDIT-2026-11-27-v1`  
+**Kaynak:** `Yapıştırılan metin(20261127-134436).txt` — 135 satır, altı maddelik araştırma planının tamamı; 5 önceki TXT; `UST_MASTER17_REFERANS_2026_11_27/REFERENCE.md`, `master17.py`; önceki UST bir-ilmek, Fock, lif bağlantısı, UV, dört Kasa arşivleri.  
+**Kurallar:** 17 sayısı UST postülatı olarak korunur. 4D taban + 17 iç mod ayrımı korunur. İptal edilen Kasa1→Kasa2 Floquet/gölge üç nesil modeli yeniden etkinleştirilmez. Bir formülün yazılması, fiziksel tahminin türetilmesi veya ispat değildir. Dondurulmuş referans eylem değiştirilmemiştir. Sayısal benchmark birimleri fiziksel parametre değildir.
+
+## 0. Ortak eylem ve disiplinler arası model eşlemesi
+
+\[
+\begin{aligned}
+S=\int d^4x\sqrt{-g}\big[&\tfrac12F(\Phi)R-\rho_\Lambda-\tfrac12\nabla_\mu X^T\nabla^\mu X-\tfrac12\sum_{a=\delta,\theta,\chi}f_a^2(\nabla a)^2\\
+&-\tfrac12X^T\left(m_0^2I_{17}+\mu^2B_{17}(\chi,\delta)^2\right)X-\tfrac{\lambda_X}4\sum_jX_j^4\\
+&-\lambda_{H\Omega}(H^\dagger H)\Phi^2-V_{SM}(H)+\mathcal L_{SM}^{\mathrm{kin+gauge+Yukawa}}\\
+&-\lambda_\chi\chi^2(1-\chi)^2-\Lambda_{lock}^4(1-\cos(17\delta-4\theta))\\
+&+c_W C_{\mu\nu\rho\sigma}^2+c_R R^2+c_{Ric}R_{\mu\nu}^2+\mathcal L_{d>4}\big],\\
+F(\Phi)&=\bar M_P^2-\xi\Phi^2,\quad \Phi=o^TX,\quad \xi=8/51,\\
+B_{17}&=(N_b/T_{Om})L_{17}+\pi N_b(1+\chi)W(\delta),\\
+N_b&=(3-\sqrt3)/2-\alpha/17,\quad C_{cb}=1-N_b,\quad T_{Om}=e^{-2\pi N_bC_{cb}}.
+\end{aligned}
+\]
+
+Bu eylem **4D bir etkin alan kuramıdır**. Q16 skaler iç modlar ile Spin(10)'un 16 fermiyonik Weyl durumları farklı temsil uzaylarıdır. Spin(10) fermiyonları UST halkasının yeniden etiketlenmesiyle otomatik üretilmiş değildir. Omnium ontolojik \(\Omega_0\), uniform halka özvektörü \(o\) ve 4D etkin alan \(\Phi\) ayrı nesnelerdir.
+
+Referansın `c_W,c_R,c_Ric` ve `L_{d>4}` katsayıları özgürdür. Bu nedenle tekil bir fiziksel spin-2 yüksek-türev kütlesi veya tekil RG akışı bütün kaynakları okuyarak **otomatik sabitlenemez**. TXT'deki \(M_O\) ataması ek bir parametre koşuludur.
+
+## 0.1. Altı TXT dosyasının kaynak ve statü eşlemesi
+
+Bu çalışma için mevcut altı TXT dosyası içerik başlıklarına göre birlikte incelenmiştir. Kaynaktan gelen eylemler arası çelişki olduğunda 27 Kasım tarihli dondurulmuş MASTER17 referansı **hesap bazıdır**, diğer ifadeler tarihsel öneri veya denetlenen aday model olarak kaydedilir.
+
+| Kaynak TXT | Okunan ana içerik | Birleşik modele alınma yöntemi |
+|:--|:--|:--|
+| `20261124-135006` | 17 ONL, 0. Element, Q/C, iki vites, Dört Kasa, hız–kütle, kara delik, 17 başlık | Ontoloji/kısıt kaydı; eşitlikler fiziksel statüsüne göre ayrıldı |
+| `20261124-143512` | Ortak 4D eylemin 0–6 bileşenleri ve varyasyonu | Daha eski tek-skaler eylem, bugünkü 17-skaler MASTER17 ile karıştırılmadı |
+| `20261127-101416` | Kinetik, kütle, nonminimal kuplaj, yüksek türev, dört Kasa matematiksel haritası | MASTER17 ile ortak terimler eşlendi; alternatif regülatör ayrı |
+| `20261127-102908` | Denetim maddeleri 5–12; \(1/k^4\), UV/kesme iddiaları | İspat iddiaları dört-türevli güç sayımıyla denetlendi |
+| `20261127-103357` | Denetim 5–12 için ileri sürülen analitik kapanışlar | Hesaplanmış önermeler ve varsayımsal kapanışlar ayrıldı |
+| `20261127-134436` | Bu çalışmanın altı maddesi: Hessian, bir-ilmek, RG, BRST, iki-ilmek, kozmoloji/kara delik | Her madde yeniden hesaplandı; sonuçlar bu raporun 1–6 bölümlerinde |
+
+`[cite: ...]` etiketlerinin her biri için kaynak TXT içinde bibliyografik referans kaydı bulunmadığından bu etiketler fiziksel sonuç doğrulaması sayılmaz. Sayısal sonuçlar kaynağın yeniden hesaplanabilir bağıntılarından veya dondurulmuş referans kodundan alınmıştır.
+
+## 1. İkinci varyasyon: gerçek 17-mod ve graviton bloğu
+
+Genel ikinci varyasyon tanımı \(\mathcal K_{ab}(x,y)=\delta^2S/\delta\varphi_a(x)\delta\varphi_b(y)|_{\bar\varphi}\). Düz Minkowski arka planının gerçekten on-shell olması için boşluk enerjisi ve potansiyel türevleri sıfırlanmalıdır; örneğin \(X=H=0,\chi\in\{0,1\},\delta=\theta=0,\rho_\Lambda=0\) gibi **karşılaştırma arka planı**, kaynak benchmarkındaki \(\rho_\Lambda=0.001\) ile aynı değildir. Düz uzayda off-shell ikinci varyasyon hesaplanabilir ama doğrudan fiziksel parçacık spektrumu diye yorumlanamaz.
+
+\(X=H=0\) skaler sektörünün en azından kuadratik \(X\)-bloğu kesinlikle:
+\[
+K_{XX}(p)=p_E^2 I_{17}+M_{17}^2,\qquad M_{17}^2=m_0^2I_{17}+\mu^2 B_{17}^2.
+\]
+Genel arka planda \(H^\dagger H=h^Th/2\) normalizasyonuyla:
+\[
+\begin{aligned}
+(K_{XX})_{ij}&=M^2_{ij}+3\lambda_X\bar X_i^2\delta_{ij}+\lambda_{H\Omega}(\bar h^T\bar h)o_io_j,\\
+(K_{hh})_{ab}&=(m_H^2+\lambda_H\bar h^2+\lambda_{H\Omega}\bar\Phi^2)\delta_{ab}+2\lambda_H\bar h_a\bar h_b,\\
+(K_{Xh})_{ia}&=2\lambda_{H\Omega}\bar\Phi\,o_i\bar h_a.
+\end{aligned}
+\]
+\(\delta,\theta,\chi\) Hessian ve türev karışımları ayrıca ana potansiyelin türevlerinden gelir. SM fermiyonlarındaki Grassmann değerli karışımların blok yapısı, skaler potansiyel Hessianıyla aynı ordinary determinant olamaz; **Berezinian/süperdeterminant** uygulanır.
+
+Barnes–Rivers spin-2 projektörü **off-shell rank 5** taşır, ancak **kütlesiz 4D fiziksel gravitonun iki helicity'si** vardır. Genel \(C^2,R^2,R_{\mu\nu}^2\) katsayılarıyla tam spin-2 operatörünün normalizasyonu yeniden hesaplanmalıdır. TXT'deki özel test varsayımı \(K_2(q^2)\propto q^2(1+q^2/M_O^2)\) altında:
+\[
+D_2(q^2)\propto \frac1{q^2}-\frac1{q^2+M_O^2}.
+\]
+Kütlesiz ve ek masif kutup kalıntıları zıt işaretlidir; bu, **Lee–Wick/CLOP işleminin zaten kanıtlandığı** anlamına gelmez.
+
+Omnium arka planında iki-türevli Einstein çerçevesindeki kanonik skaler faktörü, \(F>0\) için:
+\[
+Z_E=\frac{\bar M_P^2}{F}+\frac{3\bar M_P^2}{2}\left(\frac{F'}F\right)^2=\frac{\bar M_P^2}{F}+\frac{6\bar M_P^2\xi^2\bar\Phi^2}{F^2}.
+\]
+\(\bar\Phi=\bar M_P\sqrt{N_b}\) seçilirse \(F/\bar M_P^2=0.900620338795\), \(Z_E=1.225660594134\), \(Z_J=(F/\bar M_P^2)Z_E=1.103854859536\). TXT'deki alternatif matematiksel ifade \(1+6\xi^2(4N_b)/(1-6\xi)=7.360298317122\) üretir; yazılan \(2.565\) **bu ifadeden çıkmaz**. TXT'nin aynı 2×2 matrisini Schur hesabıyla ele alırsak \(1-8\xi^2N_b/(1-6\xi)=-1.120099439\) elde edilir; bu sahte/müsait olmayan metrik izini fiziksel skaler gibi ortogonalize etmenin güvenilmezliğine işaret eder. Doğru teknik yaklaşım ayar kısıtlarını çözmek ve fiziksel skaler kinetik terimi hesaplamaktır.
+
+**17 mod sayısal benchmarkı** (\(m_0^2=\mu^2=1,\delta=0\)):
+
+| İşlem | Vites 1 | Vites 2 |
+|:--|--:|--:|
+| \(\mathrm{tr} B_{17}^2\) | 761.427003 | 774.159181 |
+| \(\mathrm{tr} M_{17}^2\) | 778.427003 | 791.159181 |
+| \(\langle o|M_{17}^2|o\rangle\) | 3.122030 | 9.488118 |
+| \(\|P_{16}M^2o\|\) | 1.813306 | 3.626612 |
+| en küçük \(M^2\) özdeğeri | 1.135402 | 1.135402 |
+
+**Yeni net çıkarım:** \(P_{16}M^2o\ne0\) olduğundan uniform Omnium modu tek başına fiziksel skaler kütle özdurumu değildir. Q/C salınımıyla birlikte 17×17 çözülmelidir. Bu sonuç tek bir kütle \(M_\Omega=M_O/\sqrt Z\) tanımlanmasını engeller.
+
+## 2. Bir-ilmek: tam determinantın doğru kurulması ve hesaplanan altsektör
+
+Doğru genel formül sembolik olarak:
+\[
+\Gamma^{(1)}_E=\frac12\operatorname{Tr}\ln K_{\mathrm{bosonic}}-\operatorname{Tr}\ln K_{\mathrm{FP/complex\ ghost}}-\operatorname{Tr}\ln D_{\mathrm{Weyl/Dirac}}+\cdots.
+\]
+Fermiyon real/complex ve Majorana/Weyl sayımı için 1/2 katsayıları ayrıca belirtilmelidir. Fiziksel iki helicity, gauge-fixing ve fantom/FP determinantları tüm yüksek-türevli teorinin Gauss determinantına otomatik eşdeğer değildir. Feshbach–Schur indirgemenin doğrusu:
+\[
+\det K_{17}=\det K_{12,12}\cdot\det(K_{55}-K_{5,12}K_{12,12}^{-1}K_{12,5}).
+\]
+Bu ilişki 17 modun 5+12 altsektör bilançosunu **silmeden** verir.
+
+**Kritik karşı örnek:** \(K_2(q)=q^2(1+q^2/M^2)\) için
+\[
+\ln K_2=\ln q^2+\ln(q^2+M^2)-\ln M^2,
+\]
+**fark** değil **toplam**. Propagatörün negatif kalıntısı, 1-ilmek \(C^2\) ıraksamasında \(+7/10-7/10=0\) çıkarmaya izin vermez.
+
+**Gerçek hesaplanmış eğrilik katsayıları:** kanonik 17 reel skalerin belirlenmiş sabit arka planında:
+\[
+\boxed{a_4^{X17}\supset\frac{17}{120}C^2-\frac{17}{360}E_4+\frac{4625}{20808}R^2.}
+\]
+Bunlar \((4\pi)^{-2}\) genel çarpanından önceki yerel ısı-çekirdeği katsayılarıdır. Kaynak 1 skalerin \(\tfrac12(\xi-1/6)^2=1/20808\) hesabı doğru, ancak **17 modun tüm \(R^2\) hesabıyla aynı sayı değildir**. Ayrıca diğer modların normal kinetik kuplajları \(R^2\) üretir.
+
+Standart **iki-türevli, serbest, kütlesiz madde referansında** eğrilik \(C^2\) katsayıları (normalizasyon \(c_{\rm scalar}=1/120,c_{\rm Weyl}=1/40,c_{\rm vector}=1/10\)):
+
+| Madde sektörü | Katsayı |
+|:--|--:|
+| 17 reel X skaleri | 0.141666667 |
+| Higgs'in 4 reel bileşeni | 0.033333333 |
+| 16 sol Weyl fermiyonu | 0.400000000 |
+| 12 ayar vektörü | 1.200000000 |
+| **Toplam serbest madde** | **1.775000000** |
+
+Bu **tam gravitasyonel bir-ilmek katsayısı değil**; ayrıca tek SM ailesi kullanılmıştır, gözlenen SM'deki 3 aile hesapta yoktur. Vektör katkısı uygun standart ayar hayaletlerini içerir. Geometrik Euler-anomali katsayısının (pozitif \(a\) konvansiyonu) aynı serbest madde içerikli kıyası \(2.369444444\)'tür; eylemde \(E_4\)'ün işaret konvansiyonuna dikkat edilmelidir.
+
+TXT içindeki \(\beta_{R^2}=1/20808+(N_s+2N_f-4N_v)/(288\pi^2)\) işlemini **kendi yazıldığı gibi** uygularsak \((N_s,N_f,N_v)=(17,16,12)\):
+\[
+\boxed{\beta_{R^2}^{\rm TXT,aritmetik}=0.0003998681045\ne0.00142.}
+\]
+Higgs'in 4 reel bileşeni de \(N_s\)'ye eklenirse \(0.00180710677\). Aynı eşitlikten iki seçimle de yazılan değer çıkmıyor; fiziksel olarak bu \(N_s+2N_f-4N_v\) kombinasyonunun doğrudan \(R^2\) karşı-terimine eşit olduğu ayrıca gösterilmemiştir.
+
+Kaynakta \(\Lambda_P^2R/17\), \(-197E_4/360\) ve \(-iT_{Om}R^2/Z_\Omega\) toplamı için ortak ayar-sabitlenmiş \(a_4\) hesabı verilmemiştir. Euclidean Hermitik gerçek fonksiyonel spektrumda hayali WKB katsayısını UV yerel karşı-terime doğrudan eklemiyoruz. Elde edilen gerçek sonuç, yukarıdaki 17 skaler altsektörüdür.
+
+## 3. Çok-kuplajlı RG ve Spin(10) testleri
+
+Kanonik özdeşlik:
+\[
+g(\mu)=G(\mu)\mu^2\Longrightarrow \beta_g=2g+\mu^2\beta_G.
+\]
+TXT'nin bir boyutlu aday akışını **matematiksel bir model olarak** çözeriz:
+\[
+\beta_g^{\rm toy}=2g-Bg^2,\quad B=(1/102+16/9+8)/\pi=3.115484016734,\quad g_*^{\rm toy}=0.641954826042.
+\]
+\(g_*=2/B\) çekici sabit noktadır, \(\beta'(g_*)=-2\); fakat **bu B katsayısı ana 17+GR+SM EFT'nin Hessianından hesaplanmamıştır**. \(N_b=0.633545340182\) ile fark oranı \(1.30998094\%\) bir sayısal yakınlıktır; RG'nin tam çok-kuplajlı doğrulaması değildir.
+
+**Standart Model kuplajlarında aile sayımı:** \(\beta_{g_i}=b_i g_i^3/(16\pi^2)\), \(g_1\) GUT normalizasyonu, **tek Higgs çiftlisi**:
+\[
+\begin{aligned}
+b_1&=\frac43n_g+\frac1{10},\\
+b_2&=-\frac{22}{3}+\frac43n_g+\frac16,\\
+b_3&=-11+\frac43n_g.
+\end{aligned}
+\]
+Bu yüzden **tek fermiyon ailesi** \((n_g=1)\):
+\[
+\boxed{(b_1,b_2,b_3)=(43/30,-35/6,-29/3)}.
+\]
+**Üç aileli SM** \((n_g=3)\):
+\[
+\boxed{(b_1,b_2,b_3)=(41/10,-19/6,-7)}.
+\]
+TXT'deki \((-7+4/3,-19/6+4/3,41/10+4/3)\) karışımı üç aile katkılarına bir aile daha ekler ve tek-aile hesabı değildir. Ayrıca \(41/10+4/3=163/30\ne81/15\).
+
+Clifford 5-fermiyonik Fock bazının çift paritesi tam 16 durum verir. \(y=N_L/2-N_C/3\) için \(\operatorname{tr}_{16}y=\operatorname{tr}_{16}y^3=0\) makine doğruluğunda hesaplandı. Bu Standart Model tek ailesinin anomalisiz temsili için **gerçek algebraik kontrol**; tüm gravitasyonel BRST cebrinin kuantum nilpotensinin ispatı değildir. Graviton kaynaklı evrensel \(\Delta\beta_{g_i}=-3g_i g_*/(16\pi^2)\) kaynakta bağımsız diyagram hesaplamasından türetilmemiştir; şema/parametrizasyon seçimiyle bağımlılığı vardır.
+
+\(\xi=8/51\), \(\xi-1/6=-1/102\). Verilen \(\beta_\xi\) ansatzında \(\lambda_\Omega=0,g=g_*^{toy}\) seçilirse \(\beta_\xi=-0.0122171\) olur; **sıfır değildir**, yani \(8/51\) kendi başına akış sabit noktası değildir. \(\lambda_\Omega\) ve tam sektörel anomal boyutları sabitlenmedikçe gerçek akış bulunmaz.
+
+## 4. BRST, Feshbach ve fiziksel optik teorem
+
+Metrik + SM + iç alanların klasik difeomorfizm invariansı \(sS=0\) verir; \(s^2=0\) ancak tam uygun alan, hayalet ve antifield tanımlarında. Kuantum BV koşulu şematik \((\Gamma,\Gamma)=2i\hbar\Delta\Gamma\), anomali olmadan düzenlenmiş biçimde gereklidir. Tek bir \(\operatorname{tr}Y=0\) kontrolü tüm BRST nilpotensi teoremi değildir.
+
+Sonlu Hermitik \(B_{17}\) için \(U=e^{-itB_{17}}\) tüm uzayda üniterdir. Q16 altsektöründeki projeksiyonun tam kesin özdeşliği:
+\[
+\boxed{(P_QU P_Q)^\dagger(P_QU P_Q)=P_Q-P_QU^\dagger P_\Omega U P_Q.}
+\]
+Sayı hesabı, \(t=1,\chi=0,\delta=0\), başlangıç \(q_1\):
+- \(\|U^\dagger U-I\|_F\simeq5.06\times10^{-15}\).
+- \(P(q_1\to O)\simeq0.2565141\).
+- \(\|P_Q-(P_QU P_Q)^\dagger(P_QU P_Q)\|_F\simeq0.8633626\).
+
+**Yeni sonuç:** Tam 17 iç modda olasılık korunuyor; yalnız Q üzerinde kayıp var. Bu kaybın Lee–Wick negatif-kalıntı spin-2 hayaletini fiziksel Hilbert uzayından çıkardığı **çıkarılamaz**. Tek sıfır modlu Omnium'un ayrık spektrumu sabit ve düzgün \(\Gamma=M T_{Om}\) bozunma genişliği üretmez. Fiziksel kesmeler için tam kuantum genliği/optik teorem gerekir. Kaynakta \(\operatorname{Im}[-1/(s-M^2+iM\Gamma)]>0\) cebirsel olarak doğru olabilir, ancak tek propagatörün sanal kısmının pozitif olması bütün \(hh\to hh\) genliğinin kesmelerinin pozitifliğini ispatlamaz.
+
+## 5. İki-ilmek ve tüm mertebeler: ayırt edici UV güç sayımı
+
+İç hatları yüksek momentuma göre \(1/p^4\) olan, iki/dört-türevli köşelere ayrılmış bağlı bir grafikte:
+\[
+D=4L-4I+2V_2+4V_4,\quad L=I-(V_2+V_4)+1
+\quad\Longrightarrow\quad\boxed{D=4-2V_2}.
+\]
+Önemli olan **toplam \(V\)** değil, **iki-türevli tepe sayısı \(V_2\)**. İki-ilmekte üç tane dört-türevli köşe ve dört iç hat seçilirse:
+\[
+\boxed{D=8-16+3(4)=4\ne-2.}
+\]
+Yalnız üç adet iki-türevli köşe için \(D=8-16+3(2)=-2\), fakat teorinin tüm grafikleri bunlardan ibaret değildir. Ayrıca \(D<0\) yüzeysel koşulunun altgraf UV ıraksamalarını otomatik gidermediği bilinmelidir.
+
+Referans iki-ilmek **seçilmiş skaler çift-kabarcık** katkısı, tam \(\lambda_X\sum X_j^4/4\) potansiyelinden:
+\[
+V_{\mathrm{double\ bubble}}^{(2)}/\lambda_X=\frac34\sum_{j=0}^{16}[I(M_{17}^2)_{jj}]^2.
+\]
+Vites 1: **11.76013025818**, Vites 2: **11.989...** (tam sayılar `SONUCLAR.json` içinde). Bunlar \(\overline{\mathrm{MS}}\) sonlu tadpole şemasındaki **seçilmiş iki-ilmek diyagramı**dır; tüm UST iki-ilmek UV karşı-terimleri değildir. Karışık Higgs/Omnium portal çift-kabarcığı da programda hesaplanır.
+
+Ayrıca \(\int d^4p\,M^2/[p^2(p^2+M^2)]\sim (M^2/16\pi^2)\ln(1+\Lambda^2/M^2)\), \(\Lambda\to\infty\) için ıraksaktır. Dört-türevli güç sayımı **renormalize edilebilirlik potansiyeli** gösterir, tam UV sonluluk ve yüksek mertebeli üniterlik ispatı değildir. Einstein sınırlı altteorisinin iki-ilmek Goroff–Sagnotti \(R^3\) karşı-terimini ayrı değerlendirmek gerekir; bunun UST'de iptali türetilmiş değil.
+
+## 6. Tek parametre kümesi: Dört Kasa, kozmoloji, kara delik, iç tutarlılık
+
+UST sabitleri:
+\[
+N_b=0.633545340182,\quad C_{cb}=0.366454659818,\quad T_{Om}=0.232529134676,\quad \xi=8/51.
+\]
+Kaynakta \(F_4=1.097871\) yazılırken önceki MASTER17/Kasa4 belgelerinde \(F_4=1+N_bC_{cb}^2=1.085078181403\) tanımlanmış; diğer alternatif \(\sqrt{1+2N_bC_{cb}^2}=1.081737658957\). **Bu üç sayı tek bir fiziksel zaman faktörü değildir; seçilen Kasa4 tanımı açık tutulmalıdır.** 0.6 s eski Kasa2 gözlem aralığıdır, Cs atomik tek periyodu değildir.
+
+TXT'de önerilen CPL parametre **ansatzları**:
+\[
+w_0=-1+\frac{2(1-N_b)}{51}=-0.9856292290,
+\quad w_a=-\frac{T_{Om}F_4}{17}.
+\]
+Önceki \(F_4=1.085078\) ile \(w_a=-0.01484189945\); yeni TXT \(F_4=1.097871\) ile \(w_a=-0.01501688198\). Bu aritmetik tutarlıdır, ancak CPL katsayıları \(\rho_\Phi,p_\Phi\) ve pertürbasyonların FLRW çözümlerinden henüz türetilmemiştir; mevcut durumda koşullu parametrizasyon sayılarıdır.
+
+TXT'deki \(S_8\) bağıntısı:
+\[
+S_8=0.832/F_4^{1/4}.
+\]
+Önceki \(F_4\) ile \(S_8=0.8151885454\); TXT'deki \(F_4\) ile **0.8128033744**. **0.785 çıkmaz.** \(S_8\)'in gerçekten çözüldüğünü söylemek için lineer büyüme \(\delta_m\) ve CMB + zayıf mercekleme ortak likelihood hesabı gereklidir. DESI DR2 literatüründeki dinamizm sinyali veri kombinasyonuna duyarlıdır; yalnız işaret benzerliği uyum kanıtı değildir.
+
+Schwarzschild metriği \(f(r)=1-r_s/r,\ r_s=2GM/c^2\) ve invariant Kretschmann \(K=12r_s^2/r^6\) için:
+\[
+\boxed{f(r_s/17)=-16,\quad g_{tt}(r_s/17)=16,\quad K(r_s/17)/K(r_s)=17^6=24137569.}
+\]
+Böylece \(g_{00}=1/17\) ve tekilliğin burada tamamen yok olduğu iddiası **Schwarzschild metriğinden türemez**. Omnium çekirdeği modeli için **yeni düzgün metrik çözümünü** 17-mod stres tensörüyle birlikte Einstein/UST yüksek-eğrilik denklemlerinden çözmek gerekir. Bu rapor Schwarzschild yerine yeni fiziksel metrik icat etmez.
+
+### Fiziksel anlamı ayrılan parametreler
+
+- **Türetilmiş matematiksel sabit:** \(N_b,T_{Om},\xi\) seçilmiş UST tanımları içinde cebirsel olarak hesaplanır.
+- **Referans benchmarkları:** \(m_0^2=\mu^2=1\), \(c_W=0.01\), \(c_R=0.003\), \(\lambda_X=0.1\) fiziksel ölçüm değildir.
+- **Aday/ansatz sonuçları:** \(g_*^{toy}=0.641955\), \(w_0,w_a\) kaynak formüllerinin sayılarıdır, UV/kozmolojik gözlem sonucu değildir.
+- **İptal edilmiş tarihsel modeller:** hızlı Kasa1/Floquet-gölge üç nesil projeksiyonu, tüm ana eyleme geri dahil edilmemiştir.
+
+## 7. Altı maddenin tek kayıtlı bilimsel sonucu
+
+| Madde | Yeniden türetilip hesaplanan | Geçersiz/koşullu çıkarım |
+|:--|:--|:--|
+| 1. İkinci varyasyon | Skaler 17×17 Hessian, iki vites spektrumu, F ve \(Z_E\), spin-2 örnek kutuplar | UST tam fiziksel spektrumu tek 3×3 matrisle verilmiş sayılmaz; \(Z=2.565\) yanlış |
+| 2. Bir-ilmek | 17 skaler \(a_4\), standart madde \(C^2=1.775\), determinant işareti | Graviton \(C^2\) iptali, \(R^2=0.00142\) ve toplam karşı-terim ispatlanmadı |
+| 3. RG | Tek ve üç aile doğru beta katsayıları, 16 hiperyük izi, oyuncak \(g_*\) | \(g_*\) henüz tam çok-kuplajlı UST sabit noktası değil |
+| 4. BRST–CLOP | Tam iç Hilbert evrimi üniter, Q altsektörü indirgemesi değil | Bu hesapta Lee–Wick fiziksel optik teoremi ispatlanmadı |
+| 5. İki-ilmek | Seçilmiş iki-ilmek skaler/portal diyagramları, \(D=4-2V_2\) | Tüm iki-ilmek grafiklerinde \(D=-2\) ve bütün ilmeklerde sonluluk çıkmadı |
+| 6. Kozmoloji | \(w_0,w_a,F_4,S_8\) aritmetiği, Schwarzschild eşitsizliği | \(S_8=0.785\), \(g_{00}=1/17\), gözlemsel kesin uyum yok |
+
+**Araştırmanın kapatılan kısmı**: Bu altı maddede TXT ve ana eylem arasında doğrulanabilen bütün açık sayısal/tensörel ilişkileri aynı program üzerinden çalıştırdık; 44 bağımsız hesap kontrolleri geçti. **Kapatılmamış fiziksel teoremler**: tam ayar-sabitlenmiş kütleçekim bir-ilmek Hessianı, tam çok-kuplajlı RG, CLOP fiziksel Hilbert yapısı, bütün mertebelerde UV sonluluk ve fiziksel üniterlik, Omnium kara delik/kozmolojik gözlem çözümleri. Bunların çözüldüğünü beyan etmek doğru olmaz.
+
+## 8. Yeniden üretim
+
+`python hesapla.py` → `SONUCLAR.json`, `KUADRATIK_SPEKTRUM.csv`, `UV_GRAFIKLER.csv` ve 44 denetim. Program standart NumPy/SciPy ve **dondurulmuş** `master17.py` modülünü kullanır. UST ana eylemi dosyada değişmemiştir. Bütün 6 TXT dosyasının SHA256 özetleri `SONUCLAR.json` içine yazılır. Kaynakta `Note 10`, `[cite: ...]` gibi işaretler bulunur; ancak paylaşılan TXT içinde bağımsız bibliyografik liste bulunmadığından bunlar bağımsız kanıt olarak değerlendirilmemiştir.

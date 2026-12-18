@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "scenarios": 30720,
+    "output_labels": 245760,
+    "separate_not_common": 19688,
+    "scenarios_with_gap": 11288,
+    "partition_checks": 30720,
+    "unitary_checks": 480,
+    "quantum_states": 1440,
+    "coarse_fidelity_advantage": 1440,
+    "phase_checks": 1440,
+    "adjoint_checks": 1440
+  },
+  "by_pair": {
+    "classical / ONL": 1008,
+    "classical / OMNL": 1008,
+    "classical / OONL": 729,
+    "classical / ONNL+": 766,
+    "ONL / OMNL": 3456,
+    "ONL / OONL": 3432,
+    "ONL / ONNL+": 4008,
+    "OMNL / OONL": 2907,
+    "OMNL / ONNL+": 2374,
+    "OONL / ONNL+": 0
+  },
+  "counterexample": {
+    "models": "classical / ONL",
+    "alpha_deg": 29.999999999999996,
+    "epsilon": 0.1,
+    "input_events": [
+      0,
+      3
+    ],
+    "output": 1,
+    "K_witnesses": [
+      3
+    ],
+    "J_witnesses": [
+      0
+    ]
+  },
+  "max_numerical_error": 5.551345141454646e-16,
+  "fidelity_gain_mean": 0.44914004382531325,
+  "fidelity_gain_min": 0.018634873860734924,
+  "fidelity_gain_max": 0.858703587165939,
+  "seed": 20261215,
+  "limitations": "Synthetic eight-event geometry inherited from R04; no hardware execution; coarse vs full event dephasing only, not a competitive optimized circuit baseline."
+}

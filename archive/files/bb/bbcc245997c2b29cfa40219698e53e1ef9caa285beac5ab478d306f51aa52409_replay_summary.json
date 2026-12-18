@@ -1,0 +1,483 @@
+[
+  {
+    "group": "ONL_DENEY1",
+    "script": "experiment.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1",
+    "script": "combined.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "clocks.csv",
+    "identical": true,
+    "original_rows": 4,
+    "replay_rows": 4
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "cosmology.csv",
+    "identical": true,
+    "original_rows": 6,
+    "replay_rows": 6
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "cosmology_profiles.csv",
+    "identical": true,
+    "original_rows": 30,
+    "replay_rows": 30
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "dimension.csv",
+    "identical": true,
+    "original_rows": 30,
+    "replay_rows": 30
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "dual_gear.csv",
+    "identical": true,
+    "original_rows": 20,
+    "replay_rows": 20
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "dynamic_5D.csv",
+    "identical": true,
+    "original_rows": 6,
+    "replay_rows": 6
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "inventory500.csv",
+    "identical": true,
+    "original_rows": 500,
+    "replay_rows": 500
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "quantum_exchange.csv",
+    "identical": true,
+    "original_rows": 8,
+    "replay_rows": 8
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "quantum_trajectories.csv",
+    "identical": true,
+    "original_rows": 168,
+    "replay_rows": 168
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "scalar_GR.csv",
+    "identical": true,
+    "original_rows": 8,
+    "replay_rows": 8
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "semiclassical_finite.csv",
+    "identical": false,
+    "original_rows": 9,
+    "replay_rows": 9
+  },
+  {
+    "group": "ONL_DENEY1",
+    "file": "vacuum_thresholds.csv",
+    "identical": true,
+    "original_rows": 3,
+    "replay_rows": 3
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "script": "compute.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "script": "extended.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "adaptive.csv",
+    "identical": true,
+    "original_rows": 9,
+    "replay_rows": 9
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "alpha_scale.csv",
+    "identical": true,
+    "original_rows": 15,
+    "replay_rows": 15
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "cycle_path.csv",
+    "identical": true,
+    "original_rows": 3001,
+    "replay_rows": 3001
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "dimension.csv",
+    "identical": true,
+    "original_rows": 39,
+    "replay_rows": 39
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "dual_gear.csv",
+    "identical": true,
+    "original_rows": 9,
+    "replay_rows": 9
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "floquet.csv",
+    "identical": true,
+    "original_rows": 243,
+    "replay_rows": 243
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "floquet_refined.csv",
+    "identical": true,
+    "original_rows": 1203,
+    "replay_rows": 1203
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "inventory500.csv",
+    "identical": true,
+    "original_rows": 500,
+    "replay_rows": 500
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "limits.csv",
+    "identical": true,
+    "original_rows": 6,
+    "replay_rows": 6
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "quartic_qft.csv",
+    "identical": true,
+    "original_rows": 81,
+    "replay_rows": 81
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "repeated_cycles.csv",
+    "identical": true,
+    "original_rows": 30,
+    "replay_rows": 30
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "sectors.csv",
+    "identical": true,
+    "original_rows": 9,
+    "replay_rows": 9
+  },
+  {
+    "group": "ONL_DENEY1_R2",
+    "file": "uncertain_sources.csv",
+    "identical": true,
+    "original_rows": 96,
+    "replay_rows": 96
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "script": "test.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "ONL_pole_precision.csv",
+    "identical": true,
+    "original_rows": 8,
+    "replay_rows": 8
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "adaptive_order.csv",
+    "identical": true,
+    "original_rows": 14,
+    "replay_rows": 14
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "auxiliary.csv",
+    "identical": true,
+    "original_rows": 36,
+    "replay_rows": 36
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "conformal_xi.csv",
+    "identical": true,
+    "original_rows": 7,
+    "replay_rows": 7
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "cycle_NEC.csv",
+    "identical": true,
+    "original_rows": 4,
+    "replay_rows": 4
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "poles.csv",
+    "identical": true,
+    "original_rows": 6,
+    "replay_rows": 6
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "propagator_EFT.csv",
+    "identical": true,
+    "original_rows": 6,
+    "replay_rows": 6
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "selfconsistent_GR.csv",
+    "identical": true,
+    "original_rows": 11,
+    "replay_rows": 11
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "spectral_dimension.csv",
+    "identical": true,
+    "original_rows": 30,
+    "replay_rows": 30
+  },
+  {
+    "group": "ONL_DENEY1_R3",
+    "file": "vacuum.csv",
+    "identical": true,
+    "original_rows": 14,
+    "replay_rows": 14
+  },
+  {
+    "group": "ONL_D1_R5",
+    "script": "calculate.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R5",
+    "file": "coupled.csv",
+    "identical": true,
+    "original_rows": 9,
+    "replay_rows": 9
+  },
+  {
+    "group": "ONL_D1_R5",
+    "file": "scales.csv",
+    "identical": true,
+    "original_rows": 5,
+    "replay_rows": 5
+  },
+  {
+    "group": "ONL_D1_R5",
+    "file": "scenarios.csv",
+    "identical": true,
+    "original_rows": 12,
+    "replay_rows": 12
+  },
+  {
+    "group": "ONL_D1_R6",
+    "script": "calc.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R6",
+    "file": "adler.csv",
+    "identical": true,
+    "original_rows": 7,
+    "replay_rows": 7
+  },
+  {
+    "group": "ONL_D1_R6",
+    "file": "clock.csv",
+    "identical": true,
+    "original_rows": 4,
+    "replay_rows": 4
+  },
+  {
+    "group": "ONL_D1_R6",
+    "file": "coupled.csv",
+    "identical": true,
+    "original_rows": 20,
+    "replay_rows": 20
+  },
+  {
+    "group": "ONL_D1_R6",
+    "file": "phase.csv",
+    "identical": true,
+    "original_rows": 11,
+    "replay_rows": 11
+  },
+  {
+    "group": "ONL_D1_R7",
+    "script": "calc.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R7",
+    "script": "check.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R7",
+    "file": "endpoint_check.csv",
+    "identical": true,
+    "original_rows": 24,
+    "replay_rows": 24
+  },
+  {
+    "group": "ONL_D1_R7",
+    "file": "results.csv",
+    "identical": true,
+    "original_rows": 12,
+    "replay_rows": 12
+  },
+  {
+    "group": "ONL_D1_R9",
+    "script": "test.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R9",
+    "file": "auxiliary_mass.csv",
+    "identical": true,
+    "original_rows": 324,
+    "replay_rows": 324
+  },
+  {
+    "group": "ONL_D1_R9",
+    "file": "collision.csv",
+    "identical": true,
+    "original_rows": 24,
+    "replay_rows": 24
+  },
+  {
+    "group": "ONL_D1_R9",
+    "file": "graviton.csv",
+    "identical": true,
+    "original_rows": 27,
+    "replay_rows": 27
+  },
+  {
+    "group": "ONL_D1_R10",
+    "script": "test.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_D1_R10",
+    "file": "barrier.csv",
+    "identical": true,
+    "original_rows": 21,
+    "replay_rows": 21
+  },
+  {
+    "group": "ONL_D1_R10",
+    "file": "loop.csv",
+    "identical": true,
+    "original_rows": 36,
+    "replay_rows": 36
+  },
+  {
+    "group": "ONL_D1_R10",
+    "file": "matching.csv",
+    "identical": true,
+    "original_rows": 16,
+    "replay_rows": 16
+  },
+  {
+    "group": "ONL_D1_R10",
+    "file": "three_level.csv",
+    "identical": true,
+    "original_rows": 9,
+    "replay_rows": 9
+  },
+  {
+    "group": "ONL_D1_R10",
+    "file": "trace.csv",
+    "identical": true,
+    "original_rows": 7,
+    "replay_rows": 7
+  },
+  {
+    "group": "ONL_DENEY1/math100",
+    "script": "check.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1/math100",
+    "file": "results.csv",
+    "identical": true,
+    "original_rows": 100,
+    "replay_rows": 100
+  },
+  {
+    "group": "ONL_DENEY1/gr200",
+    "script": "compute.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1/gr200",
+    "script": "audit.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1/gr200",
+    "file": "GR200.csv",
+    "identical": true,
+    "original_rows": 200,
+    "replay_rows": 200
+  },
+  {
+    "group": "ONL_DENEY1/gr200",
+    "file": "math100_GR_map.csv",
+    "identical": true,
+    "original_rows": 100,
+    "replay_rows": 100
+  },
+  {
+    "group": "ONL_DENEY1/gr200",
+    "file": "speed.csv",
+    "identical": true,
+    "original_rows": 12,
+    "replay_rows": 12
+  },
+  {
+    "group": "ONL_DENEY1/qft200",
+    "script": "calculate.py",
+    "exit": 0
+  },
+  {
+    "group": "ONL_DENEY1/qft200",
+    "file": "QFT200.csv",
+    "identical": true,
+    "original_rows": 200,
+    "replay_rows": 200
+  },
+  {
+    "group": "ONL_DENEY1/qft200",
+    "file": "math100_QFT_map.csv",
+    "identical": true,
+    "original_rows": 100,
+    "replay_rows": 100
+  }
+]

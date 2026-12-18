@@ -1,0 +1,5 @@
+audit 161 Counter({'SAT': 146, 'UNSAT': 12, 'UNKNOWN_CAP': 3}) witness Counter({'True': 146, '': 15}) counts Counter({'True': 158, '': 3}) decision Counter({'True': 158, '': 3}) coherence 44 44
+(0, 1) [[ 1.+0.j -1.-1.j]
+ [-1.+1.j  3.+0.j]]
+(1, 0) [[1.+0.j 1.+1.j]
+ [1.-1.j 3.+0.j]]

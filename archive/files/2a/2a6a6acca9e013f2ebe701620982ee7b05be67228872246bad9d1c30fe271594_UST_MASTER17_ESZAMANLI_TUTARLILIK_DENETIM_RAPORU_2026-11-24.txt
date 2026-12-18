@@ -1,0 +1,136 @@
+# UST-MASTER-17 — 17 tabanlı eşzamanlı kuantum uzay-zaman tutarlılık denetimi
+
+**Tarih:** 24 Kasım 2026  
+**Amaç:** ONL/Kaynak Sayı, 0. Element, 17'li grid, Q↔Omnium↔C, 90°/360° döngüler, doğrusal ve doğrusal olmayan faz, Kasa 1–4 ve klasik Lorentzian alan–geometri eyleminin **aynı fiziksel model içinde** tutarlılığını test etmek. 17, UST kurucu postulatı olarak korunur. Dışarıdan yeni boyutsuz kuplaj uydurulmaz. Seçilmiş Fourier kanalları ve daha önce tanımlanmış kontrol kapıları yine **model seçimidir**, 17 postulatından ispat edilmiş zorunluluk değildir.
+
+## 1. Kullanılan UST girdileri
+
+- \(N_b=(3-\sqrt3)/2-\alpha/17=0.6335453401820732\), \(C_{cb}=1-N_b=0.3664546598179268\), \(\Delta=2N_b-1=0.2670906803641464\).
+- \(T_{Om}=e^{-2\pi N_bC_{cb}}=0.2325291346755397\), \(\kappa_{1,2}=\pi N_b,2\pi N_b\).
+- \(\tau_1=t_P/T_{Om}=2.31852538\times10^{-43}\rm s\); \(\tau_2=0.6\rm s\). \(\tau_2/\tau_1=2.587851767973603\times10^{42}\).
+- Kasa 4: \(F_4=1+N_bC_{cb}^2\), \(A_4=\sqrt{1+2N_bC_{cb}^2}\); aynı lapse değildir.
+- 17 halka Laplasyeni: \(L=2I-S-S^\dagger\), \(|O\rangle=17^{-1/2}\sum_j|j\rangle\); \(\ker L=\operatorname{span}(|O\rangle)\), rütbe 16.
+- Aktif modal tercih: \(q_j=\sqrt{2/17}\cos(2\pi j/17)\), \(c_j=\sqrt{2/17}\cos(4\pi j/17)\).
+- \(W(\delta)=C_{cb}(e^{i\delta}|Q\rangle\langle O|+\mathrm{h.c.})+N_b(|C\rangle\langle O|+\mathrm{h.c.})\).
+- Boyutsuz \(H_{17}(\delta)= (N_b/T_{Om})L+\kappa_j W(\delta)\); burada fiziksel zaman ölçeği seçildikten sonra fiziksel enerji \(\hbar H_{17}/\tau\) olur.
+- Q–C dairesel faz: \(\delta'=v(\delta)=A-B\sin\delta\), \(A=\pi\Delta\), \(B=2T_{Om}\). Primenin birimi seçilen UST tıkıdır.
+
+## 2. Kesin 90° ve 360°: 17 boyutlu **tam** dönüş operatörü
+
+Sadece düğüm permütasyonları arasında tam 90° yoktur, ancak 17 Fourier modu üzerinde şu kesirli dönüşüm vardır:
+
+\[
+R(\varphi)=F_{17}\,\mathrm{diag}(e^{-ik\varphi})F_{17}^\dagger,\quad k=-8,\ldots,8.
+\]
+
+Sayısal doğrulama: \(\|R(\pi/2)^4-I\|_F=1.79\times10^{-14}\), \(\|R(\pi/2)^\dagger R(\pi/2)-I\|_F=1.12\times10^{-14}\), \(R(2\pi/17)=S\) hatası \(7.45\times10^{-15}\). Böylece **tam 90° üniter işlem mümkündür** ama düğümler arasında basit bir permütasyon değildir.
+
+Q,C,O durumlarında:
+
+\[
+R(\pi/2)|Q\rangle=|\sin\theta\rangle,\quad
+R(\pi/2)|C\rangle=-|C\rangle,\quad
+R(\pi/2)|O\rangle=|O\rangle.
+\]
+
+Bir Q durumunun 90° döndürülmesinden sonra önceki \(\{Q,O,C\}\) altuzayında bulunma olasılığı **0**; dolayısıyla dışarıda kalma **1**. 17 boyutlu evrim bu nedenle gerekli. Eğer 90° yalnızca iç kontrol-kapısı fazıysa, tam mekânsal açı dönüşümüyle aynı nesne değildir.
+
+## 3. Simetri testi: mevcut W ile eksiksiz 17-düğüm dönme simetrisi bir arada korunmuyor
+
+\(W\) etkileşiminde \(\|[S,W]\|_F=0.6747585049\), \(\|[R(\pi/2),W]\|_F=1.9360252207\). Tam çeviri simetrisi isteyen bölümün grup ortalaması:
+
+\[
+\overline W=\frac1{17}\sum_{r=0}^{16}S^rWS^{-r}=0.
+\]
+
+Sayısal artık \(2.13\times10^{-16}\); orijinal \(\|W\|_F=1.0350543133\). Tam 90° simetriye göre dörtlü grup ortalaması da \(\approx8.20\times10^{-16}\). **Sonuç:** Tam halka dönme simetrisini toplam Hamiltonyende korurken seçilmiş sıfır-momentum Omnium'un k=1 ve k=2 modlarına doğrusal sıçrama kuplajı olması mümkün değildir. Mevcut Q/C kuplajı, seçilmiş dinamik durumda iç halka simetrisinin kırılması veya simetrinin farklı anlamda kullanılmasıyla koşullu olarak tutarlı olabilir.
+
+## 4. Eşzamanlı doğrusal/doğrusal olmayan dinamikte kanonik enerji kapanışı
+
+Yalnızca zaman bağımlı kuantum Hamiltonyeninde norm korunur fakat kuantum alt sisteminin enerjisi değişir. Bütün kaynak/kontrol işini aynı sistemde tutmak için **yeni sayısal katsayı girmeden** mevcut faza eşlenik momentum \(p_\delta\) ve dört-faz kontrol saatine eşlenik \(p_\vartheta\) kullanılarak sonlu boyutlu bir kanonik model kuruldu:
+
+\[
+\mathcal E=\langle\psi|H_{17}(\delta)+G_4(\vartheta)|\psi\rangle
++p_\delta(A-B\sin\delta)+2\pi p_\vartheta,\qquad \vartheta'=2\pi.
+\]
+
+Kanonik denklemler:
+
+\[
+i\psi'=(H_{17}(\delta)+G_4(\vartheta))\psi,\quad
+\delta'=v(\delta),\quad
+p_\delta'=-\langle\partial_\delta H_{17}\rangle-p_\delta v'(\delta),\quad
+p_\vartheta'=-\langle\partial_\vartheta G_4\rangle.
+\]
+
+Önceden seçilen parça-sabit NEFİ–RA–GÖK–Nİ kontrolü için kapı değişimlerinde \(\Delta p_\vartheta=-\langle\Delta G_4\rangle/(2\pi)\). Burada fizikte yeni bir kuvvet parametresi eklenmiyor, **açık sistemin iş bilançosu kanonik kaynak momentumuna aktarılıyor**.
+
+Bütün düzenli zaman aralıklarında \(d\mathcal E/du=0\) tamdır; ani kapılarda da kaynak momentumuna karşılık gelen sıçrama yapıldığında aynıdır.
+
+| Mikro dinamik, Kasa 2 kalibrasyonu | Son \(P_Q\) | Son \(P_O\) | Son \(P_C\) | En yüksek enerji-bilanço artığı |
+|---|---:|---:|---:|---:|
+| Vites 1, kapısız | 0.64067555 | 0.22517697 | 0.13414748 | 1.47×10⁻¹² |
+| Vites 1, dört-faz kapılı | 0.55522942 | 0.03935562 | 0.40541496 | 5.58×10⁻¹² |
+| Vites 2, kapısız | 0.32324594 | 0.01662702 | 0.66012704 | 3.24×10⁻¹² |
+| Vites 2, dört-faz kapılı | 0.02883600 | 0.50842289 | 0.46274111 | 1.72×10⁻¹¹ |
+
+Vites 1 kapılı hesapta \(\mathcal E_{baş}=0.367970271\). Sonda kuantum enerji \(0.7313828289\), faz saat enerji \(-0.2708559307\), kapı saati enerjisi \(-0.0925566268\); toplam \(0.3679702714\). Vites 2 kapılı hesapta aynı başlangıç enerji, sonda kuantum \(-2.3251461949\), faz \(-0.1116198527\), kapı kontrolü \(+2.8047363189\); toplam aynı başlangıç enerji.
+
+**Önemli sınır:** Bu, kuantum–klasik hibrit saat/kontrol dinamiğinin enerji kapanışıdır, bir kuantum Einstein çözümü değildir. Saat Hamiltonyeni \(p_\delta v(\delta)\) her iki işareti de alabildiğinden alttan sınırlı bir fiziksel vakum enerjisi sağlamaz. Saat ve kontrol enerjisinin gerçek Lorentzian stres tensörü mevcut eylemden hâlâ türetilmelidir.
+
+## 5. Mekânsal 90° işlemler gerçekten uygulanırsa: 17 boyutlu sınama
+
+Dört eşit 0.15 s makro aralıkta tam \(R(\pi/2)\) uygulandı; her kapı arasında **17 boyutlu** \(H_{17}(\delta(u))\) ve nonlinear faz evrimini sürdürdük. Bu, eski iç-gate G4 protokolü **ile aynı deney değildir**, dolayısıyla ikisi karıştırılmamalıdır.
+
+| Dört 90° açısal dönüş sonrası | Q | O | C | Diğer 14 mod |
+|---|---:|---:|---:|---:|
+| Vites 1 | 0.99025419 | 0.00797497 | 0.00019459 | 0.00157625 |
+| Vites 2 | 0.95673022 | 0.02003172 | 0.00203789 | 0.02120017 |
+
+İlk 90° kapıdan **hemen sonra** diğer modlar Vites 1'de yaklaşık %96.76, Vites 2'de %87.77 olasılık taşır. Bu, bütün 17 iç modun hesapta tutulmasının önemini açıkça gösterir. Dört işlem bitiminde Q olasılığı yeniden yüksek olabilir ama bu durum iç-gate kapısız evrimin sonucu değildir. Kapılardaki işin bir kontrol kaynağı bulunmalıdır.
+
+## 6. Yeni 360° örüntüsü: Spektrum sabit, Berry fazı değişiyor
+
+\(D(\delta)=e^{i\delta P_Q}\) için \(H_{17}(\delta)=D(\delta)H_{17}(0)D^\dagger(\delta)\), dolayısıyla özdeğerler bütün \(\delta\) için aynıdır. Ancak ayrık etkin üçlü spektral sektörün normalize özdurumları bir tam 360° **adyabatik** çevrimde:
+
+\[
+\gamma_n=i\oint \langle n(\delta)|\partial_\delta n(\delta)\rangle\,d\delta
+=-2\pi\langle n(0)|P_Q|n(0)\rangle.
+\]
+
+| Vites | \(\gamma_1\) | \(\gamma_2\) | \(\gamma_3\) |
+|---|---:|---:|---:|
+| 1 | −63.8171° | −280.7302° | −15.4527° |
+| 2 | −57.8396° | −273.3219° | −28.8386° |
+
+Her viteste toplam −360°'dir; bu sonuç \(\sum_n\langle n|P_Q|n\rangle=\operatorname{Tr}P_Q=1\) özdeşliğinden çıkar. Bu, seçilmiş UST modelinde **faz kapanışı için yeni, kontrol edilebilir bir geometrik faz örüntüsüdür**. Adyabatiklik, belirli boşluklu spektral sektörde Kasa 1–2 ölçek ayrımı altında koşullu olarak mümkündür. Bu fazlar ne üç fermiyon nesli ne de fiziksel graviton S-matrisi kanıtıdır.
+
+## 7. Kasa 1–4 ve Lorentzian kütleçekim kısıtları
+
+- Kasa 1 \(\tau_1\) ile Kasa 2 \(0.6\,\rm s\) arasında yaklaşık \(2.588\times10^{42}\) zaman oranı var. Bir makro kontrol kapısının Planck ölçekli modlara rezonanslı etki yaptığını varsayamayız.
+- Kasa 4'ün \(0.6A_4\) ve \(0.6F_4\) saatleri yaklaşık \(0.0020043\,\rm s\) farklıdır; aynı fiziksel lapse değildir.
+- Önceden tanımlı iki-türevli \(F(\Phi)=\bar M_P^2-\xi\Phi^2\), \(\xi=8/51\) etkin eylemi için \(\Phi_0=\bar M_P\sqrt{N_b}\) noktasında \(F/\bar M_P^2=0.90062034>0\); örnek tensör kinetik işareti pozitif.
+- Klasik ADM hiperyüzey-deformasyon cebiri düzenli genel-kovaryant eylemde beklenir; fakat tam \(\hat H[N]\), \(\hat D[\vec N]\), ortak operatör tanım kümesi, kuantum düzenleme ve \(\mathcal A[N,M]\) hesaplanmış değildir. 17×17 norm korunumu bu hesabın yerine geçmez.
+- \(1/[p^2(1+p^2/M^2)] = 1/p^2-1/(p^2+M^2)\) yüksek-türev yayıcısında ikinci kalıntı negatiftir. Önceki Lee–Wick kütlesi \(M\approx30.5787E_P\), dış kafes kesmesi \(\Lambda\approx1.9903E_P\) olduğundan pole/kesme oranı \(\approx15.3636\). Fiziksel yansıma pozitifliği ve graviton üniterliği bu hesapta sağlandığı gösterilmemiştir.
+
+## 8. Bilimsel karar
+
+**Bu verilere dayanarak aynı anda hesaplanabilen iç tutarlı alt yapı vardır:**
+
+1. \(17=16+1\) uniform Omnium sıfır-mod ayrışımı.
+2. 17×17 Hermisyen, fazla sürülen zaman-sıralı kuantum dinamiği; norm korunumu.
+3. Doğrusal olmayan dairesel fazın pozitif ölçülü Koopman/kanonik saat dinamiği.
+4. Kanonik kaynak ve kontrol momentumlarıyla **sonlu modelin enerji bilançosunun kapanması**.
+5. Tam 90° ve 360° üniter dönüş operatörleri; üçlü truncation'ın 90° döndürme altında kapanmadığının hesabı.
+6. 360° Berry fazları, UST katsayılarından belirlenmiş bir spektral örüntü.
+7. Önceden seçilmiş iki-türevli Lorentzian eylemin klasik alan–geometri geri etkisi.
+
+**Tam kuantum uzay-zaman teoremi henüz elde edilmiş değildir**, çünkü (i) tüm 17'li dönüş simetrisi ile doğrudan Q/C hopping aynı anda korunamıyor; (ii) döngüsel saat ve dört kapının uzay-zamanın tam kovaryant eylemindeki enerji-momentum katkıları tanımlanmış değil; (iii) tam kuantum ADM kısıt cebiri ve fiziksel iç çarpım çözümü yok; (iv) yüksek türevli gravitonun fiziksel üniter S-matrisi ispatlanmamış.
+
+**Ana zincirde sonraki tek işlem:** Yeni sayısal katsayı icat etmek yerine, bu özel 17×17 zaman-sıralı Hamiltonyen ile önceden seçilmiş \(S_{UST}[g,X,\theta]\) eyleminin ikinci varyasyonunun **aynı fiziksel zaman ve aynı uzaysal mod bazında eşleşmesini**, öncelikle enerji ve momentum kısıtlarının korunması açısından denetlemek. Bu eşleme UST'nin GR+QFT kurucu iddiasının belirleyici testidir.
+
+## Yeniden üretilebilirlik
+
+- `UST_MASTER17_TUTARLILIK_V1.py`: Python/NumPy/SciPy; 17'li dönüş, komütatör, Berry fazları, doğrusal olmayan kanonik saat/kontrol enerji bütçesi, tam açısal dört kapı deneyleri.
+- `UST_MASTER17_ESZAMANLI_TUTARLILIK_YENI_HESAPLAR_2026-11-24.json`: bütün sayısal çıktılar ve ayrıntılı zaman örnekleri.
+- Önceki modelin girdi denklemleri: `UST_MASTER17_ESZAMANLI_ORTAK_EVRIM_TEKNIK_RAPORU_2026-11-24.md`, `UST_MASTER17_0_ELEMENT_HERYERDE_GRQFT_LORENTZ_UNITERLIK_2026-11-24.md`, `ust_master17_eszamanli_evrim_2026_11_24.py`.

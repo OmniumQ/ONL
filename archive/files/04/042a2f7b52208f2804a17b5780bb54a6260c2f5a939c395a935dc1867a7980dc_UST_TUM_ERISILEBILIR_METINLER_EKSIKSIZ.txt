@@ -1,0 +1,1000 @@
+# BÜTÜNSEL KAYNAK TEORİSİ (UST) — TAM KÜLLİYAT VE TARİHSEL KAYNAK ARŞİVİ
+
+**Sürüm:** UST-EXHAUSTIVE-ACCESSIBLE-ARCHIVE-2026-11-27
+**Kapsam:** Erişilebilir bütün yerel dosyalar + kişisel dosya arşivinden okunabilen eski TXT ve PDF kaynakları.
+**Metinsel ekler:** Bütün erişilebilir MD/TXT/PY/JSON/CSV ve PDF metin çıkarımları, aynı kaynak sırasıyla.
+**Özgünlük:** ORIJINAL klasöründeki dosyalar baytları değiştirilmeden kopyalanmıştır.
+
+---
+
+## 1. BELGE KAPSAMI VE TAMLIK SINIRI
+
+Bu külliyat, 27 Kasım 2026 itibarıyla bu çalışma ortamında doğrudan açılabilen kaynakların her birini özgün dosya olarak saklar. Metin tabanlı TXT, Markdown, Python, JSON ve CSV dosyaları ayrı eklerde satır sırasıyla tekrar basılmıştır. PDF dosyalarının orijinalleri değiştirilmeden muhafaza edilmiş ve metin katmanları ayrıca çıkarılmıştır. ZIP paketleri orijinal baytlarıyla korunmuştur. Bu kaynaklar arasında mükerrer sürümler, birbirleriyle çelişen hesap iddiaları ve iptal edilen fikirler de bulunur; hiçbir dosya bu nedenle silinmemiştir.
+
+ÖNEMLİ KAPSAM SINIRI: Sohbet uygulamasının tarihsel konuşma arşivindeki bütün mesajlar, bu çalışma ortamında sözcüğü sözcüğüne tam transkript olarak sağlanmamıştır. Bu nedenle külliyat, erişilemeyen mesajların eksiksiz dökümü olarak sunulamaz. Kullanıcının bu konuşmadaki açık kararları ve erişilebilen eski yapıştırma dosyaları ana kuruluşun bağlamını verir. PDF metin çıkarımı sayfa geometrisini, matematik dizgisini ve resimleri bire bir yeniden üretmez; özgün PDF dosyası bunun için muhafaza edilir.
+
+Kullanım ilkesi: Eklerde özgün kaynakların ifadeleri düzeltilmez. Ana sentezde aynı simgenin değişen tanımları, koşullu iddialar ve matematiksel tutarlılık notları izlenir. İptal edilmiş çalışma da tarihsel kaynak olarak korunur ama etkin MASTER17 postülatı sayılmaz.
+
+---
+
+## 2. UST HİYERARŞİSİ VE 17 POSTÜLAT
+
+U∞ → Ω₀ → ONL → Q₁₆ ⊕ O₁ → F₁₇ → M₁₇ → HΩ → Δ → T_Om → ΦΩ → GR + QFT → (w₀, wₐ, S₈) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle
+
+17 UST'nin kurucu postülatıdır; otomatik olarak 17 fiziksel uzay-zaman koordinatı veya 17 bağımsız parçacık anlamına gelmez. 17 postülatın tam kaynak metni erişilebilir kurucu belgelere bırakılmıştır: postülatları yeni ifadelerle uydurup yeniden numaralandırmıyoruz.
+
+---
+
+## 3. ONTOLOJİ: SOURCE NUMBER, U∞, Ω₀, ONL
+
+ONL = R⁻ ∪ {−0} ∪ {Ω₀} ∪ {+0} ∪ R⁺. Burada yönlü sıfırlar ayrı etiketli ontolojik elemanlardır; standart reel sayı sistemi içindeki +0 ve -0 ile bire bir özdeş oldukları varsayılmaz. Source Number ile U∞ arasında otomatik eşitlik kurulmamalıdır. Ω₀ Omnium/0. Element olup iç uniform vektör |O⟩ ve 4D etkin skaler ΦΩ birbirinden ayrılır. Q ve C çift yönlü kuantum/kanal ayrımlarının rolleridir. S=0 ilkesi kaynakların korunum isteğidir; bunu doğrudan tüm karışık durumların von Neumann entropisinin sıfır olduğu teoremine dönüştürmek doğru değildir.
+
+---
+
+## 4. 4D + 17 İÇ MOD: SPEKTRAL ÇEKİRDEK
+
+M₄ dört boyutlu Lorentzian manifold; F₁₇ 17 bileşenli iç durum alanıdır. L₁₇=2I−S−S†, o=(1,…,1)/√17, λk=4sin²(πk/17); rank(L₁₇)=16, ker(L₁₇)=span{o}. Q₁₆⊕O₁ ayrımı iç alan ayrımıdır. N_b=(3−√3)/2−α/17; C_cb=1−N_b; T_Om=exp(−2π N_b C_cb). qδ(j)=√(2/17)cos(2πj/17−δ); cδ(j)=√(2/17)cos(4πj/17−2δ). Wδ=C_cb(|qδ⟩⟨o|+h.c.)+N_b(|cδ⟩⟨o|+h.c.). B₁₇(χ,δ)=(N_b/T_Om)L₁₇+πN_b(1+χ)Wδ. M₁₇²=m₀² I+μ²B₁₇². İki vites χ=0 ve χ=1 ideal konumlar olarak tanımlıdır; χ aradaki dinamik geçiş alanıdır. L₁₇ o=0 iken Wδ o≠0 olabilir: o, tam B₁₇ operatörünün zorunlu çekirdek vektörü değildir.
+
+---
+
+## 5. Q↔OMNIUM↔C, İKİ VİTES VE HARMONİKLER
+
+Tüm modlar aynı anda etkileşir; iptal edilen Kasa1 gölge/Floquet üç fermiyon ailesi mekanizması kullanılmaz. 360°/90° faz şartları, altın oran φ=(1+√5)/2, asal örüntüler, iki vitesin sayısal frekansları ve dinamik δ,θ alanları eski çalışmaların tümünde eklerde özgün biçimde muhafaza edilir. V_lock=Λ_lock⁴[1−cos(17δ−4θ)] harmonik faz kilitleme terimidir. δ fazı yalnız önceden verilmiş sürüş olarak ele alındığında hesaplanan olasılıklar, tam geri-etkili alan çözümlerinin yerine konulmaz. Dinamik bir χ için tüm sürüşler ortak V(X,H,δ,θ,χ) potansiyelinden türetilmelidir.
+
+---
+
+## 6. MASTER17 TEK KOVARYANT EYLEM
+
+S_UST=∫d⁴x√(−g){½F(ΦΩ)R−ρΛ−½(∇X)²−½Σ_{a=δ,θ,χ} f_a²(∇a)²−V_UST+L_SM^(kin+gauge+Yukawa)+c_W C²+c_R R²+c_Ric R_{μν}R^{μν}+L_{d>4}}. F(ΦΩ)=M̄_P²−ξΦΩ²; ξ=8/51; ΦΩ=oᵀX. V_UST=½ Xᵀ(m₀²I+μ²B₁₇²)X+(λ_X/4)Σ_j X_j⁴+λ_{HΩ}(H†H)ΦΩ²+V_SM(H)+λχ χ²(1−χ)²+Λ_lock⁴[1−cos(17δ−4θ)]. UST'nin geçerli referansı olarak kaynak dosya UST_MASTER17_REFERANS_2026_11_27/REFERENCE.md korunmuştur; eski varyant eylemler tarihsel eklerdedir. Bütün fiziksel kütle, karışım, QFT determinantı ve geometri hesabı bu eylemle izlenir.
+
+---
+
+## 7. ALAN DENKLEMLERİ, VAKUM VE İKİNCİ VARYASYON
+
+□_g X_j − ∂V/∂X_j − ξRΦΩ o_j=0; f_a²□_g a − ∂V/∂a=0 (a=δ,θ,χ). F G_{μν}=T^{UST+SM}_{μν}−ρΛ g_{μν}+∇_μ∇_νF−g_{μν}□F+T^{higher}_{μν}. Homojen durağan vakum için türevler sıfırken V'nin X,χ,δ,θ ve Higgs'e göre tam gradyanlarıyla Einstein kısıtının birlikte sıfırlanması gerekir. Tam kuadratik K_AB=δ²S/δΨ_AδΨ_B|background; etkileşimler δ³S ve δ⁴S ile tanımlanır. En küçük modların genel karışımı, sadece B₁₇'nin çekirdeğine bakılarak belirlenemez.
+
+---
+
+## 8. KUANTUM HİLBERT, FOCK, SPIN(10)
+
+H_total=H₁₇⊗F_QFT iç durum ve çok parçacıklı Fock uzayını ayırır. Spin(10) kompleks kiral 16 temsilindeki Weyl fermiyon ailesi, 17 gerçek skaler halka modunun kendisi değildir. BRST fiziksel uzayı ker(Q_BRST)/im(Q_BRST) ve pozitif norm koşuluyla denetlenir. Lee–Wick yüksek türevli spin-2 kutbu ile Faddeev–Popov ayar hayaletleri ayrı mekanizmalardır. Q/C ayrımında yalnız Q altuzayına indirgenen evrim Q→C geçişi varsa üniter olmak zorunda değildir; Q+C toplamının norm korunumu ayrıca değerlendirilir.
+
+---
+
+## 9. FEHSBACH, SPEKTRAL YOĞUNLUK VE BOZUNMA
+
+ΣΩ(E)=H_{ΩR}(E−H_RR+i0)⁻¹H_{RΩ}; ΓΩ(E)=−2 ImΣΩ^R(E) normalizasyonuna ve kullanılan rezolvente bağlıdır. Ayrık 17 iç mod, 4D sürekli momentumlu QFT son durumlarına bağlanabilir. Serbest skaler C modu için birim hacim başına ρ_C(E)=E√(E²−m_C²)/(2π²) Θ(E−m_C). Genel fiziksel genişlik Γ=Σ_f (1/(2M))∫dΦ_f |M_{Ω→f}|²; önerilen Γ_C=M T_Om özdeşliği, matris elemanı ve spektral yoğunlukla türetilmediği sürece ayrıca model varsayımıdır. λ_X ΣX_j⁴/4 için skaler tepe g_{abb}=6λ_XΣ_j X_{0j}u_{ja}u_{jb}² ve özdeş skaler bozunması Γ(a→bb)=|g_{abb}|²/(32πM_a)√(1−4m_b²/M_a²).
+
+---
+
+## 10. UV, RG, EINSTEIN VE DÖNGÜ HESAPLARI
+
+Spin-2 test yayıcısında D(p)∝1/p²−1/(p²+M_O²) işaretli kalıntıdan ötürü optik teoremin tamamı otomatik çıkmaz. D=4L−4I+Σ_vd_v genel güç sayımıdır; dört-türevli tüm köşeler için D=4; kendiliğinden tüm-ilmek sonluluk sonucu çıkmaz. Bir-ilmek Γ^(1)=(i/2)STr lnK doğru başlangıçtır; determinantta eksi kalıntı ikinci log determinantını otomatik eksiltmez. Beta fonksiyonunun örnek ansatz β_g=2g−Bg² ve g_*=2/B, B≃3.11548 verirse g_*=0.64195 olur; tam UST beta katsayıları için bağımsız türetim statüsü kaynaklara göre ayrılmalıdır. 17 skaler için ilgili C² katsayısı 17/120, E₄ katsayısı −17/360 olarak örnek hesaplarda geçer. Karşı-terimler ve norm reçeteleri bütün sürümlerde aynı değildir; tarihsel farklılıklar silinmedi.
+
+---
+
+## 11. DÖRT KASA, KOZMOLOJİ, CMB
+
+Kasa1 mikro/parçacık zamanı; Kasa2 sezyum/laboratuvar; Kasa3 kozmik/FLRW; Kasa4 toplam/Z-rapor. F4=1+Nb Ccb²≈1.08507818. H0^candidate=67.4×F4≈73.13 km s−1 Mpc−1 aritmetik eşleme; gerçek gözlemsel H0 dinamik saat-metrik-ışık yayılımı ve Friedmann çözümünden hesaplanmalıdır. CPL w(a)=w0+wa(1−a), S8, CMB ve ΩΛ eşlemeleri eski modellerde ayrı açıklanmaktadır; eklerde bütün varyantları korunur. 17^−100 mekanizması vakum enerjisi için önerilmiş bir basamak modeli olup Seeley–DeWitt a₂ teriminden doğrudan zorunlu iterasyon teoremi değildir.
+
+---
+
+## 12. KARA DELİK, BİLGİ VE KOZMİK DÖNGÜ
+
+Kanal C hafıza ve bilgi korunumu yorumları; Schwarzschild/FLRW iç geometri, seçilmiş omnium yarıçapı r_Om=r_s/17, Hawking ve Page eğrisi, 4 Kasa kozmik takvim ve yeni çevrim kaynakları tarihsel eklere aynen alınmıştır. r_s/17 bir UST ölçek önerisidir; eğrilik tensörü ve düzenlilik koşulları ek çözüm olmadan bir ispat sayılmaz. S=0 postülatı, iz korunumu, tam üniter evrim ve sıfır makroskopik entropinin birbirinden ayrı nicelikler olduğunu koruyacak biçimde yorumlanır.
+
+---
+
+## 13. TARİHSEL VARYANTLAR, İPTAL EDİLEN MODELLER
+
+Arşivde 25 iç mod ve 25/φ/Higgs çalışması, 4D+17D karşılaştırmaları, KO6/102D yardımcı spektral model, ONL/Riemann/Weil/asal/ikiz asal operatörleri, selektif operatör, mikro rezervuar türetimleri, sonsuz+1 kanal kıyasları, dört Kasa modelleri, gürültü/kuantum bilgisayar uygulamaları ve bütün karşı-teori audit dosyaları korunmuştur. Sonsuz+1 aktif UST postülatı değildir; sonsuz Fock çok-parçacık uzayı ile karıştırılmaz. Kasa1-Kasa2 zaman gölgesi/17 Floquet hücresi/üç nesil hipotezi iptal edilmiş tarihsel nottur. Geçmişte iddia edilen güçlü ispat sonuçları arşivden çıkarılmaz; ana referansa geçişte hesap öncülleriyle birlikte sınıflandırılır.
+
+---
+
+## 14. KAYNAK VE HESAP DOĞRULAMA PRENSİBİ
+
+Her özgün dosya SHA-256 özetiyle listelenir; ZIP kaynakları aynen korunur, PDF'ler orijinal ve metin çıkarımıyla birlikte saklanır. TXT, Markdown, Python, CSV ve JSON metinleri harf harf özdeş arşiv baytları şeklinde ORIJINAL klasöründe tutulur; bu külliyattaki metin eklerinde karakter kodlaması çözülmüş metin bir daha gösterilir. Tüm yazar/yardımcı tarafından yazılmış kodların mevcut olması, her sonucun yeniden üretildiği anlamına gelmez. İndeksler ayrı saklanır. Yeni bilimsel sonuç üretmek yerine kayıtların tamamı şeffaf biçimde korunur.
+
+---
+
+# KAYNAK DİZİNİ
+
+Toplam kaynak dosyası: **321**. PDF metin çıkarımı dahil metin kaydı: **268**. Matematik blok indeksi: **917**.
+
+| No | Özgün yol | Boyut | SHA-256 |
+|---:|---|---:|---|
+| 1 | `GUHCT_UST_434_SAYFA_DENETIM.zip` | 95932 | `926d74785a93f632c080a0d49ecad3997eb6fb9727812bf041161d360336af02` |
+| 2 | `GUHCT_UST_434_SAYFA_DENETIM/GUHCT_434_SAYFA_AYRINTILI_DENETIM.md` | 148738 | `397a7d46e1309bd077fd9b7cab6e0e91b9efe1b743be65cbb69b3cefd12ab83f` |
+| 3 | `paper_page12.png` | 123176 | `6070d14d96a331b5d2a9fbf2a65f00b8da2caa7b3752dbe227b05b5083b0b614` |
+| 4 | `user-1Vf8K8t4gmZjPTo7hArh9SYb/83ddadf7467348feb36176de690734bc/mnt/data/GUHCT_UST_434_SAYFA_DENETIM/inceleme_sayfa_356.png` | 138738 | `11e03b1349dadf63f55f4cb206d8669890585c12e6e4710ba17b3e02606c738b` |
+| 5 | `UST17_ESZAMANLI_4MEKANIZMA_2026.zip` | 7170 | `fd73d6751a7437d57ca3f7b5d25e15b703836fc668d5ce0ce544c7a94f84b1e4` |
+| 6 | `UST17_ESZAMANLI_4MEKANIZMA_2026/hesapla.py` | 2701 | `9c45ee76a6e83ef2178b5ccc6f2f9f3b50c38dc8599e79d55760d9ece2458a36` |
+| 7 | `UST17_ESZAMANLI_4MEKANIZMA_2026/SONUCLAR.json` | 3718 | `6b53a882a1af31a954b13fb81cf247e92a1452c111deb54422c4c8d9379dc034` |
+| 8 | `UST17_ESZAMANLI_4MEKANIZMA_2026/TEKNIK_RAPOR.md` | 7453 | `5bdc164860e13cec081acf475dc1742cbd2f7386f5ebee42898c0bdeebef804d` |
+| 9 | `UST17_QUANTUM_GEOMETRY_BACKREACTION_RESULTS.csv` | 2058 | `5c650b5cea566d82a9852045e3c0d5180c2ac83855630de5c771f557acc1ca57` |
+| 10 | `UST_10_YAKLASIM_2026.zip` | 11810 | `fb938351d8a79b144a27ed39ff462e70c5423e3739da8896fd54ed21a7e03dcd` |
+| 11 | `UST_10_YAKLASIM_2026/ANA_RAPOR.md` | 17035 | `0c283283dd8c599ae7cabc85770bf74a407d5f2b22119bb6446b0ef86b0de1d7` |
+| 12 | `UST_10_YAKLASIM_2026/hesap.py` | 2768 | `9728f4b5f482c259d316607372e32a8395c8b93d3b8398939dd09b411683ca53` |
+| 13 | `UST_10_YAKLASIM_2026/sonuclar.json` | 3513 | `969d82ece70865abb99bf0455a8bc4d823f72bddc2f2d1bceb64be1a9f62d42b` |
+| 14 | `UST_10_YAKLASIM_2026/spektral_boyut.csv` | 810 | `1e9241bc9aa65024903c19629c24fb7ac155ed766ef239afc8561807be299e5f` |
+| 15 | `UST_4D17_GRQFT_TEK_EYLEM_2026.zip` | 12284 | `f6027c88bd2ec76a437ad8dd61f0f04ccdd35720117004302cc0e28b6dc96fc0` |
+| 16 | `UST_4D17_GRQFT_TEK_EYLEM_2026/five_mode_evolution.csv` | 357 | `61ecbe15123797c34cc0003922617fad8ba045d551636ddadee04a821c739777` |
+| 17 | `UST_4D17_GRQFT_TEK_EYLEM_2026/MANIFEST.json` | 512 | `731714faf4e1792babadac40ffdf8f693c74b13f6e719ff2ea8e33840fb543a5` |
+| 18 | `UST_4D17_GRQFT_TEK_EYLEM_2026/matching.csv` | 731 | `1ede3ba4b0d81b79a0c13dddb62f42e8c99315a2fe574ad11f65a14a1630f57e` |
+| 19 | `UST_4D17_GRQFT_TEK_EYLEM_2026/results.json` | 5347 | `f195e39e2179d95e58d157b45f4c2ac3f4fb0dcaf80c24426ad0b4905118c57a` |
+| 20 | `UST_4D17_GRQFT_TEK_EYLEM_2026/TEKNIK_RAPOR.md` | 10582 | `e8ed58ab852d3d3c2664c78f67892a90460ac068ff96458455947fe53caa300c` |
+| 21 | `UST_4D17_GRQFT_TEK_EYLEM_2026/verify.py` | 7051 | `85d776202a35ee7f739150e96e6b59f36d90be1d7c9454a05b4d7b8bd1958a79` |
+| 22 | `UST_4D_17D_KARSILASTIRMA_2026.zip` | 7967 | `c3282a7ec81025846ef42e4dee2ef158cd81e698562c4937c9722e32e738e41e` |
+| 23 | `UST_4D_17D_KARSILASTIRMA_2026/compare.py` | 3613 | `5fc9c22dc9ed6d724bc60b1272a4b98610cc9cfe723d3d4c4b0a22fea70b48de` |
+| 24 | `UST_4D_17D_KARSILASTIRMA_2026/evolution.csv` | 1780 | `ad38de8a80950be94615f3e7855d41823ecb2056e107367a84940bc587ae2578` |
+| 25 | `UST_4D_17D_KARSILASTIRMA_2026/invariance.csv` | 1040 | `173e052386eea362c5978064c2c4598481b491110bbc3a3990a905d7a99ec055` |
+| 26 | `UST_4D_17D_KARSILASTIRMA_2026/results.json` | 8811 | `9d0b8077275bfb48a215b911659d348eb8a52e22b1667188f2494ad52cd8c23d` |
+| 27 | `UST_4D_17D_KARSILASTIRMA_2026/ring4.csv` | 256 | `d1ec7bbea3c3e054af1c51d91e796e88e88a865509c3228f04a5843ac4588587` |
+| 28 | `UST_4D_17D_KARSILASTIRMA_2026/TEKNIK_RAPOR.md` | 5348 | `ab09aa086b06cfda15514d33d70354bf1902b9d9b599a5d23032e628ee456c5d` |
+| 29 | `UST_ALTI_MADDE_TAM_DENETIM_2026.zip` | 76644 | `062e07e4e08dd057879f0a8ba280b3037debc1c03772458467296fa0e7108e32` |
+| 30 | `UST_ALTI_MADDE_TAM_DENETIM_2026/__pycache__/master17.cpython-313.pyc` | 21831 | `7a3253abf38c0d62db0131ac155cea9ed8968db723e89ad086c36af4262dcf71` |
+| 31 | `UST_ALTI_MADDE_TAM_DENETIM_2026/ANA_TEKNIK_RAPOR.md` | 20397 | `178fdd41a87d0a9ebdabe33aab43f06e6e31be91f7aba94be2fb125d86a9625b` |
+| 32 | `UST_ALTI_MADDE_TAM_DENETIM_2026/hesapla.py` | 9483 | `f12800b17d55abac35184d070b8deb8ef55ffd74bec901b931f716cd92c84064` |
+| 33 | `UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261124-135006).txt` | 14523 | `1d639e94bb2f495c24b2bff79c505a7cd8ddf3f5566d2110d01379b2c3fbd053` |
+| 34 | `UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261124-143512).txt` | 11660 | `6906e6784eca834332b808e712c8d93829e32f81ff1b2a49764024095c724bee` |
+| 35 | `UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261127-101416).txt` | 13064 | `e63cc57e205d033b1b858d2dc5978e7fbc0ed85dd1bb03376366f247e702e353` |
+| 36 | `UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261127-102908).txt` | 10712 | `2d3ef0ac4d326ada4a52c26053cf38633f81fcdc137b461d2e54a2d905e4b1cd` |
+| 37 | `UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261127-103357).txt` | 13645 | `e28e389645062d044dcd0067b5a48e77bb4eeeed191c3763463cc22b16a62043` |
+| 38 | `UST_ALTI_MADDE_TAM_DENETIM_2026/KAYNAK_TXT/Yapıştırılan metin(20261127-134436).txt` | 13481 | `ad6a1744c09712d809405047d0f8349d9bfe2ab3dc18cc4b78bf3f378fc64a9d` |
+| 39 | `UST_ALTI_MADDE_TAM_DENETIM_2026/KUADRATIK_SPEKTRUM.csv` | 460 | `f85a485f5827c9b08ecf63ee27ae0fb2cff23784f2697486822f5b5cdcec34ee` |
+| 40 | `UST_ALTI_MADDE_TAM_DENETIM_2026/MANIFEST.json` | 1885 | `4ce218d959f1d9a4a029155bfd4950ab1930a67a59218b5f3032569cfa9c93e9` |
+| 41 | `UST_ALTI_MADDE_TAM_DENETIM_2026/master17.py` | 9292 | `46c84f19ce7113bae2cd1ea55a2b0b8ef18efd6d127be94f24411dbe13c7526a` |
+| 42 | `UST_ALTI_MADDE_TAM_DENETIM_2026/MASTER17_DONDURULMUS_REFERANS.md` | 12299 | `884abb1c5ebfe25de54d3844876fb8572fdd8fd11185070dee228562aa73b6ab` |
+| 43 | `UST_ALTI_MADDE_TAM_DENETIM_2026/README.md` | 1306 | `5f05ad0f74f2366fe54453199c77002c0cf3e4109fcea35bf441c42c4f957194` |
+| 44 | `UST_ALTI_MADDE_TAM_DENETIM_2026/requirements.txt` | 36 | `3f484a4dacdced916b753b4e69799a63f2ecb22d9e197779fd274abb400dd8e8` |
+| 45 | `UST_ALTI_MADDE_TAM_DENETIM_2026/SONUCLAR.json` | 11789 | `2c8847a0685431480c656b906fa0177811a1e7925f07b43985f01b4bb221bad0` |
+| 46 | `UST_ALTI_MADDE_TAM_DENETIM_2026/TEST_KAYDI.txt` | 4676 | `1900b3bbde73cb917e99e43a3b64bbac183795064a2e5792abb58a28a2a02a6d` |
+| 47 | `UST_ALTI_MADDE_TAM_DENETIM_2026/UV_GRAFIKLER.csv` | 137 | `d3b421efa80a040079de5ef73c95894cc577b449640cd47fb93ab97f5408da74` |
+| 48 | `UST_arXiv/UST_17_KOZMOLOJI_KARSILASTIRMA.csv` | 373 | `2eabf744a218bcb827a2fae32d93f0177c3191ec25ed6ff448559a89b4811fa2` |
+| 49 | `UST_arXiv/UST_arXiv_GR_QFT_Kaynak_Haritasi_2026-11-24.md` | 4163 | `8e41c369f93a587ecb830a60e2d90540f1c041b7e2e48dc2c9bcb8066c7c1771` |
+| 50 | `UST_arXiv/ust_arxiv_integrated_calculations.py` | 4252 | `56bc31bb298db645bcd5e4e5400e2d6d61d011ec8d2cc78806a3ba8c6b89934a` |
+| 51 | `UST_arXiv/UST_MASTER17_ARXIV_UYARLAMA_HESAP_PAKETI.zip` | 9941 | `d3822351aebed2a09f9098f10fc01b4f6c194de587b4b0247a63cd066756f9cc` |
+| 52 | `UST_arXiv/UST_MASTER17_ARXIV_UYARLAMA_SAYISAL_ARASTIRMA_2026-11-24.md` | 9675 | `4021611738c6dddaa69dc8e0b7019ed6acf0cf09b778c9260cb6d2c368d33023` |
+| 53 | `UST_BAGIMSIZ_GR_QFT_KARSILASTIRMALI_ARASTIRMA_2026-11-24.zip` | 13068 | `5d9701143e96de93a2f869c92711a6191143149ffd7549fab2d55941b2433613` |
+| 54 | `UST_FIZIK_MATEMATIK_CIFT_DENETIM_PLUGIN.zip` | 4959 | `b980fdf3596678229b0e5e358ead1f4415e9edd10371a38d964dd62900a6b13f` |
+| 55 | `UST_FOCK_4D17_2026.zip` | 10875 | `0ac85b40b3f97bf45c99814edc56cbd22a7d41c4cf1ae8fe6326df75920358e3` |
+| 56 | `UST_FOCK_4D17_2026/channels_fock.csv` | 1113 | `9450b0500f06b613453577ee1efe39ed693872b0d75aa98a167fa8d171800232` |
+| 57 | `UST_FOCK_4D17_2026/README.md` | 441 | `1984380200170f5dbd820a52e06f480f9c3004bea8a9efd6754ce775605e6917` |
+| 58 | `UST_FOCK_4D17_2026/results.json` | 4146 | `59edb49ac6b2816717b30504e46e4ebe16106071b20454f886f3543897278f74` |
+| 59 | `UST_FOCK_4D17_2026/TEKNIK_RAPOR.md` | 10321 | `e4c1eb5b42bcde160eacd90974602f8475b2221f1395db199699f2106f665fde` |
+| 60 | `UST_FOCK_4D17_2026/tensor_background.csv` | 520 | `03372cf724868d73804a29f2b7b384165946f3bd1912ef4453ee65cab021976f` |
+| 61 | `UST_FOCK_4D17_2026/verify.py` | 3423 | `22dd2ee4f1950051bdd155f4f746c935119201113eeb05c90526e722878906fe` |
+| 62 | `UST_FOCK_UV_TEOREM_DENETIM_2026.zip` | 7723 | `71f5743f8663ea8a72c68d2a874a0c871cc028c722cda0e05a5d8e9bf11c582b` |
+| 63 | `UST_FOCK_UV_TEOREM_DENETIM_2026/README.md` | 507 | `05d76eefa92b06d724443597b01823821a06784bbf6b9955b030cf966b0fdd57` |
+| 64 | `UST_FOCK_UV_TEOREM_DENETIM_2026/results.json` | 717 | `cc3fab51244ee36376157e8c7d8b5520ae4016357147a3731d75a7115c305d66` |
+| 65 | `UST_FOCK_UV_TEOREM_DENETIM_2026/TEKNIK_RAPOR.md` | 8387 | `1d08f2a2fbbc73c5a417d62059391ded2fa510d911ccbf71ac36f0e8287d832c` |
+| 66 | `UST_FOCK_UV_TEOREM_DENETIM_2026/verify.py` | 2715 | `f22b2a3241193d808a06304dd4ecfffc95b54dd61d5a6808a9b80f29320734dd` |
+| 67 | `UST_GRQFT_PATTERN_AUDIT.zip` | 6875 | `e4c6167625c310ada35adabfd76af670c795519b30a390df2d10b1432fff0d30` |
+| 68 | `UST_GRQFT_PATTERN_AUDIT/calc.py` | 2112 | `4cf61ec939a12129e2df3e621c4f7971ba3a6df5e38a560a5604de5f0e7ef71f` |
+| 69 | `UST_GRQFT_PATTERN_AUDIT/RAPOR.md` | 6161 | `7d5169c2f1b1b3aa555799fec9307c4be52d0dad5a8ab461d0bb2d806ca42232` |
+| 70 | `UST_GRQFT_PATTERN_AUDIT/results.json` | 5906 | `bb5fa0d93f680729f516042952343f90e8e6575f47676acc28fe0f2181873721` |
+| 71 | `UST_GRQFT_PATTERN_AUDIT/scenarios.csv` | 1317 | `5cdf836f1be3753a33d92927005b3ece91c22f1f2e88889532398d83c57d7f73` |
+| 72 | `UST_KASA4_FAZ_2026/ust_16_senaryo.csv` | 2891 | `69aef5cc3b44478e3926db7cdf4f0a6ff75bb6c2fdb184f5485f102f8c9d7fb0` |
+| 73 | `UST_KASA4_FAZ_2026/ust_case_phase.py` | 4628 | `999bc2d3654c7a1130d155228a02cf5e7410f9a3e9816aed6cd59e44ec3c9047` |
+| 74 | `UST_KASA4_FAZ_2026/UST_DORT_KASA_FAZ_TUNEL_ISI_TEK_INCELEME.md` | 6569 | `4d5662723c6afc6c229e339e9dc994727420c26132523db4645fb65482d99ab2` |
+| 75 | `UST_KASA4_FAZ_2026_PAKET.zip` | 140574 | `00f17c70d077b8f52076ce94ccec10e264adff60ceb85c2f5569eee0d5599cfb` |
+| 76 | `UST_L.pdf` | 182237 | `63e19f9307a07cb6e3fbb0923226d7b3f211fe0a5e6227dc60a64b2d21a8ae6b` |
+| 77 | `UST_LIF_BAGLANTISI_DUZELTILMIS_2026.zip` | 5951 | `f3e67613e4f2d663a8d3752a9c3eb8de416354b8bbbc3ddf2d151410fe261cb7` |
+| 78 | `UST_LIF_BAGLANTISI_DUZELTILMIS_2026/results.json` | 1462 | `34bfbd2cef8e0da64e746a1d33dcc037b0913fed8b7121dc21feffe173381773` |
+| 79 | `UST_LIF_BAGLANTISI_DUZELTILMIS_2026/TEKNIK_RAPOR.md` | 5625 | `18b3be645332ff2403b72d70e4acb6d4bcb9bb63fae8bd5d66402507ae6b2c33` |
+| 80 | `UST_LIF_BAGLANTISI_DUZELTILMIS_2026/verify.py` | 3017 | `a5bb2f52c3b19f1cf26ed70c87288566e1b8f88f0a1b81f4de129be88c3863fe` |
+| 81 | `UST_LITERATUR_2026_11_24/ust_crosscheck.py` | 3867 | `128214d33f194b197e79b2ad2479df64059978bf03037176565011ab57948081` |
+| 82 | `UST_LITERATUR_2026_11_24/UST_KARSILASTIRMALI_MATEMATIKSEL_FIZIK_ARASTIRMA_RAPORU.md` | 17624 | `0815002c819ab1555c6d9ae655c6420c3ec76f0a2b44e8a4289d3d106bbbc52f` |
+| 83 | `UST_MASTER17_25_PHI_ESZAMANLI.py` | 5267 | `af62b0cd4d4f291caf0983931cb79260f3e85d01c52320824c96aed9c38c3205` |
+| 84 | `UST_MASTER17_25_PHI_HIGGS_KOVARYANT_YENIDEN_KURULUS.md` | 21109 | `45ae273a6ed64e3d155e20d78a0922c5dda618edddf643dd81a3c4e045fbf1fa` |
+| 85 | `UST_MASTER17_25_PHI_HIGGS_TAM_ARASTIRMA_PAKETI.zip` | 731444 | `716bc8bae4d506ee9288cce4d4965f4cd6c0e1b2ddcb606065d2d27210090806` |
+| 86 | `UST_MASTER17_25_PHI_KARSILASTIRMA.csv` | 1994 | `a35418b3891798a68cd87a2b20cfcc340a9823735734dcabef17fc1945b20256` |
+| 87 | `UST_MASTER17_7_BILESEN_DENETIM_PAKETI.zip` | 6357 | `ab88da8061ba56dd417bd03de99ee24bc479731e4b029b98072274576efe4f1e` |
+| 88 | `ust_master17_7_bilesen_kontrol.py` | 1712 | `8cb67d217627e2465a61e25fd072121616b65368e1fcabdfa0ad95cc53036e50` |
+| 89 | `UST_MASTER17_7_BILESEN_KOVARYANT_KONTROL_2026-11-24.md` | 7539 | `c30bf351958ee06805c5ce40492ac6a5e621d4d4f7c768b2c95015fe969154e2` |
+| 90 | `UST_MASTER17_BIRLESIK_KAYNAK_DENETIM_VE_SIMULASYON_2026-11-24.zip` | 18570 | `9d47ebaab37529c5e9311f9f336e29ba3b4f55cb8eeecf855efbebc60bbd7aa0` |
+| 91 | `UST_MASTER17_BUTUN_MODELLER_BIRLESIK_KURULUS_2026-11-24.md` | 30156 | `de06a51e2de0804c190d6bb28cbfe185adf4af608ca7a72f2da4ddd771d802da` |
+| 92 | `UST_MASTER17_es_zamanli_ornek_simulasyon.py` | 5168 | `ee782a0cb1356d8dec4b26ca74238ee1ca655fe74aeea976ed02fa55b83028bf` |
+| 93 | `UST_MASTER17_KAPANIS_V1.zip` | 14303 | `f0ba331b24866e736175aad33bbfa95d800b760671ce5027caa772f9ffdd4641` |
+| 94 | `UST_MASTER17_KAPANIS_V1/ANA_RAPOR.md` | 7658 | `3f3463cfc3f204d0e929b6da3cfd532b54d52243e3a6a8aafa25aca5d93cd935` |
+| 95 | `UST_MASTER17_KAPANIS_V1/einstein_cercevesi.csv` | 196 | `35e65a85758f393e06d721d12ad6f06d033d092d6953efae73c5819ba078479e` |
+| 96 | `UST_MASTER17_KAPANIS_V1/iki_vites.csv` | 453 | `51bec36254443d60bcd4a4f349e1c8c884ac6944bffbe83efa5d915a9e71e34b` |
+| 97 | `UST_MASTER17_KAPANIS_V1/kanal_evrimi.csv` | 721 | `daeddd0dd7ae33e567519a7a4490800b3db29f5904cb11843e955ac04f3c7232` |
+| 98 | `UST_MASTER17_KAPANIS_V1/master17_closure.py` | 8408 | `6f677d2905232e86038af61a28bff8858cf407104e41c6a9ea00267db03b510f` |
+| 99 | `UST_MASTER17_KAPANIS_V1/sonuclar.json` | 11909 | `5234380430342a0f0a604cba60a13beac6922fb54edfc599193eed92822c5b12` |
+| 100 | `UST_MASTER17_KAPANIS_V1/spektral_metrik.csv` | 836 | `5b6c5a70b0b9f2cc04ca401bd7d9171a039ef4febd1907e66af4055c7843d8ef` |
+| 101 | `UST_MASTER17_KAPANIS_V1/testler.csv` | 1878 | `e8713c300ebeb61a27b39b285cba9e17f383c5e4ca6836cd522de6fef54e21fa` |
+| 102 | `UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026.zip` | 10133 | `b38682b5ef52d8796f1d51f281cdd51d3d361a5cc7772671c1dcb77c21323871` |
+| 103 | `UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/hesap.csv` | 1455 | `19a6953d171b7dd6c48d314db3d33755be9c778c634501562a6d1802dd922545` |
+| 104 | `UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/hesap.py` | 1573 | `386a9e1a24bcdb9ca262639aeba4139b7aca2ebf248a13cc605f4eaadced7714` |
+| 105 | `UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/sonuclar.json` | 3122 | `448454c5d409d0998d4409fccaeaaaf20f91a59ee31bfa86eb13be8c4cfaf697` |
+| 106 | `UST_MASTER17_KOVARYANT_ETKIN_EYLEM_2026/TEKNIK_RAPOR.md` | 13596 | `7d54acf27323c5b3e1d00c91eec78fab09c2d70d51eb8da7b90468a075266937` |
+| 107 | `UST_MASTER17_PHI_ASAL_GRID_ORUNTUSU.png` | 658788 | `1ec280dabb476598917f63cd304f75d98a32af1fc7dbd820fb7690d9212e44fc` |
+| 108 | `UST_MASTER17_PHI_ASAL_KANAL_C_KARSILASTIRMA.png` | 57729 | `483edfbf22c8b9b7b720c922788c40644eac8098d6e1ed8ba92bce92b37a702e` |
+| 109 | `UST_MASTER17_QC_MUHENDISLIK/UST_MASTER17_KUANTUM_BILGISAYAR_TEK_SISTEM_RAPORU.md` | 9625 | `976d9bc3617fc54a85857fc6276a6dc14ad149f675891df66b149b9471eb2013` |
+| 110 | `UST_MASTER17_QC_MUHENDISLIK/UST_MASTER17_QC_PHASE_ENTANGLEMENT_REPORT.zip` | 19231 | `52dcaf3cce2ca3f2521986f641f39a5d6fae695b04d7d0519379855875864dd8` |
+| 111 | `UST_MASTER17_QC_MUHENDISLIK/ust_qc_phase_sim.py` | 7423 | `a717fe551c9652224d875bca81f7afd222c3cd4d7d27a549963800d7bb17ce6b` |
+| 112 | `UST_MASTER17_QG1_CALCULATIONS.zip` | 12491 | `34a0119d466d8b226a4a0b09fb31d694a042e3930074c199813551d5bfa6fd22` |
+| 113 | `UST_MASTER17_QG1_TECHNICAL_REPORT.md` | 14320 | `53a3c716585ca349297b9bc25fca6ab6a95739306f3d8ed50aa9efdff6da9820` |
+| 114 | `UST_MASTER17_QG_4KASA_V2.zip` | 41490 | `cd9875ea0bfbb9a2d1df93459b103370f4a34c38ce9e06318ff2ecfbcaf922bd` |
+| 115 | `UST_MASTER17_QG_4KASA_V2/__pycache__/master17.cpython-313.pyc` | 21824 | `bccb70003dd191c1c60a105a3e97da666408d2b306fe28aba33acde09f9ca97a` |
+| 116 | `UST_MASTER17_QG_4KASA_V2/__pycache__/ust_qg_v2.cpython-313.pyc` | 21529 | `88bd04e14cab501bff975231853f1f3eec9e4ef2320cd5878802348b1ccd244b` |
+| 117 | `UST_MASTER17_QG_4KASA_V2/flrw.csv` | 3603 | `8c0f02afb6d5a226197a47da39d539dd88395dfb3116d201cc5e7ebccc2ee87c` |
+| 118 | `UST_MASTER17_QG_4KASA_V2/hiz_kutle.csv` | 1109 | `ae2d42271f2ccb66c1c41bfd8330d6783166a885dfdac6819fe3a1b92eae28cc` |
+| 119 | `UST_MASTER17_QG_4KASA_V2/kanal_hiz_gecis.csv` | 14940 | `e69f7ebbe1699d2f60d24022ae7dc5e29838fb328a0d935b52dcb549341ab8e1` |
+| 120 | `UST_MASTER17_QG_4KASA_V2/kanallar.csv` | 1661 | `df676703f805f5ec1016fb3ef5b6575e57c340b4af2cc8370cbd1cb21e76429d` |
+| 121 | `UST_MASTER17_QG_4KASA_V2/MANIFEST.json` | 1181 | `f8886fa6e14baa7c77cadfbb389e70d56beeb906c1df1fe671c135f821b5a989` |
+| 122 | `UST_MASTER17_QG_4KASA_V2/master17.py` | 9292 | `46c84f19ce7113bae2cd1ea55a2b0b8ef18efd6d127be94f24411dbe13c7526a` |
+| 123 | `UST_MASTER17_QG_4KASA_V2/run_all.py` | 272 | `e3e1f0eea68a4ccc94bf55f223c505836d5d8ad8421283fdc01c4ce782b796ca` |
+| 124 | `UST_MASTER17_QG_4KASA_V2/sonuclar.json` | 57220 | `4db23ac94aaa66e014c199c28a9cc206ecb6e7193e3847f97607586e8b977d50` |
+| 125 | `UST_MASTER17_QG_4KASA_V2/TEKNIK_RAPOR.md` | 17357 | `1ed7be707c3b57f01cafed2b93af3f5469e1a9b79fbcbcabed77325653b12467` |
+| 126 | `UST_MASTER17_QG_4KASA_V2/test_qg_v2.py` | 2864 | `1f249c9aac91c5511cd7b8df9ca15f1e9d133fff07d852311aa765ed631dffe3` |
+| 127 | `UST_MASTER17_QG_4KASA_V2/ust_qg_v2.py` | 12036 | `68321b8e5273c1bdaf575f8ed107a76c4dde08f1f7cfaa39891d2f9d45c7230b` |
+| 128 | `UST_MASTER17_REFERANS_2026_11_27.zip` | 23165 | `b89170a504660bba82330a65311b25cbe946088af38059c9726e46c73cef4fe8` |
+| 129 | `UST_MASTER17_REFERANS_2026_11_27/__pycache__/master17.cpython-313.pyc` | 21832 | `704a1d9fe15f9749f6bfda2134b80816201fb19745b3de6a19d69cbf1ca8d427` |
+| 130 | `UST_MASTER17_REFERANS_2026_11_27/ko6_auxiliary.py` | 2616 | `d4261770d49c640bc0d09d7034c87451945085d97f56cb19643c1fc193270333` |
+| 131 | `UST_MASTER17_REFERANS_2026_11_27/ko6_results.json` | 1732 | `4bddbfee9c4d2abd236a751666c9c7d26fab9ff6bee461eb8f373820197cf094` |
+| 132 | `UST_MASTER17_REFERANS_2026_11_27/MANIFEST.json` | 3967 | `bc6edc79e131978f2a193cc949a0d476d295415487e000f2140bc3d2c28ac34a` |
+| 133 | `UST_MASTER17_REFERANS_2026_11_27/master17.py` | 9292 | `46c84f19ce7113bae2cd1ea55a2b0b8ef18efd6d127be94f24411dbe13c7526a` |
+| 134 | `UST_MASTER17_REFERANS_2026_11_27/PARAMETERS.json` | 2556 | `e8fa1fc4781587576b56829df7b0b355f232900e396e17e9215ab11ba1ecd664` |
+| 135 | `UST_MASTER17_REFERANS_2026_11_27/REFERENCE.md` | 12299 | `884abb1c5ebfe25de54d3844876fb8572fdd8fd11185070dee228562aa73b6ab` |
+| 136 | `UST_MASTER17_REFERANS_2026_11_27/results.json` | 8015 | `4c39f1466f131401c02194bed1e7abf273eb0df2bae955cf615f83a0ab355bee` |
+| 137 | `UST_MASTER17_REFERANS_2026_11_27/run_all.py` | 1216 | `fab2220eaf7de3c447e3fb6ccd151001b02044d4ec649b2c65bca042bbc951db` |
+| 138 | `UST_MASTER17_REFERANS_2026_11_27/SOURCES_SHA256.json` | 2146 | `e484b0ce255cb95bfa9d6854d50251c8189b9e922d4767c584c1792d338ca242` |
+| 139 | `UST_MASTER17_REFERANS_2026_11_27/test_master17.py` | 7665 | `4cfeff3b50bc0f3bbc0b3d9cac5bf80bf09355229a7d9e677915f680137ed6ca` |
+| 140 | `UST_MASTER17_TEK_CEKIRDEK_2026.zip` | 14036 | `4e85720787e392b2f24bd417273cb495495d5f77084479d0f5dc69e5efdab04c` |
+| 141 | `UST_MASTER17_TEK_CEKIRDEK_2026/ANA_RAPOR.md` | 8805 | `6287e8f39f9e9765e35e2eb67cedd1bdfc4c92873f35323136ddb7973a2a6726` |
+| 142 | `UST_MASTER17_TEK_CEKIRDEK_2026/kanal_donguler.csv` | 2019 | `829e9653a021b3099806c4171326b07296f65724e57430ae0d441b3d609597a8` |
+| 143 | `UST_MASTER17_TEK_CEKIRDEK_2026/master17.py` | 8599 | `465b5c46b52daaa574c7c02c04cb82d71c06ce2250c395a1f6ce149b6c7a259a` |
+| 144 | `UST_MASTER17_TEK_CEKIRDEK_2026/README.txt` | 512 | `654f0b9f51d4cd732c42fabb8767205adffa693851bccebe0a8ca27eb941a809` |
+| 145 | `UST_MASTER17_TEK_CEKIRDEK_2026/sonuclar.json` | 6335 | `9daa7d320746a5ff3d2398ae75b08c9f50ca7a7f13e764da48f01e4cd46e4673` |
+| 146 | `UST_MASTER17_TEK_CEKIRDEK_2026/testler.csv` | 1053 | `e761722bc80c0d47de1aa503ccef08e0ab292dac432f8ec88415388a18c0a671` |
+| 147 | `UST_MASTER17_TEK_CEKIRDEK_2026/zaman_evrimi.csv` | 675 | `71b9be08bf4700005977fb3372ff51202134c1b2c34d53154d37e35f2f922b26` |
+| 148 | `UST_MASTER17_TEKILLIK_VE_HESAP_2026.zip` | 11059 | `d8aed16d63f9bf46f95fa29aabf8e28efeb6beea69252ff83e0dfb37de737b8c` |
+| 149 | `UST_MASTER17_TEKILLIK_VE_HESAP_2026/ANA_RAPOR.md` | 8826 | `cb3838b27289c7a45f438844090604a3307f2e942ce1427cb5ee4df7b3eb64e8` |
+| 150 | `UST_MASTER17_TEKILLIK_VE_HESAP_2026/belirlenebilirlik.csv` | 152 | `ff30e78581b42dae0df3013f2b92799e7d40e1ec27ba8e720d98292285b076be` |
+| 151 | `UST_MASTER17_TEKILLIK_VE_HESAP_2026/sonuclar.json` | 5948 | `988218257eeef82101e032aec00f5bcd2bd74cc8557d09fd7e7b9b42b9871123` |
+| 152 | `UST_MASTER17_TEKILLIK_VE_HESAP_2026/tekillik_testi.py` | 7018 | `1f4a1afeeaf284ab3b5beb823066686a6ba3558d692d0456fa2785028d31f373` |
+| 153 | `UST_MASTER17_TEKILLIK_VE_HESAP_2026/testler.csv` | 858 | `5fd922a52e28bb63c040b45a7ce2788a6853bf2d4a97d4328b2e49903b39db75` |
+| 154 | `UST_MASTER_SENTEZ_2026.zip` | 10346 | `365edbfa02176b28deb500d16d9d28da651c7d2babf4f35b485f178552cef407` |
+| 155 | `UST_MASTER_SENTEZ_2026/hesap_kontrol.py` | 1597 | `ca07342bd341cb2171452bab3c211cb79c072798227989bfb2fdc1910053da27` |
+| 156 | `UST_MASTER_SENTEZ_2026/sayisal_kontrol.json` | 1398 | `c79c608730d821136fdc52ecc751c174284017e8663ae79b2f363cafa8881322` |
+| 157 | `UST_MASTER_SENTEZ_2026/UST_MASTER17_BUTUN_KAYNAKLAR_SENTEZ.md` | 16225 | `8e94a6b49a82533c5a8812a4e2d759a199229399cae058a47e9456adb2f96221` |
+| 158 | `UST_MICRO_DERIVATION/12_scenario_results.csv` | 2458 | `339441d8f39076fd9a03ad65163e93d21dc4689d034a91d4f02184bdcd9371bf` |
+| 159 | `UST_MICRO_DERIVATION/derive_ust17.py` | 4619 | `a5746223320864cf01d1801fd82224281a0bc4aeb742c07d607997360762c16b` |
+| 160 | `UST_MICRO_DERIVATION/UST_17_REZERVUAR_KORELASYONU_MIKRO_TURETIM.md` | 9877 | `e896537e99df1447c20a3e71558bdb06442b820f5855d0e988e06580e0156dd8` |
+| 161 | `UST_MICRO_DERIVATION_2026.zip` | 46057 | `c4269e9b1528a09ea49f56dd8d47857efa514f8d180d15e39e8f77901f5bb0eb` |
+| 162 | `UST_NCG_KO6_SM_GR_TWO_LOOP_2026.zip` | 11976 | `b975f88fb59357870bb026f50da1bc539e597e950f4f9efbca108a7e5790ef2c` |
+| 163 | `UST_NCG_KO6_SM_GR_TWO_LOOP_2026/hesap.py` | 5101 | `b5f68bebfc20e567e5ef2bf878c0652bd46727d7e4efb7087a7ab04a3505fd3c` |
+| 164 | `UST_NCG_KO6_SM_GR_TWO_LOOP_2026/sm_iki_ilmek_beta.csv` | 350 | `f80d846a7f1be34065134caee529bd6e5b1e2dc262ead16c843c891e5234cc67` |
+| 165 | `UST_NCG_KO6_SM_GR_TWO_LOOP_2026/sonuclar.json` | 3014 | `399054b686f97ea08d0829ac0a5ab62816d2a11e5bee022c232db9c4fe4f8b52` |
+| 166 | `UST_NCG_KO6_SM_GR_TWO_LOOP_2026/TEKNIK_RAPOR.md` | 13359 | `be18db021dae54eddb7c74c73095d8ceee96a3529e08995fded18695d3cfb4c7` |
+| 167 | `UST_NCG_KO6_SM_GR_TWO_LOOP_2026/vites_donguler.csv` | 581 | `27583d4136ce511583fdbbffc4e75e1d5edf5eab871bb55a73c44c79482ab725` |
+| 168 | `UST_NONLINEAR_FOCK_UV_2026.zip` | 8409 | `0ee2e4d8e05989ccfcd24114faaa4714286135ca199acde80e701bf4ed591bce` |
+| 169 | `UST_NONLINEAR_FOCK_UV_2026/README.md` | 556 | `b71441c0ae3d487ea1f6ac0e0e02fc8b76ca6f4eae5e678e7fe1afbf7fd00f38` |
+| 170 | `UST_NONLINEAR_FOCK_UV_2026/results.json` | 1546 | `45cff98b1372c1b63db736f3c0d1c165db5134b1ee51bbc99bb7f003cae4b212` |
+| 171 | `UST_NONLINEAR_FOCK_UV_2026/TEKNIK_RAPOR.md` | 8245 | `c74697e6d24885e9a46b4658a6eca88cd4735579c0f1c62c815bf57e16cf3e21` |
+| 172 | `UST_NONLINEAR_FOCK_UV_2026/verify.py` | 3899 | `5fa7a4ad25d7688d6c063bb183f3f3a291d27523114a0057bdd5a5421f7fc55d` |
+| 173 | `UST_ONL17_PRIME_POWER_TEST.zip` | 12933 | `de0525d40d358a6e49984f1657e3cc27ba8d05068962f37de3e7a4b4c1f43c9a` |
+| 174 | `UST_ONL17_PRIME_POWER_TEST/prime2_channel_steps.csv` | 846 | `f9df0c9e8daac444fd4d6edaf65a25e3cbaa3949892ed5ce05fd195052726fa0` |
+| 175 | `UST_ONL17_PRIME_POWER_TEST/prime_ramp.csv` | 676 | `e36a9c69feddc29e1c5a8629c1eb95b18e8e450315690924dd806dbc895e515b` |
+| 176 | `UST_ONL17_PRIME_POWER_TEST/results.json` | 6624 | `5cb7f141f5808eda88267a95dacc13d56a8ea677138080f80d081c6cb33374fa` |
+| 177 | `UST_ONL17_PRIME_POWER_TEST/run_log.json` | 6625 | `26494b40d91a44a113cc86fbe79f64dd6eb1f55de9bd1edec84a8e94637d9440` |
+| 178 | `UST_ONL17_PRIME_POWER_TEST/spectral_traces.csv` | 773 | `98434db5210ec4ffa5ee20131add386a82eadeacf7160cd38ba44e9828d75a1c` |
+| 179 | `UST_ONL17_PRIME_POWER_TEST/UST_ONL17_ARITMETIK_TRANSFER_RAPORU.md` | 8355 | `280839974224e2ce5c0cc3c946bae24fa9c971ce34bcaa23a5d85806457428d1` |
+| 180 | `UST_ONL17_PRIME_POWER_TEST/ust_onl17_prime_transfer.py` | 5222 | `525df01575aec56bac18c427ca2c736e454963d5e382fed19a176a552da6803d` |
+| 181 | `UST_ONL17_WEIL_HARMONIK_2026.zip` | 18288 | `1f172a8e3cecc4f109788384740f98cfe46e17cc3a449e47ecbbf189a307c193` |
+| 182 | `UST_ONL17_WEIL_HARMONIK_2026/fixed_frequency_prime_sums.csv` | 2550 | `04aad9651cfbf4d6c17e8d899b296f1feea0dec017d5ac1ee59004eb4f1e9d8c` |
+| 183 | `UST_ONL17_WEIL_HARMONIK_2026/gaussian_weil.csv` | 623 | `40066f05eadbc03fc362664f08b1bc204f3da6ac42333fecbfb1c1f50f598324` |
+| 184 | `UST_ONL17_WEIL_HARMONIK_2026/gaussian_weil.json` | 1148 | `ecf0c1c2cd91e9a2500c59fa262288e2767f158fc6584fdf3327afd0812028aa` |
+| 185 | `UST_ONL17_WEIL_HARMONIK_2026/gaussian_weil_check.py` | 1745 | `46f5d2a15c64e71059b024e4524a5773ef1013e9f93f305aab528ae6833948cb` |
+| 186 | `UST_ONL17_WEIL_HARMONIK_2026/gram_checks.csv` | 320 | `8efa8621c9698c2a88d0f599650b339938f5069d6047f4fcbdbe708ef0cb0e2e` |
+| 187 | `UST_ONL17_WEIL_HARMONIK_2026/nonlinear_scenarios.csv` | 1538 | `5ba2886b269918e0d32dd39f1986bde3ed72bbcbe2d5f110b5b88d9600455e64` |
+| 188 | `UST_ONL17_WEIL_HARMONIK_2026/prime_contrast.csv` | 2811 | `aed90fd90abbc5bdad7eea5dfe083dc4a15e7b24f5dea0bd06f8fbd012f07e73` |
+| 189 | `UST_ONL17_WEIL_HARMONIK_2026/README.md` | 157 | `f3038d378e95de7b3f589424b95ca716555c3c04985a6da2d7b0875c2a398d2f` |
+| 190 | `UST_ONL17_WEIL_HARMONIK_2026/results.json` | 14065 | `08b05bfcfbd0c1f3b2e9dea425abf423967a28da3383a0c04330a64a66b8839c` |
+| 191 | `UST_ONL17_WEIL_HARMONIK_2026/six_channel_scenarios.csv` | 1751 | `08eccd936409325560d21ac7151ac98a65de763ce7bfa3dd37dc46154ef1111c` |
+| 192 | `UST_ONL17_WEIL_HARMONIK_2026/ust_weil_harmonic.py` | 5739 | `2c616b5ad22ea5c5a8aaba9328e7b3944f8ba84eb59e013f6589890d6cb7608c` |
+| 193 | `UST_ONL17_WEIL_HARMONIK_2026/UST_WEIL_ONL17_MATEMATIKSEL_DENETIM.md` | 10576 | `c82a54dc4c44da97cd04ee3e9d43eb38b5fc37011082b9695c1b9e1df3596de5` |
+| 194 | `UST_ONL_ARITMETIK_ARASTIRMA/aritmetik_deney.py` | 3213 | `5a92b5f9862f61efcd337dada8c263039ff68c691a5637a2e0b8be64e619a538` |
+| 195 | `UST_ONL_ARITMETIK_ARASTIRMA/prime_ramp.csv` | 679 | `322a2d05b51aa504ff5630da3131adb03c1e099de83db2251bf18c58432759c9` |
+| 196 | `UST_ONL_ARITMETIK_ARASTIRMA/README.md` | 328 | `c2ce2ff9b7f7e55cacbb4720b2213a1922eba29e110284f9d821812da12cb79f` |
+| 197 | `UST_ONL_ARITMETIK_ARASTIRMA/results.json` | 2257 | `1e06f653a464e51fcc375e5df141221d0136e67af7a1c7fcfd052e64ca5b0e38` |
+| 198 | `UST_ONL_ARITMETIK_ARASTIRMA/UST_ONL_ASAL_OPERATOR_DENETIM_RAPORU.md` | 7586 | `e7a5b84985e8c91aff867bac2c705bfee00ef3ebe2b7a9876c27d2da86b37f66` |
+| 199 | `UST_ONL_ARITMETIK_ARASTIRMA_2026.zip` | 8137 | `b49238225985512c98e95e04a8b5ee37bcf029284ea4d6866f0f4266f3e12275` |
+| 200 | `UST_ONL_NONLINEAR_SPECTRA/spectrum_matrix.csv` | 2678192 | `a4c96af856f3b1bfa149e264b01c1a2d37d2cb69214cf7f6c32fd00ca8b61438` |
+| 201 | `UST_ONL_NONLINEAR_SPECTRA/UST_ONL_NONLINEAR_GURULTU_RAPORU.md` | 7116 | `afca0c5e5b9c55875df03c348611e61c076925433a9bc0abf8df750d5088a6dc` |
+| 202 | `UST_ONL_NONLINEAR_SPECTRA/ust_onl_spectral.py` | 5845 | `1085475f8efd3168ee6a205e2a039efa3ea70d8821df5ddfe283580d1c66fd92` |
+| 203 | `UST_ONL_NONLINEAR_SPECTRA_2026.zip` | 929561 | `a1d3304060dcda0230eadbdaada22853d9470808981e354caf3bc1b45110d923` |
+| 204 | `UST_ONL_RIEMANN_2026/channel_nonlinear.csv` | 379 | `04786a407e8f014392beef886283a80476d78099a46d551f8bd7aa8722706596` |
+| 205 | `UST_ONL_RIEMANN_2026/first_ten_zeros.csv` | 662 | `28f7311d2763490f056899051fb68dd44761a9e24503404ccd03d8dbc12c1455` |
+| 206 | `UST_ONL_RIEMANN_2026/results.json` | 6101 | `7bd263f672389a62d0f5f368d1a232f5eb67224fd57b67858bc0639aa87e48aa` |
+| 207 | `UST_ONL_RIEMANN_2026/UST_ONL_RIEMANN_ARASTIRMA_RAPORU.md` | 13182 | `68b937930654f43862af2c4dc2e485776cb23355b03a4987faa53a97564d0d8d` |
+| 208 | `UST_ONL_RIEMANN_2026/ust_onl_riemann_checks.py` | 3761 | `e5ecb8346be966a2eaea1aa87b2022d0561abf9e1ba838338ba62a5148897fb4` |
+| 209 | `UST_ONL_RIEMANN_2026/xi_samples.csv` | 1148 | `18199e3838ec6ad54875f7d7519154ace579e731c3f2d97899cef3f5d245f01f` |
+| 210 | `UST_ONL_RIEMANN_2026_PAKET.zip` | 11738 | `5265163d2505d18006b25812e385eb0370bbbd3ac154a66c457cb606b864940a` |
+| 211 | `UST_P0_P1_BAGIMSIZ_HESAP_SONUCLARI.csv` | 1070 | `1f8f1e75eabcf02a2cf15d3ea03848b1836f6442cd3b3bef8087967450efa2cf` |
+| 212 | `UST_P0_P1_DOKTORA_DUZEYI_BAGIMSIZ_DENETIM_2026-11-24.md` | 13802 | `a0427665938ccad1a00c736e9e3ae71be5547a47b5e10598203eae6410d2424c` |
+| 213 | `UST_P0_P1_KANIT_DENETIM_PAKETI_2026-11-24.zip` | 10009 | `461b12d1b6b0334ed6418ec167a91bf9f5571f142795d555424400c732d85a54` |
+| 214 | `ust_p0p1_verify.py` | 1704 | `7b5528ccee042923d260565dc8deac52b5d0890dfd6fd9944eb7bafffee9cd02` |
+| 215 | `UST_QC_4KASA/UST_4KASA_C_Q_TUNNEL_ISI_NOTU.md` | 7349 | `60948c21345edfa24efd02cb2f0f8c7e335df9e2d15b8797837c0ae90acc32ab` |
+| 216 | `UST_QC_4KASA_TEST_PAKETI.zip` | 5940 | `ab6f37c13f502b52003188ff819603561844d7bd4e6f77445aae1fce11be4c3a` |
+| 217 | `ust_run/gear1_backreaction.csv` | 18851 | `101834b249d4fc3911ee4dcf7244685c6bc47d66c968a116cbbcf8b2e4a0b990` |
+| 218 | `ust_run/gear1_probe.csv` | 18944 | `31c4bd34c3a337d8d339b93492286654f2516fe978beb4a453ae5b06493312c0` |
+| 219 | `ust_run/gear2_backreaction.csv` | 18855 | `5efab65c5b2ffaec31bf4ebb180f36313a5112255b25db83e23013dd7fed4811` |
+| 220 | `ust_run/gear2_probe.csv` | 18932 | `e908715a6d9fd8e27cf09a61b28a5fb2fee57bf46d3f3ba37de5b8b5eca7da51` |
+| 221 | `UST_SELECTIVE_OPERATOR.zip` | 144173 | `6d716ee0088d01a802b041dac9909dce70012a59e9621fc604ade00985c589d5` |
+| 222 | `UST_SELECTIVE_OPERATOR/8_senaryo.csv` | 1128 | `23ed921ae95f2f606824fc8cfd0e6433a4e01afcae44be45372316d1f7997d8b` |
+| 223 | `UST_SELECTIVE_OPERATOR/UST_17_SECICI_QC_OPERATOR_RAPORU.md` | 7953 | `e22496afc8dabc484e1900c09949082e097f40fba5fb07edd5ace0844fa41460` |
+| 224 | `UST_SELECTIVE_OPERATOR/ust_selective.py` | 5315 | `0ff033263b855e9bf117ba934e024917d7d174465a7873b8010a7c85a9fe03eb` |
+| 225 | `UST_SM_ONL17_SPEKTRAL_2026.zip` | 9812 | `a089c3450ca3999913104b9872440b6dbab8e6e0b385a505dc7add2bf1a46882` |
+| 226 | `UST_SM_ONL17_SPEKTRAL_2026/ANA_RAPOR.md` | 10486 | `089dfdc881dcb6cf369e46c5fcbbc564f0d60eafd9577425b67301ebd8917ab7` |
+| 227 | `UST_SM_ONL17_SPEKTRAL_2026/harmonik_kanallar.csv` | 812 | `2b3c9cfb819a79901559b21b76cc7d439b7605d09d32f59e6ceb78198e0fe591` |
+| 228 | `UST_SM_ONL17_SPEKTRAL_2026/hesap.py` | 3594 | `dbe86c430661a8462e757da88d5af1c7723883e919f01eee4e7de45db5256daa` |
+| 229 | `UST_SM_ONL17_SPEKTRAL_2026/sonuclar.json` | 1739 | `48e193ca9a696c6c34dda7ad609cc144ee11b5ccffe8883b5f2851d162c3a727` |
+| 230 | `UST_SM_ONL17_SPEKTRAL_2026/vitesler.csv` | 691 | `fe07ec928912e7966bbffd0fde231d2dfbeae1bf95726a69c9c5be969749702e` |
+| 231 | `UST_SON_SUPERIZ_TAM_DENETIM_2026.zip` | 8257 | `9ce5a310b797ffa1900ca93e06967d2f88771e74c016a5369e3de8fc1779f19d` |
+| 232 | `UST_SON_SUPERIZ_TAM_DENETIM_2026/hesapla.py` | 4716 | `9fb3ff5e1a230a847fd7743bfb0a2c6a02856080fd3f7ee97d956c8a2c9fc781` |
+| 233 | `UST_SON_SUPERIZ_TAM_DENETIM_2026/MANIFEST.json` | 380 | `ff6f5c7c66b01b6f04c2463f89bb4758b85a1325e8564cc777dfcf8198d63e52` |
+| 234 | `UST_SON_SUPERIZ_TAM_DENETIM_2026/SONUCLAR.json` | 2868 | `58c31d47b0da7ac7f3ab7a25b4722471924ea5c3bbf651dcf84da5b2d9c9e7f9` |
+| 235 | `UST_SON_SUPERIZ_TAM_DENETIM_2026/TEKNIK_RAPOR.md` | 8463 | `118360b562b4db75dda4379e5b833bae9d7d116e4a648f246d00eda5e791864f` |
+| 236 | `UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026.zip` | 107930 | `32f0b0fc45885b8664d03c39126533ac582dad8f1b58fa8572cd8d61f3ff9fa5` |
+| 237 | `UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/hesapla.py` | 8042 | `d00b38cddc9ef3291cc99d967f8be06d7eb1c2a10a7a41e5e1486201dc1d05b0` |
+| 238 | `UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/KANAL_2VITES_3HARMONIK_N.csv` | 7967 | `77d7b1d17482f6d25e35aa859e18717f183420e3e97d779cc0140f4b2575f470` |
+| 239 | `UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/README.md` | 667 | `4c20b106ebda0e81d2c059a665dc0f0d8d5c42699960c39ef95dbc1cbfa5595f` |
+| 240 | `UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/SONUCLAR.json` | 20388 | `f360ae1d9cea778107f6942e8c2fa3b25ae0a147753a74080fab90610b8d1f12` |
+| 241 | `UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/TEKNIK_RAPOR.md` | 9653 | `bad7ab7d0c976c37e62ed53fe9c525b192d0910505676b1e5602cf05585d6185` |
+| 242 | `UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/UST17_REFERANS_ALTISENARYO.csv` | 826 | `a2d54ad3dc4756e7c9031e8c966b363df39d7b9f4a08448d88fb58e6c49ddff5` |
+| 243 | `UST_SONSUZ_4KASA_2VITES_PHI_HARMONIK_2026/ZAMAN_SERILERI.csv` | 227932 | `af39d31395095a4cd9784f6e8b00e11432151f1bc7f0230b3208b0527d36cc47` |
+| 244 | `UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026.zip` | 9484 | `e62cf9ef15bc8bc23d3f4c646ed02d193a2a366314be951896f167cd083b9cf7` |
+| 245 | `UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/hesapla.py` | 2556 | `f44f0a72d7d679dbf26b6e83100a87793f2eb5b2b188a03d8f8830b92630dd8f` |
+| 246 | `UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/KAYNAK_TARAMA_ENVANTERI.csv` | 513 | `832751a5ffc613e9cebc129f65587ac9812ae6f66ddfdafa6fb91ece199ee485` |
+| 247 | `UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/SONLU_N_KARSILASTIRMA.csv` | 1650 | `f7d2d2021b46d4cb4123ebc5b8fab9743e6555fd28f5822782e00d32f6f3ece8` |
+| 248 | `UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/SONUCLAR.json` | 4344 | `6a3ad61e1251e8ad9d41afc2c33a9067d8446af66f1ffe7ec41f74f0facb8c6a` |
+| 249 | `UST_SONSUZ_ARTI_BIR_4D17_KARSILASTIRMA_2026/TEKNIK_RAPOR.md` | 7846 | `457646c126311239196ba4f506b4d55b7a109accf9f4e8896a9551b2ece03e5f` |
+| 250 | `UST_SPECTRAL_NOISE_2026.zip` | 6326 | `f5675cc627888014e051f71fd4d8e8d5c29fd2d33d26af8fd8d42bfad2bc9b4d` |
+| 251 | `UST_SPECTRAL_NOISE_2026/spectra.csv` | 407 | `936338e4a8ed0b5cd42431f2b325485e13d94bb052175db8569ba559a6ae0ebe` |
+| 252 | `UST_SPECTRAL_NOISE_2026/spectral_test.py` | 1606 | `6acf8244bfcd365f1e9abc8287afa17930e51c5e55785fe1d419d912e1a27203` |
+| 253 | `UST_SPECTRAL_NOISE_2026/UST_OMNIUM_METRIC_NOISE_REPORT.md` | 6397 | `8f7e4a91bece22bd4098b6d2fa9a3275749bb77fb75d98207801ff3d80cf07f3` |
+| 254 | `UST_TAM_KARISIK_2ILMEK_2026.zip` | 9239 | `ef7cee8c84252b694a54467e733d18c29803edfc4637ead304fe3750912c6de7` |
+| 255 | `UST_TAM_KARISIK_2ILMEK_2026/hesap.py` | 2637 | `225760c42903dc794600786010e2588c336755475e51da410573e8dfa6a778f8` |
+| 256 | `UST_TAM_KARISIK_2ILMEK_2026/kanal_iki_ilmek.csv` | 1454 | `62f2cdb9d3a093ad6581b8845344bd6533a13c60c2d7d6cd72140c43fa23cdd7` |
+| 257 | `UST_TAM_KARISIK_2ILMEK_2026/sonuclar.json` | 4271 | `1466be94b3401eeeb0c12f506d18801a67af7a02e60939176a64fe297e537814` |
+| 258 | `UST_TAM_KARISIK_2ILMEK_2026/TEKNIK_RAPOR.md` | 11545 | `094ab1c6da4c3aa0c749f380d3b8788d439fac732c92ccd9fd0a083c05302972` |
+| 259 | `UST_TAM_KAYNAK_EKLERI/UNIFIED SOURCE THEORY (UST).pdf` | 109240 | `14f0eef3a8d5c08cd76bf2d5806eaf4691f3b290a1bff7527969c028e8030fb7` |
+| 260 | `UST_TAM_KAYNAK_EKLERI/ust.txt` | 20952 | `83f8d04da3f6102cb09999ea5296b786503e4bf7dd433672a7230dbedc138a9a` |
+| 261 | `UST_TAM_KAYNAK_EKLERI/UST_1_40T_Aciklamalar.pdf` | 263260 | `a57bf3b672f05ab06c19bf2f339173268b6e2d630fa76bf6b86cbf6003de5931` |
+| 262 | `UST_TAM_KAYNAK_EKLERI/UST_Constitution_v1_tex.pdf` | 579878 | `4410b5636beba93b0f295bf7c82b856bb9a74783bd9856afb2dfb21947624fcb` |
+| 263 | `UST_TAM_KAYNAK_EKLERI/UST_Core_Mathematics_tex.pdf` | 410345 | `2b284d267ffe8a43f3155c2adc8fb9c8b8a157a9a15be683282225a76f9897ed` |
+| 264 | `UST_TAM_KAYNAK_EKLERI/UST_Eng_Smmry.pdf` | 248836 | `800e4040f52fd98073181014f05986585044e7c8b2be2e640ed042b06c453002` |
+| 265 | `UST_TAM_KAYNAK_EKLERI/UST_ERKEN_DONEM_32_SAYFA_TAM_METIN.txt` | 119900 | `a8a07beef3cb6aca0eb6a14ce944b70d847527e52e194654e615ff27676a4410` |
+| 266 | `UST_TAM_KAYNAK_EKLERI/UST_ERKEN_DONEM_32_SAYFA_TAM_METIN_2.txt` | 119900 | `a8a07beef3cb6aca0eb6a14ce944b70d847527e52e194654e615ff27676a4410` |
+| 267 | `UST_TAM_KAYNAK_EKLERI/UST_MASTER17_OMNIUM_HERYERDE_HESAP_CIKTISI.txt` | 1802 | `014a1001cd652e9d95d5e93292dc69db431f056f15e0536e94a5485950d08093` |
+| 268 | `UST_TAM_KAYNAK_EKLERI/UST_T29_T32_v2.pdf` | 128220 | `ab550d6012eb5f1dda0328ff832664cb8423b1671e98b3b273af900a97b222c1` |
+| 269 | `UST_TAM_KAYNAK_EKLERI/UST_Theorem_Table.pdf` | 215330 | `53c0e954e0b574e027a508b57a8ab80e3efdb37ffeadd69030048a9f61ee954d` |
+| 270 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin (2)(1).txt` | 10751 | `e266b9457c71325dc0f529dc76b4960cf1b89bfc93888c601bd8d85e22bcb447` |
+| 271 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin (2).txt` | 11535 | `22bf40729a4d45e2278b80aff2d560516ada9fae23867a4d32d04d23f117b909` |
+| 272 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(1).txt` | 12731 | `19a136dce91457182a20371876e9097425f2198acf1f9e465ff8c6b8c8379a61` |
+| 273 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(10).txt` | 5880 | `d75024d6b91716589092fb8de91b86463b294ada9f9481b6ce9fad1e2595badc` |
+| 274 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(2).txt` | 17067 | `0d830ba229ce42643c89e20bfe2197c93ddac1284fdeaa13273fad924bbc80d2` |
+| 275 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261123-195414).txt` | 17611 | `e52d329d0dbc7c3bd34d95cab7d2dd3bf373dfe7fa243f7fec4b717009b120fe` |
+| 276 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261123-200430).txt` | 19690 | `86dae04ede4dbf06e9162490423b0855d64b7a7fc87e1770c8e2d9a5be4f6f6f` |
+| 277 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261123-202725).txt` | 10774 | `f08527f6a6f1962c1dcd46fcbd77ed78fdb36582b354a920c2276eca35d44a11` |
+| 278 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261123-213446).txt` | 11788 | `7bdb568ade58d9f83c287397bc7996c12298d94c4425d985def47091adae5f8a` |
+| 279 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261124-135006).txt` | 14523 | `1d639e94bb2f495c24b2bff79c505a7cd8ddf3f5566d2110d01379b2c3fbd053` |
+| 280 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261124-135006)_2.txt` | 14348 | `0420074fcaa82a164040ba724d3eba274a8ed4a88b39f2005504c9c4b48c9958` |
+| 281 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261124-143512).txt` | 11660 | `6906e6784eca834332b808e712c8d93829e32f81ff1b2a49764024095c724bee` |
+| 282 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261124-143512)_2.txt` | 11660 | `6906e6784eca834332b808e712c8d93829e32f81ff1b2a49764024095c724bee` |
+| 283 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-101416).txt` | 13064 | `e63cc57e205d033b1b858d2dc5978e7fbc0ed85dd1bb03376366f247e702e353` |
+| 284 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-101416)_2.txt` | 12896 | `23ec95b40e73b8b47ebe6e2c8d5a5e52adf57613a4166bd256d120bad5031ea7` |
+| 285 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-102908).txt` | 10712 | `2d3ef0ac4d326ada4a52c26053cf38633f81fcdc137b461d2e54a2d905e4b1cd` |
+| 286 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-102908)_2.txt` | 10712 | `2d3ef0ac4d326ada4a52c26053cf38633f81fcdc137b461d2e54a2d905e4b1cd` |
+| 287 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-103357).txt` | 13645 | `e28e389645062d044dcd0067b5a48e77bb4eeeed191c3763463cc22b16a62043` |
+| 288 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-103357)_2.txt` | 13645 | `e28e389645062d044dcd0067b5a48e77bb4eeeed191c3763463cc22b16a62043` |
+| 289 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-134436).txt` | 13481 | `ad6a1744c09712d809405047d0f8349d9bfe2ab3dc18cc4b78bf3f378fc64a9d` |
+| 290 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(20261127-134436)_2.txt` | 13346 | `48db94f1eb42e6bca0b482c117ad15bb15af0615f58a2fdfc122bf1d89e2663d` |
+| 291 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(3).txt` | 27104 | `df797c5b9a6df6a3491e1f1e84b26cca478cc26cbcb1055c8a367e307618e448` |
+| 292 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(3)_2.txt` | 27104 | `df797c5b9a6df6a3491e1f1e84b26cca478cc26cbcb1055c8a367e307618e448` |
+| 293 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(4).txt` | 25643 | `ca6c54db541f44bcab5398ecc63086fa3787c21f2315bc4964a564c545a2db58` |
+| 294 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(5).txt` | 26141 | `30f1ffd799ce9bd0b2a332bde981f7ec084851c41754f83f8b25865c790f5083` |
+| 295 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(6).txt` | 10657 | `8f110131cef3a537025b78ec02121bcc627ba9c485774d5e910fd4e02e0058b5` |
+| 296 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(7).txt` | 10386 | `65f74edfdb5deba15405ce2974db3011951d548f2b1f5119ab3bd2279520b9c6` |
+| 297 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(8).txt` | 6757 | `0bd3ea8b1aab01577e5fbe0ea3bf530a5ecb06c296eae0c16e1b7f319f5716dd` |
+| 298 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin(9).txt` | 9375 | `8385413f420267ca6c2fbacd4e6f0f8185b669614411951d7bbe48904984d459` |
+| 299 | `UST_TAM_KAYNAK_EKLERI/Yapıştırılan metin.txt` | 19577 | `6e9f24c9f8b925b5394c5ce3fa3fb7a452aa1cced4b783851ea062051d6365b3` |
+| 300 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026.zip` | 36654 | `56851e7f6c4a724396f02c58a954ab7ca4fc8da09c7279e8357ce6879aeede3c` |
+| 301 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/ANA_TEKNIK_RAPOR.md` | 25177 | `21c6fd3583c1949122f2bd6912dde04e563b7c19d3416a5670666870cc6862df` |
+| 302 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/FOCK16_WEYL.csv` | 2148 | `e7f4b77ffec176b95d33ae9063194b77df90f487afde8537dd66ad11c6e52ec4` |
+| 303 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/hesapla.py` | 12295 | `6fe0294b443ff29824cf3c3331e8a7e24675639c170b1cbe60ab440f98fe69b7` |
+| 304 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/HIZ_KUTLE.csv` | 379 | `eccf6399e8970c54aae3f44b882baa6d720296f2ba06f21c17eb6328e01c42c0` |
+| 305 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/KANAL_FOCK.csv` | 874 | `3c015d45ddb3dbdf635630ce209db9c866acb8d3543b36e8a0bfacfd4d2099e5` |
+| 306 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/KAYNAK_ENVANTERI.json` | 33716 | `82b464616d76254b01efaa9204389471d2d6eb770bffe15aaafd883f96be6c89` |
+| 307 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/README.md` | 1433 | `66d89ba554a51e993c6b716eb3f8003e0a0849aab1a1b942596a00e60c46894f` |
+| 308 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/SONUCLAR.json` | 8870 | `2919f3342b8865459795e158bd75686ac5e44506c8596bcbbb03a5c62a7f751c` |
+| 309 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/UV_GUC_SAYIMI.csv` | 102 | `d5b92cff442d24a9d3771f54561c2f8e497c5ad3b306f6a11ef5947003a69fdc` |
+| 310 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/VAKUM_BIR_ILMEK.csv` | 211 | `2bdd5a2a91a44b3604879829f42ed0f5f25c3ea36ee16fe344655fd1330be510` |
+| 311 | `UST_TUM_MODELLER_4D17_NIHAI_SENTEZ_2026/YENIDEN_CALISTIRMA_KAYDI.txt` | 3019 | `7d4c68e666944a732ab770b9f589bee816380c7525679a794b391a753afed3d9` |
+| 312 | `UST_UV_UNITARITY_AUDIT_2026.zip` | 6401 | `ab5baa8f40a44bbf940dd073b86f582595242ff8c6799f97183023a2a0ce0742` |
+| 313 | `UST_UV_UNITARITY_AUDIT_2026/results.json` | 1303 | `3fa45f9ce2562ac5bf9d97b96441e98d414a2f61842d9d467585e06caa2e69b2` |
+| 314 | `UST_UV_UNITARITY_AUDIT_2026/TEKNIK_RAPOR.md` | 6981 | `c4ecae868e6f50bee29dd4196936d8d38fccf91c1a8834577948ab5b12ce3f61` |
+| 315 | `UST_UV_UNITARITY_AUDIT_2026/verify.py` | 2406 | `bc95cb3f72925927b2f483ba76ab9db128bc9d5d007e0579e7ab4f0a009a6f1f` |
+| 316 | `Yapıştırılan metin(20261124-135006).txt` | 14523 | `1d639e94bb2f495c24b2bff79c505a7cd8ddf3f5566d2110d01379b2c3fbd053` |
+| 317 | `Yapıştırılan metin(20261124-143512).txt` | 11660 | `6906e6784eca834332b808e712c8d93829e32f81ff1b2a49764024095c724bee` |
+| 318 | `Yapıştırılan metin(20261127-101416).txt` | 13064 | `e63cc57e205d033b1b858d2dc5978e7fbc0ed85dd1bb03376366f247e702e353` |
+| 319 | `Yapıştırılan metin(20261127-102908).txt` | 10712 | `2d3ef0ac4d326ada4a52c26053cf38633f81fcdc137b461d2e54a2d905e4b1cd` |
+| 320 | `Yapıştırılan metin(20261127-103357).txt` | 13645 | `e28e389645062d044dcd0067b5a48e77bb4eeeed191c3763463cc22b16a62043` |
+| 321 | `Yapıştırılan metin(20261127-134436).txt` | 13481 | `ad6a1744c09712d809405047d0f8349d9bfe2ab3dc18cc4b78bf3f378fc64a9d` |
+
+---
+# EKSİKSİZ METİNSEL KAYNAK EKLERİ
+
+Bu bölümde kaynak metinleri yazım düzeltmesi veya formül ayıklaması yapılmadan verilir. PDF bölümleri, orijinal PDF’den seçilebilir metnin çıkarımıdır; görseller, matematik dizgisi ve sayfa şekli için ORIJINAL/PDF kullanılmalıdır. ZIP dosyaları ikili arşiv olarak ORIJINAL içinde aynen bulunmaktadır.
+
+
+## KAYNAK 001 — GUHCT_UST_434_SAYFA_DENETIM/GUHCT_434_SAYFA_AYRINTILI_DENETIM.md
+**Tür:** original | **Satır:** 573 | **SHA-256 UTF-8 metin:** 397a7d46e1309bd077fd9b7cab6e0e91b9efe1b743be65cbb69b3cefd12ab83f
+
+````text
+# GUHCT (434 sayfa) → UST MASTER17: sayfa indeksli bağımsız matematiksel denetim
+
+**Kaynak:** Anthony Jordon, *The Grand Unified Harmonic Collapse Theory: A Comprehensive Mathematical Framework*, PDF dosyası; dosyada 27 Mayıs 2025 tarihi yazıyor. **Kapsam:** Tam 434 PDF sayfası metin olarak işlendi. Sayfa dizini her sayfanın gerçek metninden otomatik çıkarılmış temsilî alıntıyı içerir; her satırın baştan sona insan yorumuyla doğrulandığı iddia edilmez. Derin matematiksel denetim aşağıdaki seçilmiş kritik eşitliklerde yapıldı. PDF sayfası ile basılı sayfa arasında başlangıçta 12 sayfalık fark vardır.
+
+## Yönetici sonucu
+Bu çalışma **UST denklemleri için güvenilir temel fizik türetimi olarak toptan benimsenmemelidir**. 17’li UST için kullanılabilir ana araçlar: (i) sonlu graf Hilbert uzayı ve öz-spektrumu, (ii) tam pozitif koşullu kuantum araçları, (iii) gerçek grup-temsil ve ayar hesabı için kıyaslanabilir yapı, (iv) kovaryant eylem ve Ward/Noether kontrol listesi, (v) matematiksel ispat yükümlülüğü tablosu. GUHCT’nin kendi Ontoloji/LQT/MCL aksiyomlarını UST’ye otomatik olarak dahil etmiyoruz.
+
+## I. Seçilmiş ana denklemler: doğrudan inceleme ve açık karşı örnekler
+
+### HCL+MCL — PDF 14–15 ve 24–28
+HCL dinamiği i dψ/dt=H_w ψ; MCL, e^{-β H_w} ve w→w−1 projeksiyonu kullanır. H Hermit ise exp(−iHt) üniterdir; β gerçelken exp(−βH) genel olarak üniter DEĞİLDİR. UST’de test edilebilecek tek şey uygun açık sistem/ölçüm dinamiğidir; UST’nin önceki üniter H17 cebrinin yerine koyulmamalıdır.
+
+### Born olasılığı — PDF 28–29 ve 51
+Metin, farklı ağırlıklar için P_i∝|c_i|²/w_i ve enerjiye dayalı P_i∝|c_i|² exp(−2βE_i) önerir. Örnek Born P=(0.8,0.2), w=(1,2): ağırlıklı P=(0.888889,0.111111); Born kuralı ancak eşit ağırlıklı veya özel limitte geri gelir. “Born kuralı genel türetildi” iddiası geçerli değildir.
+
+### U(1) faz–SO(3) operatörleri — PDF 24–26
+Bağımsız U(1) faz koordinatı θ ile SO(3) açı türevleri tanımlandığında [θ,−i∂φ_i]=0 çıkar, belgede yazılan i ε_ijk R_k değil. Bileşen arası faz bağlantısı ayrıca belirtilmediğinden iddia edilen komütatör formülü tanımlarından çıkmıyor.
+
+### Ağırlık fonksiyonu — PDF 26–28 ve 44–47
+Ağırlık w(C)=log₂⌈(C/C0)^γ⌉ ise genel olarak tamsayı değildir: C/C0=3, γ=1 ⇒ w=log₂3≈1.58496. Logaritmanın dışına tavan konmalı ya da tanım değişmeli. Bu yüzden tamsayı ağırlık ve sabit w düzeyi teoremleri yanlış tanımla tutarsız.
+
+### Üstten sınırlılık — PDF 26–27
+Knot crossing number c(K) ve Turing kompleksitesi s(C) tüm mümkün durumlar boyunca sınırsız büyüyebilir; sonlu bir küme/kesme konmadan global bir maksimum w_max yoktur.
+
+### SM ayar grupları — PDF 119–121 ve 317–321
+U(1)×SO(3) × düğüm dönüşümleri ile SU(3)×SU(2)×U(1) özdeş değildir. SO(3) ile SU(2) arasında Spin çift örtüsü ve spinor temsilleri ayrıca gerekir. SU(3) izomorfizmi açık ve sadık bir operatör temsilinin kurulmasıyla kanıtlanmalıdır.
+
+### Metrik–kaynak denklemi — PDF 131–132
+h_{μν}(x)=−16πG∫d⁴x′ T_{μν}(x′)/|x−x′| ifadesi dört boyutlu Lorentzian retardasyonlu Green fonksiyonunun yerine geçmez. Geciktirilmiş sınır koşulları, iz tersleme ve ∂² dalga operatörü gerekir.
+
+### Birleşik eylem ve varyasyon — PDF 355–357
+Belge K.13 etrafında −R/(16πG) ve kısmi türevli alan eylemini birleştiriyor; kendi varyasyonunda bir yerde ½□Ξ teriminden sonra faktör ½ kayboluyor. Standart kovaryant madde için işaret, tetrad, ölçü, kısıt, kaynağın doğru metrik varyasyonu gösterilmeden tam GR+QFT elde edilmiş sayılmaz.
+
+### Kozmolojik sabit — PDF 362
+Λ≈θc β² ℏ c⁵, θc=0.5, β=0.23 ifadesi sayısal olarak 0.02645 çarpan verir; doğal birimlerde gözlenen ~10⁻¹²² Planck ölçekli nicelikle tutarlı olduğu iddiası boyut ve ~120 mertebe açısından gösterilmemiştir.
+
+### Biçimsel ispat iddiası — PDF 388–403
+Lean/Coq benzeri teorem iskeleti metinleri fiilen çalışan çekirdek denetimli ispat sertifikası değildir. Aksiyomlardan sonsuz fiziksel olgunun çıktığını gösteren kapalı formal çıkarım zinciri yoktur.
+
+### Jones–düğüm ağırlığı — PDF 410–411
+Düğüm polinomunun ilk sıfırdan farklı türev derecesini hesaplamak topolojik polinom bir özelliktir; fiziksel hesaplama maliyeti veya parçacık elektrik yüküne eşit olduğunu tek başına kanıtlamaz.
+
+### Kod / simülasyon iddiası — PDF 384–401
+apply_hcl_rules, find_most_stable_config gibi tanımsız yordam içeren şema, ölçülen parçacık saçılma kesitlerini üreten tam yeniden üretilebilir simülasyon değildir.
+
+## II. 17-postülatıyla bağımsız hesaplar
+
+17-kapalı halka graf Laplasyeni L=2I−S−S†. Özgül spektrum λₙ=4sin²(πn/17), n=0,…,16. Sayısal eigvalsh kontrolü: λ₀≈3.19e-16, ilk pozitif λ=0.135055541191, maksimum λ=3.965946199368. Tr L=34, Tr L²=102. Kirchhoff ağaç teoremi: (1/17)∏ₙ₌₁¹⁶ λₙ=17.
+
+Spektral ısı izi K₁₇(t)=Tr exp(−tL): t=0.1 için 14.057955377784, t=1 için 5.244641483412, t=10 için 1.529039918552. Bunlar GUHCT kaynaklarındaki sayılardan türetilmedi; UST 17 grafı üzerinde önerilen transfer yönteminin **yeni, tam hesaplarıdır**. İç graf spektral izi 4B Seeley–DeWitt katsayılarıyla özdeş değildir.
+
+### UST’ye fiziksel olarak meşru bir kuantum haritası aktarımı
+Belgedeki MCL ağırlıklı seçimi yalnızca *karşılaştırma modeli* olarak, her sonuç için bir Kraus işleci Kᵢ=√qᵢ|i⟩⟨i| biçiminde seçmek mümkündür; ama ∑ᵢ Kᵢ†Kᵢ≠I ise tamamlayıcı başarısızlık sonucu K_fail=√(I−∑Kᵢ†Kᵢ) gerekir. Bu ancak qᵢ∈[0,1] ise mümkündür. Böyle bir araç (instrument) tutarlı olasılık tanımlar, fakat özgün GUHCT çöküş haritasının UST fiziksel postülatı olduğuna kanıt değildir. Gravitasyonel geri etki için durum güncellemesinin enerji-momentum kaynağı ve gürültü hesabı ayrıca gerekir.
+
+## III. UST aktarım kararı
+**Aktar (matematiksel araç):** Finite graf ve özmod spektral yöntemi; CP/Kraus harita ve Lindblad açık sistem kıyasları; gauge ve temsil tutarlılık testleri; birleştirilmiş eylemin Noether-Ward-Bianchi kontrol listesi; denklemin formal ispatı için modelleme disiplini.
+
+**Yalnız karşılaştırma:** LQT, HCL, MCL; düğüm polinomu/hesaplama ağırlığı; fenomenolojik çökme; grafik → sürekli metrik limitleri.
+
+**UST’ye fizik yasası olarak aktarma:** kanıtsız SU(3) kökeni, tüm parçacık kütlelerinin hesaplandığı iddiası, 0.026 Planck Λ’nin gözleme uyduğu iddiası, yanlış Born türetimi, evrensel sıfır sapmalı UV sonluluk ve bütün enerjilerde teorik tamlık.
+
+## IV. 434 sayfanın tam sayfa bazlı içerik indeksi
+Her giriş ilgili PDF sayfasının **gerçek metninden çıkarılmış kısa içerik özeti/alıntısı** ve konu etiketlerinden oluşur. Kaynağın tüm matematiksel önermelerinin doğruluğunu garanti eden bir doğrulama değil; sayfa sayfa inceleme arama haritasıdır. Kritik kanıtlar yukarıda ve seçilmiş sayfalarda ayrıca denetlenmiştir.
+
+
+### Kapak
+
+- **PDF s.1** (basılı ön kısım): The Grand Unified Harmonic Collapse Theory (GUHCT): A Comprehensive Mathematical Framework Anthony Jordon May 27, 2025 **[Etiketler:** çökme haritası**]
+
+### Özet
+
+- **PDF s.2** (basılı ön kısım): This treatise presents the Grand Unified Harmonic Collapse Theory (GUHCT), a comprehen- sive mathematical framework proposing a re-envisioning of fundamental reality as an active, **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, tamlık iddiası, kuantum alan**]
+
+### İçindekiler
+
+- **PDF s.3** (basılı ön kısım): 1 Introduction: The Quest for a Theory of Everything 1 1.4.1 Limitations of Current Unification Approaches . . . . . . . . . . . . . 6 **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, tamlık iddiası**]
+- **PDF s.4** (basılı ön kısım): 4.1 LQT Configurations and Their Hilbert Spaces . . . . . . . . . . . . . . . . . . 70 8.2.3 Derivation of Fermion Masses and Mixing Angles . . . . . . . . . . . 113 **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, Einstein varyasyonu, ayar simetrisi, çökme haritası**]
+- **PDF s.5** (basılı ön kısım): 10.3.3 Derivation of Electroweak Symmetry Breaking . . . . . . . . . . . . . 135 11.1.1 Mathematical Structure of the Pre-Geometric Phase . . . . . . . . . . . 139 **[Etiketler:** Einstein varyasyonu, Lagranjiyen, kozmolojik uygulama, kara delik, karanlık madde**]
+- **PDF s.6** (basılı ön kısım): 12.4.2 Predictions for the Matter Power Spectrum . . . . . . . . . . . . . . . 158 12.4.3 Potential Deviations from Standard Cosmology . . . . . . . . . . . . . 159 **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, kara delik, Lorentz invariansı**]
+- **PDF s.7** (basılı ön kısım): 15.4.1 Consciousness as a High-Weight Phenomenon . . . . . . . . . . . . . 187 15.5 Unifying Framework for Cross Domain Applications . . . . . . . . . . . . . . 188 **[Etiketler:** MCL/Born bağlantısı, çökme haritası, Lorentz invariansı, düğüm topolojisi**]
+- **PDF s.8** (basılı ön kısım): D.6 Wave-Particle Duality and Double-Slit Experiment . . . . . . . . . . . . . . . 231 D.8 Quantum Tunneling and the Quantum Zeno Effect . . . . . . . . . . . . . . . . 236 **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, Lagranjiyen, tamlık iddiası**]
+- **PDF s.9** (basılı ön kısım): H.1 Emergence of the Hilbert Space Structure . . . . . . . . . . . . . . . . . . . . 290 H.2.1 The HCL Evolution Equation at Weight Level . . . . . . . . . . 292 𝑤= 1 **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, Higgs**]
+- **PDF s.10** (basılı ön kısım): J.1 From Pre-Geometric Substrate to Continuous Spacetime . . . . . . . . . . . . 323 J.2 Emergence of the Einstein Field Equations . . . . . . . . . . . . . . . . . . . . 326 **[Etiketler:** Einstein varyasyonu, Lagranjiyen, kozmolojik uygulama, kara delik, Lorentz invariansı**]
+- **PDF s.11** (basılı ön kısım): L.3.2 DNA Replication and Transcription in GUHCT . . . . . . . . . . . . . 364 L.4.1 Consciousness as an Emergent Phenomenon . . . . . . . . . . . . . . 367 **[Etiketler:** çökme haritası, tamlık iddiası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.12** (basılı ön kısım): N.4 Proofs for Spacetime and General Relativity Emergence . . . . . . . . . . . . 406 N.4.1 Derivation of the Einstein Field Equations . . . . . . . . . . . . . . . . 406 **[Etiketler:** Einstein varyasyonu, ayar simetrisi, Lagranjiyen, ispat iddiası, Higgs**]
+
+### Giriş
+
+- **PDF s.13** (basılı 1): The pursuit of a Theory of Everything (ToE) represents the pinnacle of theoretical physics—a single, coherent framework capable of describing all fundamental forces and particles of nature, **[Etiketler:** Einstein varyasyonu, tamlık iddiası, karanlık madde, karanlık enerji**]
+- **PDF s.14** (basılı 2): GUHCT draws inspiration from these approaches while introducing novel elements. It is 1. The remarkable effectiveness of mathematics in describing physical reality suggests a **[Etiketler:** çökme haritası, tamlık iddiası, düğüm topolojisi**]
+- **PDF s.15** (basılı 3): where each term corresponds to dynamics in a different component of the LQT state space, and represents interactions between these components. 𝐻(𝑖𝑛𝑡)𝑤 **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, Einstein varyasyonu, ayar simetrisi, çökme haritası**]
+- **PDF s.16** (basılı 4): This treatise is organized to provide a comprehensive exposition of GUHCT, from its mathe- matical foundations to its empirical predictions and philosophical implications: **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, ayar simetrisi, çökme haritası, Lagranjiyen**]
+- **PDF s.17** (basılı 5): physics, particularly at the Planck scale where quantum effects of gravity become significant, is the central challenge addressed by candidate ToEs. **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, tamlık iddiası, karanlık madde**]
+- **PDF s.18** (basılı 6): for the observed pattern of particle masses and mixing angles, requires approximately 19 arbi- trary parameters to be input by hand, fails to account for dark matter and dark energy (which **[Etiketler:** Einstein varyasyonu, ayar simetrisi, Lagranjiyen, renormalizasyon, Yukawa**]
+- **PDF s.19** (basılı 7): 2. Loop Quantum Gravity (LQG): LQG provides a background-independent quantization of spacetime geometry but struggles to incorporate matter fields naturally and recover the **[Etiketler:** olasılık normlaması, üniterlik, çökme haritası, renormalizasyon, kuantum alan**]
+- **PDF s.20** (basılı 8): The mathematical inconsistency between these two processes can be formalized as follows. Let be the unitary evolution operator from time to and the projection 𝒰(𝑡2, 𝑡1) 𝑡1 𝑡2, 𝒫𝑖beoperator corresponding to measurement outcome Then: 𝑖. **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, Lagranjiyen, renormalizasyon**]
+- **PDF s.21** (basılı 9): GUHCT provides a framework for addressing these questions through its hierarchical struc- ture, with LQTs as the fundamental entities from which all higher-level structures and dynamics **[Etiketler:** kozmolojik uygulama, kara delik, tamlık iddiası, ispat iddiası, karanlık madde**]
+- **PDF s.22** (basılı 10): The need for a new theoretical framework in physics arises from the limitations of cur- rent theories and approaches. The Standard Model, while highly successful, contains **[Etiketler:** MCL/Born bağlantısı, çökme haritası, tamlık iddiası, düğüm topolojisi**]
+- **PDF s.23** (basılı 11): The LQT state space has several important mathematical properties: Σ 1. is a product space with both continuous and discrete components Σ **[Etiketler:** olasılık normlaması, tamlık iddiası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.24** (basılı 12): The Harmonic Computational Language (HCL) provides the mathematical formalism for de- scribing the dynamics of LQTs. HCL is defined by a set of operators and evolution equations **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.25** (basılı 13): The derivative 𝜕𝜃 how the phase changes under infinitesimal rotations, which is 𝜕𝜙𝑖capturesgiven by rotations around the Therefore: 𝜖𝑖𝑗𝑘for 𝑘-axis. The remaining commutation relations can be proven through similar explicit calculations. **[Etiketler:** üniterlik, ispat iddiası**]
+- **PDF s.26** (basılı 14): The interaction term also constructed to be Hermitian by ensuring that for each term ̂𝐻𝑖𝑛𝑡is there is a corresponding term𝛾𝑖𝑗̂𝑂𝑖̂𝑂𝑗, 𝛾𝑗𝑖̂𝑂𝑗̂𝑂𝑖with 𝛾𝑖𝑗= 𝛾∗𝑗𝑖.Part Energy Boundedness. For the Hamiltonian to be physically meaningful, it should have a ground state (lowest e **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, tamlık iddiası, ispat iddiası**]
+- **PDF s.27** (basılı 15): 4. Complexity Correspondence: Higher weight corresponds to higher complexity Part Positivity. Each component weight function is constructed to be strictly positive: **[Etiketler:** ispat iddiası**]
+- **PDF s.28** (basılı 16): • increases with the crossing number of the knot 𝑤𝐾(𝐾) • increases with the space complexity of the computational state 𝑤𝐶(𝐶) **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, tamlık iddiası, ispat iddiası**]
+- **PDF s.29** (basılı 17): This recovers the Born rule of standard quantum mechanics as a special case of MCL. Part Post-Collapse Evolution. After collapse, the system evolves unitarily according to the **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, kozmolojik uygulama, tamlık iddiası**]
+- **PDF s.30** (basılı 18): 3. Möbius Collapse Logic (MCL): This describes the non-unitary, irreversible process by which complex LQT configurations collapse. MCL introduces a hierarchical struc- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, Einstein varyasyonu, ayar simetrisi**]
+- **PDF s.31** (basılı 19): • Chapter 6: Cosmological Applications: We apply GUHCT to cosmology, deriving the inflationary potential, explaining the nature of dark matter and dark energy, and predicting **[Etiketler:** MCL/Born bağlantısı, kozmolojik uygulama, karanlık madde, karanlık enerji**]
+
+### Postülatlar ve matematiksel temel
+
+- **PDF s.32** (basılı 20): In this chapter, we present the fundamental axioms that form the foundation of the Grand Uni- fied Harmonic Collapse Theory (GUHCT). These core postulates are the irreducible principles **[Etiketler:** çökme haritası, kozmolojik uygulama, tamlık iddiası, ispat iddiası**]
+- **PDF s.33** (basılı 21): To prove uniqueness, assume there exist two distinct LQT configurations 𝒞𝒮and 𝒞′𝒮thatdescribe the same physical system Then, by the invertibility of we would have: 𝒮. Φ, But since is a bijection (as we construct it to be), this implies contradicting our Φ 𝒞𝒮= 𝒞′𝒮,assump **[Etiketler:** düğüm topolojisi**]
+- **PDF s.34** (basılı 22): The space of knots of all possible knots and links up to ambient isotopy. A knot 𝒦consistsis a closed, non-self-intersecting curve embedded in three-dimensional space, while a link is a collection of knots that may be intertwined. Two knots or links are considered equiv **[Etiketler:** düğüm topolojisi**]
+- **PDF s.35** (basılı 23): • The HOMFLY-PT polynomial A two-variable generalization of both the Jones 𝑃𝐾(𝑎, 𝑧): and Alexander polynomials, defined by the skein relation: • The Kauffman polynomial Another two-variable polynomial defined using 𝐹𝐾(𝑎, 𝑥): the Kauffman bracket: **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.36** (basılı 24): Another important measure is the writhe of a knot, defined as the sum of the signs of all Definition 2.1.7 (Writhe): The writhe of a knot a fixed diagram defined as: 𝐾with 𝐷is **[Etiketler:** ayar simetrisi, ispat iddiası, düğüm topolojisi**]
+- **PDF s.37** (basılı 25): where the space of all Turing machines, and the space of all possible configura- 𝒯ℳis Σ𝑀istions of Turing machine 𝑀. A computational state be characterized by several important measures: 𝐶∈𝒞can Definition 2.1.10 (Time Complexity): The time complexity of a computational  **[Etiketler:** ispat iddiası**]
+- **PDF s.38** (basılı 26): The specific values of these constants are derived from the fundamental parameters of where and the fundamental parameters introduced in the MCL formalism. 𝜂, 𝜆𝑤, 𝛾, 𝛽are **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.39** (basılı 27): The space of all possible LQT configurations is denoted by 𝒞: Definition 2.1.16 (Weight Function): The weight function a natural 𝑤∶𝒞→ℕassignsnumber to each LQT configuration based on its complexity: **[Etiketler:** ispat iddiası**]
+- **PDF s.40** (basılı 28): Part Discreteness. The ceiling function any real number the smallest integer ⌈𝑥⌉maps 𝑥togreater than or equal to Therefore, all 𝑥. 𝑤(𝐶) ∈ℕfor 𝐶∈𝒞.Part Approximate Additivity. For non-interacting configurations and the total com- 𝐶1 𝐶2,plexity is: For large values, when  **[Etiketler:** metin/kaynak**]
+- **PDF s.41** (basılı 29): where is the Hilbert space associated with the LQT state ℋ𝜆(𝑣) 𝜆(𝑣). For a configuration with LQTs, each with state space dimension this simplifies 𝑛identical 𝑑,to: Proof. The Hilbert space the tensor product of the Hilbert spaces of the individual LQTs: ℋ𝐶is **[Etiketler:** ispat iddiası**]
+- **PDF s.42** (basılı 30): Postulate 3: The unitary evolution of LQT configurations is governed by the Harmonic Com- putational Language (HCL), which consists of a set of operators acting on the Hilbert {𝐻𝑤}spaces The time evolution of a state weight level given by the Schrödinger- {ℋ𝑤}. \|Ψ𝑤⟩at 𝑤 **[Etiketler:** üniterlik, düğüm topolojisi**]
+- **PDF s.43** (basılı 31): Mathematically, these operators can be represented as: where is the knot obtained by applying the Reidemeister move to knot and 𝑅𝑖(𝐾) 𝑖-th 𝐾, is the knot sum of and𝐾1#𝐾2 𝐾1 𝐾2. **[Etiketler:** düğüm topolojisi**]
+- **PDF s.44** (basılı 32): Connection operators modify the graph structure of LQT configurations. They include: • Link creation: which establishes a connection between two previously unconnected 𝐿+, LQTs. **[Etiketler:** MCL/Born bağlantısı, çökme haritası, düğüm topolojisi**]
+- **PDF s.45** (basılı 33): where the computational state of LQT 𝐶𝑣is 𝑣. The topological complexity can be defined using knot invariants: where is the Jones polynomial of the knot with LQT and a 𝑉𝐾𝑣(𝑡) 𝐾𝑣associated 𝑣, 𝛼isconstant. **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.46** (basılı 34): Part Discreteness. The ceiling function the definition of ensures that it takes only ⌈⋅⌉in 𝑤(𝐶)integer values, so all configurations 𝑤(𝐶) ∈ℤfor 𝐶.Part Scale invariance. If we rescale the complexity measure by a factor that 𝜆such 𝒞′(𝐶) = and simultaneously rescale the re **[Etiketler:** tamlık iddiası, ispat iddiası**]
+- **PDF s.47** (basılı 35): Raising a non-negative number to the power in a non-negative number. Therefore, 𝛾results for all configurations𝑤(𝐶) ≥0 𝐶. Thus, the weight function maps the continuous space of LQT configurations to the 𝑤(𝐶)discrete set of weight levels {0, 1, 2, …}. Postulate 5: Each q **[Etiketler:** ispat iddiası**]
+- **PDF s.48** (basılı 36): Therefore, which implies ⟨𝐻2𝑤⟩−⟨𝐻𝑤⟩2 ≥0, 𝐼𝑤≥0.Part Equality Condition. The Cauchy-Schwarz inequality becomes an equality if and only if the vectors are linearly dependent. In this case, that means some constant 𝐻𝑤\|Ψ𝑤⟩= 𝜆\|Ψ𝑤⟩for which is precisely the condition for be an **[Etiketler:** metin/kaynak**]
+- **PDF s.49** (basılı 37): This expression shows that with the squared energy differences 𝐼𝑤increases (𝐸𝑖−𝐸𝑗)2 weighted by the probabilities Therefore, with the spread of the energy \|𝑐𝑖\|2\|𝑐𝑗\|2. 𝐼𝑤increasesdistribution. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası, ispat iddiası**]
+- **PDF s.50** (basılı 38): Formally, if we define the weight operator that any state 𝑊such 𝑊\|Ψ𝑣⟩= 𝑣\|Ψ𝑣⟩for \|Ψ𝑣⟩at weight level then: 𝑣, This confirms that the collapsed state has weight level 𝑤−1.Part Energy Selection. The factor the collapse operator preferentially selects lower- 𝑒−𝛽𝐻𝑤inenergy c **[Etiketler:** olasılık normlaması, çökme haritası**]
+- **PDF s.51** (basılı 39): Part Emergence of the Born Rule. To show how the Born rule emerges from the MCL collapse mechanism, let’s consider a special case where the state a superposition of \|Ψ𝑤⟩isstates that project onto distinct states at weight level 𝑤−1: **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.52** (basılı 40): Postulate 7: The coupling constant weight levels is given by: 𝜆𝑤between 𝑤and 𝑤−1 This postulate establishes the coupling strength between adjacent weight levels. The cou- **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kuantum alan**]
+- **PDF s.53** (basılı 41): The core postulates of GUHCT establish a framework where reality is composed of dis- crete entities called Light-Quanta-Tokens (LQTs) with internal topological and compu- **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası**]
+- **PDF s.54** (basılı 42): Having established the core postulates of GUHCT in the previous chapter, we now develop the mathematical formalism in greater detail. This chapter provides rigorous definitions, deriva- **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.55** (basılı 43): Part Product Space Structure. By definition, a Cartesian Σ = 𝑈(1) × 𝑆𝑂(3) × 𝑇× 𝑁isproduct of four spaces. To show that it has a well-defined measure, we need to establish that each component space has a well-defined measure and that these measures can be combined to **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.56** (basılı 44): The space of all knots, up to equivalence, forms a moduli space. This space has a rich struc- ture, characterized by knot invariants such as the Jones polynomial, the Alexander polynomial, **[Etiketler:** ayar simetrisi, düğüm topolojisi**]
+- **PDF s.57** (basılı 45): Any rotation in can be parameterized using Euler angles or, equivalently, 𝑆𝑂(3) (𝛼, 𝛽, 𝛾)using an axis-angle representation where a unit vector representing the axis of rotation (̂𝑛, 𝜃), ̂𝑛isand the angle of rotation. 𝜃is The component is essential for capturing the ori **[Etiketler:** ayar simetrisi, düğüm topolojisi**]
+- **PDF s.58** (basılı 46): The computational component the space of computational states. This can be 𝑁representsformalized using concepts from theoretical computer science, particularly computational com- • a computational model (e.g., a Turing machine, a cellular automaton, a quantum 𝑀is circui **[Etiketler:** ispat iddiası**]
+- **PDF s.59** (basılı 47): We can encode this information into an element of follows: 𝑁as where the number of steps executed so far. 𝑡is The transition function the UTM induces a transition function on 𝛿of 𝑁: **[Etiketler:** ispat iddiası, kuantum alan**]
+- **PDF s.60** (basılı 48): The inner product on this span is defined by extending the orthonormality condition linearly: where \|𝜓⟩= ∑𝑛𝑖=1 𝑐𝑖\|𝜎𝑖⟩and \|𝜙⟩= ∑𝑚𝑗=1 𝑑𝑗\|𝜏𝑗⟩. This inner product makes an inner product space. However, it is not complete, span{\|𝜎⟩}𝜎∈Σas it does not contain limits of Cauchy  **[Etiketler:** üniterlik, tamlık iddiası**]
+- **PDF s.61** (basılı 49): That is, spanned by basis states corresponding to LQT configurations with weight ℋ𝑤islevel 𝑤. The weight subspaces are mutually orthogonal: This follows from the orthonormality of the basis states: **[Etiketler:** üniterlik, ispat iddiası**]
+- **PDF s.62** (basılı 50): The choice of as the symmetry group is motivated by the fact that it contains the 𝑆𝑈(2𝑤)necessary subgroups to account for the observed symmetries in particle physics, while also providing a natural way to incorporate the weight level the fundamental structure. 𝑤intoPar **[Etiketler:** üniterlik, ayar simetrisi, düğüm topolojisi**]
+- **PDF s.63** (basılı 51): • a mapping that assigns to each edge representation 𝜌is 𝑒∈𝐸a 𝜌𝑒of 𝑆𝑈(2𝑤). • a mapping that assigns to each vertex intertwiner the representa- 𝜄is 𝑣∈𝑉an 𝜄𝑣between tions of the edges incident to 𝑣. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, Lorentz invariansı, ispat iddiası**]
+- **PDF s.64** (basılı 52): where the initial state, and is the Laplacian operator on the spin network. \|𝜓0⟩is Δ For a spin network with symmetry group the spectral dimension can be calculated 𝑆𝑈(2𝑤),as follows. where is the return probability of a random walk after time 𝑃(𝑡) 𝑡. For the pre-geomet **[Etiketler:** olasılık normlaması**]
+- **PDF s.65** (basılı 53): However, this is the spectral dimension of the full spin network structure. The effective dimension of the pre-geometric substrate is modified by quantum fluctuations and the specific **[Etiketler:** MCL/Born bağlantısı, çökme haritası, Lorentz invariansı, renormalizasyon**]
+- **PDF s.66** (basılı 54): The effective action can be derived from the partition function of the pre-geometric 𝑆eff substrate: where the degrees of freedom of the pre-geometric substrate, and is the 𝜙represents 𝑆[𝜙]action. **[Etiketler:** ayar simetrisi, Lagranjiyen, Lorentz invariansı**]
+- **PDF s.67** (basılı 55): reduction. This residual symmetry group includes the Lorentz group which preserves 𝑆𝑂(1, 3),the Minkowski metric with signature (−, +, +, +). Part Topological Invariants. The dimensional reduction process preserves certain topological **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, Lorentz invariansı, tamlık iddiası**]
+- **PDF s.68** (basılı 56): These operators satisfy the following commutation relations: These commutation relations ensure that the operators form a well-defined algebraic struc- **[Etiketler:** metin/kaynak**]
+- **PDF s.69** (basılı 57): for all 𝑣, 𝑤∈𝑉. In the context of HCL, we can define operators: These are precisely the anti-commutation relations of the Clifford algebra where 𝐶𝑙(𝑉, 𝑄), the real vector space spanned by and the quadratic form defined by𝑉is {𝛾𝜎, 𝛾′𝜎}𝜎∈Σ, 𝑄is and𝑄(𝛾𝜎, 𝛾𝜎′) = 𝑄(𝛾′𝜎, 𝛾′𝜎′ **[Etiketler:** üniterlik**]
+- **PDF s.70** (basılı 58): Part Free Hamiltonian. The free Hamiltonian represents the energy of LQTs in the 𝐻0absence of interactions. It is diagonal in the basis of LQT configurations: where is the energy of an LQT with state 𝐸(𝜎) 𝜎. The energy function on the specific properties of the LQT stat **[Etiketler:** ispat iddiası**]
+- **PDF s.71** (basılı 59): The transformation term processes where LQTs change their state: 𝐻𝑡𝑟𝑎𝑛𝑠𝑓𝑜𝑟𝑚represents where is the amplitude for transforming an LQT from state state 𝑉𝑡𝑟𝑎𝑛𝑠𝑓𝑜𝑟𝑚(𝜎, 𝜎′) 𝜎to 𝜎′. The interaction amplitudes and on the specific details 𝑉𝑐𝑟𝑒𝑎𝑡𝑒, 𝑉𝑎𝑛𝑛𝑖ℎ𝑖𝑙𝑎𝑡𝑒, 𝑉𝑡𝑟𝑎𝑛𝑠𝑓𝑜𝑟𝑚dependo **[Etiketler:** üniterlik**]
+- **PDF s.72** (basılı 60): Using the commutation relations of creation and annihilation operators, we can show that for all Therefore,[𝑎†𝜎𝑎𝜎, 𝑎†𝜎′𝑎𝜎′] = 0 𝜎, 𝜎′ ∈Σ. [𝐻0, 𝑊] = 0. For the interaction Hamiltonian the commutation with constraints on the 𝐻𝑖𝑛𝑡, 𝑊imposesinteraction amplitudes. Specifica **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, ispat iddiası**]
+- **PDF s.73** (basılı 61): In the context of MCL, when a quantum state weight level unstable (i.e., \|Ψ𝑤⟩at 𝑤becomesits stability measure the threshold it undergoes a collapse to weight level 𝐼𝑤exceeds 𝜆𝑤), 𝑤−1.This collapse process should maximize the entropy production. The entropy of a quantum  **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası, Lagranjiyen**]
+- **PDF s.74** (basılı 62): To see how this emerges from MCL, let’s consider a state weight level \|Ψ𝑤⟩= ∑𝑖𝑐𝑖\|𝑖𝑤⟩at where energy eigenstates with𝑤, \|𝑖𝑤⟩are 𝐻𝑤\|𝑖𝑤⟩= 𝐸𝑖\|𝑖𝑤⟩. After MCL collapse, the state becomes: Assuming that each energy eigenstate weight level onto a corresponding \|𝑖𝑤⟩at 𝑤projectse **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.75** (basılı 63): where is a reference energy (e.g., the minimum energy). 𝐸0 Substituting this into the expression for 𝑃(𝑖): where the typical energy difference scale. Δ𝐸represents Therefore, in the limit we have which is the Born rule. 𝛽Δ𝐸→0, 𝑃(𝑖) →\|𝑐𝑖\|2, Case 2: Measurement of a compat **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.76** (basılı 64): primitive concept that causes the wavefunction to collapse according to the Born rule. This collapse is not explained by the unitary evolution of the Schrödinger equation. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası**]
+- **PDF s.77** (basılı 65): The irreversibility of the MCL collapse process explains the irreversibility of quantum mea- surement. The loss of information during collapse corresponds to the reduction of the quantum **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası**]
+- **PDF s.78** (basılı 66): Part Positive Semi-definiteness. The stability operator positive semi-definite, meaning 𝑆𝑤isthat for any state we have: \|Ψ𝑤⟩, This property ensures that the stability measure always non-negative, which is a nec- 𝐼𝑤isessary condition for a physical measure of instability **[Etiketler:** ispat iddiası**]
+- **PDF s.79** (basılı 67): Furthermore, the stability measure is additive for non-interacting subsystems. If \|Ψ𝑤⟩= then:\|Ψ𝐴𝑤⟩⊗\|Ψ𝐵𝑤⟩, (3.151) 𝐼𝑤(\|Ψ𝑤⟩) = 𝐼𝑤(\|Ψ𝐴𝑤⟩) + 𝐼𝑤(\|Ψ𝐵𝑤⟩) This additivity property means that the stability measure of a composite system is the sum **[Etiketler:** MCL/Born bağlantısı, çökme haritası, tamlık iddiası**]
+- **PDF s.80** (basılı 68): The MCL framework provides a complete mathematical description of the non-unitary collapse process that complements the unitary evolution governed by HCL. The MCL **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, tamlık iddiası**]
+
+### Kuantum mekaniği
+
+- **PDF s.81** (basılı 69): • is the normalized Haar measure on which for any measurable set 𝜇𝑈(1) 𝑈(1), 𝐴⊂[0, 2𝜋) is given by: 1 (4.2) 𝜇𝑈(1)(𝐴) = 𝑑𝜙 2𝜋∫𝐴 • is the normalized Haar measure on which for any measurable set 𝜇𝑆𝑂(3) 𝑆𝑂(3), 𝐵⊂ is given by: 𝑆𝑂(3) 1 sin (4.3) 𝜇𝑆𝑂(3)(𝐵) = 𝛽𝑑𝛼𝑑𝛽𝑑𝛾 8𝜋2 ∫𝐵 **[Etiketler:** düğüm topolojisi**]
+- **PDF s.82** (basılı 70): The Hilbert space associated with a single LQT is the space of square- ℋΣ = 𝐿2(Σ, 𝜇Σ),integrable functions on with respect to the measure Σ 𝜇Σ. A quantum state can be represented as a wave function that: \|𝜓⟩∈ℋΣ 𝜓∶Σ →ℂsuch The inner product between two states defined as: **[Etiketler:** metin/kaynak**]
+- **PDF s.83** (basılı 71): The inner product between two states defined as: \|Ψ𝐶⟩and \|Φ𝐶⟩is The weight function assigns an integer weight level to each LQT configuration based on 𝑤(𝐶)its complexity. The formal definition is: **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.84** (basılı 72): This monotonicity property ensures that more complex configurations have higher weight Part Additivity. The weight function is additive for non-interacting configurations: 𝑤(𝐶) if and are non-interacting.𝑤(𝐶1 ∪𝐶2) = 𝑤(𝐶1) + 𝑤(𝐶2) 𝐶1 𝐶2 Two configurations are non-interac **[Etiketler:** düğüm topolojisi**]
+- **PDF s.85** (basılı 73): This symmetry invariance ensures that the weight function respects the fundamental symme- tries of the LQT state space, which is important for the consistency of the GUHCT framework. **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.86** (basılı 74): This direct sum structure means that any state be written as: \|Ψ⟩∈ℱcan where an state, and complex coefficients satisfying \|Ψ𝑛⟩∈ℋ𝑛is 𝑛-LQT 𝑐𝑛are ∑∞𝑛=0 \|𝑐𝑛\|2 =1. The inner product on defined as: ℱis **[Etiketler:** kuantum alan**]
+- **PDF s.87** (basılı 75): Part Representation of Dynamics. The Fock space admits a representation of the HCL and MCL dynamics. The HCL Hamiltonian on the Fock space as: 𝐻𝐻𝐶𝐿acts **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, tamlık iddiası**]
+- **PDF s.88** (basılı 76): In this chapter, we demonstrate how quantum mechanics emerges from the GUHCT framework. We show that the Hilbert space structure, Schrödinger equation, Born rule, and other features of **[Etiketler:** MCL/Born bağlantısı, ispat iddiası**]
+- **PDF s.89** (basılı 77): The isomorphism between this subspace of is established by mapping each ℋ𝑄and ℱ𝑤(Σ)quantum state a corresponding LQT configuration that satisfies \|𝜓⟩∈ℋ𝑄to \|Ψ𝑤⟩∈ℱ𝑤(Σ)the constraints. Part Emergence of Inner Product. The inner product on from the MCL dynam- ℋ𝑄emergesics.  **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.90** (basılı 78): This mapping preserves the algebraic structure of the tensor product, including the bilinear- ity and the action of operators. For example, if an operator on to an 𝑂𝐴is ℋ𝐴correspondingHCL operator and an operator on to an HCL operator ̂𝑂𝐴on \|Ψ𝐴𝑤⟩, 𝑂𝐵is ℋ𝐵corresponding t **[Etiketler:** üniterlik, ispat iddiası**]
+- **PDF s.91** (basılı 79): where is the quantum time evolution operator. 𝑈(𝑡) For the isomorphism to be preserved under time evolution, we need: where the correspondence under the isomorphism. ≅denotes This implies that or more precisely, the quan- 𝑈(𝑡) ≅𝑒−𝑖𝐻𝐻𝐶𝐿𝑡, 𝑈(𝑡) = 𝑒−𝑖𝐻𝑡/ℏwhere 𝐻istum Hamil **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası**]
+- **PDF s.92** (basılı 80): This linearity carries over to the quantum Hamiltonian the mapping ensuring 𝐻through ℳ,that quantum evolution is linear. Similarly, the HCL Hamiltonian Hermitian, meaning that This 𝐻𝐻𝐶𝐿is 𝐻†𝐻𝐶𝐿= 𝐻𝐻𝐶𝐿.property ensures that the time evolution operator unitary: 𝑒−𝑖𝐻𝐻𝐶𝐿𝑡is **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası, ispat iddiası**]
+- **PDF s.93** (basılı 81): Assuming that the energy eigenstates of approximately aligned with the product 𝐻𝑤arestates and that the projection maps each product state to a corresponding \|𝑖𝑤⟩⊗\|𝐴𝑖⟩, Π𝑤−1state at weight level the collapsed state becomes: 𝑤−1, where the energy of the state 𝐸𝑖is \|𝑖𝑤⟩⊗\| **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.94** (basılı 82): Thus, the non-commutativity of quantum observables emerges from the more fundamental Part Uncertainty Principle. The uncertainty principle emerges from the stability measure **[Etiketler:** MCL/Born bağlantısı, çökme haritası**]
+
+### Standart Model ön açılım
+
+- **PDF s.95** (basılı 83): In this chapter, we demonstrate how the Standard Model of particle physics emerges from the GUHCT framework. We show that the gauge symmetries, particle content, and interactions of **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, ispat iddiası**]
+- **PDF s.96** (basılı 84): To maintain the invariance of the effective dynamics under this local transformation, we need to introduce a gauge field that transforms as: 𝐴𝜇(𝑥) **[Etiketler:** ayar simetrisi, Lagranjiyen**]
+- **PDF s.97** (basılı 85): of represents the topological structure of an LQT, which can be characterized𝑇component Σby knot invariants. Certain classes of knots exhibit symmetries that can be described by the group 𝑆𝑈(3).Specifically, the trefoil knot and its generalizations have symmetries relat **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, Lagranjiyen, düğüm topolojisi**]
+- **PDF s.98** (basılı 86): emerges from the LQT configurations through the following process: 1. Fermions (quarks and leptons) emerge as excitations of the LQT state space with half- **[Etiketler:** ayar simetrisi, ispat iddiası, Higgs**]
+- **PDF s.99** (basılı 87): Part Gauge Bosons. Gauge bosons (photon, W and Z bosons, gluons) emerge as mediators of interactions between LQTs. In the GUHCT framework, these bosons correspond to collective **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, Higgs**]
+- **PDF s.100** (basılı 88): The interactions of the Higgs boson with other particles emerge from the HCL dynamics of LQT configurations. The Yukawa couplings between the Higgs and fermions, which give rise **[Etiketler:** MCL/Born bağlantısı, çökme haritası, Lagranjiyen, ispat iddiası, Yukawa**]
+- **PDF s.101** (basılı 89): where the covariant derivative, and the electro- 𝐷𝜇= 𝜕𝜇−𝑖𝑒𝐴𝜇is 𝐹𝜇𝜈= 𝜕𝜇𝐴𝜈−𝜕𝜈𝐴𝜇ismagnetic field strength tensor. The coupling constant electric charge) emerges from the fundamental parameters of 𝑒(the **[Etiketler:** Lagranjiyen, ispat iddiası, Higgs, fermiyon nesli**]
+- **PDF s.102** (basılı 90): Thus, the weak interaction emerges from the rotational dynamics of LQTs in the GUHCT Part Strong Interaction. The strong interaction emerges from the topological dynamics of **[Etiketler:** MCL/Born bağlantısı, çökme haritası, Lagranjiyen, düğüm topolojisi, Higgs**]
+- **PDF s.103** (basılı 91): the threshold it undergoes MCL collapse to a configuration weight 𝜆𝑤= 10−𝑤𝜂, \|Ψ𝑤−1⟩atlevel 𝑤−1. The collapsed configuration reduced symmetry, specifically breaking the \|Ψ𝑤−1⟩has 𝑆𝑈(2)× down to This symmetry breaking is analogous to the Higgs mecha-𝑈(1)𝑌symmetry 𝑈(1)𝐸𝑀.n **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, ispat iddiası, Yukawa**]
+- **PDF s.104** (basılı 92): As shown in the previous theorem, these coupling constants are related to the fundamental The Weinberg angle emerges from the fundamental parameters: 𝜃𝑊also **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, renormalizasyon, Yukawa**]
+- **PDF s.105** (basılı 93): Thus, the fermion masses can be derived from the weight levels and stability measures of Part Mixing Angles. The mixing angles (CKM and PMNS matrices) can be derived from the **[Etiketler:** MCL/Born bağlantısı, çökme haritası, Higgs, fermiyon nesli**]
+- **PDF s.106** (basılı 94): These relations provide a deeper understanding of the Higgs parameters in terms of the Thus, the Higgs parameters can be derived from the MCL collapse process in the GUHCT **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, Higgs**]
+
+### Geometrinin ortaya çıkışı
+
+- **PDF s.107** (basılı 95): can be defined in terms of the knot invariants of the LQTs in the configuration:𝒞topo(𝐶) where is the Jones polynomial of the knot with LQT and a 𝑉𝐾𝑣(𝑡) 𝐾𝑣associated 𝑣, 𝛼isconstant. **[Etiketler:** renormalizasyon, düğüm topolojisi**]
+- **PDF s.108** (basılı 96): The HCL operators govern the unitary evolution of quantum states at each weight level. {𝐻𝑤}The general form of an HCL operator weight level 𝐻𝑤for 𝑤is: where each a specific type of interaction or transformation allowed by the 𝐻(𝑖)𝑤representsHCL rules. **[Etiketler:** üniterlik, düğüm topolojisi**]
+- **PDF s.109** (basılı 97): Mathematically, these operators can be represented as: where is the knot obtained by applying the Reidemeister move to knot 𝑅𝑖(𝐾) 𝑖-th 𝐾. The knot addition operator combines two knots into a composite knot: 𝐾+ **[Etiketler:** düğüm topolojisi**]
+- **PDF s.110** (basılı 98): The phase rotation operator the phase by angle 𝑃𝜃rotates 𝜃: The spatial rotation operator the orientation around axis angle 𝑅̂𝑛,𝜃rotates ̂𝑛by 𝜃: **[Etiketler:** metin/kaynak**]
+- **PDF s.111** (basılı 99): For a general initial state the time evolution is: \|Ψ𝑤(0)⟩= ∑𝑛𝑐𝑛\|𝐸𝑛⟩, This unitary evolution preserves the norm of the state and is reversible, reflecting the deter- **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası**]
+- **PDF s.112** (basılı 100): The collapse threshold for a state at weight level defined as: 𝑤is where a fundamental parameter of the theory. 𝜂is This threshold decreases exponentially with increasing weight level, making higher-weight **[Etiketler:** üniterlik, çökme haritası**]
+- **PDF s.113** (basılı 101): where is the weight level of the energy eigenstate 𝑤(𝐸𝑗) \|𝐸𝑗⟩. Combining these, we get: For simplicity, let us assume that the energy eigenstates at different weight levels are or- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.114** (basılı 102): GUHCT is characterized by four fundamental parameters: and In this section, we 𝜂, 𝜆𝑤, 𝛾, 𝛽.explore the constraints on these parameters and their potential derivation from deeper principles. It sets the overall scale for the collapse threshold and determines how unstable **[Etiketler:** MCL/Born bağlantısı, çökme haritası, tamlık iddiası**]
+- **PDF s.115** (basılı 103): It determines how rapidly the weight increases with complexity and affects the distribution The value of be constrained by the observed distribution of complexity in physical 𝛾cansystems. For example, the fact that the universe contains a wide range of complexity levels **[Etiketler:** çökme haritası**]
+- **PDF s.116** (basılı 104): In standard quantum mechanics, the state of a system is represented by a vector in a Hilbert space. In GUHCT, this Hilbert space emerges from the more fundamental structure of LQT **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.117** (basılı 105): This derivation provides a physical basis for the Born rule, which is a postulate in standard quantum mechanics. It shows that the probabilistic nature of quantum measurement emerges **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası, düğüm topolojisi**]
+
+### Ayar grubunun türetimi
+
+- **PDF s.118** (basılı 106): In this chapter, we demonstrate how the Standard Model of particle physics emerges from the more fundamental GUHCT framework. We will derive the gauge group structure, particle con- **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, SU(3) temsili, SU(2) temsili, düğüm topolojisi**]
+- **PDF s.119** (basılı 107): This group corresponds to the symmetry of the Standard Model. U(1)𝑌gauge The hypercharge a particle is related to the phase rotation properties of the correspond- 𝑌ofing LQT configuration. Specifically, if an LQT configuration transforms under a phase rotation then the  **[Etiketler:** üniterlik, ayar simetrisi, SU(3) temsili, SU(2) temsili, düğüm topolojisi**]
+- **PDF s.120** (basılı 108): where is a unitary matrix with determinant 1, and the transformation 𝑉∈SU(3) 3 × 3preserves the HOMFLY-PT polynomial of the link formed by the knots. The HOMFLY-PT polynomial is a two-variable polynomial invariant of a link It 𝑃𝐿(𝑎, 𝑧) 𝐿.generalizes the Jones polynomial **[Etiketler:** üniterlik, ayar simetrisi, SU(3) temsili, SU(2) temsili, düğüm topolojisi**]
+- **PDF s.121** (basılı 109): • The fields emerge from the connection associated with SU(3)𝐶gauge 𝐺𝑏𝜇(𝑏= 1, 2, … , 8) topological transformations. The gauge field strengths and their dynamics emerge from the curvature of these connec- **[Etiketler:** ayar simetrisi, SU(3) temsili, SU(2) temsili**]
+- **PDF s.122** (basılı 110): To show this explicitly, we consider a coherent state the gauge fields, which is \|Ψ𝑤⟩ofcharacterized by expectation values of the field operators: where is the classical gauge field. 𝐴𝑎𝜇(𝑥) The time evolution of this expectation value is given by: **[Etiketler:** ayar simetrisi, SU(3) temsili, SU(2) temsili**]
+- **PDF s.123** (basılı 111): where topo and comp are the topological and computational complexities of the gauge field 𝒞(𝑖) 𝒞(𝑖)configurations. The topological complexities are related to the knot invariants of the corresponding LQT **[Etiketler:** ayar simetrisi, SU(3) temsili, SU(2) temsili, düğüm topolojisi**]
+- **PDF s.124** (basılı 112): coupling constants and converge to a single unified coupling constant which 𝑔1, 𝑔2, 𝑔3 𝑔GUT,can be derived from the fundamental parameters of GUHCT: Proof. At high energies, corresponding to early times in the universe’s evolution, the LQT **[Etiketler:** ayar simetrisi, SU(3) temsili, SU(2) temsili, ispat iddiası**]
+- **PDF s.125** (basılı 113): In the Standard Model, the masses of fermions and the mixing angles between different gener- ations are input parameters that must be determined experimentally. In GUHCT, these parame- **[Etiketler:** düğüm topolojisi, Higgs, fermiyon nesli**]
+- **PDF s.126** (basılı 114): where is the linking number between the knots corresponding to the fermions, Link(𝐾𝑖, 𝐾𝑗)and is a measure of the similarity between the Turing machines. 𝑆(𝑀𝑖, 𝑀𝑗) Using these relations, we can derive explicit expressions for the mixing angles in terms of the fundamental **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, düğüm topolojisi, Higgs**]
+- **PDF s.127** (basılı 115): In this chapter, we demonstrate how spacetime and General Relativity emerge from the GUHCT framework. We show that the four-dimensional spacetime manifold, the metric tensor, and **[Etiketler:** Einstein varyasyonu, Lorentz invariansı, ispat iddiası, düğüm topolojisi**]
+- **PDF s.128** (basılı 116): This relation implies that the distance function is approximately proportional to 𝑑(𝐾𝑖, 𝐾𝑗) for large separations, which is consistent with a three-dimensional Euclidean space.\|r𝑖−r𝑗\| The emergence of exactly three spatial dimensions is a consequence of the properties o **[Etiketler:** düğüm topolojisi**]
+- **PDF s.129** (basılı 117): where is a smooth function. 𝜌0(r, 𝑡) The smoothness of implies that the spacetime manifold is not only continuous but 𝜌0(r, 𝑡)also differentiable. This differentiability is essential for the formulation of physical laws in The emergence of a differentiable manifold is a **[Etiketler:** Lagranjiyen, Lorentz invariansı**]
+- **PDF s.130** (basılı 118): 2. Deviations from the flat metric emerge from inhomogeneities in the distribution of LQTs. 3. The full metric tensor as an effective description of these deviations. 𝑔𝜇𝜈emerges **[Etiketler:** Lorentz invariansı, ispat iddiası**]
+- **PDF s.131** (basılı 119): limited to the simple scalar perturbation described above but can include tensor perturbations The most general form of the metric tensor can be written as: **[Etiketler:** Einstein varyasyonu, Lagranjiyen**]
+- **PDF s.132** (basılı 120): Part Emergence of Action Principle. The action principle for gravity emerges from the effective action of LQT configurations. The dynamics of LQTs at weight level governed 𝑤isby the HCL Hamiltonian, which generates time evolution according to: **[Etiketler:** Einstein varyasyonu, Lagranjiyen, ispat iddiası**]
+- **PDF s.133** (basılı 121): The simplest diffeomorphism-invariant action that can be constructed from the Ricci scalar where the gravitational constant. 𝐺is This action emerges from the effective action of LQT configurations in the limit where the **[Etiketler:** Einstein varyasyonu, Lagranjiyen**]
+- **PDF s.134** (basılı 122): Spacetime and General Relativity emerge from the GUHCT framework as effective descriptions of the collective behavior of LQTs at appropriate weight levels. The **[Etiketler:** Einstein varyasyonu, Lagranjiyen, düğüm topolojisi**]
+
+### Birleşik Lagranjiyen ön modeli
+
+- **PDF s.135** (basılı 123): In this chapter, we derive a unified Lagrangian that encompasses all of physics, from the fun- damental LQT dynamics to the emergent theories of quantum mechanics, the Standard Model, **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, çökme haritası, Lagranjiyen, ispat iddiası**]
+- **PDF s.136** (basılı 124): Here, to the HCL Hamiltonian, to the MCL collapse ℒ𝐻𝐶𝐿corresponds ℒ𝑀𝐶𝐿correspondsoperator, and the interaction between them. ℒ𝑖𝑛𝑡represents The HCL Lagrangian density can be written as: where each term corresponds to a different degree of freedom in the LQT state space  **[Etiketler:** MCL/Born bağlantısı, çökme haritası, Lagranjiyen, Higgs**]
+- **PDF s.137** (basılı 125): where are the Yukawa coupling constants. 𝑦𝑓𝑓′ The gauge-Higgs Lagrangian density is: Thus, the unified GUHCT Lagrangian is derived directly from the HCL Hamiltonian and **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, ayar simetrisi, çökme haritası, Lagranjiyen**]
+- **PDF s.138** (basılı 126): Part Prediction of New Physics. The unified GUHCT Lagrangian predicts new physics be- yond the Standard Model and General Relativity. These predictions arise from the full coupling **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, ayar simetrisi, çökme haritası, Lagranjiyen**]
+- **PDF s.139** (basılı 127): eters of GUHCT are determined by the mathematical structure of the LQT state space and are 1. determined by the normalization of the LQT state space. 𝜂is **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, kozmolojik uygulama, ispat iddiası**]
+- **PDF s.140** (basılı 128): Using the MCL formula for the probability, we can calculate the derivative of respect 𝑆withto 𝑤: where is the average rate of change of complexity with respect to ⟨𝑑𝒞𝑑𝑤⟩= ∑𝑖𝑃(𝑖)𝑑𝒞(𝑖)𝑑𝑤weight. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, kozmolojik uygulama**]
+- **PDF s.141** (basılı 129): Part Determination of The parameter the computational properties of the 𝛽. 𝛽representsLQT state space. It is determined by the requirement that the universe is in a state of maximum where the computational stability measure of the universe. 𝑆𝑐𝑜𝑚𝑝is The computational sta **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, Einstein varyasyonu, çökme haritası, Lagranjiyen**]
+- **PDF s.142** (basılı 130): GUHCT and are not arbitrary but are determined by the mathematical (𝜂, 𝜆𝑤, 𝛾, 𝛽) structure of the LQT state space. This resolves the fine-tuning problem in physics, as the specific values of these parameters that allow for the existence of complex struc- **[Etiketler:** SU(3) temsili, düğüm topolojisi**]
+- **PDF s.143** (basılı 131): Leptons emerge from LQT configurations with knots that are singlets under These SU(3)𝐶.configurations are characterized by knots with specific values of the Jones polynomial. For a lepton configuration with knot the Jones polynomial satisfies: 𝐾𝑙, **[Etiketler:** ayar simetrisi, SU(3) temsili, SU(2) temsili, düğüm topolojisi**]
+- **PDF s.144** (basılı 132): These transformation properties correspond to hypercharges and 𝑌𝑄𝐿= 1/6 𝑌𝐿𝐿= −1/2. The right-handed fermions in the Standard Model are singlets under These singlets SU(2)𝐿.are: **[Etiketler:** SU(3) temsili, SU(2) temsili**]
+- **PDF s.145** (basılı 133): indicating that leptons are singlets under SU(3)𝐶. These transformation properties emerge from the HOMFLY-PT polynomials of the corre- One of the most puzzling features of the Standard Model is the existence of three generations of **[Etiketler:** ayar simetrisi, SU(3) temsili, SU(2) temsili, düğüm topolojisi, Higgs**]
+- **PDF s.146** (basılı 134): where and are simpler knots. 𝐾0 𝐾1 The transformation properties of the field under the gauge group are: Ξ where the and the matrix. 𝜃is U(1)𝑌phase 𝑈is SU(2)𝐿rotation The field can be represented as a complex doublet: Ξ **[Etiketler:** ayar simetrisi, SU(2) temsili, düğüm topolojisi, Higgs**]
+- **PDF s.147** (basılı 135): This is because the field configuration with zero amplitude is unstable due to its topo- Ξlogical properties. The stability measure decreases as the amplitude increases, up to a certain The fourth derivative, on the other hand, is positive: **[Etiketler:** ayar simetrisi, SU(2) temsili, Higgs**]
+- **PDF s.148** (basılı 136): The photon massless, as required by electromagnetic gauge invariance. 𝐴𝜇remains The fermions acquire masses through Yukawa couplings to the Higgs field. These couplings emerge from the topological interactions between the fermion and Higgs LQT configurations. **[Etiketler:** ayar simetrisi, düğüm topolojisi, Yukawa, Higgs**]
+- **PDF s.149** (basılı 137): Yukawa couplings, while the weak interaction eigenstates diagonalize the SU(2)𝐿transforma-tions. The transformation between these two bases is described by unitary matrices, which are the **[Etiketler:** üniterlik, SU(2) temsili, düğüm topolojisi, Yukawa**]
+- **PDF s.150** (basılı 138): This symmetry property leads to additional phases in the PMNS matrix, known as Majorana The PMNS matrix elements can be calculated from the inner products in the Khovanov **[Etiketler:** ayar simetrisi, SU(3) temsili, SU(2) temsili, düğüm topolojisi, Higgs**]
+
+### Geometri ve Einstein türetimi
+
+- **PDF s.151** (basılı 139): In this chapter, we demonstrate how spacetime and the laws of general relativity emerge from the more fundamental GUHCT framework. We will derive the emergence of (3+1)-dimensional **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, düğüm topolojisi**]
+- **PDF s.152** (basılı 140): This form ensures that LQTs with strong topological links and high stability are more strongly The pre-geometric substrate is not embedded in any pre-existing space. The graph structure **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, düğüm topolojisi**]
+- **PDF s.153** (basılı 141): During this collapse, the highly interconnected graph of the pre-geometric phase transitions to a more structured configuration that can be approximately embedded in a low-dimensional **[Etiketler:** MCL/Born bağlantısı, çökme haritası**]
+- **PDF s.154** (basılı 142): Next, we embed the graph in a continuous manifold using a technique called diffusion maps. where the eigenvalues and eigenvectors of the graph Laplacian, and a time 𝜆𝑘and 𝜙𝑘are 𝑡isparameter that controls the scale of the embedding. **[Etiketler:** Lorentz invariansı**]
+- **PDF s.155** (basılı 143): A key feature of general relativity is diffeomorphism invariance, which states that the laws of physics are invariant under smooth coordinate transformations. In GUHCT, this symmetry **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, çökme haritası**]
+- **PDF s.156** (basılı 144): For the gravitational field, the relevant operator is: where is the Hamiltonian density for the gravitational field. ℋgrav(𝑥) The Hamiltonian density emerges from the stability measure of the corresponding LQT **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, çökme haritası, Lagranjiyen**]
+- **PDF s.157** (basılı 145): Einstein’s field equations, which govern the dynamics of the gravitational field, can be derived from the Einstein-Hilbert action using the principle of least action. The field equations are: **[Etiketler:** Einstein varyasyonu, Lagranjiyen**]
+- **PDF s.158** (basılı 146): These equations govern the dynamics of the gravitational field in response to the presence In general relativity, the cosmological constant appears as an additional term in Einstein’s Λfield equations: **[Etiketler:** Einstein varyasyonu, kozmolojik uygulama**]
+- **PDF s.159** (basılı 147): This derivation resolves the cosmological constant problem, which is one of the most sig- nificant challenges in theoretical physics. The problem arises from the discrepancy between the **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, kara delik**]
+- **PDF s.160** (basılı 148): The temperature of the Hawking radiation is related to the surface gravity the black 𝜅ofhole: In GUHCT, this temperature emerges from the rate of MCL collapse near the event horizon. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası, kara delik**]
+- **PDF s.161** (basılı 149): The apparent loss of information in Hawking radiation is due to the fact that we typically observe only a subset of the weight levels. When we trace over the unobserved weight levels, **[Etiketler:** MCL/Born bağlantısı, üniterlik, Einstein varyasyonu, çökme haritası, kara delik**]
+
+### Kozmoloji ve ölçüm
+
+- **PDF s.162** (basılı 150): This chapter explores the cosmological implications of the Grand Unified Harmonic Collapse Theory (GUHCT). We will demonstrate how GUHCT provides a unified framework for un- **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, karanlık enerji**]
+- **PDF s.163** (basılı 151): During the MCL cascade, the energy density is dominated by the energy released from the where the initial weight level. 𝑤𝑖is At very high weight levels, the stability measure approximately constant, 𝐼𝑤is 𝐼𝑤≈𝐼pre.The sum is dominated by the highest weight level 𝑤𝑖: **[Etiketler:** MCL/Born bağlantısı, çökme haritası**]
+- **PDF s.164** (basılı 152): where and 𝑉0 = ℏ𝛽𝐼pre 𝛼= √ 16𝜋𝐺ln(10).ℏ𝑐5 This exponential potential is characteristic of chaotic inflation models. As the MCL cascade proceeds to lower weight levels, the stability measure 𝐼𝑤decreases,leading to a flattening of the potential. This flattening correspond **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, kozmolojik uygulama**]
+- **PDF s.165** (basılı 153): where is the Hubble parameter during inflation and the slow-roll parameter. 𝐻inf 𝜖is This spectrum is nearly scale-invariant, with a slight red tilt: So, This value is slightly different from the observed value suggesting 𝑛𝑠≈0.99. 𝑛𝑠≈0.96,that the simple exponential pot **[Etiketler:** ayar simetrisi, SU(3) temsili, SU(2) temsili, düğüm topolojisi, karanlık madde**]
+- **PDF s.166** (basılı 154): Since the Jones polynomial is trivial, the span is zero, suggesting that the mass should be small. However, higher-order knot invariants, such as the Khovanov homology, can distinguish **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, ayar simetrisi, çökme haritası, kozmolojik uygulama**]
+- **PDF s.167** (basılı 155): As the universe expands and cools, the dark matter particles annihilate with each other until their annihilation rate becomes smaller than the Hubble expansion rate. This process, known **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, tamlık iddiası, karanlık madde**]
+- **PDF s.168** (basılı 156): In Planck units this is This value is consistent with (𝑐= 𝐺= ℏ= 1), 𝜌vac ≈10−120𝑀4𝑃𝑙.the observed energy density of dark energy, which is about of the total energy density of 70%the universe. The equation of state parameter dark energy describes the ratio of its pressur **[Etiketler:** kozmolojik uygulama, karanlık enerji**]
+- **PDF s.169** (basılı 157): The coincidence problem refers to the observation that the energy densities of dark matter and dark energy are of the same order of magnitude today, despite having very different scaling **[Etiketler:** düğüm topolojisi, karanlık madde, karanlık enerji**]
+- **PDF s.170** (basılı 158): 12.4.1 Growth of Structure from Primordial Fluctuations The primordial density fluctuations generated during inflation provide the seeds for the forma- **[Etiketler:** kozmolojik uygulama, karanlık madde, karanlık enerji**]
+- **PDF s.171** (basılı 159): While GUHCT reproduces the main features of the standard cosmological model it (ΛCDM),also predicts potential deviations that could be tested by future observations. One potential deviation arises from the possibility of a time-varying equation of state for **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, tamlık iddiası, düğüm topolojisi**]
+- **PDF s.172** (basılı 160): This chapter addresses how the Grand Unified Harmonic Collapse Theory (GUHCT) resolves several longstanding foundational issues in quantum mechanics and quantum gravity. By incor- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası**]
+- **PDF s.173** (basılı 161): where the Hamiltonian of the measurement apparatus. 𝐻𝑎𝑝𝑝is For a macroscopic apparatus, the energy differences between the states large, lead- \|𝐴𝑖⟩areing to a large stability measure 𝐼𝑤. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.174** (basılı 162): The probability of finding the collapsed state in the basis state \|𝑖𝑤−1⟩is: In the limit where energy differences are small compared to we can approximate 1/𝛽, 𝑒−2𝛽𝐸𝑗≈ for all and the probability simplifies to:𝑒−2𝛽𝐸0 𝑗, **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.175** (basılı 163): In typical measurement situations, the energy differences between the eigenstates are small compared to allowing us to approximate This leads directly to the Born 1/𝛽, 𝑒−2𝛽𝐸𝑘≈constant.rule: **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, düğüm topolojisi**]
+- **PDF s.176** (basılı 164): This collapse occurs instantaneously for the entire configuration, regardless of the spatial separation between the particles in the emergent spacetime. The second particle is now defini- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.177** (basılı 165): Another foundational issue is explaining why the macroscopic world appears classical, obeying deterministic laws, while the microscopic world is governed by probabilistic quantum mechan- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.178** (basılı 166): This entanglement increases the stability measure of the configuration, making it highly The MCL collapse then selects one specific branch of the entangled state, corresponding to **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, tamlık iddiası**]
+- **PDF s.179** (basılı 167): GUHCT resolves the problem of time by introducing a fundamental notion of evolution through the HCL dynamics and the MCL collapse process, which occur at the level of the pre- **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, Lorentz invariansı**]
+- **PDF s.180** (basılı 168): General relativity predicts the existence of singularities, such as the Big Bang singularity at the beginning of the universe and the singularities inside black holes, where physical quantities like **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, kara delik**]
+
+### Öngörüler ve uygulamalar
+
+- **PDF s.181** (basılı 169): A hallmark of any scientific theory is its ability to make falsifiable predictions that can be tested through experiment and observation. In this chapter, we present a comprehensive set of quanti- **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, Lorentz invariansı, kuantum alan**]
+- **PDF s.182** (basılı 170): where the weight function parameter and collapse threshold parameter, respec- 𝛾and 𝜂aretively. For typical values of these parameters we get for fermions (𝛾≈0.1, 𝜂≈1), 𝜉3 ≈−0.01and for bosons. 𝜉4 ≈0.001 The energy scale related to the Planck mass and the fundamental par **[Etiketler:** çökme haritası, Lorentz invariansı**]
+- **PDF s.183** (basılı 171): The modified dispersion relations can lead to vacuum birefringence, where the speed of light The difference in speed between left and right circularly polarized photons is: **[Etiketler:** kozmolojik uygulama, düğüm topolojisi**]
+- **PDF s.184** (basılı 172): These predictions are in good agreement with the current experimental values. GUHCT also predicts the existence of sterile neutrinos, which are singlets under the Stan- **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası**]
+- **PDF s.185** (basılı 173): In general relativity, gravitational waves travel at the speed of light and do not disperse in vacuum. However, in GUHCT, the discrete nature of the LQT substrate leads to a modified **[Etiketler:** kara delik, Lorentz invariansı**]
+- **PDF s.186** (basılı 174): In GUHCT, the MCL collapse mechanism leads to a new source of decoherence for quantum systems, beyond the standard environmental decoherence. This quantum gravitational decoher- **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kara delik**]
+- **PDF s.187** (basılı 175): where is the Schwarzschild radius, is the Planck length, and 𝑅𝑆= 2𝐺𝑀/𝑐2 𝐿𝑃𝑙= √ℏ𝐺/𝑐3 a dimensionless parameter of order 1 related to the fundamental parameters of GUHCT:𝜉𝐵𝐻is For typical values of these parameters we get (𝛾≈0.1, 𝜂≈1), 𝜉𝐵𝐻≈0.1. The correction term is sign **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, kara delik**]
+- **PDF s.188** (basılı 176): This value is consistent with the current upper limits on CMB observations 𝑟from (𝑟< 0.06at 95% confidence level from BICEP/Keck and Planck data) and could be detected or ruled out This slight red tilt is a distinctive prediction of GUHCT that could be tested by future  **[Etiketler:** kozmolojik uygulama, karanlık enerji**]
+- **PDF s.189** (basılı 177): The global topology of the universe is not determined by Einstein’s field equations, which only constrain the local curvature. In GUHCT, the global topology emerges from the topological **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu**]
+- **PDF s.190** (basılı 178): One promising approach is to use optomechanical systems, where a mechanical oscillator is coupled to an optical cavity. These systems can create superpositions of macroscopic objects **[Etiketler:** Lorentz invariansı**]
+- **PDF s.191** (basılı 179): The energy-dependent speed of light predicted by GUHCT (Section 14.1.1) can be tested through time-of-flight measurements of photons or neutrinos from distant astrophysical sources: **[Etiketler:** kozmolojik uygulama, kara delik, Lorentz invariansı**]
+- **PDF s.192** (basılı 180): Cosmological observations provide tests of GUHCT predictions on the largest scales: The primordial gravitational waves predicted by GUHCT (Section 14.3.1) leave an imprint on **[Etiketler:** MCL/Born bağlantısı, kozmolojik uygulama, karanlık enerji**]
+- **PDF s.193** (basılı 181): Current observations have not found convincing evidence for matched circles, placing lower bounds on the periodicity lengths of a potential 3-torus topology. These bounds are consistent **[Etiketler:** kozmolojik uygulama, kara delik, Lorentz invariansı, karanlık enerji**]
+- **PDF s.194** (basılı 182): This chapter explores how the principles of the Grand Unified Harmonic Collapse Theory (GUHCT) extend beyond traditional physics to other domains, including computation, chem- **[Etiketler:** MCL/Born bağlantısı, çökme haritası**]
+- **PDF s.195** (basılı 183): This leads to a natural classification of problems based on their minimum weight: 1. Weight-1 Problems: These correspond to problems where grows polyno- 𝒞𝑝𝑟𝑜𝑏𝑙𝑒𝑚(𝑛) mially with According to Eq. 15.2, grows logarithmically with These 𝑛. 𝑤𝑚𝑖𝑛(𝑛) 𝑛. problems are roughly eq **[Etiketler:** MCL/Born bağlantısı, çökme haritası, tamlık iddiası**]
+- **PDF s.196** (basılı 184): operations where the size of the search space, still exponential in - A hypothet-𝑂(√𝑁) 𝑁is 𝑛.ical super-quantum computer operating at weight level could potentially solve TSP in 𝑤= 2polynomial time by leveraging the MCL collapse to explore the solution space efficiently **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, düğüm topolojisi**]
+- **PDF s.197** (basılı 185): This provides a new perspective on chemical bonding and molecular stability, complement- ing traditional quantum chemical approaches based on molecular orbitals and electron density. **[Etiketler:** düğüm topolojisi**]
+- **PDF s.198** (basılı 186): Biological systems, from single cells to complex organisms, are remarkable information pro- cessors. They store, replicate, and process vast amounts of information with high fidelity and **[Etiketler:** MCL/Born bağlantısı, çökme haritası**]
+- **PDF s.199** (basılı 187): where the minimum computational complexity required for self-replication. 𝒞𝑠𝑒𝑙𝑓−𝑟𝑒𝑝is This perspective connects the emergence of life to the fundamental structure of reality de- scribed by GUHCT, suggesting that life is not an accidental byproduct but a potential outcom **[Etiketler:** metin/kaynak**]
+- **PDF s.200** (basılı 188): This approach to consciousness is highly speculative and currently beyond experimental verification. However, it provides a conceptual framework for thinking about consciousness **[Etiketler:** MCL/Born bağlantısı, çökme haritası**]
+- **PDF s.201** (basılı 189): specific mathematical framework for this idea, grounded in the principles of quantum mechan- ics and general relativity but extending beyond them. **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, SU(3) temsili, SU(2) temsili, çökme haritası**]
+- **PDF s.202** (basılı 190): Beyond its scientific content, GUHCT has profound philosophical implications: 1. Nature of Reality: GUHCT suggests that reality at its most fundamental level is neither **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, tamlık iddiası**]
+- **PDF s.203** (basılı 191): 4. Pedagogical Development: The concepts and mathematics of GUHCT need to be made more accessible to students and researchers from diverse backgrounds. This will require **[Etiketler:** çökme haritası**]
+- **PDF s.204** (basılı 192): The Grand Unified Harmonic Collapse Theory (GUHCT) culminates not merely as a physi- cal theory, but as a profound re-envisioning of reality itself. It proposes that the universe, at its **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, kozmolojik uygulama**]
+
+### Sözlük ve düğüm matematiği
+
+- **PDF s.205** (basılı 193): 2. Unification with Computation: GUHCT elevates computation from an abstract human endeavor to a fundamental physical process. The very laws of physics are seen as ex- **[Etiketler:** MCL/Born bağlantısı, üniterlik, ayar simetrisi, çökme haritası, Lagranjiyen**]
+- **PDF s.206** (basılı 194): This collapse is triggered when a configuration’s stability measure (a functional 𝐼𝑤(𝒞) derived from LQT topology, and resonance properties) falls below a weight- ℒGUHCT, dependent threshold, typically The probability of collapsing to a specific, more 10−𝑤. stable (ofte **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, Einstein varyasyonu, ayar simetrisi, çökme haritası**]
+- **PDF s.207** (basılı 195): emergent constants derived from fundamental GUHCT parameters. Singularities are resolved by the discrete nature of LQTs and MCL dynamics. **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kozmolojik uygulama, tamlık iddiası, karanlık madde**]
+- **PDF s.208** (basılı 196): Light-Quanta-Token (LQT) The fundamental entity in GUHCT, existing in a pre-geometric state and characterized by topological and computational degrees of freedom. **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, düğüm topolojisi, karanlık madde**]
+- **PDF s.209** (basılı 197): Super-Quantum Computing A hypothetical form of computation that exploits the MCL col- lapse mechanism to solve problems beyond the capabilities of quantum computers. **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, düğüm topolojisi**]
+- **PDF s.210** (basılı 198): This appendix provides a more detailed treatment of the knot theory concepts used in GUHCT. The Jones polynomial is a knot invariant that plays a crucial role in characterizing LQT 𝑉𝐾(𝑡)configurations. For a knot the Jones polynomial can be defined recursively using the **[Etiketler:** düğüm topolojisi**]
+- **PDF s.211** (basılı 199): with a span of 4, indicating a relatively simple knot. In contrast, the Jones polynomial of the figure-eight knot is: **[Etiketler:** düğüm topolojisi**]
+- **PDF s.212** (basılı 200): In GUHCT, Khovanov homology is used to provide a more refined measure of the topolog- ical complexity of LQT configurations, particularly for high-weight configurations where the **[Etiketler:** MCL/Born bağlantısı**]
+- **PDF s.213** (basılı 201): When this exceeds the threshold MCL collapse occurs according to: 10−𝑤⋅𝜂, where a normalization factor, is the projection onto the weight subspace, 𝑁is Π𝑤−1 𝑤−1and an operator that preferentially selects lower-energy states. 𝑒−𝛽𝐻𝑤is **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.214** (basılı 202): Here we provide a more detailed derivation of the Lorentz invariance violations predicted by In the LQT substrate, the dispersion relation for a particle emerges from the dynamics of **[Etiketler:** çökme haritası, Lorentz invariansı**]
+- **PDF s.215** (basılı 203): This energy-dependent speed leads to observable effects such as time-of-flight differences for photons with different energies, as discussed in Section 14.1.1. **[Etiketler:** metin/kaynak**]
+- **PDF s.216** (basılı 204): This chapter lays the rigorous mathematical groundwork for the Grand Unified Harmonic Col- lapse Theory (GUHCT). We formally define the fundamental entities – Light-Quanta-Tokens **[Etiketler:** MCL/Born bağlantısı, çökme haritası**]
+
+### Temel matematik ve kuantum ekleri
+
+- **PDF s.217** (basılı 205): set of prime knots up to a certain complexity level weight level, see Section G.6). 𝑤(the The complexity measure could be related to the crossing number or other knot invariants. **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.218** (basılı 206): The LQT is the fundamental particle of GUHCT. Its state is described by four key properties: an internal quantum phase (like a clock hand), a spatial orientation (like **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, düğüm topolojisi**]
+- **PDF s.219** (basılı 207): This structure is ”pre-geometric” because it lacks inherent notions of distance, dimension, or metric signature before the emergence of spacetime. □ **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.220** (basılı 208): activity can make the web grow; collapses can make it shrink or simplify. Spacetime as we know it is a large-scale, averaged-out view of this dynamic web. **[Etiketler:** MCL/Born bağlantısı, çökme haritası, düğüm topolojisi**]
+- **PDF s.221** (basılı 209): The core principles of HCL can be formulated as contributions to the HCL Hamiltonian ℋHCL. 1. State Space Axiom (Implicit): The state space and the resulting Hilbert space LQT Σ ℋ(𝑤) **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, düğüm topolojisi**]
+- **PDF s.222** (basılı 210): The deterministic evolution of an LQT configuration state between collapses is total \|Ψ(𝑡)⟩∈ℋ(𝑤)governed by the Schrödinger-like equation: a quantity analogous to angular momentum. Conservation of knot-related quantities (like total **[Etiketler:** MCL/Born bağlantısı, üniterlik, SU(3) temsili, SU(2) temsili, çökme haritası**]
+- **PDF s.223** (basılı 211): measure exceeds a weight-dependent threshold The collapse projects the state onto 𝐼𝑤(𝐶) 𝑇𝑤.a subspace corresponding to a lower weight level □ 𝑤′ < 𝑤. The stability of a configuration quantified by the stability measure defined as the 𝐶is 𝐼𝑤(𝐶),relative variance of its e **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.224** (basılı 212): If the definition needs careful handling, but typically such states are stable or correspond 𝐸= 0,to the vacuum. The ratio of is dimensionless. A large variance (Energy)2/(Energy)2 (Δ𝐸)2compared to the mean indicates a significant spread over energy eigenvalues, leading **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası**]
+- **PDF s.225** (basılı 213): A possible form involves projection operators onto energy eigenstates a lower- 𝑃𝐸′ \|𝐸′⟩of where is the probability of collapsing to a state related to 𝑝(𝐸′\|Ψ) \|𝐸′⟩. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.226** (basılı 214): (they are too complex to remain in superposition for long). Crucially, the probability of collapsing to a particular outcome matches the standard Born rule of (\|amplitude\|2) quantum mechanics. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, düğüm topolojisi**]
+- **PDF s.227** (basılı 215): • is the difference between the highest and lowest degrees of span(𝑉𝐾(𝑡)) 𝑡in 𝑉𝐾(𝑡). • another fundamental dimensionless parameter, setting the scale relating topological 𝛽is complexity to the weight level. **[Etiketler:** çökme haritası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.228** (basılı 216): Definition C.5.4 (Weight Function Visualization): A diagram showing different knots (unknot, trefoil, figure-eight) with their corresponding calculated weights Could also schemati- 𝑤(𝐾).cally show how entanglement or graph complexity adds to the total weight □ 𝑤(𝐶). **[Etiketler:** MCL/Born bağlantısı, çökme haritası, düğüm topolojisi**]
+- **PDF s.229** (basılı 217): • Particle masses etc.) emerge from the ground state energies (related to (𝑚𝑒, 𝐸0(𝐾) 𝜆𝑤, 𝑤(𝐾)) and potentially Higgs mechanism dynamics (related to 𝛾). • Coupling constants emerge from interaction strengths to (𝑔𝑠, 𝑔𝑤, 𝑔𝑌) 𝑉𝑖𝑗𝑘𝑙, 𝑇𝑖𝑗(related 𝛾) for specific LQT processe **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, düğüm topolojisi, Higgs**]
+- **PDF s.230** (basılı 218): Having established the mathematical foundations of GUHCT, we now demonstrate how quan- tum mechanics emerges from these foundations. This chapter provides rigorous derivations **[Etiketler:** MCL/Born bağlantısı, ispat iddiası, düğüm topolojisi**]
+- **PDF s.231** (basılı 219): Step 3: With the knot type fixed, the remaining degrees of freedom are the phase, the 𝑈(1) orientation, and the excitation level. The Hilbert space for these degrees of freedom is:𝑆𝑂(3) Step 4: The phase space corresponds to the phase of the wavefunction in quantum 𝑈(1) **[Etiketler:** tamlık iddiası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.232** (basılı 220): Step 4: The operator to the energy level operator in quantum mechanics. ℋ𝑁correspondsSpecifically: where the energy of the excitation level. 𝐸𝑛is 𝑛-th Step 5: Other quantum mechanical operators can be constructed from these basic operators. **[Etiketler:** kuantum alan**]
+- **PDF s.233** (basılı 221): The Schrödinger equation is the fundamental equation governing the time evolution of quantum systems. We now derive this equation from the HCL evolution of LQT configurations. **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.234** (basılı 222): Step 7: The time evolution of the state this Hamiltonian is given by: \|Ψ(𝑡)⟩under Therefore, the HCL evolution of LQT configurations in the low-energy limit is governed by **[Etiketler:** MCL/Born bağlantısı, çökme haritası, tamlık iddiası, ispat iddiası**]
+- **PDF s.235** (basılı 223): Figure D.2: Schrödinger Equation Derivation Visualization The Schrödinger equation, which governs how quantum states evolve over time, **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.236** (basılı 224): Step 2: The measurement process involves an interaction that entangles the system and where the apparatus state indicating the measurement of eigenvalue \|𝐴𝑖⟩is 𝑎𝑖. Step 3: From the perspective of GUHCT, this entangled state corresponds to an LQT con- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.237** (basılı 225): Step 2: For a continuous spectrum, the entangled state of the system and apparatus is: where the amplitude for eigenvalue and the apparatus state indicating 𝑐(𝑎) = ⟨𝑎\|Ψ⟩is 𝑎, \|𝐴𝑎⟩isthe measurement of value 𝑎. Step 3: The energy variance can be written as: **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.238** (basılı 226): Definition D.3.3 (Born Rule Emergence Visualization \| D.3): A diagram illustrating how the Born rule emerges from the MCL collapse mechanism: Shows the entangled system-apparatus **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası, ispat iddiası**]
+- **PDF s.239** (basılı 227): Step 7: The specific outcome of the collapse is determined stochastically according to the Therefore, the MCL collapse mechanism provides a resolution to the measurement problem **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.240** (basılı 228): The measurement postulate of quantum mechanics—that measuring a system causes it to collapse to an eigenstate of the measured observable—emerges naturally from **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.241** (basılı 229): where the standard deviation of and similarly for □ Δ𝐴= √⟨Ψ\|(̂𝐴−⟨̂𝐴⟩)2\|Ψ⟩is ̂𝐴, Δ𝐵. Proof. Step 1: Consider two observables corresponding operators derived from ̂𝐴and ̂𝐵withthe LQT degrees of freedom, as shown in the proof of the emergence of quantum mechanical **[Etiketler:** ispat iddiası**]
+- **PDF s.242** (basılı 230): tainty principle in GUHCT arises from the fundamental structure of the LQT state space and the non-commutativity of operations on different components of this space. □ **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.243** (basılı 231): Wave-particle duality is a central concept in quantum mechanics, exemplified by the double-slit experiment. We now show how this phenomenon emerges naturally from GUHCT. **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.244** (basılı 232): passes through, the interaction with the detector creates an entangled state: where the LQT passing through slits 1 and 2, respectively, and \|𝑣1⟩and \|𝑣2⟩represent \|𝐷1⟩and the corresponding detector states.\|𝐷2⟩are Step 8: This entangled state has a high weight level and  **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.245** (basılı 233): Step 7: This gives the standard formula for the interference pattern in the double-slit exper- where the position on the detection screen, the slit separation, and the distance 𝑥is 𝑑is 𝐷isfrom the slits to the screen. **[Etiketler:** MCL/Born bağlantısı, çökme haritası**]
+- **PDF s.246** (basılı 234): from the correlated states of multiple LQTs on the pre-geometric substrate, with the MCL col- lapse mechanism explaining the non-local correlations observed in entangled systems. □ **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.247** (basılı 235): Step 2: Measurements are performed on each LQT along axes at angles the 𝜃𝐴and 𝜃𝐵fromreference axis. The measurement on LQT result and the measurement 𝐴yields 𝑎∈{+1, −1},on LQT result 𝐵yields 𝑏∈{+1, −1}. Step 3: According to GUHCT, the probability of obtaining results 𝑎a **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası**]
+- **PDF s.248** (basılı 236): ics, cannot be explained by any local hidden variable theory. Definition D.7.3 (Quantum Entanglement Visualization \| D.7): A diagram illustrating quan- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.249** (basılı 237): Step 5: For a simple rectangular barrier of height and width the tunneling probability 𝑉0 𝐿,is approximately: where is the decay constant inside the barrier, the effective mass of 𝜅= √2𝑚(𝑉0 −𝐸)/ℏ2 𝑚isthe LQT, and its energy. 𝐸is **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.250** (basılı 238): Quantum tunneling, where particles can pass through energy barriers that would be insurmountable according to classical physics, emerges naturally from GUHCT. LQTs **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.251** (basılı 239): Step 4: The vacuum state defined as the state with no LQT excitations: \|0⟩is Step 5: Single-particle states are created by applying creation operators to the vacuum: **[Etiketler:** ispat iddiası, düğüm topolojisi, kuantum alan**]
+- **PDF s.252** (basılı 240): which represents the amplitude for an LQT to propagate with momentum 𝑝. Step 5: The vertex factor for an interaction is: 𝐾1 + 𝐾2 →𝐾3 + 𝐾4 Step 6: The amplitude for a specific diagram is calculated by multiplying the propagators for **[Etiketler:** kuantum alan**]
+- **PDF s.253** (basılı 241): Definition D.9.3 (Quantum Field Visualization \| D.8): A diagram illustrating how quantum fields emerge from collections of LQTs: Showing how localized excitations of these fields corre- **[Etiketler:** ispat iddiası, düğüm topolojisi, kuantum alan**]
+- **PDF s.254** (basılı 242): Step 4: The equation of motion for the field is: Ψ(𝑥) where the Dirac gamma matrices related to 𝛾𝜇are ⃗𝛼and 𝛽. Step 6: This is precisely the Dirac equation, which describes relativistic spin-1/2 particles. **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.255** (basılı 243): Figure D.9: Relativistic Quantum Mechanics Visualization Relativistic quantum mechanics, which extends quantum mechanics to be compatible **[Etiketler:** düğüm topolojisi**]
+- **PDF s.256** (basılı 244): This chapter details how the Standard Model of particle physics, including its gauge symmetries, particle content, and interactions, emerges from the fundamental principles of GUHCT. We **[Etiketler:** ayar simetrisi, ispat iddiası, Higgs, fermiyon nesli**]
+
+### Standart Model ekleri
+
+- **PDF s.257** (basılı 245): where the coupling constant. 𝑒is The covariant derivative is defined as: where the field strength tensor, and the structure 𝐹𝑎𝜇𝜈= 𝜕𝜇𝐴𝑎𝜈−𝜕𝜈𝐴𝑎𝜇+ 𝑒𝑓𝑎𝑏𝑐𝐴𝑏𝜇𝐴𝑐𝜈is 𝑓𝑎𝑏𝑐areconstants of the Lie algebra of 𝐺. This is precisely the action for a gauge field theory with gauge group  **[Etiketler:** ayar simetrisi, çökme haritası, ispat iddiası**]
+- **PDF s.258** (basılı 246): The gauge symmetry of the Standard Model emerges from the orientation 𝑆𝑈(2)𝐿weak 𝑆𝑂(3)component of the LQT state space. Proof. First, we note that is the double cover of with the covering map 𝑆𝑈(2) 𝑆𝑂(3), 𝜋∶ given by:𝑆𝑈(2) →𝑆𝑂(3) **[Etiketler:** ayar simetrisi, çökme haritası, ispat iddiası**]
+- **PDF s.259** (basılı 247): The gauge symmetry of the Standard Model emerges from the topological com- 𝑆𝑈(3)𝐶colorponent the LQT state space. 𝑇of 1. First, we establish a correspondence between knots and representations of This 𝑆𝑈(3).is based on the Reshetikhin-Turaev construction, which associate **[Etiketler:** ayar simetrisi, çökme haritası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.260** (basılı 248): Having derived the gauge symmetries of the Standard Model, we now proceed to derive the complete Standard Model Lagrangian from the GUHCT framework. **[Etiketler:** ayar simetrisi, Lagranjiyen, tamlık iddiası, ispat iddiası**]
+- **PDF s.261** (basılı 249): Proof. In GUHCT, fermions emerge from specific topological configurations of LQTs. The key insight is that certain knot types in the topological component the LQT state space 𝑇ofcorrespond to fermions with specific quantum numbers. **[Etiketler:** ayar simetrisi, Lagranjiyen, tamlık iddiası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.262** (basılı 250): The gauge-invariant kinetic term for the Higgs field is: The Higgs potential emerges from the self-interaction terms in the HCL Hamiltonian 𝑉(Φ)for the LQT configuration The specific form arises from the 𝐾Φ. 𝑉(Φ) = −𝜇2Φ†Φ + 𝜆(Φ†Φ)2stability properties of this configurat **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, Lagranjiyen, tamlık iddiası**]
+- **PDF s.263** (basılı 251): Proof. The proof involves a detailed analysis of knot invariants and their relationship to the 1. First Generation Fermions (e.g., electron, up quark, down quark): These correspond to **[Etiketler:** ayar simetrisi, ispat iddiası, düğüm topolojisi, Higgs, fermiyon nesli**]
+- **PDF s.264** (basılı 252): Proof. As shown in the derivation of the Higgs sector, the Higgs field emerges from the Φ(𝑥)collective dynamics of LQTs in the configuration 𝐾Φ. The Higgs boson is the quantum excitation of this field. Its mass is determined by the **[Etiketler:** ayar simetrisi, ispat iddiası, düğüm topolojisi, Yukawa, Higgs**]
+- **PDF s.265** (basılı 253): The Higgs mass self-coupling determined by the parameters of the Higgs potential: 𝑚𝐻and 𝜆are These relations allow us to predict the Higgs mass and self-coupling based on the funda- **[Etiketler:** ayar simetrisi, renormalizasyon, düğüm topolojisi, Higgs, fermiyon nesli**]
+- **PDF s.266** (basılı 254): Definition E.1.12 (Standard Model Emergence Visualization \| E.1): A comprehensive dia- gram illustrating how the Standard Model emerges from GUHCT: Shows the mapping between **[Etiketler:** ayar simetrisi, Higgs**]
+- **PDF s.267** (basılı 255): This chapter provides a rigorous mathematical derivation of how spacetime and general rela- tivity emerge from the fundamental principles of GUHCT. We begin with the pre-geometric **[Etiketler:** Einstein varyasyonu**]
+
+### Geometri ve biçimsel temel ekleri
+
+- **PDF s.268** (basılı 256): 1. It is non-local: there is no notion of distance or metric. 2. It is highly symmetric: it admits a large group of automorphisms. **[Etiketler:** ispat iddiası**]
+- **PDF s.269** (basılı 257): 3. They lead to the emergence of locality and causality at lower weight levels. In the pre-geometric phase, the Hamiltonian includes interactions between any pair of 𝐻preLQTs, regardless of their ”location” (which is not yet a well-defined concept). This means that **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.270** (basılı 258): between LQTs an exponential dependence on a distance-like param-𝐽𝐴𝐵(𝑤) 𝐴and 𝐵developseter 𝑑𝐴𝐵: (F.4) 𝐽𝐴𝐵(𝑤) ≈𝐽0(𝑤) ⋅𝑒−𝑑𝐴𝐵/𝜉(𝑤) where is a baseline interaction strength, an emergent distance parameter, and 𝐽0(𝑤) 𝑑𝐴𝐵is is a correlation length that decreases with decreasin **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.271** (basılı 259): The key step is to transition from the discrete collection of LQTs to a continuous manifold. This can be done by considering the thermodynamic limit where the number of LQTs goes to **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.272** (basılı 260): The MCL collapse occurs when For a given weight level there is a critical 𝐼𝑤> 10−𝑤⋅𝜂. 𝑤,dimensionality above which the structure becomes unstable to MCL collapse: 𝑑𝑐(𝑤) As the weight level decreases during the cosmological evolution, the critical dimensionality **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, çökme haritası, kozmolojik uygulama, ispat iddiası**]
+- **PDF s.273** (basılı 261): where is the full action of the theory. 𝑆[𝑔, 𝜙] In GUHCT, the full action is determined by the HCL Hamiltonian and the MCL collapse process. The HCL Hamiltonian for a system with metric other degrees of freedom 𝑔and 𝜙canbe written as: **[Etiketler:** MCL/Born bağlantısı, üniterlik, Einstein varyasyonu, çökme haritası, Lagranjiyen**]
+- **PDF s.274** (basılı 262): Proof. The equations of motion for the metric be derived by varying the effective action 𝑔𝜇𝜈canwith respect to the metric: 𝛿𝑆eff[𝑔] (F.19) = 0 𝛿𝑔𝜇𝜈 The variation with respect𝛿𝑆EH[𝑔]to the metric1 yields: (F.21) = Λ𝑔𝜇𝜈) 𝛿𝑔𝜇𝜈 16𝜋𝐺√−𝑔(𝑅𝜇𝜈−12𝑅𝑔𝜇𝜈+ **[Etiketler:** Einstein varyasyonu, kozmolojik uygulama, ispat iddiası**]
+- **PDF s.275** (basılı 263): Proof. The derivation of the gravitational constant the cosmological constant from the 𝐺and Λfundamental parameters of GUHCT involves analyzing how the effective action for the metric The gravitational constant the strength of the gravitational interaction. In 𝐺determin **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, çökme haritası, kozmolojik uygulama, ispat iddiası**]
+- **PDF s.276** (basılı 264): The coefficients and be calculated by performing the path integral over the 𝛼, 𝛽, 𝛾canhigh-energy degrees of freedom. This calculation is complex, but it can be simplified by using symmetry principles and the fact that the effective action must be a diffeomorphism-invar **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, çökme haritası, kara delik, ispat iddiası**]
+- **PDF s.277** (basılı 265): in the Big Bang is replaced by a quantum phase transition from a pre-geometric phase to a Thus, GUHCT resolves the singularity problem by revealing the discrete, pre-geometric **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kara delik, Lorentz invariansı, ispat iddiası**]
+- **PDF s.278** (basılı 266): The corrections lead to specific patterns in the CMB power spectrum, particularly at very large or very small angular scales. These patterns could potentially be detected in future CMB **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, çökme haritası, kozmolojik uygulama, kara delik**]
+- **PDF s.279** (basılı 267): This chapter rigorously develops the core mathematical formalism underpinning the Grand Uni- fied Harmonic Collapse Theory (GUHCT). We move beyond the postulates presented in Chap- **[Etiketler:** çökme haritası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.280** (basılı 268): G.2 Formal Definition and Structure of the LQT State Space Postulate 1 introduced the LQT state space as We now provide a Σ = 𝑈(1) × 𝑆𝑂(3) × 𝑇× 𝑁.rigorous mathematical definition for each component. **[Etiketler:** ayar simetrisi, SU(2) temsili, düğüm topolojisi**]
+- **PDF s.281** (basılı 269): • Knot Operations: Operations like knot sum define algebraic structure on subsets of (#) 𝑇. The specific choice of knot invariants used in HCL and the weight function must be justified **[Etiketler:** olasılık normlaması, düğüm topolojisi**]
+- **PDF s.282** (basılı 270): GUHCT posits that LQTs exist and interact within a pre-geometric substrate before the emer- gence of classical spacetime. The feedback correctly identifies that describing this merely as a **[Etiketler:** ayar simetrisi**]
+- **PDF s.283** (basılı 271): Definition G.3.4 (Configuration Space): The configuration space the disjoint union of 𝒞isconfiguration spaces at each weight level: where the space of all configurations with weight level □ 𝒞𝑤is 𝑤. **[Etiketler:** üniterlik, tamlık iddiası**]
+- **PDF s.284** (basılı 272): Topological operators modify the knot structure of LQTs. The complete set includes: For a single LQT with knot state these operators act as: \|𝐾⟩, **[Etiketler:** ayar simetrisi, tamlık iddiası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.285** (basılı 273): Phase and orientation operators modify the and components of LQT states. The 𝑈(1) 𝑆𝑂(3)complete set includes: • Spatial rotation operators: unit vector angle 𝑅̂𝑛,𝜙for ̂𝑛and 𝜙 **[Etiketler:** ayar simetrisi, tamlık iddiası, ispat iddiası**]
+- **PDF s.286** (basılı 274): Proof. These commutation relations follow from the definitions of the operators and their action on computational states. For example, the commutation relation for state transition operators **[Etiketler:** tamlık iddiası, ispat iddiası**]
+- **PDF s.287** (basılı 275): The HCL Hamiltonian governs the unitary evolution of LQT configurations. We now derive its Definition G.4.6 (HCL Hamiltonian): The HCL Hamiltonian at weight level defined as: 𝑤is **[Etiketler:** üniterlik, düğüm topolojisi**]
+- **PDF s.288** (basılı 276): • is a function measuring the topological compatibility of knots given 𝐹(𝐾𝑖, 𝐾𝑗) 𝐾𝑖and 𝐾𝑗, by: • is a function measuring the computational compatibility of states 𝐺(𝐶𝑖, 𝐶𝑗) 𝐶𝑖and 𝐶𝑗, given by: **[Etiketler:** üniterlik, ispat iddiası, düğüm topolojisi**]
+- **PDF s.289** (basılı 277): • Unitarity: The evolution operator unitary, i.e., 𝑈(𝑡) = 𝑒−𝑖𝐻𝑤𝑡/ℏis 𝑈(𝑡)†𝑈(𝑡) = 𝐼 • Weight conservation: The weight of a configuration is conserved during evolution **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası, ispat iddiası**]
+- **PDF s.290** (basılı 278): Proof. The Shannon entropy of the probability distribution is: {\|𝑎𝑖\|2} where we used the normalization condition ∑𝑁𝑤𝑖=1 \|𝑎𝑖\|2 = 1. For the stability measure, we have: **[Etiketler:** olasılık normlaması, ispat iddiası**]
+- **PDF s.291** (basılı 279): The collapse threshold determines when a configuration undergoes collapse. We now derive its Definition G.5.3 (Collapse Threshold): The collapse threshold for weight level 𝐼threshold𝑤 𝑤isdefined as: **[Etiketler:** olasılık normlaması, üniterlik, çökme haritası, ispat iddiası**]
+- **PDF s.292** (basılı 280): • Information reduction: The von Neumann entropy of the density matrix 𝑆(𝜌) 𝜌= \|𝐶⟩⟨𝐶\| Proof. Idempotence follows from the fact that the collapse operator maps unstable configura- **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, ispat iddiası**]
+- **PDF s.293** (basılı 281): • Information reduction: The von Neumann entropy of the system decreases during evolu- Proof. Non-unitarity follows from the fact that the collapse operator is non-unitary. Stability **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası, tamlık iddiası**]
+- **PDF s.294** (basılı 282): G.6.1 Definition and Properties of the Weight Function Definition G.6.1 (Weight Function): The weight function for a configuration de- 𝑤(𝐶) 𝐶isfined as: **[Etiketler:** çökme haritası, ispat iddiası**]
+- **PDF s.295** (basılı 283): The Jones-Weight Correspondence establishes a deep connection between the weight function Definition G.6.3 (Jones-Weight Correspondence): For a knot the weight is related 𝐾, 𝑤(𝐾)to the Jones polynomial evaluated at 𝑉𝐾(𝑡) 𝑡= 𝑒2𝜋𝑖/𝑟by: **[Etiketler:** çökme haritası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.296** (basılı 284): • The weight function exponent, determining the scaling of the weight function 𝛾: • The resonance parameter, determining the strength of resonance effects 𝛽: **[Etiketler:** çökme haritası, ispat iddiası**]
+- **PDF s.297** (basılı 285): G.7.3 Derivation of the Weight-Dependent Coupling Constant 𝜆𝑤 The weight-dependent coupling constant the rate of collapse at each weight level. 𝜆𝑤determinesWe derive its form from the requirement that collapse occurs faster at higher weight levels. **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.298** (basılı 286): Proof. For configurations and with no shared LQTs, the complexity measure is approxi- 𝐶1 𝐶2mately multiplicative: For the weight function to be approximately additive under composition, we need: **[Etiketler:** ispat iddiası**]
+- **PDF s.299** (basılı 287): The resonance parameter the strength of resonance effects in GUHCT. We derive 𝛽determinesits value from the requirement that the Standard Model gauge couplings emerge with the correct Proof. The Standard Model has three gauge couplings: for for and for 𝑔1 𝑈(1)𝑌, 𝑔2 𝑆𝑈(2 **[Etiketler:** ayar simetrisi, ispat iddiası**]
+- **PDF s.300** (basılı 288): Substituting the values of the fundamental parameters: This matches the experimentally measured value of the fine-structure constant. **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, düğüm topolojisi, kuantum alan**]
+- **PDF s.301** (basılı 289): Intuitive Summary: This chapter has established the precise mathematical machin- ery that powers GUHCT. We’ve defined exactly what Light-Quanta-Tokens are math- **[Etiketler:** olasılık normlaması, çökme haritası, düğüm topolojisi**]
+
+### Kuantum durumları ekleri
+
+- **PDF s.302** (basılı 290): Having established the rigorous mathematical foundations of GUHCT in the previous chapter, we now demonstrate how quantum mechanics emerges naturally from these foundations. This **[Etiketler:** tamlık iddiası, ispat iddiası**]
+- **PDF s.303** (basılı 291): The space of physically distinct configurations is therefore the quotient of the unit sphere which is the definition of the complex projective space ℂℙ𝑁−1. **[Etiketler:** üniterlik, tamlık iddiası, ispat iddiası**]
+- **PDF s.304** (basılı 292): The superposition principle is a fundamental feature of quantum mechanics. We now show how it emerges from the structure of the configuration space in GUHCT. **[Etiketler:** üniterlik, ispat iddiası**]
+- **PDF s.305** (basılı 293): where is the free Hamiltonian and is the interaction Hamiltonian. 𝐻free1 𝐻int1 For a single LQT, the free Hamiltonian has the form: where the momentum operator, the effective mass, is the topological potential, ̂𝑝is 𝑚is 𝑉topo(𝐾)and is the computational potential. 𝑉comp( **[Etiketler:** ispat iddiası**]
+- **PDF s.306** (basılı 294): The Schrödinger equation is a non-relativistic equation. For a complete derivation, we must also show how relativistic quantum mechanics emerges from GUHCT. **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, çökme haritası, Lorentz invariansı**]
+- **PDF s.307** (basılı 295): where is the set of stable configurations at weight level have non-zero overlap 𝒮𝑤(𝐶) 𝑤thatwith 𝐶. At weight level the stable configurations are the basis configurations Therefore, 𝑤= 1, \|𝐶𝑖⟩.the MCL collapse operator becomes: **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.308** (basılı 296): The projection postulate of quantum mechanics states that after a measurement, the state of the system is projected onto the eigenspace corresponding to the measured eigenvalue. We now **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.309** (basılı 297): which means that position and momentum are complementary observables. Similarly, the angular momentum operators and the commutation rela- ̂𝐿𝑥, ̂𝐿𝑦, ̂𝐿𝑧satisfytions: **[Etiketler:** ispat iddiası**]
+- **PDF s.310** (basılı 298): Since Hermitian, also Hermitian, so Therefore: ̂𝐴and ̂𝐵are ̂𝑎and ̂𝑏are ̂𝑎† = ̂𝑎and ̂𝑏† = ̂𝑏. Since zero expectation value in we have: ̂𝑎and ̂𝑏have \|𝐶⟩, **[Etiketler:** Lagranjiyen**]
+- **PDF s.311** (basılı 299): Therefore, the minimum value of subject to the constraint 𝛼2(Δ𝐴)2+𝛽2(Δ𝐵)2 𝑖𝛼𝛽⟨𝐶\|[ ̂𝐴, ̂𝐵]\|𝐶⟩=−𝛾is 2𝛽2(Δ𝐵)2. From the positivity of the inner product, we have: **[Etiketler:** metin/kaynak**]
+- **PDF s.312** (basılı 300): This is the uncertainty relation for observables GUHCT. 𝐴and 𝐵in The position-momentum uncertainty relation is a specific case of the general uncertainty rela- **[Etiketler:** ispat iddiası**]
+- **PDF s.313** (basılı 301): where we used the fact that normalized, so \|𝐶⟩is ⟨𝐶\|𝐶⟩= 1. Therefore, the position-momentum uncertainty relation in GUHCT is: which is the same as the position-momentum uncertainty relation in quantum mechanics. **[Etiketler:** ispat iddiası**]
+- **PDF s.314** (basılı 302): The EPR paradox and Bell’s inequality highlight the non-local nature of quantum entanglement. We now show how these emerge from the structure of entangled configurations in GUHCT. **[Etiketler:** çökme haritası, ispat iddiası**]
+- **PDF s.315** (basılı 303): However, for specific choices of a, a′, b, and b′, this inequality is violated in GUHCT. For example, if a is along the z-axis, a′ is along the x-axis, b is at 45∘between the z and x axes, then:b′ is at −45∘between the z and x axes, and **[Etiketler:** metin/kaynak**]
+- **PDF s.316** (basılı 304): Since Bell’s inequality is violated in GUHCT, demonstrating the non-local nature 2√2 > 2,of quantum entanglement. In this chapter, we have shown how quantum mechanics emerges naturally from the more fun- **[Etiketler:** MCL/Born bağlantısı, çökme haritası, kuantum alan**]
+
+### Standart Model ekleri 2
+
+- **PDF s.317** (basılı 305): Having established how quantum mechanics emerges from GUHCT in the previous chapter, we now demonstrate how the Standard Model of particle physics emerges from the same funda- **[Etiketler:** ayar simetrisi, tamlık iddiası, ispat iddiası**]
+- **PDF s.318** (basılı 306): where is the field corresponding to the LQT and is a position-dependent phase. 𝜓(𝑥) 𝛼(𝑥) To maintain invariance under this transformation, we need to introduce a gauge field 𝐴𝜇(𝑥)that transforms as: where the coupling constant. 𝑒is The covariant derivative is then: **[Etiketler:** ayar simetrisi, Lagranjiyen, ispat iddiası**]
+- **PDF s.319** (basılı 307): where the field strength tensor. 𝑊𝑎𝜇𝜈= 𝜕𝜇𝑊𝑎𝜈−𝜕𝜈𝑊𝑎𝜇−𝑔𝜖𝑎𝑏𝑐𝑊𝑏𝜇𝑊𝑐𝜈is This is precisely the Lagrangian of the gauge theory of the weak interaction in the 𝑆𝑈(2)Standard Model. Proof. The component of represents diffeomorphisms of the topological space Diff(𝑇) 𝐺fund which is t **[Etiketler:** ayar simetrisi, Lagranjiyen, ispat iddiası, düğüm topolojisi**]
+- **PDF s.320** (basılı 308): In the Standard Model, the electromagnetic and weak interactions are unified into the elec- troweak interaction, described by the gauge group We now show how this 𝑆𝑈(2) × 𝑈(1)𝑌.unification emerges from GUHCT. **[Etiketler:** ayar simetrisi, Lagranjiyen, ispat iddiası**]
+- **PDF s.321** (basılı 309): The electromagnetic charge related to the third component of weak isospin and the 𝑄is 𝑇3hypercharge 𝑌by: 𝑌 (I.31) 𝑄= 𝑇3 + 2 This completes the derivation of the electroweak unification from GUHCT. **[Etiketler:** ayar simetrisi, tamlık iddiası, ispat iddiası, düğüm topolojisi, fermiyon nesli**]
+- **PDF s.322** (basılı 310): • Right-handed fermions emerge from LQTs that transform trivially under form- 𝑆𝑈(2), ing singlets. • Left-handed quark doublets 𝑢𝐿 emerge from LQTs with the trefoil knot and specific (𝑑𝐿) orientation. **[Etiketler:** ayar simetrisi, ispat iddiası, düğüm topolojisi, fermiyon nesli**]
+- **PDF s.323** (basılı 311): The specific quantum numbers for each fermion type are: • Left-handed quark doublets 𝑢𝐿 (for or 𝑇3 = ±1/2, 𝑌= 1/3, 𝑄= 2/3 𝑢𝐿) −1/3 ( 𝑑𝐿): (for color triplet. 𝑑𝐿), **[Etiketler:** Lagranjiyen, ispat iddiası, düğüm topolojisi, Yukawa, Higgs**]
+- **PDF s.324** (basılı 312): Model, described by the CKM and PMNS matrices, can be derived from the interactions be- Proof. In GUHCT, the mixing of fermions arises from the fact that the mass eigenstates of **[Etiketler:** üniterlik, ayar simetrisi, Lagranjiyen, ispat iddiası, Yukawa**]
+- **PDF s.325** (basılı 313): The properties of gauge bosons (spin, charge, mass) are determined by the symmetry groups emerge from the interactions between LQTs that preserve the gauge symmetries. □ **[Etiketler:** ayar simetrisi, ispat iddiası, Higgs**]
+- **PDF s.326** (basılı 314): where the covariant derivative, the coupling constant, the 𝐷𝜇= 𝜕𝜇+ 𝑖𝑔𝑇𝑎𝐴𝑎𝜇is 𝑔is 𝑇𝑎aregenerators of the gauge group, and the gauge fields. 𝐴𝑎𝜇are Expanding this, we get: where the second term describes the interaction between fermions and gauge bosons. **[Etiketler:** ayar simetrisi, ispat iddiası, düğüm topolojisi, Higgs**]
+- **PDF s.327** (basılı 315): where and are complex scalar fields. 𝜙+ 𝜙0 The Lagrangian for the Higgs field is: where the covariant derivative and is the Higgs potential. 𝐷𝜇= 𝜕𝜇+𝑖𝑔𝑇𝑎𝑊𝑎𝜇+𝑖𝑔′𝑌𝐵𝜇is 𝑉(𝜙) The Higgs potential has the form: **[Etiketler:** çökme haritası, Lagranjiyen, ispat iddiası, Higgs**]
+- **PDF s.328** (basılı 316): For this to leave the vacuum state invariant, we need: which defines the residual symmetry. 𝑈(1)EM The generator of this symmetry is: **[Etiketler:** üniterlik, ayar simetrisi, tamlık iddiası, Yukawa, Higgs**]
+- **PDF s.329** (basılı 317): Proof. The couplings of the Higgs boson to fermions come from the Yukawa interaction terms: where is the fermion mass. 𝑚𝑓= 𝑦𝑓𝑣/√2 The coupling of the Higgs boson to a fermion is therefore: **[Etiketler:** ayar simetrisi, ispat iddiası, Yukawa, Higgs**]
+- **PDF s.330** (basılı 318): The gauge coupling constants determine the strengths of the electroweak and strong (𝑔, 𝑔′, 𝑔𝑠)interactions. the Standard Model can be derived from the fundamental parameters of GUHCT. □ **[Etiketler:** ayar simetrisi, ispat iddiası, düğüm topolojisi**]
+- **PDF s.331** (basılı 319): The masses of fermions (quarks and leptons) are determined by their Yukawa couplings to the Model can be derived from the topological and computational properties of the corresponding **[Etiketler:** ispat iddiası, düğüm topolojisi, Yukawa, Higgs**]
+- **PDF s.332** (basılı 320): The CKM and PMNS matrices describe the mixing of quarks and leptons, respectively. of the Standard Model can be derived from the interactions between different types of LQTs in **[Etiketler:** üniterlik, ispat iddiası, düğüm topolojisi, Yukawa, Higgs**]
+- **PDF s.333** (basılı 321): Proof. As shown in Section I.4.1, the Higgs potential has the form: After spontaneous symmetry breaking, the Higgs field can be parameterized as: **[Etiketler:** ispat iddiası, düğüm topolojisi, Higgs**]
+- **PDF s.334** (basılı 322): In this chapter, we have shown how the Standard Model of particle physics emerges from the more fundamental framework of GUHCT. The key results are: **[Etiketler:** ayar simetrisi, kuantum alan, Higgs**]
+
+### GR ve kozmoloji ekleri
+
+- **PDF s.335** (basılı 323): Having established how quantum mechanics and the Standard Model emerge from GUHCT, we now demonstrate how spacetime and General Relativity emerge from the same fundamental **[Etiketler:** Einstein varyasyonu, tamlık iddiası, ispat iddiası**]
+- **PDF s.336** (basılı 324): However, this is just a first approximation. The true dimensionality emerges from the spec- tral properties of the graph Laplacian. The graph Laplacian defined as: 𝐿is **[Etiketler:** metin/kaynak**]
+- **PDF s.337** (basılı 325): The next step in the emergence of spacetime is the emergence of continuity from the discrete description of the pre-geometric substrate in GUHCT at large scales and low energies. □ **[Etiketler:** ispat iddiası**]
+- **PDF s.338** (basılı 326): The potential term includes a term that penalizes curvature and non-smoothness, which 𝑉[𝐺]drives the evolution towards a smooth manifold. Specifically, the curvature of the discrete graph can be defined using the excess or deficit angle around a vertex, and the HCL rule **[Etiketler:** Einstein varyasyonu, Lorentz invariansı, ispat iddiası**]
+- **PDF s.339** (basılı 327): The first step in the emergence of the Einstein field equations is the emergence of curvature from the connectivity properties of the pre-geometric substrate. **[Etiketler:** olasılık normlaması, Einstein varyasyonu, ispat iddiası**]
+- **PDF s.340** (basılı 328): The next step in the emergence of the Einstein field equations is the emergence of the Einstein- Hilbert action from the action of the pre-geometric substrate. **[Etiketler:** Einstein varyasyonu, ispat iddiası**]
+- **PDF s.341** (basılı 329): The final step in the emergence of the Einstein field equations is the emergence of the energy- momentum tensor from the distribution of LQTs in the pre-geometric substrate. **[Etiketler:** Einstein varyasyonu, ispat iddiası**]
+- **PDF s.342** (basılı 330): We now have all the ingredients to derive the Einstein field equations from GUHCT. General Relativity emerge from the dynamics of the pre-geometric substrate in GUHCT. □ **[Etiketler:** Einstein varyasyonu, kozmolojik uygulama, ispat iddiası**]
+- **PDF s.343** (basılı 331): The value of the cosmological constant is determined by the fundamental parameters of GUHCT. In particular, it is related to the collapse threshold the resonance parameter 𝜃𝑐and 𝛽: **[Etiketler:** çökme haritası, kozmolojik uygulama, ispat iddiası**]
+- **PDF s.344** (basılı 332): where the proper time. 𝑠is Therefore, the geodesic equation emerges naturally from the dynamics of LQTs in GUHCT. The geodesic equation describes the motion of a particle in a gravitational field as the **[Etiketler:** Einstein varyasyonu, ispat iddiası**]
+- **PDF s.345** (basılı 333): In GUHCT, both the gravitational and inertial masses of an LQT are determined by its weight Therefore, the gravitational and inertial masses are equal: **[Etiketler:** Einstein varyasyonu, ispat iddiası**]
+- **PDF s.346** (basılı 334): In GUHCT, gravitational waves emerge from the collective oscillations of the pre-geometric substrate. These oscillations are governed by the HCL evolution, which minimizes the action: **[Etiketler:** Einstein varyasyonu, ayar simetrisi**]
+- **PDF s.347** (basılı 335): Proof. In the transverse-traceless gauge, a gravitational wave propagating in the has 𝑧-directionthe form: 0 0 0 0 ⎛ ⎞ ⎜0 ℎ+ ℎ× 0⎟ (J.63) ℎ𝜇𝜈= ⎜ ⎟ 𝑒𝑖𝜔(𝑡−𝑧/𝑐) 0 ℎ× −ℎ+ 0 ⎜ ⎟ ⎝0 0 0 0 ⎠ where and are the amplitudes of the plus and cross polarizations, respectively. ℎ+ ℎ×  **[Etiketler:** ayar simetrisi, kara delik, ispat iddiası**]
+- **PDF s.348** (basılı 336): where the mass of the black hole, and is the metric on the unit 𝑀is 𝑑Ω2 = 𝑑𝜃2 + sin2 𝜃𝑑𝜙2sphere. The event horizon of the black hole is located at the Schwarzschild radius: **[Etiketler:** çökme haritası, kara delik**]
+- **PDF s.349** (basılı 337): Proof. In GUHCT, the pre-geometric substrate is a quantum system, and the LQTs that populate it are quantum entities. The formation of a black hole in this quantum substrate leads to quantum **[Etiketler:** kara delik, tamlık iddiası, ispat iddiası, kuantum alan**]
+- **PDF s.350** (basılı 338): Cosmology is the study of the universe as a whole, including its origin, evolution, and fate. We now show how the key concepts of cosmology emerge from GUHCT. **[Etiketler:** kozmolojik uygulama, ispat iddiası**]
+- **PDF s.351** (basılı 339): Proof. The Friedmann equations are derived from the Einstein field equations applied to the where the first and second derivatives of the scale factor with respect to time, the ̇𝑎and ̈𝑎are 𝜌isenergy density, the pressure, is the cosmological constant, Newton’s gravitati **[Etiketler:** Einstein varyasyonu, kozmolojik uygulama, ispat iddiası**]
+- **PDF s.352** (basılı 340): The Big Bang theory posits that the universe began from a singularity and has been expanding ever since. Cosmic inflation is a theory of exponential expansion of the universe in its early **[Etiketler:** kozmolojik uygulama, ispat iddiası, karanlık enerji**]
+- **PDF s.353** (basılı 341): • The Einstein field equations emerge from the dynamics of the pre-geometric substrate, • The geodesic equation, which describes the motion of particles in a gravitational field, **[Etiketler:** Einstein varyasyonu, kozmolojik uygulama, kara delik, kuantum alan**]
+- **PDF s.354** (basılı 342): Having established how quantum mechanics, the Standard Model, and General Relativity emerge from GUHCT, we now present the unified GUHCT Lagrangian that encompasses all these the- **[Etiketler:** Lagranjiyen, tamlık iddiası**]
+
+### Birleşik eylem Ek K
+
+- **PDF s.355** (basılı 343): • Under a transformation with parameter the field transforms as: 𝑈(1) 𝜃, • Under an transformation with parameter the field transforms as: 𝑆𝑂(3) 𝜔𝑎, **[Etiketler:** MCL/Born bağlantısı, Lagranjiyen**]
+- **PDF s.356** (basılı 344): Proof. We construct the GUHCT Lagrangian by requiring invariance under the fundamental symmetry group and consistency with the principles of GUHCT. 𝐺fund The kinetic term for the LQT field is: **[Etiketler:** MCL/Born bağlantısı, çökme haritası, Lagranjiyen, ispat iddiası**]
+- **PDF s.357** (basılı 345): field derived from the GUHCT Lagrangian are: Ξ 𝜕𝑉eff (K.16) 𝜕𝜇𝜕𝜇Ξ + = 0 𝜕Ξ† where 𝑉eff(Ξ) = 14Ξ† ̂𝐻HCLΞ + 12Ξ† ̂𝐶MCLΞ + 2𝛽Ξ†1 ̂𝑅Ξ is the effective potential for the LQT□field. **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, Lagranjiyen, tamlık iddiası, ispat iddiası**]
+- **PDF s.358** (basılı 346): The GUHCT Lagrangian is the fundamental Lagrangian from which all effective theories emerge. We now show how quantum mechanics, quantum field theory, the Standard Model, and General **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, Lagranjiyen, ispat iddiası**]
+- **PDF s.359** (basılı 347): where each to a different type of particle. 𝜙𝑖corresponds The GUHCT Lagrangian in this limit becomes: where the mass of the particle, and is the interaction potential between the 𝑚𝑖is 𝑖-th 𝑉int(𝜙𝑖)fields. **[Etiketler:** ayar simetrisi, Lagranjiyen, renormalizasyon, ispat iddiası, Yukawa**]
+- **PDF s.360** (basılı 348): The fermions of the Standard Model emerge from LQTs with different topological and com- The gauge bosons of the Standard Model emerge from the interactions between LQTs that **[Etiketler:** Einstein varyasyonu, ayar simetrisi, Lagranjiyen, kara delik, ispat iddiası**]
+- **PDF s.361** (basılı 349): naturally from the GUHCT Lagrangian without the infinities that plague conventional approaches. Proof. In GUHCT, gravity is not a fundamental force but rather an emergent phenomenon aris- **[Etiketler:** Einstein varyasyonu, Lagranjiyen, kozmolojik uygulama, kara delik, Lorentz invariansı**]
+- **PDF s.362** (basılı 350): where is the cosmological constant. Λ In GUHCT, the value of the cosmological constant is determined by the fundamental pa- rameters of the theory, specifically the collapse threshold the resonance parameter 𝜃𝑐and 𝛽: **[Etiketler:** çökme haritası, Lagranjiyen, kozmolojik uygulama, ispat iddiası, karanlık madde**]
+- **PDF s.363** (basılı 351): aspects of GUHCT can be tested through various experiments and observations. □ Proof. GUHCT predicts specific deviations from conventional physics at high energies and **[Etiketler:** Lagranjiyen, kozmolojik uygulama, kara delik, Lorentz invariansı, ispat iddiası**]
+- **PDF s.364** (basılı 352): These tests can provide evidence for or against the dark matter and dark energy aspects of forces in GUHCT can be tested through various high-energy experiments. □ **[Etiketler:** Lagranjiyen, ispat iddiası, karanlık madde, karanlık enerji, kuantum alan**]
+
+### Alanlararası uygulama Ek L
+
+- **PDF s.365** (basılı 353): • These predictions can be tested through various experiments and observations, providing These results demonstrate that GUHCT provides a unified framework for understanding **[Etiketler:** Lagranjiyen, karanlık madde, karanlık enerji, kuantum alan**]
+- **PDF s.366** (basılı 354): The GUHCT framework, while primarily developed as a unified theory of physics, has profound implications and applications across multiple domains of science. This chapter explores how **[Etiketler:** tamlık iddiası, ispat iddiası**]
+- **PDF s.367** (basılı 355): Now, we will encode this Turing machine using LQTs and HCL operations: 1. States in encoded as specific knot configurations of LQTs with distinct topological 𝑄arecharges in 𝑇. 2. Symbols in are encoded as specific configurations of LQTs. Γ 𝑈(1) × 𝑆𝑂(3) 3. The tape is re **[Etiketler:** üniterlik, tamlık iddiası, düğüm topolojisi**]
+- **PDF s.368** (basılı 356): plexity classes P, NP, BQP, and PSPACE have natural interpretations within the GUHCT frame- Proof. We will show how each complexity class corresponds to specific constraints on LQT **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.369** (basılı 357): to the natural representation of knots as LQTs and the ability of HCL operations to manipulate The exact relationship between HCL-P and traditional complexity classes is an open ques- **[Etiketler:** olasılık normlaması, ispat iddiası, düğüm topolojisi**]
+- **PDF s.370** (basılı 358): b) We prepare a uniform superposition of all database elements: c) We repeatedly apply the Grover iteration, which consists of: i) Applying the oracle oper- **[Etiketler:** olasılık normlaması, Lagranjiyen, ispat iddiası**]
+- **PDF s.371** (basılı 359): In the GUHCT framework, this corresponds to a configuration of LQTs where the electron LQTs are in a superposition state that spans both atoms. The stability of this configuration is **[Etiketler:** Lagranjiyen**]
+- **PDF s.372** (basılı 360): In the GUHCT framework, this corresponds to a configuration of LQTs where the elec- tron LQTs of one molecule are slightly displaced in response to the electron LQTs of another **[Etiketler:** MCL/Born bağlantısı, Lagranjiyen, ispat iddiası**]
+- **PDF s.373** (basılı 361): In a single replacement reaction, one element replaces another element in a compound. In the GUHCT framework, this is represented as a transformation where the LQTs of the reactants **[Etiketler:** MCL/Born bağlantısı**]
+- **PDF s.374** (basılı 362): performed more efficiently within the GUHCT framework by exploiting the topological proper- Proof. We will show how quantum chemical calculations can be performed within the GUHCT **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.375** (basılı 363): In quantum chemistry, reaction rates are calculated using transition state theory, which in- volves finding the energy barrier between reactants and products. In the GUHCT framework, **[Etiketler:** Lagranjiyen, ispat iddiası, düğüm topolojisi**]
+- **PDF s.376** (basılı 364): This transformation is governed by the HCL rules, which determine how the LQTs interact and evolve over time. The folded state is stable if its energy is lower than the energy of the **[Etiketler:** Lagranjiyen, ispat iddiası, düğüm topolojisi**]
+- **PDF s.377** (basılı 365): Specifically, let the wavefunction of the original DNA molecule. The replication \|𝜓𝐷𝑁𝐴⟩beprocess can be represented as: where the wavefunctions of the two daughter DNA molecules. \|𝜓𝐷𝑁𝐴1⟩and \|𝜓𝐷𝑁𝐴2⟩are This transformation is governed by the HCL rules, which determine how **[Etiketler:** metin/kaynak**]
+- **PDF s.378** (basılı 366): For example, the synthesis of the RNA strand can be described by an HCL operation 𝑇suchthat: where the wavefunction of the template DNA strand, the wave- \|𝜓𝐷𝑁𝐴𝑡𝑒𝑚𝑝𝑙𝑎𝑡𝑒⟩is \|𝜓𝑛𝑢𝑐𝑙𝑒𝑜𝑡𝑖𝑑𝑒𝑠⟩isfunction of the free nucleotides, and the wavefunction of the resulting RNA strand. **[Etiketler:** Lagranjiyen, ispat iddiası, düğüm topolojisi**]
+- **PDF s.379** (basılı 367): The learning process in a neural network corresponds to adjusting the strengths of the synapses to optimize the network’s performance on a specific task. In the GUHCT framework, **[Etiketler:** MCL/Born bağlantısı, Lagranjiyen, ispat iddiası, düğüm topolojisi**]
+- **PDF s.380** (basılı 368): the experience is determined by the topological properties of the LQTs, such as their knot types The unity of consciousness refers to the fact that conscious experiences are integrated into **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, düğüm topolojisi**]
+- **PDF s.381** (basılı 369): the problem of explaining why physical processes in the brain give rise to subjective experience, Proof. We will show how the GUHCT framework provides a new perspective on the hard prob- **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.382** (basılı 370): Free will is often understood as the ability to make choices that are not determined by prior causes. This concept is challenged by determinism, which holds that every event, including **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, tamlık iddiası, düğüm topolojisi**]
+- **PDF s.383** (basılı 371): • Chemical phenomena, such as molecular bonds and reactions, can be understood as spe- cific configurations and transformations of LQTs governed by the GUHCT Lagrangian. **[Etiketler:** Lagranjiyen**]
+- **PDF s.384** (basılı 372): The GUHCT framework, as a proposed Theory of Everything, must be subjected to rigorous formal verification to establish its consistency, completeness, and predictive power. This chap- **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, tamlık iddiası, ispat iddiası**]
+
+### Biçimsel doğrulama Ek M
+
+- **PDF s.385** (basılı 373): def T : Type := list (list ฀) -- Lists of lists of naturals for knot codes def N : Type := ฀ -- Natural numbers for excitation levels **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, düğüm topolojisi**]
+- **PDF s.386** (basılı 374): 2. Rule 2 (Evolution Application): If a valid configuration and a unitary trans- 𝐶is 𝑈is formation, then is a valid configuration. 𝑈(𝐶) 3. Rule 3 (Collapse Application): If a valid configuration with then 𝐶is 𝑆(𝐶) < 𝜃𝑐, is a valid configuration. MCL(𝐶) **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, tamlık iddiası**]
+- **PDF s.387** (basılı 375): Proof. To prove the consistency of GUHCT, we need to show that no contradiction can be derived from the axioms and inference rules. We do this by constructing a model of GUHCT, **[Etiketler:** MCL/Born bağlantısı, üniterlik, ispat iddiası, düğüm topolojisi**]
+- **PDF s.388** (basılı 376): 5. Axiom 5 (Collapse): The MCL rules in our model map configurations with low stability to configurations with higher stability, which satisfies the axiom that when the stability **[Etiketler:** MCL/Born bağlantısı, üniterlik, çökme haritası, ispat iddiası, düğüm topolojisi**]
+- **PDF s.389** (basılı 377): model_stability (model_mcl_collapse C) > model_stability C The theorem model_satisfies_axioms proves that our model satisfies all the axioms of **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, renormalizasyon, tamlık iddiası**]
+- **PDF s.390** (basılı 378): Furthermore, we can prove the completeness of GUHCT with respect to its domain of ap- plication using the Lean proof assistant. We define the domain of application of GUHCT and **[Etiketler:** çökme haritası, tamlık iddiası, ispat iddiası**]
+- **PDF s.391** (basılı 379): 1. Speed of Light The speed of light emerges from the maximum rate at which infor- (𝑐): where mation can propagate in the pre-geometric substrate. Specifically, 𝑐= 𝑙𝑃 𝑙𝑃is 𝑡𝑃, the Planck length and the Planck time. 𝑡𝑃is **[Etiketler:** çökme haritası**]
+- **PDF s.392** (basılı 380): In GUHCT, related to the interaction parameter where is a funda- 𝑒is 𝛾: 𝑒= √𝛾⋅𝑒20, 𝑒0 is related to the resonance parameter where is a base permittivity. 𝜖base mental𝜖0 charge scale. 𝛽: 𝜖0 = 𝛽⋅𝜖base,1 **[Etiketler:** renormalizasyon, düğüm topolojisi**]
+- **PDF s.393** (basılı 381): The maximum weight in GUHCT is determined by the collapse threshold: 𝑤max 𝑤max = 𝜃𝑐=1 0.51 = 2. This doesn’t match the measured value of kg. However, this is be- 𝑚𝑒≈9.11 × 10−31 cause we’ve been using the fundamental parameters directly. In reality, the electron mass **[Etiketler:** çökme haritası, renormalizasyon, ispat iddiası, düğüm topolojisi**]
+- **PDF s.394** (basılı 382): • Measured value from CODATA: J∙s (exact, by definition) ℏ= 1.054571817×10−34 • Derived value from GUHCT: sin2 𝜃𝑊= 0.22290 • Measured value from experiments: sin2 𝜃𝑊= 0.22290(30) **[Etiketler:** Higgs**]
+- **PDF s.395** (basılı 383): The derived values of the fundamental constants from GUHCT match the measured values within the experimental error margins. This provides strong evidence for the validity of GUHCT **[Etiketler:** olasılık normlaması, ispat iddiası, düğüm topolojisi**]
+- **PDF s.396** (basılı 384): • Three LQTs with excitation level and knot type weight with 𝑛𝑖= 1 𝑇𝑖with 𝑤(𝑇𝑖) = 1, • One LQT with excitation level and knot type with weight and 𝑛1 = 2 𝑇1 𝑤(𝑇1) = 1, one LQT with excitation level and knot type with weight with 𝑛2 = 1 𝑇2 𝑤(𝑇2) = 1, **[Etiketler:** olasılık normlaması, düğüm topolojisi**]
+- **PDF s.397** (basılı 385): the collapse of recursive LQT configurations, which can be tested experimentally. □ Proof. According to GUHCT, when an LQT configuration becomes unstable (i.e., its stability **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.398** (basılı 386): using an executable field logic that demonstrates the emergence of physical phenomena. □ Proof. We have developed an executable field logic that simulates the collapse dynamics of **[Etiketler:** MCL/Born bağlantısı, çökme haritası, ispat iddiası**]
+- **PDF s.399** (basılı 387): Using this simulator, we can demonstrate the emergence of various physical phenomena 1. Quantum Mechanics: We can simulate the double-slit experiment by setting up an ini- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, ayar simetrisi, çökme haritası, ispat iddiası**]
+- **PDF s.400** (basılı 388): 1. Quantum-Classical Threshold: The simulator shows that when the number of LQTs in a configuration exceeds a critical threshold the configuration tran- 𝑁𝑐= 1/𝜃𝑐= 1/0.5 = 2, sitions from quantum behavior (where superposition and entanglement are significant) **[Etiketler:** çökme haritası**]
+- **PDF s.401** (basılı 389): Proof. We present a minimal set of three axioms from which all of GUHCT, and hence all of 1. Axiom 1 (Existence): There exists a pre-geometric substrate consisting of vertices con- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, Einstein varyasyonu, çökme haritası**]
+- **PDF s.402** (basılı 390): 6. From these equations of motion, we derive all the established laws of physics as spe- cial cases or approximations. Specifically, we derive quantum mechanics, quantum field **[Etiketler:** MCL/Born bağlantısı, çökme haritası, tamlık iddiası, ispat iddiası, karanlık madde**]
+- **PDF s.403** (basılı 391): The theorem minimal_axiom_set_completeness proves that the minimal axiom set is logically complete, and the theorems axiom_1_independence, axiom_2_independence, and **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, tamlık iddiası, ispat iddiası**]
+- **PDF s.404** (basılı 392): This mapping shows that collapse memory in GUHCT corresponds to synaptic feedback in neuroscience, with the memory term playing the role of the sum of weighted activities. **[Etiketler:** üniterlik, çökme haritası, düğüm topolojisi**]
+- **PDF s.405** (basılı 393): 4. MCL Collapse ↔Quantum Measurement: In GUHCT, MCL collapse refers to the pro- cess of an LQT configuration collapsing to a more stable configuration when its stability **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, düğüm topolojisi**]
+- **PDF s.406** (basılı 394): Proof. We present a unified explanation of phenomena across different domains, showing that they arise from the same fundamental principles of GUHCT: **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.407** (basılı 395): 3. Quantum Decoherence ↔Memory Formation ↔Genetic Mutation: In quantum physics, decoherence refers to the loss of quantum coherence due to interaction with the **[Etiketler:** çökme haritası, tamlık iddiası, ispat iddiası**]
+- **PDF s.408** (basılı 396): • We have compressed GUHCT into a minimal set of three axioms from which all of physics can be derived, proving their logical completeness and independence. **[Etiketler:** çökme haritası, tamlık iddiası, ispat iddiası, karanlık madde, karanlık enerji**]
+- **PDF s.409** (basılı 397): This appendix contains detailed mathematical proofs and derivations that support the main text. These proofs are presented in full detail to ensure mathematical rigor and transparency. **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+
+### Kanıtlar Ek N
+
+- **PDF s.410** (basılı 398): For the unknot (with no crossings), we have so all derivatives are zero. 𝐽unknot(𝑞) = 1, For a knot with the Jones polynomial has terms with powers of to There- 𝑐crossings, 𝑞up 𝑐.fore, the derivative of the Jones polynomial at is non-zero, while all lower derivatives 𝑐- **[Etiketler:** ispat iddiası, düğüm topolojisi**]
+- **PDF s.411** (basılı 399): 2. if and only if 𝑆(𝐶1) > 𝑆(𝐶2) 𝑤(𝐶1) < 𝑤(𝐶2): This follows directly from the definition of the stability measure: 3. if 𝑆(𝐶1 ∪𝐶2) < min{𝑆(𝐶1), 𝑆(𝐶2)} 𝑤int(𝐶1, 𝐶2) > 0: The computational weight of the union of two configurations is: **[Etiketler:** tamlık iddiası, ispat iddiası**]
+- **PDF s.412** (basılı 400): Proof. We start with the HCL evolution rule for LQT configurations: where is the HCL evolution operator for a time step 𝑈HCL(Δ𝑡) Δ𝑡. For small we can expand as: Δ𝑡, 𝑈HCL(Δ𝑡) **[Etiketler:** ispat iddiası**]
+- **PDF s.413** (basılı 401): where the interaction potential between the and LQTs. 𝑉𝑖𝑗is 𝑖-th 𝑗-th Putting these together, the quantum Hamiltonian for a system of LQTs in the low-energy This is precisely the form of the Hamiltonian used in non-relativistic quantum mechanics **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, çökme haritası, ispat iddiası**]
+- **PDF s.414** (basılı 402): When a configuration collapses, it tends to collapse to configurations with higher stability, which means lower computational weight. The computational weight is related to the complex- **[Etiketler:** MCL/Born bağlantısı, olasılık normlaması, üniterlik, ayar simetrisi, çökme haritası**]
+- **PDF s.415** (basılı 403): The continuous part of the symmetry group, gives rise to the gauge 𝑆𝑈(3)×𝑆𝑈(2)× 𝑈(1),symmetries of the Standard Model. 1. The symmetry corresponds to transformations in the color space of quarks, giving 𝑆𝑈(3)rise to the strong interaction mediated by gluons. **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, Lagranjiyen**]
+- **PDF s.416** (basılı 404): where is a local element of the symmetry group and are the 𝐺(𝑥) 𝐺HCL, 𝛼𝑎(𝑥), 𝛽𝑖(𝑥), 𝛾(𝑥)parameters of the transformation, and the structure constants of and 𝑓𝑎𝑏𝑐and 𝜖𝑖𝑗𝑘are 𝑆𝑈(3) respectively.𝑆𝑈(2), To complete the Standard Model Lagrangian, we need to add the kinetic t **[Etiketler:** ayar simetrisi, Lagranjiyen, Lorentz invariansı, tamlık iddiası, ispat iddiası**]
+- **PDF s.417** (basılı 405): where are the coupling constants for respectively, the 𝑔and 𝑔′ 𝑆𝑈(2)𝐿and 𝑈(1)𝑌, 𝜏𝑖arePauli matrices, and is the hypercharge of the Higgs field. 𝑌= 1 When the Higgs field acquires a VEV, this term generates mass terms for the gauge bosons: **[Etiketler:** ayar simetrisi, Higgs**]
+- **PDF s.418** (basılı 406): we can rewrite the Lagrangian as: 1 (N.74) ℒHiggs,kin = 𝑔2𝑣2\|𝑊+𝜇\|2 + 𝑔2𝑣2\|𝑊−𝜇\|2 + 2𝑣2(𝑔2 + 𝑔′2)\|𝑍𝜇\|2 1 (N.75) = 𝑀2𝑊\|𝑊+𝜇\|2 + 𝑀2𝑊\|𝑊−𝜇\|2 + 2𝑀2𝑍\|𝑍𝜇\|2 the masses of the W and Z bosons, respec- where 𝑀𝑊= 12𝑔𝑣and 𝑀𝑍= 2√𝑔21 + 𝑔′2𝑣aretively. **[Etiketler:** Einstein varyasyonu, Lagranjiyen, ispat iddiası, Higgs**]
+- **PDF s.419** (basılı 407): The effective action of the pre-geometric substrate can be derived from the GUHCT La- where is the LQT field, is the HCL Hamiltonian, is the MCL collapse oper- Ξ 𝐻HCL 𝐶MCLator, the Ricci scalar curvature, and the resonance parameter. 𝑅is 𝛽is The terms involving the Ricc **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, çökme haritası, Lagranjiyen**]
+- **PDF s.420** (basılı 408): 1. Vacuum: In the absence of LQTs, the energy-momentum tensor vanishes, 𝑇𝜇𝜈= 0,and the Einstein field equations reduce to This implies that the spacetime is flat 𝐺𝜇𝜈= 0.(Minkowski) or has constant curvature (de Sitter or anti-de Sitter), depending on the value of 2. Mat **[Etiketler:** Einstein varyasyonu, Lagranjiyen, kozmolojik uygulama, ispat iddiası**]
+- **PDF s.421** (basılı 409): Let’s define 𝑝𝜇= 𝑚𝑔𝜇𝜈̇𝑥𝜈 √−𝑔𝛼𝛽̇𝑥𝛼̇𝑥𝛽, which is the four-momentum of the LQT. Then the Euler-Lagrange equations become: Let’s parameterize the trajectory by the proper time of the coordinate time We 𝜏instead 𝑡. **[Etiketler:** Lagranjiyen**]
+- **PDF s.422** (basılı 410): Using this definition, we can rewrite the equation of motion as: This is the geodesic equation, which describes the motion of a particle in a curved spacetime. **[Etiketler:** MCL/Born bağlantısı, Lagranjiyen, kara delik, ispat iddiası**]
+- **PDF s.423** (basılı 411): Proof. The unified GUHCT Lagrangian describes the dynamics of the LQT field and the Ξpre-geometric substrate, which gives rise to spacetime with metric tensor We will derive 𝑔𝜇𝜈.this Lagrangian from the fundamental principles of GUHCT. The LQT field is a complex field t **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, çökme haritası, Lagranjiyen, ispat iddiası**]
+- **PDF s.424** (basılı 412): where the gravitational constant. 𝐺is The coupling between the LQT field and the curvature is: where the resonance parameter. 𝛽is Combining all these terms, we get the unified GUHCT Lagrangian: **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, ayar simetrisi, Lagranjiyen, renormalizasyon**]
+- **PDF s.425** (basılı 413): 5. Quantum Gravity: In the regime of high energy and small scale, the GUHCT Lagrangian describes quantum gravity. All terms in the Lagrangian are significant, and it describes how **[Etiketler:** MCL/Born bağlantısı, çökme haritası, Lagranjiyen, tamlık iddiası, ispat iddiası**]
+- **PDF s.426** (basılı 414): This is the Lagrangian for a scalar field theory, which can be quantized using the path integral where the spinor field, is the Dirac adjoint, the Dirac matrices, and 𝜓is ̄𝜓= 𝜓†𝛾0 𝛾𝜇are 𝑚is the mass. **[Etiketler:** MCL/Born bağlantısı, ayar simetrisi, çökme haritası, Lagranjiyen, Yukawa**]
+- **PDF s.427** (basılı 415): This Lagrangian gives rise to all the phenomena described by the Standard Model, including the strong, weak, and electromagnetic interactions, the Higgs mechanism, and the masses of the **[Etiketler:** MCL/Born bağlantısı, Einstein varyasyonu, ayar simetrisi, çökme haritası, Lagranjiyen**]

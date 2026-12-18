@@ -1,0 +1,501 @@
+domain,no,regression_status,same_record
+MAT,1,D,True
+MAT,2,D,True
+MAT,3,D,True
+MAT,4,D,True
+MAT,5,D,True
+MAT,6,D,True
+MAT,7,D,True
+MAT,8,D,True
+MAT,9,D,True
+MAT,10,D,True
+MAT,11,D,True
+MAT,12,D,True
+MAT,13,D,True
+MAT,14,D,True
+MAT,15,D,True
+MAT,16,D,True
+MAT,17,D,True
+MAT,18,D,True
+MAT,19,D,True
+MAT,20,D,True
+MAT,21,D,True
+MAT,22,D,True
+MAT,23,D,True
+MAT,24,D,True
+MAT,25,D,True
+MAT,26,D,True
+MAT,27,D,True
+MAT,28,D,True
+MAT,29,D,True
+MAT,30,D,True
+MAT,31,D,True
+MAT,32,D,True
+MAT,33,D,True
+MAT,34,D,True
+MAT,35,D,True
+MAT,36,D,True
+MAT,37,D,True
+MAT,38,D,True
+MAT,39,B,True
+MAT,40,D,True
+MAT,41,B,True
+MAT,42,D,True
+MAT,43,D,True
+MAT,44,D,True
+MAT,45,D,True
+MAT,46,D,True
+MAT,47,D,True
+MAT,48,B,True
+MAT,49,B,True
+MAT,50,D,True
+MAT,51,M,True
+MAT,52,M,True
+MAT,53,D,True
+MAT,54,M,True
+MAT,55,D,True
+MAT,56,M,True
+MAT,57,M,True
+MAT,58,M,True
+MAT,59,D,True
+MAT,60,D,True
+MAT,61,D,True
+MAT,62,D,True
+MAT,63,D,True
+MAT,64,B,True
+MAT,65,D,True
+MAT,66,D,True
+MAT,67,D,True
+MAT,68,D,True
+MAT,69,D,True
+MAT,70,D,True
+MAT,71,D,True
+MAT,72,D,True
+MAT,73,M,True
+MAT,74,D,True
+MAT,75,D,True
+MAT,76,D,True
+MAT,77,D,True
+MAT,78,D,True
+MAT,79,D,True
+MAT,80,D,True
+MAT,81,D,True
+MAT,82,D,True
+MAT,83,M,True
+MAT,84,D,True
+MAT,85,D,True
+MAT,86,B,True
+MAT,87,B,True
+MAT,88,M,True
+MAT,89,D,True
+MAT,90,M,True
+MAT,91,M,True
+MAT,92,M,True
+MAT,93,M,True
+MAT,94,D,True
+MAT,95,D,True
+MAT,96,D,True
+MAT,97,B,True
+MAT,98,M,True
+MAT,99,M,True
+MAT,100,M,True
+GR,1,referans eşleşti,True
+GR,2,referans eşleşti,True
+GR,3,referans eşleşti,True
+GR,4,referans eşleşti,True
+GR,5,referans eşleşti,True
+GR,6,referans eşleşti,True
+GR,7,referans eşleşti,True
+GR,8,referans eşleşti,True
+GR,9,referans eşleşti,True
+GR,10,referans eşleşti,True
+GR,11,referans eşleşti,True
+GR,12,referans eşleşti,True
+GR,13,referans eşleşti,True
+GR,14,referans eşleşti,True
+GR,15,referans eşleşti,True
+GR,16,referans eşleşti,True
+GR,17,referans eşleşti,True
+GR,18,referans eşleşti,True
+GR,19,referans eşleşti,True
+GR,20,referans eşleşti,True
+GR,21,referans eşleşti,True
+GR,22,referans eşleşti,True
+GR,23,referans eşleşti,True
+GR,24,referans eşleşti,True
+GR,25,referans eşleşti,True
+GR,26,referans eşleşti,True
+GR,27,referans eşleşti,True
+GR,28,referans eşleşti,True
+GR,29,referans eşleşti,True
+GR,30,referans eşleşti,True
+GR,31,referans eşleşti,True
+GR,32,referans eşleşti,True
+GR,33,referans eşleşti,True
+GR,34,referans eşleşti,True
+GR,35,referans eşleşti,True
+GR,36,referans eşleşti,True
+GR,37,referans eşleşti,True
+GR,38,referans eşleşti,True
+GR,39,referans eşleşti,True
+GR,40,referans eşleşti,True
+GR,41,referans eşleşti,True
+GR,42,referans eşleşti,True
+GR,43,referans eşleşti,True
+GR,44,referans eşleşti,True
+GR,45,referans eşleşti,True
+GR,46,referans eşleşti,True
+GR,47,referans eşleşti,True
+GR,48,referans eşleşti,True
+GR,49,referans eşleşti,True
+GR,50,referans eşleşti,True
+GR,51,referans eşleşti,True
+GR,52,referans eşleşti,True
+GR,53,referans eşleşti,True
+GR,54,referans eşleşti,True
+GR,55,referans eşleşti,True
+GR,56,referans eşleşti,True
+GR,57,referans eşleşti,True
+GR,58,referans eşleşti,True
+GR,59,referans eşleşti,True
+GR,60,referans eşleşti,True
+GR,61,referans eşleşti,True
+GR,62,referans eşleşti,True
+GR,63,referans eşleşti,True
+GR,64,referans eşleşti,True
+GR,65,referans eşleşti,True
+GR,66,referans eşleşti,True
+GR,67,referans eşleşti,True
+GR,68,referans eşleşti,True
+GR,69,referans eşleşti,True
+GR,70,referans eşleşti,True
+GR,71,referans eşleşti,True
+GR,72,referans eşleşti,True
+GR,73,referans eşleşti,True
+GR,74,referans eşleşti,True
+GR,75,referans eşleşti,True
+GR,76,referans eşleşti,True
+GR,77,referans eşleşti,True
+GR,78,referans eşleşti,True
+GR,79,referans eşleşti,True
+GR,80,referans eşleşti,True
+GR,81,referans eşleşti,True
+GR,82,referans eşleşti,True
+GR,83,referans eşleşti,True
+GR,84,referans eşleşti,True
+GR,85,referans eşleşti,True
+GR,86,referans eşleşti,True
+GR,87,referans eşleşti,True
+GR,88,referans eşleşti,True
+GR,89,referans eşleşti,True
+GR,90,referans eşleşti,True
+GR,91,referans eşleşti,True
+GR,92,referans eşleşti,True
+GR,93,referans eşleşti,True
+GR,94,referans eşleşti,True
+GR,95,referans eşleşti,True
+GR,96,referans eşleşti,True
+GR,97,referans eşleşti,True
+GR,98,referans eşleşti,True
+GR,99,referans eşleşti,True
+GR,100,referans eşleşti,True
+GR,101,referans eşleşti,True
+GR,102,referans eşleşti,True
+GR,103,referans eşleşti,True
+GR,104,referans eşleşti,True
+GR,105,referans eşleşti,True
+GR,106,referans eşleşti,True
+GR,107,referans eşleşti,True
+GR,108,referans eşleşti,True
+GR,109,referans eşleşti,True
+GR,110,referans eşleşti,True
+GR,111,referans eşleşti,True
+GR,112,referans eşleşti,True
+GR,113,referans eşleşti,True
+GR,114,referans eşleşti,True
+GR,115,referans eşleşti,True
+GR,116,referans eşleşti,True
+GR,117,referans eşleşti,True
+GR,118,referans eşleşti,True
+GR,119,referans eşleşti,True
+GR,120,referans eşleşti,True
+GR,121,referans eşleşti,True
+GR,122,referans eşleşti,True
+GR,123,referans eşleşti,True
+GR,124,referans eşleşti,True
+GR,125,referans eşleşti,True
+GR,126,referans eşleşti,True
+GR,127,referans eşleşti,True
+GR,128,referans eşleşti,True
+GR,129,referans eşleşti,True
+GR,130,referans eşleşti,True
+GR,131,referans eşleşti,True
+GR,132,referans eşleşti,True
+GR,133,referans eşleşti,True
+GR,134,referans eşleşti,True
+GR,135,referans eşleşti,True
+GR,136,referans eşleşti,True
+GR,137,referans eşleşti,True
+GR,138,referans eşleşti,True
+GR,139,referans eşleşti,True
+GR,140,referans eşleşti,True
+GR,141,referans eşleşti,True
+GR,142,referans eşleşti,True
+GR,143,referans eşleşti,True
+GR,144,referans eşleşti,True
+GR,145,referans eşleşti,True
+GR,146,referans eşleşti,True
+GR,147,referans eşleşti,True
+GR,148,referans eşleşti,True
+GR,149,referans eşleşti,True
+GR,150,referans eşleşti,True
+GR,151,referans eşleşti,True
+GR,152,referans eşleşti,True
+GR,153,referans eşleşti,True
+GR,154,referans eşleşti,True
+GR,155,referans eşleşti,True
+GR,156,referans eşleşti,True
+GR,157,referans eşleşti,True
+GR,158,referans eşleşti,True
+GR,159,referans eşleşti,True
+GR,160,referans eşleşti,True
+GR,161,referans eşleşti,True
+GR,162,referans eşleşti,True
+GR,163,referans eşleşti,True
+GR,164,referans eşleşti,True
+GR,165,referans eşleşti,True
+GR,166,referans eşleşti,True
+GR,167,referans eşleşti,True
+GR,168,referans eşleşti,True
+GR,169,referans eşleşti,True
+GR,170,referans eşleşti,True
+GR,171,referans eşleşti,True
+GR,172,referans eşleşti,True
+GR,173,referans eşleşti,True
+GR,174,referans eşleşti,True
+GR,175,referans eşleşti,True
+GR,176,referans eşleşti,True
+GR,177,referans eşleşti,True
+GR,178,referans eşleşti,True
+GR,179,referans eşleşti,True
+GR,180,referans eşleşti,True
+GR,181,referans eşleşti,True
+GR,182,referans eşleşti,True
+GR,183,referans eşleşti,True
+GR,184,referans eşleşti,True
+GR,185,referans eşleşti,True
+GR,186,referans eşleşti,True
+GR,187,referans eşleşti,True
+GR,188,referans eşleşti,True
+GR,189,referans eşleşti,True
+GR,190,referans eşleşti,True
+GR,191,referans eşleşti,True
+GR,192,referans eşleşti,True
+GR,193,referans eşleşti,True
+GR,194,referans eşleşti,True
+GR,195,referans eşleşti,True
+GR,196,referans eşleşti,True
+GR,197,referans eşleşti,True
+GR,198,referans eşleşti,True
+GR,199,referans eşleşti,True
+GR,200,referans eşleşti,True
+QFT,1,PASS,True
+QFT,2,PASS,True
+QFT,3,PASS,True
+QFT,4,PASS,True
+QFT,5,PASS,True
+QFT,6,PASS,True
+QFT,7,PASS,True
+QFT,8,PASS,True
+QFT,9,PASS,True
+QFT,10,PASS,True
+QFT,11,PASS,True
+QFT,12,PASS,True
+QFT,13,PASS,True
+QFT,14,PASS,True
+QFT,15,PASS,True
+QFT,16,PASS,True
+QFT,17,PASS,True
+QFT,18,PASS,True
+QFT,19,PASS,True
+QFT,20,PASS,True
+QFT,21,PASS,True
+QFT,22,PASS,True
+QFT,23,PASS,True
+QFT,24,PASS,True
+QFT,25,PASS,True
+QFT,26,PASS,True
+QFT,27,PASS,True
+QFT,28,PASS,True
+QFT,29,PASS,True
+QFT,30,PASS,True
+QFT,31,PASS,True
+QFT,32,PASS,True
+QFT,33,PASS,True
+QFT,34,PASS,True
+QFT,35,PASS,True
+QFT,36,PASS,True
+QFT,37,PASS,True
+QFT,38,PASS,True
+QFT,39,PASS,True
+QFT,40,PASS,True
+QFT,41,PASS,True
+QFT,42,PASS,True
+QFT,43,PASS,True
+QFT,44,PASS,True
+QFT,45,PASS,True
+QFT,46,PASS,True
+QFT,47,PASS,True
+QFT,48,PASS,True
+QFT,49,PASS,True
+QFT,50,PASS,True
+QFT,51,PASS,True
+QFT,52,PASS,True
+QFT,53,PASS,True
+QFT,54,PASS,True
+QFT,55,PASS,True
+QFT,56,PASS,True
+QFT,57,PASS,True
+QFT,58,PASS,True
+QFT,59,PASS,True
+QFT,60,OPEN,True
+QFT,61,PASS,True
+QFT,62,PASS,True
+QFT,63,PASS,True
+QFT,64,PASS,True
+QFT,65,PASS,True
+QFT,66,PASS,True
+QFT,67,PASS,True
+QFT,68,PASS,True
+QFT,69,EVAL,True
+QFT,70,OPEN,True
+QFT,71,PASS,True
+QFT,72,PASS,True
+QFT,73,PASS,True
+QFT,74,PASS,True
+QFT,75,PASS,True
+QFT,76,PASS,True
+QFT,77,PASS,True
+QFT,78,PASS,True
+QFT,79,PASS,True
+QFT,80,OPEN,True
+QFT,81,PASS,True
+QFT,82,EVAL,True
+QFT,83,EVAL,True
+QFT,84,EVAL,True
+QFT,85,EVAL,True
+QFT,86,EVAL,True
+QFT,87,PASS,True
+QFT,88,PASS,True
+QFT,89,PASS,True
+QFT,90,OPEN,True
+QFT,91,PASS,True
+QFT,92,PASS,True
+QFT,93,PASS,True
+QFT,94,PASS,True
+QFT,95,PASS,True
+QFT,96,PASS,True
+QFT,97,PASS,True
+QFT,98,PASS,True
+QFT,99,PASS,True
+QFT,100,OPEN,True
+QFT,101,PASS,True
+QFT,102,PASS,True
+QFT,103,PASS,True
+QFT,104,EVAL,True
+QFT,105,PASS,True
+QFT,106,PASS,True
+QFT,107,EVAL,True
+QFT,108,PASS,True
+QFT,109,PASS,True
+QFT,110,OPEN,True
+QFT,111,PASS,True
+QFT,112,PASS,True
+QFT,113,PASS,True
+QFT,114,PASS,True
+QFT,115,PASS,True
+QFT,116,PASS,True
+QFT,117,PASS,True
+QFT,118,EVAL,True
+QFT,119,OPEN,True
+QFT,120,OPEN,True
+QFT,121,PASS,True
+QFT,122,PASS,True
+QFT,123,PASS,True
+QFT,124,PASS,True
+QFT,125,PASS,True
+QFT,126,PASS,True
+QFT,127,PASS,True
+QFT,128,PASS,True
+QFT,129,PASS,True
+QFT,130,PASS,True
+QFT,131,PASS,True
+QFT,132,PASS,True
+QFT,133,EVAL,True
+QFT,134,PASS,True
+QFT,135,PASS,True
+QFT,136,EVAL,True
+QFT,137,OPEN,True
+QFT,138,OPEN,True
+QFT,139,OPEN,True
+QFT,140,OPEN,True
+QFT,141,PASS,True
+QFT,142,PASS,True
+QFT,143,PASS,True
+QFT,144,PASS,True
+QFT,145,PASS,True
+QFT,146,PASS,True
+QFT,147,PASS,True
+QFT,148,PASS,True
+QFT,149,OPEN,True
+QFT,150,OPEN,True
+QFT,151,PASS,True
+QFT,152,PASS,True
+QFT,153,PASS,True
+QFT,154,PASS,True
+QFT,155,PASS,True
+QFT,156,PASS,True
+QFT,157,PASS,True
+QFT,158,PASS,True
+QFT,159,EVAL,True
+QFT,160,OPEN,True
+QFT,161,PASS,True
+QFT,162,PASS,True
+QFT,163,PASS,True
+QFT,164,PASS,True
+QFT,165,PASS,True
+QFT,166,PASS,True
+QFT,167,OPEN,True
+QFT,168,OPEN,True
+QFT,169,OPEN,True
+QFT,170,OPEN,True
+QFT,171,PASS,True
+QFT,172,PASS,True
+QFT,173,PASS,True
+QFT,174,PASS,True
+QFT,175,PASS,True
+QFT,176,PASS,True
+QFT,177,PASS,True
+QFT,178,PASS,True
+QFT,179,PASS,True
+QFT,180,OPEN,True
+QFT,181,PASS,True
+QFT,182,PASS,True
+QFT,183,PASS,True
+QFT,184,PASS,True
+QFT,185,PASS,True
+QFT,186,PASS,True
+QFT,187,PASS,True
+QFT,188,PASS,True
+QFT,189,PASS,True
+QFT,190,PASS,True
+QFT,191,PASS,True
+QFT,192,PASS,True
+QFT,193,PASS,True
+QFT,194,PASS,True
+QFT,195,EVAL,True
+QFT,196,PASS,True
+QFT,197,PASS,True
+QFT,198,OPEN,True
+QFT,199,OPEN,True
+QFT,200,OPEN,True

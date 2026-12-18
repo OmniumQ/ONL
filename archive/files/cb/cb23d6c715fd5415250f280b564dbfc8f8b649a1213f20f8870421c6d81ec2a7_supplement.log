@@ -1,0 +1,158 @@
+{
+  "groebner_unsat": "GroebnerBasis([1], x, domain='ZZ', order='lex')",
+  "goldbach": [
+    {
+      "even": 100,
+      "goldbach_pairs": 6,
+      "examples": [
+        [
+          3,
+          97
+        ],
+        [
+          11,
+          89
+        ],
+        [
+          17,
+          83
+        ],
+        [
+          29,
+          71
+        ],
+        [
+          41,
+          59
+        ]
+      ]
+    },
+    {
+      "even": 1000,
+      "goldbach_pairs": 28,
+      "examples": [
+        [
+          3,
+          997
+        ],
+        [
+          17,
+          983
+        ],
+        [
+          23,
+          977
+        ],
+        [
+          29,
+          971
+        ],
+        [
+          47,
+          953
+        ]
+      ]
+    },
+    {
+      "even": 10000,
+      "goldbach_pairs": 127,
+      "examples": [
+        [
+          59,
+          9941
+        ],
+        [
+          71,
+          9929
+        ],
+        [
+          113,
+          9887
+        ],
+        [
+          149,
+          9851
+        ],
+        [
+          167,
+          9833
+        ]
+      ]
+    },
+    {
+      "even": 100000,
+      "goldbach_pairs": 810,
+      "examples": [
+        [
+          11,
+          99989
+        ],
+        [
+          29,
+          99971
+        ],
+        [
+          71,
+          99929
+        ],
+        [
+          167,
+          99833
+        ],
+        [
+          191,
+          99809
+        ]
+      ]
+    }
+  ],
+  "dirichlet": [
+    {
+      "limit": 100,
+      "split": 11,
+      "inert": 13,
+      "weighted_prime_power_sum": -0.1125648875540417,
+      "prime_power_terms": 35
+    },
+    {
+      "limit": 1000,
+      "split": 80,
+      "inert": 87,
+      "weighted_prime_power_sum": -8.713394532556894,
+      "prime_power_terms": 193
+    },
+    {
+      "limit": 10000,
+      "split": 609,
+      "inert": 619,
+      "weighted_prime_power_sum": 28.489906584357232,
+      "prime_power_terms": 1280
+    },
+    {
+      "limit": 100000,
+      "split": 4783,
+      "inert": 4808,
+      "weighted_prime_power_sum": 102.55235431274426,
+      "prime_power_terms": 9700
+    }
+  ],
+  "checks": 2485,
+  "failed": [],
+  "groups": {
+    "endpoint diagonal independent": 4,
+    "SAT Hamiltonian Hermitian and nonnegative": 378,
+    "SAT spectrum terminal": 18,
+    "Turing finite tableau circuit": 510,
+    "Tseitin circuit reduction": 16,
+    "SAT clique reduction": 20,
+    "finite model fixed point": 75,
+    "Nullstellensatz certificate": 1,
+    "Hadamard linearity local test": 340,
+    "independent modular sum": 36,
+    "Goldbach finite": 999,
+    "Dirichlet character decomposition": 4,
+    "Ising multispin reconstruction": 12,
+    "resolvent contour": 36,
+    "normalized imaginary time": 36
+  }
+}

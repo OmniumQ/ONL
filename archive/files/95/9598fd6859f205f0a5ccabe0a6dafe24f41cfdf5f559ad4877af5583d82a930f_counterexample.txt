@@ -1,0 +1,1 @@
+A={0}, B={1,2}; K={(0,1),(1,0)}, J={(0,2),(2,0)}. F_K={0,1}, F_J={0,2}; intersection={0}, F_(K intersection J)=empty. Verified.

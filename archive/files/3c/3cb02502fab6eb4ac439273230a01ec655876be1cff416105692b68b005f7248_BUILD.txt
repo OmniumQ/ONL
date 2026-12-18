@@ -1,0 +1,5 @@
+Derleme / Build: XeLaTeX (2 passes). Keep the figures directory alongside the .tex file. Bibliography is embedded in the .tex; references.bib is provided for export. DejaVu Serif must be installed.
+xelatex -interaction=nonstopmode -halt-on-error Source_Element_TR.tex
+xelatex -interaction=nonstopmode -halt-on-error Source_Element_TR.tex
+
+SOURCE_README_R02.md is an unchanged source record; it is not needed for compilation.

@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array}
+\usepackage{hyperref}
+\usepackage{caption}
+\hypersetup{hidelinks,unicode=true}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.2}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\fig}[3]{\begin{center}\includegraphics[width=#3\linewidth,height=0.48\textheight,keepaspectratio]{figures/#1}\captionof{figure}{#2}\end{center}}
+\newcommand{\topic}[1]{\clearpage\section{#1}\thispagestyle{empty}}
+\begin{document}
+\renewcommand{\figurename}{Şekil}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{32mm}
+{\Huge\bfseries Kaynak Element (SE)\par}
+\vspace{9mm}
+{\Large Koşula bağlı fiziksel durumlar, Higgs alanı ve karanlık sektör üzerine kuramsal araştırma\par}
+\vspace{21mm}
+{\large\bfseries Niyazi Öcal\par}
+Bağımsız Araştırmacı\par
+\vspace{4mm}
+ORCID: \href{https://orcid.org/0009-0003-6379-1479}{0009-0003-6379-1479}\par
+\url{https://github.com/OmniumQ}\par
+\url{https://fromhomosapienstohomodata.com}\par
+\vspace{16mm}
+12 Aralık 2026 • R01 • Kuramsal araştırma makalesi\par
+\end{titlepage}
+\topic{Özet}
+Bu makale, Kaynak Element (Source Element, SE) kavramını Unified Source Theory (UST) ve Omnium Number Line (ONL) araştırmalarından gelişen bağımsız bir fiziksel hipotez olarak sunar. SE, başlangıçta sıfır olarak tanımlanmayan ve fiziksel durumuna, yerel koşullara ve etkileşimlere bağlı olarak farklı özellikler gösterebilen dinamik bir kaynak yapıdır. Uzay-zaman dokusu ile karanlık sektör arasındaki hipotetik bir tampon bölgeyle ilişkisi ve Higgs alanıyla olası etkileşimi araştırma kapsamındadır.
+
+Öneri, mikroskobik, makroskobik ve kozmolojik ölçekleri birlikte ele alır; çok küçük ve çok büyük kütleler, enerji yoğunluğu, hareket hızı ve relativistik koşullar ayrı fakat karşılıklı ilişkili etkenlerdir. Uygun sıfır koşullarında 0. Element (Omnium) durumuna olası geçiş ve ardından koşula bağlı sıralı fiziksel durumlar incelenir. Bu mekanizmaların etkileri henüz algılanamıyor veya mevcut ölçümlerde ayrıştırılamıyor olabilir. Önerilen özellikler gözlemlenebilir gerçekliğimiz tarafına ilişkindir; karanlık sektör tarafındaki SE dinamikleri bilinmemektedir.
+
+Çalışma kavramsal bir araştırma makalesidir. Fiziksel varlık, dönüşüm yasası veya deneysel doğrulama iddia edilmez. Tarihsel kaynaklar ve yerleşik fizik literatürü, gelecekteki sınanabilir modelin gerekliliklerini belirlemek üzere değerlendirilir.
+\topic{Anahtar kelimeler}
+Kaynak Element; SE; 0. Element; Omnium; Higgs alanı; uzay-zaman dokusu; karanlık madde; karanlık enerji; dinamik fiziksel durum; çok ölçekli etkileşim; Kaynak Sayı; ONL; UST; yanlışlanabilirlik.
+
+\textbf{Araştırma alanları:} Teorik fizik, kuantum alan teorisi, parçacık fiziği, genel görelilik ve kozmoloji.
+
+\textbf{Belge türü:} Kuramsal araştırma makalesi (ön baskı taslağı). Makale, 12 Aralık 2026 tarihli SE R02 tanımını esas alır. Deney 8 yeniden açılmamıştır.
+\topic{Giriş}
+Standart Model parçacıkların ve kütleçekimi dışındaki temel etkileşimlerin kuantum alan kuramsal tanımını sağlar. Genel görelilik kütleçekimini uzay-zaman geometrisiyle ilişkilendirir. Kozmolojik gözlemler karanlık madde ve karanlık enerji bileşenlerine ilişkin güçlü kısıtlar sağlasa da bu bileşenlerin doğasına ilişkin açık sorular sürmektedir \cite{pdg,planck,desi}.
+
+SE araştırması, mevcut fiziksel çerçeveleri dışlamadan, fiziksel durumların koşula bağlı farklılaşmasını temsil edebilecek ek bir kaynak yapının tanımlanıp tanımlanamayacağını sorar. Bu yapı bilinen bir kimyasal element, Higgs alanının başka bir adı veya karanlık sektörün keşfedilmiş bir bileşeni değildir.
+
+Araştırmanın amacı, kavramı açık biçimde tanımlamak, 0. Element ve matematiksel Kaynak Sayı ile ayrımını kurmak, olası fiziksel bağlantıların sınanabilmesi için gerekli bilimsel ölçütleri belirlemektir. Bilinen açıklamalardaki boşluklar tek başlarına SE'nin varlığına kanıt değildir.
+\topic{Tarihsel ve kuramsal köken}
+UST'nin erken kurucu metinleri, Omnium'u fiziksel tezahürden önce gelen bir kaynak durum olarak ele almıştır. Kaynak Sayı, ONL merkezi ve Omnium kavramları tarihsel metinlerde çeşitli rollerle anılmıştır \cite{ust,core}. Bu erken terminoloji güncel SE tanımıyla eş anlamlı değildir.
+
+ONL-MASTER'ın 9 Aralık tarihli kaydı, Deney 8 kapsamında SE'nin fiziksel kaynak yapıyı, $E_0$'ın ise özel sıfır parametreli durum hipotezini temsil ettiğini belirtir. Fiziksel varlık ve uzay-zaman ilişkisi doğrulanmamıştır \cite{master}. 12 Aralık 2026 tarihli R02 README revizyonu bu ayrımı, koşula bağlı SE--Omnium geçişi ve çok ölçekli etkileşim kapsamıyla genişletmiştir \cite{r02}.
+
+Bu makale R02'yi geçerli kavramsal referans kabul eder; iptal edilmiş tarihsel kabulleri yeniden etkinleştirmez. UST'nin önceki fiziksel gerçekleştirimleri ile bağımsız ONL matematiğinin modelleri birbirine otomatik olarak aktarılmaz.
+\topic{Kaynak Element’in temel tanımı}
+Kaynak Element, fiziksel gerçekliğin temel yapısıyla ilişkili olabileceği ileri sürülen, önceden sabit bir fiziksel parametre kümesine indirgenmeyen dinamik bir kaynak hipotezidir. SE başlangıçta sıfır olarak tanımlanmaz; bu ifade tüm niceliklerinin her durumda sıfırdan farklı olmasını gerektirmez. Belirli bir nicelik uygun bir durumda sıfır olabilir veya sıfır koşullarının tamamı özel bir durum oluşturabilir.
+
+SE gösterimi bu araştırmaya özgüdür. IUPAC element sembolü değildir. Atom numarası, çekirdekteki proton sayısını belirten bir kimyasal tanımdır; SE için henüz sabit bir atom numarası atanmaz \cite{iupac}. SE'nin proton, nötron ve elektron içeriği bulunup bulunmadığı veya atomik durumlara kaynaklık edip edemeyeceği açık sorudur.
+
+SE, mutlak yoklukla, aritmetik sıfırla veya matematiksel Kaynak Sayı ile özdeş değildir. Koşula bağlılık sınırsız keyfilik anlamına gelmez. İzin verilen durumlar, simetriler, fiziksel sınırlar ve etkileşim yasaları henüz belirlenmemiştir.
+\topic{Fiziksel temsil ve tampon bölge}
+Şekil, R02 GitHub README'sinde onaylanan özgün bilimsel çizimin değiştirilmemiş sürümüdür. SE, uzay-zaman dokusu ile karanlık madde ve karanlık enerji arasındaki hipotetik tampon bölgeyle ilişkilendirilir. Higgs alanı bağlantısı, araştırma hipotezini gösterir \cite{r02}.
+\fig{source_element_tr.png}{Kaynak Element: hipotetik tampon bölge ve Higgs alanıyla olası etkileşim.}{1.0}
+Görseldeki renk, kalınlık, uzaklık ve konum fiziksel ölçüm veya hesaplanmış geometri değildir. Karanlık sektör için ayrı uzaysal katmanlar standart kozmolojinin sonucu değildir. Parantez içindeki oranlar yaklaşık kozmolojik kütle-enerji paylarıdır \cite{nasa}; SE için bir bolluk payı önerilmemektedir.
+\topic{Kuramsal fiziksel özellikler}
+Tablo yalnızca SE'nin gözlemlenebilir fiziksel gerçekliğimiz tarafındaki olası davranışlarına ilişkindir. Her satır bir ölçüm değil araştırma hipotezi veya açık sorudur \cite{r02}.
+\begin{center}\small\begin{tabularx}{\linewidth}{p{.30\linewidth} X p{.15\linewidth}}\toprule Özellik & Gözlemlenebilir taraf & Karanlık sektör tarafı\\\midrule
+Ad / gösterim & Kaynak Element (SE) & Aynı konu\\
+Atom numarası & Sabit değer atanmaz & Bilinmiyor\\
+Proton, nötron, elektron & Durum ve koşullara bağlı olarak araştırılır & Bilinmiyor\\
+Kütle & Fiziksel durum ve etkileşime bağlı olabilir & Bilinmiyor\\
+Enerji & Dinamik ve koşula bağlı olabilir & Bilinmiyor\\
+Elektrik yükü & Durum ve etkileşimlere bağlı olabilir & Bilinmiyor\\
+Spin & Kuantum durumuna bağlı olarak araştırılır & Bilinmiyor\\
+Hareket hızı & Yerel koşullar ve görelilik kapsamında & Bilinmiyor\\
+Uzaysal boyut & Geometri, ölçek ve fiziksel koşullara bağlı olabilir & Bilinmiyor\\
+Zaman & Yerel uzay-zaman koşulları kapsamında & Bilinmiyor\\
+Geometri / topoloji & Dinamik yapı hipotezi & Bilinmiyor\\
+Mikro / makro davranış & Kütle, enerji ve alan etkileşimlerine bağlı olabilir & Bilinmiyor\\
+Higgs alanı & Olası koşula bağlı etkileşim & Bilinmiyor\\
+Durum geçişleri & $E_0$ ve diğer olası fiziksel durumlar & Bilinmiyor\\
+Deneysel doğrulama & Henüz yok & Henüz yok\\\bottomrule\end{tabularx}\end{center}
+Bilinmeyen değer sıfır değildir. Tablodaki karanlık sektör sütunu, karanlık madde ve enerjinin genel özelliklerini değil, SE'nin bu bileşenlerle etkileşimindeki bilinmeyenleri ifade eder.
+\topic{Duruma ve koşullara bağlı dinamik yapı}
+SE'nin olası fiziksel durumları, evrenin ilgili bölgesindeki anlık koşullar ve birbirini etkileyen fiziksel süreçler üzerinden araştırılır. Belirleyici olabilecek koşullar; yerel enerji yoğunluğu, kütle dağılımı, hız rejimleri, uzay-zaman geometrisi, kuantum durumları ve alan etkileşimleridir. Higgs alanıyla olası bağlaşım bu kapsamın bir parçasıdır.
+
+Bu koşullar tek tek yalıtılmış parametreler olarak değil, eşzamanlı ve karşılıklı etkileşebilen süreçler olarak değerlendirilir. Örneğin geometrik değişimler alanların davranışını etkileyebilir; fiziksel alanlar da enerji-momentum içerikleri aracılığıyla geometriyle ilişkilidir. Bu bilinen fiziksel bağlantılar SE için yeni bir bağlaşımın kanıtı değildir.
+
+Doğrusal, doğrusal olmayan ve birleşik dinamik modeller olası araştırma araçlarıdır. Hangi değişkenlerin bağımsız olduğu, hangi koşullarda değişim gerçekleştiği ve geçişlerin geri dönüşümlü olup olmadığı bilinmemektedir. SE'ye henüz belirli bir hareket denklemi veya durum operatörü atanmamıştır.
+\topic{Mikroskobik, makroskobik ve kozmolojik ölçekler}
+SE araştırması yalnızca devasa kütle ve enerji etkileşimleriyle veya yalnızca mikroskobik olaylarla sınırlandırılmaz. Çok küçük kütlelerin kuantum davranışları, yüksek ve düşük enerji rejimleri, büyük kütlelerin gravitasyonel etkileri ve kozmolojik süreçler birlikte araştırma kapsamındadır.
+\begin{center}\begin{tabularx}{\linewidth}{p{.25\linewidth}X}\toprule Ölçek & Araştırma bağlamı\\\midrule Mikroskobik & Parçacıklar, kuantum alanları, küçük kütleler, yerel enerji ve momentum aktarımı.\\ Makroskobik & Kütle dağılımları, fiziksel alanlar, gravitasyonel koşullar ve geometrik değişimler.\\ Kozmolojik & Genişleme, büyük ölçekli yapı, enerji yoğunluğu ve karanlık sektörle olası ilişkiler.\\\bottomrule\end{tabularx}\end{center}
+Küçük kütle yüksek enerjiyi dışlamaz. Enerji yoğunluğu ile toplam enerji birbirinden farklıdır. Bir fiziksel ölçekten diğerine geçerken etkin serbestlik dereceleri ve geçerlilik sınırları değişebilir. Ölçekler arasında ortak bir SE davranış yasası henüz ortaya konmamıştır. Hangi rejimlerde etkilerin belirginleşeceği gelecekteki araştırmaya bırakılır.
+\topic{Kütle, enerji, hız ve görelilik}
+SE'nin fiziksel durumlarının kütle, enerji ve hareket hızına göre değişebilmesi bir araştırma hipotezidir. Standart özel görelilikte, değişmez kütlesi $m$ olan serbest bir parçacığın enerji ve momentum ilişkisi şu şekildedir:
+\[ E^2=p^2c^2+m^2c^4. \]
+Kütleli bir parçacık için $E=\gamma mc^2$, $p=\gamma mv$ ve $\gamma=(1-v^2/c^2)^{-1/2}$ bağıntıları geçerlidir. Burada $c$ ışık hızıdır. Hız artışı tek başına değişmez kütleyi artırmaz. Bir fiziksel dönüşümün sonucu olarak sistemin değişmez kütlesi değişebilir; bu, relativistik hızlanmayla aynı süreç değildir \cite{pdg}.
+
+SE'nin farklı durumlarında kütle, enerji veya momentumun nasıl tanımlanacağı ve hangi korunum yasalarına tabi olacağı bilinmemektedir. Yukarıdaki denklemler SE'nin yeni dinamiği değil, gelecekteki bir modelin karşılaştırılacağı yerleşik fiziksel referanstır. Işık hızının aşılması veya yeni bir hız yasası kabul edilmez.
+\topic{Uzay-zaman geometrisi ve topoloji}
+Genel görelilikte uzay-zaman, Lorentz imzalı bir metrik $g_{\mu\nu}$ ile tanımlanır. Yerleşik Einstein denklemi, kozmolojik sabit dahil olmak üzere,
+\[G_{\mu\nu}+\Lambda g_{\mu\nu}=\frac{8\pi G}{c^4}T_{\mu\nu}\]
+şeklindedir. Burada $T_{\mu\nu}$ enerji-momentum tensörüdür. Bu denklem SE için türetilmiş bir alan denklemi değildir.
+
+SE'nin uzay-zaman dokusuyla ilişkisi, bir tampon bölge hipotezi kapsamında araştırılmaktadır. Fiziksel boyut, süreklilik, geometrik yapı ve topoloji önceden belirlenmiş değildir. Öklidyen ve Öklidyen olmayan geometriler, diferansiyel geometri ve sürekli veya ayrık modeller gelecekteki matematiksel tanımlamalar için araç olabilir.
+
+Görselde bir yüzey veya katman kullanılması, fiziksel uzay-zamanın belirli bir ek boyut içerdiği sonucunu vermez. Yeni bir geometrik modelin nedensellik, yerel simetriler ve gözlemsel gravitasyon sınırlarıyla uyumu ayrıca gösterilmelidir. SE doğrudan uzay-zamanın kendisi olarak tanımlanmaz.
+\topic{Karanlık madde ve karanlık enerji}
+Standart kozmolojide günümüz evreninin toplam kütle-enerji içeriği yaklaşık olarak normal madde (\%5), karanlık madde (\%27) ve karanlık enerji (\%68) bileşenleriyle ifade edilir \cite{nasa}. Bu oranlar uzaysal hacim oranları değildir. Planck ve DESI gözlemleri, kozmolojik parametreleri seçilen model ve veri birleşimleri altında sınırlar \cite{planck,desi,desi2026}.
+
+Karanlık madde, kütleçekimsel etkiler ve yapı oluşumu bağlamında; karanlık enerji ise kozmik genişleme bağlamında araştırılır. Bu bileşenlerin fiziksel doğasının tamamen açıklanmamış olması, belirli bir SE mekanizmasının doğru olduğunu göstermez.
+
+SE hipotezi, uzay-zaman dokusu ile söz konusu bileşenler arasında fiziksel ilişkileri henüz tanımlanmamış bir etkileşim bölgesini araştırır. SE için ayrı bir enerji yoğunluğu, kozmolojik bolluk oranı veya karanlık sektörle özdeşlik önerilmemektedir. Model geliştirilirse mevcut kozmolojik bütçeyi ve gözlemsel kısıtları nasıl karşıladığı ayrıca değerlendirilmelidir.
+\topic{Higgs alanıyla olası etkileşim}
+Standart Model'de Higgs alanı elektrozayıf simetri kırılması ve temel parçacıkların kütleleriyle ilişkilidir. Higgs bozonu bu alanın kuantum uyarımıdır. ATLAS ve CMS ölçümleri Higgs özelliklerini giderek daha hassas biçimde sınamaktadır \cite{cern,cms,pdg,cms2026}.
+
+SE araştırmasının Higgs odağı alan düzeyindedir. SE'nin fiziksel duruma, enerji yoğunluğuna ve diğer alanlarla etkileşim koşullarına göre Higgs alanıyla farklı biçimlerde bağlaşabileceği öne sürülmektedir. Vakum yapısı, elektrozayıf simetri kırılması ve olası kütle değişimleri araştırma başlıklarıdır. SE, Higgs alanıyla özdeş değildir; Higgs alanının mevcut deneysel başarısı SE'nin varlığını doğrulamaz.
+
+Henüz SE için spin, ayar simetrisi temsili, etkileşim Lagrangianı veya bağlaşım sabiti seçilmemiştir. Gelecekte önerilebilecek bir alan bağlaşımı; simetri, boyut analizi, vakum kararlılığı, ölçülmüş Higgs bağlaşımları ve olası yeni süreçlere ilişkin deneysel sınırlarla karşılaştırılmalıdır. Bu makale belirli bir Higgs portalı modeli ileri sürmez.
+\topic{0. Element’e olası geçiş ve sıralı durumlar}
+Güncel SE hipotezinde kaynak yapı sıfır olarak tanımlanmaz. Ancak uygun fiziksel durum ve koşullar altında 0. Element (Omnium, Om) durumuna geçebileceği veya bu durumun ortaya çıkmasına kaynaklık edebileceği ileri sürülmektedir. Omnium, UST'de sıfır atom numarası ve diğer kuramsal sıfır koşullarıyla adlandırılan özel bir fiziksel durum önerisidir \cite{ust,r02}.
+
+Önerilen sıralı durum yaklaşımında, sıfır koşullarının karşılanması halinde Omnium başlangıç veya geçiş durumu olarak ele alınabilir. Ardından değişen koşullar ve karşılıklı etkileşimler sonucunda başka fiziksel durumlar ortaya çıkabilir. Bu süreç çok küçük ve çok büyük kütlelerin, düşük ve yüksek enerji rejimlerinin, mikro ve makro dinamiklerin birlikte araştırılmasını gerektirir.
+
+Sıfır koşullarının tam fiziksel karşılığı, mümkün durumların sırası, geçiş eşikleri ve korunum yasaları henüz belirlenmemiştir. Periyodik tablonun bilinen elementlerinin bu sırayla üretildiği veya bir dönüşüm zincirinin matematiksel olarak ispatlandığı iddia edilmez. Standart parçacık oluşumu ve nükleosentez mekanizmalarının yerine doğrulanmamış bir mekanizma konulmaz.
+\topic{0. Element ile kavramsal ve fiziksel ayrım}
+SE ve Omnium farklı araştırma konularıdır; olası bir durum geçişi bunların tanımlarını özdeş kılmaz.
+\begin{center}\begin{tabularx}{\linewidth}{p{.27\linewidth}XX}\toprule Özellik & SE & 0. Element\\\midrule Ad & Kaynak Element & Omnium (Om)\\ Tanım & Sıfır olmayan dinamik kaynak hipotezi & Özel sıfır koşullu durum hipotezi\\ Atom numarası & Sabit değer atanmaz & Kuramsal olarak 0\\ Periyodik tablo & Kimyasal element önerisi değildir & Sıfırıncı konum önerisi\\ Higgs odağı & Higgs alanı & Higgs bozonu\\ Olası ilişki & Omnium'a kaynaklık veya geçiş & SE'nin olası özel durumu\\ Doğrulama & Henüz yok & Henüz yok\\\bottomrule\end{tabularx}\end{center}
+Higgs bozonunun Higgs alanının uyarımı olması bu ayrımı ortadan kaldırmaz. Alan düzeyi ve bozon düzeyi farklı araştırma odaklarıdır; fiziksel bağları ancak tanımlanmış bir modelle belirlenebilir. Omnium da IUPAC tarafından tanınan bir kimyasal element değildir \cite{iupac,r02}.
+\topic{Gözlemlenebilirlik ve algılanabilirlik}
+SE'nin olası fiziksel etkileri ve durum geçişleri evrende gerçekleşiyor olsa bile insan algısı veya mevcut ölçüm sistemleri tarafından doğrudan tespit edilemiyor olabilir. Bilinen fiziksel süreçlerle örtüşen bir etki mevcut gözlemlerde bağımsız bir katkı olarak ayrıştırılamayabilir.
+
+Bu araştırmada insan duyularıyla algılanabilirlik, cihazların ölçüm duyarlılığı ve bilimsel tanımlanabilirlik birbirinden ayrılır. Bir etkinin tespit edilmemesi, etkinin var olduğunun kanıtı değildir. Benzer biçimde, tespit edilemeyen bir etkileşim hakkında belirli bir fiziksel büyüklük ileri sürmek mümkün değildir.
+
+Bir SE modelinin deneysel olarak değerlendirilebilmesi için ölçülebilir bir niceliğin, deney koşullarının, arka plan süreçlerinin, sistematik belirsizliklerin ve beklenen sinyalin tanımlanması gerekir. Fiziksel etki ile ölçüm duyarlılığı arasında nicel ilişki kurulmadan görünmezlik hipotezi sınanabilir bir öngörü oluşturmaz \cite{pdg}.
+\topic{Karanlık sektör tarafındaki geçerlilik sınırları}
+Bu makalede SE için önerilen koşula bağlı fiziksel özellikler, kütle--enerji--hız ilişkileri, Higgs alanı etkileşimi ve sıralı durum geçişleri bizim gözlemlenebilir fiziksel gerçekliğimiz tarafına yönelik araştırma hipotezleridir.
+
+Karanlık madde ve karanlık enerjiyle olası etkileşimler sırasında SE'nin hangi fiziksel durumları alacağı, hangi parametrelerin anlamlı olduğu, hangi etkileşim yasalarının uygulanabileceği ve hangi geçişlerin oluşabileceği bilinmemektedir. Bu bilinmeyenlere sıfır, sabit geometri, belirli boyut veya sayısal değer atanmamaktadır. Gözlemlenebilir taraftaki öneriler karanlık sektöre zorunlu olarak genellenmez.
+
+Bu kapsam sınırı, bilinen fizik yasalarının karanlık sektörde geçersiz olduğu iddiası değildir. Gelecekte bilimsel veriler, deneyler, gözlemsel bulgular ve matematiksel gelişmeler elde edildiğinde SE araştırmasının bu tarafı açıklanmaya, geliştirilmeye ve genişletilmeye açıktır \cite{r02}.
+\topic{Kaynak Sayı ve ONL ailesiyle ilişkisi}
+ONL'nin Kaynak Sayı yaklaşımı, matematiksel işlem ve koşullara bağlı olarak farklı sayı türlerinin veya durumların temsil edilmesini araştırır. SE, bu yaklaşımın fiziksel düzeyde kavramsal bir benzerini ifade eder: önceden tek bir sabit durumla sınırlandırılmayan ve koşula göre farklı fiziksel durumlar gösterebilen kaynak yapı \cite{master,r02}.
+\begin{center}\begin{tabularx}{\linewidth}{p{.36\linewidth}X}\toprule Araştırma yapısı & SE ile ilişki\\\midrule UST & Tarihsel fizik ve kozmoloji çerçevesi\\ ONL / Kaynak Sayı & Koşula bağlı matematiksel kaynak temsili\\ OMNL & Katmanlı ve karşılıklı matematiksel dinamikler\\ OONL & Çok yönlü içsel matematiksel durumlar\\ ONL-UCM & Birleşik hesaplamalı matematik mimarisi\\ ONL-S, ONL-NULL & Uzay ve kaynak durumları üzerine tarihsel araştırmalar\\\bottomrule\end{tabularx}\end{center}
+Matematiksel kaynak merkezi $\Omega_0$, fiziksel SE veya Omnium değildir. ONL aile modelleri fiziksel SE için hazır bir durum denklemi oluşturmaz. Matematiksel benzerlik fiziksel varlık kanıtı değildir. İlişkili araştırmalar yazarın OmniumQ depolarında belgelenmektedir \cite{github}.
+\topic{Mevcut fizik teorileriyle uyum}
+SE önerisinin bilimsel olarak geliştirilebilmesi için genel görelilik, kuantum alan teorisi ve Standart Model ile uyumlu bir gerçekleştirim veya bunlardan ayrılan sınanabilir öngörüler tanımlanmalıdır. Bu makale mevcut fizik kuramlarını değiştiren bir eylem veya yeni bir alan denklemi sunmaz.
+
+Bir aday modelde fiziksel serbestlik dereceleri ve simetriler belirtilmeli; enerji-momentum ve ilgili yüklerin korunumu, nedensellik, kararlılık ve kuantum olasılıklarının tutarlılığı araştırılmalıdır. Alan kuramsal gerçekleştirim seçilirse etkin kuramın geçerlilik ölçeği ve varsa yüksek enerji sınırları açık olmalıdır. Kütleçekimsel bağlaşım seçilirse gözlemsel gravitasyon ve kozmoloji kısıtları değerlendirilmelidir \cite{pdg,planck,desi}.
+
+Bunlar önceden kabul edilmiş SE yasaları değil, gelecekte önerilebilecek bir modelin bilimsel değerlendirme koşullarıdır. UST'nin tarihsel GR--QFT araştırmaları tamamlanmış bir kuantum kütleçekimi teorisi veya SE için ispat olarak kullanılmaz.
+\topic{Deneysel sınanabilirlik ve açık problemler}
+SE'nin fiziksel olarak sınanması için önce bir modelin tanımlanması gerekir. Aşağıdaki araştırma soruları henüz açıktır.
+\begin{itemize}\item SE'nin fiziksel durum uzayı, ölçülebilir nicelikleri ve temel simetrileri nelerdir?\item Sıfır koşullarının fiziksel anlamı ve $E_0$'a geçiş için gerekli koşullar nelerdir?\item Higgs alanıyla etkileşim varsa, bunun ölçülebilir sonuçları nelerdir?\item Çok ölçekli etkileşimler hangi koşullarda belirginleşir ve mevcut fiziksel süreçlerden nasıl ayrıştırılır?\item Karanlık sektör ilişkileri hangi yeni gözlemsel sonuçlarla sınanabilir?\end{itemize}
+Olası ilerleme yolları arasında Higgs üretim ve bozunma ölçümleriyle karşılaştırma, gravitasyonel gözlemler ve kozmolojik model karşılaştırmaları bulunur. Bunlar belirli bir SE sinyalinin mevcut olduğu anlamına gelmez. Bir aday mekanizma için sıfır hipotezi, alternatif modeller, hata sınırları ve yanlışlama ölçütü önceden belirlenmelidir. Şu anda SE'yi doğrulayan deneysel bir veri seti veya hesaplanmış bağımsız öngörü sunulmamaktadır.
+\topic{Gelecekteki araştırmalar ve bilimsel durum}
+Gelecekteki çalışmalar, öncelikle gözlemlenebilir gerçekliğimiz tarafında SE'nin fiziksel tanımlarını açık hale getirmeyi hedefleyebilir. Ardından izin verilen durumların ve koşula bağlı geçişlerin matematiksel gerçekleştirimleri araştırılabilir. Omnium'a olası geçiş ile Higgs alanı ve bozonu araştırmaları birbirinden ayrı fakat ilişkilendirilebilir biçimde ele alınmalıdır.
+
+Daha sonra elde edilecek bilimsel veriler ışığında karanlık sektör tarafındaki bilinmeyenler yeniden değerlendirilebilir. Modelin genişletilmesi, yeni bulguların mevcut varsayımları desteklemesi, değiştirmesi veya yanlışlaması olasılıklarının tamamını içermelidir.
+
+Bu makalede kullanılan tarihsel UST ve ONL kaynakları yazarın iç araştırma belgeleridir; bağımsız hakemli doğrulama olarak değerlendirilmez. Dış literatür yerleşik bilimsel bağlamı ve sınama gerekliliklerini sağlar. SE henüz keşfedilmiş bir fiziksel yapı değildir. Deney 8 kapalıdır; bu makale yeni deney, simülasyon, sayısal hesap veya matematiksel türetim sunmaz.
+\topic{Sonuç}
+Kaynak Element, başlangıçta sıfır olarak tanımlanmayan, fiziksel duruma ve koşullara göre farklı özellikler gösterebilen bir kaynak yapı hipotezi olarak sunulmuştur. Araştırmanın odağı uzay-zaman dokusu ile karanlık sektör arasındaki hipotetik tampon bölge, Higgs alanıyla olası etkileşim ve 0. Element'e koşula bağlı geçiştir.
+
+Mikroskobik, makroskobik ve kozmolojik ölçeklerde küçük ve büyük kütleler, enerji yoğunlukları, hızlar, geometri ve alan etkileşimleri ortak dinamik araştırma kapsamındadır. Bu süreçler gerçekleşiyor olsa bile etkileri doğrudan algılanamıyor veya mevcut verilerle ayrıştırılamıyor olabilir. Bu öneriler öncelikle gözlemlenebilir gerçekliğimiz tarafına ilişkindir; karanlık sektör tarafı açık bırakılmıştır.
+
+SE, Omnium ve matematiksel Kaynak Sayı birbirinden ayrılmış; olası ilişkileri doğrulanmamış hipotezler olarak tanımlanmıştır. Çalışmanın temel bilimsel gerekliliği, gelecekte fiziksel tutarlılığı gösterilebilen ve yanlışlanabilir nicel sonuçlar üreten bir modelin kurulmasıdır. Makale bir keşif veya deneysel doğrulama iddia etmez.
+\clearpage
+\renewcommand{\refname}{Kaynakça}
+\begin{thebibliography}{99}
+\small
+\bibitem{pdg} Particle Data Group. Review of Particle Physics (2026). Int. J. Mod. Phys. A 41, 2630011. \url{https://pdg.lbl.gov/2026/}.
+\bibitem{planck} Planck Collaboration. Planck 2018 results. VI. Cosmological parameters. Astron. Astrophys. 641, A6 (2020). \url{https://doi.org/10.1051/0004-6361/201833910}.
+\bibitem{desi} DESI Collaboration. DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints. Phys. Rev. D 112, 083515 (2025). \url{https://doi.org/10.1103/tr6y-kpc6}.
+\bibitem{ust} Niyazi Öcal. UST Constitution v1 (21 Kasım 2026), özellikle bölümler 1.5, 4.2--4.4. Tarihsel iç araştırma belgesi.
+\bibitem{core} Niyazi Öcal. UST Core Mathematics (2026). Tarihsel iç araştırma belgesi.
+\bibitem{master} Niyazi Öcal. ONL MASTER YENI SOHBET TALIMATI, MASTER-HANDOFF-20261209-R01 (9 Aralık 2026). Deney 8 ve SE/E0 tarihsel kaydı; iç arşiv.
+\bibitem{r02} Niyazi Öcal. Source Element (SE), GitHub README R02, 12 Aralık 2026. Güncel kavramsal tanım ve kapsam revizyonu; yazarın araştırma kaydı.
+\bibitem{iupac} IUPAC. Periodic Table of Elements. \url{https://iupac.org/what-we-do/periodic-table-of-elements/}.
+\bibitem{nasa} NASA Science. Building Blocks of the Universe. \url{https://science.nasa.gov/universe/overview/building-blocks/}.
+\bibitem{desi2026} DESI Collaboration. DESI DR2 Publications (2025--2026). Official publication index. \url{https://data.desi.lbl.gov/doc/papers/dr2/}.
+\bibitem{cern} CERN. The Higgs boson. \url{https://home.cern/science/physics/higgs-boson}.
+\bibitem{cms} CMS Collaboration. A portrait of the Higgs boson by the CMS experiment ten years after the discovery. Nature 607, 60--68 (2022). \url{https://doi.org/10.1038/s41586-022-04892-x}.
+\bibitem{cms2026} CMS Experiment. How much does the Higgs boson weigh? CMS gives its most precise answer yet. 2 November 2026. \url{https://cmsexperiment.web.cern.ch/news/how-much-does-the-higgs-boson-weigh-cms-gives-its-most-precise-answer-yet/}.
+\bibitem{github} Niyazi Öcal. OmniumQ research repositories (2026). Author repository; not independent validation. \url{https://github.com/OmniumQ}.
+\end{thebibliography}
+\end{document}

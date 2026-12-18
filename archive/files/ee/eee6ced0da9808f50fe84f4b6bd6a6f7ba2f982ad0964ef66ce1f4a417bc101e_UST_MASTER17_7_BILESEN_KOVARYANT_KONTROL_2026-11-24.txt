@@ -1,0 +1,93 @@
+# UST–MASTER17: Yedi Bileşenli Kaynak Eyleminin Kovaryant Denetimi
+
+**Tarih:** 24 Kasım 2026. **Kaynak:** kullanıcı tarafından sağlanan `Yapıştırılan metin(20261124-143512).txt`. Bu belge mevcut UST matematiğini korur; yanlış aritmetik ve henüz türetilmemiş fiziksel özdeşlikleri birbirinden ayırır. **17 kurucu postülattır.**
+
+## A. Kaynaktaki eylem ve işaret sözleşmesi
+
+`(-,+,+,+)`, `hbar=c=1`, `M_P^2=(8 pi G_0)^(-1)`:
+
+```
+S=∫d⁴x sqrt(-g)[ M_P²(R-2Λ0)/2 - (∇Φ)²/2 - m²Φ²/2
+                 - ξRΦ²/2 - Φ D_g Φ/(2M_O²) + L_SM ]
+D_g= □² - R^{μν}∇_μ∇_ν/17 + R□/68.
+```
+
+Aynı eylem, `F(Φ)=M_P²-ξΦ²` ile `F R/2 -M_P² Λ0` biçiminde yazılır. Buradaki yüksek türevli operatör, kaynaktaki UST **model seçimi**dir; doğrudan evrensel Seeley–DeWitt a₂=1/17 özdeşliği ispatlanmış değildir. Genel eğri arka planda `D_g` biçimsel öz-eşlenik olmak zorunda değildir. Sabit sınır verileri altında dinamik alana gelen katkı `(D_g+D_g†)Φ/(2 M_O²)`'dir.
+
+## B. Tam klasik varyasyonlar
+
+`S_HD=−∫√−g ΦD_gΦ/(2M_O²)` ve `T_HD,μν=−2/√−g δS_HD/δg^{μν}`:
+
+```
+(F G_{μν}) + M_P² Λ0 g_{μν} =
+ T_SM,μν + ∇_μΦ∇_νΦ − 1/2 g_{μν}[(∇Φ)²+m²Φ²]
+ + (∇_μ∇_ν−g_{μν}□)F + T_HD,μν.
+
+[□−m²−ξR−(D_g+D_g†)/(2 M_O²)] Φ = J_SM,Φ,
+```
+
+Burada `J_SM,Φ = − ∂ L_SM/∂Φ` ancak türevsel kaynak ve eylem işaret tanımı ayrıca doğrulandığında bu biçimdedir; kullanıcının kaynaktaki `L_SM` ifadesi Φ içermediği için temel örnekte `J_SM,Φ=0`.
+
+**Önemli:** `T_HD,μν` açık metrik varyasyonu hesaplanmadan "yüksek türevli sektörün bütün enerji-momentumu elde edildi" denemez. Yalnız genel kovaryans, bütün alan denklemleri *sağlandığında* toplam Ward/Noether özdeşliği verir; kaynağın izole her parçasının ayrı korunmasını gerektirmez.
+
+**17 alanı aynı eylemde:** Kullanıcının önceki UST çalışmaları `X∈R^17` ve `O=(1,...,1)/sqrt(17)` seçer, `Φ=OᵀX`. Bu kimlik kullanılınca ayrı bağımsız Φ alanı da tekrar eklenmez; aksi halde aynı Omnium dinamiği iki kez sayılır. `X`'in ortogonal 16 bileşenini `X_perp=(I−OOᵀ)X` olarak tanımlayıp ortak `M²_17` matrisi ve `∇X_perp` kinetiği eklenmelidir. `Q,C` modları 16 boyutlu altuzaydaki seçilmiş Fourier modlarıdır; bütün 16'nın iki modla özdeşliği varsayılmaz. Kaynakta bu ek 16 alanın tam kovaryant eylemi *açıkça* yazılmadığından yukarıdaki tek-skaler eylem tek başına onların mikro-kuantum dinamiğini üretmez.
+
+## C. Fiziksel hacim ve Kasa
+
+ADM metrikte `sqrt(−g)=N sqrt(h)`. Düz FLRW ve `N=1` seçiminde `sqrt(−g)=a³`. Statik diyagonal, düz uzamsal metrik ve sıfır shift halinde ancak `sqrt(−g)=sqrt(−g00)` yazılabilir. `d⁴x` integralinin `d³x`'e dönüşmesi zaman integrali veya belirli bir 3+1 kesitleme gerektirir.
+
+İki eski Kasa-4 adayı: `F4=1+Nb Ccb²=1.08507818140290`, `A4=sqrt(1+2 Nb Ccb²)=1.08173765895702`. İkisi farklı fiziksel lapse veya zaman dönüşüm adaylarıdır; bir eylemden türetilmiş ortak, evrensel aynı saat faktörü olarak kullanılamaz. `67.4 F4=73.1342694266` bir çarpım özdeşliğidir; erken-evren CMB çıkarımı ile yerel mesafe basamağı H0 çıkarımının model içinde böyle dönüştüğü ayrıca ışık yayılımı, kalibrasyon ve uzaklık-kırmızıya kayma bağıntısından hesaplanmalıdır.
+
+## D. Kütle, potansiyel ve karanlık madde
+
+Homojen kanonik reel alan için `ρ=Φdot²/2 + m²Φ²/2`, `p=Φdot²/2 − m²Φ²/2`. **Dondurulmuş** (`Φdot=0`) sabit, pozitif potansiyelli alan `w=−1` verir; `w=0` vermez. Kuadratik potansiyelde `m≫H` ve hızlı koherent salınım varsa zaman ortalamaları `⟨kinetik⟩≈⟨potansiyel⟩` ve `⟨w⟩≈0` olabilir. Dolayısıyla kanal C'nin soğuk karanlık madde olduğu iddiası için salınım/rejim ve uzaysal kümelenme koşulları gerekir. `Ω_DM≈0.2652` yazılı eylemden tek başına çıkmaz.
+
+`Φ=φ0 [ψQ e^{-iθQ}+ψC e^{-iθC}]=φ0 cos(Δθ/2)` ifadesi, özel faz seçimi ve kompleks genlik normalizasyonu olmadan genel özdeşlik değildir. İki faza eşit ağırlık `1/2` verilirse global faz ayrıldıktan sonra `cos(Δθ/2)` doğar; ancak dalga fonksiyonu `(1/2,1/2)` olarak normalize değildir. Bir beklenti değerini bir kuantum genliği toplamı olarak yazmanın operatörü ve durum normalizasyonu belirtilmelidir.
+
+## E. Yüksek türevli propagatör
+
+Metinde
+
+`D(p)=1/(p²−m²−p⁴/M_O²)=1/(p²−m²)−1/(p²+M_O²)`
+
+verilmiş; bu eşitlik **genel m için yanlış**, `m=0` halinde de işaretler aynı payda için uyuşmaz.
+
+`x=p²`, `M=M_O`, `D=1/(x−m²−x²/M²)`. `M>2m` için kutuplar
+
+```
+x_± = M²/2 [1 ± sqrt(1−4m²/M²)].
+D(x) = [1/(x−x_−)−1/(x−x_+)]/sqrt(1−4m²/M²).
+```
+
+`m=0` halinde `D=1/x−1/(x−M²)` bulunur. `1/x−1/(x+M²)` ise farklı bir yüksek türev işaretine aittir. Burada iε reçetesi ve fiziksel kütle/üniterlik ayrıca tanımlanmalıdır. `p^{-4}` asimptotiği kendiliğinden her ilmekte UV sonluluğu, tüm enerjilerde üniterlik, graviton hayaletsizliği veya kara delik tekillik iptali kanıtlamaz.
+
+## F. Aritmetik denetim
+
+`α=0.0072973525693`, `Nb=(3−sqrt(3))/2−α/17`, `Cb=1−Nb`:
+
+```
+Nb = 0.6335453401820732
+Cb = 0.3664546598179268
+Tom = exp(−2πNbCb) = 0.2325291346755397
+Tom² = 0.0540697984729553
+ξ = 8/51 = 0.1568627450980392
+F(Φ=M_P sqrt(Nb))/M_P² = 1−ξNb = 0.9006203387949689
+MO/M_P = sqrt(17/α)/Nb = 76.18405676961545  [kaynak metni: ~30.5]
+MO = 9.3012353×10²⁰ GeV (M_P=1.220890×10¹⁹ GeV geleneksel Planck kütlesi)
+F4 = 1.0850781814029027
+A4 = 1.081737658957016
+H0*F4=73.13426942655565 km/s/Mpc (H0=67.4 dış girdi)
+17^(−100) = 9.017950812726163×10^(−124)
+```
+
+Önemli: Eylemde `M_P` indirgenmiş Planck kütlesi tanımlanırken `1.220890×10^19 GeV` **indirgenmemiş** kütledir. Aynı sembol ve birim dönüşümünde bu iki tanım karıştırılamaz. İndirgenmiş `M̄_P≈2.435×10^18 GeV` alınırsa yukarıdaki formül `≈1.855×10^20 GeV` verir. Başlangıç eylemi `M̄_P²=(8πG)^(−1)` ile uyumludur.
+
+## G. UST içindeki hüküm
+
+**Matematiksel olarak doğrulanmış:** Eylemin kovaryant skaler biçimi, Omnium–geometri iki yönlü klasik varyasyonel kuplajı; seçilmiş `ξ`, `Nb`, `F4` sayıları ve koşullu 17 iç mod geometrisi; eylemin doğru kütle ve eğrilik türevleri.
+
+**Mevcut model koşuluyla yapılabilir:** 17 modlu Gaussian kuantum durumunun `⟨Tμν⟩` ile homojen FLRW geri etkisi, iki vites ve dört faz kontrolünün çok-ölçekli ortalaması, Higgs portalı ve kozmolojik pertürbasyonlar.
+
+**Bu tek-skaler kaynak eyleminin tek başına ispatlamadıkları:** 16 moddan üç aile ve Spin(10) ayar kırılması, Kanal C yoğunluğunun ölçülen ΩDM olması, tüm ilmeklerin UV sonlu olması, CLOP'un bütün enerjilerde fiziksel norm sağlaması, mikro-nedensellik, evrensel 100 iterasyonlu kozmolojik sabit filtresi, kara delik tekilliklerinin genel olarak giderilmesi ve Hubble geriliminin fiziksel olarak çözülmesi.
+
+**Gereken ilerleme:** Kaynak eylemin `Φ` sektörünü `Φ=OᵀX` ile tanımlayıp `X_perp` alanlarını aynı varyasyonel sistemde dahil etmek, ardından 4B renormalize korrelatörler `G_AB(x,y)` için etkili eylemi (örn. 2PI Schwinger–Keldysh) çıkarmak. Bu, daha önce yapılmış sonlu-modlu geri etki hesaplarını koruyarak fiziksel 4B genişlemeyi sağlar. Şu rapor yeni tam kuantum-gravitasyon çözümü iddia etmez.

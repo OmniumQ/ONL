@@ -1,0 +1,17 @@
+{
+  "test_groups": {
+    "exact_reconstruction": 6156,
+    "chart_transport": 6156,
+    "signed_step": 6156,
+    "cycle_and_phase": 4100,
+    "arithmetic": 16835,
+    "division_guard": 65,
+    "zero_direction": 3,
+    "century": 3000,
+    "scale_ratio": 164
+  },
+  "passed": 42635,
+  "failed": 0,
+  "arithmetic": "Python Fraction exact rational arithmetic",
+  "scope": "finite tests, not universal numerical or quantum performance proof"
+}

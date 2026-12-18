@@ -1,0 +1,17 @@
+{
+  "total": 195,
+  "passed": 195,
+  "groups": {
+    "GB_boundary": 32,
+    "GB_constraint": 32,
+    "filter_constant": 12,
+    "filter_positive_contraction": 12,
+    "moving_mean": 20,
+    "phase_volume": 12,
+    "projection_idempotence": 25,
+    "projection_shift": 25,
+    "projection_zero_mean": 25
+  },
+  "mp_digits": 60,
+  "scope": "finite-window FLRW consistency, not independent prediction or quantum loop computation"
+}

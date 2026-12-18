@@ -1,0 +1,156 @@
+{
+  "models": {
+    "ONL": {
+      "strong_mp_checks": 98304,
+      "strong_mp_fail": 0,
+      "transitivity_checks": 786432,
+      "transitivity_fail": 0,
+      "circuit_cases": 12288,
+      "circuit_feedback_diff": 3728,
+      "circuit_fixed_classical_synthesis_diff": 8388,
+      "information_lost_pairs": 240,
+      "source_recovery_checks": 192,
+      "source_recovery_fail": 0,
+      "geometry_intersection_counter": 1536
+    },
+    "OMNL": {
+      "strong_mp_checks": 98304,
+      "strong_mp_fail": 0,
+      "transitivity_checks": 786432,
+      "transitivity_fail": 0,
+      "circuit_cases": 12288,
+      "circuit_feedback_diff": 3800,
+      "circuit_fixed_classical_synthesis_diff": 7428,
+      "information_lost_pairs": 752,
+      "source_recovery_checks": 192,
+      "source_recovery_fail": 0,
+      "geometry_intersection_counter": 1536
+    },
+    "OONL": {
+      "strong_mp_checks": 98304,
+      "strong_mp_fail": 0,
+      "transitivity_checks": 786432,
+      "transitivity_fail": 0,
+      "circuit_cases": 12288,
+      "circuit_feedback_diff": 5748,
+      "circuit_fixed_classical_synthesis_diff": 9288,
+      "information_lost_pairs": 0,
+      "source_recovery_checks": 192,
+      "source_recovery_fail": 0,
+      "geometry_intersection_counter": 0
+    },
+    "ONNL+": {
+      "strong_mp_checks": 98304,
+      "strong_mp_fail": 0,
+      "transitivity_checks": 786432,
+      "transitivity_fail": 0,
+      "circuit_cases": 12288,
+      "circuit_feedback_diff": 5748,
+      "circuit_fixed_classical_synthesis_diff": 9288,
+      "information_lost_pairs": 0,
+      "source_recovery_checks": 192,
+      "source_recovery_fail": 0,
+      "geometry_intersection_counter": 0
+    }
+  },
+  "witnesses": {
+    "ONL": {
+      "mp": {
+        "context": 0,
+        "a": 9,
+        "b": 0,
+        "event": 1,
+        "a_evidence": [
+          1,
+          1
+        ],
+        "b_evidence": [
+          0,
+          0
+        ]
+      },
+      "transport": {
+        "context": 0,
+        "inputs": [
+          1,
+          2
+        ]
+      }
+    },
+    "OMNL": {
+      "mp": {
+        "context": 0,
+        "a": 9,
+        "b": 0,
+        "event": 1,
+        "a_evidence": [
+          1,
+          1
+        ],
+        "b_evidence": [
+          0,
+          0
+        ]
+      },
+      "transport": {
+        "context": 0,
+        "inputs": [
+          1,
+          2
+        ]
+      }
+    },
+    "OONL": {
+      "mp": {
+        "context": 0,
+        "a": 9,
+        "b": 0,
+        "event": 1,
+        "a_evidence": [
+          1,
+          1
+        ],
+        "b_evidence": [
+          0,
+          0
+        ]
+      }
+    },
+    "ONNL+": {
+      "mp": {
+        "context": 0,
+        "a": 9,
+        "b": 0,
+        "event": 1,
+        "a_evidence": [
+          1,
+          1
+        ],
+        "b_evidence": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "threshold_scan": {
+    "0": {
+      "thresholds": 97,
+      "different_AND": 56,
+      "max_pair_diff": 3984,
+      "witness_threshold": 2.3437037982595026
+    },
+    "1": {
+      "thresholds": 109,
+      "different_AND": 46,
+      "max_pair_diff": 3328,
+      "witness_threshold": 1.3888330264658209
+    },
+    "2": {
+      "thresholds": 109,
+      "different_AND": 52,
+      "max_pair_diff": 3328,
+      "witness_threshold": 1.3163113659858734
+    }
+  }
+}

@@ -1,0 +1,6 @@
+İşlem,Klasik,ONL,OMNL,OONL,ONNL+
+S(0) vs -S(0),eşit / eşit,farklı / eşit,farklı / eşit,farklı / eşit,farklı / eşit
+S(1) vs 1,eşit / eşit,farklı / eşit,farklı / eşit,farklı / eşit,farklı / eşit
+S(1) vs S(1),eşit / eşit,eşit / eşit,eşit / eşit,eşit / eşit,eşit / eşit
+S(1) vs S(2),farklı / farklı,farklı / farklı,farklı / farklı,farklı / farklı,farklı / farklı
+S(1)+S(0) vs S(1),eşit / eşit,farklı / eşit,farklı / eşit,farklı / eşit,farklı / eşit

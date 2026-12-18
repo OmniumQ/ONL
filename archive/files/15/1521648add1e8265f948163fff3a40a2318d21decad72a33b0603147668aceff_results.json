@@ -1,0 +1,47 @@
+{
+  "ONL": {
+    "pairs": 4096,
+    "conditions": 3,
+    "checks": 12288,
+    "disjoint_nonempty_source": 1704,
+    "disjoint_pairs": 2187,
+    "source_empty_overlap": 0,
+    "condition_sensitive_pairs": 2800,
+    "feedback_changed": 7172,
+    "projection_classical_difference": 0,
+    "trace_checks": 12288,
+    "trace_failures": 0,
+    "union_checks": 12288,
+    "empty_checks": 12288
+  },
+  "OMNL": {
+    "pairs": 4096,
+    "conditions": 3,
+    "checks": 12288,
+    "disjoint_nonempty_source": 350,
+    "disjoint_pairs": 360,
+    "source_empty_overlap": 0,
+    "condition_sensitive_pairs": 4093,
+    "feedback_changed": 8271,
+    "projection_classical_difference": 0,
+    "trace_checks": 12288,
+    "trace_failures": 0,
+    "union_checks": 12288,
+    "empty_checks": 12288
+  },
+  "OONL": {
+    "pairs": 4096,
+    "conditions": 3,
+    "checks": 12288,
+    "disjoint_nonempty_source": 349,
+    "disjoint_pairs": 360,
+    "source_empty_overlap": 0,
+    "condition_sensitive_pairs": 4093,
+    "feedback_changed": 8142,
+    "projection_classical_difference": 118,
+    "trace_checks": 12288,
+    "trace_failures": 0,
+    "union_checks": 12288,
+    "empty_checks": 12288
+  }
+}

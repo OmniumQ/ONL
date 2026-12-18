@@ -1,0 +1,283 @@
+# UST–MASTER17: Bütün model ailelerinin eşzamanlı matematiksel kuruluşu ve tarihsel hipotez denetimi
+
+**Tarih:** 24 Kasım 2026  
+**Statü:** Araştırma taslağı, koşullu matematiksel bütünleştirme ve sayısal sınama. Tam UV-tamamlanmış GR+QFT veya deneysel olarak doğrulanmış kuantum kütleçekimi ispatı değildir.  
+**Kurucu kabul:** 17 sayısı UST postülatıdır. Bu çalışma, 17'nin fiziksel zorunluluğunu ispatladığını iddia etmez.  
+**İptal edilmiş öneriler:** Tarihsel kayıt ve test alternatifi olarak dahil edilir; kanıtlanmış fizik olarak tekrar etkinleştirilmez.
+
+## 0. Kaynak envanteri ve erişim sınırı
+
+Mevcut UST kütüphanesi listelemesinde toplam 135 dosya tespit edilmiştir: UST adlı klasörde 127; kök dizinde 7 PDF ve 1 görsel. Türler: 20 TXT, 23 Markdown, 23 Python, 22 JSON, 25 CSV, 13 ZIP, 7 PDF, 1 XLSX, 1 JPG. TXT'ler, özellikle yaklaşık 18.494 ve 14.968 satırlık büyük `Yapıştırılan metin(9).txt` / `(8).txt`, dosya pencereleri üzerinden tarandı. 23 Markdown raporu ve mevcut Excel denetim raporu karşılaştırıldı. 7 PDF'in metinleri ve yapılandırmaları ön incelemeye alındı; 176 sayfalık Constitution ve 66 sayfalık Core Mathematics'ın tüm sayfaları bu çalışmada bağımsız sayfa sayfa doğrulanmadı. Python kaynaklarının tümü ayrı ayrı yeniden çalıştırılmadı, bütün ZIP içerikleri açılmadı; ham kaynak baytlarının bu oturumda doğrudan materializasyonu erişim izni nedeniyle sağlanamadı. Bu nedenle “135 dosyada her hücre / her ilmek / her satır bağımsız teyit edildi” iddiası doğru değildir. Kullanılabilen raporlarda önceki 159 dosya sayımı başka çalışma ağacı anına aittir; mevcut 135'lik envanterle karıştırılmaz.
+
+Birincil belgeler: `UST_Constitution_v1_tex.pdf`, `UST_Core_Mathematics_tex.pdf`; erken dönem `GRQFTUSTHesaplamalari.xlsx`, `UST_ERKEN_DONEM_32_SAYFA_TAM_METIN.txt`, `ust.txt`; tarihsel `Yapıştırılan metin*.txt`; 23–24 Kasım `UST_MASTER17_*.md`, eşleştirilmiş `.py`, `.json`, `.csv` ve ZIP paketleri.
+
+Kaynak önceliği: (1) kullanıcının değişmez kurucu aksiyomları ve açık iptal kararları; (2) birincil tanımlar; (3) elde yeniden üretilebilir türetim; (4) matematiksel denetim; (5) hipotez; (6) gözlemsel bağlam. Daha sonraki tarihte üretilmiş olmak tek başına doğruluk sağlamaz.
+
+## 1. Bütünsel yapı: ontolojik aksiyomlarla fiziksel durumları karıştırmamak
+
+Korunan mimari:
+
+`U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR+QFT → (w0,wa,S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle`.
+
+Bu zincir fiziksel zaman içinde bileşenlerin ardışık aktivasyonu değildir. Matematikte türetim bağımlılığı/temsil haritası, fizikte eşzamanlı dinamiktir.
+
+- `U∞`: kaynağın ontolojik/matematiksel etiketi; ölçülebilir enerji veya reel sayı tanımlanmamıştır.
+- `Ω0`: ontolojik kaynak/0. Element; iç uzaydaki `|O⟩` vektörü ya da uzay-zamandaki `Φ(x)` alanıyla özdeşliği doğrudan kabul edilmez.
+- `ONL`: `R− ∪ {−0} ∪ {Ω0} ∪ {+0} ∪ R+`; `−0,+0` standart reel sıfırdan farklı etiketli yönlü sınır nesneleri olarak okunmalıdır. Pozitif/negatif sıfırlar sıradan reel aritmetikte farklı sayılar değildir.
+- `Q16⊕O1`: 16+1 iç-vektör ayrışımı. Kanal C, “yalnız görünür Q” anlamındaki Q16'nın içine gerekçesiz yerleştirilemez; burada 16 boyut **Omnium'a dik tüm iç modlar** olarak yorumlanır, bunların içinde görünür Q ve gizli C altsektörleri bulunabilir.
+- `F17/M17`: sonlu iç Hilbert uzayı ve fiziksel 17D manifold aynı nesne değildir. `M4×K13`, `M4×K12`+`O1` gibi seçenekler birbirine matematiksel harita olmadan eşitlenmez. Seçilmiş asgari fiziksel gerçekleştirim, 4B Lorentzian uzay-zaman üzerinde 17 bileşenli iç alan kullanır.
+
+## 2. Tek klasik/kuantum geometrik değişken seti
+
+4B Lorentzian `M4` üzerinde ortak durum verisi:
+
+`Y = (g_{μν}(x), X_j(x), δ(x), ϑ(x), A_μ(x), ψ_SM(x); ρ_quantum veya G_ab(x,y); T_1,T_2,T_3,T_4)`,
+
+`j=0,…,16`. Burada `X∈R^17` (gerekli fermiyon/ayar temsilleri ayrı), `δ` grid ile Q/C bağının değişken uzaysal fazı, `ϑ` dört kontrol fazının açısal koordinatı; `T_a` dört zaman gözlem prosedürüdür, otomatik dört serbest skaler kuantum alanı değildir. `G_ab(x,y)` bağlı kuantum 2-nokta fonksiyonudur; 17-boyutlu tek-parçacık test vektörü `ψ17(t)` bundan çıkarılabilen koşullu bir projektör temsilidir. **Aynı alan enerjisi hem X hem ψ test-probu olarak iki kez kaynaklandırılamaz.**
+
+Her yerel 4B uzay-zaman noktasında 17 iç mod bulunabilir. Bu nedenle “mikro ve makro aynı anda çalışıyor” şu anlama gelir: bir uzay-zaman diliminde bütün modların alan denklemleri, Einstein kısıtları ve kuantum korelasyonları birlikte çözülür; mikro/makro farklı fiziksel zaman koordinatlarıyla değil aynı fiziksel geometri altında ilişkisel saat/gözlem haritalarıyla izlenir.
+
+## 3. Kurucu 17'li grid ve Omnium
+
+Dairesel `Z17` kaydırma matrisi `S` için:
+
+`L17 = 2 I17 − S − S†`.
+
+`O_j=1/√17`, `L17 O=0`, `rank(L17)=16` ve `C17=span(O)⊕O^⊥`. Özdurumlar `v_k(j)=17^(−1/2)exp(2πijk/17)`, özdeğerler `λ_k=4sin²(π k/17)`. `P_O=|O⟩⟨O|`, `P_Q`, `P_C`, `P_rest` ortogonal projektörleri için:
+
+`P_O+P_Q+P_C+P_rest=I17`, `P_aP_b=δ_ab P_a`.
+
+Bu projektör ayrışımı `C` kanalının uzay-dışı, ölçülemeyen veya karanlık madde olmak zorunda olduğu anlamına gelmez; fiziksel spektrum ve gözlemlenebilir kuplaj ayrıca kurulmalıdır.
+
+Seçilmiş modlar: `qδ(j)=√(2/17) cos(2πj/17−δ)` ve `cδ(j)=√(2/17) cos(4πj/17−2δ)`. Yalnız bunlar kullanıldığında üçlü Q/O/C altuzayı, uygun seçilmiş Hamiltonyen altında etkin olarak kapanabilir; genel geometri, yeni potansiyel veya gerçek 90° rotasyon altında kapanması garanti değildir.
+
+## 4. Üçlü kanal, iki vites, fazlar ve 17'li kuantum Hamiltonyeni
+
+`b=C_cb=1−N_b`, `N_b=(3−√3)/2−α/17` kaynakça içindeki mevcut tanımlardır; `Δ=N_b−b` ve `T_Om=exp(−2πN_bb)` bir WKB bariyer profilinden hesaplanmış bağımsız tünelleme sonucu değil, belirtilen parametre tanımıdır.
+
+`W(δ)=b(|qδ⟩⟨O|+|O⟩⟨qδ|)+N_b(|cδ⟩⟨O|+|O⟩⟨cδ|)`.
+
+`A17^(v)(δ)=(N_b/T_Om)L17 + κ_v W(δ)`; `κ_1=πN_b`, `κ_2=2πN_b`.
+
+Hermisyenlik `A†=A` ⇒ `i ∂_sψ=Aψ` üniter ve `d⟨ψ|ψ⟩/ds=0`. **Dört zaman ölçeğinde aynı boyutsuz κ'nın aynı fiziksel frekans olduğu çıkarılamaz**. Fiziksel Hamiltonyen uygun `ħ/τ_a` ile ölçeklendirilir; farklı τ'lar gerçek farklı enerji ölçekleri veriyorsa etkin ölçek dönüşüm operatörü gerekir.
+
+Sabit `δ` altında `[S,W(δ)]≠0`: tam sabit-açı kaydırma simetrisi yoktur. Buna karşılık `S A(δ)S† = A(δ+2π/17)` **birleşik faz-grid eşdeğişim simetrisi** olabilir. İki iddia birbirini dışlamaz. `R(π/2)` Fourier tanımlı tam bir 17×17 üniter dönüş olabilir, ama 17 düğümün salt permütasyonu değildir. Dört fazlı NEFİ/RA/GÖK/Nİ kontrolü, bu uzaysal dönüşümle ve sürekli δ akışıyla özdeş değildir.
+
+Dört faz için bağımsız `ϑ∈S1`, faz kilidi örneği `V_lock = Λ_lock^4 [1−cos(17δ−4ϑ)]`. `Λ_lock` yeni belirlenmesi gereken bir **enerji ölçeğidir**; eski çalışmadaki boyutsuz `T_Om` tek başına bir potansiyelin fiziksel enerjisini belirlemez. Bu potansiyel belirli `Z17×Z4` aritmetik simetrisine uyumludur, fakat 17 postülatından zorunlu olarak türetilmiş değildir.
+
+Eskiden kullanılan Adler tipi `dδ/du=πΔ−2T_Om sinδ` **birinci-derece sürülen/açık-sistem denklemidir**; kapalı ve kovaryant ikinci derece faz eyleminin Euler–Lagrange denklemi olarak aynı anda dayatılamaz. Sürtünme/sürücü isteniyorsa onun fiziksel rezervuarı, enerji-momentum taşıması ve açık-sistem etkin türetimi gerekir.
+
+## 5. Asallar, asal olmayanlar, ikiz asallar, φ ve “gizli asallar”
+
+Aritmetik sınıfları *sayısal etiket* olarak değil, bir iç-grid operatörünün açık katsayıları olarak kullanabiliriz. `d=1,…,8` kısa halka mesafeleri olsun:
+
+- `p(d)=1` eğer `d∈{2,3,5,7}` asal;
+- `c(d)=1` eğer `d∈{4,6,8}` bileşik;
+- `t(d)=1` eğer `d∈{3,5,7}` ikiz asal çiftlerinden en az birine katılan sayı;
+- `h(d)` “gizli asal” için kaynaklarca açıkça tanımlanması gereken, şimdilik hesaplanmamış göstergedir; standart aritmetikte tek ve kabul görmüş bir “gizli asal” sınıfı mevcut değildir;
+- `φ=(1+√5)/2` altın oran.
+
+Örnek, ölçülebilir olması için sabitlenmesi gereken ağırlık fonksiyonu:
+
+`w_d = w_base(d)+γ_p p(d)+γ_c c(d)+γ_t t(d)+γ_h h(d)+γ_φ[1+cos(2πφ d/17)]`, `w_d≥0`.
+
+`L17^arith = Σ_{d=1}^8 w_d (2I−S^d−S^{-d})`, dolayısıyla:
+
+`λ_k^arith = 2 Σ_{d=1}^8 w_d [1−cos(2πkd/17)] ≥ 0`, `L17^arith O=0`.
+
+Bu, asalların geçiş üzerindeki etkisinin **test edilebilir bir matematiksel yeri**dir: ağırlıklar `A17` spektrumunu değiştirir; Q/O/C geçişleri buna cevap verir. `γ` katsayıları, `h(d)` ve mikroskobik seçim ilkesi tanımlanmadan fiziksel öngörü yoktur. Sırf `gcd(d,17)=1` seçilirse 17 asal olduğu için `d=1,…,16`'nın hepsi birbirinden ayrılmadan seçilir; bu yolla asal–bileşik seçilimi elde edilmez. İç uzaydaki d≥2 uzak-etkileşimi, fiziksel 4B uzay-zaman boyunca nedensellik dışı yayılım anlamına gelmek zorunda değildir.
+
+Orijinal halka yerine `L17^arith` kullanıldığında spektrum, enerji ve gözlenebilirler **yeniden hesaplanmalıdır**. Bu değişim “hiç yeni parametre eklenmedi” diye sunulamaz. Geçmişteki tüm φ/asal/faktör karşılaştırmaları fiziksel kuplaj yerine sayısal yakınlık ise arşivde kalır.
+
+## 6. Ortak kovaryant etkin eylem: önerilen kapalı çekirdek
+
+Asgari 4B alan-içerik adayı (imza `−+++`):
+
+`S_cl = ∫_{M4} d4x √−g { (1/2)F(Φ)R − (1/2) g^{μν}∂_μX^T ∂_νX − (fδ²/2)(∂δ)² − (fϑ²/2)(∂ϑ)² − V(X,δ,ϑ) + L_SM[g,A,ψ_SM] + L_portal } + S_GHY`.
+
+`Φ(x)=O^T X(x)` ve `F(Φ)=Mbar_P²−ξΦ²` (`ξ=8/51` önceki UST'de seçilmiş; zorunlu türetim değildir). `V=(1/2)X^T M²(δ)X+Λ_lock^4[1−cos(17δ−4ϑ)]+V_portal+ρ_vac`. `M²(δ)=E_*²[A17(δ)−λ_min I]²`, `E_*` kütle birimi ve kaynak-ölçek eşlemesidir. Kütle matrisinin **karesi** pozitif yarı-tanımlı olabilir, fakat yüksek enerji parçacık içeriklerinin doğru olduğunu garanti etmez.
+
+Bu eylem aynı anda `g, X, δ, ϑ` içerir. GR veya QFT'yi sıfırdan türettiğini ileri sürmez; standart 4B Lorentz geometrisi ve Standart Model alanları burada bilinçli etkin girdilerdir. `Q/C` etiketlerinin gerçek parçacık, karanlık madde, fermiyonik ve ayar içeriklerine haritaları ayrıca yapılmalıdır. `X` ve ek Omnium skaleri aynı serbestlikse iki kez yazılmaz.
+
+İncelenecek **kanal C→Omnium→geometri** yolu iki ayrıdır:
+
+(i) doğrudan: `X_C` enerji-momentum tensörü metrik kaynağıdır, `T_{μν}^{(C)}`;
+
+(ii) dolaylı: `V_portal ⊃ λ_CO Φ²|P_C X|²/2` veya başka türetilmiş etkileşim, Omnium denklemi üzerinden `Φ`'yi ve `F(Φ)R` terimini etkiler.
+
+Bunları tek bir `T_C` ile aynı kaynak olarak iki kez toplamayız.
+
+Varyasyon:
+
+`F G_{μν} = T_{μν}^{fields+SM} + ∇_μ∇_ν F − g_{μν} □F` (`ρ_vac` T içine dahil edilmiştir).
+
+`□X − ∂_X V + (1/2)F'(Φ)R O + portal/gauge contributions = 0`.
+
+`fδ²□δ − ∂_δV + (gauge/portal/geometry sources) = 0`, `fϑ²□ϑ−∂_ϑV=0`.
+
+Buradaki `∂_δV` hem `∂_δ M²` üzerinden 17 modun tamamından, hem faz kilidinden gelir; modüller ayrı ayrı sırayla çalışmaz. Bianchi özdeşliği `∇^μG_{μν}=0`, bütün on-shell kaynak ve nonminimal F katkısının ortak tutarlılığını zorlar. Sektörel akımlar varsa `∑_sector J_ν^sector=0` olmalıdır. `∇T_C=0` ve `∇T_Q=0` ayrı ayrı, geçiş açıkken genellikle doğru değildir.
+
+### 6A. Hareketli açı bazında zorunlu bağlantı
+
+`R17(δ)` ortogonal/üniter mod-baz dönüşümü ve `X_fixed=R17(δ)Y_moving` olsun. O zaman:
+
+`∂_μ X_fixed = R17(δ)[∂_μ + A_μ^(basis)]Y_moving`, `A_μ^(basis)=R17^†(∂_μR17)`.
+
+Dolayısıyla *sabit baz* tanımında `M²(δ)` ve `∂X` kullanılır; *hareketli baz* tanımında sabit `M²(0)` ile baz bağlantısı birlikte kullanılır. **Hem iki dönüşümün tümünü iki kez eklemek hatadır.** Önceki E1 raporunda saptanan `−i dot B ψ` artığı bu eksik bağlantı / pozitif-frekans alan yeniden kuruluşu problemine işaret eder. Klasik ikinci derece reel alanın birinci derece tek-parçacık Schrödinger denklemiyle tüm zamanlarda özdeşliği ayrıca Bogoliubov ayrışımı ve doğru normalize iç çarpımla denetlenmelidir.
+
+## 7. Kuantum geri etkiyi kinematik test-probundan gerçek kaynağa geçirmek: 2PI / kapalı zaman yolu önerisi
+
+Aynı fiziksel serbestliklerin kuantum korelasyonları `G_{ab}(x,y)` ile ortak etkin eylemde tutulması için **önerilen** fonksiyonel:
+
+`Γ_2PI[g,Xbar,G,δ,ϑ]=S_cl[g,Xbar,δ,ϑ]+(iħ/2)Tr ln G^{-1}+(iħ/2)Tr(D^{-1}[g,Xbar,δ,ϑ]G−I)+Γ_2[g,Xbar,G,δ,ϑ]+Γ_ct`.
+
+Bu, 2PI etkin eylemin standart şematik formudur; seçilen istatistik, CTP işaretleri, ayar/fermiyon/ghost sektörleri, renormalizasyon ve sınır koşullarına göre genişletilmelidir. Yeniden sayım yapılmaz: `Xbar` aynı alanın ortalama değeri, `G` kuantum dalgalanma korelasyonudur. Ortak durağanlık/alan denklemleri:
+
+`δΓ/δG=0`, `δΓ/δXbar=0`, `δΓ/δδ=0`, `δΓ/δϑ=0`, `δΓ/δg^{μν}=0`.
+
+Özellikle:
+
+`<T_{μν}>_ren = −(2/√−g) δΓ_matter^ren/δg^{μν}`
+
+uygun işaret/bileşen tanımıyla madde kuantum geri etkisini verir. Bu formül **tam kütleçekim kuantizasyonu değildir**: metrik burada ortalama klasik alandır. Tam GR+QFT kurucu birleşimi iddiası için metrik fluktuasyonları ve gravitona ait ayar sabitleme, BRST/ghost, fiziksel durum uzayı ve üniterlik ayrıca gerektiği gibi hesaplanmalıdır. Bu iş için `Γ[g,h,G_h,G_m,ghost,…]` genişletmesi ve kısıt/optik teorem testleri zorunludur.
+
+Etkileşim/kuplaj seçimleri henüz 17 aksiyomundan türemiş sayılmaz. 2PI aynı anlı karşılıklı geri etkiyi **formel olarak doğru koyan araçtır**; bütün ilmekleri otomatik çözmez.
+
+## 8. Dört Kasa: eşzamanlı dört ölçek, tek fiziksel olay
+
+**Kasa 1:** `τ1=t_P/T_Om≈2.31852537856×10^−43 s` aday mikrozaman, alternatif temel `t_P` ve `ℓ_O/c` ayrı adaylardır.  
+**Kasa 2:** gözlem saatinin tanımlı `τ2=0.6 s` tıkı; sezyum SI saniyesinin bir ölçüm seçimi.  
+**Kasa 3:** FLRW kozmik öz-zamanı ve `H(t)`.  
+**Kasa 4:** yerel metrik lapse/öz-zaman ve koşullu `F4=1+N_bC_cb²`, `A4=√(1+2N_bC_cb²)` alternatifleri.
+
+`ε=τ1/τ2≈3.8642089643×10^−43`; bu, eşit fiziksel frekans demek değildir. Fiziksel bir dünya-çizgisi için `dτ=√[−g_{μν}dx^μ dx^ν]/c`; astronomik zaman ve mikro korelatörlerin ilişkisi çözülmüş `g` ve etkin ölçek dönüşümleri üzerinden kurulmalıdır. F4 ve A4 aynı anda tek lapse olamaz: `0.6(F4−A4)=0.0020043134675 s`. Bu farkın yalnız Hubble genişlemesinden geldiği gösterilemez; `H0×0.6s≈1.31×10^−18` boyutsuzdur.
+
+İptal edilmiş “çok hızlı mikro döngü Kasa2'de gölge/temporal pikselleşme oluşturarak üç fermiyon nesli üretir” varsayımı **tarihsel arşivdir**; bu eserde aktif alan denklemlerine veya tahminlere eklenmez. Eksiksiz özgün formülü erişilebilir doğrulanmış kaynakta belirlenemiyorsa denklemi uydurulmaz. İstenirse yalnız `H_archival` etiketi altında tarihsel karşı-model olarak saklanır.
+
+## 9. Karanlık madde, kara delikler, kozmoloji ve döngü aynı eylemden türemeli
+
+**Kanal C/karanlık madde:** Gerçek yoğunluk `ρ_C` bir kuantum durum olasılığı `P_C` değildir; enerji-momentum, momentum dağılımı, ses hızı, basınç, halo yapısı, merceklenme ve CMB pertürbasyonları gerektirir. `C` doğrudan metrik kaynağı olabilir. `Ω_DM=Δ/(1+α)≈0.2651557454` kaynaklarda bulunan fenomenolojik formüldür, QED/17'den zorunlu karanlık madde teoremi değildir. `V_CO` etkileşimi C sektörünün Omnium'a ayrıca etki etmesini kodlayabilir.
+
+**FLRW:** `ds²=−dt²+a(t)² d\mathbf x²`; `3F H²=ρ_ren−3H dot F` (düz homojen örnek ve uygun `ρ` tanımı). Pertürbasyonlar için `δX_j,δδ,δϑ,δg_{μν}` ve kuantum `δG` ortak lineerleştirilmelidir. `w0,wa,S8,CMB` başlangıç girdi/karşılaştırma değil, türetilmiş çözümle ayrı ölçümler karşılaştırılınca bağımsız test oluşturur. `w(a)=w0+wa(1−a)` CPL fenomenolojik dilidir.
+
+**Kara delikler:** Aynı `Γ` veya onun düşük enerji eyleminin stasyoner/küresel/dönen çözümleri, kuantum durum sınırları ve Hawking akısı gereklidir. Yalnız `r_s→r_s(1+N_b/17)` veya sonlu `17` iç mod, tekilliğin giderilmesini, ufuk bilgisinin korunmasını veya Kerr çözümünün doğruluğunu kanıtlamaz. Düzenli merkez varsa `R`, `R_{μν}R^{μν}`, `R_{μνρσ}R^{μνρσ}` sonlulukları, enerji koşulları ve kararlılık hesaplanmalıdır.
+
+**Enflasyon/New Cycle:** Starobinsky `R²` veya etkili alan potansiyeli kullanmak *aday bir alt-model* olabilir; bu durumda kuplaj ve reheating, geç dönem vakum enerjisi, n_s/r, kara deliklerle aynı eyleme bağlanmalıdır. Pozitif kinetik + `V≥0` düz FLRW modelinde `H=0` için `ρ=0` gerekir: C rezervuarı dolu diye otomatik yeni sıçrama oluşmaz. Yeni çevrim geometri/tünelleme dinamiğinden ve sınır koşullarından türetilmelidir.
+
+## 10. Korunum, bilgi ve üniterlik
+
+Bir ortak dinamikte ayrı nesneler:
+
+1. `||ψ||²=1`: sonlu Hermisyen iç Hamiltonyen norm korunumu;
+2. `S_vN(ρ)=−Trρ lnρ`: kapalı global sistemde üniter evrim altında sabit, alt sistem için genellikle değişebilir;
+3. `∇_μ T_total^{μν}=0`: difeomorfizm/alan denklemlerinin enerji-momentum yükümlülüğü;
+4. `S_thermo`: termodinamik entropi, global `S_vN` ile eşit olmak zorunda değildir;
+5. `UST S=0`: ontolojik bilgi-bütçe postülatı; hangi boyutsuz fonksiyonel ve fiziksel kayıt hesabı anlamına geldiği tanımlanmalıdır.
+
+Birinin doğrulanması diğerlerinin otomatik fiziksel ispatı değildir. Kanal C ile ilişkilendirilen bir bellek rezervuarına açık sistem etkilerini atmak için toplam kuantum evrim/CP kanal/kozmolojik stres-enerji ilişkileri açık olmalıdır.
+
+## 11. Geometri ve tam kuantum yerçekimi kısıtları
+
+Einstein-Hilbert türü kovaryant klasik eylemin ADM hiperyüzey-deformasyon kısıtları uygun koşullarda kapalıdır. Fakat **kuantum operatör cebri** hâlâ ispat gerektirir:
+
+`A[N,M] = (1/iħ)[Ĥ[N],Ĥ[M]] − D̂[h^{ij}(N∂_jM−M∂_jN)]`.
+
+İstenen `A[N,M]=0` fiziksel iç çarpımla, ortak tanım kümesi ve düzenleme altında. Geçerli pozitif-norm gravitasyonel Hilbert uzayı, bütün fiziksel saçılma kanallarında optik teorem, gauge/BRST anomali koşulları ve regülatör-bağımsız UV limiti ayrıca gerekir. Sonlu 17'li kuantum matrisinin üniterliği graviton S-matrisinin üniterliği değildir.
+
+Bir 4B kafes UV düzenleyicisi, fiziksel Lorentz/difeomorfizm simetrisini süreklilik limitinde yeniden üretmelidir. Sabit kafes momentum integrallerinin sonlu olması, fiziksel QFT'nin bütün ilmeklerinde UV-tam bir teori olmayı göstermez. Yüksek türev yayıcı `1/[p²(1+p²/M²)]=1/p²−1/(p²+M²)` ek negatif kalıntılı kutup taşır; spektral pozitiflik ve kontur reçetesi ayrıca gerekir. Standart Seeley–DeWitt `a₂` katsayısı `Tr(P_O)/Tr I17=1/17` oranıyla özdeş değildir.
+
+## 12. Matematiksel durumu sınıflandırılmış 30 model ailesi
+
+| # | Aile | Çekirdekteki nesne / durum |
+|---|---|---|
+| 01 | Kaynak Sayı / U∞ / ONL | Ontolojik/topolojik veri; alan eşlemesi şart |
+| 02 | Omnium 0. Element | Ω0 ile O ve Φ temsil haritaları |
+| 03 | Q↔C iki kanal | Projektörler, W, stres ve akım |
+| 04 | 17'li grid | Z17, L17; seçilmiş iç yapı |
+| 05 | Q16⊕O1 | 16+1 ayrışım; C yerleşimi açık |
+| 06 | F17/M17 manifold | 4D+17-iç ile 17D alternatiflerinin ayrımı |
+| 07 | HΩ | A17(δ) Hermisyen matris |
+| 08 | Q/O/C üçlü etkin durum | Tam/kısmi projeksiyon ve Schur haritası |
+| 09 | İki vites | κ1,κ2 koşullu kuplaj rejimleri |
+| 10 | 90°/360° dönüş | R(θ), iç kapı, Berry ve baz bağlantısı ayrımı |
+| 11 | Dört kontrol kapısı | zaman-sıralı operasyon; fiziksel kaynağı açık |
+| 12 | Lineer/nonlineer faz | δ, Adler etkin sürücü vs özerk eylem |
+| 13 | Dört Kasa | ilişkisel saatler, tek fiziksel metrik |
+| 14 | Saat-kontrol enerjisi | kanonik kaynak / tamamlayıcı rezervuar |
+| 15 | Bilgi-entropi | norm, S_vN, S_thermo, S=0 ayrı |
+| 16 | Omnium-metrik | Φ, F(Φ), konformal ve disformal adaylar |
+| 17 | Skaler-tensör çekim | F R varyasyonu ve klasik geri etki |
+| 18 | GR–QFT ortak eylem | S_cl, Γ_2PI, kuantum T_ren açık bağlantı |
+| 19 | ADM/WdW | kuantum kısıt cebri ve fiziksel Hilbert açık |
+| 20 | UV/kafes | 4B kafes-regülatör, Lorentz limiti açık |
+| 21 | Graviton/yüksek türev | spin-2 propagatör ve üniterlik açık |
+| 22 | C karanlık madde | T_C ve Φ portalı; halo/pertürbasyon açık |
+| 23 | Kozmik enerji bütçesi | Ωi toplamı ve sektörel kaynaklar |
+| 24 | FLRW genişleme | aynı alan/metrik ODE/PDE sistemi |
+| 25 | Λ/RG | 17^−100 aritmetik doğru, fiziksel akış yok |
+| 26 | CMB / w0 wa S8 | perturbasyon ve bağımsız gözlem gerekli |
+| 27 | Kara delik/ufuk | aynı eylemden düzenli çözümler açık |
+| 28 | φ/asallar/bileşik/ikiz/gizli | L17^arith aday operatör; katsayılar açık |
+| 29 | Spin(10)/parçacık | kiralite/indeks/kuplaj ve fiziksel nesiller açık |
+| 30 | Cosmic Calendar / New Cycle | çevrim sınır koşulu ve fiziksel yeniden başlangıç açık |
+
+## 13. İptal edilmiş, başarısız veya geçersiz eski hipotezlerin arşivi
+
+**İki ayrı statü kullanılır:** `U-CANCELLED` kullanıcı tarafından özellikle geri çekilmiş; `AUDIT-REJECTED` önceki kaynakta doğrulanmamış, yanlış hesaplanmış veya açık sınamayla çürütülmüş. Her durumda tarihsel kayıt silinmez. “Eski” kelimesi tek başına “iptal” anlamına gelmez.
+
+| Kimlik | Eski öneri / denklemi | Denetim / neden | Durum |
+|---|---|---|---|
+| HC-01 | Kasa1 Q–Omnium–C hızlı evriminin Kasa2'de temporal gölge/17-grid/Floquet izdüşümüyle üç fermiyon nesli ürettiği düşüncesi | Önceki kullanıcı kararıyla iptal; tam özgün denklemlerin doğrulanabilir kaynağı yoksa uydurulamaz | **U-CANCELLED**, arşiv; aktif kaynak değil |
+| HR-01 | `G_tt=1/4` evrensel Einstein tensörü bileşeni ve bundan `N_b` fiziksel zorunluluğu | Vakum Schwarzschild'de `G_tt=0`; `A(1−A)≤1/4` bir skaler fonksiyon maksimumudur, tensör kimliği değil | AUDIT-REJECTED |
+| HR-02 | `a₂=1/17` gerçek Seeley–DeWitt katsayısı | Normalize rütbe-bir projektör izi `1/17` olabilir, standart ısı çekirdeği katsayısı geometrik/eğrilik ve operatöre bağlıdır | AUDIT-REJECTED |
+| HR-03 | `Trρ=17` normalize kuantum durum matrisi | Standart `Trρ=1`; iç Hilbert boyutu 17 olması izi 17 yapmaz | AUDIT-REJECTED |
+| HR-04 | `T_Om` doğrudan geçiş olasılığı | Genlikse olasılık `|T_Om|²`; aradaki yorum açıkça seçilmeli | AUDIT-REJECTED yorum |
+| HR-05 | `Λ/ρ_P≈17^−100` bağımsız fiziksel RG türetimi | `17^−100=9.01795×10^−124` doğru; 100 kademenin betası/fiziksel oluşumu verilmemiş, hedefe fit edilmiş | AUDIT-REJECTED ispat iddiası |
+| HR-06 | 17 iç mod ⇒ tüm 4B loop momentumları sınırlı | İç indis sonlu, dış 4B p integrali sınırsız kalabilir | AUDIT-REJECTED |
+| HR-07 | Lee–Wick negatif kutup Kanal C ile otomatik fiziksel üniter olur | Negatif kalıntı ve S-matris unitaritesi ayrıca çözülmeli | AUDIT-REJECTED otomatik iddia |
+| HR-08 | `F4=A4` ya da farkı tek başına Hubble etkisi | `0.00200431347s` fark gerçek; tek lapse için iki değer eşit değil; `H0τ2∼10^-18` | AUDIT-REJECTED özdeşlik |
+| HR-09 | İç 90° kapı = 17 düğüm permütasyonu = aynı fiziksel açısal alan | Kesirli Fourier dönüşüm tam mümkündür; literal düğüm permütasyonu ve kapı ayrı | AUDIT-REJECTED eşitleme |
+| HR-10 | `P_C=Ω_DM` veya `P_O=Ω_Λ` | Olasılık fiziksel enerji yoğunluğu değildir | AUDIT-REJECTED otomatik özdeşlik |
+| HR-11 | Dört Kasa = baryon/DM/radyasyon/DE ve aynı anda dört fiziksel zaman kasası | Kavram farklı iki eski sürümde kullanılmış; çağdaş modelde zaman yorumları ayrılmalı | AUDIT-REJECTED kavram karışması |
+| HR-12 | 17 veya üç orbifold sabit noktası ⇒ kesin üç SM kiral nesli | Gerçek temsil, indeks ve anomali/kuplajlar gerek; 3 nesil zorunlu değil | AUDIT-REJECTED ispat iddiası |
+| HR-13 | Her zaman Omnium `S=0` = termodinamik entropi sıfır = global üniterlik | Farklı matematiksel nesneler | AUDIT-REJECTED özdeşlik |
+| HR-14 | `gμν=Ω²(Φ)ημν` tek skalerden bütün gravitasyonel TT spin-2 geometrisi çıkar | Tek konformal skaler tüm GR metriğinin spin-2 serbestliklerini üretemez | AUDIT-REJECTED genel eşdeğerlik |
+| HR-15 | Dört kapılı ideal çevrim tüm başlangıç hallerinde kimlik ve tek başına Berry `−π/2` | Belirli faz toplamı dinamik faz olabilir; operatör kontrolü/kapı sırası ve geometrik faz ayrımı gerekir | AUDIT-REJECTED genelleme |
+| HR-16 | Erken `m_f²=2Ω_DM` ve benzeri φ/asal oranlarını tam denklem kabul | Raporlara göre farklar sıfır değil, sabitler bağımsız türetilmedi | AUDIT-REJECTED tam özdeşlik |
+| HR-17 | `r_s` her kara delikte otomatik `(1+N_b/17)` ile büyür | Kovaryant alan denkleminden gerçek metrik çözümü/ufuk hesabı gerek | AUDIT-REJECTED otomatik sonuç |
+| HR-18 | 17 postülatından seçilmiş her parametrenin/enerji-yoğunluğunun sıfır serbestlik derecesiyle çıktığı iddiası | `ξ`, potansiyeller, skaler/fermiyon ayar içerikleri, kuplajlar ve vakum normlaması seçilmiş | AUDIT-REJECTED tamlık iddiası |
+
+Arşivdeki bir iddiayı deneysel karşı-model olarak tutmak istiyorsak `H_archival`, `S_archival`, katsayılar ve gözlem ayrımını açık biçimde dosyalayabiliriz. Kullanıcının açıkça geri çektiği HC-01 aktif `S_cl` veya `Γ_2PI` içine varsayılan olarak katılmaz; tarihsel metin ve başarısız testler raporlanır. Orijinal sayısal denklem bulunmadan sayısal türetim icat edilmez.
+
+## 14. Tek eşzamanlı Hamiltonyen sınama ve bağımsız numerik kontrol
+
+Bu raporla beraber üretilen `UST_MASTER17_es_zamanli_ornek_simulasyon.py` **yeni, açıkça örnek amaçlı** 17-state + Omnium + δ + ϑ + homojen FLRW mini-üstuzay gerçekleştirimidir. Kullanılan indirgenmiş Hamiltonyen kısıtı (`Mbar_P=ħ=τ1=1`):
+
+`C = −p_a²/(12a) + (p_O²+p_δ²+p_ϑ²)/(2a³) + a³ V(O,δ,ϑ) + ⟨ψ|H17(O,δ)|ψ⟩ = 0`.
+
+`H17(O,δ)=[A17(δ)−λ_min I]+g_CO O P_C(δ)`, `V=(m_O²/2)O²+u[1−cos(17δ−4ϑ)]`. Ortak Hamilton denklemleri `dot z={z,C}` ve `i dot ψ=H17 ψ`; `C` bütün serbestlikleri aynı anda geri etkiler. `g_CO=0.08`, `m_O=0.5`, `u=0.002` **fiziksel UST değeri değil**, sınama için seçilmiş serbest katsayılardır. Aritmetik grid için verilen asal/bileşik/ikiz/φ ağırlıkları da gösterim amaçlıdır; “gizli asal” etkisi özgün kurala sahip olmadığından devrede değildir.
+
+`a(0)=1`, `ψ(0)=cδ`, `O(0)=0`, `δ(0)=π/34`, `ϑ(0)=0`, ilk momentalar sıfır, genişleyen dal için `p_a(0)` Hamiltonyen kısıtından seçilir. `s=0.4` sonuçları:
+
+| Senaryo | a son | O son | P_Q | P_O | P_C | maks |C| |
+|---|---:|---:|---:|---:|---:|---:|
+| V1 standart | 1.335147 | −0.003413 | 0.005041 | 0.220714 | 0.774230 | 4.00×10^−15 |
+| V2 standart | 1.412796 | −0.002747 | 0.067874 | 0.614391 | 0.317725 | 5.33×10^−15 |
+| V1 aritmetik | 1.377540 | −0.003202 | 0.004920 | 0.209555 | 0.785510 | 2.66×10^−15 |
+
+Bu bir **sınırlı ve tutarlı ortak enerji denemesi**dir; uzayda yerel kuantum alan teorisi, gerçek renormalize <Tμν>, fiziksel graviton veya dört Kasa'nın fiziksel ölçek eşlemesini içermez. Sayısal hassasiyet yalnız belirtilmiş denklemler ve örnek katsayılar içindir. C'nin klasik Omnium'a geri tepmesi ve Omnium'un kuantum kanala etkisi vardır; ama belirlenmiş 4B madde spektrumunun çözümü değildir.
+
+## 15. Tam GR+QFT birleşimi için kesin doğrulama kapıları
+
+`K1` Aynı ontolojik nesnenin farklı temsillerini doğru haritalamak: ONL → 17 Hilbert → X ve kuantum alanlar.  
+`K2` Q16/Q/C ayrışımını tek ve çelişkisiz projektör şemasına koymak.  
+`K3` Gerçek 90° dönüşü, dört kontrol kapısını, δ/ϑ dinamiğini tekrar saymadan tek eyleme gömmek.  
+`K4` Zamanla dönen mod bazının bağlantı/Bogoliubov eşleştirmesini tam sınamak.  
+`K5` C/O/Q'nin tek yerel QFT'sinden renormalize <Tμν> türetmek.  
+`K6` GR geri tepmesini `δΓ/δg=0` ile aynı anda ve doğru kısıtlarla çözmek.  
+`K7` Tam kuantum gravitasyonda anomaliden arınmış `Ĥ⊥/Ĥ_i` cebri ve fiziksel Hilbert uzayı.  
+`K8` Fiziksel spin-2 kutupları/pozitif iç çarpım/optik teorem; UV ve süreklilik limiti.  
+`K9` Asal/φ ağırlıkları ile C'nin karanlık madde kimliği için ölçülebilir bağımsız öngörü ve gözlem karşılaştırması.  
+`K10` CMB, kara delikler, kozmik takvim, New Cycle için tek parametrelerle birbirine bağlı çözümler.
+
+**Bilimsel nihai karar:** UST kaynakları, 17'li iç Hilbert uzayı, Q–O–C dinamiği, eşzamanlı fazlar, sınırlı Hamiltonyen kısıt modellemesi ve klasik Lorentzian geri tepmesi için **hesaplanabilir, iç tutarlı matematiksel alt yapılar** içerir. Önceden tamamlandığı söylenen bütün modellerin fiziksel eşitliği, kuantum gravitasyonu, karanlık madde kimliği, tüm ilmeklerde UV tamamlanma ve yeni döngü ispat edilmemiştir. Ortak 2PI/CTP biçimi bir araştırma programıdır, sonuç teoremi değildir. Yeni örnek çalışma fiziksel kaynakların zorunlu sayısal kuplajlarını kanıtlamaz. İptal arşivi korunmuştur; yanlış eşitlikler doğrulanmış modelin içine gizlice sokulmamıştır.

@@ -1,0 +1,1022 @@
+{
+  "laws": [
+    {
+      "model": "ONL",
+      "full_atoms": 6,
+      "exhaustive_slice_atoms": 6,
+      "triples": 262144,
+      "classical_law_checks": 4194304,
+      "source_law_checks": 4194304,
+      "full_random_law_checks": 32000,
+      "full_random_operation_checks": 8000,
+      "feedback_checks": 12000,
+      "elapsed_s": 4.066
+    },
+    {
+      "model": "OMNL",
+      "full_atoms": 18,
+      "exhaustive_slice_atoms": 6,
+      "triples": 262144,
+      "classical_law_checks": 4194304,
+      "source_law_checks": 4194304,
+      "full_random_law_checks": 32000,
+      "full_random_operation_checks": 8000,
+      "feedback_checks": 12000,
+      "elapsed_s": 11.259
+    },
+    {
+      "model": "OONL",
+      "full_atoms": 18,
+      "exhaustive_slice_atoms": 6,
+      "triples": 262144,
+      "classical_law_checks": 4194304,
+      "source_law_checks": 4194304,
+      "full_random_law_checks": 32000,
+      "full_random_operation_checks": 8000,
+      "feedback_checks": 12000,
+      "elapsed_s": 10.67
+    }
+  ],
+  "feedback": [
+    {
+      "model": "ONL",
+      "random_cases": 2000,
+      "changed": 993,
+      "condition_changed": 1711,
+      "projection_classes": 8,
+      "max_preimages": 27,
+      "min_worst_case_trace_bits": 5
+    },
+    {
+      "model": "OMNL",
+      "random_cases": 2000,
+      "changed": 1640,
+      "condition_changed": 1647,
+      "projection_classes": 8,
+      "max_preimages": 27,
+      "min_worst_case_trace_bits": 5
+    },
+    {
+      "model": "OONL",
+      "random_cases": 2000,
+      "changed": 1649,
+      "condition_changed": 1642,
+      "projection_classes": 8,
+      "max_preimages": 27,
+      "min_worst_case_trace_bits": 5
+    }
+  ],
+  "projection": [
+    {
+      "model": "ONL",
+      "cases": 2000,
+      "difference": 1179,
+      "complement": 1738,
+      "intersection": 660,
+      "witness": {
+        "difference": {
+          "A": [
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "B": [
+            [
+              -1,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ]
+          ],
+          "actual": [
+            1
+          ],
+          "naive": []
+        },
+        "complement": {
+          "A": [
+            [
+              -1,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "B": [
+            [
+              -1,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "actual": [
+            -1,
+            0
+          ],
+          "naive": [
+            0
+          ]
+        },
+        "intersection": {
+          "A": [
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "B": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              -1
+            ]
+          ],
+          "actual": [
+            1
+          ],
+          "naive": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "model": "OMNL",
+      "cases": 2000,
+      "difference": 1986,
+      "complement": 2000,
+      "intersection": 750,
+      "witness": {
+        "difference": {
+          "A": [
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              1,
+              -1
+            ],
+            [
+              -1,
+              1,
+              1
+            ],
+            [
+              -1,
+              2,
+              -1
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              -1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "B": [
+            [
+              -1,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              1,
+              1
+            ],
+            [
+              -1,
+              2,
+              -1
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              1,
+              -1
+            ],
+            [
+              1,
+              2,
+              -1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "actual": [
+            -1,
+            1
+          ],
+          "naive": []
+        },
+        "complement": {
+          "A": [
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              1,
+              -1
+            ],
+            [
+              -1,
+              1,
+              1
+            ],
+            [
+              -1,
+              2,
+              -1
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              -1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "B": [
+            [
+              -1,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              1,
+              1
+            ],
+            [
+              -1,
+              2,
+              -1
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              1,
+              -1
+            ],
+            [
+              1,
+              2,
+              -1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "actual": [
+            -1,
+            0,
+            1
+          ],
+          "naive": []
+        },
+        "intersection": {
+          "A": [
+            [
+              -1,
+              0,
+              -1
+            ],
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              -1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              -1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "B": [
+            [
+              -1,
+              1,
+              1
+            ],
+            [
+              -1,
+              2,
+              -1
+            ],
+            [
+              -1,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              -1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              -1
+            ],
+            [
+              1,
+              2,
+              1
+            ]
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "naive": [
+            -1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "model": "OONL",
+      "cases": 2000,
+      "intersection": 751,
+      "difference": 1977,
+      "complement": 1999,
+      "witness": {
+        "intersection": {
+          "A": [
+            [
+              -1,
+              0,
+              2
+            ],
+            [
+              -1,
+              0,
+              3
+            ],
+            [
+              -1,
+              0,
+              4
+            ],
+            [
+              -1,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              4
+            ]
+          ],
+          "B": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              2
+            ],
+            [
+              -1,
+              0,
+              3
+            ],
+            [
+              -1,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              4
+            ]
+          ],
+          "actual": [
+            -1,
+            1
+          ],
+          "naive": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "difference": {
+          "A": [
+            [
+              -1,
+              0,
+              2
+            ],
+            [
+              -1,
+              0,
+              3
+            ],
+            [
+              -1,
+              0,
+              4
+            ],
+            [
+              -1,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              4
+            ]
+          ],
+          "B": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              2
+            ],
+            [
+              -1,
+              0,
+              3
+            ],
+            [
+              -1,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              4
+            ]
+          ],
+          "actual": [
+            -1,
+            0,
+            1
+          ],
+          "naive": []
+        },
+        "complement": {
+          "A": [
+            [
+              -1,
+              0,
+              2
+            ],
+            [
+              -1,
+              0,
+              3
+            ],
+            [
+              -1,
+              0,
+              4
+            ],
+            [
+              -1,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              4
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              4
+            ]
+          ],
+          "B": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              -1,
+              0,
+              1
+            ],
+            [
+              -1,
+              0,
+              2
+            ],
+            [
+              -1,
+              0,
+              3
+            ],
+            [
+              -1,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              5
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              3
+            ],
+            [
+              1,
+              0,
+              4
+            ]
+          ],
+          "actual": [
+            -1,
+            0,
+            1
+          ],
+          "naive": []
+        }
+      }
+    }
+  ],
+  "additional": [
+    {
+      "model": "ONL",
+      "checks": 8320
+    },
+    {
+      "model": "OMNL",
+      "checks": 8320
+    },
+    {
+      "model": "OONL",
+      "checks": 8320
+    }
+  ],
+  "geometry": [
+    {
+      "model": "ONL",
+      "condition": 0.0,
+      "curvature": -1.0,
+      "length_1024": 5.63563103789052,
+      "length_2048": 5.6356312215312405,
+      "refinement_difference": 1.8364072040810697e-07,
+      "local_step_length": 0.0011312037573640607,
+      "local_tangent_angle_deg": 84.18153280809832
+    },
+    {
+      "model": "ONL",
+      "condition": 0.001,
+      "curvature": -1.0020009999999997,
+      "length_1024": 5.636816129225449,
+      "length_2048": 5.636816313098547,
+      "refinement_difference": 1.838730980807668e-07,
+      "local_step_length": 0.0011310574950406734,
+      "local_tangent_angle_deg": 84.18570407417563
+    },
+    {
+      "model": "ONL",
+      "condition": 0.002,
+      "curvature": -1.004004,
+      "length_1024": 5.638002595805212,
+      "length_2048": 5.638002779911347,
+      "refinement_difference": 1.8410613566999245e-07,
+      "local_step_length": 0.0011309110483702764,
+      "local_tangent_angle_deg": 84.18988127295296
+    },
+    {
+      "model": "OMNL",
+      "condition": 0.0,
+      "curvature": -1.0,
+      "length_1024": 11.308700582450022,
+      "length_2048": 11.308703239559456,
+      "refinement_difference": 2.6571094338123658e-06,
+      "local_step_length": 0.0023042700662769425,
+      "local_tangent_angle_deg": 88.73937790136895
+    },
+    {
+      "model": "OMNL",
+      "condition": 0.001,
+      "curvature": -1.004004,
+      "length_1024": 11.313519753309706,
+      "length_2048": 11.313522417956898,
+      "refinement_difference": 2.664647192673897e-06,
+      "local_step_length": 0.0023049987272338213,
+      "local_tangent_angle_deg": 88.74712878739578
+    },
+    {
+      "model": "OMNL",
+      "condition": 0.002,
+      "curvature": -1.008016,
+      "length_1024": 11.318349943869372,
+      "length_2048": 11.318352616075792,
+      "refinement_difference": 2.672206420584189e-06,
+      "local_step_length": 0.002305729365210767,
+      "local_tangent_angle_deg": 88.75487707206341
+    },
+    {
+      "model": "OONL",
+      "condition": 0.0,
+      "curvature": -1.0,
+      "length_1024": 16.956910726827694,
+      "length_2048": 16.956919398243212,
+      "refinement_difference": 8.671415518080039e-06,
+      "local_step_length": 0.0033233589642088597,
+      "local_tangent_angle_deg": 93.92978917632209
+    },
+    {
+      "model": "OONL",
+      "condition": 0.001,
+      "curvature": -1.0060089999999997,
+      "length_1024": 16.96776345975438,
+      "length_2048": 16.96777216951308,
+      "refinement_difference": 8.70975869915469e-06,
+      "local_step_length": 0.0033251191595410757,
+      "local_tangent_angle_deg": 93.93440690470229
+    },
+    {
+      "model": "OONL",
+      "condition": 0.002,
+      "curvature": -1.012036,
+      "length_1024": 16.978653406548627,
+      "length_2048": 16.978662154814124,
+      "refinement_difference": 8.748265496905105e-06,
+      "local_step_length": 0.0033268858663490245,
+      "local_tangent_angle_deg": 93.93900811205054
+    }
+  ]
+}

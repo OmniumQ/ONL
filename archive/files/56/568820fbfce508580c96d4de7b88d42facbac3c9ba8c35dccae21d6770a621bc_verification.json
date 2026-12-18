@@ -1,0 +1,30 @@
+{
+  "purpose": "archive audit of existing examples",
+  "blocks": {
+    "cases": 4097,
+    "floor_correct": 257,
+    "floor_plus_one_correct": 3840,
+    "ceil_correct": 4097
+  },
+  "gps": {
+    "cases": 4096,
+    "counter_only_correct": 1024,
+    "epoch_correct": 4096,
+    "epoch_seconds": 619315200
+  },
+  "grid": {
+    "cases": 1000,
+    "correct": 1000
+  },
+  "three_sweep_cases": 9193,
+  "fibonacci": {
+    "indices_checked": 100,
+    "projection_and_cassini": "pass"
+  },
+  "gaussian_even_moments_n_1_to_4": [
+    "1/2",
+    "3/4",
+    "15/8",
+    "105/16"
+  ]
+}

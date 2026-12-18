@@ -1,0 +1,46 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+ONL — KAYNAK OPERATÖRLERİ (R05)
+
+Aşağıdaki 32 aile arşivde aday olarak kayıtlıdır; bağımsız yeni temel kapılar oldukları ileri sürülmez.
+1 SOURCE: kaynak durum tipini seçme
+2 DIR: yön etiketi
+3 ANGLE: iç çarpım
+4 RADIAL: normalize radyal fark
+5 REGION: iç/yüzey/dış üyeliği
+6 SCALE: ölçek dönüşümü
+7 DIM: boyut dönüşümü
+8 CONTEXT: koşul güncellemesi
+9 SELECT: model seçimi
+10 TRANSPORT: bağıntısal görüntü
+11 ADJOINT: evrensel ters görüntü
+12 WITNESS: ortak tanık
+13 SPLIT: ayrı fakat ortak olmayan tanık
+14 CLASSIFY: beş sınıflı tanık etiketi
+15 JOIN: bağıntı birleşimi
+16 MEET: bağıntı kesişimi
+17 COMPOSE: bileşke
+18 TRACE: kayıp ayrımını kaydetme
+19 RECOVER: kod kitabıyla geri kazanma
+20 TRANSFORM: modeller arası dönüşüm
+21 RESOLVE: koşullu belirsizlik çözümleme
+22 FEEDBACK: nedensel güncelleme
+23 FIX: sabit nokta
+24 UNIFY: seçici bileştirme
+25 QFLAG: tersinir sınıf etiketi yazma
+26 QFILTER: sınıf projektörü
+27 QPHASE: sınıf koşullu faz
+28 QKEEP: sınıf içi koherens koruyan ölçüm
+29 QSEQ: sıralı etki
+30 QBACK: kanalın Heisenberg eşleniği
+31 QCONTROL: ölçüm kontrollü kanal
+32 QVERIFY: CP/TP, norm ve semantik denetimi
+
+R05 matematiksel çekirdeği: a(y)=1[∃x∈A:xKy], b(y)=1[∃x∈A:xJy], c(y)=1[∃x∈A:xKy ve xJy]. c≤ab, t(y)=a+2b+c. Sınıflar 0 hiçbiri, 1 yalnız K, 2 yalnız J, 3 ayrı tanık, 4 ortak tanık. P_t=Σ_{y:t(y)=t}|y⟩⟨y|. Projektörler dik ve toplamları I. QKEEP(ρ)=Σ_t P_tρP_t standart kaba taneli Lüders ölçümüdür. U|y,f⟩=|y,f XOR t(y)⟩ tersinir permütasyondur (yeterli yardımcı kayıtla).
+
+Arşiv: 30.720 senaryo, 245.760 etiket, 19.688 ayrı tanık etiketi, 480 tersinir permütasyon kontrolü. Tam olay ölçümüne göre ortalama saf durum fidelity farkı 0,4491400438; eşdeğer optimize Lüders ölçümüne göre fark sıfır. Fiziksel cihaz çalıştırılmadı; veri yükleme ve devre maliyeti dahil değil.
+
+Arşivdeki literatür bağlantıları (bu paket için yeniden doğrulanmadı): https://doi.org/10.1016/S0034-4877(02)80007-6 ; https://arxiv.org/abs/quant-ph/0501157 ; https://arxiv.org/abs/2509.20663
+Kaynak: RAPOR_TR(20261215-203216).md, ONL-LOGIC R05.

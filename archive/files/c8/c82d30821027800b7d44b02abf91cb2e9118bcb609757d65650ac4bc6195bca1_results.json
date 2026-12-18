@@ -1,0 +1,802 @@
+[
+  {
+    "no": 1,
+    "alan": "Aritmetik",
+    "sinif": "D",
+    "test": "Yerel toplama, kaynak 19/9; fark koordinatı",
+    "standart": "5",
+    "onl": "5"
+  },
+  {
+    "no": 2,
+    "alan": "Temel Cebir",
+    "sinif": "D",
+    "test": "u²-5u+6=0, x=u+sqrt(2)",
+    "standart": "[2, 3]",
+    "onl": "[2, 3]"
+  },
+  {
+    "no": 3,
+    "alan": "Soyut Cebir",
+    "sinif": "D",
+    "test": "Yerel çarpımın birleşmesi",
+    "standart": "235/9",
+    "onl": "235/9"
+  },
+  {
+    "no": 4,
+    "alan": "Lineer Cebir",
+    "sinif": "D",
+    "test": "Benzerlik: karakteristik polinom",
+    "standart": "lambda**2 - 5*lambda + 5",
+    "onl": "lambda**2 - 5*lambda + 5"
+  },
+  {
+    "no": 5,
+    "alan": "Çoklu Lineer Cebir",
+    "sinif": "D",
+    "test": "Dış çarpım, det(T)=1",
+    "standart": "-2",
+    "onl": "-2"
+  },
+  {
+    "no": 6,
+    "alan": "Değişmeli Cebir",
+    "sinif": "D",
+    "test": "İdeal <x²> ötelemesi, bölüm boyutu",
+    "standart": "2",
+    "onl": "2"
+  },
+  {
+    "no": 7,
+    "alan": "Değişmesiz Cebir",
+    "sinif": "D",
+    "test": "Komütatör benzerliği",
+    "standart": "Matrix([[1, -4], [0, -1]])",
+    "onl": "Matrix([[1, -4], [0, -1]])"
+  },
+  {
+    "no": 8,
+    "alan": "Homolojik Cebir",
+    "sinif": "D",
+    "test": "Zincir bileşimi, C1 baz değişimi",
+    "standart": "Matrix([[0]])",
+    "onl": "Matrix([[0]])"
+  },
+  {
+    "no": 9,
+    "alan": "Grup Teorisi",
+    "sinif": "D",
+    "test": "Z7 öteleme ile taşınan grup; eleman mertebesi",
+    "standart": "7",
+    "onl": "7"
+  },
+  {
+    "no": 10,
+    "alan": "Halka Teorisi",
+    "sinif": "D",
+    "test": "Z12 sıfır bölen sayısı (sıfır hariç)",
+    "standart": "7",
+    "onl": "7"
+  },
+  {
+    "no": 11,
+    "alan": "Cisim Teorisi",
+    "sinif": "D",
+    "test": "F7: sıfır dışı terslerin sayısı",
+    "standart": "6",
+    "onl": "6"
+  },
+  {
+    "no": 12,
+    "alan": "Galois Teorisi",
+    "sinif": "D",
+    "test": "Q(sqrt2), konjugasyon ile norm",
+    "standart": "-1",
+    "onl": "-1"
+  },
+  {
+    "no": 13,
+    "alan": "Temsil Teorisi",
+    "sinif": "D",
+    "test": "C3 karakter izi benzerlik altında",
+    "standart": "-1",
+    "onl": "-1"
+  },
+  {
+    "no": 14,
+    "alan": "Kafes Teorisi",
+    "sinif": "D",
+    "test": "Bölünebilirlik kafesi: meet, join",
+    "standart": "[6, 36]",
+    "onl": "[6, 36]"
+  },
+  {
+    "no": 15,
+    "alan": "Evrensel Cebir",
+    "sinif": "D",
+    "test": "Boolean De Morgan yasası, etiket tersleme",
+    "standart": "4",
+    "onl": "4"
+  },
+  {
+    "no": 16,
+    "alan": "Cebirsel Geometri",
+    "sinif": "D",
+    "test": "x²+y²=1 ötelemesi, kritik noktalar yok",
+    "standart": "[]",
+    "onl": "[]"
+  },
+  {
+    "no": 17,
+    "alan": "Aritmetik Geometri",
+    "sinif": "D",
+    "test": "Eliptik eğri F5 nokta sayısı",
+    "standart": "9",
+    "onl": "9"
+  },
+  {
+    "no": 18,
+    "alan": "Öklid Geometrisi",
+    "sinif": "D",
+    "test": "Üçgen kenar uzaklıkları",
+    "standart": "[3. 5. 4.]",
+    "onl": "[3. 5. 4.]"
+  },
+  {
+    "no": 19,
+    "alan": "Öklid Dışı Geometri",
+    "sinif": "D",
+    "test": "Birim kürede antipodal uzaklık",
+    "standart": "3.141592653589793",
+    "onl": "3.141592653589793"
+  },
+  {
+    "no": 20,
+    "alan": "Analitik Geometri",
+    "sinif": "D",
+    "test": "Doğru x=2t+3, kaynak 3; eğim",
+    "standart": "2",
+    "onl": "2.0"
+  },
+  {
+    "no": 21,
+    "alan": "Diferansiyel Geometri",
+    "sinif": "D",
+    "test": "Birim çember eğriliği, öteleme",
+    "standart": "1",
+    "onl": "1.0"
+  },
+  {
+    "no": 22,
+    "alan": "Riemann Geometrisi",
+    "sinif": "D",
+    "test": "ds²=dx²+sin²(x+2)dy²: R=−2 f″/f",
+    "standart": "2",
+    "onl": "2"
+  },
+  {
+    "no": 23,
+    "alan": "Simplektik Geometri",
+    "sinif": "D",
+    "test": "T^tJT=J",
+    "standart": "Matrix([[0, 1], [-1, 0]])",
+    "onl": "Matrix([[0, 1], [-1, 0]])"
+  },
+  {
+    "no": 24,
+    "alan": "Projektif Geometri",
+    "sinif": "D",
+    "test": "Çapraz oran Möbius dönüşümü",
+    "standart": "4/3",
+    "onl": "4/3"
+  },
+  {
+    "no": 25,
+    "alan": "Afin Geometri",
+    "sinif": "D",
+    "test": "Orta nokta afin dönüşümü",
+    "standart": "[2.9 4.2]",
+    "onl": "[2.9 4.2]"
+  },
+  {
+    "no": 26,
+    "alan": "Konveks Geometri",
+    "sinif": "D",
+    "test": "Dışbükey zarf alanı, rijit dönüşüm",
+    "standart": "6.0",
+    "onl": "6.000000000000002"
+  },
+  {
+    "no": 27,
+    "alan": "Ayrık Geometri",
+    "sinif": "D",
+    "test": "Pick: 3x4 dik üçgen kafes alanı",
+    "standart": "6",
+    "onl": "6.0"
+  },
+  {
+    "no": 28,
+    "alan": "Hesaplamalı Geometri",
+    "sinif": "D",
+    "test": "Yön testi, det=1 dönüşümü",
+    "standart": "12.0",
+    "onl": "12.0"
+  },
+  {
+    "no": 29,
+    "alan": "Fraktal Geometri",
+    "sinif": "D",
+    "test": "Cantor boyutu, ölçek oranı",
+    "standart": "0.6309297535714574",
+    "onl": "0.6309297535714574"
+  },
+  {
+    "no": 30,
+    "alan": "Trigonometri",
+    "sinif": "D",
+    "test": "Sinüs-kosinüs özdeşliği, faz kayması",
+    "standart": "1",
+    "onl": "1.0"
+  },
+  {
+    "no": 31,
+    "alan": "Topoloji",
+    "sinif": "D",
+    "test": "Ötelemenin sürekli tersi, T⁻¹∘T",
+    "standart": "x",
+    "onl": "x"
+  },
+  {
+    "no": 32,
+    "alan": "Genel Topoloji",
+    "sinif": "D",
+    "test": "Çevreleyen aralıkların kesişimi: 2+[-1/n,1/n]",
+    "standart": "2",
+    "onl": "2.0"
+  },
+  {
+    "no": 33,
+    "alan": "Cebirsel Topoloji",
+    "sinif": "D",
+    "test": "Torus Euler karakteristiği: 4 ve 8 kafes",
+    "standart": "0",
+    "onl": "0"
+  },
+  {
+    "no": 34,
+    "alan": "Diferansiyel Topoloji",
+    "sinif": "D",
+    "test": "Difeomorfizm x→x+x³: Jacobian pozitif",
+    "standart": "True",
+    "onl": "True"
+  },
+  {
+    "no": 35,
+    "alan": "Geometrik Topoloji",
+    "sinif": "D",
+    "test": "Küp yüzey Euler karakteristiği, küre ile",
+    "standart": "2",
+    "onl": "2"
+  },
+  {
+    "no": 36,
+    "alan": "Düğüm Teorisi",
+    "sinif": "D",
+    "test": "Trefoil Alexander polinomu, t→1/t birimle",
+    "standart": "x**2 - x + 1",
+    "onl": "x**2 - x + 1"
+  },
+  {
+    "no": 37,
+    "alan": "Manifold Teorisi",
+    "sinif": "D",
+    "test": "S² stereografik geçiş f(u)=1/u, ters bileşim",
+    "standart": "x",
+    "onl": "x"
+  },
+  {
+    "no": 38,
+    "alan": "Kalkülüs",
+    "sinif": "D",
+    "test": "Hareketli kaynak zincir kuralı, x=t²+sin t",
+    "standart": "(2*t + cos(t))*cos(t**2 + sin(t)) + (4*t + 2*cos(t))*(t**2 + sin(t))",
+    "onl": "4*t**3 + 2*t**2*cos(t) + 4*t*sin(t) + 2*t*cos(t**2 + sin(t)) + 2*sin(t)*cos(t) + cos(t)*cos(t**2 + sin(t))"
+  },
+  {
+    "no": 39,
+    "alan": "Gerçel Analiz",
+    "sinif": "B",
+    "test": "Aynı teğet yön, farklı parabolik yollar f=x²y/(x⁴+y²)",
+    "standart": "Tek limit yok",
+    "onl": "[0, 1/2, 2/5, -1/2]"
+  },
+  {
+    "no": 40,
+    "alan": "Karmaşık Analiz",
+    "sinif": "D",
+    "test": "Cauchy integral katsayısı: z=2+i kaynağı",
+    "standart": "1",
+    "onl": "1"
+  },
+  {
+    "no": 41,
+    "alan": "Fonksiyonel Analiz",
+    "sinif": "B",
+    "test": "N=100: iki farklı operatörün kesim norm hatası; karşılaştırma iyileşme değil",
+    "standart": "1",
+    "onl": "9.801999607920016e-05"
+  },
+  {
+    "no": 42,
+    "alan": "Harmonik Analiz",
+    "sinif": "D",
+    "test": "Dairesel ötelemede Fourier L² enerjisi",
+    "standart": "1",
+    "onl": "1.0"
+  },
+  {
+    "no": 43,
+    "alan": "Fourier Analizi",
+    "sinif": "D",
+    "test": "FFT Parseval, döngüsel kaydırma",
+    "standart": "120.0",
+    "onl": "120.0"
+  },
+  {
+    "no": 44,
+    "alan": "Vektör Analizi",
+    "sinif": "D",
+    "test": "curl grad=0",
+    "standart": "0",
+    "onl": "0"
+  },
+  {
+    "no": 45,
+    "alan": "Tensör Analizi",
+    "sinif": "D",
+    "test": "T(1,1) iz kontraksiyonu",
+    "standart": "5",
+    "onl": "5"
+  },
+  {
+    "no": 46,
+    "alan": "Ölçü Teorisi",
+    "sinif": "D",
+    "test": "Lebesgue aralık ölçüsü, öteleme",
+    "standart": "3",
+    "onl": "3.0"
+  },
+  {
+    "no": 47,
+    "alan": "İntegral Teorisi",
+    "sinif": "D",
+    "test": "Değişken değiştirme ∫u² du",
+    "standart": "1/3",
+    "onl": "1/3"
+  },
+  {
+    "no": 48,
+    "alan": "Standart Dışı Analiz",
+    "sinif": "B",
+    "test": "Formal sonsuz küçük (hiperreel model değil): fark bölümü",
+    "standart": "standart kısım 4",
+    "onl": "e + 4"
+  },
+  {
+    "no": 49,
+    "alan": "p-adik Analiz",
+    "sinif": "B",
+    "test": "3^n reel büyür, 3-adik sıfıra gider; n=10",
+    "standart": "59049",
+    "onl": "1/59049"
+  },
+  {
+    "no": 50,
+    "alan": "Global Analiz",
+    "sinif": "D",
+    "test": "Kapalı çemberde tam 1-form integrali",
+    "standart": "0",
+    "onl": "0"
+  },
+  {
+    "no": 51,
+    "alan": "Adi Diferansiyel Denklemler",
+    "sinif": "M",
+    "test": "x′=n-x, sabit n=2 / n=3; x0=0,t=1",
+    "standart": "1.2642411176571153",
+    "onl": "1.896361676485673"
+  },
+  {
+    "no": 52,
+    "alan": "Kısmi Diferansiyel Denklemler",
+    "sinif": "M",
+    "test": "Periyodik 1B homojenleştirme: aritmetik / etkin harmonik katsayı",
+    "standart": "2",
+    "onl": "1.7320508075688774"
+  },
+  {
+    "no": 53,
+    "alan": "İntegral Denklemler",
+    "sinif": "D",
+    "test": "Volterra f=1+∫f, kaynak kaydırılmış",
+    "standart": "0",
+    "onl": "0"
+  },
+  {
+    "no": 54,
+    "alan": "Fark Denklemleri",
+    "sinif": "M",
+    "test": "x_{k+1}=0.5 x_k+0.5 n, x0=0,k=10, n=2/3",
+    "standart": "1.998046875",
+    "onl": "2.9970703125"
+  },
+  {
+    "no": 55,
+    "alan": "Varyasyonlar Hesabı",
+    "sinif": "D",
+    "test": "Dirichlet enerji minimizeri doğrusal, öteleme",
+    "standart": "1",
+    "onl": "1"
+  },
+  {
+    "no": 56,
+    "alan": "Dinamik Sistemler",
+    "sinif": "M",
+    "test": "x′=(k−1)x−x³: k=.5 ve k=2 denge sayısı",
+    "standart": "1",
+    "onl": "3"
+  },
+  {
+    "no": 57,
+    "alan": "Kaos Teorisi",
+    "sinif": "M",
+    "test": "Lojistik harita Lyapunov üssü r=2.9 / 4",
+    "standart": "-0.10536051565782645",
+    "onl": "0.6930860925755776"
+  },
+  {
+    "no": 58,
+    "alan": "Ergodik Teori",
+    "sinif": "M",
+    "test": "Daire rotasyonu: rasyonel 1/4 ve irrasyonel sqrt2; cos(2πx)² ortalama",
+    "standart": "1.0",
+    "onl": "0.5000526559269243"
+  },
+  {
+    "no": 59,
+    "alan": "Sayılar Teorisi",
+    "sinif": "D",
+    "test": "Asal sayısı 100 altı, etiket kaydırması",
+    "standart": "25",
+    "onl": "25"
+  },
+  {
+    "no": 60,
+    "alan": "Temel Sayılar Teorisi",
+    "sinif": "D",
+    "test": "Öklid EBOB, fark koordinatları",
+    "standart": "6",
+    "onl": "6"
+  },
+  {
+    "no": 61,
+    "alan": "Analitik Sayılar Teorisi",
+    "sinif": "D",
+    "test": "ζ(2) yakınsak seri, indeks relabel",
+    "standart": "1.6448340718480599",
+    "onl": "1.6448340718480599"
+  },
+  {
+    "no": 62,
+    "alan": "Cebirsel Sayılar Teorisi",
+    "sinif": "D",
+    "test": "Q(i) normu",
+    "standart": "25",
+    "onl": "25"
+  },
+  {
+    "no": 63,
+    "alan": "Hesaplamalı Sayılar Teorisi",
+    "sinif": "D",
+    "test": "Modüler üs 7^128 mod 19",
+    "standart": "11",
+    "onl": "11"
+  },
+  {
+    "no": 64,
+    "alan": "Diofant Yaklaşımı",
+    "sinif": "B",
+    "test": "sqrt2 rasyonel yakınsayanları: |q√2−p|",
+    "standart": "0.029437251522857366",
+    "onl": "0.005050633883342925"
+  },
+  {
+    "no": 65,
+    "alan": "Küme Teorisi",
+    "sinif": "D",
+    "test": "Birebir öteleme kardinalitesi",
+    "standart": "5",
+    "onl": "5"
+  },
+  {
+    "no": 66,
+    "alan": "Aksiyomatik Küme Teorisi",
+    "sinif": "D",
+    "test": "Sonlu örnek: kuvvet kümesi kardinalitesi",
+    "standart": "16",
+    "onl": "16"
+  },
+  {
+    "no": 67,
+    "alan": "Matematiksel Mantık",
+    "sinif": "D",
+    "test": "Modus ponens: dört doğruluk ataması",
+    "standart": "4",
+    "onl": "4"
+  },
+  {
+    "no": 68,
+    "alan": "Model Teorisi",
+    "sinif": "D",
+    "test": "Z5 grup modeli taşınması, tüm 25 toplama",
+    "standart": "25",
+    "onl": "25"
+  },
+  {
+    "no": 69,
+    "alan": "İspat Teorisi",
+    "sinif": "D",
+    "test": "Örnek: tautoloji p→p doğruluk denetimi (genel ispat değil)",
+    "standart": "2",
+    "onl": "2"
+  },
+  {
+    "no": 70,
+    "alan": "Özyineleme Teorisi",
+    "sinif": "D",
+    "test": "Fibonacci 12, kaynak etiketli özyineleme",
+    "standart": "144",
+    "onl": "144"
+  },
+  {
+    "no": 71,
+    "alan": "Kategori Teorisi",
+    "sinif": "D",
+    "test": "Morfizm bileşimi eşlenik",
+    "standart": "Matrix([[0, 4], [0, 1]])",
+    "onl": "Matrix([[0, 4], [0, 1]])"
+  },
+  {
+    "no": 72,
+    "alan": "Tip Teorisi",
+    "sinif": "D",
+    "test": "Ürün tipi sonlu örnek A×B ve B×A",
+    "standart": "6",
+    "onl": "6"
+  },
+  {
+    "no": 73,
+    "alan": "Bulanık Mantık",
+    "sinif": "M",
+    "test": "Aynı üyelikler .4,.7: min / çarpım t-norm",
+    "standart": "0.4",
+    "onl": "0.27999999999999997"
+  },
+  {
+    "no": 74,
+    "alan": "Kombinatorik",
+    "sinif": "D",
+    "test": "Permütasyon etiketlerinin ötelenmesi",
+    "standart": "120",
+    "onl": "120"
+  },
+  {
+    "no": 75,
+    "alan": "Sayma Kombinatoriği",
+    "sinif": "D",
+    "test": "10 içinden 3 seçim",
+    "standart": "120",
+    "onl": "120"
+  },
+  {
+    "no": 76,
+    "alan": "Ekstremal Kombinatorik",
+    "sinif": "D",
+    "test": "Mantel n=6: 32768 graf içinde üçgensiz maksimum kenar",
+    "standart": "9",
+    "onl": "9"
+  },
+  {
+    "no": 77,
+    "alan": "Cebirsel Kombinatorik",
+    "sinif": "D",
+    "test": "C4 komşuluk spektrumu, permütasyon",
+    "standart": "[-2, 0, 0, 2]",
+    "onl": "[-2.00000000e+00 -2.90511149e-17  3.83752536e-17  2.00000000e+00]"
+  },
+  {
+    "no": 78,
+    "alan": "Çizge Teorisi",
+    "sinif": "D",
+    "test": "K4 kenar sayısı ve derece toplamı",
+    "standart": "12",
+    "onl": "12"
+  },
+  {
+    "no": 79,
+    "alan": "Matroid Teorisi",
+    "sinif": "D",
+    "test": "Vektör matroidi rank, tersinir T",
+    "standart": "2",
+    "onl": "2"
+  },
+  {
+    "no": 80,
+    "alan": "Ramsey Teorisi",
+    "sinif": "D",
+    "test": "R(3,3) üst sınır: K6 32768 renklendirme, monokrom üçgen",
+    "standart": "32768",
+    "onl": "32768"
+  },
+  {
+    "no": 81,
+    "alan": "Düzen Teorisi",
+    "sinif": "D",
+    "test": "Reel sıralamada öteleme",
+    "standart": "True",
+    "onl": "True"
+  },
+  {
+    "no": 82,
+    "alan": "Olasılık Teorisi",
+    "sinif": "D",
+    "test": "İki zar toplam=7, etiket ötelemesi",
+    "standart": "1/6",
+    "onl": "1/6"
+  },
+  {
+    "no": 83,
+    "alan": "Stokastik Süreçler",
+    "sinif": "M",
+    "test": "OU kaynak takibi hata varyansı τ=1 / .01",
+    "standart": "0.25",
+    "onl": "0.0049504950495049506"
+  },
+  {
+    "no": 84,
+    "alan": "İstatistik",
+    "sinif": "D",
+    "test": "Örnek varyansı, öteleme",
+    "standart": "1.6666666666666667",
+    "onl": "1.6666666666666667"
+  },
+  {
+    "no": 85,
+    "alan": "Matematiksel İstatistik",
+    "sinif": "D",
+    "test": "N(μ,1), n=10: Fisher bilgisi, μ→μ+2",
+    "standart": "10",
+    "onl": "10"
+  },
+  {
+    "no": 86,
+    "alan": "Bayesci İstatistik",
+    "sinif": "B",
+    "test": "Doğrudan exp taşma altı / log-sum-exp",
+    "standart": "[0.0, 0.0, 0.0]",
+    "onl": "[0.7310343155951589, 0.26893249549829484, 3.31889065819864e-05]"
+  },
+  {
+    "no": 87,
+    "alan": "Sayısal Analiz",
+    "sinif": "B",
+    "test": "(sqrt(1+ε)−1)/ε, ε=1e−20; rasyonelleştirme",
+    "standart": "0.0",
+    "onl": "0.5"
+  },
+  {
+    "no": 88,
+    "alan": "Optimizasyon Teorisi",
+    "sinif": "M",
+    "test": "(x−S)² optimum, S=0 / √7",
+    "standart": "0.0",
+    "onl": "2.6457513110645903"
+  },
+  {
+    "no": 89,
+    "alan": "Doğrusal Programlama",
+    "sinif": "D",
+    "test": "max 2x+y, x+y≤3, x≤2; x=u+1",
+    "standart": "5.0",
+    "onl": "5.0"
+  },
+  {
+    "no": 90,
+    "alan": "Doğrusal Olmayan Programlama",
+    "sinif": "M",
+    "test": "(x²−1)² + c x; c=0 / .2, global grid",
+    "standart": "-1.0",
+    "onl": "-1.0240999999999998"
+  },
+  {
+    "no": 91,
+    "alan": "Kontrol Teorisi",
+    "sinif": "M",
+    "test": "Birinci derece takip kazancı ω=20 τ=.1 / .001",
+    "standart": "0.4472135954999579",
+    "onl": "0.9998000599800071"
+  },
+  {
+    "no": 92,
+    "alan": "Yöneylem Araştırması",
+    "sinif": "M",
+    "test": "EOQ talep D=100/400; sipariş maliyeti 10, tutma 2",
+    "standart": "31.622776601683793",
+    "onl": "63.245553203367585"
+  },
+  {
+    "no": 93,
+    "alan": "Oyun Teorisi",
+    "sinif": "M",
+    "test": "Simetrik koordinasyon oyunu diag(1,1) / diag(2,1): karışık denge p",
+    "standart": "1/2",
+    "onl": "1/3"
+  },
+  {
+    "no": 94,
+    "alan": "Bilgi Teorisi",
+    "sinif": "D",
+    "test": "Shannon entropisi etiket permütasyonu",
+    "standart": "1.4854752972273344",
+    "onl": "1.4854752972273344"
+  },
+  {
+    "no": 95,
+    "alan": "Kodlama Teorisi",
+    "sinif": "D",
+    "test": "3 bit tekrar kodu, ortak XOR maskeleme uzaklık",
+    "standart": "3",
+    "onl": "3"
+  },
+  {
+    "no": 96,
+    "alan": "Kriptografi",
+    "sinif": "D",
+    "test": "Oyuncak RSA, n=55 e=3 d=27, mesaj 7",
+    "standart": "7",
+    "onl": "7"
+  },
+  {
+    "no": 97,
+    "alan": "Matematiksel Fizik",
+    "sinif": "B",
+    "test": "Hızlı küçük sinüs kaynak: ortalama türev karesi",
+    "standart": "0",
+    "onl": "0.5"
+  },
+  {
+    "no": 98,
+    "alan": "Matematiksel Biyoloji",
+    "sinif": "M",
+    "test": "Lojistik büyüme x0=.1 r=1 t=5, K=1 / 2",
+    "standart": "0.9428256185740149",
+    "onl": "1.773016648131484"
+  },
+  {
+    "no": 99,
+    "alan": "Finansal Matematik",
+    "sinif": "M",
+    "test": "100 birim, yıllık bileşik 5% / 7%, 10 yıl",
+    "standart": "162.8894626777442",
+    "onl": "196.71513572895665"
+  },
+  {
+    "no": 100,
+    "alan": "Aktüerya Matematiği",
+    "sinif": "M",
+    "test": "5 yıllık dönem başı yaşam annüitesi, i=.03; yıllık sağkalım .98 / .95",
+    "standart": "4.537561594031414",
+    "onl": "4.281320738839884"
+  }
+]

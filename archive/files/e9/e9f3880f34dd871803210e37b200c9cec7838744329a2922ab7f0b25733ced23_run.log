@@ -1,0 +1,164 @@
+{
+  "proofs": {
+    "involution": {
+      "proved": true,
+      "counterexample": null
+    },
+    "de_morgan": {
+      "proved": true,
+      "counterexample": null
+    },
+    "and_assoc": {
+      "proved": true,
+      "counterexample": null
+    },
+    "or_assoc": {
+      "proved": true,
+      "counterexample": null
+    },
+    "and_distributive": {
+      "proved": true,
+      "counterexample": null
+    },
+    "absorption": {
+      "proved": true,
+      "counterexample": null
+    },
+    "residuation": {
+      "proved": true,
+      "counterexample": null
+    },
+    "residual_MP": {
+      "proved": true,
+      "counterexample": null
+    },
+    "positive_MP": {
+      "proved": true,
+      "counterexample": null
+    },
+    "material_MP": {
+      "proved": false,
+      "counterexample": {
+        "n": true,
+        "p": true,
+        "q": false
+      }
+    },
+    "nand_xor": {
+      "proved": false,
+      "counterexample": {
+        "m": true,
+        "q": true,
+        "p": false,
+        "n": false
+      }
+    },
+    "explosion": {
+      "proved": false,
+      "counterexample": {
+        "n": true,
+        "p": true,
+        "q": false
+      }
+    },
+    "excluded_middle": {
+      "proved": false,
+      "counterexample": {
+        "p": false,
+        "n": false
+      }
+    },
+    "noncontradiction": {
+      "proved": false,
+      "counterexample": {
+        "n": true,
+        "p": true
+      }
+    },
+    "truth_order_transitivity": {
+      "proved": true,
+      "counterexample": null
+    },
+    "classical_residual": {
+      "proved": true,
+      "counterexample": null
+    }
+  },
+  "models": {
+    "ONL": {
+      "pairs": 12288,
+      "triples": 786432,
+      "residuation_fail": 0,
+      "mp_fail": 0,
+      "material_mp_slots": 8768,
+      "truth_order_trans_fail": 0,
+      "trace_max_bits": 2,
+      "trace_collision_pairs": 240,
+      "transport_and_fail": 1536,
+      "omega_returns": 63,
+      "omega_nonempty": 0,
+      "quantifier_dual_fail": 0,
+      "boolean_embedding_fail": 0
+    },
+    "OMNL": {
+      "pairs": 12288,
+      "triples": 786432,
+      "residuation_fail": 0,
+      "mp_fail": 0,
+      "material_mp_slots": 5504,
+      "truth_order_trans_fail": 0,
+      "trace_max_bits": 4,
+      "trace_collision_pairs": 752,
+      "transport_and_fail": 1536,
+      "omega_returns": 63,
+      "omega_nonempty": 0,
+      "quantifier_dual_fail": 0,
+      "boolean_embedding_fail": 0
+    },
+    "OONL": {
+      "pairs": 12288,
+      "triples": 786432,
+      "residuation_fail": 0,
+      "mp_fail": 0,
+      "material_mp_slots": 5632,
+      "truth_order_trans_fail": 0,
+      "trace_max_bits": 0,
+      "trace_collision_pairs": 0,
+      "transport_and_fail": 0,
+      "omega_returns": 81,
+      "omega_nonempty": 0,
+      "quantifier_dual_fail": 0,
+      "boolean_embedding_fail": 0
+    },
+    "ONNL+": {
+      "pairs": 12288,
+      "triples": 786432,
+      "residuation_fail": 0,
+      "mp_fail": 0,
+      "material_mp_slots": 5632,
+      "truth_order_trans_fail": 0,
+      "trace_max_bits": 0,
+      "trace_collision_pairs": 0,
+      "transport_and_fail": 0,
+      "omega_returns": 81,
+      "omega_nonempty": 0,
+      "quantifier_dual_fail": 0,
+      "boolean_embedding_fail": 0
+    }
+  },
+  "distinct_states": {
+    "ONL0": 36,
+    "ONL1": 36,
+    "ONL2": 36,
+    "OMNL0": 16,
+    "OMNL1": 16,
+    "OMNL2": 36,
+    "OONL0": 64,
+    "OONL1": 64,
+    "OONL2": 64,
+    "ONNL+0": 64,
+    "ONNL+1": 64,
+    "ONNL+2": 64
+  },
+  "scope": "sympy SAT counterexample refutation for pointwise formulas; finite geometry tests; source-return tag candidate; not all 40 axioms formalized"
+}

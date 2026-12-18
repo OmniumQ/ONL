@@ -1,0 +1,2 @@
+example,A,B,count_A,count_B
+same_weight_different_residual,(),"((3,),)",2,1

@@ -1,0 +1,40 @@
+A 8192 continuous [8192, 0, 0] 2.443 0.515
+A 8192 coarse [8192, 8192, 0] 1.879 1.1
+A 8192 coarse2 [8192, 8192, 8192] 1.521 2.441
+A 8192 all_tied [8192, 8192, 8192] 1.096 1.456
+A 32768 continuous [32768, 0, 0] 13.582 2.565
+A 32768 coarse [32768, 32768, 0] 9.99 5.387
+A 32768 coarse2 [32768, 32768, 32768] 7.819 12.145
+A 32768 all_tied [32768, 32768, 32768] 5.314 7.191
+B 8192 continuous [8192, 0, 0] 3.753 0.668
+B 8192 coarse [8192, 8192, 0] 3.317 1.449
+B 8192 coarse2 [8192, 8192, 8190] 3.042 4.264
+B 8192 all_tied [8192, 8192, 8192] 2.598 2.749
+B 32768 continuous [32768, 0, 0] 19.373 2.808
+B 32768 coarse [32768, 32768, 0] 17.815 6.048
+B 32768 coarse2 [32768, 32768, 32768] 14.961 21.711
+B 32768 all_tied [32768, 32768, 32768] 14.5 15.713
+C 8192 continuous [8192, 0, 0] 7.817 0.568
+C 8192 coarse [8192, 8192, 0] 7.596 2.13
+C 8192 coarse2 [8192, 8192, 8191] 6.691 8.103
+C 8192 all_tied [8192, 8192, 8192] 7.412 7.768
+C 32768 continuous [32768, 0, 0] 36.327 2.583
+C 32768 coarse [32768, 32768, 0] 33.717 7.373
+C 32768 coarse2 [32768, 32768, 32768] 34.102 36.833
+C 32768 all_tied [32768, 32768, 32768] 31.879 33.941
+D 8192 continuous [8192, 0, 0] 8.295 0.587
+D 8192 coarse [8192, 8192, 0] 8.518 1.688
+D 8192 coarse2 [8192, 8192, 8192] 9.184 8.511
+D 8192 all_tied [8192, 8192, 8192] 6.564 7.425
+D 32768 continuous [32768, 0, 0] 37.182 2.509
+D 32768 coarse [32768, 32768, 0] 38.165 6.434
+D 32768 coarse2 [32768, 32768, 32768] 35.959 40.742
+D 32768 all_tied [32768, 32768, 32768] 31.916 34.122
+REPLAY {'model': 'A', 'regime': 'continuous', 'steps': 256, 'N': 128, 'eager_calls': [32768, 32768, 32768], 'staged_calls': [32768, 0, 0], 'eager_ms': 16.579795, 'staged_ms': 3.481589}
+REPLAY {'model': 'A', 'regime': 'coarse2', 'steps': 256, 'N': 128, 'eager_calls': [32768, 32768, 32768], 'staged_calls': [32768, 32748, 27662], 'eager_ms': 19.536713, 'staged_ms': 46.366822}
+REPLAY {'model': 'B', 'regime': 'continuous', 'steps': 256, 'N': 128, 'eager_calls': [32768, 32768, 32768], 'staged_calls': [32768, 0, 0], 'eager_ms': 27.551616, 'staged_ms': 3.909944}
+REPLAY {'model': 'B', 'regime': 'coarse2', 'steps': 256, 'N': 128, 'eager_calls': [32768, 32768, 32768], 'staged_calls': [32768, 32749, 24195], 'eager_ms': 29.274338, 'staged_ms': 53.118974}
+REPLAY {'model': 'C', 'regime': 'continuous', 'steps': 256, 'N': 128, 'eager_calls': [32768, 32768, 32768], 'staged_calls': [32768, 0, 0], 'eager_ms': 53.734136, 'staged_ms': 4.498607}
+REPLAY {'model': 'C', 'regime': 'coarse2', 'steps': 256, 'N': 128, 'eager_calls': [32768, 32768, 32768], 'staged_calls': [32768, 32747, 26316], 'eager_ms': 60.940663, 'staged_ms': 87.4615}
+REPLAY {'model': 'D', 'regime': 'continuous', 'steps': 256, 'N': 128, 'eager_calls': [32768, 32768, 32768], 'staged_calls': [32768, 0, 0], 'eager_ms': 48.92384, 'staged_ms': 3.842328}
+REPLAY {'model': 'D', 'regime': 'coarse2', 'steps': 256, 'N': 128, 'eager_calls': [32768, 32768, 32768], 'staged_calls': [32768, 32742, 27663], 'eager_ms': 55.870296, 'staged_ms': 77.611396}

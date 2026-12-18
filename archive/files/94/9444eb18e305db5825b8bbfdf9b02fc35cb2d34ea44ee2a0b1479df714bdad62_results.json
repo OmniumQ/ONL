@@ -1,0 +1,1114 @@
+{
+  "torch": "2.10.0+cpu",
+  "device": "cpu",
+  "train_steps": 300,
+  "train_examples_per_run": 19200,
+  "eval_examples_per_split_per_run": 1024,
+  "chart_checks": 2401,
+  "learning": [
+    {
+      "seed": 16,
+      "model": "attention",
+      "test": "same",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.0003364985568623524,
+      "by_class": [
+        124,
+        128,
+        138,
+        114,
+        134,
+        124,
+        127,
+        135
+      ],
+      "class_totals": [
+        124,
+        128,
+        138,
+        114,
+        134,
+        124,
+        127,
+        135
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "attention",
+      "test": "long",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.000583403481869027,
+      "by_class": [
+        148,
+        147,
+        119,
+        102,
+        113,
+        117,
+        141,
+        137
+      ],
+      "class_totals": [
+        148,
+        147,
+        119,
+        102,
+        113,
+        117,
+        141,
+        137
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "attention",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.0006092066323617473,
+      "by_class": [
+        126,
+        139,
+        128,
+        129,
+        124,
+        114,
+        124,
+        140
+      ],
+      "class_totals": [
+        126,
+        139,
+        128,
+        129,
+        124,
+        114,
+        124,
+        140
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "attention",
+      "permutation_max_abs_logit_diff": 2.86102294921875e-06
+    },
+    {
+      "seed": 16,
+      "model": "deepsets",
+      "test": "same",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.021426372695714235,
+      "by_class": [
+        124,
+        128,
+        138,
+        114,
+        134,
+        124,
+        127,
+        135
+      ],
+      "class_totals": [
+        124,
+        128,
+        138,
+        114,
+        134,
+        124,
+        127,
+        135
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "deepsets",
+      "test": "long",
+      "n": 1024,
+      "correct": 1015,
+      "accuracy": 0.9912109375,
+      "cross_entropy": 0.1033361554145813,
+      "by_class": [
+        143,
+        147,
+        118,
+        99,
+        113,
+        117,
+        141,
+        137
+      ],
+      "class_totals": [
+        148,
+        147,
+        119,
+        102,
+        113,
+        117,
+        141,
+        137
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "deepsets",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 1016,
+      "accuracy": 0.9921875,
+      "cross_entropy": 0.09481871873140335,
+      "by_class": [
+        125,
+        139,
+        126,
+        124,
+        124,
+        114,
+        124,
+        140
+      ],
+      "class_totals": [
+        126,
+        139,
+        128,
+        129,
+        124,
+        114,
+        124,
+        140
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "deepsets",
+      "permutation_max_abs_logit_diff": 1.9073486328125e-06
+    },
+    {
+      "seed": 16,
+      "model": "source_no_feedback",
+      "test": "same",
+      "n": 1024,
+      "correct": 1016,
+      "accuracy": 0.9921875,
+      "cross_entropy": 0.03359456453472376,
+      "by_class": [
+        123,
+        127,
+        137,
+        114,
+        132,
+        122,
+        126,
+        135
+      ],
+      "class_totals": [
+        124,
+        128,
+        138,
+        114,
+        134,
+        124,
+        127,
+        135
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "source_no_feedback",
+      "test": "long",
+      "n": 1024,
+      "correct": 895,
+      "accuracy": 0.8740234375,
+      "cross_entropy": 0.3675588257610798,
+      "by_class": [
+        148,
+        127,
+        106,
+        87,
+        104,
+        103,
+        117,
+        103
+      ],
+      "class_totals": [
+        148,
+        147,
+        119,
+        102,
+        113,
+        117,
+        141,
+        137
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "source_no_feedback",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 927,
+      "accuracy": 0.9052734375,
+      "cross_entropy": 0.301987387239933,
+      "by_class": [
+        125,
+        131,
+        120,
+        113,
+        112,
+        102,
+        105,
+        119
+      ],
+      "class_totals": [
+        126,
+        139,
+        128,
+        129,
+        124,
+        114,
+        124,
+        140
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "source_no_feedback",
+      "permutation_max_abs_logit_diff": 9.5367431640625e-07
+    },
+    {
+      "seed": 16,
+      "model": "source_reciprocal",
+      "test": "same",
+      "n": 1024,
+      "correct": 1015,
+      "accuracy": 0.9912109375,
+      "cross_entropy": 0.04810434742830694,
+      "by_class": [
+        122,
+        126,
+        137,
+        114,
+        133,
+        123,
+        125,
+        135
+      ],
+      "class_totals": [
+        124,
+        128,
+        138,
+        114,
+        134,
+        124,
+        127,
+        135
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "source_reciprocal",
+      "test": "long",
+      "n": 1024,
+      "correct": 827,
+      "accuracy": 0.8076171875,
+      "cross_entropy": 0.5375615768134594,
+      "by_class": [
+        102,
+        102,
+        91,
+        91,
+        87,
+        99,
+        118,
+        137
+      ],
+      "class_totals": [
+        148,
+        147,
+        119,
+        102,
+        113,
+        117,
+        141,
+        137
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "source_reciprocal",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 854,
+      "accuracy": 0.833984375,
+      "cross_entropy": 0.47415365278720856,
+      "by_class": [
+        93,
+        106,
+        95,
+        119,
+        95,
+        99,
+        107,
+        140
+      ],
+      "class_totals": [
+        126,
+        139,
+        128,
+        129,
+        124,
+        114,
+        124,
+        140
+      ]
+    },
+    {
+      "seed": 16,
+      "model": "source_reciprocal",
+      "permutation_max_abs_logit_diff": 4.76837158203125e-07
+    },
+    {
+      "seed": 17,
+      "model": "attention",
+      "test": "same",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.00029965655267005786,
+      "by_class": [
+        131,
+        114,
+        133,
+        129,
+        137,
+        110,
+        139,
+        131
+      ],
+      "class_totals": [
+        131,
+        114,
+        133,
+        129,
+        137,
+        110,
+        139,
+        131
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "attention",
+      "test": "long",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.0007571672431367915,
+      "by_class": [
+        120,
+        128,
+        130,
+        130,
+        123,
+        116,
+        135,
+        142
+      ],
+      "class_totals": [
+        120,
+        128,
+        130,
+        130,
+        123,
+        116,
+        135,
+        142
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "attention",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.0006084774067858234,
+      "by_class": [
+        130,
+        127,
+        118,
+        111,
+        123,
+        144,
+        157,
+        114
+      ],
+      "class_totals": [
+        130,
+        127,
+        118,
+        111,
+        123,
+        144,
+        157,
+        114
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "attention",
+      "permutation_max_abs_logit_diff": 3.814697265625e-06
+    },
+    {
+      "seed": 17,
+      "model": "deepsets",
+      "test": "same",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.02377210697159171,
+      "by_class": [
+        131,
+        114,
+        133,
+        129,
+        137,
+        110,
+        139,
+        131
+      ],
+      "class_totals": [
+        131,
+        114,
+        133,
+        129,
+        137,
+        110,
+        139,
+        131
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "deepsets",
+      "test": "long",
+      "n": 1024,
+      "correct": 985,
+      "accuracy": 0.9619140625,
+      "cross_entropy": 0.1699889237061143,
+      "by_class": [
+        112,
+        121,
+        126,
+        122,
+        123,
+        109,
+        135,
+        137
+      ],
+      "class_totals": [
+        120,
+        128,
+        130,
+        130,
+        123,
+        116,
+        135,
+        142
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "deepsets",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 970,
+      "accuracy": 0.947265625,
+      "cross_entropy": 0.17234505154192448,
+      "by_class": [
+        124,
+        116,
+        110,
+        102,
+        123,
+        130,
+        157,
+        108
+      ],
+      "class_totals": [
+        130,
+        127,
+        118,
+        111,
+        123,
+        144,
+        157,
+        114
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "deepsets",
+      "permutation_max_abs_logit_diff": 1.9073486328125e-06
+    },
+    {
+      "seed": 17,
+      "model": "source_no_feedback",
+      "test": "same",
+      "n": 1024,
+      "correct": 1014,
+      "accuracy": 0.990234375,
+      "cross_entropy": 0.05577161069959402,
+      "by_class": [
+        131,
+        113,
+        131,
+        127,
+        136,
+        110,
+        137,
+        129
+      ],
+      "class_totals": [
+        131,
+        114,
+        133,
+        129,
+        137,
+        110,
+        139,
+        131
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "source_no_feedback",
+      "test": "long",
+      "n": 1024,
+      "correct": 844,
+      "accuracy": 0.82421875,
+      "cross_entropy": 0.5303682684898376,
+      "by_class": [
+        112,
+        112,
+        118,
+        86,
+        115,
+        99,
+        103,
+        99
+      ],
+      "class_totals": [
+        120,
+        128,
+        130,
+        130,
+        123,
+        116,
+        135,
+        142
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "source_no_feedback",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 865,
+      "accuracy": 0.8447265625,
+      "cross_entropy": 0.49006209895014763,
+      "by_class": [
+        115,
+        112,
+        110,
+        83,
+        117,
+        131,
+        115,
+        82
+      ],
+      "class_totals": [
+        130,
+        127,
+        118,
+        111,
+        123,
+        144,
+        157,
+        114
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "source_no_feedback",
+      "permutation_max_abs_logit_diff": 1.9073486328125e-06
+    },
+    {
+      "seed": 17,
+      "model": "source_reciprocal",
+      "test": "same",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.010522119933739305,
+      "by_class": [
+        131,
+        114,
+        133,
+        129,
+        137,
+        110,
+        139,
+        131
+      ],
+      "class_totals": [
+        131,
+        114,
+        133,
+        129,
+        137,
+        110,
+        139,
+        131
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "source_reciprocal",
+      "test": "long",
+      "n": 1024,
+      "correct": 1011,
+      "accuracy": 0.9873046875,
+      "cross_entropy": 0.07555827219039202,
+      "by_class": [
+        113,
+        124,
+        130,
+        129,
+        123,
+        115,
+        135,
+        142
+      ],
+      "class_totals": [
+        120,
+        128,
+        130,
+        130,
+        123,
+        116,
+        135,
+        142
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "source_reciprocal",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 1016,
+      "accuracy": 0.9921875,
+      "cross_entropy": 0.06011921353638172,
+      "by_class": [
+        126,
+        127,
+        117,
+        111,
+        121,
+        144,
+        157,
+        113
+      ],
+      "class_totals": [
+        130,
+        127,
+        118,
+        111,
+        123,
+        144,
+        157,
+        114
+      ]
+    },
+    {
+      "seed": 17,
+      "model": "source_reciprocal",
+      "permutation_max_abs_logit_diff": 9.5367431640625e-07
+    },
+    {
+      "seed": 18,
+      "model": "attention",
+      "test": "same",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.0006362709536915645,
+      "by_class": [
+        132,
+        122,
+        134,
+        124,
+        117,
+        128,
+        143,
+        124
+      ],
+      "class_totals": [
+        132,
+        122,
+        134,
+        124,
+        117,
+        128,
+        143,
+        124
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "attention",
+      "test": "long",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.004497157962759957,
+      "by_class": [
+        123,
+        134,
+        121,
+        137,
+        129,
+        119,
+        121,
+        140
+      ],
+      "class_totals": [
+        123,
+        134,
+        121,
+        137,
+        129,
+        119,
+        121,
+        140
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "attention",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.0039889086910989136,
+      "by_class": [
+        136,
+        131,
+        120,
+        127,
+        121,
+        136,
+        127,
+        126
+      ],
+      "class_totals": [
+        136,
+        131,
+        120,
+        127,
+        121,
+        136,
+        127,
+        126
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "attention",
+      "permutation_max_abs_logit_diff": 1.9073486328125e-06
+    },
+    {
+      "seed": 18,
+      "model": "deepsets",
+      "test": "same",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.007208462979178876,
+      "by_class": [
+        132,
+        122,
+        134,
+        124,
+        117,
+        128,
+        143,
+        124
+      ],
+      "class_totals": [
+        132,
+        122,
+        134,
+        124,
+        117,
+        128,
+        143,
+        124
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "deepsets",
+      "test": "long",
+      "n": 1024,
+      "correct": 1015,
+      "accuracy": 0.9912109375,
+      "cross_entropy": 0.04989937134087086,
+      "by_class": [
+        123,
+        134,
+        121,
+        137,
+        129,
+        119,
+        121,
+        131
+      ],
+      "class_totals": [
+        123,
+        134,
+        121,
+        137,
+        129,
+        119,
+        121,
+        140
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "deepsets",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 1010,
+      "accuracy": 0.986328125,
+      "cross_entropy": 0.055868362076580524,
+      "by_class": [
+        136,
+        131,
+        120,
+        127,
+        121,
+        135,
+        127,
+        113
+      ],
+      "class_totals": [
+        136,
+        131,
+        120,
+        127,
+        121,
+        136,
+        127,
+        126
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "deepsets",
+      "permutation_max_abs_logit_diff": 1.9073486328125e-06
+    },
+    {
+      "seed": 18,
+      "model": "source_no_feedback",
+      "test": "same",
+      "n": 1024,
+      "correct": 1008,
+      "accuracy": 0.984375,
+      "cross_entropy": 0.06567700346931815,
+      "by_class": [
+        131,
+        122,
+        128,
+        124,
+        117,
+        128,
+        135,
+        123
+      ],
+      "class_totals": [
+        132,
+        122,
+        134,
+        124,
+        117,
+        128,
+        143,
+        124
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "source_no_feedback",
+      "test": "long",
+      "n": 1024,
+      "correct": 851,
+      "accuracy": 0.8310546875,
+      "cross_entropy": 0.4505228027701378,
+      "by_class": [
+        107,
+        128,
+        102,
+        114,
+        101,
+        115,
+        85,
+        99
+      ],
+      "class_totals": [
+        123,
+        134,
+        121,
+        137,
+        129,
+        119,
+        121,
+        140
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "source_no_feedback",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 818,
+      "accuracy": 0.798828125,
+      "cross_entropy": 0.527567446231842,
+      "by_class": [
+        118,
+        128,
+        88,
+        113,
+        90,
+        123,
+        81,
+        77
+      ],
+      "class_totals": [
+        136,
+        131,
+        120,
+        127,
+        121,
+        136,
+        127,
+        126
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "source_no_feedback",
+      "permutation_max_abs_logit_diff": 1.6689300537109375e-06
+    },
+    {
+      "seed": 18,
+      "model": "source_reciprocal",
+      "test": "same",
+      "n": 1024,
+      "correct": 1024,
+      "accuracy": 1.0,
+      "cross_entropy": 0.015207970165647566,
+      "by_class": [
+        132,
+        122,
+        134,
+        124,
+        117,
+        128,
+        143,
+        124
+      ],
+      "class_totals": [
+        132,
+        122,
+        134,
+        124,
+        117,
+        128,
+        143,
+        124
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "source_reciprocal",
+      "test": "long",
+      "n": 1024,
+      "correct": 1020,
+      "accuracy": 0.99609375,
+      "cross_entropy": 0.08187720272690058,
+      "by_class": [
+        121,
+        134,
+        121,
+        137,
+        128,
+        118,
+        121,
+        140
+      ],
+      "class_totals": [
+        123,
+        134,
+        121,
+        137,
+        129,
+        119,
+        121,
+        140
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "source_reciprocal",
+      "test": "new_ids_long",
+      "n": 1024,
+      "correct": 1016,
+      "accuracy": 0.9921875,
+      "cross_entropy": 0.08828312437981367,
+      "by_class": [
+        132,
+        131,
+        120,
+        127,
+        120,
+        134,
+        126,
+        126
+      ],
+      "class_totals": [
+        136,
+        131,
+        120,
+        127,
+        121,
+        136,
+        127,
+        126
+      ]
+    },
+    {
+      "seed": 18,
+      "model": "source_reciprocal",
+      "permutation_max_abs_logit_diff": 9.5367431640625e-07
+    }
+  ]
+}

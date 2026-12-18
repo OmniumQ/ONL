@@ -1,0 +1,14 @@
+ONL Unified + Holistic — 9 December 2026
+
+TR: İki LaTeX dosyası bağımsızdır. UTF-8, pdfLaTeX, A4.
+ZIP'i açın, ONL_Unified_Holistic klasörünü çalışma dizini yapın.
+  pdflatex -interaction=nonstopmode -halt-on-error ONL_Unified_Holistic_TR.tex
+  pdflatex -interaction=nonstopmode -halt-on-error ONL_Unified_Holistic_TR.tex
+  pdflatex -interaction=nonstopmode -halt-on-error ONL_Unified_Holistic_EN.tex
+  pdflatex -interaction=nonstopmode -halt-on-error ONL_Unified_Holistic_EN.tex
+Overleaf: ZIP yükleyin, Main document olarak istediğiniz .tex dosyasını seçin, Compiler pdfLaTeX.
+Görseller mevcutsa özgün OMNL/OONL PNG dosyaları kullanılır. Tek başına .tex dosyası yüklenirse TikZ eşdeğer çizimleri otomatik oluşturulur. ONL ve standart sayı doğrusu aynı sade gösterim dilinde TikZ ile çizilmiştir. Harici font, shell escape, BibTeX veya Python derleme için gerekmez. Standart TeX Live paketleri gerekir (lmodern, geometry, amsmath, booktabs, tabularx, graphicx, xcolor, tikz, caption, microtype, hyperref, fancyhdr).
+
+EN: Both source files are independent UTF-8 pdfLaTeX documents. Extract the ZIP, run the commands above in the source directory (twice per language), or upload the ZIP to Overleaf and select the desired main document and pdfLaTeX compiler. The original OMNL/OONL PNG files are used when present; standalone TeX sources automatically draw TikZ fallbacks. No external fonts, shell escape, BibTeX or Python are needed for compiling.
+
+Data: 28 original 9x9 CSV matrices, all_results.csv, summary.json, original calculation code and selected archived source records. Calculation code is supplied for provenance, not executed during document compilation. No new research experiment was run. The manuscript is a perspective and methodological continuation, not a new proof or physical validation. The 8 Dec UCM model is not the completed dynamic R02 integration. The article deliberately has no section/subsection headings; only figure/table captions and numbered source records.

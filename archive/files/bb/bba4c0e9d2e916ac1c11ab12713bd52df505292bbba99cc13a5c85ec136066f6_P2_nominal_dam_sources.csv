@@ -1,0 +1,21 @@
+dam,country,user_capacity_km3,nominal_mass_kg,nominal_weight_N,actual_volume_km3,local_load_Pa,status
+Kariba,Zambiya/Zimbabve,180.6,180600000000000.0,1771080990000000.0,,,user_input_not_individually_verified
+Bratsk,Rusya,169.0,169000000000000.0,1657323850000000.0,,,user_input_not_individually_verified
+Akosombo,Gana,150.0,150000000000000.0,1470997500000000.0,,,user_input_not_individually_verified
+Daniel-Johnson,Kanada,141.8,141800000000000.0,1390582970000000.0,,,user_input_not_individually_verified
+Guri,Venezuela,135.0,135000000000000.0,1323897750000000.0,,,user_input_not_individually_verified
+Asvan Yüksek,Mısır/Sudan,132.0,132000000000000.0,1294477800000000.0,,,user_input_not_individually_verified
+GERD,Etiyopya,79.0,79000000000000.0,774725350000000.0,,,official_discrepancy
+W. A. C. Bennett,Kanada,74.3,74300000000000.0,728634095000000.0,,,user_input_not_individually_verified
+Krasnoyarsk,Rusya,73.3,73300000000000.0,718827445000000.0,,,user_input_not_individually_verified
+Zeya,Rusya,68.4,68400000000000.01,670774860000000.0,,,user_input_not_individually_verified
+Atatürk,Türkiye,48.7,48700000000000.0,477583855000000.0,,,user_input_not_individually_verified
+Üç Boğaz,Çin,39.3,39300000000000.0,385401345000000.0,,,user_input_not_individually_verified
+Keban,Türkiye,31.0,31000000000000.0,304006150000000.0,,,user_input_not_individually_verified
+Longtan,Çin,29.9,29900000000000.0,293218835000000.0,,,user_input_not_individually_verified
+Danjiangkou,Çin,29.0,29000000000000.0,284392850000000.0,,,user_input_not_individually_verified
+Longyangxia,Çin,27.6,27600000000000.0,270663539999999.97,,,user_input_not_individually_verified
+Nuozhadu,Çin,23.7,23700000000000.0,232417605000000.0,,,user_input_not_individually_verified
+Xin’anjiang,Çin,21.6,21600000000000.0,211823640000000.0,,,user_input_not_individually_verified
+Ilısu,Türkiye,10.4,10400000000000.0,101989160000000.0,,,official_discrepancy
+Karakaya,Türkiye,9.6,9600000000000.0,94143840000000.0,,,user_input_not_individually_verified

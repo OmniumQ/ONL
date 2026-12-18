@@ -1,0 +1,6 @@
+{'quadrature': 24, 'mode': 'none', 'Fe': np.float64(0.5536121170798419), 'tail_mass': np.float64(0.06345103486110704)}
+{'quadrature': 24, 'mode': 'adaptive', 'Fe': np.float64(0.6783623651345773), 'tail_mass': np.float64(0.06345103486110704)}
+{'quadrature': 24, 'mode': 'stationary', 'Fe': np.float64(0.657729315971621), 'tail_mass': np.float64(0.06345103486110704)}
+{'quadrature': 48, 'mode': 'none', 'Fe': np.float64(0.5536121171084485), 'tail_mass': np.float64(0.06345103486110704)}
+{'quadrature': 48, 'mode': 'adaptive', 'Fe': np.float64(0.6783625784513724), 'tail_mass': np.float64(0.06345103486110704)}
+{'quadrature': 48, 'mode': 'stationary', 'Fe': np.float64(0.6577292673500701), 'tail_mass': np.float64(0.06345103486110704)}

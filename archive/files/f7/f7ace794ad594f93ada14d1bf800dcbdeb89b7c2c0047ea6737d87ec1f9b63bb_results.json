@@ -1,0 +1,337 @@
+{
+  "symbolic_cubic_mean": "3*a/4",
+  "phase_mod_mean_x": -0.5220232474146604,
+  "asymmetric_source_radius_minmax": [
+    0.6,
+    1.4
+  ],
+  "asymmetric_angular_rate_over_omega_minmax": [
+    0.39353866866736825,
+    1.7955529960642242
+  ],
+  "phase_mod_rate_over_omega_minmax": [
+    -0.3,
+    2.3
+  ],
+  "rows": [
+    {
+      "case": "uniform_linear",
+      "cycles": 1,
+      "omega": 6.283185307179586,
+      "mean_x": 0.0,
+      "mean_y": 0.0,
+      "excitation": 3.860304265552933e-05,
+      "entanglement_infidelity": 0.001562590081409607,
+      "avg_limit_infidelity": 0.0,
+      "operator_error_vs_average": 0.039537336540745274,
+      "unitarity_drift": 3.611214439611442e-15
+    },
+    {
+      "case": "uniform_linear",
+      "cycles": 10,
+      "omega": 62.83185307179586,
+      "mean_x": 0.0,
+      "mean_y": 0.0,
+      "excitation": 4.0086049589755295e-09,
+      "entanglement_infidelity": 1.5829346663373775e-05,
+      "avg_limit_infidelity": 0.0,
+      "operator_error_vs_average": 0.003978619019952045,
+      "unitarity_drift": 2.2204460510491e-15
+    },
+    {
+      "case": "uniform_linear",
+      "cycles": 100,
+      "omega": 628.3185307179587,
+      "mean_x": 0.0,
+      "mean_y": 0.0,
+      "excitation": 4.010133850969981e-13,
+      "entanglement_infidelity": 1.5831414057882973e-07,
+      "avg_limit_infidelity": 0.0,
+      "operator_error_vs_average": 0.00039788710313948104,
+      "unitarity_drift": 1.7430855057249638e-14
+    },
+    {
+      "case": "uniform_linear",
+      "cycles": 1000,
+      "omega": 6283.185307179586,
+      "mean_x": 0.0,
+      "mean_y": 0.0,
+      "excitation": 4.0101329330924044e-17,
+      "entanglement_infidelity": 1.583143473458679e-09,
+      "avg_limit_infidelity": 0.0,
+      "operator_error_vs_average": 3.978873551756392e-05,
+      "unitarity_drift": 8.666910371934445e-14
+    },
+    {
+      "case": "uniform_linear",
+      "cycles": 10000,
+      "omega": 62831.853071795864,
+      "mean_x": 0.0,
+      "mean_y": 0.0,
+      "excitation": 3.99065147194375e-21,
+      "entanglement_infidelity": 1.58314349354616e-11,
+      "avg_limit_infidelity": 0.0,
+      "operator_error_vs_average": 3.978873576229878e-06,
+      "unitarity_drift": 9.671769545492054e-14
+    },
+    {
+      "case": "asymmetric_linear",
+      "cycles": 1,
+      "omega": 6.283185307179586,
+      "mean_x": 1.4745149545802857e-17,
+      "mean_y": 0.0,
+      "excitation": 3.121228444689513e-05,
+      "entanglement_infidelity": 0.001562195570481456,
+      "avg_limit_infidelity": 5.435485878202255e-35,
+      "operator_error_vs_average": 0.03953234323001702,
+      "unitarity_drift": 4.3184681330144825e-15
+    },
+    {
+      "case": "asymmetric_linear",
+      "cycles": 10,
+      "omega": 62.83185307179586,
+      "mean_x": 1.4745149545802857e-17,
+      "mean_y": 0.0,
+      "excitation": 3.2469118332794675e-09,
+      "entanglement_infidelity": 1.582930656854499e-05,
+      "avg_limit_infidelity": 5.435485878202255e-35,
+      "operator_error_vs_average": 0.0039786139811217435,
+      "unitarity_drift": 1.2282900652334527e-14
+    },
+    {
+      "case": "asymmetric_linear",
+      "cycles": 100,
+      "omega": 628.3185307179587,
+      "mean_x": 1.4745149545802857e-17,
+      "mean_y": 0.0,
+      "excitation": 3.2482078519734357e-13,
+      "entanglement_infidelity": 1.5831413656935555e-07,
+      "avg_limit_infidelity": 5.435485878202255e-35,
+      "operator_error_vs_average": 0.0003978870981009859,
+      "unitarity_drift": 1.39817592982948e-14
+    },
+    {
+      "case": "asymmetric_linear",
+      "cycles": 1000,
+      "omega": 6283.185307179586,
+      "mean_x": 1.4745149545802857e-17,
+      "mean_y": 0.0,
+      "excitation": 3.248230456233528e-17,
+      "entanglement_infidelity": 1.5831434731192296e-09,
+      "avg_limit_infidelity": 5.435485878202255e-35,
+      "operator_error_vs_average": 3.9788735513280834e-05,
+      "unitarity_drift": 8.553078704707686e-13
+    },
+    {
+      "case": "asymmetric_linear",
+      "cycles": 10000,
+      "omega": 62831.853071795864,
+      "mean_x": 1.4745149545802857e-17,
+      "mean_y": 0.0,
+      "excitation": 3.2774613678334025e-21,
+      "entanglement_infidelity": 1.5831434942075656e-11,
+      "avg_limit_infidelity": 5.435485878202255e-35,
+      "operator_error_vs_average": 3.978873577131226e-06,
+      "unitarity_drift": 6.3092595359748816e-12
+    },
+    {
+      "case": "asymmetric_cubic",
+      "cycles": 1,
+      "omega": 6.283185307179586,
+      "mean_x": 0.1499999999999998,
+      "mean_y": 7.067899292141149e-17,
+      "excitation": 0.007574633238198233,
+      "entanglement_infidelity": 0.011627674236957923,
+      "avg_limit_infidelity": 0.005614461031978842,
+      "operator_error_vs_average": 0.06487398346893704,
+      "unitarity_drift": 3.1401987055893795e-15
+    },
+    {
+      "case": "asymmetric_cubic",
+      "cycles": 10,
+      "omega": 62.83185307179586,
+      "mean_x": 0.1499999999999998,
+      "mean_y": 7.067899292141149e-17,
+      "excitation": 0.005633360480969556,
+      "entanglement_infidelity": 0.005676246958618351,
+      "avg_limit_infidelity": 0.005614461031978842,
+      "operator_error_vs_average": 0.006550062259442613,
+      "unitarity_drift": 7.112331431381269e-16
+    },
+    {
+      "case": "asymmetric_cubic",
+      "cycles": 100,
+      "omega": 628.3185307179587,
+      "mean_x": 0.1499999999999998,
+      "mean_y": 7.067899292141149e-17,
+      "excitation": 0.005614649946939978,
+      "entanglement_infidelity": 0.005615079062001154,
+      "avg_limit_infidelity": 0.005614461031978842,
+      "operator_error_vs_average": 0.0006550700316195356,
+      "unitarity_drift": 2.4253067079223493e-14
+    },
+    {
+      "case": "asymmetric_cubic",
+      "cycles": 1000,
+      "omega": 6283.185307179586,
+      "mean_x": 0.1499999999999998,
+      "mean_y": 7.067899292141149e-17,
+      "excitation": 0.005614462921099226,
+      "entanglement_infidelity": 0.005614467212274882,
+      "avg_limit_infidelity": 0.005614461031978842,
+      "operator_error_vs_average": 6.550706697923377e-05,
+      "unitarity_drift": 1.1029924705840746e-13
+    },
+    {
+      "case": "asymmetric_cubic",
+      "cycles": 10000,
+      "omega": 62831.853071795864,
+      "mean_x": 0.1499999999999998,
+      "mean_y": 7.067899292141149e-17,
+      "excitation": 0.005614461050908706,
+      "entanglement_infidelity": 0.005614461093820467,
+      "avg_limit_infidelity": 0.005614461031978842,
+      "operator_error_vs_average": 6.5507067618885275e-06,
+      "unitarity_drift": 1.0934884971873743e-11
+    },
+    {
+      "case": "phase_mod_linear",
+      "cycles": 1,
+      "omega": 6.283185307179586,
+      "mean_x": -0.5220232474146604,
+      "mean_y": -3.533949646070574e-17,
+      "excitation": 0.06440280391682537,
+      "entanglement_infidelity": 0.06705441445011676,
+      "avg_limit_infidelity": 0.06659395365606055,
+      "operator_error_vs_average": 0.05167198488227985,
+      "unitarity_drift": 6.9084112846039724e-15
+    },
+    {
+      "case": "phase_mod_linear",
+      "cycles": 10,
+      "omega": 62.83185307179586,
+      "mean_x": -0.5220232474146604,
+      "mean_y": -3.533949646070574e-17,
+      "excitation": 0.066571548911923,
+      "entanglement_infidelity": 0.06659859581379111,
+      "avg_limit_infidelity": 0.06659395365606055,
+      "operator_error_vs_average": 0.00520084535526949,
+      "unitarity_drift": 1.413084299961312e-15
+    },
+    {
+      "case": "phase_mod_linear",
+      "cycles": 100,
+      "omega": 628.3185307179587,
+      "mean_x": -0.5220232474146604,
+      "mean_y": -3.533949646070574e-17,
+      "excitation": 0.06659372955854621,
+      "entanglement_infidelity": 0.06659400008142186,
+      "avg_limit_infidelity": 0.06659395365606055,
+      "operator_error_vs_average": 0.0005201183180235567,
+      "unitarity_drift": 1.1662451711113868e-14
+    },
+    {
+      "case": "phase_mod_linear",
+      "cycles": 1000,
+      "omega": 6283.185307179586,
+      "mean_x": -0.5220232474146604,
+      "mean_y": -3.533949646070574e-17,
+      "excitation": 0.06659395141512214,
+      "entanglement_infidelity": 0.06659395412035629,
+      "avg_limit_infidelity": 0.06659395365606055,
+      "operator_error_vs_average": 5.2011865586260844e-05,
+      "unitarity_drift": 4.264449626008589e-13
+    },
+    {
+      "case": "phase_mod_linear",
+      "cycles": 10000,
+      "omega": 62831.853071795864,
+      "mean_x": -0.5220232474146604,
+      "mean_y": -3.533949646070574e-17,
+      "excitation": 0.06659395363392501,
+      "entanglement_infidelity": 0.06659395366097738,
+      "avg_limit_infidelity": 0.06659395365606055,
+      "operator_error_vs_average": 5.201186592395894e-06,
+      "unitarity_drift": 2.3391281337749295e-12
+    }
+  ],
+  "dfs_collective_residual_XYZ": [
+    3.1401849173675503e-16,
+    3.1401849173675503e-16,
+    0.0
+  ],
+  "dfs": [
+    {
+      "case": "uniform_linear",
+      "relative_mismatch": 0,
+      "logical_infidelity_including_leakage": 0,
+      "average_leakage": 0
+    },
+    {
+      "case": "uniform_linear",
+      "relative_mismatch": 0.01,
+      "logical_infidelity_including_leakage": 3.376854351699876e-12,
+      "average_leakage": 3.3767433293974136e-12
+    },
+    {
+      "case": "uniform_linear",
+      "relative_mismatch": 0.05,
+      "logical_infidelity_including_leakage": 8.443312715655793e-11,
+      "average_leakage": 8.443312715655793e-11
+    },
+    {
+      "case": "uniform_linear",
+      "relative_mismatch": 0.1,
+      "logical_infidelity_including_leakage": 3.377369495183302e-10,
+      "average_leakage": 3.3773683849602776e-10
+    },
+    {
+      "case": "asymmetric_cubic",
+      "relative_mismatch": 0,
+      "logical_infidelity_including_leakage": 4.440892098500626e-16,
+      "average_leakage": 3.3306690738754696e-16
+    },
+    {
+      "case": "asymmetric_cubic",
+      "relative_mismatch": 0.01,
+      "logical_infidelity_including_leakage": 3.000007714915043e-06,
+      "average_leakage": 3.000005464937061e-06
+    },
+    {
+      "case": "asymmetric_cubic",
+      "relative_mismatch": 0.05,
+      "logical_infidelity_including_leakage": 7.499749296102642e-05,
+      "average_leakage": 7.499608675232139e-05
+    },
+    {
+      "case": "asymmetric_cubic",
+      "relative_mismatch": 0.1,
+      "logical_infidelity_including_leakage": 0.0002999562261433164,
+      "average_leakage": 0.00029993372933478923
+    },
+    {
+      "case": "phase_mod_linear",
+      "relative_mismatch": 0,
+      "logical_infidelity_including_leakage": 0,
+      "average_leakage": 0
+    },
+    {
+      "case": "phase_mod_linear",
+      "relative_mismatch": 0.01,
+      "logical_infidelity_including_leakage": 3.633377824463491e-05,
+      "average_leakage": 3.633344820264117e-05
+    },
+    {
+      "case": "phase_mod_linear",
+      "relative_mismatch": 0.05,
+      "logical_infidelity_including_leakage": 0.0009079485108348662,
+      "average_leakage": 0.00090774232459645
+    },
+    {
+      "case": "phase_mod_linear",
+      "relative_mismatch": 0.1,
+      "logical_infidelity_including_leakage": 0.003626850065200693,
+      "average_leakage": 0.00362355557783256
+    }
+  ]
+}

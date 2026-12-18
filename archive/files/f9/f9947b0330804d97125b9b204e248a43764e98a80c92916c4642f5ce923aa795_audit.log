@@ -1,0 +1,187 @@
+{
+  "ordinary_scalar_reference_checks": 4128,
+  "models": {
+    "ONL": {
+      "scalar_same": 32470,
+      "scalar_different": 164522,
+      "transport_only_sensitive": 174822,
+      "geometry_sensitive": 1764,
+      "geometry_cases": 49152,
+      "upper_flip_internal": 36300,
+      "upper_flip_visible": 0,
+      "geometry_limit_checks": 49152,
+      "geometry_by_cutoff": {
+        "1": {
+          "different_from_limit": 882,
+          "total": 49152,
+          "uncertain_event_masks": 1428
+        },
+        "2": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 665
+        },
+        "4": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 175
+        },
+        "8": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 7
+        },
+        "16": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 0
+        },
+        "32": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 0
+        }
+      },
+      "geometry_margin_certified": 0,
+      "hidden_source_equality_cases": 36300
+    },
+    "OMNL": {
+      "scalar_same": 27047,
+      "scalar_different": 169945,
+      "transport_only_sensitive": 183303,
+      "geometry_sensitive": 13089,
+      "geometry_cases": 49152,
+      "upper_flip_internal": 38380,
+      "upper_flip_visible": 0,
+      "geometry_limit_checks": 49152,
+      "geometry_by_cutoff": {
+        "1": {
+          "different_from_limit": 7381,
+          "total": 49152,
+          "uncertain_event_masks": 1428
+        },
+        "2": {
+          "different_from_limit": 5574,
+          "total": 49152,
+          "uncertain_event_masks": 665
+        },
+        "4": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 175
+        },
+        "8": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 7
+        },
+        "16": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 0
+        },
+        "32": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 0
+        }
+      },
+      "geometry_margin_certified": 0,
+      "hidden_source_equality_cases": 38380
+    },
+    "OONL": {
+      "scalar_same": 27047,
+      "scalar_different": 169945,
+      "transport_only_sensitive": 183303,
+      "geometry_sensitive": 10072,
+      "geometry_cases": 49152,
+      "upper_flip_internal": 38380,
+      "upper_flip_visible": 0,
+      "geometry_limit_checks": 49152,
+      "geometry_by_cutoff": {
+        "1": {
+          "different_from_limit": 5384,
+          "total": 49152,
+          "uncertain_event_masks": 1428
+        },
+        "2": {
+          "different_from_limit": 3586,
+          "total": 49152,
+          "uncertain_event_masks": 665
+        },
+        "4": {
+          "different_from_limit": 1606,
+          "total": 49152,
+          "uncertain_event_masks": 175
+        },
+        "8": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 7
+        },
+        "16": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 0
+        },
+        "32": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 0
+        }
+      },
+      "geometry_margin_certified": 0,
+      "hidden_source_equality_cases": 38380
+    },
+    "ONNL+": {
+      "scalar_same": 27053,
+      "scalar_different": 169939,
+      "transport_only_sensitive": 183293,
+      "geometry_sensitive": 10096,
+      "geometry_cases": 49152,
+      "upper_flip_internal": 38346,
+      "upper_flip_visible": 0,
+      "geometry_limit_checks": 49152,
+      "geometry_by_cutoff": {
+        "1": {
+          "different_from_limit": 3536,
+          "total": 49152,
+          "uncertain_event_masks": 1428
+        },
+        "2": {
+          "different_from_limit": 1424,
+          "total": 49152,
+          "uncertain_event_masks": 665
+        },
+        "4": {
+          "different_from_limit": 1606,
+          "total": 49152,
+          "uncertain_event_masks": 175
+        },
+        "8": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 7
+        },
+        "16": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 0
+        },
+        "32": {
+          "different_from_limit": 0,
+          "total": 49152,
+          "uncertain_event_masks": 0
+        }
+      },
+      "geometry_margin_certified": 0,
+      "hidden_source_equality_cases": 38346
+    }
+  },
+  "OMNL_OONL_internal_comparison": {
+    "total": 196992,
+    "different_internal": 182631,
+    "different_visible": 0
+  },
+  "notes": "Geometric filter is a candidate extra readout on intersections in all four models; continuum formula and uniform tail valid for all angles, numerical set checks only sampled event nodes. Transport-only ablation retains latent activation. Upper flip changes initial upper coordinate in all models, not just OMNL."
+}

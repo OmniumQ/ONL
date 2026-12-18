@@ -1,0 +1,29 @@
+heldout classifier agreement (full-policy states) 0.9902777777777778
+                             Fe  candidates  switches
+profile      strategy                                
+alternating  adaptive  0.729126      1080.0       1.0
+             pattern   0.729126       190.5       1.0
+focused      adaptive  0.696806      1080.0       1.0
+             pattern   0.696806       183.0       1.0
+grouped      adaptive  0.611820      1080.0       1.0
+             pattern   0.611820       183.0       1.0
+mixed        adaptive  0.711757      1080.0       1.0
+             pattern   0.711757       183.0       1.0
+uncorrelated adaptive  0.480139      1080.0       0.0
+             pattern   0.480139       180.0       0.0
+uniform      adaptive  0.770455      1080.0       1.0
+             pattern   0.766428       180.0       0.0
+|--- f5 <= 1.50
+|   |--- f2 <= 0.19
+|   |   |--- f1 <= 0.05
+|   |   |   |--- class: ONL
+|   |   |--- f1 >  0.05
+|   |   |   |--- class: ONL
+|   |--- f2 >  0.19
+|   |   |--- f1 <= 0.48
+|   |   |   |--- class: ONL
+|   |   |--- f1 >  0.48
+|   |   |   |--- class: OONL-Q
+|--- f5 >  1.50
+|   |--- class: OONL-Q
+

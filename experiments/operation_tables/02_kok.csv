@@ -1,0 +1,9 @@
+İşlem,Klasik,ONL,OMNL,OONL,ONNL+
+sqrt(0),0,sqrt(ε),sqrt(2)*sqrt(ε),reel tanımsız; karmaşık dal ayrı,ε
+sqrt(1),1,sqrt(ε + 1),sqrt(2*ε + 1),sqrt(1 - ε),sqrt(ε^2 + 1)
+sqrt(4),2,sqrt(ε + 4),sqrt(2*ε + 4),sqrt(4 - ε),sqrt(ε^2 + 4)
+cbrt(0),0,ε^(1/3),2^(1/3)*ε^(1/3),-ε^(1/3),ε^(2/3)
+cbrt(8),2,(ε + 8)^(1/3),(2*ε + 8)^(1/3),(8 - ε)^(1/3),(ε^2 + 8)^(1/3)
+sqrt(-1),reel tanımsız; karmaşık dal ayrı,reel tanımsız; karmaşık dal ayrı,reel tanımsız; karmaşık dal ayrı,reel tanımsız; karmaşık dal ayrı,reel tanımsız; karmaşık dal ayrı
+"sqrt(0), karmaşık ana dal",0,sqrt(ε),sqrt(2)*sqrt(ε),I*sqrt(ε),ε
+"sqrt(-1), karmaşık ana dal",I,I*sqrt(1 - ε),I*sqrt(1 - 2*ε),I*sqrt(ε + 1),I*sqrt(1 - ε^2)

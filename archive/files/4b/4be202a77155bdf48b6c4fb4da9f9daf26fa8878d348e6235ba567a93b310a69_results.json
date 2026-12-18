@@ -1,0 +1,367 @@
+{
+  "models": {
+    "ONL": {
+      "counts": {
+        "checks": 74304,
+        "different": 30484,
+        "direction": 887,
+        "empty": 4374,
+        "empty_generated": 3320,
+        "feedback": 5732,
+        "nonmonotone": 4408,
+        "commutative": 18432
+      },
+      "dimensions": {
+        "1": {
+          "direction": 887,
+          "signature": "3efed859f7e8d8ff40c9551a7cced67feade171dca562168e56aac941f3174c7",
+          "active_pairs": [
+            13,
+            17,
+            19
+          ]
+        },
+        "2": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "3": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "4": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "5": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "8": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        }
+      },
+      "example": [
+        1,
+        1,
+        "union",
+        [],
+        [
+          -2,
+          0
+        ],
+        [
+          -2,
+          -1,
+          0,
+          2
+        ],
+        [
+          -2,
+          0,
+          2
+        ]
+      ]
+    },
+    "OMNL": {
+      "counts": {
+        "checks": 74304,
+        "different": 30484,
+        "direction": 887,
+        "empty": 4374,
+        "empty_generated": 3320,
+        "feedback": 5732,
+        "nonmonotone": 4408,
+        "commutative": 18432
+      },
+      "dimensions": {
+        "1": {
+          "direction": 887,
+          "signature": "3efed859f7e8d8ff40c9551a7cced67feade171dca562168e56aac941f3174c7",
+          "active_pairs": [
+            13,
+            17,
+            19
+          ]
+        },
+        "2": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "3": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "4": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "5": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "8": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        }
+      },
+      "example": [
+        1,
+        1,
+        "union",
+        [],
+        [
+          -2,
+          0
+        ],
+        [
+          -2,
+          -1,
+          0,
+          2
+        ],
+        [
+          -2,
+          0,
+          2
+        ]
+      ]
+    },
+    "OONL": {
+      "counts": {
+        "checks": 74304,
+        "different": 30484,
+        "direction": 887,
+        "empty": 4374,
+        "empty_generated": 3320,
+        "feedback": 5732,
+        "nonmonotone": 4408,
+        "commutative": 18432
+      },
+      "dimensions": {
+        "1": {
+          "direction": 887,
+          "signature": "3efed859f7e8d8ff40c9551a7cced67feade171dca562168e56aac941f3174c7",
+          "active_pairs": [
+            13,
+            17,
+            19
+          ]
+        },
+        "2": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "3": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "4": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "5": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "8": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        }
+      },
+      "example": [
+        1,
+        1,
+        "union",
+        [],
+        [
+          -2,
+          0
+        ],
+        [
+          -2,
+          -1,
+          0,
+          2
+        ],
+        [
+          -2,
+          0,
+          2
+        ]
+      ]
+    },
+    "ONNL+": {
+      "counts": {
+        "checks": 74304,
+        "different": 30809,
+        "direction": 1360,
+        "empty": 4374,
+        "empty_generated": 3326,
+        "feedback": 5696,
+        "nonmonotone": 4370,
+        "commutative": 18432
+      },
+      "dimensions": {
+        "1": {
+          "direction": 1360,
+          "signature": "ec1b8685a1cb2b02487bb97e516d88cbeff8d2bbc31f3f73bb3ce7ebe4a2f4f0",
+          "active_pairs": [
+            13,
+            19,
+            19
+          ]
+        },
+        "2": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "3": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "4": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "5": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        },
+        "8": {
+          "direction": 0,
+          "signature": "d519085e509baa96a408331115621ce0be2386f95e7bb61087f33a3ac6e9ad8d",
+          "active_pairs": [
+            13,
+            13,
+            19
+          ]
+        }
+      },
+      "example": [
+        1,
+        1,
+        "union",
+        [],
+        [
+          -2,
+          0
+        ],
+        [
+          -2,
+          -1,
+          0,
+          2
+        ],
+        [
+          -2,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "null": {
+    "true": 1,
+    "false": 15,
+    "unknown": 15,
+    "inconsistent": 1
+  },
+  "limitations": "Finite quadrature, candidate weights, projected signed zero, no independent upper-state evolution or infinite geometry proof."
+}

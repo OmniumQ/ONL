@@ -1,0 +1,132 @@
+# BÜTÜNSEL KAYNAK TEORİSİ (UST) — MASTER-17
+## Kaynak denetimi, birleşik etkin eylem, C/Q–Omnium dinamiği, kütle–hız, harmonikler, 17 ve GR+QFT
+**Tarih:** 23 Kasım 2026  
+**Statü:** Araştırma modeli / kanonik anayasa yerine geçmez / deneysel olarak doğrulanmamıştır.  
+**Hesap programı:** `ust_master17_calculations.py`; sayısal sonuçlar `ust_master17_numeric_results.json`.
+
+### Kaynak kapsamı
+Doğrudan incelenen `/mnt/data` kaynakları: `ust.txt`; `Yapıştırılan metin.txt`, `Yapıştırılan metin(1).txt`, `Yapıştırılan metin(2).txt`, `Yapıştırılan metin(3).txt`, `Yapıştırılan metin(4).txt`, `Yapıştırılan metin(5).txt`, `Yapıştırılan metin(6).txt`, `Yapıştırılan metin(7).txt`, `Yapıştırılan metin (2).txt`; `UST_Constitution_v1_tex.pdf`, `UST_Core_Mathematics_tex.pdf`, `UST_1_40T_Aciklamalar.pdf`, `UST_Eng_Smmry.pdf`, `UST_Theorem_Table.pdf`, `UST_T29_T32_v2.pdf`, `UNIFIED SOURCE THEORY (UST).pdf`. Aralarında erken dönem taslakları ve birbirinden farklı formüller vardır. Kapsamdaki sayılar bağımsız gözlemsel veri olarak kabul edilmemiştir.
+
+**Kurucu önkabuller:** 17 postulatı; Omnium (Element Zero) kurucu geometrik altyapısı; ontolojik kaynak `U∞`; ONL'nin `−0, Ω0, +0` ayrımı; C ve Q kanalları; `S=0` bilgi korunumu hedefi; koşula bağlı lineer/nonlineer dinamik; sınırsız ve döngüsel kozmoloji. Bunlar matematiksel ispata veya gözlemsel kanıta eşit değildir.
+
+## I. Değişmez kaynak formüllerinin sayısal denetimi
+`ust.txt` temel sabitleriyle:
+
+\[
+\begin{aligned}
+N_{geo}&=(3-\sqrt3)/2=0.6339745962155614,\\
+N_b&=N_{geo}-\alpha/17=0.6335453401820732,\\
+C_{cb}&=1-N_b=0.3664546598179268,\\
+N_m&=0.63353522,\quad RA=N_b-N_m=1.01201820732477\times10^{-5},\\
+T_{Om}&=e^{-2\pi N_bC_{cb}}=0.2325291346755397,\\
+\kappa_1&=\pi N_b=1.99034138643205,\\
+\kappa_2&=2\pi N_b=3.98068277286410,\\
+V_b&=(1+N_b)/(2-N_b)=1.19546252665254,\\
+\phi_g&=(1+\sqrt5)/2=1.61803398874989.
+\end{aligned}
+\]
+
+Erken dönem kodunda `RA` yorumu `9.38e−6` ve `N_b` yorumu `0.63354460` doğru hesapla uyuşmuyor. `\kappa_2/\kappa_1=2` tam özdeşliktir; `V_b` ve `\phi_g` aynı oran değildir. `1/T_{Om}=4.30053636674541` periyot veya döngü sayısı olarak tek başına yorumlanamaz.
+
+Eski karanlık enerji önerisi `N_b+Ω_DM/(φ_g π)` **Ω_DM=0.2717** girdisiyle `0.6869958836672` üretir; bağımsız, parametresiz tahmin değildir. Bir diğer aday `N_b²/(1−α/17)=0.4015520667138`; buna `(1+C_cb²/2)` çarpanı eklendiğinde `0.4285140830115` olur, **0.6857 değil**. Kodda kullanılan `ΩΛ+ΩDM+Ωb=0.6857+0.2717+0.0486=1.0060`: aynı kozmolojik modelin normalize bütçesi sayılamaz.
+
+Eski `Λ_UST = Λ_Planck (N_b²)^(2/(1+α))` bağıntısı `6.2513e68 m^−2` üretir, kodun karşılaştırma girdisi `1.10e−52 m^−2` ile oranı `5.6830e120`'dir. Bu öneri kozmolojik sabit çözümü değildir.
+
+## II. ONL'nin matematiği, kaynak sayısı ve üç sektör
+Başlangıç nesneleri:
+\[X_{ONL}=\mathbb R^-\sqcup\{-0,\Omega_0,+0\}\sqcup\mathbb R^+.\]
+Semboller ayrık etiketli nesnelerdir. Bağlantılı topolojik temsil gerekiyorsa `−0—Ω0` ve `Ω0—+0` sonlu geçiş aralıkları eklenir; bu *genişletilmiş* ONL'dir ve kaynak kümenin kendisi değildir. Standard bir metrik, bağlantılılık ve yönlü limitler bu genişletmede tanımlanabilir. İki kolun merkezi birleştirilmesi tek başına dallanmış manifold yapısı üretmez.
+
+`\mathcal H_{ONL}^{(3)}=\operatorname{span}\{|C\rangle,|\Omega\rangle,|Q\rangle\}\cong \mathbb C^3` **indirgenmiş model**. Tam fonksiyon uzayı `L²(\widetilde X_{ONL})` olabilir; üç dalga paketi `\varphi_j` için `P_3=\sum_j|\varphi_j\rangle\langle\varphi_j|`. `P_3` genelde bire bir değildir: tam ONL'nin tüm durumlarını üç kompleks sayıya indirgerken bilgi kaybolabilir.
+
+Kaynak sayısının koşullu yer değiştirmesi için `y=x-r` ve `\dot y=\dot x-\dot r`, daha genel `\dot x=F(x,r,\mathcal C,t)`, `\dot r=G(x,r,\mathcal C,t)`. `F,G` lineer ya da nonlineer olabilir. Yerel referans `r` ile ontolojik `\Omega_0` bir sayı-eşitliği değildir.
+
+## III. Tek etkin eylem ve 17 boyut
+17 boyutlu geometri için **aday** `M_{17}=M_4\times K_{13}`, kompakt iç uzay `K_{13}`. Ayrı sonlu iç uzay `\mathcal H_F=\mathbb C^{16}\oplus\mathbb C`: bu iki 17'nin özdeşliği kanıtlanmış değil. Önemli teknik nokta: 17 boyutlu uzay-zamanda irreducible kompleks Dirac spinoru **256 bileşenlidir**, `16+1` değildir. 16+1 yapısı iç *tat/rol* alanı veya başka bir lif ayrışması olarak tanımlanmalıdır.
+
+4 boyuta indirgenmiş, test edilebilir düşük enerjili eylem adayı (doğal birimler):
+\[
+\begin{aligned}
+S_4=\int d^4x\sqrt{-g}\{&\tfrac12M_P^2F(\phi_O)R+\alpha_R R^2
+-\tfrac12(\nabla\phi_O)^2-V_O(\phi_O)
+-\tfrac14 Z(\phi_O)F_{\mu\nu}F^{\mu\nu}\\
+&+\bar\psi_Q(i\!\not\!D-m_Q(\phi_O))\psi_Q
++\bar\psi_C(i\!\not\!D-m_C(\phi_O))\psi_C
+-\mu(\phi_O)(\bar\psi_C\psi_Q+\bar\psi_Q\psi_C)\\
+&-(D_\mu\Xi)^\dagger D^\mu\Xi
+-\Xi^\dagger\mathcal M_\Xi^2(n,\phi_O)\Xi
+-\frac12\chi(\phi_O)\sum_i\lambda_i|\Xi_i|^4\}.
+\end{aligned}
+\]
+Burada `\Xi=(\Xi_C,\Xi_\Omega,\Xi_Q)` üç sektörlü **bosonik mertebe alanıdır**, `\psi_C,\psi_Q` ise ayrı fermiyonik parçacık alanlarıdır; bunların aynı fiziksel serbestlikleri iki kez saymadığı modelin bir kabulüdür. Fermiyonlar farklı ayar yükleri taşırsa karışım terimi doğrudan ayar değişmez değildir; ek uygun yüklü aracı alan gerekir. Sağlıklı kinetik bölge için `F>0`, `Z>0`, nonlineer potansiyelin aşağıdan sınırlı olması gerekir. R² katkısı EFT kapsamında tutulur, tam UV teori değildir.
+
+Omnium alanının lineer–nonlineer koşulu için örnek: `\chi(\phi_O)=\phi_O^2/(\phi_O^2+\phi_*^2)`. `\phi_O\to0` lineer rejim; `|\phi_O|\gg\phi_*` nonlineer rejim. `\phi_O` fiziksel Omnium alanı, `\phi_g=1.618…` altın oranıdır; özdeş değildir.
+
+Metriğe varyasyon (R² ifadesi için `H_{\mu\nu}^{R²}=2RR_{\mu\nu}-\frac12g_{\mu\nu}R²+2(g_{\mu\nu}\Box-\nabla_\mu\nabla_\nu)R`):
+\[
+M_P^2[F G_{\mu\nu}+(g_{\mu\nu}\Box-\nabla_\mu\nabla_\nu)F]
++2\alpha_R H_{\mu\nu}^{R²}=T_{\mu\nu}^{(\phi,\Xi,\psi,F)}.
+\]
+Konfigürasyon `M_4\times K_{13}` ve iç alanlar sabitse `M_P²=M_*^{15}V_{13}F(\phi_0)`. `M_*`, `V_{13}` ve `F(\phi_0)` verilmeden bu öngörü değildir; kompaktlaştırma bağıntısıdır.
+
+Kuantum alanlarını bir ilmekte entegre etme adımı: `\Gamma_{eff}=S_{cl}+(i/2)\operatorname{Tr}\ln\Delta_B-i\operatorname{Tr}\ln\Delta_F+\cdots`; ayar/ghost katkıları ve renormalizasyon şartları eklenmelidir. Bu GR + QFT'nin **düşük enerjili etkin birleşmesidir**; all-loop finite, UV complete olduğunu göstermez. Genel göreliliğin EFT yaklaşımı zaten bilinen bir yöntemdir; UST'nin özgün öngörüsü katsayılar ve kanal davranışları olacaktır.
+
+## IV. Üç kanal Hamiltonyeni ve iki vitesin mantığı
+`a=N_b`, `b=C_cb`, `M=\begin{pmatrix}0&a&0\\a&0&b\\0&b&0\end{pmatrix}`. `H_\Omega=\hbar\omega_0 M` modelinde özdeğerler `0,±\hbar\omega_0\nu`, `\nu=\sqrt{a²+b²}=0.7318939238501`. Norm korunumu kesin; C–Q maksimum transfer olasılığı `(2ab/(a²+b²))²=0.7513863887116`. `T_Om=0.232529` doğrudan Hamiltonyen matris elemanı değildir.
+
+**İki vitesin orijinal tanımı:** `H_1=\hbar\omega_0\kappa_1 M`, `H_2=\hbar\omega_0\kappa_2 M`. Tam olarak `H_2=2H_1`, dolayısıyla `[H_1,H_2]=0`. Vites geçişi yalnızca faz/zaman ölçeklemesidir. Etkin farklı dinamik oluşturmak için `D=diag(-1,0,+1)` detuning operatörü eklenebilir: `H_j=\hbar\omega_0[\kappa_j M+\delta_jD]`, `\delta_1=0`, `\delta_2=\kappa_2 RA`. Bu **yeni** örnekte komütatör Frobenius normu (\(\hbar\omega_0\) biriminde) `8.29920722e−5` olur. Böylece rejimler fiziksel olarak farklı hale gelebilir. Enerji korunumunu test etmek için vites anahtarlama işlemini yapan kontrol alanı da toplam sisteme katılmalıdır.
+
+Alternatif harmonik model: `K=\begin{pmatrix}\kappa_1²&T_Om\kappa_1\kappa_2\\ T_Om\kappa_1\kappa_2&\kappa_2²\end{pmatrix}`. Normal mod frekansları `1.918962468, 4.015579313` (seçilen boyutsuz zaman ölçeğinde), oran `2.092578349` olur. Pozitif simetrik mekanik kuplaj bu iki frekans arasındaki oranı 2'nin altına **indiremez**. Dolayısıyla altın oran `\phi_g=1.618` bu modelden otomatik çıkmaz; yeni detuning/nonlineer rezonans veya ayrı transfer kuralı gerekir.
+
+## V. Kütle ve ışık hızına bağlı değişim
+Özel görelilikte durgun kütle (invariant mass) `m_0` hızla değişmez. Hareketli gözlemcinin enerji/momentum ölçümleri:
+\[
+\gamma(v)=\frac1{\sqrt{1-v²/c²}},\quad E=\gamma m_0c²,\quad p=\gamma m_0v,\quad E²=p²c²+m_0²c^4.
+\]
+İki C/Q fermiyonik alanı Omnium arayüzüyle karışabiliyorsa, **yeni model adayı** durgun kütle matrisi:
+\[
+\mathcal M(\phi_O)=\begin{pmatrix}m_Q(\phi_O)&\mu(\phi_O)\\\mu(\phi_O)&m_C(\phi_O)\end{pmatrix},\quad
+m_\pm=\tfrac{m_Q+m_C}{2}\pm\sqrt{\tfrac{(m_Q-m_C)^2}{4}+\mu^2}.
+\]
+`\tan2\theta=2\mu/(m_Q-m_C)`. Yalnızca sayısal örnek olarak `m_Q=m_0`, `m_C=N_bm_0`, `\mu=m_0T_Om/17` alınırsa `m_-/m_0=0.6330355014`, `m_+/m_0=1.0005098388`, karışım açısı `2.13464681°`. Bu seçim doğanın değerlerini **tahmin etmiyor**; kanal kütle-karışımının hesaplanabilir olmasını gösteriyor. Bir kütle özdurumu `m_±` ile `v` hızında hareket ediyorsa `E_±(v)=\gamma(v)m_±c²`; hız kütleyi değil enerjiyi artırır. Omnium alanının uzay-zamansal değişiminde gerçek durgun-kütle değişimi `\dot m_±=\partial_{\phi_O}m_±\dot\phi_O` üzerinden olur ve bağımsız bir fiziksel etkileşim gerektirir.
+
+Elektron için (`m_ec²=0.51099895 MeV`) hız örnekleri:
+
+| v/c | gamma | Enerji (MeV) | Kinetik enerji (MeV) |
+|---:|---:|---:|---:|
+| 0 | 1 | 0.51099895 | 0 |
+| 0.5 | 1.15470054 | 0.59005076 | 0.07905181 |
+| 0.9 | 2.29415734 | 1.17231199 | 0.66131304 |
+| 0.99 | 7.08881205 | 3.62237551 | 3.11137656 |
+| 0.999 | 22.36627204 | 11.42914153 | 10.91814258 |
+
+`v\to c` için `E\to\infty` (m0>0). Omnium gridindeki iki harmonik/vites *frekansı*, yerel ışık hızını değiştirmemelidir. Eski `v_GW=c(1-T_Om²/2)=0.9729651008c` ifadesi GW170817/GRB170817A hız kısıtı (~10^-15) ile çelişir; hız farkı `0.0270348992c` olup kısıttan yaklaşık `9.01e12` kez büyüktür. Güvenli düşük-enerji `F(\phi)R+\alpha_RR²` modelinde temel spin-2 dalgaların ana yayılım hızı `c` seçilir; yeni sapmaların gözlemsel kontrolü ayrıca yapılmalıdır.
+
+## VI. `S=0` korunum, norm, Noether ve entropi
+Üç durumlu Hermisyen Hamiltonyende `\dot P_C+\dot P_\Omega+\dot P_Q=0` kesin. Alan eylemi ortak faza göre değişmezse `\nabla_\mu j^\mu=0` kesin. Kapalı üniter bir toplam sistemde `S_{vN}(\rho(t))=S_{vN}(\rho(0))` kesin. Bu üç denklem **aynı niceliği** korumaz. Özgün ontolojik `S=0` postulatını fiziksel özdeşlikle bağlamak için bilgi ölçüsü ve bölüşümü ayrıca tanımlanmalıdır.
+
+Karşıt faz jeneratörü `G_{Q-C}=P_Q-P_C`, mevcut Omnium Hamiltonyeniyle genel olarak **komütatif değildir**: `[H_\Omega,G_{Q-C}]\ne0`. Dolayısıyla `P_Q-P_C` Noether yükü gibi sabit değildir. Kanal alt sistemleri bağımsız tensor çarpımı `\mathcal H_C\otimes\mathcal H_\Omega\otimes\mathcal H_Q` çerçevesinde kurulursa `S(CQ)=S(C)+S(Q)-I(C:Q)` korelasyon özdeşliği kullanılabilir. Korelasyon bilgiyi temsil edebilir; ``negatif termodinamik entropi'' gerekmez.
+
+## VII. 17 spektral modeli ve renormalizasyon akışı
+Sonlu 17 boyutlu iç modelde: `D_F=\mu M\oplus0_{14}`; `\operatorname{Tr}e^{-tD_F²}=15+2e^{-t\mu²\nu²}`, `W_O(t)=e^{-t\mu²\nu²}/(15+2e^{-t\mu²\nu²})`, `W_O(0)=1/17`. Bu normalize **projektör ağırlığıdır**, standart Seeley–DeWitt `a_2` katsayısı değildir. Isı çekirdeği gerçek katsayıları seçilen Laplace-tipi operatörün geometrisine bağlıdır.
+
+Önceki RG önerisinin işaret ve ölçek denetimi:
+`\mu d\rho/d\mu=-\rho/17` ise IR'ye gidildiğinde `\rho\propto\mu^{-1/17}` **artar**, sönümlenmez. `\rho\propto\mu^4` varsayımında 17'lik oran sayısı `n=4\ln(\mu_{UV}/\mu_{IR})/\ln17`.
+- `\mu_UV=1.22×10^{19} GeV`, `\mu_IR=2.3×10^{-12} GeV` (gözlemsel karanlık enerji ölçeği): `n=99.88104816`.
+- `\mu_IR=2.13×10^{-42} GeV` (Hubble ölçeği): `n=197.51483925`.
+- `17^{-100}=9.0179508127×10^{-124}` aritmetik olarak doğrudur. Ancak `n≈100` değeri **gözlenen vakum enerjisinin dördüncü kökü** kullanıldığında çıkıyor; bu gözlemi açıklayan bağımsız bir tahmin değil. Hubble ölçeği kullanıldığında yaklaşık 198 çıkar.
+
+## VIII. CMB / karanlık enerji / döngüsel çözüm
+Önceki metindeki `\Omega_\Lambda(a)=\Omega_{\Lambda,0}[1-N_be^{-a/r_O}]` ifadesi boyutsuz `a` ile uzunluk birimli `r_O`'yu karıştırır ve `a\to0` limitinde `\Omega_{\Lambda,0}(1-N_b)` verir; **sıfıra gitmez**. `a=1` noktasında da `\Omega_{\Lambda,0}`'a eşit değildir. Yerine gözlemle doğrudan sınanabilir **fenomenolojik** CPL karanlık enerji modeli kullanılabilir: `w(a)=w_0+w_a(1-a)`, `\rho_{de}(a)/\rho_{de,0}=a^{-3(1+w_0+w_a)}e^{3w_a(a-1)}`. Güncel gözlemlerde w0,wa bağımsız uyum parametreleridir; UST'nin n,phi,T_Om değerlerinden türetilmiş öngörüler **henüz değildir**.
+
+Döngüsel arka plan için daha önce verilmiş `H²=(8πG/3)\rho(1-\rho/\rho_c)` etkin ansatzı ve `\rho=A/a³-\rho_\Lambda` için `a³(t)=u_{min}+(u_{max}-u_{min})\sin²(\Omega t)` çözümü matematiksel olarak doğrudur. Ancak bu denklem **MASTER-17 eyleminden türetilmedi**. Ufuk integrali `\chi(t)=c\int_{-\infty}^t dt'/a(t')` ve `0<a_{min}\le a(t)\le a_{max}<\infty` varsayımı altında `\chi=\infty`; evrenin geçmişte sonsuz olması tek başına yeterli değildir.
+
+## IX. Kara delikler
+Kaynak metinlerdeki `f(r)=1-r_s/r[1-(N_b/17)e^{-r/r_O}]` modeli merkezde `1/r` ile ıraksar. `r_O=r_s/17` bağıntısını seçmek bunu düzeltmez. Önceden türetilen Gaussian kütle profili `m(r)=M[\operatorname{erf}(r/(2\ell_O))-(r/(\sqrt\pi\ell_O))e^{-r²/(4\ell_O²)}]` için merkez davranışı `f(r)=1-\gamma r²+O(r⁴)` ve sonlu Kretschmann eğriliği vardır. Bu fenomenolojik düzenli kara delik modelidir; Omnium eyleminden elde edilmiş ve bilgi paradoksunu çözmüş model değildir.
+
+## X. Sonuç / ispat durumu
+- **Kanıtlanan/hesaplanan:** Kaynak parametreleri, iki vitesin tam 2:1 oranı, Hamiltonyen norm korunumu, belirli nonlineer modelde norm ve sabit parametreli enerji korunumu, 3-sektör geçiş olasılıkları, 17 iç operatör spektrumu ve ısı izi, RG ölçek denetimi, Lorentz kütle–enerji tablosu, örnek iki-sektör kütle matrisi özdeğerleri, belirli statik metrikte sonlu merkez, belirli döngüsel ansatzda ufuk hesabı.
+- **Yeni ama henüz deneysel olmayan modeller:** Omnium skaler geometrik kuplajı, C/Q Dirac karışımı, iki gear detuning, nonlineer kanal alanları, kompakt 17D geometri ve 4D EFT, spectral flavor operator, fenomenolojik kozmoloji.
+- **Çözülmeyen temel fizik:** Tek ilkeden `N_b, T_Om, phi, RA, kütle spektrumu, 17D iç geometri, \rho_\Lambda, kozmik sıçrama` katsayılarının bağımsız türetilmesi; Standard Model parçacık/kuvvet içerikleri; anomali iptali; tüm ilmeklerde UV üniterliği; gözlemsel CMB/madde/karanlık enerji/karadelik bilgisinin aynı parametrelerle uyumu.
+
+**Kesin hüküm:** UST'nin kurucu kabulleriyle uyumlu hesaplanabilir bir **GR+QFT düşük-enerji etkin birleşme adayı** yazılmıştır. Bunun evrensel, UV-tamamlanmış, deneysel olarak doğrulanmış kuantum kütleçekim çözümü olduğu henüz matematiksel olarak iddia edilemez.

@@ -1,0 +1,13 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+ONL AİLESİ — TEKNİK ARAŞTIRMA DOSYALARI
+
+Bu paket, daha önce gönderilen makalenin kapsamını açıklamak için hazırlanmıştır. Klasik matematikle gerçekleştirilen örnekler, önerilen kaynak ontolojisi ve henüz kurulmamış genel ONL cebiri ayrı tutulur. Belgeler yeni deney değil, mevcut kayıtların Türkçe derlemesidir.
+
+Okuma sırası: 01 ontoloji, 02 Kaynak Sayı, 03 kümeler, 04 mantık, 05 operatörler, 06 kurucu maddeler, 07 geometri, 08 model ailesi, 09 hesaplama, 10 araştırma durumu.
+
+06 numaralı belge A01–A40'ın arşivde bulunan madde bazlı izlenebilirlik özetini içerir. A41–A80 için yalnız doğrulanabilen grup kapsamları ve konuşma kararları, A81–A88 için öneri statüsü aktarılmıştır. Tam özgün numaralı metin bulunamadığından eksik maddeler oluşturulmamıştır. Bu paket tam aksiyom arşivi değildir.
+
+Kaynak dosyaların adları ilgili belgelerin sonunda verilmiştir. Tarihsel raporlardaki AÇIK ifadeleri güncel durum değildir. 15 Aralık son kapanış kararı geçerlidir. Aktif deney yoktur.

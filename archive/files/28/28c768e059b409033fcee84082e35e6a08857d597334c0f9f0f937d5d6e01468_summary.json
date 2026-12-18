@@ -1,0 +1,8 @@
+{
+  "degree_tests": 24,
+  "tt_tests": 27,
+  "a_priori_examples": 15,
+  "balanced_cuts": 62484,
+  "graph_svd_checks": 6,
+  "elapsed_s": 7.863500065000153
+}

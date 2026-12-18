@@ -1,0 +1,17 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+ONL — ARAŞTIRMA DURUMU VE BİLİMSEL SINIRLAR
+
+Güncel durum: Deney 20 kapalı; UST ve diğer deneyler kapalı. SET R07, LOGIC R01–R05 ve operatör R05 tarihsel sonuçları korunur. Yeni çalışma başlatılmamıştır.
+
+Mevcut olanlar: kaynak ontolojisi önerisi; klasik matematikle ifade edilebilen sonlu ve bazı sonsuz matematiksel adaylar; standart küme/ilişki yasaları, residüasyon, sınırlı dilde karar yöntemi, iz kodlama; 32 aday operatör. Sonlu testlerde olumlu ve olumsuz sonuçlar kaydedilmiştir.
+
+Açık olanlar: özgün genel ONL cebiri, tüm kurucu maddelerin ortak tutarlılığı ve bağımsızlığı, dinamik ve sonsuz boyutlu birleşik gerçekleştirim, genel kaynak seçimi ve sonlanma, koşula bağlı üyelik/eşitlik, modeller arası kayıpsız dönüşüm, bağımsız karşılaştırmalı performans, fiziksel gerçekleştirilebilirlik.
+
+Eleştirilere ilişkin açıklama: klasik yöntemlerle benzerlikler beklenir; bunlar kendiliğinden özgünlük veya tam eşdeğerlik ispatı değildir. Atıf eksikliği bağımsız araştırmacı statüsüyle ortadan kalkmaz. Sayısal testler ispat değildir. Fiziksel terimler kullanıldığında bağlantı ayrıca gerekçelendirilmelidir. Bilimsel sınırlamaların açıkça belirtilmesi araştırmanın statüsünü gösterir.
+
+Amaç bir teorinin kabulünü peşinen sağlamak değil, açık araştırma, eleştiri, karşılaştırma ve ortak geliştirmedir. Finansal matematikte gerçek bir problemin karşılaştırmalı incelenmesi ayrı araştırma önerisidir; mevcut paket yeni finansal sonuç içermez.
+
+Kaynaklar: 12 Aralık Source_Number_TR.pdf; 15 Aralık Deney 20 SET R01/R02/R05/R07, LOGIC R01–R05 raporları; 15 Aralık kapanış kararları. A01–A88 tam özgün liste eksikliği 06 belgesinde belirtilmiştir.

@@ -1,0 +1,22 @@
+{
+  "ONL": {
+    "hausdorff_pairs": 11907,
+    "triangle_checks": 750141,
+    "changed_from_condition0": 6178
+  },
+  "OMNL": {
+    "hausdorff_pairs": 11907,
+    "triangle_checks": 750141,
+    "changed_from_condition0": 6712
+  },
+  "OONL": {
+    "hausdorff_pairs": 11907,
+    "triangle_checks": 750141,
+    "changed_from_condition0": 7346
+  },
+  "ONNL+": {
+    "hausdorff_pairs": 11907,
+    "triangle_checks": 750141,
+    "changed_from_condition0": 7324
+  }
+}

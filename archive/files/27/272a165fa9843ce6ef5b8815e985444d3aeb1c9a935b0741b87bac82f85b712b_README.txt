@@ -1,0 +1,4 @@
+TR/EN: PDF, LaTeX, references.bib, figures, BUILD.txt.
+LaTeX: XeLaTeX twice, with DejaVu Serif and standard packages. Bibliography is embedded in the .tex and separately exported as BibTeX.
+Her ana başlık yeni sayfada başlar; üst/alt bilgi ve sayfa numarası yoktur.
+Internal archive references are identified by title; full historical archive and raw experiment outputs are not included. No new experiment was run.

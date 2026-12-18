@@ -1,0 +1,556 @@
+{
+  "root": "Ω₀",
+  "labels": [
+    "−2",
+    "−1",
+    "−0",
+    "Ω₀",
+    "+0",
+    "+1",
+    "+2"
+  ],
+  "event_nodes": 672,
+  "latent_nodes": 24,
+  "active_nodes": 168,
+  "models": {
+    "ONL": {
+      "operations": {
+        "union": {
+          "total": 49152,
+          "same": 8492,
+          "different": 40660,
+          "direction_sensitive": 40660,
+          "source_cardinality_diff": 49150
+        },
+        "intersection": {
+          "total": 49152,
+          "same": 5758,
+          "different": 43394,
+          "direction_sensitive": 43394,
+          "source_cardinality_diff": 36300
+        },
+        "difference": {
+          "total": 49152,
+          "same": 4480,
+          "different": 44672,
+          "direction_sensitive": 44672,
+          "source_cardinality_diff": 46876
+        },
+        "xor": {
+          "total": 49152,
+          "same": 2640,
+          "different": 46512,
+          "direction_sensitive": 46512,
+          "source_cardinality_diff": 48768
+        },
+        "complement": {
+          "total": 384,
+          "same": 48,
+          "different": 336,
+          "direction_sensitive": 336,
+          "source_cardinality_diff": 381
+        }
+      },
+      "stats": {
+        "empty_intersections": 6561,
+        "empty_generated": 2749,
+        "both_empty_generated": 1,
+        "commutativity_checks": 49152,
+        "feedback_changed": 23818,
+        "feedback_hidden_only": 3550,
+        "monotone_violations": 83221,
+        "equal_projection_distinct_state": 3550,
+        "membership_changed": 113318,
+        "zero_label_distinct": 3,
+        "scalar_shadow_collisions": 4746,
+        "latent_nonempty": 49152
+      },
+      "examples": {
+        "empty_activation": {
+          "condition": 2,
+          "labels": [
+            "−0"
+          ]
+        }
+      }
+    },
+    "OMNL": {
+      "operations": {
+        "union": {
+          "total": 49152,
+          "same": 6563,
+          "different": 42589,
+          "direction_sensitive": 42589,
+          "source_cardinality_diff": 49150
+        },
+        "intersection": {
+          "total": 49152,
+          "same": 3565,
+          "different": 45587,
+          "direction_sensitive": 45587,
+          "source_cardinality_diff": 36424
+        },
+        "difference": {
+          "total": 49152,
+          "same": 2279,
+          "different": 46873,
+          "direction_sensitive": 46873,
+          "source_cardinality_diff": 46876
+        },
+        "xor": {
+          "total": 49152,
+          "same": 768,
+          "different": 48384,
+          "direction_sensitive": 48384,
+          "source_cardinality_diff": 48768
+        },
+        "complement": {
+          "total": 384,
+          "same": 6,
+          "different": 378,
+          "direction_sensitive": 378,
+          "source_cardinality_diff": 381
+        }
+      },
+      "stats": {
+        "empty_intersections": 6561,
+        "empty_generated": 3325,
+        "both_empty_generated": 1,
+        "commutativity_checks": 49152,
+        "feedback_changed": 14963,
+        "feedback_hidden_only": 15684,
+        "monotone_violations": 76574,
+        "equal_projection_distinct_state": 15684,
+        "membership_changed": 134016,
+        "zero_label_distinct": 3,
+        "scalar_shadow_collisions": 3343,
+        "latent_nonempty": 49152
+      },
+      "examples": {
+        "empty_activation": {
+          "condition": 2,
+          "labels": [
+            "−0",
+            "+0"
+          ]
+        }
+      }
+    },
+    "OONL": {
+      "operations": {
+        "union": {
+          "total": 49152,
+          "same": 6563,
+          "different": 42589,
+          "direction_sensitive": 42589,
+          "source_cardinality_diff": 49150
+        },
+        "intersection": {
+          "total": 49152,
+          "same": 3565,
+          "different": 45587,
+          "direction_sensitive": 45587,
+          "source_cardinality_diff": 36424
+        },
+        "difference": {
+          "total": 49152,
+          "same": 2279,
+          "different": 46873,
+          "direction_sensitive": 46873,
+          "source_cardinality_diff": 46876
+        },
+        "xor": {
+          "total": 49152,
+          "same": 768,
+          "different": 48384,
+          "direction_sensitive": 48384,
+          "source_cardinality_diff": 48768
+        },
+        "complement": {
+          "total": 384,
+          "same": 6,
+          "different": 378,
+          "direction_sensitive": 378,
+          "source_cardinality_diff": 381
+        }
+      },
+      "stats": {
+        "empty_intersections": 6561,
+        "empty_generated": 3325,
+        "both_empty_generated": 1,
+        "commutativity_checks": 49152,
+        "feedback_changed": 14963,
+        "feedback_hidden_only": 15684,
+        "monotone_violations": 76574,
+        "equal_projection_distinct_state": 15684,
+        "membership_changed": 134016,
+        "zero_label_distinct": 3,
+        "scalar_shadow_collisions": 3343,
+        "latent_nonempty": 49152
+      },
+      "examples": {
+        "empty_activation": {
+          "condition": 2,
+          "labels": [
+            "−0",
+            "+0"
+          ]
+        }
+      }
+    },
+    "ONNL+": {
+      "operations": {
+        "union": {
+          "total": 49152,
+          "same": 6563,
+          "different": 42589,
+          "direction_sensitive": 42589,
+          "source_cardinality_diff": 49150
+        },
+        "intersection": {
+          "total": 49152,
+          "same": 3589,
+          "different": 45563,
+          "direction_sensitive": 45563,
+          "source_cardinality_diff": 36464
+        },
+        "difference": {
+          "total": 49152,
+          "same": 2279,
+          "different": 46873,
+          "direction_sensitive": 46873,
+          "source_cardinality_diff": 46876
+        },
+        "xor": {
+          "total": 49152,
+          "same": 768,
+          "different": 48384,
+          "direction_sensitive": 48384,
+          "source_cardinality_diff": 48768
+        },
+        "complement": {
+          "total": 384,
+          "same": 6,
+          "different": 378,
+          "direction_sensitive": 378,
+          "source_cardinality_diff": 381
+        }
+      },
+      "stats": {
+        "empty_intersections": 6561,
+        "empty_generated": 3303,
+        "both_empty_generated": 1,
+        "commutativity_checks": 49152,
+        "feedback_changed": 14711,
+        "feedback_hidden_only": 15964,
+        "monotone_violations": 77151,
+        "equal_projection_distinct_state": 15964,
+        "membership_changed": 133816,
+        "zero_label_distinct": 3,
+        "scalar_shadow_collisions": 3337,
+        "latent_nonempty": 49152
+      },
+      "examples": {
+        "empty_activation": {
+          "condition": 2,
+          "labels": [
+            "−0",
+            "+0"
+          ]
+        }
+      }
+    }
+  },
+  "pairwise": {
+    "ONL vs OMNL": 163514,
+    "ONL vs OONL": 163514,
+    "ONL vs ONNL+": 163398,
+    "OMNL vs OONL": 0,
+    "OMNL vs ONNL+": 420,
+    "OONL vs ONNL+": 420
+  },
+  "independent_label_classical_checks": 65664,
+  "null": {
+    "TRUE": 1,
+    "FALSE": 15,
+    "UNKNOWN": 15,
+    "inconsistent": 1
+  },
+  "geometry": [
+    {
+      "dimension": 1,
+      "min_eigenvalue": 2.0,
+      "max_eigenvalue": 2.0
+    },
+    {
+      "dimension": 2,
+      "min_eigenvalue": 0.9999999999999999,
+      "max_eigenvalue": 2.0
+    },
+    {
+      "dimension": 3,
+      "min_eigenvalue": 0.9999999999999996,
+      "max_eigenvalue": 1.9999999999999996
+    },
+    {
+      "dimension": 4,
+      "min_eigenvalue": 0.9999999999999996,
+      "max_eigenvalue": 1.9999999999999987
+    },
+    {
+      "dimension": 5,
+      "min_eigenvalue": 0.9999999999999998,
+      "max_eigenvalue": 1.9999999999999987
+    },
+    {
+      "dimension": 8,
+      "min_eigenvalue": 0.9999999999999989,
+      "max_eigenvalue": 1.9999999999999996
+    },
+    {
+      "dimension": 16,
+      "min_eigenvalue": 0.9999999999999987,
+      "max_eigenvalue": 2.000000000000001
+    },
+    {
+      "dimension": 32,
+      "min_eigenvalue": 0.999999999999998,
+      "max_eigenvalue": 1.9999999999999996
+    }
+  ],
+  "continuous_kernel": [
+    {
+      "d": 1,
+      "kernel_error": 0.5,
+      "kernel_bound": 0.5,
+      "vector_tail_norm": 0.7071067811865476
+    },
+    {
+      "d": 2,
+      "kernel_error": 0.25,
+      "kernel_bound": 0.25,
+      "vector_tail_norm": 0.5
+    },
+    {
+      "d": 3,
+      "kernel_error": 0.125,
+      "kernel_bound": 0.125,
+      "vector_tail_norm": 0.3535533905932738
+    },
+    {
+      "d": 4,
+      "kernel_error": 0.0625,
+      "kernel_bound": 0.0625,
+      "vector_tail_norm": 0.25
+    },
+    {
+      "d": 5,
+      "kernel_error": 0.03125,
+      "kernel_bound": 0.03125,
+      "vector_tail_norm": 0.1767766952966369
+    },
+    {
+      "d": 8,
+      "kernel_error": 0.00390625,
+      "kernel_bound": 0.00390625,
+      "vector_tail_norm": 0.0625
+    },
+    {
+      "d": 16,
+      "kernel_error": 1.52587890625e-05,
+      "kernel_bound": 1.52587890625e-05,
+      "vector_tail_norm": 0.00390625
+    },
+    {
+      "d": 32,
+      "kernel_error": 2.3283064365386963e-10,
+      "kernel_bound": 2.3283064365386963e-10,
+      "vector_tail_norm": 1.52587890625e-05
+    }
+  ],
+  "prefix_checks": 8190,
+  "limitations": "Candidate reversible finite transport and explicit reservoir, not uniquely derived from ontology. Continuous Hilbert kernel is analytic companion, not fully coupled to finite set engine; no universal infinite-dimensional set convergence. Classical label operations are independent; scalar projection is noninjective.",
+  "audit": {
+    "ordinary_scalar_reference_checks": 4128,
+    "models": {
+      "ONL": {
+        "scalar_same": 32470,
+        "scalar_different": 164522,
+        "transport_only_sensitive": 174822,
+        "geometry_sensitive": 1764,
+        "geometry_cases": 49152,
+        "upper_flip_internal": 36300,
+        "upper_flip_visible": 0,
+        "geometry_limit_checks": 49152,
+        "geometry_by_cutoff": {
+          "1": {
+            "different_from_limit": 882,
+            "total": 49152,
+            "uncertain_event_masks": 1428
+          },
+          "2": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 665
+          },
+          "4": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 175
+          },
+          "8": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 7
+          },
+          "16": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 0
+          },
+          "32": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 0
+          }
+        },
+        "hidden_source_equality_cases": 36300
+      },
+      "OMNL": {
+        "scalar_same": 27047,
+        "scalar_different": 169945,
+        "transport_only_sensitive": 183303,
+        "geometry_sensitive": 13089,
+        "geometry_cases": 49152,
+        "upper_flip_internal": 38380,
+        "upper_flip_visible": 0,
+        "geometry_limit_checks": 49152,
+        "geometry_by_cutoff": {
+          "1": {
+            "different_from_limit": 7381,
+            "total": 49152,
+            "uncertain_event_masks": 1428
+          },
+          "2": {
+            "different_from_limit": 5574,
+            "total": 49152,
+            "uncertain_event_masks": 665
+          },
+          "4": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 175
+          },
+          "8": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 7
+          },
+          "16": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 0
+          },
+          "32": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 0
+          }
+        },
+        "hidden_source_equality_cases": 38380
+      },
+      "OONL": {
+        "scalar_same": 27047,
+        "scalar_different": 169945,
+        "transport_only_sensitive": 183303,
+        "geometry_sensitive": 10072,
+        "geometry_cases": 49152,
+        "upper_flip_internal": 38380,
+        "upper_flip_visible": 0,
+        "geometry_limit_checks": 49152,
+        "geometry_by_cutoff": {
+          "1": {
+            "different_from_limit": 5384,
+            "total": 49152,
+            "uncertain_event_masks": 1428
+          },
+          "2": {
+            "different_from_limit": 3586,
+            "total": 49152,
+            "uncertain_event_masks": 665
+          },
+          "4": {
+            "different_from_limit": 1606,
+            "total": 49152,
+            "uncertain_event_masks": 175
+          },
+          "8": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 7
+          },
+          "16": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 0
+          },
+          "32": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 0
+          }
+        },
+        "hidden_source_equality_cases": 38380
+      },
+      "ONNL+": {
+        "scalar_same": 27053,
+        "scalar_different": 169939,
+        "transport_only_sensitive": 183293,
+        "geometry_sensitive": 10096,
+        "geometry_cases": 49152,
+        "upper_flip_internal": 38346,
+        "upper_flip_visible": 0,
+        "geometry_limit_checks": 49152,
+        "geometry_by_cutoff": {
+          "1": {
+            "different_from_limit": 3536,
+            "total": 49152,
+            "uncertain_event_masks": 1428
+          },
+          "2": {
+            "different_from_limit": 1424,
+            "total": 49152,
+            "uncertain_event_masks": 665
+          },
+          "4": {
+            "different_from_limit": 1606,
+            "total": 49152,
+            "uncertain_event_masks": 175
+          },
+          "8": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 7
+          },
+          "16": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 0
+          },
+          "32": {
+            "different_from_limit": 0,
+            "total": 49152,
+            "uncertain_event_masks": 0
+          }
+        },
+        "hidden_source_equality_cases": 38346
+      }
+    },
+    "OMNL_OONL_internal_comparison": {
+      "total": 196992,
+      "different_internal": 182631,
+      "different_visible": 0
+    },
+    "notes": "Geometric filter is a candidate extra readout on intersections in all four models; continuum formula and uniform tail valid for all angles, numerical set checks only sampled event nodes. Transport-only ablation retains latent activation. Upper flip changes initial upper coordinate in all models, not just OMNL."
+  }
+}

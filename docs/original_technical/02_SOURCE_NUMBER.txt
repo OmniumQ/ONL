@@ -1,0 +1,20 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+KAYNAK SAYI — SAYISAL TEMSİL VE TÜR AYRIMI
+
+Kaynak Sayı, tüm sayı ailelerini ve matematiksel durumları kapsaması hedeflenen soyut, dinamik ve sonsuz kaynak önerisidir. Tek skaler, standart sonsuzluk sembolü veya fiziksel 0. Element değildir. Tipli aile ile seçim işlemi ayrı tutulur. Her temsilin taşıyıcısı, işlem yasaları ve eşitlik ilişkisi belirlenmelidir. Seçim koşula bağlı olabilir; maliyet ve hesaplanabilirlik ayrıca ele alınır.
+
+Klasik sayı aileleri N ⊂ Z ⊂ Q ⊂ R ⊂ C uygun gömmelerle korunabilir. Matrisler, sonlu cisimler ve diğer cebirlerin kendi işlem koşulları vardır. Bu ailelerin tamamını tek bir skaler olarak değerlendirmek gerekmez.
+
+Arşiv gösterimleri:
+0_K : skaler sıfır.
+0_A : cebirsel toplamsal birim.
+0_Ω[χ;Ψ] : koşul ve durum içeren kaynak sıfırı gösterimi.
+Ω₀ : ortak kaynak merkezi.
+πχ(N)=0_K iken N≠0_A olabilir. Örneğin dual sayı cebirinde E²=0, E≠0_A ve π(E)=0. Bu örnek E'nin terslenebilirliğini göstermez. Gerçek aritmetik sıfıra bölme tanımlanmış değildir.
+
+Tarihsel ONL gösterimi: R⁻ ∪ {−0, Ω₀, +0} ∪ R⁺. Bu, etiketli kavramsal gösterimdir; klasik reel sayılarda −0=+0=0. Kaynak durumları bu eşitlikten kendiliğinden türemez. IEEE 754 işaretli sıfırla sembolik benzerlik matematiksel özdeşlik ispatı değildir.
+
+Kaynak: Source_Number_TR.pdf, §§5–8; ONL_MASTER_YENI_SOHBET_TALIMATI_2026-12-09.md.

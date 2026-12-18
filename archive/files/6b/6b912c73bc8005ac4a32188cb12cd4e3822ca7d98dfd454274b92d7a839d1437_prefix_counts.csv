@@ -1,0 +1,22 @@
+model,dimension,bits,finite_support_prefix,unrestricted_prefix,note
+ONL,1,2,4,4,finite prefix; both support policies
+ONL,2,4,16,16,finite prefix; both support policies
+ONL,3,6,64,64,finite prefix; both support policies
+ONL,4,8,256,256,finite prefix; both support policies
+ONL,5,10,1024,1024,finite prefix; both support policies
+ONL,8,16,65536,65536,finite prefix; both support policies
+ONL,16,32,4294967296,4294967296,finite prefix; both support policies
+OMNL,1,4,16,16,finite prefix; both support policies
+OMNL,2,8,256,256,finite prefix; both support policies
+OMNL,3,12,4096,4096,finite prefix; both support policies
+OMNL,4,16,65536,65536,finite prefix; both support policies
+OMNL,5,20,1048576,1048576,finite prefix; both support policies
+OMNL,8,32,4294967296,4294967296,finite prefix; both support policies
+OMNL,16,64,18446744073709551616,18446744073709551616,finite prefix; both support policies
+OONL,1,8,256,256,finite prefix; both support policies
+OONL,2,16,65536,65536,finite prefix; both support policies
+OONL,3,24,16777216,16777216,finite prefix; both support policies
+OONL,4,32,4294967296,4294967296,finite prefix; both support policies
+OONL,5,40,1099511627776,1099511627776,finite prefix; both support policies
+OONL,8,64,18446744073709551616,18446744073709551616,finite prefix; both support policies
+OONL,16,128,340282366920938463463374607431768211456,340282366920938463463374607431768211456,finite prefix; both support policies

@@ -1,0 +1,8 @@
+case,u,cycle,sector,phase_turns,wrapped_deg,unwrapped_deg
+negative boundary,-1/4,-1,7,31/32,1395/4,-45/4
+zero,0,0,0,0,0,0
+45 degrees,1,0,1,1/8,45,45
+315 degrees,7,0,7,7/8,315,315
+360 degrees,8,1,0,0,0,360
+405 degrees,9,1,1,1/8,45,405
+720 degrees,16,2,0,0,0,720

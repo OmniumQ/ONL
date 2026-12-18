@@ -1,0 +1,15 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+ONL AİLESİ — GEOMETRİ, YÖN VE ÖLÇEK
+
+Tek ortak kaynak korunur. Dış sayı işareti ile içsel yön ayrıdır. OONL'de her sayının pozitif ve negatif içsel yönleri bulunabilir. Küresel gösterim fiziksel nesne, iki zorunlu yarımküre veya sabit üç boyut iddiası değildir. Ortogonal ve ortogonal olmayan tüm açılar, değişken boyut, metrik ve topoloji araştırma kapsamındadır.
+
+R04 aday geometrik sorguları: ONL eksensel; OMNL üst yön; OONL açısal; ONNL+ açısal ve radyal. Bunlar ortak ontolojik alanları dışlayan kesin model sınırları değildir.
+
+Birim yönler u_a,u_b için k=u_a·u_b ortak ortogonal dönüşüm altında değişmez. r_a,r_b≥0 için d_r=|r_a−r_b|/max(r_a,r_b), her ikisi 0 ise aday değer 0. Ortak pozitif ölçek altında değişmez. Sıfır yarıçap kendiliğinden yön belirlemez; varsa içsel yön etiketi ayrı tutulur. Problem açısal tolerans α verirse k≥cos α; radyal tolerans ε verirse d_r≤ε. Aday eşikler ontolojiden tekil biçimde türemez.
+
+R04 arşivinde 60°/90° farklı toleransların aynı ontolojiyle bağdaşabildiği açıklanır. Açısal yakınlık genel olarak geçişli değildir (0°,60°,120° örneği). R01'de polar hiperbolik metrik dr²+(sinh(Kr)/K)²dθ² ayrıca örneklenmiştir; genel dinamikle birleştirilmemiştir.
+
+Kaynak: RAPOR_TR(20261215-175951).md; (20261215-202327).md; (20261215-202606).md; 9 Aralık ONL-MASTER.

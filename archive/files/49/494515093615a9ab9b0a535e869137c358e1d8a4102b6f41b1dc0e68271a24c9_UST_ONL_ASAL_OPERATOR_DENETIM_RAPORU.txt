@@ -1,0 +1,62 @@
+# UST–ONL–17 / Alpöge–Claude: Aritmetik operatör ve hata sınırları
+**Tarih:** 27 Kasım 2026. **Statü:** Matematiksel araştırma/karşı örnek; RH için yeni bir ispat yoktur.
+
+## 1. Kaynakların kapsamı ve ontoloji
+İncelenen birincil UST kaynağı `UST_Core_Mathematics_tex.pdf` (ONL: bölüm 2.2–2.8; Omnium Hamiltonyeni: bölüm 3.10), ayrıca `Yapıştırılan metin(20261124-135006).txt` ve `ust.txt`. UST'deki özel tanımlar: ONL=R^-∪{-0}∪{Ω0}∪{+0}∪R^+; Ω0 gerçek 0 değildir, özel arayüz elemanıdır;  Q16⊕O1 sonlu iç yapıdır.   sembolik olup Q ve C sektörlerinin matematiksel fonksiyon uzaylarına tam izomorfizmi henüz ispatlanmamıştır. Burada seçilen matematiksel temsiller özgün kaynakla uyumlu *aday* yapılardır.
+
+Dış kaynaklar:
+- Lean FRO/Mathlib ortak bildirisi (21 Kasım 2026), https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ . Lean doğrulamasının olumlu sonuçlarını bildiriyor.
+- Rubinstein, https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/ . İnsan tarafından okunabilir 265 sayfalık çalışma (M) eşitsizliğini ve 13 giriş varsayımını tümüyle klasik yöntemlerle henüz kanıtlamıyor; Lean çıktısından alıyor.
+- Rubinstein `zeta-paper_v2.pdf`, §I.5: (M) ve dört hata terimi.
+
+## 2. Tam aritmetik iz ve asal çarpma operatörleri
+\(\mathcal H_A=\ell^2(\mathbb N)\) üzerinde \(A|n\rangle=(\ln n)|n\rangle\). Tanım bölgesi \(D(A)=\{a:\sum_n(\ln n)^2|a_n|^2<\infty\}\); bu reel diyagonal operatör kendine eşleniktir.
+
+Her asal için \(V_p|n\rangle=|pn\rangle\), \(V_p^*V_p=I\). Dolayısıyla \([A,V_p]=(\ln p)V_p\) yoğun tanım bölgesinde.
+
+\(\mathrm{Tr}\,e^{-sA}=\sum_{n\ge1}n^{-s}=\zeta(s)\), \(\mathrm{Re}\,s>1\). Euler çarpımı ve logaritmik türev:
+\[-\zeta'(s)/\zeta(s)=\sum_{p,k\ge1}(\ln p)p^{-ks}=\sum_{n\ge1}\Lambda(n)n^{-s}.\]
+Bu kimlikler standart analitik sayılar teorisinden gelir. Mevcut UST ontolojisinden bağımsız olarak tüm asal sayılar önceden kullanılmıştır; UST'den asal dağılımı türetilmiş değildir.
+
+\(D_x=\sum_{n\le x}\Lambda(n)(x/n-1)|n\rangle\langle n|\) sonlu rütbeli, pozitif bir operatördür. \(G(x)=\mathrm{Tr}\,D_x-x\ln x+(1+\gamma)x\). Bu, Alpöge–Rubinstein'daki aritmetik hata fonksiyonunun operatör izidir fakat tek başına hiçbir yeni üst sınır vermez.
+
+Mellin/Laplace (\(\mathrm{Re}\,s>1\)):
+\[\int_1^\infty G(x)x^{-s-1}dx=-\frac{\zeta'(s)}{s(s-1)\zeta(s)}-\frac1{(s-1)^2}+\frac{1+\gamma}{s-1}.\]
+\(|G(x)|\ll_\epsilon x^{1/2+\epsilon}\) her \(\epsilon>0\) için **küresel** olarak ispatlanabilirse sağ yarı düzlemde sıfır bulunmadığı, fonksiyonel denklemle RH çıkar. Rubinstein'ın ispat planında bu sınır seçilmiş aralıklar aracılığıyla daha karmaşık biçimde çıkarılıyor. Bu geçişi varsayarak sonuç ilan etmek yanlış olur.
+
+## 3. ONL'nin sabit üniter geçişini asal kuvvetlere ekleyince karşı örnek
+Kaynak üç kanal Hamiltonyeni \(B_3=\begin{psmallmatrix}0&a&0\\a&0&b\\0&b&0\end{psmallmatrix}\), \(a=N_b=(3-\sqrt3)/2-\alpha/17\), \(b=1-a\). \(\lambda=\sqrt{a^2+b^2}\); \(U_3=e^{-i\tau B_3}\), \(\tau=\pi/\lambda\). \(B_{17}=B_3\oplus0_{14}\), \(U_{17}=U_3\oplus I_{14}\). Kanalları Q, O, C baz sırasına göre okuyunca:
+\[\langle C|U_3^k|Q\rangle=\frac{ab}{\lambda^2}[\cos(k\pi)-1].\]
+Tek k için \(-2ab/\lambda^2\approx-0.8668254661\), çift k için sıfırdır. Dolayısıyla asal-kat sayısını kanal geçişi adedi sayan modelin \(p^2\) katsayısı sıfır olur. Oysa von Mangoldt katsayısı \(\Lambda(p^2)=\ln p\ne0\).
+
+Özel sayısal örnek: \(p=2\); doğru iki katsayı da \(\ln2\approx0.69314718056\); çıplak UST kanal katsayıları \(k=1\) için \(-0.60083762788\), \(k=2\) için yaklaşık sıfır. \(k=1\) katsayısını sabitleyecek bir normalizasyon bile \(k=2\) sıfırını gidermez.
+
+**No-go leması:** Ortonormal Q,C ve üniter U için \(\langle C|U^k|Q\rangle=1\) hem k=1 hem k=2 olamaz. İlk eşitlik Cauchy–Schwarz doygunluğu yüzünden UQ=C zorlar; ikincisi UC=C zorlar; halbuki üniterlik \(\langle UQ,UC\rangle=\langle Q,C\rangle=0\) gerektirir. Dolayısıyla sabit üniter iç geçiş, her asal kuvveti aynı birim ağırlıkla veremez. Bu sonuç yalnız seçilmiş UST parametrelerine bağlı değildir.
+
+## 4. 17'li aritmetik Hamiltonyenin partition-trace engeli
+\(H=A\otimes I_{17}+I\otimes B_{17}\) (tam tensör uzayı, 17 iç mod); kendine eşleniktir. \(\operatorname{Re}s>1\) için:
+\[Z_{UST}(s)=\operatorname{Tr}e^{-sH}=\zeta(s)[15+2\cosh(\lambda s)].\]
+Buradaki ek faktör, \(\cosh(\lambda s)=-7.5\) olduğunda sıfırlanır; ilk çözümler:
+\[s=\pm\frac{\operatorname{arcosh}(7.5)}{\lambda}+\frac{i(2m+1)\pi}{\lambda};\]
+\[\operatorname{Re}s\approx\pm3.69394490490,\quad\operatorname{Im}s\approx4.29241526841\ (m=0).\]
+Bunlar Zeta'nın RH dışı zeros'u değildir: \(Z_{UST}\) ek faktörünün analitik uzantısındaki zeros'dur. Sonuç olarak \(Z_{UST}\) doğrudan \(\xi\) veya \(\zeta\) ile sıfır kümesi aynı bir fonksiyon değildir. Ek faktörü bölerek kaldırmak matematiksel olarak yapılabilir, ancak bu işlem aritmetik fonksiyonun zaten önceden bilinen \(\zeta\) olduğunu tekrar verir; yeni RH ispatı sağlamaz.
+
+## 5. Alpöge–Claude dört terimli hata zarfı
+Rubinstein §I.5'te (M)'nin sağ kısmı (normalizasyonlar ve \(x^{C\epsilon}\) faktörü dışında) şudur:
+\[E(x;m,k,n)=x/m+xm/k+m+k/n^2.\]
+Serbest reel pozitif k için \(\partial_k E=0\) -> \(k=n\sqrt{xm}\); alt iki terim \(2\sqrt{xm}/n\). \(n\gg x\) ise m yaklaşık \(\sqrt x\) seçilir: \(E\approx2\sqrt x\). Ancak kaynakta m,k,n ve yardımcı asal/diziler üzerinde kuvvetli kısıtlar bulunur. Bu optimizasyon (M) ispatı değildir ve k'nin önerilen değeri kaynak geometrisinde izinli olmayabilir.
+
+Sabit m=17 için \(E\ge x/17+17\), büyük x'te \(\sqrt x\) sınırını veremez. UST'de 17 iç mod ile yöntemde artan \(m\sim\sqrt x\) kaldırma adımı özdeş değildir.
+
+## 6. Testler
+`aritmetik_deney.py` ve `results.json`: 2.000.000'a kadar von Mangoldt ağırlıkları, G(x), log-zeta türevi, kanal ağırlıklı prime-power toplamı, 17 partition zeros'u.
+- s=2: \(-\zeta'(2)/\zeta(2)\approx0.569960993094533\). 2 milyon kesimiyle \(0.569960493116288\) (artık ~5e-7).
+- Aynı kesimde Q→C k-adımlı kanal ağırlığıyla toplam \(-0.438865696536\); doğru toplamdan çok farklı.
+- x=1e6: G(x)=11.0404361286, G/√x=0.0110404361.
+
+## 7. Bağımsız araştırma kararı
+**Üretilen:** Kendine eşlenik ölçek operatörü, [A,V_p]=log p V_p komütatörü, tam asal-kuvvet iz formülü, ONL birimsel geçişinin asal kuvvetlere naif bağlanması için matematiksel karşı örnek, 17-lifli partition-trace'in ek sıfır sorunu ve (M)'nin dört terimli basit optimizasyonu.
+
+**Eksik:** Asal çarpma operatörlerini ve primaliteyi ONL ve Ω0 ontolojisinden bağımsız aritmetik girdi kullanmadan türetmek; kanal transferinin prime-power katsayılarını tam koruduğunu göstermek; aritmetik (M) eşitsizliğini tüm kısıtlarıyla kurmak ve ispatlamak; yeni/ kısa RH veya GRH ispatı. Bu unsurların herhangi birini olmuş saymak doğru değildir.
+
+**Önerilen özgün yön:** Ölçü koruyan ONL çerçevesinde, sonsuz aritmetik lifte asal-ölçek kaydırıcıları \(V_p\), farklı C/Q sınır germlerini koruyan üniter iç eşlemeler ve tüm asal-kuvvetleri doğru sayan bir iz/pozitiflik fonksiyoneli aynı yapıda ancak *faz bozunmadan* birleştirilmelidir. Çözücü adım, yeni bir açık nicel iptal/pozitiflik eşitsizliği ispatıdır. 17, ispatlanmadan kritik üs olarak yerleştirilmemelidir.

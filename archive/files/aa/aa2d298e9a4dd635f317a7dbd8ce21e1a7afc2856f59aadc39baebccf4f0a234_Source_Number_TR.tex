@@ -1,0 +1,188 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array}
+\usepackage{hyperref}
+\usepackage{caption}
+\hypersetup{hidelinks,unicode=true}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{3em}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.2}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\fig}[3]{\begin{center}\includegraphics[width=#3\linewidth,height=0.48\textheight,keepaspectratio]{figures/#1}\captionof{figure}{#2}\end{center}}
+\newcommand{\topic}[1]{\clearpage\section{#1}\thispagestyle{empty}}
+\begin{document}
+\renewcommand{\figurename}{Şekil}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{32mm}
+{\Huge\bfseries Kaynak Sayı\par}
+\vspace{9mm}
+{\Large ONL ailesinde koşula bağlı dinamik matematiksel kaynak\par}
+\vspace{21mm}
+{\large\bfseries Niyazi Öcal\par}
+Bağımsız Araştırmacı\par
+\vspace{4mm}
+ORCID: \href{https://orcid.org/0009-0003-6379-1479}{0009-0003-6379-1479}\par
+\url{https://github.com/OmniumQ}\par
+\url{https://fromhomosapienstohomodata.com}\par
+\vspace{16mm}
+12 Aralık 2026 • R01 • Kuramsal araştırma makalesi\par
+\end{titlepage}
+\topic{Özet}
+Bu makale, Omnium Number Line (ONL) araştırmasının merkezindeki Kaynak Sayı kavramını, tüm sayı ailelerini ve matematiksel durumları kapsaması hedeflenen, koşula bağlı dinamik bir matematiksel kaynak önerisi olarak ele alır. Kaynak Sayı tek bir skaler, aritmetik sıfır, standart sonsuzluk işareti veya fiziksel 0. Element değildir. Sayısal değer, içsel durum, kaynak merkezi ve seçme işlemi farklı matematiksel rollerdir.
+
+ONL, OMNL ve OONL modellerinin tarihsel gelişimi; kaynak seçimi; dinamik referans ve indeksleme; aritmetik gerçekleştirimler; geometrik ve topolojik temsiller; ONL-UCM birleşik hesaplama mimarisi incelenir. 9 ve 11 Aralık 2026 arşivlerinde kayıtlı sonlu testler ve olumsuz sonuçlar kendi koşulları altında raporlanır. Bilinen cebirsel kimlikler yeni keşif olarak sunulmaz.
+
+Çalışma evrensel bir sayı sistemi inşasının, tüm kaynak seçimlerinin etkin hesaplanabilirliğinin veya açık matematik problemlerinin çözüldüğünün ispatı değildir. Genel aksiyomatik yapı, türler arası uyumluluk, sonsuz boyutlu dinamikler, bilgi geri kazanımı ve hesaplama maliyeti açık araştırma sorunlarıdır. Yeni deney yapılmamıştır.
+\topic{Anahtar kelimeler}
+Kaynak Sayı; ONL; OMNL; OONL; ONL-UCM; koşula bağlı kaynak seçimi; tipli aileler; içsel durum; dinamik indeksleme; sıfır izdüşümü; cebir; geometri; topoloji; adaptif hesaplama; hesaplama karmaşıklığı.
+
+\textbf{Kapsam:} Matematiksel temeller, cebir, hesaplamalı matematik ve dinamik sistemler.
+
+\textbf{Belge türü:} Kuramsal ve arşiv temelli araştırma makalesi (ön baskı taslağı).
+\topic{Giriş}
+Standart sayı sistemleri belirli kümeler, işlemler, ilişkiler ve aksiyomlarla tanımlanır. Doğal sayılar, tam sayılar, rasyonel, reel ve karmaşık sayılar farklı fakat birbiriyle ilişkili yapılardır. Bütün matematiksel nesnelerin tek bir skaler sayı olarak değerlendirilmesi gerekmez. Tür teorisi, türlerin ve terimlerin açık biçimde ayrılmasına ilişkin yerleşik bir matematiksel çerçeve sağlar \cite{type}.
+
+ONL araştırmasının amacı, sayı türlerini, işlem koşullarını, içsel durumları ve dinamik referansları kaynak merkezli bir mimaride ilişkilendirmektir. Önerinin özgün araştırma sorusu, gerekli temsili koşula göre seçen ve diğer temsil olanaklarıyla ilişkisini koruyabilen bir Kaynak Sayı kavramının nasıl biçimselleştirileceğidir \cite{master,family,github}.
+
+Bu çalışma standart matematiği ikame etmez; onun geçerli sonuçlarını koruyan özel gerçekleştirimleri ve aday genişletmeleri ayırır.
+\topic{Kaynak Sayı’nın tarihsel gelişimi}
+Kaynak Sayı, tarihsel UST ve ONL çalışmalarındaki merkez referansından bağımsız matematiksel araştırma programına evrilmiştir. ONL'nin ilk etiketli sayı doğrusu temsillerinde $-0$, $\Omega_0$ ve $+0$ gösterimleri kullanılmıştır. Güncel yorumda $\Omega_0$ tek merkezdir; yönlü sıfırlar ayrı uzaysal merkezler değildir.
+
+8 Aralık 2026 tarihinde OMNL katmanlı öncelik ve karşılıklı geri besleme, OONL ise her sayının çok yönlü içsel durumları üzerine üst modeller olarak kaydedilmiştir. 9 Aralık ONL-SIM R02, dinamik referansı Kaynak Sayı ile ilişkilendirmiştir. 11 Aralık kapsamlı ONL ailesi belgesi bu ayrımları korur \cite{master,family}.
+
+ROOT-A/B/C/D, Kaynak Sayı kullanılmadan sıfır kök merkezli alternatif gerçekleştirimleri araştıran ayrı bir koldur. Tüm bu tarihsel çalışmalar aynı aksiyomatik sistemin ispatlanmış özel durumları olarak kabul edilmez.
+\topic{Kurucu matematiksel tanım}
+Kaynak Sayı, bütün sayı ailelerini ve matematiksel durumları kapsaması hedeflenen soyut, dinamik, sonsuz kaynak kavramıdır. İşlem anındaki koşullar, gereken sayı türünü, değeri, tabanı veya temsil biçimini belirleyebilir. Tek kaynak merkezi $\Omega_0$ ile bir işlemde seçilen sayısal değer farklıdır \cite{master,family}.
+
+Arşivde tipli aile ile seçme işlemi ayrı tutulur. Kavramsal olarak her temsilin kendi taşıyıcı kümesi, izinli işlemleri ve eşitlik bağıntısı belirtilmelidir. Kaynak seçimi, hangi koşul altında hangi tipli nesnenin kullanılacağını belirleyen ayrı bir işlemdir. Bu tanım bir küme olarak bütün kümelerin varlığını veya tüm sayı türlerinin tek bir kümede sınırsızca içerildiğini ileri sürmez.
+
+Kaynak Sayı'nın sonsuzluğu, tek bir reel sayı olarak sonsuzluk değerinden farklıdır. Bir değer seçimi, diğer tüm bilgilerin otomatik olarak saklandığı veya ücretsiz biçimde erişilebilir olduğu anlamına gelmez. Seçim işleminin tanım kümesi, sonuç türü, maliyeti ve geri kazanım koşulları açık kalmaktadır.
+\topic{Standart sayı sistemleriyle ilişkisi}
+Yerleşik kapsama ilişkileri uygun standart gömmeler altında
+\[\mathbb N\subset\mathbb Z\subset\mathbb Q\subset\mathbb R\subset\mathbb C\]
+biçiminde gösterilebilir. Bu zincir bütün matematiksel sayı veya operatör türlerini kapsamaz. Örneğin matrisler, sonlu cisimler ve farklı cebirler farklı işlem yasaları taşır.
+
+Kaynak Sayı yaklaşımında hedef, bu farklı türleri kendi işlem yasalarını kaybetmeden ilişkilendirmektir. Bir temsilin başka bir temsile aktarılması için eşitlik, toplama, çarpma ve varsa sıra bağıntısının korunup korunmadığı açıkça belirtilmelidir. Karmaşık sayılara reel sayıların standart sırasını doğrudan taşımak gibi geçersiz genellemelerden kaçınılmalıdır.
+
+Tipli temsil, standart cebirin koşullarını gizlemez. Sonuç hangi matematiksel yapıda üretilmişse onun kurallarıyla yorumlanır. Sayı sistemlerine dair dış literatür ile ONL'nin özgün önerileri ayrıdır \cite{type,openstax}.
+\topic{Aritmetik sıfır ve kaynak merkezi ayrımı}
+Arşivde $0_K$ skaler sıfırı, $0_{\mathcal A}$ cebirsel toplamsal birimi, $\mathsf{0}_{\Omega}[\chi;\Psi]$ kaynak sıfırı gösterimini ve $\Omega_0$ kaynak merkezini belirtir \cite{master,family}. Bu kavramlar birbirlerinin yerine geçmez.
+
+ONL-NULL kapsamında bir nesne $N\ne 0_{\mathcal A}$ iken seçilen izdüşüm için $\pi_\chi(N)=0_K$ olabilir. Örneğin dual sayı cebirinde $E^2=0$, $E\ne0_{\mathcal A}$ ve skaler izdüşüm $\pi(E)=0$ olabilir. Ancak bu örnek $E$'nin terslenebilir olduğunu göstermez. Gerçek sıfırın standart bölümü tanımsızdır \cite{openstax}.
+
+Standart tam sayı sıfırı çifttir: $0=2\cdot0$. Kaynak merkezinin tekliği bir merkez sayısı veya ontolojik seçimdir; aritmetik tek sayı olmakla özdeş değildir. Her sıfırın içsel bilgi taşıdığı ileri sürülmez.
+\topic{ONL — Omnium Number Line}
+Tarihsel ONL gösterimi
+\[\mathrm{ONL}=\mathbb R^-\cup\{-0\}\cup\{\Omega_0\}\cup\{+0\}\cup\mathbb R^+\]
+biçimindedir. Bu ifade standart reel küme birleşimi olarak değil, ek etiketli durumların kavramsal gösterimi olarak okunmalıdır. Reel sayılarda $-0=+0=0$; ek içsel etiketler reel aritmetikten kendiliğinden çıkmaz.
+\fig{number_lines.pdf}{Arşivde onaylanan gelişim sırası: standart sayı doğrusu, ONL, OMNL, OONL. Yeniden çizim.}{0.98}
+Tek merkez $\Omega_0$ korunur. $-0$ ve $+0$ aynı merkezin yönlü içsel durumlarıdır. Bir izdüşüm veya unutma işlemiyle standart sayı doğrusu elde edilebilir; bunun genel topolojik ve cebirsel koşulları ayrıca kurulmalıdır \cite{master,family}.
+\topic{OMNL — Omnium Master Number Line}
+OMNL, standart sayı doğrusu, ONL'nin yönlü içsel durumları ve bunlarla ilişkili katmanların ortak kaynak içinde bulunmasını araştırır. Üstten alta hesaplama önceliği, alt katmanlardan üst katmanlara geri beslemeyi dışlamaz \cite{family}.
+\fig{omnl.pdf}{11 Aralık ONL ailesi kaydından katmanlı OMNL temsili.}{0.82}
+Tarihsel gösterim $\cdots,-2^{-},-1^{-},-0^{-},\Omega_0,+0^{+},+1^{+},+2^{+},\cdots$ biçimindedir. Üst ve alt yön etiketleri zorunlu yeni skaler değerler değildir. Sonlu gerçekleştirimlerde işlem sırası ve koşullar karşılaştırılmış olsa da genel hiyerarşik çözücü veya üstünlük ispatlanmamıştır.
+\topic{OONL — Omnium Omega Number Line}
+OONL, Kaynak Sayı dahil her sayının farklı içsel yönler, koşula bağlı durumlar ve değişken geometriler üzerinden temsil edilmesini araştırır. Bir sayının skaler işareti, tüm içsel durumlarının işaretini zorunlu olarak belirlemez \cite{family}.
+\fig{oonl.pdf}{11 Aralık ONL ailesi kaydındaki çok yönlü içsel durumlar ve klasik izdüşüm.}{0.97}
+Arşivde aday temsil $\mathcal X_x=(x,r,\theta,\varphi,\Psi)$ biçimindedir. $x$ skaler referans, diğer bileşenler içsel ölçek, açı ve durum ailesidir. Küresel gösterim fiziksel bir cisim, sabit üç boyut veya zorunlu Bloch küresi değildir. Fiziksel kuantum süperpozisyonu ancak uygun fiziksel modelde kullanılabilir.
+\topic{Duruma ve koşula bağlı kaynak seçimi}
+Kaynak seçiminin amacı, gerekli sayı veya matematiksel temsilin işlem türüne, duruma ve koşula göre belirlenmesidir. Arşivde LAW-001'in tarihsel gösterimi
+\[R=D_{\Omega_0}(A,B,\chi,\Psi,O)\]
+şeklindedir. $A,B$ girdiler, $\chi$ koşul, $\Psi$ içsel durum ve $O$ işlem türüdür. Bu gösterim genel bir hesaplanabilir seçim algoritması değildir \cite{family}.
+
+ONL-AS adaptif kaynak seçimini araştırır. Seçim, doğruluk ve maliyet hedefleriyle birlikte değerlendirilmelidir. Girdi tipi, izinli seçimler, seçim maliyeti, seçilen temsilde hesaplama ve sonuç geri dönüşü ayrı tanımlanmalıdır.
+
+Bir kaynak ailesinin gerekli değerleri kavramsal olarak kapsaması, tüm değerlerin sonlu zamanda ve düşük maliyetle seçilebildiğini ispatlamaz. Kaynak seçimi ücretsiz orakl olarak kullanılmaz.
+\topic{Dinamik matematiksel işlemler}
+Tarihsel ONL-AR örneğinde $E^2=\tau I$, $A=a+bE$, $B=c+dE$ alınır. Bu özel cebirde
+\[\begin{aligned} A\pm B&=(a\pm c)+(b\pm d)E,\\ AB&=(ac+\tau bd)+(ad+bc)E,\\ AB^{-1}&=\frac{ac-\tau bd+(bc-ad)E}{c^2-\tau d^2},\quad c^2-\tau d^2\ne0.\end{aligned}\]
+$\tau=0,1,-1$ bilinen farklı ikinci dereceden cebir gerçekleştirimleridir. Bunlar Kaynak Sayı'nın evrensel işlem yasaları değildir \cite{master,family}.
+
+LAW-001'de ayrı koşullu kaynak özdeşliği $A\oslash_{\chi_{\rm id}} A=A$ olarak kaydedilir. Klasik bölüm koşulu $b\ne0$ iken $a\oslash_{\chi_{\rm class}}b=a/b$ biçimindedir. İki işlem anlamı birleştirilmez. Gerçek sıfıra bölme çözülmüş değildir.
+
+ONL-MT'de kaydırılmış aritmetik $T_\chi(a)=a+\chi$ ile taşınır; toplama ve çarpma sonuçlarının değişmesi koordinat değişiminden kaynaklanabilir. İzomorfik temsil tek başına yeni cebirsel kazanım değildir.
+\topic{Sonlu ve sonsuz sayı temsilleri}
+Kaynak Sayı'nın sonsuz kaynak olarak tanımlanması, sonlu hesaplamalarda sonsuz sayıda bileşenin doğrudan bellekte tutulduğu anlamına gelmez. Sonlu temsillerde kesim, örnekleme, taban ve hassasiyet belirlenir. Sonsuz temsil söz konusu olduğunda bir limit, yakınsaklık veya erişim kuralı gereklidir.
+
+Önceki UCM araştırmalarında sonlu tensör kesimleri ve sonsuz doğrudan toplam hedefleri ayrı tutulmuştur. Sonlu kesimde elde edilen sayısal uyum, sonsuz boyutlu evrimin varlık, teklik ve yakınsaklık teoreminin yerine geçmez \cite{master,family}.
+
+Kaynak Sayı, standart genişletilmiş reel sayı doğrusu veya kardinal sonsuzlukla otomatik olarak özdeş değildir. Farklı sonsuzluk kavramlarının farklı matematiksel kuralları vardır. Tipli temsil bu ayrımı korumalıdır.
+\topic{Çok boyutlu matematiksel yapılar}
+OONL ve UCM çalışmalarında sayısal referans yanında içsel durum uzaylarının kullanılması araştırılmıştır. Vektör, matris, tensör ve Hilbert uzayı temsilleri, uygun işlemlerle farklı boyutlarda kurulabilir. Matematiksel temsil boyutu ile fiziksel uzay boyutu aynı kavram değildir.
+
+OONL'deki $\mathcal X_x$ gösteriminde içsel koordinatlar ve durum ailesi, tek skaler izdüşümün ötesinde bilgi taşımayı hedefler. Bu bilgi, ancak işlem yasaları ve uygun geri kazanım mekanizmaları tanımlandığında kullanılabilir \cite{family}.
+
+Önceki UCM çalışmaları rank ve boyut değişimini adaptif hesaplama konusu olarak ele almıştır. Rank azaltımı, hata ve maliyet arasındaki dengeyi gözetmelidir. Dinamik düşük rank literatürü bu konuda bağımsız bir karşılaştırma temelidir \cite{lubich,kusch2025}.
+\topic{Geometrik ve topolojik temsiller}
+ONL ailesi kaynak merkezi, içsel yön, ölçek, açı, komşuluk ve geçiş kavramlarını geometrik olarak araştırır. Öklidyen, Öklidyen olmayan, projektif ve diferansiyel geometriler aday temsil araçlarıdır. Hiçbiri bütün Kaynak Sayı gerçekleştirimlerinin zorunlu geometrisi olarak belirlenmemiştir.
+
+Tek merkez yaklaşımı $-0$ ve $+0$ durumlarının ayrı topolojik merkezler gibi yorumlanmasını önler. Bununla birlikte içsel durum uzayının topolojisi, izdüşümün sürekliliği, komşuluk sistemi, metrik ve varsa diferansiyellenebilir yapı ayrıca tanımlanmalıdır \cite{master,family}.
+
+Bir çizimdeki yarıçap, açı veya renk matematiksel ölçüm olarak kullanılacaksa nicel anlamı belirtilmelidir. Küresel temsil ve çok yönlü durum çizimleri yalnızca kavramsal gösterimlerdir; genel topolojik ispat değildir.
+\topic{ONL-SIM ve dinamik indeksleme}
+ONL-SIM R01'de $h>0$ için
+\[u=\frac{x-o}{h}=n+\theta,\quad n=\lfloor u\rfloor,\quad 0\le\theta<1,\]
+\[x=o+h(n+\theta),\quad r=n+1.\]
+$m$ bölümlü dönemde $q=\lfloor n/m\rfloor$, $j=n-mq$; yerel faz ve sarım bilgisi ayrılır. Bu indeksleme, değer, indeks ve başlangıç referansının birbirinden ayrılmasını sağlar.
+\fig{sim.pdf}{Dinamik referans ve ölçek: aynı $x$ farklı indeks koordinatlarında ifade edilebilir. Kavramsal çizim.}{0.90}
+R02'de $o_\Omega=o(\Omega_0,t)$, $h_\Omega=h(\Omega_0,t)>0$ alınır ve arşivdeki zincir kuralı
+\[\dot u_\Omega=\frac{\dot x-\dot o_\Omega-u_\Omega\dot h_\Omega}{h_\Omega}\]
+olarak verilir. Kaynakta $u_\Omega=0$ olması diğer niceliklerin sıfır olması anlamına gelmez. R02'nin bütün UCM denklemlerine temel katmandan entegrasyonu henüz tamamlanmamıştır \cite{master}.
+\topic{ONL-UCM ile ilişkisi}
+ONL-UCM (Unified Computational Mathematics), kaynak seçimi, aritmetik, dinamik referans, sıralama, rank, bilgi koruma ve hata denetimini ortak durum içinde ilişkilendirmeyi hedefler \cite{family,master}.
+
+\noindent\begin{tabularx}{\linewidth}{l X}\toprule Mekanizma & Araştırma işlevi\\\midrule LAW-001 / AR & İşlem anlamı ve özel cebirler\\ NULL / MT & Sıfır izdüşümü ve taşınmış işlemler\\ SR / QD & Tamamlayıcı bilgi, durum ve operatörler\\ SIM / S / DISC & Referans, kaynak uzayı ve koşullar\\ SORT / AS / RAD & Sıralama, seçim ve adaptif rank\\ X1 / X2 & Yaklaştırma, kesim ve hata\\ UCM-P / UCM-N & Olumlu sonuçlar ve sınırlar\\\bottomrule\end{tabularx}
+
+UCM'nin tarihsel birleşik R01 gerçekleştiriminde sonlu dinamik evrim, adaptif kaynak seçimi ve rank işlemleri denenmiştir. Bu mimarinin tüm 44 hesaplama biçiminde eksiksiz çalıştığı veya sonsuz boyutlu genel kuramının ispatlandığı sonucuna varılmaz. Kaynak seçimi ve hata denetimi ayrı maliyetler doğurabilir.
+\topic{Önceki matematiksel deneyler ve sonuçlar}
+Aşağıdaki değerler 9 Aralık MASTER ve 11 Aralık aile belgesindeki arşiv kayıtlarıdır; bu makalede ham deneyler yeniden çalıştırılmamıştır \cite{master,family}.
+
+\noindent\begin{tabularx}{\linewidth}{l X}\toprule Kayıt & Bildirilen sonuç ve sınır\\\midrule SIM R01 & 42.635 kesin kesir denetimi; 0 başarısız. Sonlu testler.\\ SIM R02 & 2.268 işlem; 2.115 tanımlı, 153 tanımsız bölüm.\\ OMNL R01 & 144 çözüm, 28.080 adım; üç politika, genel hız üstünlüğü yok.\\ UCM R01 & 9 senaryo, 36 çözüm, 1.800 adım; 728 boyut.\\ UCM R01 hata & 9/9 ölçülen fark $<10^{-3}$; 0/9 analitik sertifika aynı toleransta.\\\bottomrule\end{tabularx}
+
+R02'de OONL ve eş-girdili kuantum matris kontrolü aynı sonuçları vermiştir. Sadece kaynak etiketi değiştirmek matematiksel üstünlük yaratmaz. P--NP ve GR--QFT deneyleri kapalıdır; P=NP veya birleştirme ispatlanmamıştır. UCM-P ve UCM-N kayıtları hem başarıları hem karşı örnekleri korumalıdır.
+\topic{Matematiksel tutarlılık ve ispat sınırları}
+Kaynak Sayı'nın aksiyomatik statüsünü değerlendirmek için taşıyıcı türler, geçerli işlemler, eşitlik, kapanış, ilişkiler ve seçme kuralları açıkça tanımlanmalıdır. Özel gerçekleştirimler ile genel ontolojik iddialar farklı ispat yükümlülükleri taşır.
+
+Sonlu testler karşı örnek bulabilir ve kodun belirli girdilerdeki davranışını denetleyebilir; evrensel bir önermeyi tek başına ispatlamaz. Standart cebirsel kimliklerin yeni adlandırılması onların özgünlüğünü değiştirmez. Kaynak seçim maliyeti, çıktı büyüklüğü, bellek ve hata birlikte ölçülmelidir.
+
+Lean 4 ve mathlib gibi biçimsel matematik araçları, gelecekte açık aksiyomlar ve teoremlerin makine denetimine uygun bir çerçeve sağlar \cite{lean,mathlib,baanen2025}. Bu makalede Lean doğrulaması veya yeni bir biçimsel ispat gerçekleştirilmemiştir.
+\topic{Açık problemler}
+Birinci açık problem, Kaynak Sayı'nın tipli matematiksel ailesinin kapsamı ve aksiyomatik yapısıdır. İkinci problem, koşula bağlı seçimin hangi sınıflarda tekil, toplam, kısmi veya hesaplanabilir olduğunun belirlenmesidir. Üçüncü problem, farklı temsil türleri arasında işlem ve eşitlik uyumluluğudur.
+
+Dördüncü problem, sıfır izdüşümü ile gerçek sıfırın ayrımında bilgi korunumu ve geri kazanım koşullarıdır. Beşinci problem, ONL/OMNL/OONL'nin genel topolojik ve geometrik gerçekleştirimleri ile sonsuz boyutlu dinamiklerin varlık, teklik ve yakınsaklık koşullarıdır.
+
+Altıncı problem, dinamik kaynak seçiminin zaman ve bellek maliyetinin doğru karşılaştırılmasıdır. Bu problemler çözülmeden evrensel matematiksel sistem, koşulsuz polinomsal algoritma, sıfıra bölme veya bütünsel fiziksel model iddiası ileri sürülemez.
+\topic{Gelecekteki araştırmalar}
+Gelecekteki kuramsal araştırma, önce küçük ve açık bir tipli aksiyomatik gerçekleştirim belirlemeli; standart sistemlere indirgemeyi ve karşı örnekleri incelemelidir. Kaynak seçiminde girdi, koşul, sonuç türü ve maliyet açıkça tanımlanmalıdır.
+
+Arşivdeki bir sonraki teknik adım ONL-SIM R02'nin UCM'ye temel katmandan entegrasyonudur. Referans dönüşümlerinin fiziksel veya matematiksel yeni kuplajlarla karıştırılmaması, aynı koşullarda klasik karşılaştırma, sonlu ve sonsuz boyut sınırları, hata sertifikası ve kaynak kaybı denetimleri gereklidir \cite{master}.
+
+Bu bölüm yalnızca gelecekteki araştırma gündemini tanımlar. Kapalı deneyler yeniden açılmamış, yeni algoritma, türetim veya simülasyon uygulanmamıştır.
+\topic{Sonuç}
+Kaynak Sayı, farklı matematiksel sayı ailelerini, durumları, referansları ve işlem koşullarını tek kaynak merkezli bir mimaride ilişkilendirmeyi amaçlayan özgün bir araştırma kavramıdır. Standart skaler sıfır ve sonsuzlukla, ayrıca fiziksel Omnium ve SE hipotezleriyle özdeş değildir.
+
+ONL yönlü içsel merkez durumlarını, OMNL katmanlı öncelik ve geri beslemeyi, OONL çok yönlü içsel geometriyi, UCM ortak hesaplama mekanizmalarını araştırır. Sonlu gerçekleştirimler ve arşiv testleri belirli koşullarda bilgi sağlar; genel matematiksel geçerliliğin yerine geçmez.
+
+Araştırmanın bilimsel değeri, tanımların kesinleşmesi, bilinen matematikle karşılaştırma, ispat yükümlülüklerinin açık tutulması ve olumsuz sonuçların korunmasıyla değerlendirilmelidir. Bu makale yeni bir çözüm veya genel ispat değil, güncel araştırma çerçevesinin bağımsız ve iki dilli bir kaydıdır.
+\clearpage
+\renewcommand{\refname}{Kaynakça}
+\begin{thebibliography}{99}
+\small
+\bibitem{type} Stanford Encyclopedia of Philosophy. Type Theory. 2022. Matematiksel temeller bağlamı. \url{https://plato.stanford.edu/entries/type-theory/}.
+\bibitem{master} Niyazi Öcal. ONL MASTER YENI SOHBET TALIMATI, MASTER-HANDOFF-20261209-R01. 2026. 9 Aralık tarihli iç araştırma arşivi; bölümler 3, 5--7.
+\bibitem{family} Niyazi Öcal. ONL Ailesi: OMNL, OONL, ROOT-A/B/C/D ve ONL-UCM, R01. 2026. 11 Aralık tarihli yazar araştırma kaydı; arşiv PDF ve Markdown.
+\bibitem{github} Niyazi Öcal. OmniumQ: Research repositories. 2026. Yazarın araştırma deposu; bağımsız doğrulama değildir. \url{https://github.com/OmniumQ}.
+\bibitem{openstax} OpenStax. Elementary Algebra 2e, section 1.9: Properties of Real Numbers. 2020. Standart aritmetik bağlamı. \url{https://openstax.org/books/elementary-algebra-2e/pages/1-9-properties-of-real-numbers}.
+\bibitem{lubich} Christian Lubich and Ivan V. Oseledets. A projector-splitting integrator for dynamical low-rank approximation. 2014. BIT Numerical Mathematics 54. \url{https://doi.org/10.1007/s10543-013-0454-0}.
+\bibitem{lean} Leonardo de Moura and Sebastian Ullrich. The Lean 4 Theorem Prover and Programming Language. 2021. CADE 28, 625--635. \url{https://pp.ipd.kit.edu/publication.php?id=demoura21lean4&lang=en}.
+\bibitem{mathlib} The mathlib Community. The Lean Mathematical Library. 2020. Proceedings of CPP 2020. \url{https://doi.org/10.1145/3372885.3373824}.
+\bibitem{kusch2025} Jonas Kusch. Second-order robust parallel integrators for dynamical low-rank approximation. 2025. BIT Numerical Mathematics 65, 31. \url{https://doi.org/10.1007/s10543-025-01073-w}.
+\bibitem{baanen2025} Anne Baanen. Use and Abuse of Instance Parameters in the Lean Mathematical Library. 2025. Journal of Automated Reasoning 69, 1. \url{https://doi.org/10.1007/s10817-024-09712-7}.
+\end{thebibliography}
+\end{document}

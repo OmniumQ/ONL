@@ -1,0 +1,101 @@
+﻿no,alan,sinif,test,standart,onl
+1,Aritmetik,D,"Yerel toplama, kaynak 19/9; fark koordinatı",5,5
+2,Temel Cebir,D,"u²-5u+6=0, x=u+sqrt(2)","[2, 3]","[2, 3]"
+3,Soyut Cebir,D,Yerel çarpımın birleşmesi,235/9,235/9
+4,Lineer Cebir,D,Benzerlik: karakteristik polinom,lambda**2 - 5*lambda + 5,lambda**2 - 5*lambda + 5
+5,Çoklu Lineer Cebir,D,"Dış çarpım, det(T)=1",-2,-2
+6,Değişmeli Cebir,D,"İdeal <x²> ötelemesi, bölüm boyutu",2,2
+7,Değişmesiz Cebir,D,Komütatör benzerliği,"Matrix([[1, -4], [0, -1]])","Matrix([[1, -4], [0, -1]])"
+8,Homolojik Cebir,D,"Zincir bileşimi, C1 baz değişimi",Matrix([[0]]),Matrix([[0]])
+9,Grup Teorisi,D,Z7 öteleme ile taşınan grup; eleman mertebesi,7,7
+10,Halka Teorisi,D,Z12 sıfır bölen sayısı (sıfır hariç),7,7
+11,Cisim Teorisi,D,F7: sıfır dışı terslerin sayısı,6,6
+12,Galois Teorisi,D,"Q(sqrt2), konjugasyon ile norm",-1,-1
+13,Temsil Teorisi,D,C3 karakter izi benzerlik altında,-1,-1
+14,Kafes Teorisi,D,"Bölünebilirlik kafesi: meet, join","[6, 36]","[6, 36]"
+15,Evrensel Cebir,D,"Boolean De Morgan yasası, etiket tersleme",4,4
+16,Cebirsel Geometri,D,"x²+y²=1 ötelemesi, kritik noktalar yok",[],[]
+17,Aritmetik Geometri,D,Eliptik eğri F5 nokta sayısı,9,9
+18,Öklid Geometrisi,D,Üçgen kenar uzaklıkları,[3. 5. 4.],[3. 5. 4.]
+19,Öklid Dışı Geometri,D,Birim kürede antipodal uzaklık,3.141592653589793,3.141592653589793
+20,Analitik Geometri,D,"Doğru x=2t+3, kaynak 3; eğim",2,2.0
+21,Diferansiyel Geometri,D,"Birim çember eğriliği, öteleme",1,1.0
+22,Riemann Geometrisi,D,ds²=dx²+sin²(x+2)dy²: R=−2 f″/f,2,2
+23,Simplektik Geometri,D,T^tJT=J,"Matrix([[0, 1], [-1, 0]])","Matrix([[0, 1], [-1, 0]])"
+24,Projektif Geometri,D,Çapraz oran Möbius dönüşümü,4/3,4/3
+25,Afin Geometri,D,Orta nokta afin dönüşümü,[2.9 4.2],[2.9 4.2]
+26,Konveks Geometri,D,"Dışbükey zarf alanı, rijit dönüşüm",6.0,6.000000000000002
+27,Ayrık Geometri,D,Pick: 3x4 dik üçgen kafes alanı,6,6.0
+28,Hesaplamalı Geometri,D,"Yön testi, det=1 dönüşümü",12.0,12.0
+29,Fraktal Geometri,D,"Cantor boyutu, ölçek oranı",0.6309297535714574,0.6309297535714574
+30,Trigonometri,D,"Sinüs-kosinüs özdeşliği, faz kayması",1,1.0
+31,Topoloji,D,"Ötelemenin sürekli tersi, T⁻¹∘T",x,x
+32,Genel Topoloji,D,"Çevreleyen aralıkların kesişimi: 2+[-1/n,1/n]",2,2.0
+33,Cebirsel Topoloji,D,Torus Euler karakteristiği: 4 ve 8 kafes,0,0
+34,Diferansiyel Topoloji,D,Difeomorfizm x→x+x³: Jacobian pozitif,True,True
+35,Geometrik Topoloji,D,"Küp yüzey Euler karakteristiği, küre ile",2,2
+36,Düğüm Teorisi,D,"Trefoil Alexander polinomu, t→1/t birimle",x**2 - x + 1,x**2 - x + 1
+37,Manifold Teorisi,D,"S² stereografik geçiş f(u)=1/u, ters bileşim",x,x
+38,Kalkülüs,D,"Hareketli kaynak zincir kuralı, x=t²+sin t",(2*t + cos(t))*cos(t**2 + sin(t)) + (4*t + 2*cos(t))*(t**2 + sin(t)),4*t**3 + 2*t**2*cos(t) + 4*t*sin(t) + 2*t*cos(t**2 + sin(t)) + 2*sin(t)*cos(t) + cos(t)*cos(t**2 + sin(t))
+39,Gerçel Analiz,B,"Aynı teğet yön, farklı parabolik yollar f=x²y/(x⁴+y²)",Tek limit yok,"[0, 1/2, 2/5, -1/2]"
+40,Karmaşık Analiz,D,Cauchy integral katsayısı: z=2+i kaynağı,1,1
+41,Fonksiyonel Analiz,B,N=100: iki farklı operatörün kesim norm hatası; karşılaştırma iyileşme değil,1,9.801999607920016e-05
+42,Harmonik Analiz,D,Dairesel ötelemede Fourier L² enerjisi,1,1.0
+43,Fourier Analizi,D,"FFT Parseval, döngüsel kaydırma",120.0,120.0
+44,Vektör Analizi,D,curl grad=0,0,0
+45,Tensör Analizi,D,"T(1,1) iz kontraksiyonu",5,5
+46,Ölçü Teorisi,D,"Lebesgue aralık ölçüsü, öteleme",3,3.0
+47,İntegral Teorisi,D,Değişken değiştirme ∫u² du,1/3,1/3
+48,Standart Dışı Analiz,B,Formal sonsuz küçük (hiperreel model değil): fark bölümü,standart kısım 4,e + 4
+49,p-adik Analiz,B,"3^n reel büyür, 3-adik sıfıra gider; n=10",59049,1/59049
+50,Global Analiz,D,Kapalı çemberde tam 1-form integrali,0,0
+51,Adi Diferansiyel Denklemler,M,"x′=n-x, sabit n=2 / n=3; x0=0,t=1",1.2642411176571153,1.896361676485673
+52,Kısmi Diferansiyel Denklemler,M,Periyodik 1B homojenleştirme: aritmetik / etkin harmonik katsayı,2,1.7320508075688774
+53,İntegral Denklemler,D,"Volterra f=1+∫f, kaynak kaydırılmış",0,0
+54,Fark Denklemleri,M,"x_{k+1}=0.5 x_k+0.5 n, x0=0,k=10, n=2/3",1.998046875,2.9970703125
+55,Varyasyonlar Hesabı,D,"Dirichlet enerji minimizeri doğrusal, öteleme",1,1
+56,Dinamik Sistemler,M,x′=(k−1)x−x³: k=.5 ve k=2 denge sayısı,1,3
+57,Kaos Teorisi,M,Lojistik harita Lyapunov üssü r=2.9 / 4,-0.10536051565782645,0.6930860925755776
+58,Ergodik Teori,M,Daire rotasyonu: rasyonel 1/4 ve irrasyonel sqrt2; cos(2πx)² ortalama,1.0,0.5000526559269243
+59,Sayılar Teorisi,D,"Asal sayısı 100 altı, etiket kaydırması",25,25
+60,Temel Sayılar Teorisi,D,"Öklid EBOB, fark koordinatları",6,6
+61,Analitik Sayılar Teorisi,D,"ζ(2) yakınsak seri, indeks relabel",1.6448340718480599,1.6448340718480599
+62,Cebirsel Sayılar Teorisi,D,Q(i) normu,25,25
+63,Hesaplamalı Sayılar Teorisi,D,Modüler üs 7^128 mod 19,11,11
+64,Diofant Yaklaşımı,B,sqrt2 rasyonel yakınsayanları: |q√2−p|,0.029437251522857366,0.005050633883342925
+65,Küme Teorisi,D,Birebir öteleme kardinalitesi,5,5
+66,Aksiyomatik Küme Teorisi,D,Sonlu örnek: kuvvet kümesi kardinalitesi,16,16
+67,Matematiksel Mantık,D,Modus ponens: dört doğruluk ataması,4,4
+68,Model Teorisi,D,"Z5 grup modeli taşınması, tüm 25 toplama",25,25
+69,İspat Teorisi,D,Örnek: tautoloji p→p doğruluk denetimi (genel ispat değil),2,2
+70,Özyineleme Teorisi,D,"Fibonacci 12, kaynak etiketli özyineleme",144,144
+71,Kategori Teorisi,D,Morfizm bileşimi eşlenik,"Matrix([[0, 4], [0, 1]])","Matrix([[0, 4], [0, 1]])"
+72,Tip Teorisi,D,Ürün tipi sonlu örnek A×B ve B×A,6,6
+73,Bulanık Mantık,M,"Aynı üyelikler .4,.7: min / çarpım t-norm",0.4,0.27999999999999997
+74,Kombinatorik,D,Permütasyon etiketlerinin ötelenmesi,120,120
+75,Sayma Kombinatoriği,D,10 içinden 3 seçim,120,120
+76,Ekstremal Kombinatorik,D,Mantel n=6: 32768 graf içinde üçgensiz maksimum kenar,9,9
+77,Cebirsel Kombinatorik,D,"C4 komşuluk spektrumu, permütasyon","[-2, 0, 0, 2]",[-2.00000000e+00 -2.90511149e-17  3.83752536e-17  2.00000000e+00]
+78,Çizge Teorisi,D,K4 kenar sayısı ve derece toplamı,12,12
+79,Matroid Teorisi,D,"Vektör matroidi rank, tersinir T",2,2
+80,Ramsey Teorisi,D,"R(3,3) üst sınır: K6 32768 renklendirme, monokrom üçgen",32768,32768
+81,Düzen Teorisi,D,Reel sıralamada öteleme,True,True
+82,Olasılık Teorisi,D,"İki zar toplam=7, etiket ötelemesi",1/6,1/6
+83,Stokastik Süreçler,M,OU kaynak takibi hata varyansı τ=1 / .01,0.25,0.0049504950495049506
+84,İstatistik,D,"Örnek varyansı, öteleme",1.6666666666666667,1.6666666666666667
+85,Matematiksel İstatistik,D,"N(μ,1), n=10: Fisher bilgisi, μ→μ+2",10,10
+86,Bayesci İstatistik,B,Doğrudan exp taşma altı / log-sum-exp,"[0.0, 0.0, 0.0]","[0.7310343155951589, 0.26893249549829484, 3.31889065819864e-05]"
+87,Sayısal Analiz,B,"(sqrt(1+ε)−1)/ε, ε=1e−20; rasyonelleştirme",0.0,0.5
+88,Optimizasyon Teorisi,M,"(x−S)² optimum, S=0 / √7",0.0,2.6457513110645903
+89,Doğrusal Programlama,D,"max 2x+y, x+y≤3, x≤2; x=u+1",5.0,5.0
+90,Doğrusal Olmayan Programlama,M,"(x²−1)² + c x; c=0 / .2, global grid",-1.0,-1.0240999999999998
+91,Kontrol Teorisi,M,Birinci derece takip kazancı ω=20 τ=.1 / .001,0.4472135954999579,0.9998000599800071
+92,Yöneylem Araştırması,M,"EOQ talep D=100/400; sipariş maliyeti 10, tutma 2",31.622776601683793,63.245553203367585
+93,Oyun Teorisi,M,"Simetrik koordinasyon oyunu diag(1,1) / diag(2,1): karışık denge p",1/2,1/3
+94,Bilgi Teorisi,D,Shannon entropisi etiket permütasyonu,1.4854752972273344,1.4854752972273344
+95,Kodlama Teorisi,D,"3 bit tekrar kodu, ortak XOR maskeleme uzaklık",3,3
+96,Kriptografi,D,"Oyuncak RSA, n=55 e=3 d=27, mesaj 7",7,7
+97,Matematiksel Fizik,B,Hızlı küçük sinüs kaynak: ortalama türev karesi,0,0.5
+98,Matematiksel Biyoloji,M,"Lojistik büyüme x0=.1 r=1 t=5, K=1 / 2",0.9428256185740149,1.773016648131484
+99,Finansal Matematik,M,"100 birim, yıllık bileşik 5% / 7%, 10 yıl",162.8894626777442,196.71513572895665
+100,Aktüerya Matematiği,M,"5 yıllık dönem başı yaşam annüitesi, i=.03; yıllık sağkalım .98 / .95",4.537561594031414,4.281320738839884

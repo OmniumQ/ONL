@@ -1,0 +1,82 @@
+# UST-17 — Q–Omnium–C Hamiltonyeni ve rezervuar korelasyonlarından seçici operatörün koşullu türetimi
+
+**Tarih:** 24 Kasım 2026. **Sınıflama:** 17 varsayımı altında türetilmiş *koşullu açık sistem modeli*, UST'nin fiziksel olarak kanıtlanmış mikroskobik kuplajı veya GR+QFT'nin tamamlanmış birleşmesi değildir.
+
+## 1. Kaynak temeli ve varsayımlar
+
+Önceki kullanıcı kaynakları: `Yapıştırılan metin (2)(1).txt` (NEFİ mühürleme, RA hasat/kodlama, GÖK iletim, Nİ yeniden oluşturma); `Yapıştırılan metin(20261123-195414).txt` (Q/O/C Hamiltonyenleri); `Yapıştırılan metin(20261123-200430).txt` (GÖK kuplajını ihmal etmeden matris üstelini alma zorunluluğu); `UST_17_SECICI_QC_OPERATOR_RAPORU.md` (17 boyut içinde 2 kod+2 hata+2 C+1 O+10 diğer). Eski metinlerdeki ışık hızını aşma, yalnız 17 ile UV tamamlama, ve S_Q+S_C=0 genel iddiaları kanıt olarak alınmadı.
+
+17 boyutlu tek-uyarılma deneyi: H17 = HL(2) ⊕ HE(2) ⊕ HC(2) ⊕ HO(1) ⊕ Hrest(10). Çok-qubit kod için gerçek Hilbert uzayı büyümek zorundadır; 17 mod sayısı mantıksal qubit sayısıyla özdeş değildir. O1 ile ontolojik Ω0 ve 4B alan ΦΩ ayrı kavramlardır.
+
+## 2. Tek O moduyla bilgi iletiminde rütbe engeli (tam cebirsel sonuç)
+
+Q hata altuzayı E0,E1, C altuzayı c0,c1 ve tek Omnium modu O arasında yalnız sanal O aracılı ikinci-mertebe aktarım varsa, H_eff^{CE} = -ℏ g_C g_E† / Δ_O. Bu 2×2 matrisin rütbesi en fazla 1'dir. İki bilinmeyen mantıksal genliğin kayıpsız taşınması için en az rütbe 2 gerekir. Dolayısıyla *yalnız* O1 üzerinden spin-koruyan, iki bağımsız kanalın birim aktarımlı transferi mümkün değildir. Çözüm için 2-yollu doğrudan E↔C kuplajı (O alanının skaler modülasyonu ile), O'ya ek fiziksel altmod veya bağımsız taşıyıcı gerekir. Bu rapor birinci seçeneği örnekler; onun özgün UST eyleminden zorunlu çıktığı henüz gösterilmemiştir.
+
+## 3. 17'li sistem Hamiltonyeni ve 2-yollu Omnium modülasyonu
+
+P_E=Σ_j|e_j><e_j|, P_C=Σ_j|c_j><c_j|, P_L=Σ_j|j_L><j_L|. D=Σ_j|j_L><c_j|, T=Σ_j|c_j><e_j|. Ortak Omnium skaler alan etkisi ΦΩ ile gΩ=g0+λΩ ΦΩ (EFT'de olası portal; boyutlar ve deneysel λΩ belirlenmeli). H_S/ℏ = ω_e P_E+ω_c P_C+ω_O P_O+gΩ(e^{iφ(t)} T + h.c.)+Hgrid(17)+H_SG. Sayısal modelin invariant 6-boyutlu bloğunda ω_e=ω_c=Δ (rezonans, çevresel boşaltıma uygun), ω_L=0; 10 spectator ve O durumuna dinamik geçiş sıfır alınmıştır. Bu sınır *tam 17-mod dinamik Omnium/GR simülasyonu değildir*. Faz iki mantıksal yolda aynı olmalıdır, aksi halde göreli faz kontrollü veya rastgele bozunabilir.
+
+## 4. Mikroskobik bosonik rezervuar ve korelasyon matrisi
+
+H_B=Σ_kℏ ω_k b†_k b_k, H_SB=ℏ Σ_j (D_j⊗B_j†+D_j†⊗B_j), D_j=|j_L><c_j|, B_j=Σ_k g_jk b_k. Rezervuar iki-nokta korelasyonları C_ij(τ)=Tr_B[B_i(τ) B_j†(0)ρ_B]. Pozitif yarı-tanımlı Kossakowski matrisi γ_ij(Δ)=∫_{-∞}^{∞}e^{iΔτ} C_ij(τ)dτ. Doğru işaret/frekans seçimiyle γ_ij(Δ)=2π J_ij(Δ)[n(Δ)+1]. Sıfır sıcaklıkta alçalan geçişler ve seküler Markov sınırında L_diss ρ = Σ_ij γ_ij [D_j ρ D_i† - 1/2{D_i†D_j,ρ}]. Lamb kayması ana değer (principal-value) integralinden ek H_LS verir; sıfır saymak bir ek varsayımdır.
+
+Tam ortak rezervuar: g_0k=g_1k ⇒ J_ij=J tüm i,j ⇒ γ=κ [[1,1],[1,1]], tek etkin sıçrama L=√κ(D_0+D_1). Kısmi ortaklık: γ=κ[[1,ζ],[ζ,1]], 0≤ζ≤1. Özdeğerler κ(1±ζ), operatörler L_±=√[κ(1±ζ)/2](D_0±D_1). ζ=0: iki mantıksal yol bağımsız, çevre ölçüm bilgisi sızdırır. ζ=1: tek kolektif kanal, ortam iki yolu ayırt etmez. γ≥0 için |ζ|≤1.
+
+Sonlu sıcaklıkta ayrıca κ_up=2π J(Δ)n(Δ) ve D† yukarı sıçrama operatörleri ortaya çıkar. κ_up/κ_down=e^{-βℏΔ}. Bu, sıcak rezervuarın mantıksal kodu yeniden uyarmasını engellemek gerektiğini gösterir.
+
+## 5. Adyabatik eliminasyon: C üzerinden E→L etkin sıçrama
+
+Sabit g, detuning δ=ω_c−ω_e, kuvvetli C kaybı κ ≫ |g| ve Markov+seküler sınırı. C'nin Hermisyen olmayan etkin jeneratörü H_NH/ℏ=(δ−iκ/2)P_C. E→C sürüş V_+/ℏ=g T. Reiter–Sørensen etkili operatör formülü:
+
+L_eff = L H_NH^{-1} V_+ ≈ [√κ g/(δ−iκ/2)] Σ_j |j_L><e_j|,
+
+faz ve önemsiz eksi işareti dahil edilerek. Buna karşılık Γ_eff = κ|g|²/[δ²+(κ/2)²]. Rezonansta Γ_eff=4|g|²/κ. Bu formül **yalnız g ≪ κ** rejiminde güvenilir; g=0.8 veya 1.6, κ=6 için etkili hız formülünü tam sayısal sonuç yerine kullanmıyoruz. Ayrı zayıf-kuplaj deneyi g=0.15, κ=6 için Γ_eff=0.015 verdi ve t=30'da analitik F≈0.84059, tam dinamik F≈0.83957 elde edildi.
+
+## 6. Bilgi ve entanglement fidelity
+
+İnvariant 6D bloktaki H = ℏ g(e^{iφ}T+h.c.) iki mantıksal etikete özdeş etki eder. Tam ortak rezervuar, D=D0+D1 ile |Φ_E>=(|0_R e0>+|1_R e1>)/√2 dolanık durumunu |Φ_L>=(|0_R 0_L>+|1_R 1_L>)/√2 durumuna dönüştürebilir. ρ(0) = 0.75|Φ_L><Φ_L|+0.25|Φ_E><Φ_E|. Bell sadakati F_Bell(t)=<Φ_L|ρ(t)|Φ_L> olarak hesaplandı; P_L=Tr(P_Lρ). Bu iki büyüklük yalnız ζ=1 simetrik durumda aynı olabilir. Genel olarak F_Bell=(1-p)+(P_L-(1-p))(1+ζ)/2 bu testin özgül invariant dinamiğinde geçerlidir. Gerçek cihazda mantıksal hata kümesinin tümü için Knill–Laflamme ve referans-korumalı kanal sadakati ayrıca ölçülmelidir.
+
+## 7. Sayısal tam 6×6 invariant blok, referansla 12×12 yoğunluk matrisi
+
+Bu blok 17 boyutlu Hilbert uzayına izometrik olarak gömülüdür: H17=6+1+10; O ile diğer on modun geçişi sıfır olduğu için 17D tam dinamik kanıt değildir. İki vites g_v=v×0.8; κ=6, t=12, harmonik açık φ(t)=0.6 sin(1.7t)+0.25 sin(3.4t). Bu φ bir UST temel yasası değildir. Örnek rezervuar J_B(Δ)=κ/(2π), bant genişliği Λ≫κ varsayılır; kendi kendine türetilmiş UST vakum spektrumu değildir.
+
+| Vites | Harmonik | ζ | F_Bell | P_L | E_rez/Δ |
+|---|---|---|---:|---:|---:|
+| 1 | kapalı | 1.0 | 0.99874320 | 0.99874320 | 0.24874320 |
+| 1 | kapalı | 0.9 | 0.98630604 | 0.99874320 | 0.24874320 |
+| 1 | kapalı | 0.0 | 0.87437160 | 0.99874320 | 0.24874320 |
+| 1 | açık | 1.0 | 0.99816441 | 0.99816441 | 0.24816441 |
+| 1 | açık | 0.9 | 0.98575619 | 0.99816441 | 0.24816441 |
+| 1 | açık | 0.0 | 0.87408221 | 0.99816441 | 0.24816441 |
+| 2 | kapalı | 1.0 | 1.00000000 | 1.00000000 | 0.25000000 |
+| 2 | kapalı | 0.9 | 0.98750000 | 1.00000000 | 0.25000000 |
+| 2 | kapalı | 0.0 | 0.87500000 | 1.00000000 | 0.25000000 |
+| 2 | açık | 1.0 | 1.00000000 | 1.00000000 | 0.25000000 |
+| 2 | açık | 0.9 | 0.98750000 | 1.00000000 | 0.25000000 |
+| 2 | açık | 0.0 | 0.87500000 | 1.00000000 | 0.25000000 |
+
+Maksimum |Trρ−1| ve Hermitiklik hataları sonuç JSON'da verilir; fiziksel modelin geçerliliği yalnız bunlarla gösterilemez. Tam ortak rezervuarda ζ=1 ve V1 faz kapalı: F_Bell=0.99874320; bağımsız rezervuarda ζ=0 aynı enerji boşaltımında F_Bell=0.87437160. Dolayısıyla **ısı aktarım miktarı dolanıklık korunmasının ölçüsü değildir**.
+
+## 8. Enerji ve termodinamik
+
+Bare Hamiltonyen H_bare=ℏΔ(P_E+P_C), E_L=0. Bir C→L sıçramasının rezervuara verdiği enerji ℏΔ ve dQ_B/dt=ℏΔ κ Tr(P_Cρ) (ζ'nin mantıksal simetrisi altında). Başlangıç hata ağırlığı p=.25 ise ve başka çalışma/kayıp kanalı yoksa Q_B/(ℏΔ)=P_L(t)-0.75. Faz sürüşü zaman bağımlıysa tam enerji dengesi için ∫Tr(ρ∂_t H(t))dt ve kuplaj enerjisi de değerlendirilmelidir. Enerji C kanalında yok olmaz; harici fiziksel rezervuara geçer. Dolanıklığın korunması, soğutma maliyetinin azaldığını kanıtlamaz. Eylem veya spektroskopi verisi olmadan watt veya kelvin hesaplanamaz.
+
+## 9. Dört Kasa'nın bütün sektörlere uygulanması ve koşullu GR+QFT
+
+K1: ΦΩ/17 alan korelasyonları, mikro E↔C geçişi, J_B(ω) ve bilgi korunumu; K2: gerçek sıcaklık, T1/T2, rezervuar mühendisliği, ısı gücü; K3: kozmik arka plan gμν, Ωdm/Ωde/madde ve Omnium alanlarının renormalize tensörleri; K4: hepsinin ortak toplam korunumu ve ölçüm haritalarının uzlaştırılması. Tek bir mikro geçişi dört kez enerjiye eklemiyoruz. Dört Kasa'dan doğrudan bir κ veya g türetilmedi; böyle bir bağıntı için tek eylemde ΦΩ ve metrik varyasyonlarının öz-tutarlı çözümü gerekir.
+
+Etkileşen sektörler için ∇μ T_s^{μν}=J_s^ν ve Σ_s J_s^ν=0, ancak skaler-tensör kuramında toplam enerji-momentum tensörünü graviteye göre doğru sınıflamak ve ∇F terimlerini doğru taşımak gerekir. Yerel qubit rezervuarı kozmik karanlık madde alanıyla özdeş kabul edilmemiştir.
+
+## 10. Açık eksikler / kesin sonuç değerlendirmesi
+
+* Koşullu olarak **türetilen:** kolektif Lindblad sıçraması; pozitif rezervuar korelasyon matrisi; C eliminasyonu ve Γ_eff; O1 rütbe engeli.
+* Bu modelde **sayısal olarak doğrulanan:** ζ=1 ile bilgi koruyan enerji boşaltımı, ζ=0 ile dolanıklık kaybı, iki vites/faz hassasiyeti; 17D invariant bloğa gömülebilirlik.
+* **Henüz UST'den türetilmeyen:** gΩ(ΦΩ), J_B(ω;g,ΦΩ), gerçek C rezervuarı, NEFİ ölçümünün hatayı mantıksal bilgiyi öğrenmeden ayırması, 17D tüm modlar ve GR metriği ile geribildirim, gerçek cihaz termodinamiği, evrensel dört Kasa alan haritası.
+* **Önemli sınırlama:** tek boyutlu O modundan iki bağımsız bilgi kanalı geçişi mümkün değildir; bu, mevcut indirgenmiş modele ek fiziksel kuplaj/altyapı gerektirir.
+
+## 11. Seçilmiş literatür
+
+- Knill–Laflamme, https://arxiv.org/abs/quant-ph/9604034
+- Reiter–Sørensen, Effective operator formalism for open quantum systems, https://arxiv.org/abs/1112.2806
+- Autonomous QEC with squeezed cat qubits, https://arxiv.org/abs/2210.13406
+- Hu–Verdaguer, Stochastic Gravity, https://arxiv.org/abs/0802.0658

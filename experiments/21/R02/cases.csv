@@ -1,0 +1,31 @@
+id,a,operation,b,ieee,source_result,projection,status
+A01,1/eps,+,7,inf,(7*eps + 1)/eps,oo,RESOLVED
+A02,1/eps,*,-2,-inf,-2/eps,-oo,RESOLVED
+A03,1/eps,*,eps,nan,1,1,RESOLVED
+A04,1/eps,*,2*eps,nan,2,2,RESOLVED
+A05,1/eps,*,-eps,nan,-1,-1,RESOLVED
+A06,1/eps,*,eps**2,nan,eps,+0,RESOLVED
+A07,eps**(-2),*,eps,nan,1/eps,oo,RESOLVED
+A08,1/eps,*,0,nan,0,0,RESOLVED
+A09,eps,/,eps,nan,1,1,RESOLVED
+A10,2*eps,/,eps,nan,2,2,RESOLVED
+A11,eps**2,/,eps,nan,eps,+0,RESOLVED
+A12,eps,/,eps**2,nan,1/eps,oo,RESOLVED
+A13,-eps,/,eps,nan,-1,-1,RESOLVED
+A14,0,/,eps,nan,0,0,RESOLVED
+A15,7,/,eps,inf,7/eps,oo,RESOLVED
+A16,7,/,-eps,-inf,-7/eps,-oo,RESOLVED
+A17,1/eps,/,1/eps,nan,1,1,RESOLVED
+A18,3/eps,/,1/eps,nan,3,3,RESOLVED
+A19,eps**(-2),/,1/eps,nan,1/eps,oo,RESOLVED
+A20,1/eps,/,eps**(-2),nan,eps,+0,RESOLVED
+A21,(7*eps + 1)/eps,-,1/eps,nan,7,7,RESOLVED
+A22,1/eps,-,1/eps,nan,0,0,RESOLVED
+A23,1/eps,-,2/eps,nan,-1/eps,-oo,RESOLVED
+A24,(eps**2 + 1)/eps,-,1/eps,nan,eps,+0,RESOLVED
+A25,eps,+,-eps,0.0,0,0,RESOLVED
+A26,eps,+,eps,0.0,2*eps,+0,RESOLVED
+A27,0,/,0,nan,,,EXACT_ZERO_DENOMINATOR
+A28,7,/,0,inf,,,EXACT_ZERO_DENOMINATOR
+A29,eps**2 + eps,/,eps,nan,eps + 1,1,RESOLVED
+A30,(7*eps + 1)/eps,/,1/eps,nan,7*eps + 1,1,RESOLVED

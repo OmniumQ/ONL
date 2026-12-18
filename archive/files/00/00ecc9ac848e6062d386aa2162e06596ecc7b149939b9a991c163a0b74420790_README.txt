@@ -1,0 +1,6 @@
+OONL tam yönlü dinamik mikro-makro aday testi — 2026-12-09
+Python/NumPy 2.3.5, x86_64 CPU, OPENBLAS_NUM_THREADS=1.
+Yeniden üretim: OPENBLAS_NUM_THREADS=1 python test.py; OPENBLAS_NUM_THREADS=1 python correlated.py
+results.json: mikro-makro dinamik senaryo, aritmetik ve aynı girdili kontroller, 9 ölçüm medyanı.
+correlated_results.json: her biri 128x128 yön çiftini içeren dört rastgele koşul, dört işaret birleşimi, koşullu moment indirgemesi.
+Her iki testte de zamanlar hazırlığı dışlar; ikinci testte momentler önceden hesaplanır. Süreler ortam ve tekrarlarla değişir. Model parametreleri, dinamik referans ve ağırlıklar örnek amaçlıdır. Fiziksel deney, evrensel cebir ispatı, tam UCM dinamik kuplajı, kuantum donanım hızlanması veya sonsuz boyut testi değildir. Tam küre sonlu örneklenmiştir; ilk testte iki yön eşlenik başlangıç yönlerinden bağımsız döndürülür, ikinci test bağımsız örnek yön çiftlerini içerir. Kaynak sıfırı ile gerçek toplamsal sıfır ayrıdır. ONL/OMNL için tau=0 ve tau=1 seçilmiş aday cebirlerdir, bütün aile tanımı değildir. Eski paradigma eşdeğer operatör ve moment yöntemleriyle aynı sonuçları üretebilir.

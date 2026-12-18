@@ -1,0 +1,7 @@
+İşlem,Klasik,ONL,OMNL,OONL,ONNL+
+A: kaynak kabulü,Yanlış,D: destek,D: destek,Ç: ikisi,Ç: ikisi
+NOT A,Doğru,Y: itiraz,Y: itiraz,Ç: ikisi,Ç: ikisi
+A AND Ç,Ç: Boolean karşılığı yok,Ç: ikisi,Ç: ikisi,Ç: ikisi,Ç: ikisi
+A OR Y,Yanlış,D: destek,D: destek,Ç: ikisi,Ç: ikisi
+A J D,Doğru,D: destek,D: destek,D: destek,D: destek
+A J Y,Doğru,Y: itiraz,Y: itiraz,B: kanıt yok,B: kanıt yok

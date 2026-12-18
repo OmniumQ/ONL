@@ -1,0 +1,169 @@
+# GRQFTUSTHesaplamalari.xlsx — UST erken döneminin 32 çalışma sayfasının tek tek bilimsel denetimi
+
+**Denetim tarihi:** 24 Kasım 2026. **Kaynak:** Kullanıcının yüklediği `GRQFTUSTHesaplamalari.xlsx`. **Yöntem:** Bütün çalışma sayfaları, veri içeren 3.608 satır, 17.289 dolu hücre ve 981 gerçek Excel formülü metin, formül ve önceden kaydedilmiş sonuç olarak tarandı. 25 kayıtlı Excel hata hücresi saptandı. Sayfa 7, 12 ve 24 boştur. Kaynak dosya değiştirilmedi. Her başlığın altındaki hücre adresleri özgün Excel dosyasındadır.
+
+**UST ana hiyerarşisi:** `U∞ → Ω0 → ONL → Q16 ⊕ O1 → F17 → M17 → HΩ → Δ → TOm → ΦΩ → GR+QFT → (w0, wa, S8) → CMB → Black Holes → Four Cases → Cosmic Calendar → New Cycle`. Erken dönemin GR/QFT/kozmoloji/QEC/teknoloji tabloları bu ana zincirde yalnızca destekleyici modüller olarak ele alındı; hiyerarşinin yerine geçirilmedi.
+
+**Değerlendirme ilkesi:** 17 sayısı UST'nin kurucu **postulatı** olarak korunur. Matematiksel özdeşlikler, seçilen etkin modelin sonuçları, ampirik öngörüler ve sınanmamış hipotezler birbirine eşitlenmez. Bu denetim bir gözlemsel doğrulama değildir. Daha önceki UST-MASTER-17 tartışmalarındaki `H_17`, `Q16 ⊕ O1`, Omnium sıfır modu, `Kasa1–4`, Q/C etkileşimleri, kuantum stres-enerji, kovaryant geometri ve gravitonun türetilmesi hedefiyle karşılaştırma yapılmıştır.
+
+## I. Her çalışma sayfasının ayrı değerlendirmesi
+
+### 01 — Sayfa1 (A1:E354)
+İlk 18 satır GR denklemlerini ve varsayımsal “Ωm=0 kuantum düzeltmeleri”ni eşleştiriyor; 20–81 bağlantı, Bianchi ve açıklık matrisi içeriyor. 90–201 arasındaki T1–T43 ve 203–354 sabit ve formül doğrulama blokları tarihsel önem taşıyor. **Korunacak:** metrik→Christoffel→Riemann→Ricci→Einstein matematiksel bağımlılığı; `N_b`, `C_cb`, `T_Om` tanımlarının ilk kullanım kayıtları. **Ayrılacak:** Einstein tensörünü doğrudan kuantum beklentisiyle veya Schwarzschild yarıçapını evrensel `+ℓP` eklemesiyle değiştiren ifadeler eylemden türetilmiş değil. `Ωm=0` fiziksel olarak otomatik “yalnız kuantum vakumu” demek değil; radyasyon ve başka bileşenler kalabilir. B95–B291 aralığındaki adlandırılmış değişkenler birçok hesapta tanımsız. 11 hata hücresi var. Gözlem verileri ve önceki sonuçların “çözüldü” etiketleri deneysel kanıt olarak alınmamalı.
+
+### 02 — GR-QFT Analiz (A1:G155)
+Aşağıdan-yukarı QFT→GR ve yukarıdan-aşağı GR→QFT seçeneklerinin karşılaştırıldığı erken boşluk analizi. Wheeler–DeWitt, renormalizasyon, fermiyonik sektör, ADM, path integral ve graviton propagatörü önemli bağımsız denetim konuları olarak listelenmiş. **Korunacak:** sorun ayrıştırması ve alternatif güzergâh analizi. **Düzeltilecek:** yüzde “tamamlanma” skorlarının veri-temelli nesnel ölçü olmadığının açıklanması. `Ns,q` katsayısının tanımlanması GR–QFT birleşmesini tek başına kanıtlamaz; QCD'nin renk SU(3)'ünden veya temel parçacık sayımından 17 zorunlu sonucu çıkmaz.
+
+### 03 — UST Eksiklik Analizi (A1:F38)
+22 Nisan 2026 itibarıyla eksiklerin değerlendirmesi. Kuantum gravitasyon formalizmi, renormalizasyon, fermiyon alanı, trace anomali ve kuantum stres-enerji açık olarak belirtiliyor. **Korunacak:** denetim kontrol listesi. **Dikkat:** önerilen % hedefler ve sıralamalar bilimsel olasılık veya ampirik başarı ölçüsü değildir. Son Kasım 2026 UST-MASTER-17 analizinde klasik/yarı-klasik eylem ve bir-ilmek skaler katkı kurulmuş olmakla birlikte tam spin-2 türetim hâlâ açık.
+
+### 04 — UST Tam Analiz (A1:H134)
+Relativistik kütle, γ, Planck ölçekleri ve 17 boyut önerileri incelenmiş. **Korunacak:** `γ=1/sqrt(1-β²)` ve enerji-momentum bağıntısının standart karşılaştırma tabanı olarak kullanımı. **Ayrılacak:** `γmax=17`, `E=mc²(1-α/17)`, `Δt=γΔt0(1-T_Om γ)`, hızla değişen Schwarzschild yarıçapı gibi öneriler türetilmiş fizik yasaları değildir; bazıları yüksek γ'da işaret değiştirebilir. Planck uzunluğunun Lorentz büzülmesini evrensel sabit kayması olarak ele almak doğru değildir. Kaydedilmiş 1 `#VALUE!` var (D97).
+
+### 05 — UST Bilimsel Değerlendirme (A1:H110)
+30 soru için Popperci yanlışlanabilirlik matrisi. **Korunacak:** “özgün hesap”, “bağımsız ölçüm” ve “henüz sınanmayan iddia” ayrımını yapma niyeti; açık fiziksel test soruları. **Ayrılacak:** CMB/Hubble/LHC/LIGO için “kanıtlandı” ifadeleri, bu sayfadaki skor veya veri kaynağı adları tek başına doğrulama oluşturmaz. Özellikle `a2=1/17` ve 17'nin dinamik türetimiyle ilgili kendi uyarıları son modelde geçerlidir.
+
+### 06 — UST Makale Analizi (A1:H165)
+İlk UST makalesinin iddiaları, kozmolojik sabit problemi ve yanlışlanabilirlik açısından eleştirel analizi. **Korunacak:** `a2=1/17` için standart Seeley–DeWitt gerekçesinin bulunmadığı; 17'nin fiziksel zorunluluğunun henüz kanıtlanmadığı; fiziksel RG mekanizmasının kurulması gerektiği uyarıları (özellikle 134–148). **Ayrılacak:** metin içindeki “matematiksel tutarlı” gibi genel etiketlerin tüm teori için kanıt sayılması. Kozmolojik sabit sorununun açık bırakılması, sonraki sürümlerde görülmeyen önemli tarihsel kontrol.
+
+### 07 — UST Makale 2 Karşılaştırma
+**Boş çalışma sayfası.** Yalnız sayfa adı mevcut; hiçbir hesap, veri veya kanıt eklemiyor. Bu sayfaya ilişkin değerlendirme içerikten yapılamaz.
+
+### 08 — Fibonacci-17 Analiz (A1:O190)
+Fibonacci ` (F7+F8)/2=(13+21)/2=17`, `dim Cl(1,3)=16`, Fermat `2^4+1=17`, Q16+O1 ve belli bir Standart Model sayımı karşılaştırılmış. **Korunacak:** bu eşitlikler doğru aritmetik/cebir. **Düzeltilecek:** bunlar 17'nin fiziksel olarak zorunlu olmasını göstermeyen, kısmen aynı 16+1 seçiminden türetilmiş örüntülerdir. SU(1) trivial grubun Lie cebiri boyutu sıfırdır; Omnium'a bir durum eklemek ek fiziksel postulat/tanımdır. Fermat sayıları `F0=3,F1=5,F2=17` olarak indekslenirse 17 üçüncü Fermat asalıdır. Sayfanın kendi 136–160 aralığı fiziksel zorunluluğun bulunmadığını zaten belirtiyor.
+
+### 09 — Makale2 Analiz (A1:G153)
+İkinci makalenin 17-asal, parçacık sayımı, Markov zinciri ve ONL yorumunu tartışıyor. **Korunacak:** Markov süreci fikri, Omnium aracılı gözlenebilir aktarımın *açık kuantum sistem* limitine geçişinde incelenebilir. **Eksik:** sözlü “Markov chain” etiketi tek başına geçiş matrisi veya kuantum kanalının Kraus/Lindblad üreteci değil. Her adımın tamamen pozitif ve iz koruyan (CPTP) olması, mikroskobik üniter UST'den nasıl çıktığı türetilmeli. “18. parçacığın yokluğu” gibi serbest tür sayımları bağımsız parçacık fiziği öngörüsü sayılmaz.
+
+### 10 — UST-GR-QFT Sentez (A1:I450)
+En kapsamlı ilk sentez (404 veri satırı): fizik sabitleri, GR/QFT denklem envanteri, Noether/Bianchi, 17 türetimi ve `N_b` kök denemelerini içeriyor. **Korunacak:** tam bağımlılık ağacı; özellikle 301–414 arasında `a2=1/17` için gerçek kanıt olmadığını itiraf eden karşılaştırmalar. **Önemli iç çelişki:** `f(x)=x(1-x)+x²/4` için durağan nokta `x=2/3` (220–222). Ardından farklı bir `3x²−6x+2=0` denklemi ve keyfî `3/2` ölçeklemesiyle `(3−√3)/2` hedefe geçiliyor (223–228). İlk varyasyonel problem B0'ı türetmiyor. `G_tt=1/4` Einstein tensörü bileşeni olarak genelde geçerli değil; Schwarzschild vakumunda `G_tt=0`. **Olumlu öz-denetim:** 248–260 arası `T_Om^(1/T_Om)*e^(-1/2)` hipotezinin %99,8195 hatayla `BAŞARISIZ` çıktığı açıkça kayıtlı. Hata, son sürümlerde yeniden kullanılmamalı.
+
+### 11 — 17-Türetim Raporu (A1:G230)
+Clifford, Fibonacci, Fermat ve SM sayımı 17 sayısının “beş bağımsız türetimi” olarak sunulmuş. **Korunacak:** tam cebirsel kimlikler ve 17'li yapı kurma motivasyonu. **Ayrılacak:** 4×4 tetradın 16 bileşeni fiziksel olarak 16 bağımsız graviton modu değildir; lokal Lorentz ayarları ve difeomorfizmler vardır. `dim Cl(1,3)=16` doğru, fakat +1 Omnium seçimi ayrıca gerekçelendirilir. 143. satırda Minkowski metriği önceden kabul edilerek sonraki geometri “türetimi” için döngüsel mantık oluşuyor. 42. satırdaki türden `Tr ρ=17` normalleştirilmiş kuantum yoğunluk matrisi için doğru değildir; standart `Tr ρ=1`.
+
+### 12 — Sayfa2
+**Boş çalışma sayfası.** İçerik veya hesap yok.
+
+### 13 — UST-10 Eksiklik Çözüm (A1:F300)
+WdW, path integral, tensör, Dirac, Hawking, Bekenstein, graviton, heat kernel için sembolik formüller birleştirilmiş. **Korunacak:** tek belgede araştırma sorunlarını ortak denklemler halinde ele alma teşebbüsü. **Kritik:** `Tr(ρ_UST)=17` (42) olasılık normalizasyonuna aykırıdır; 17 boyut, iz normalizasyonuyla aynı değildir. `H_GR` ve `H_QFT` zaten başlangıçtan eklendiği için UST→GR+QFT türetimi yapılmış sayılmaz. `a2=1/17` ile `a2_std/17` farklı şeyler; (180–184) fiziksel katsayı belirlenmeden “ispat” değil. `C_{μν}` Ricci izsizi, Weyl veya vakum gerilimi gibi tutarsız alternatiflerle tanımlanmış; tek bir kovaryant eylem varyasyonuyla sabitlenmeli. C141/C153 `#VALUE!` hataları mevcut.
+
+### 14 — GR-QFT-UST Sentez v2 (A1:J133)
+Önceki sentezlerin performans ve formül özetleri. **Korunacak:** α/17, N_b, C_cb ve T_Om rakamlarının çapraz doğrulanması. **Ayrılacak:** %93,7 teorik tamamlanma fiziksel ispat göstergesi değildir. `a2` için C13'te 46039 Excel tarih seri numarası bulunuyor; `1/17` metin olarak hatalı içeri alınmış. Standart Model ve graviton sektörlerinin 17 sınıfları birbirine karıştırılmamalı.
+
+### 15 — UST-Final Sentez (A1:I127)
+8 “çözüldü” maddesi ve modifiye Einstein denklemi `G+Λg−(α/17)C=κ[N_b<T>+C_cbρ_Og]`. **Korunacak:** kaynak sektörlerinin ortak bir tensöre bağlanması isteği. **Eksik:** `C_{μν}` ve `ρ_O`'nun gerçek eylem varyasyonundan çıkması ve Bianchi ile ayrı ayrı değişen kaynakların tam enerji dengesini sağlaması. Bu denklemi GR'den türetmek, GR'yi ONL'den ortaya çıkarmakla aynı değildir. `T_Om` tünel genliğini doğrudan geçiş olasılığı saymak yanlıştır; olasılık genellikle `|T_Om|²` ile karşılaştırılır.
+
+### 16 — UST-Lambda-WdW (A1:E57)
+Kozmolojik sabit için tek aşamalı `α/17`, `T_Om`, `1/17` etkilerinin yaklaşık 10^−5–10^−8 seviyesinde yetersiz kaldığını doğru biçimde belirtiyor. **Korunacak:** bu açık başarısızlık denetimi ve WdW'nin araştırma yönü. **Ayrılacak:** `β_UST=(α/17)β` şeklindeki RG betası ve `H_GR+...` WdW yapısı türetilmiş değildir. 100 iterasyonun neden ortaya çıkacağı, buradaki fiziksel yöntemle açıklanmamıştır.
+
+### 17 — UST-Λ-WdW Çözüm (A1:L133)
+Wilson RG, running vacuum, WKB/Hartle–Hawking, minisuperspace bir arada. **Korunacak:** 87–97'de ilk baskılamanın hâlâ 115 büyüklük sırası eksik kaldığını kabul etmesi. **Ayrılacak:** yazılmış WdW eşitliğinin fiziksel Hilbert uzayı, operatör sıralaması, sınır koşulları ve ADM kısıt cebrini göstermeden “tamamlandı” sayılması; `H_GR` önceden kabul ediliyor. Kaydedilmiş 7 `#VALUE!` hücresi B17–B26 formül zincirini etkiliyor. Bu zincirin sonucu delil olamaz.
+
+### 18 — UST-Λ Çözüm Analizi (A1:G171)
+`(1/17)^100` tekrarı, enerji/yogunluk oranı, logaritma ve fiziksel yorum. **Korunacak:** `log10(17)=1.230448921378...` ve `(1/17)^100=9.0179508e−124` aritmetiği. **Kritik:** n=100, ölçülen yaklaşık 123 mertebeye bölme işlemiyle **geriye dönük seçiliyor**, bağımsız RG dinamiğinin sonucu değil. 150–171 bu sorunlardan bazılarını açıkça bildiriyor; buna rağmen `Λ çözüldü` denmiş. `17=(F7+F8)/2` fiziksel zorunluluk değildir. E63 `#NUM!`, D119 ve B129 `#NAME?` var.
+
+### 19 — UST-Tam Sentez v3 (A1:N181)
+GR/QFT/UST karşılaştırma matrisleri, örüntüler, kozmolojik sabit açıkları ve Bianchi özdeşliği denetimi. **Korunacak:** bu tabloların aynı sembolün farklı sürümlerdeki anlamını izlemeye yarayan envanter işlevi. **Ayrılacak:** “17 artık postulat değil”, “tam GR+QFT tutarlı” hükümleri hesaplanan fiziksel spin-2 veya yüksek enerji S-matrisiyle doğrulanmıyor. Geçerli `Tr ρ=1` ve `a2` gerçek heat-kernel katsayısı ayrımı sürdürülmeli.
+
+### 20 — UST-Konsolide v4 (A1:F81)
+Sonraki belgelerin başvuru parametre tablosu. **Korunacak:** sabitlerin logaritmaları ve 17^−100 değeri. **Ayrılacak:** %99,96 “uyum” logaritma eksenli benzerliktir. Kullanıcının dosyasındaki Planck/karanlık-enerji ölçekleri birlikte kullanıldığında yoğunluk oranı için doğrudan göreli hata yaklaşık %28,61 olur. n=100'e bağımsız RG jeneratörü verilmeden bu baskılamanın fiziksel mekanizma olduğu söylenemez.
+
+### 21 — UST-RG-100 Turetim (A1:D11)
+Sadece 10 veri satırlı bir ölçek oranı hesabı. `E_P=1.22×10^19 GeV`, `E_obs=2.3×10^-12 GeV`; enerji oranı 5.3043×10^30, dördüncü kuvvetten yoğunluk oranı 7.9164×10^122. **Korunacak:** enerji yoğunluğunun enerji ölçeğiyle dördüncü kuvvet ilişkisine ilişkin boyutsal karşılaştırma. **Sınır:** bu tablo RG beta fonksiyonunu, bloklama operatörünü veya 100 fiziksel iterasyonun neden zorunlu olduğunu türetmiyor.
+
+### 22 — RG-100-Turetim (A1:D110; veri 85–110)
+21. sayfanın devamı; yalnız 22 dolu satır mevcut. `17^-100` tam hesap, `99.9635%` logaritmik uyum ve `n=123/log10(17)` gösteriliyor. **Korunacak:** logaritmik eşleştirme hesabı. **Ayrılacak:** hedef oranla belirlenmiş n'nin “ilk ilkelerden türetim” etiketi; bağımsız açıklayıcı güç sağlamaz. Bu sayfadaki verilerde RG akış çekirdeği ya da koşuldan bağımsız ölçülebilir parametre yok.
+
+### 23 — UST-Final-Rapor-v5 (A1:H129)
+Kozmolojik sabit, path integral, erken RG ve deneysel durumların final sentezi. **Korunacak:** tarihsel sürüm izleme; alt modüllerin birbirine bağlanması çabası. **Ayrılacak:** `Z=∫Dg DO exp(iS)` yazılması fonksiyonel integral ölçüsünün ya da bütün enerjilerde üniterliğin kesin inşası değildir. `β_Λ=−Λ(μ/μ0)/17` gibi ölçek denklemleri sabit katsayı seçimi olduğundan gerçek alan içeriğinden çıkmış beta fonksiyonu olarak etiketlenmemeli. `n=99.881` ölçülen yoğunluk oranından geri çözülüyor.
+
+### 24 — UST-PathInt-Rigorous
+**Boş çalışma sayfası.** “Rigorous” başlığına rağmen hesap bulunmuyor.
+
+### 25 — UST-PI-Rigorous-v2 (A1:F51)
+Ölçü `Dg DO`, FP determinant, BRST, Wick dönüşü, ağırlıklı Omnium sabitleme denemeleri. **Korunacak:** path integral'de gauge fixing/FP/BRST sorunlarını birlikte ele alma gereği. **Kritik:** `DO=dO δ(O−O0)` Omnium'u dinamik olarak entegre etmek yerine belirli değere sabitliyor; gerçek Omnium dalgalanmalarını dışarı çıkarabilir. `s_UST=s+(α/17)s_O` yazılması `s_UST²=0` ispatı değildir. Ölçü ve gauge koşulunun difeomorfizm Jacobian'ı hesaplanmamış. B22 `#NAME?` hatalı. “Rigorously defined” niteliği elde edilmemiş.
+
+### 26 — UST-v5-FINAL-RAPOR (A1:F66)
+8 maddeyi tamamlanmış sayan yönetici özeti. **Korunacak:** özlü indeks ve hangi problemler üzerinde durulduğunun kaydı. **Ayrılacak:** 17 bağımsız fiziksel ispat, standart heat-kernel `a2`, 100 RG iterasyonu ve rigoröz path integralin başarıldığı hükümleri temel denklemler açısından geçerli değil. 46039 tarih-serisi sorunu `a2` hücrelerinde tekrar ediyor. Metindeki %87 genel tamamlanma skoru bilimsel doğruluk olasılığı değildir.
+
+### 27 — UST-Deneysel-Veri (A1:H118)
+ATLAS ROOT, LIGO HDF5, JWST FITS ve Euclid VOTable dosya *metadata* ve kolon haritası. **Korunacak:** test verisi için kolona dayalı analiz taslağı; özellikle redshift dağılımları, gravitational-wave frekansları ve çapraz kesitler. **Sınır:** yüklenen XLSX dosyası, adı verilen yüzlerce MB'lık gözlem dosyalarını içermez. Bu yüzden tablo, bağımsız gözlemsel analizi kanıtlamaz. `T_Om` ile LIGO testi için kaynak bağlaşımı ve sinyal modeli henüz tanımlanmalı; sadece sabitleri veri dosyası başlıklarıyla eşlemek yeterli değil. D85'te 46039 tarih-serisi var.
+
+### 28 — UST-Deneysel-Sonuc (A1:F121)
+Euclid/LIGO/LHC/JWST sayımları ve karşılaştırmalar. **Korunacak:** negatif sonuçların kayıtlı olması: LIGO “17 Hz” eşleşmemesi (88, 102–113), Euclid seçilen redshift dilimindeki 0.07176 ile 1/17=0.05882 farkı (78–82), JWST sinyal/gürültü ve LHC NaN belirsizlikleri. **Kritik:** `(1/17)^100` için kullanılan %99,9635, logaritma yüzde hesabı; Euclid bağımsız Λ yoğunluğu ölçümü değil. Redshift aralığındaki nesne oranının 1/17 olması hangi kozmolojik seçilim/üretim yasasından geldiği gösterilmeden tahmin değildir. LIGO “17 Hz” ile heat-kernel `1/17` boyutsal olarak doğrudan karşılaştırılamaz. 67 milyon örneğin ham analizi XLSX'de yeniden üretilemez.
+
+### 29 — UST Son Durum v5 (A1:G159)
+Önceki bütün analizlerin derlendiği sayfa; **Kasım 2026 UST çalışmalarına karşılaştırma açısından özellikle önemli**. 130–134'te “dört Kasa” kozmolojik bileşen (baryon/DM/radyasyon/DE) olarak, 142–145'te ise *mikro/fiziksel dünya/makro/total* katman olarak tanımlanıyor. Kasım modelindeki `Kasa1` mikro zaman, `Kasa2` 0.6 s tık, `Kasa3` kozmolojik öz-zaman, `Kasa4` yerel metrik saat ile aynı kavramlar değiller; **sürüm karışıklığı** var. Ayrıca `C152=1.1473177497302585`, metinsel `≈1` iddiasıyla açıkça uyuşmaz. `C134=1.0001`, belirtilen normalize bileşenlerin toplamıdır; bu gözlemsel UST kuramı kanıtı değildir. Bu sayfanın `N_b+C_cb=1` özdeşliği olasılık normu ile kozmolojik enerji bütçesini birbirine eşitlemeye yetmez.
+
+### 30 — UST-QEC 1-1 Qubit (A1:F180)
+17 tabanlı hata düzeltme, repetition code/surface code ve Monte Carlo örnekleri. **Korunacak:** 3-qubit tekrarlama kodunda `p_L=3p²−2p³` özdeşliği ve çok nadir hata olaylarını Monte Carlo'da görememenin Poisson gerekçesi. **Düzeltilecek:** `p=2.72×10^-7` için `p_L≈2.2195×10^-13`; 10 **milyon** denemede beklenen mantıksal hata `2.2195×10^-6` olur, metindeki `0.00222` değeri 1000 kat büyüktür. O hata sayısına 10 **milyar** deneme karşılık gelir. `p_ust=p α/17` fiziksel gürültü kanalından türetilmiş değil; aksi halde “UST ölçülen hata oranını otomatik bastırıyor” sonucu çıkmaz. Surface code eşiği `p_th=1/17` de ispatlanmış kod eşiği değildir. 
+
+### 31 — UST Gerçek Dünya Projeleri (A1:M15)
+Altı teknoloji projesi için maliyet, gelir ve uygulama hedefleri. **Korunacak:** QEC, kozmolojik analiz ve 17-sektörlü simülasyon yazılımı gerçek hesap/prototip doğrulamasına en uygun çalışma alanları olabilir. **Ayrılacak:** gelir, maliyet, “10× doğruluk”, “etkin yerçekimi sensörü” gibi tahminler deney veya müşteri doğrulaması değildir; fiziksel modeller başarılmadan iş planı getirisi olarak kullanılamaz. Her uygulama için girdi→deney protokolü→ölçülebilir fark tanımlanmalıdır.
+
+### 32 — UST-Teknoloji-Analiz (A1:O163)
+6 Temmuz 2026 tarihli, önceki 31 sayfanın teknoloji fizibilite sentezi. **Korunacak:** teknoloji alanlarına göre risk/TRL, ölçüm ve prototip planı; özellikle QEC ve 17'li kuantum simülasyonunun açık test edilebilirliği. **Düzeltilecek:** UST'nin QEC eşiğinin 5,88% olduğu, gravimetre veya LIGO hassasiyetinin belirli yüzde artacağı, `N_b` ve `T_Om` ile doğrudan donanım iyileştirmesi sağlanacağı yönündeki ifadelerin kaynak kod/deney desteği yok. Teknoloji hazır oluş seviyeleri ve ticari getiri öngörüleri teorik parametrelerin sayısal değerinden çıkmaz. D21'de `1/17` yerine 46039 tarih seri numarası bulunuyor.
+
+## II. Otomatik Excel hata envanteri
+
+Kaydedilmiş Excel sonuçlarında **25 hata hücresi** saptandı: Sayfa1'de 11 (`C95`, `A199`, `B283:B291`); UST Tam Analiz'de 1 (`D97`); UST-10 Eksiklik Çözüm'de 2 (`C141`, `C153`); UST-Λ-WdW Çözüm'de 7 (`B17`, `B18`, `B19`, `B21`, `B23`, `B24`, `B26`); UST-Λ Çözüm Analizi'nde 3 (`E63`, `D119`, `B129`); UST-PI-Rigorous-v2'de 1 (`B22`). Türler `#NAME?`, `#VALUE!`, `#NUM!`.
+
+**Excel'in `1/17` ifadesini tarihe dönüştürme kusuru:** 46039 sayısı Excel'in tarih seri numarasıdır; 1899-12-30 tarih tabanında **17 Ocak 2026**'ya karşılık gelir. Metinsel `a₂=1/17` ya da “QEC eşiği” diye kullanılmamalıdır. Bu 12 sayfada **tam 17 hücrede** görüldü: UST-GR-QFT Sentez, UST-10 Eksiklik Çözüm, GR-QFT-UST Sentez v2, UST-Final Sentez, UST-Lambda-WdW, UST-Λ Çözüm Analizi, UST-Tam Sentez v3, UST-PI-Rigorous-v2, UST-v5-FINAL-RAPOR, UST-Deneysel-Veri, UST-QEC 1-1 Qubit, UST-Teknoloji-Analiz. Tam koordinat listesi JSON envanterinde izlenebilir.
+
+## III. Önceki UST-MASTER-17 ile bütünleşik sayısal denetim
+
+### Korunacak ana sabitler
+
+`N=17` aksiyom; `α=0.0072973525693` ölçülen dış girdi; `B0=(3−√3)/2=0.6339745962155614`; `N_b=B0−α/17=0.6335453401820732`; `C_cb=1−N_b=0.3664546598179268`; `Δ=N_b−C_cb=0.2670906803641464`; `T_Om=e^(−2π N_b C_cb)=0.2325291346755397`; `T_Om²=0.0540697984729553`; `κ1=π N_b=1.9903413864320476`; `κ2=2π N_b=3.980682772864095`; `μ=N_b/T_Om=2.724584775435099`. Bu sayılar tekrar hesaplandığında tutarlı; fiziksel anlamları ise ayrıca deney gerektirir.
+
+### Yeni ve gerçek cebirsel örüntü: √3 oranı
+
+`B0=(3−√3)/2`, `C0=1−B0=(√3−1)/2` için `B0/C0=√3` **tam eşitliktir**. İnce yapı düzeltmesinden sonra `N_b/C_cb=1.7288505500`, yani √3'e yaklaşık eşit fakat tam değildir. `N_b+C_cb=1` bir seçilmiş parametre normudur; kozmik enerji/madde yoğunluklarının toplamını açıklamaz.
+
+### 17'nin tek sıfır modu ve aşırı yorum
+
+`L17=2I−S−S†` için tam `ker(L17)=span{O}` ve `rank(L17)=16` sonucu geçerlidir. Bu gerçek `16+1` spektral ayrışımı sağlar; `Q16` iç bölümü ile ontolojik C ve fiziksel parçacık türlerinin tamamını özdeşleştirmez. `a₂=1/17` diye yazılan oran, `Tr(P_O)/17=1/17` **normalize projektör izi** olabilir; 4D Seeley–DeWitt'in ikinci katsayısı değildir. Standart `Tr ρ=1` (normalized state) ve `Tr I17=17` ayrımı korunmalı.
+
+### Lambda mekanizmasının tam sayısal hesabı
+
+`17^-100=9.017950812726163e−124` ve log değeri `−123.0448921378` doğrudur. Dosyadaki ölçeklerden hedef `((2.3e−12)/(1.22e19))^4=1.263199721851493e−123`. Tahmin/hedef=0.7138974666, doğrudan yoğunluk hata oranı `%28.61025334` olur. “%99.9635 uyum” 123 log-mertebe ölçeği üzerinde hesaplanan yüzde olup ham yoğunlukların yüzdesi değildir. `n*=−log10(hedef)/log10(17)=99.88104816`; tam 100'e yuvarlama veri-kullanımlı parametre seçimidir. Aynı fiziksel RG işleminin 100 kez uygulanması veya ortalama enerjiye neden 1/17 faktörü uyguladığı elde edilmemiştir.
+
+### QEC Monte Carlo hesabı
+
+`p=2.72e−7`, `p_L=3p²−2p³≈2.2195e−13`. 10^7 deneyde `E[hatali]=2.2195e−6`, `P(sıfır)=exp(−2.2195e−6)≈0.9999977805`. Sayfa 30'da 0.00222 ve %99.78 değerleri bu numune büyüklüğü için yanlıştır. Gürültü kanalı üzerine ölçülen bir operasyon konulmadıkça `p -> (α/17)p` katsayısı sadece simülasyon girdisidir, UST etkisinin doğrulaması değildir.
+
+### Dört Kasa tarihsel anlam çatışması
+
+Nisan Sayfa 29'daki *kozmolojik bileşenler* (baryonik, DM, radyasyon, DE), aynı sayfanın ikinci kısmında *ölçek katmanlarına* dönüyor. Kasım UST-MASTER-17'de ise `Kasa1` mikro/Planck, `Kasa2` 0.6 s yerel tık, `Kasa3` kozmolojik öz-zaman, `Kasa4` relativistik yerel saat. Aynı isimle farklı büyüklükler kullanılmamalı. Sayfa 29 C152 değeri `1.1473177497`, metinsel “≈1” değil. `N_b+C_cb=1` kimliği kozmolojik Ω toplamına tek başına gerekçe değildir.
+
+### Kaynak ve geometri denklemlerinin yanlış eşlenmesi
+
+Belgede T40 `∇(G+Λg+ℏQ)=0`, UST ağırlık `ρ_eff=<Ψ|W|Ψ>`, `T_UST=ρ_eff T_QFT`, daha sonra 17'li `X`, fiziksel açı ve `F(ΦΩ)R` modelleri birbirinden farklı aşamalardır. Tek bir eylemde sektör enerjileri tutulursa Bianchi özdeşliği korunabilir. Ancak `∇T_QFT=0` iken `T_UST=ρ_eff T_QFT` ve `∂ρ_eff≠0` ise `∇T_UST=(∇ρ_eff)T_QFT≠0` olabilir. Bu nedenle tarihsel köprü ilişkisi son ortak eylemin tam kaynak muhasebesiyle değiştirilmedikçe enerji denklemi eksiktir.
+
+### Spin-2 gravitonun kökeni
+
+Eski `D_UST=D_M4⊗I_F+γ5⊗D_F` ve `S_EH` içeren ifadeler 4D geometriyi önceden kabul eder; UST'nin 17'li modlarından doğduğunu kanıtlamaz. Geçmiş konuşmada yalnızca 17 iç mod, kuantum durum geometrisi ve çoklu hücre varsayımıyla **koşullu etkin dalga metriği** kuruldu. Gerçek fiziksel spin-2 ve Einstein dinamiği hâlâ mikroskobik `17` hücrelerinin kolektif Hamiltonyeninin ikinci varyasyonundan çıkarılmalıdır. Eski “Regge 17 düğüm” ve “Lee–Wick bütün s'de üniter” metinleri bu boşluğu kapatmaz; gereken kısıt cebri ve optik teorem hesapları yoktur.
+
+## IV. Yeni örüntü adayları ve hangi biçimde sınanabilecekleri
+
+**Aday A — Tek sıfır modunun istatistiksel ağırlığı.** `Tr P_O/Tr I=1/17` tam özdeşliktir. Tam karışmış 17 durumlu bir hücre için Omnium ölçüm olasılığı 1/17 olur. **İlave koşullar altında** 100 bağımsız ölçümde her seferinde Omnium sonucu görme olasılığı `17^-100` olur. Bu sonuç bir *seçilim/postselection olasılığıdır*, fiziksel vakum enerji yoğunluğuna otomatik eşit değildir. 100 bağımsız fiziksel katmanın veya gerçek RG adımının mikroskobik türetimi gerekir. Bilgi korunumu, ölçülmeyen dallar ve entropi muhasebesi kontrol edilmelidir.
+
+**Aday A1 — Eski 1/17 ve yeni 17×17 dinamiği doğrudan karşılaştırması.** Önceki UST-MASTER17 modelinden `A=μ L17+κ_v W`, `μ=N_b/T_Om` ile, başlangıcı `C` harmonik modu alıp tek mikrobirim zaman `ψ=e^(−iA)C` uygulandığında `P_O(v1)=0.606848528798087`, `P_O(v2)=0.0317525489253171` bulunur. Bunlar uniform `1/17=0.0588235294118`'e eşit değildir. 100 bağımsız ve sabit olasılıklı varsayımsal seçilim yapıldığında sırasıyla `2.0325e−22`, `1.5061e−150`, uniform için `9.01795e−124` ortaya çıkar. Üniterlik Frobenius norm kalıntıları `8.47e−15` ve `6.91e−15` seviyesindedir. **Karar:** Dosyanın `(1/17)^100` kozmoloji yorumu, iki vitesli gerçek Omnium geçiş olasılıklarından türetilmiş değildir. Etkin RG spektrumu gerçek dinamik operatörden elde edilmelidir. Tekrarlı seçilim oranları fiziksel enerji yoğunluğuyla karıştırılmamalıdır.
+
+**Aday A2 — 1/17'nin gerçekten ortaya çıktığı özel mikro→makro işlem: tam konum-bazı faz kaybı.** 17 düğüm bazında `D_site(ρ)=Σ_{j=0}^{16}|j><j|ρ|j><j|` tamamen pozitif ve iz koruyan kanaldır. Uniform `O=(1,...,1)/√17` için, **hangi başlangıç kuantum durumuyla** gelinirse gelinsin `Tr(P_O D_site(ρ))=Σ_j(1/17)ρ_jj=1/17` tam özdeşliği sağlanır. Bu, önceki `H17` hesaplarında fazı koruyan `P_O=0.60685/0.03175` değerleriyle çelişmez: fark, faz bilgisinin mikroskobik olarak korunması ya da dış ortama kaybolmasıdır. Dolayısıyla erken dosyadaki 1/17 için matematiksel olarak somut bir *coarse-graining* işlemi bulmuş oluyoruz. **Fakat** bu tam dephasing kanalı UST'nin Kasa/NEFİ–RA–GÖK–Nİ dinamiğinden henüz türetilmedi. Özellikle tam dephasing'i 100 kez uygulayıp her seferinde Omnium ölçüm sonucunu postseçmek `17^-100` sonucu verir; bu seçilen dalın olasılığıdır, sistemin toplam fiziksel enerjisi veya kozmolojik sabit değeri değildir. `D_site` ile Hamiltonyen enerji korunumu genelde aynı olmayacağından çevre/ölçüm cihazının enerji bilançosu da hesaba katılmalıdır. **Bunu doğrudan test ettim:** aynı `A17` enerji ölçeğinde önceki ünite mikro-evrimden sonra `⟨A⟩=1.42218466` iken site-bazı tam dephasing sonrasında Vites 1'de `5.57715674`, Vites 2'de `5.78315130` oluyor. Dephasing'in enerji bilançosuna sırasıyla `+4.15497208` ve `+4.36096664` boyutsuz katkı giriyor. Bu işlem bedelsiz kozmolojik enerji baskılama olarak kullanılamaz; dinamik çevrenin karşılık gelen enerji alışverişi açıkça belirtilmelidir.
+
+**Aday B — Omnium arayüzünden etkin aktarım.** `HΩ` ve `A17` Hermitik olduğundan kapalı sistemde norm korunur. Kanal projeksiyonlarının değişimi `d<P_A>/dt=(i/ℏ)<[H,P_A]>` ile **tam ve tekrar üretilebilir** hesaplanır. Makrokozmosta tek yönlü akım elde etmek için açık sistem/coarse-graining işlemcisi (ör. iz koruyan tamamen pozitif kuantum kanal) gereklidir. Sayfa 9'un Markov fikrinin kurtarılabilecek kısmı budur; bütün fiziksel kanalları koşulsuz 1/17 ile çarpmak gerekmez.
+
+**Aday C — Aynı yerel tepki fonksiyonundan skaler yayılım ve geometri.** Çoklu 17-hücreli bir ağ varsa `H_micro`'nun kollektivize iki nokta fonksiyonlarından `σ(x,t)` ve `C^{ij}(x,t)` türetilip `sqrt(-g)g^{μν}=diag(−σ,C^{ij})` **koşullu** etkin metrik inşa edilebilir. Geçmiş Kasım çalışmasındaki bu eşitlik doğru bir matematiksel yöntemdir; fakat mevcut Excel dosyasında hücreler arası ağ, 3 bağımsız uzaysal yön, nedensel kayma/shift ve fiziksel spin-2 modu bulunmaz.
+
+**Aday D — Gerçek spin-2 testi için tüm mikroskobik ikinci varyasyon.** Dört boyutlu metrik başlangıçtan alınmadan mikroskobik parametrelere göre `δ²Γ_micro` kuantum/kollektif Hessian'ında `2` kütlesiz TT modun ve dört yerel ayar/kısıt yapısının bulunması gerekir. Aynı anda yerel QFT'nin doğrusal dispersiyon ve mikro-nedensellik limitleri hesaplanmalıdır. Bu, UST→{GR,QFT} hedefindeki açık ve tekleştirilebilir matematiksel sınamadır.
+
+## V. Kanonik denetim kararı ve devam modeli
+
+1. **Kanonik temel:** 17 postulatı, ONL yönlü arayüzü, `Q16 ⊕ O1` halka sıfır modu ve `H17` iki vitesi aynı anda tutulur. Sayfa 8'in beş matematiksel 17 özdeşliği *motif/bağlantı* olarak saklanır, fiziksel beş bağımsız ispat olarak sunulmaz.
+2. **Kanonik sayı sistemi:** `α,N_b,C_cb,T_Om,κ1,κ2` aynı birim ve sürümde sabitlenir. T_Om genlik/olasılık ayrımı korunur. `a2=1/17` yalnız projektörün normalize izi için kullanılabilir; fiziksel heat kernel katsayısı operatörden yeniden hesaplanmalıdır.
+3. **Kanonik dinamik:** Kapalı 17 Hilbert üniter evrimi → açık sistem/coarse-graining (gerekirse) → üç boyutlu yerel tepki fonksiyonları → etkin Lorentzian geometri → kütlesiz spin-2 test. Klasik Einstein eylemini en başa koyarak türetim elde edilmiş sayılmayacak.
+4. **Kozmolojik/deneysel aşama:** `17^-100` değerini gözlemden seçilmiş uyum *adayı* olarak tut; fiziksel RG eigenvalue ve 100 işlem sayısı türetilmeden kozmolojik sabit çözümü diye kullanma. Euclid, LIGO, LHC ve JWST tabloları gözlem dosyası metadata/ön raporudur, orijinal yeniden üretilebilir çıkarımlar olmadan kesin doğrulama değildir.
+5. **Uygulama aşaması:** QEC `p_L` cebiri gibi doğru deneysel benzetimler ayrı programlama projelerinde kullanılabilir, fakat fiziksel kanıt ile ticari ürün hazır oluşu ayrılmalıdır.
+
+**Nihai hüküm:** Arşivde yararlı hesaplar ve gerçek başarısızlık kayıtları var. En güçlü yapısal bulgu `17=16+1` iç mod ayrışımı, Omnium projektörü, gerçek üniter kanal akımları ve bunların yeni dönemin kovaryant kaynak hesaplarına bağlanabilir olmasıdır. Eksik fiziksel işlem, *tek bir 17-hücre dinamiğinden üç bağımsız uzaysal tepki yönü ve iki kütlesiz spin-2 mod* çıkarılmasıdır. RG'de `n=100` ve kozmoloji için `1/17` baskılamasını temel çözüm ilan etmek mevcut hesaplarla desteklenmiyor. UST'nin merkez hedefi değişmeden bunun kesin test edilebilir biçimi artık belirlenmiştir.

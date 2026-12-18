@@ -1,0 +1,121 @@
+{
+  "models": {
+    "ONL": {
+      "relation_transport": 1536,
+      "function_property": 1536,
+      "nested": 192,
+      "period_1": 4944,
+      "period_3": 5544,
+      "period_2": 1800
+    },
+    "OMNL": {
+      "relation_transport": 1536,
+      "function_property": 1536,
+      "nested": 192,
+      "period_1": 4944,
+      "period_3": 5544,
+      "period_2": 1800
+    },
+    "OONL": {
+      "relation_transport": 1536,
+      "function_property": 1536,
+      "nested": 192,
+      "period_1": 4944,
+      "period_3": 5544,
+      "period_2": 1800
+    },
+    "ONNL+": {
+      "relation_transport": 1536,
+      "function_property": 1536,
+      "nested": 192,
+      "period_1": 4944,
+      "period_3": 5544,
+      "period_2": 1800
+    }
+  },
+  "pairs": {
+    "ONL vs OMNL": {
+      "event_diff": 1196,
+      "shadow_diff": 1024
+    },
+    "ONL vs OONL": {
+      "event_diff": 2673,
+      "shadow_diff": 2673
+    },
+    "ONL vs ONNL+": {
+      "event_diff": 3231,
+      "shadow_diff": 3222
+    },
+    "OMNL vs OONL": {
+      "event_diff": 2829,
+      "shadow_diff": 2802
+    },
+    "OMNL vs ONNL+": {
+      "event_diff": 3162,
+      "shadow_diff": 3153
+    },
+    "OONL vs ONNL+": {
+      "event_diff": 2802,
+      "shadow_diff": 2646
+    }
+  },
+  "geometry": [
+    {
+      "d": 1,
+      "kernel_error": 0.5,
+      "bound": 0.5,
+      "min_eigen": 2.0,
+      "max_eigen": 2.0
+    },
+    {
+      "d": 2,
+      "kernel_error": 0.25,
+      "bound": 0.25,
+      "min_eigen": 0.9999999999999999,
+      "max_eigen": 2.0
+    },
+    {
+      "d": 3,
+      "kernel_error": 0.125,
+      "bound": 0.125,
+      "min_eigen": 0.9999999999999996,
+      "max_eigen": 1.9999999999999996
+    },
+    {
+      "d": 4,
+      "kernel_error": 0.0625,
+      "bound": 0.0625,
+      "min_eigen": 0.9999999999999996,
+      "max_eigen": 1.9999999999999987
+    },
+    {
+      "d": 5,
+      "kernel_error": 0.03125,
+      "bound": 0.03125,
+      "min_eigen": 0.9999999999999998,
+      "max_eigen": 1.9999999999999987
+    },
+    {
+      "d": 8,
+      "kernel_error": 0.00390625,
+      "bound": 0.00390625,
+      "min_eigen": 0.9999999999999989,
+      "max_eigen": 1.9999999999999996
+    },
+    {
+      "d": 16,
+      "kernel_error": 1.52587890625e-05,
+      "bound": 1.52587890625e-05,
+      "min_eigen": 0.9999999999999987,
+      "max_eigen": 2.000000000000001
+    },
+    {
+      "d": 32,
+      "kernel_error": 2.3283064365386963e-10,
+      "bound": 2.3283064365386963e-10,
+      "min_eigen": 0.999999999999998,
+      "max_eigen": 1.9999999999999996
+    }
+  ],
+  "prefix_checks": 8190
+}

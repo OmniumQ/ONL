@@ -1,0 +1,32 @@
+{
+  "ONL": {
+    "fiber_size": 2,
+    "states": 64,
+    "projection_classes": 8,
+    "max_preimages": 27,
+    "max_trace_bits": 5,
+    "roundtrips": 64,
+    "split_merge_union_checks": 16,
+    "split_merge_intersection_fail": 2
+  },
+  "OMNL": {
+    "fiber_size": 6,
+    "states": 262144,
+    "projection_classes": 8,
+    "max_preimages": 250047,
+    "max_trace_bits": 18,
+    "roundtrips": 262144,
+    "split_merge_union_checks": 16,
+    "split_merge_intersection_fail": 2
+  },
+  "OONL": {
+    "fiber_size": 6,
+    "states": 262144,
+    "projection_classes": 8,
+    "max_preimages": 250047,
+    "max_trace_bits": 18,
+    "roundtrips": 262144,
+    "split_merge_union_checks": 16,
+    "split_merge_intersection_fail": 2
+  }
+}

@@ -1,0 +1,8 @@
+model,defined,undefined,noncommuting_pairs,max_residual
+standard,297,27,0,0.0
+quantum,279,45,16,0.0
+ONL_dual,297,27,0,0.0
+OMNL_split,306,18,0,0.0
+OONL,306,18,40,0.0
+quantum_matched,306,18,40,0.0
+ONL_tau_minus1,324,0,0,4.577566798522237e-16

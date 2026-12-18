@@ -1,0 +1,50 @@
+quantum
+Rows A, columns B. E, X,Y,Z are algebra generators. I implicit in scalar.
+
++
+A/B | -3 | -2 | -1 | -0 | Omega | +0 | +1 | +2 | +3
+-3 | -2*X - 6 | -X - Z - 5 | -X - Z - 4 | -X - 3 | -X - 3 | -X - 3 | -X + Z - 2 | -X + Z - 1 | 0
+-2 | -X - Z - 5 | -2*Z - 4 | -2*Z - 3 | -Z - 2 | -Z - 2 | -Z - 2 | -1 | 0 | X - Z + 1
+-1 | -X - Z - 4 | -2*Z - 3 | -2*Z - 2 | -Z - 1 | -Z - 1 | -Z - 1 | 0 | 1 | X - Z + 2
+-0 | -X - 3 | -Z - 2 | -Z - 1 | 0 | 0 | 0 | Z + 1 | Z + 2 | X + 3
+Omega | -X - 3 | -Z - 2 | -Z - 1 | 0 | 0 | 0 | Z + 1 | Z + 2 | X + 3
++0 | -X - 3 | -Z - 2 | -Z - 1 | 0 | 0 | 0 | Z + 1 | Z + 2 | X + 3
++1 | -X + Z - 2 | -1 | 0 | Z + 1 | Z + 1 | Z + 1 | 2*Z + 2 | 2*Z + 3 | X + Z + 4
++2 | -X + Z - 1 | 0 | 1 | Z + 2 | Z + 2 | Z + 2 | 2*Z + 3 | 2*Z + 4 | X + Z + 5
++3 | 0 | X - Z + 1 | X - Z + 2 | X + 3 | X + 3 | X + 3 | X + Z + 4 | X + Z + 5 | 2*X + 6
+
+-
+A/B | -3 | -2 | -1 | -0 | Omega | +0 | +1 | +2 | +3
+-3 | 0 | -X + Z - 1 | -X + Z - 2 | -X - 3 | -X - 3 | -X - 3 | -X - Z - 4 | -X - Z - 5 | -2*X - 6
+-2 | X - Z + 1 | 0 | -1 | -Z - 2 | -Z - 2 | -Z - 2 | -2*Z - 3 | -2*Z - 4 | -X - Z - 5
+-1 | X - Z + 2 | 1 | 0 | -Z - 1 | -Z - 1 | -Z - 1 | -2*Z - 2 | -2*Z - 3 | -X - Z - 4
+-0 | X + 3 | Z + 2 | Z + 1 | 0 | 0 | 0 | -Z - 1 | -Z - 2 | -X - 3
+Omega | X + 3 | Z + 2 | Z + 1 | 0 | 0 | 0 | -Z - 1 | -Z - 2 | -X - 3
++0 | X + 3 | Z + 2 | Z + 1 | 0 | 0 | 0 | -Z - 1 | -Z - 2 | -X - 3
++1 | X + Z + 4 | 2*Z + 3 | 2*Z + 2 | Z + 1 | Z + 1 | Z + 1 | 0 | -1 | -X + Z - 2
++2 | X + Z + 5 | 2*Z + 4 | 2*Z + 3 | Z + 2 | Z + 2 | Z + 2 | 1 | 0 | -X + Z - 1
++3 | 2*X + 6 | X + Z + 5 | X + Z + 4 | X + 3 | X + 3 | X + 3 | X - Z + 2 | X - Z + 1 | 0
+
+*
+A/B | -3 | -2 | -1 | -0 | Omega | +0 | +1 | +2 | +3
+-3 | 6*X + 10 | 2*X - I*Y + 3*Z + 6 | X - I*Y + 3*Z + 3 | 0 | 0 | 0 | -X + I*Y - 3*Z - 3 | -2*X + I*Y - 3*Z - 6 | -6*X - 10
+-2 | 2*X + I*Y + 3*Z + 6 | 4*Z + 5 | 3*Z + 3 | 0 | 0 | 0 | -3*Z - 3 | -4*Z - 5 | -2*X - I*Y - 3*Z - 6
+-1 | X + I*Y + 3*Z + 3 | 3*Z + 3 | 2*Z + 2 | 0 | 0 | 0 | -2*Z - 2 | -3*Z - 3 | -X - I*Y - 3*Z - 3
+-0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+Omega | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
++0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
++1 | -X - I*Y - 3*Z - 3 | -3*Z - 3 | -2*Z - 2 | 0 | 0 | 0 | 2*Z + 2 | 3*Z + 3 | X + I*Y + 3*Z + 3
++2 | -2*X - I*Y - 3*Z - 6 | -4*Z - 5 | -3*Z - 3 | 0 | 0 | 0 | 3*Z + 3 | 4*Z + 5 | 2*X + I*Y + 3*Z + 6
++3 | -6*X - 10 | -2*X + I*Y - 3*Z - 6 | -X + I*Y - 3*Z - 3 | 0 | 0 | 0 | X - I*Y + 3*Z + 3 | 2*X - I*Y + 3*Z + 6 | 6*X + 10
+
+/
+A/B | -3 | -2 | -1 | -0 | Omega | +0 | +1 | +2 | +3
+-3 | 1 | 2*X/3 + I*Y/3 - Z + 2 | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | -2*X/3 - I*Y/3 + Z - 2 | -1
+-2 | -X/4 - I*Y/8 + 3*Z/8 + 3/4 | 1 | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | -1 | X/4 + I*Y/8 - 3*Z/8 - 3/4
+-1 | -X/8 - I*Y/8 + 3*Z/8 + 3/8 | Z/3 + 1/3 | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | -Z/3 - 1/3 | X/8 + I*Y/8 - 3*Z/8 - 3/8
+-0 | 0 | 0 | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | 0 | 0
+Omega | 0 | 0 | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | 0 | 0
++0 | 0 | 0 | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | 0 | 0
++1 | X/8 + I*Y/8 - 3*Z/8 - 3/8 | -Z/3 - 1/3 | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | Z/3 + 1/3 | -X/8 - I*Y/8 + 3*Z/8 + 3/8
++2 | X/4 + I*Y/8 - 3*Z/8 - 3/4 | -1 | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | 1 | -X/4 - I*Y/8 + 3*Z/8 + 3/4
++3 | -1 | -2*X/3 - I*Y/3 + Z - 2 | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | UNDEFINED | 2*X/3 + I*Y/3 - Z + 2 | 1

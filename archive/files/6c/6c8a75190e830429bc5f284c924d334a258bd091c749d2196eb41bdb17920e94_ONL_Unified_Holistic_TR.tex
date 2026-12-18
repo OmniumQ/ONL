@@ -1,0 +1,152 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array,graphicx,xcolor,tikz,caption}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\definecolor{sourcegold}{RGB}{217,119,6}
+\definecolor{lineblue}{RGB}{37,99,235}
+\definecolor{lineink}{RGB}{51,65,85}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 1pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.32}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=false,hypcap=false}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Niyazi ÖCAL}\fancyhead[R]{\small ONL / OMNL / OONL}\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\raggedbottom
+\newcommand{\plainline}[1]{\begin{tikzpicture}[x=1cm,y=1cm,>=stealth]
+\draw[<->,lineink,line width=.65pt] (0,0)--(14.7,0);
+#1
+\end{tikzpicture}}
+\newcommand{\onlLine}{\plainline{\foreach \x/\lab in {2/-2,3.8/-1,5.6/-0,9.1/+0,10.9/+1,12.7/+2}{\fill[lineink] (\x,0) circle(1.5pt);\node[above=4pt] at (\x,0){$\lab$};}\node[draw=sourcegold,rounded corners=2pt,fill=sourcegold!10,inner sep=4pt,text=sourcegold] at (7.35,0){$\boldsymbol{\Omega}_0$};\node at (.8,.35){$\cdots$};\node at (13.9,.35){$\cdots$};}}
+\newcommand{\stdLine}{\plainline{\foreach \x/\lab in {2/-2,4.675/-1,7.35/0,10.025/+1,12.7/+2}{\fill[lineink] (\x,0) circle(1.5pt);\node[above=4pt] at (\x,0){$\lab$};}\node at (.8,.35){$\cdots$};\node at (13.9,.35){$\cdots$};}}
+\newcommand{\omnlFallback}{\plainline{\foreach \x/\lab in {2/-2^-,3.8/-1^-,5.6/-0^-,9.1/+0^+,10.9/+1^+,12.7/+2^+}{\fill[lineink] (\x,0) circle(1.5pt);\node[above=4pt] at (\x,0){$\lab$};}\node[draw=sourcegold,rounded corners=2pt,fill=sourcegold!10,inner sep=5pt,text=sourcegold] at (7.35,0){$\boldsymbol{\Omega}_0$};\node at (.8,.35){$\cdots$};\node at (13.9,.35){$\cdots$};}}
+\newcommand{\oonlFallback}{\plainline{\foreach \x/\lab in {2/-2,3.78/-1,5.56/-0,9.14/+0,10.92/+1,12.7/+2}{\shade[ball color=lineblue!85] (\x,0) circle(.58);\draw[white,opacity=.65] (\x,0) ellipse(.58 and .20);\draw[white,opacity=.65] (\x,0) ellipse(.22 and .58);\node[white,font=\small\bfseries] at (\x,0){$\lab$};\node[white,font=\scriptsize] at (\x-.24,.31){$-$};\node[white,font=\scriptsize] at (\x+.24,.31){$+$};}\shade[ball color=sourcegold] (7.35,0) circle(.65);\draw[white,opacity=.65] (7.35,0) ellipse(.65 and .23);\draw[white,opacity=.65] (7.35,0) ellipse(.25 and .65);\node[white,font=\bfseries] at (7.35,0){$\Omega_0$};\node[white,font=\scriptsize] at (7.10,.34){$-$};\node[white,font=\scriptsize] at (7.60,.34){$+$};\node at (.8,.35){$\cdots$};\node at (13.9,.35){$\cdots$};}}
+\newcommand{\archline}[2]{\IfFileExists{#1}{\includegraphics[width=\linewidth]{#1}}{\resizebox{\linewidth}{!}{#2}}}
+
+\hypersetup{pdftitle={Bilimsel Düşüncenin ve Hesaplama Paradigmasının Birleşik ve Bütünsel Güncellenmesi: Kaynak Sayı, ONL Ailesi ve Kuantum Düşünme},pdfauthor={Niyazi ÖCAL}}
+\begin{document}
+\renewcommand{\figurename}{Şekil}
+\renewcommand{\tablename}{Tablo}
+\begin{center}{\LARGE\bfseries Bilimsel Düşüncenin ve Hesaplama Paradigmasının Birleşik ve Bütünsel Güncellenmesi: Kaynak Sayı, ONL Ailesi ve Kuantum Düşünme\par}\vspace{12pt}{\large Niyazi ÖCAL\par}\vspace{3pt}Bilgisayar Programcısı ve Bağımsız Araştırmacı\par ORCID: 0009-0003-6379-1479\par 9 Aralık 2026 --- Ankara, Türkiye\end{center}\vspace{5pt}
+
+Bu çalışma, Kaynak Sayı, Omnium Number Line (ONL) ve Omnium kavramlarını ortaya koyan önceki araştırmanın devamıdır [1]. Önceki çalışma, yerleşik bilimsel bilgiyi dışlamadan yeni bir sayı doğrusu ve yeni matematiksel temsil biçimleriyle matematik ve fizikte ne kadar ilerlenebileceğini sorgulamıştır. Burada araştırmanın konusu, bu sorunun arkasındaki daha genel düşüncedir: bilimsel düşüncenin, matematiksel temsilin, fiziksel modellemenin ve hesaplama teknolojilerinin birbirini değiştirebildiği birleşik ve bütünsel bir güncelleme mümkün müdür? ONL, Omnium Master Number Line (OMNL), Omnium Omega Number Line (OONL) ve ONL Unified Computational Model (ONL-UCM) bu araştırmanın birbirini tamamlayan gerçekleştirimleridir. Çalışma, yeni doğa yasalarının keşfedildiğini veya genel hesaplama üstünlüğünün ispatlandığını ileri sürmez; mevcut araştırmanın kurucu düşüncesini, hesaplanabilir örneklerini, sınırlarını ve gelişim yöntemini açıklar.
+
+Bilimsel ve teknolojik ilerleme yalnızca bilgi birikiminin artması değildir. Bir problemin hangi nesnelerle tanımlandığı, hangi ilişkilerin temel kabul edildiği, hangi bilgilerin işlem sırasında korunduğu ve hangi hesaplama araçlarının kullanılabilir olduğu, ulaşılabilecek sonuçları birlikte belirler. Matematik fiziksel sistemlerin temsilini etkiler; fiziksel problemler yeni matematiksel sorular doğurur; hesaplama teknolojileri incelenebilir sistemlerin boyutunu ve çözünürlüğünü değiştirir. Bu ilişkiler tek yönlü bir gelişim sırası oluşturmaz. Bilimsel düşünce ve onun araçları sürekli karşılıklı etkileşim içindedir. Bununla birlikte yeni araçların ortaya çıkması, bu araçları kullanırken benimsediğimiz bütün kurucu kabullerin kendiliğinden güncellendiği anlamına gelmez. Kuantum hesaplama çağının sağladığı olanaklar, araştırmacının düşünce ve temsil alışkanlıklarını da yeniden incelemesi için bir gerekçe oluşturur.
+
+Bu makalede \emph{Holistic} ve \emph{Unified} terimleri araştırmanın kendi metodolojik dilinde kullanılmaktadır. Holistic, mevcut bilimsel paradigmada da bulunan, parçaları ilişkileriyle birlikte bir bütün olarak ele alma yaklaşımını ifade eder. Unified ise ONL ailesinin kurucu vurgusudur: matematiksel nesneler, içsel durumlar, kaynak seçimi, geometri, ölçek, fiziksel model ve hesaplama mekanizmaları ortak işlem yapısı içerisinde birbirlerinin dinamiğini etkiler. ONL ailesi yapısı gereği her iki yaklaşımı birlikte taşımayı hedefler; dolayısıyla burada önerilen metodoloji \emph{Unified + Holistic} olarak adlandırılmaktadır. Bu kullanım, tarih boyunca geliştirilmiş bütün birleşik bilimsel yaklaşımların ONL'ye özgü olduğu iddiası değildir. Fark, yalnızca bütünlüğün gözlem ve yorumda korunmasından ziyade, ortak hesaplama yapısının işleyişinde de temsil edilmesinin hedeflenmesidir. Analitik olarak bir değişkeni veya mekanizmayı ayrı tanımlamak mümkündür; ancak tanım sırasında yapılan ayrıştırmanın sistemin gerçek işleyişinde bağımsızlık anlamına gelmesi gerekmez.
+
+Araştırmacı olarak kendimi mevcut bilimsel paradigma ile geliştirmeye çalıştığım paradigma arasındaki gerilimin içerisinde konumlandırıyorum. Bir yandan günümüzün matematiksel dilini, eğitimini ve teknolojilerini kullanıyor; diğer yandan bunların hangi varsayımlar altında geliştiğini ve hangi alternatif temsil olanaklarını sınırlandırabileceğini sorguluyorum. Bu durum benim için tamamlanmış bir düşünsel dönüşüm değil, araştırmanın kendisidir. Mevcut bilgiye dayanmak ile onun kurucu varsayımlarını yeniden değerlendirmek arasında zorunlu bir çelişki yoktur. Eski düşünme biçiminin araçlarıyla yeni düşünme biçiminin olanaklarını araştırırken, araştırmacının kendi zihinsel paradigması da değişir. Bu nedenle ONL'nin geliştirilmesi, araştırmacıdan bağımsız bir formül üretme sürecine indirgenemez. Araştırma problemlerinin seçimi, kavramların tanımı ve elde edilen sonuçların yorumlanması da aynı güncellemenin içerisindedir.
+
+Kuantum düşünme, bu makalede beynin fiziksel olarak kuantum bilgisayarı gibi çalıştığına ilişkin bir iddia değildir. Çoklu olasılıkları, içsel durumları, doğrusal ve doğrusal olmayan ilişkileri, farklı yönleri, ölçekleri ve geometrileri karşılıklı bağımlılıklarıyla birlikte değerlendirmeyi öneren bir problem çözme yaklaşımıdır. Bir problemin yalnızca tek bir temsil üzerinden incelenmesi yerine, temsilin kendisinin de problem koşullarıyla değişebileceği kabul edilir. Klasik ve kuantumsal hesaplama, deterministik ve olasılıksal yöntemler, sonlu ve sonsuz boyutlu temsiller arasında peşinen dışlayıcı bir seçim yapılması gerekmez. Bunların hangi koşullarda birlikte kullanılabileceği araştırılır. Bu yaklaşımın kuantum mekaniğindeki süperpozisyon, dolanıklık veya ölçüm kavramlarıyla kurduğu ilişki, fiziksel bir eşdeğerlik olarak değil, önce araştırma metodolojisi bakımından anlaşılmalıdır. Fiziksel eşdeğerlikler ancak açık matematiksel modeller ve deneysel sonuçlarla kurulabilir.
+
+ONL'nin ortaya çıkmasına yol açan temel sorunlardan biri, skaler bir sonuç ile o sonucu üreten matematiksel durumun aynı şey olup olmadığıdır. Sıfır, mevcut matematikte vazgeçilmez bir kavramdır. Toplamsal birim, koordinat başlangıcı, sınır değeri, bir operatörün sıfır özdeğeri veya bir ölçümün sonucu olarak farklı roller oynar. Bu rollerin tamamı aynı matematiksel problem değildir. Bununla birlikte bir hesaplama yalnızca skaler değeri sakladığında, sonraki işlem için gerekli olabilecek içsel bilgi kaybolabilir. ONL'nin araştırdığı sıfır engeli, bu tür bilgi kaybı ve tekil işlem koşullarının hangi ölçüde kaynak merkezli temsillerle ele alınabileceği sorusudur. Bir nesnenin sıfır izdüşümüne sahip olması onun cebirsel olarak sıfır nesnesi olmasını gerektirmez:
+\[
+\pi_\chi(A)=0_K,\qquad A\ne 0_{\mathcal A}.
+\]
+Bu ayrım, sıfırı ortadan kaldırmayı veya gerçek cebirsel sıfırın tersini tanımlamayı amaçlamaz. Hesaplama sırasında hangi tür sıfırla karşılaşıldığını ve hangi bilginin hâlâ mevcut olduğunu belirlemeyi amaçlar. Limit, diferansiyel denklem, rank kaybı, sıfır determinant ve fiziksel tekilliklerin tümünün bu yolla çözüleceği gösterilmemiştir. Ancak bu sorunların birbirleriyle ilişkilerinin yeni bir hesaplama yaklaşımı içerisinde araştırılması mümkündür.
+
+Kaynak Sayı, belirli bir sonlu sayı veya klasik sıfıra verilmiş yeni bir ad değildir. Araştırmanın kurucu kabulünde sonsuz sayı ailelerini kapsayan bir kaynak düşüncesi bulunmaktadır. Hesaplama koşullarına göre ilgili sayı türü, içsel durum, cebir ve temsil seçilebilir. Bu düşünce, hesaplanamaz bir değerin hiçbir işlem maliyeti olmadan elde edilebileceği anlamına gelmez. Kaynak kapasitesi ile etkin olarak kullanılabilen hesaplama kaynağı aynı değildir. Sonlu veya sonsuz bir kaynak ailesinde seçimin hangi matematiksel yasa, erişim maliyeti ve hata koşulu altında yapılacağı açıkça belirtilmelidir. ONL'de tek ortak kaynak merkezi $\Omega_0$ bulunmaktadır. $-0$ ve $+0$ bu merkezin yönlü içsel durumlarıdır; ayrı fiziksel veya geometrik merkezler değildir. Kaynak sıfırı için arşivde kabul edilen $\mathsf{0}_{\Omega}[\chi;\Psi]$ gösterimi, koşulu ve korunan içsel durumu belirtir [2]. Kaynak merkezinin kendisi, bu gösterimle temsil edilen her cebirsel elemanla özdeş değildir.
+
+\begin{center}\begin{minipage}{\linewidth}
+\small\textbf{OONL}\par\noindent\archline{figures/oonl_number_line.png}{\oonlFallback}\par\vspace{4pt}
+\textbf{OMNL}\par\noindent\archline{figures/omnl_number_line.png}{\omnlFallback}\par\vspace{4pt}
+\textbf{ONL}\par\vspace{5pt}\noindent\resizebox{\linewidth}{!}{\onlLine}\par\vspace{6pt}
+\textbf{Standart sayı doğrusu}\par\vspace{5pt}\noindent\resizebox{\linewidth}{!}{\stdLine}
+\captionof{figure}{Özgün ONL ailesi gösterimleri. OMNL ve OONL arşiv çizimleri; ONL ve standart sayı doğrusu aynı gösterim dilinde. Yön etiketleri ayrı kaynak merkezleri değildir.}\end{minipage}\end{center}
+
+Şekil 1'deki sayı doğruları araştırmanın gelişimini gösterir. ONL, kaynak ve yön bilgisini sayı temsilinin içerisine alır. OMNL'de üstten alta hesaplama önceliği ve alt katmanlardan üst katmanlara geri besleme düşüncesi vardır. OONL, Kaynak Sayı dahil her sayı için dinamik bir içsel durum geometrisi öngörür. Küresel gösterim, bir sayının yalnızca tek yön veya tek değerle temsil edilmesi gerekmediğini anlatır; fiziksel parçacıkların küresel olduğu, bu temsillerin üç boyutla sınırlı bulunduğu veya bütün matematiksel durumların fiziksel kübitler olduğu anlamına gelmez. Bu üç model, birbirinden kopuk alternatifler değildir. Ortak kaynak düşüncesinin farklı koşullarda kullanılabilecek, ilişkili matematiksel gerçekleştirimleridir. Geometri, yön, açı, rank, cebirsel derece ve boyut birbirleriyle ilişkili olmakla birlikte aynı büyüklük değildir. ONL ailesinin bütünsel yaklaşımı bu farkların yok sayılmasını değil, ortak dinamik içerisindeki ilişkilerinin korunmasını gerektirir.
+
+Bu yaklaşımın hesaplamaya nasıl yansıdığını görmek için 9 Aralık 2026 tarihli ONL-SIM R02 arşivindeki dört işlem sonuçları kullanılabilir [3]. Tablolar 1--4'te, dokuz etiketli özgün hesaplama kümesinden seçilen ortak örnekler verilmektedir. Buradaki $2$, $3$ ve $\Omega_0$ sütun etiketleri bütün satırlarda aynı skaler izdüşüme sahip olsa da aynı cebirsel nesneyi göstermez. Standart cebirde bu etiketler $2,3,0$; kuantum cebiri karşılaştırmasında $2I+Z,3I+X,0$; ONL ve OMNL örneklerinde $2+E,3+E,E$; OONL'de $2I+Z,3I+X,Y$ ile temsil edilmiştir. ONL örneğinde $E^2=0$, OMNL örneğinde $E^2=1$ seçilmiştir. $X,Y,Z$ Pauli matrisleri, $I$ birim operatör, $i$ sanal birimdir. Skaler terimler operatör satırlarında $I$ ile çarpılmış olarak anlaşılır. Bu seçimler modellerin tamamının tanımı değildir. Kaynak merkezinin sonlu cebirsel temsilidir. Bölme sağdan ters operatörle çarpımdır; ters bulunmadığında işlem tanımsızdır. Sonuçlar arşivdeki sembolik aritmetiğe dayanır.
+
+\begin{center}\begin{minipage}{\linewidth}\small\setlength{\tabcolsep}{3pt}
+\captionof{table}{Toplama tablosu: R02 arşivinden seçilmiş ortak örnekler.}
+\begin{tabularx}{\linewidth}{@{}l*{4}{>{\centering\arraybackslash}X}@{}}\toprule
+Sistem & $2+3$ & $2+\Omega_0$ & $\Omega_0+2$ & $\Omega_0+\Omega_0$\\
+\midrule
+Standart & $5$ & $2$ & $2$ & $0$\\
+Kuantum & $X + Z + 5$ & $Z + 2$ & $Z + 2$ & $0$\\
+ONL & $2 E + 5$ & $2 \left(E + 1\right)$ & $2 \left(E + 1\right)$ & $2 E$\\
+OMNL & $2 E + 5$ & $2 \left(E + 1\right)$ & $2 \left(E + 1\right)$ & $2 E$\\
+OONL & $X + Z + 5$ & $Y + Z + 2$ & $Y + Z + 2$ & $2 Y$\\
+\bottomrule\end{tabularx}\end{minipage}\end{center}
+\begin{center}\begin{minipage}{\linewidth}\small\setlength{\tabcolsep}{3pt}
+\captionof{table}{Çıkarma tablosu: R02 arşivinden seçilmiş ortak örnekler.}
+\begin{tabularx}{\linewidth}{@{}l*{4}{>{\centering\arraybackslash}X}@{}}\toprule
+Sistem & $2-3$ & $2-\Omega_0$ & $\Omega_0-2$ & $\Omega_0-\Omega_0$\\
+\midrule
+Standart & $-1$ & $2$ & $-2$ & $0$\\
+Kuantum & $- X + Z - 1$ & $Z + 2$ & $- (Z + 2)$ & $0$\\
+ONL & $-1$ & $2$ & $-2$ & $0$\\
+OMNL & $-1$ & $2$ & $-2$ & $0$\\
+OONL & $- X + Z - 1$ & $- Y + Z + 2$ & $Y - Z - 2$ & $0$\\
+\bottomrule\end{tabularx}\end{minipage}\end{center}
+\begin{center}\begin{minipage}{\linewidth}\small\setlength{\tabcolsep}{3pt}
+\captionof{table}{Çarpma tablosu: R02 arşivinden seçilmiş ortak örnekler.}
+\begin{tabularx}{\linewidth}{@{}l*{4}{>{\centering\arraybackslash}X}@{}}\toprule
+Sistem & $2\times3$ & $3\times2$ & $2\times\Omega_0$ & $\Omega_0\times\Omega_0$\\
+\midrule
+Standart & $6$ & $6$ & $0$ & $0$\\
+Kuantum & $2 X + i Y + 3 Z + 6$ & $2 X - i Y + 3 Z + 6$ & $0$ & $0$\\
+ONL & $5 E + 6$ & $5 E + 6$ & $2 E$ & $0$\\
+OMNL & $5 E + 7$ & $5 E + 7$ & $2 E + 1$ & $1$\\
+OONL & $2 X + i Y + 3 Z + 6$ & $2 X - i Y + 3 Z + 6$ & $- i X + 2 Y$ & $1$\\
+\bottomrule\end{tabularx}\end{minipage}\end{center}
+\begin{center}\begin{minipage}{\linewidth}\small\setlength{\tabcolsep}{3pt}
+\captionof{table}{Bölme tablosu: R02 arşivinden seçilmiş ortak örnekler.}
+\begin{tabularx}{\linewidth}{@{}l*{4}{>{\centering\arraybackslash}X}@{}}\toprule
+Sistem & $2\div3$ & $2\div\Omega_0$ & $\Omega_0\div2$ & $\Omega_0\div\Omega_0$\\
+\midrule
+Standart & $\frac{2}{3}$ & \textit{Tanımsız} & $0$ & \textit{Tanımsız}\\
+Kuantum & $\frac{- 2 X - i Y + 3 Z + 6}{8}$ & \textit{Tanımsız} & $0$ & \textit{Tanımsız}\\
+ONL & $\frac{E + 6}{9}$ & \textit{Tanımsız} & $\frac{E}{2}$ & \textit{Tanımsız}\\
+OMNL & $\frac{E + 5}{8}$ & $2 E + 1$ & $\frac{2 E - 1}{3}$ & $1$\\
+OONL & $\frac{- 2 X - i Y + 3 Z + 6}{8}$ & $- i X + 2 Y$ & $\frac{- i X + 2 Y}{3}$ & $1$\\
+\bottomrule\end{tabularx}\end{minipage}\end{center}
+
+Toplama ve çıkarma, içsel durumların birleşmesini veya birbirini götürmesini gösterirken çarpma, seçilen cebirin içsel etkileşimini doğrudan sonuca taşımaktadır. Örneğin aynı skaler izdüşümlü iki etiket için ONL gerçekleştiriminde kaynak çarpımı nilpotent olabilirken, OMNL gerçekleştiriminde kaynak çarpımı birim elemanı üretebilir. OONL'de çarpım sırası içsel yönler nedeniyle sonucu değiştirebilir. Bu davranışlar ilgili dual, split-complex ve Pauli cebirlerinde zaten bulunan matematiksel özelliklerdir. Burada onları yeni bir teorem olarak ileri sürmek yerine, ortak kaynak merkezli hesaplama içerisinde hangi koşullarda hangi yapının etkinleştirilebileceğini araştırıyoruz. Aynı operatör girdileri ve aynı işlem yasaları verildiğinde OONL ile eşlenmiş standart kuantum operatör kontrolünün bütün 324 hücresi, tanımsız bölümler dahil, eşleşmektedir. Bu eşleşme gizlenmemeli, tersine modelin geçerli bir kontrolü olarak değerlendirilmelidir. Tablolardaki farklılıklar yalnızca sayı doğrusunun başlangıç etiketini değiştirmekten değil, içsel temsil ve işlem koşullarından doğmaktadır.
+
+Aynı başlangıç durumu farklı cebirsel koşullarda doğrusal, üstel veya dönemsel örüntüler oluşturabilir. $E^2=0$ koşulunda $(1+E)^n=1+nE$, $E^2=1$ koşulunda ise $n\geq1$ için $(1+E)^n=2^{n-1}(1+E)$ elde edilir. $E^2=-1$ koşulundaki kuvvetler dört adımlı dönem oluşturabilir. Bu sonuçlar bilinen cebirsel davranışlardır. Kaynak matematiği bakımından önemli olan, örüntüyü meydana getiren koşulun sonraki hesaplamada korunması, gerekirse değişmesi ve bu değişimin sistemin bütün dinamiğine aktarılmasıdır. Arşivdeki 28 adet $9\times9$ işlem tablosunda 2.268 işlem hücresi, 2.115 tanımlı işlem ve 153 tanımsız bölüm kaydedilmiştir. Beş ana gerçekleştirim ve iki kontrol vardır. Kaynak sıfırının nilpotent olduğu durumda ters bulunmadığı, terslenebilir operatör olduğu durumda ise belirli bölümlerin tanımlı olduğu görülmektedir. Bunlar gerçek sıfıra bölümün çözüldüğü anlamına gelmez. Tam tablolar ve özgün veri dosyaları bu çalışmanın kaynak paketinde korunmaktadır [3].
+
+Sıfır ve kaynak bilgisinin korunması, yalnızca dört işlemle sınırlı değildir. ONL-ZERO-R1 arşivinde seçilmiş ortogonal koordinat örneklerinde, yalnızca skaler sıfır bilgisi kullanılarak kaynak elenmesi 153 durumun 72'sinde belirlenen hata toleransını ihlal etmiştir [4]. Bu, seçilmiş test ailesinin sonucudur; bütün klasik hesaplama yöntemlerinin aynı hataya düşeceği anlamına gelmez. Tamamlayıcı kaynak bilgisinin tutulduğu SR gerçekleştiriminde, tekil bir dönüşümün kaybettiği bilginin genişletilmiş bir temsil içinde korunabildiği örnekler mevcuttur. Bu, tekil dönüşümün kendi tersinin bulunduğu anlamına gelmez. Diferansiyel matematikte ise sıfır fonksiyon değerine rağmen sıfır olmayan türev bilgisinin bir içsel bileşen olarak temsil edilebilmesi benzer bir araştırma olanağı yaratır. ONL ailesinin sorusu, bu bilgilerin yalnızca ayrı bir hesaplamada elde edilmesi değil, kaynak seçimi ve sonraki evrim içerisinde birlikte kullanılmasının hangi koşullarda mümkün olduğudur.
+
+Hesaplama sırasında kaybedilen veya yanlış yorumlanan bilgi, yalnızca içsel cebirsel durum değildir. Başlangıç noktası, sıra, indeks, dönem, dönüş sayısı ve ölçek de sonuçları etkileyebilir. Örneğin bir sıra etiketi ile tamamlanmış dönemlerin sayısı aynı değildir. Sıra numarası bir koordinat gibi kullanıldığında referans kayması meydana gelebilir; doğru dönüşüm kullanıldığında ise böyle bir hata oluşmaz. ONL-SIM R01 bu bilgilerin tutarlı şekilde temsil edilmesini incelemiş, arşivde 42.635 kesin aritmetik kontrolün başarıyla sonuçlandığı kaydedilmiştir [5]. R02'nin kaynak merkezli önerisi, referans ve ölçeğin Kaynak Sayıya bağlı olmasıdır:
+\[
+ u_\Omega=\frac{x-o(\Omega_0,t)}{h(\Omega_0,t)},\qquad h(\Omega_0,t)>0.
+\]
+Bu koordinatın sıfır olması, bütün kaynak bileşenlerinin veya fiziksel büyüklüklerin sıfır olmasını gerektirmez. Referans ve ölçek zamana bağlı değişirse koordinat dinamiği de bu değişimleri taşır. Zaman, açı ve üstel ölçeklendirme ancak uygun model ilişkileri tanımlandığında bu yapıya bağlanabilir. R02 aritmetik testlerinde sabit bir referans ve ölçek kullanılmıştır; dinamik R02'nin tüm UCM sistemine geri beslemeli entegrasyonu henüz gerçekleştirilmemiştir.
+
+ONL-UCM, bu düşüncelerin ayrı ayrı hesaplama teknikleri olarak bırakılmaması için geliştirilmiştir. Kaynak aritmetiği (AR), kaynak sıfırı (NULL), koşullu dönüşümler (MT), tamamlayıcı bilgi geri kazanımı (SR), kuantumsal bölüm (QD), kaynak sıralaması (SORT), adaptif kaynak seçimi (AS), dinamik rank (RAD), hata kontrolü (X1/X2) ve kaynak referansı (SIM), ortak araştırma yapısının ilişkili mekanizmalarıdır. Mevcut birleşik R01 gerçekleştiriminde SORT güncelleme sırasını, AS etkin kaynakları, RAD tensör temsilinin rankını ve hata bütçesi sonraki seçimi etkiler. Kaynak seçiminin sonucu bir sonraki hesaplama adımına aktarılır [6]. Ancak arşiv kaydı da açıkça belirtmektedir: tamamlayıcı SR bilgisi arşivlenmekte, dinamiğe yeniden enjekte edilmemekte; hesaplama her adımda yoğun temsile dönmektedir. Dolayısıyla bütün mekanizmaların evrensel olarak ve eşzamanlı çalıştığı sonucuna varılamaz. Birleşik ve bütünsel araştırma hedefi ile mevcut sayısal gerçekleştirim arasında bu ayrım korunmalıdır.
+
+8 Aralık tarihli birleşik UCM R01 kaydında dokuz senaryo, referanslar dahil 36 çözüm ve 1.800 zaman adımı bulunmaktadır. En büyük sonlu durum uzayı 728 boyutludur. Kayıtlı maksimum ince çözüm farkı yaklaşık $5.15\times10^{-4}$ olup belirlenen 0,001 toleransının altındadır. Ancak dokuz senaryonun hiçbirinde hesaplanan muhafazakâr teorik üst sınır aynı toleransın altında değildir. Üç tam modelde tepe tensör katsayısı sayısı 406, 436 ve 432 olarak raporlanmıştır; yoğun temsil 728 katsayı içermektedir. Bu temsil azalması, programın gerçek bellek tüketiminin veya çalışma süresinin aynı oranda azaldığını göstermez. OMNL öncelik deneylerinde işlem sayıları aynı kalırken ölçülen küçük süre farkları genel algoritmik hızlanmayı kanıtlamamıştır [7]. OONL'nin 1.048.576 boyutlu operatör evrimi de blok köşegen yapının klasik CPU üzerindeki gerçekleştirimidir; kuantum donanım deneyi değildir [8]. Bu kayıtlar, araştırmanın uygulanabilir örneklerinin bulunduğunu ve hangi açıkların henüz kapatılamadığını birlikte göstermektedir.
+
+Bütünleşik yaklaşımın fiziksel araştırmalara taşınmasında matematiksel temsil ile fiziksel gerçekleşme arasındaki ilişki, ortak dinamiğin bir parçası olarak kurulmalıdır. Bir durumun içsel bileşenleri olması, o durumun fiziksel kuantum süperpozisyonunda bulunduğunu tek başına göstermez. Benzer şekilde normu koruyan doğrusal olmayan bir hesaplama denklemi, tek başına fiziksel kuantum evriminin yeni bir yasası değildir. Ölçüm, olasılık, nedensellik, enerji, bilgi ve gözlenebilirlerin matematiksel ilişkileri fiziksel deneylerle birlikte ele alınmalıdır. ONL'nin matematiksel düşüncesi kuantum cebiri, operatörler, dinamik geometri, gürültü, dekoherens, hata düzeltme ve termal yük gibi problemleri ortak araştırma programı içinde değerlendirmeye açıktır. Bu alanlardaki önceki deneylerin kapanış durumları korunmaktadır; burada GR--QFT birleşiminin, P--NP probleminin veya kuantum hata düzeltmenin çözüldüğü ileri sürülmemektedir. Araştırmanın hedefi, fiziksel ve hesaplamalı olanakları genişletebilecek yeni ortak modellerin hangi koşullarda geliştirilebildiğini anlamaktır.
+
+Bu araştırmanın diğer temel yönü bilimsel ve teknolojik tersine mühendisliktir. Tamamen yeni bir matematiksel düşüncenin olgunlaşması, uygulamalarının ortaya çıkması ve bilimsel topluluk tarafından anlaşılması uzun tarihsel süreçler gerektirebilir. Bugün ise önceki dönemlerde bulunmayan sembolik ve sayısal hesaplama sistemleri, yapay zekâ, yüksek performanslı bilgisayarlar, kuantum simülatörleri, fiziksel kuantum işlemciler ve bilimsel veri arşivleri mevcuttur. Bu araçlar kullanılarak mevcut matematiksel ve fiziksel gerçekleştirimlerin hangi kurucu varsayımlarla, işlem yasalarıyla, referanslarla ve ölçeklerle üretildiği yeniden incelenebilir. Elde edilen ilişkiler ONL ailesinin yeni gerçekleştirimlerinin kurulmasında kullanılabilir. Bu, eski bilimsel bilgiyi silerek sıfırdan başlama yaklaşımı değildir. Mevcut bilgi, yeni kaynak düşüncesinin gelişimini hızlandırmak üzere yeniden değerlendirilir. Aynı zamanda yeni yaklaşımın sonuçları, başlangıçta kullanılan araç ve varsayımların yeniden incelenmesine yol açabilir. Tersine mühendislik, hesaplama ve düşünsel güncelleme bu nedenle ortak bir geri besleme sürecidir.
+
+Böyle bir yöntemin, normal gelişimi onlarca yıl veya daha uzun sürebilecek bir araştırmanın anlaşılmasını ve gerçekleştirimlerinin oluşturulmasını hızlandırabileceği ileri sürülmektedir. Bu, araştırma süresinin ölçülmüş biçimde kısaldığına ilişkin bir sonuç değildir. Zamansal ölçeklendirme burada bir metodolojik hedeftir. Mevcut teknolojileri daha hızlı hesaplama yapmak için kullanmanın ötesinde, yeni kurucu düşüncelerin çok sayıda somut koşul altında incelenebilmesini sağlamaktır. Yapay zekâ yardımıyla oluşturulan denklemler, kodlar ve yorumlar bağımsız matematiksel denetimin yerini alamaz. Bu nedenle özgün kod, ham sonuç, karşılaştırma koşulları, hata ölçütleri, başarısız örnekler ve sürüm kararları araştırmanın parçası olarak korunmaktadır. Bir hesaplama modelinin hızla gerçekleştirilmesi, matematiksel geçerliliğinin veya fiziksel doğruluğunun kendiliğinden kanıtı değildir. Araştırmayı hızlandırma çabası ile bilimsel doğrulama birbirinden koparılmamalıdır.
+
+Bilimsel değerlendirme de bu bütünleşik düşüncenin içerisindedir. Yeni bir matematiksel yaklaşımı yalnızca mevcut paradigmanın varsayımlarına uyup uymadığı üzerinden değerlendirmek, onun hangi sorunu yeniden tanımladığını gözden kaçırabilir. Bunun tersine, yeni bir paradigma ileri sürmek de onun kendi iç tutarlılığını, genel işlem yasalarını, hesaplama maliyetini veya fiziksel öngörülerini incelemeden doğru kabul edilmesini gerektirmez. ONL, OMNL ve OONL'nin bilinen cebirlerle gerçekleştirilebilmesi, kurucu düşüncenin tamamının o cebirlerle özdeş olduğunu kanıtlamaz. Aynı şekilde yeni bir ontolojik yorum, tek başına yeni bir matematiksel teoremin veya algoritmik avantajın ispatı değildir. Değerlendirmede araştırmanın kendi kabulleri, çalışan gerçekleştirimleri, bilinen matematikle eşdeğerlikleri, karşı örnekleri ve fiziksel verilerle ilişkileri birlikte korunmalıdır. Mevcut bilimsel paradigma, yeni araştırmanın önceden sınırlandırılması için değil, sonuçlarının anlaşılması, sınanması ve geliştirilmesi için kullanılmalıdır.
+
+ONL ailesinin asıl araştırma hedefi, kaynak ve içsel durumun, matematiksel işlem koşullarının, geometri ve zamanın, ölçeğin, hesaplama kaynaklarının ve hata denetiminin aynı gelişim içerisinde ele alınabilmesidir. Bu amaç, yalnızca daha fazla matematiksel işlem yapmaktan ibaret değildir. Hesaplama sırasında hangi bilginin korunduğunu, bir matematiksel temsilin ne zaman değişmesi gerektiğini ve bu değişimin sistemin geri kalanını nasıl etkilediğini araştırmaktadır. Kaynak Sayı, ONL, OMNL, OONL, ONL-SIM ve ONL-UCM bu nedenle tek bir araştırma programının parçalarıdır. Sıfır problemi, sonsuzluk, diferansiyel matematik ve hesaplama ölçeklendirmesi, bu ortak bakış açısının araştırıldığı konulardır; bütün güncel bilimsel sorunların tek bir nedene indirgendiği ileri sürülmemektedir.
+
+Sonuç olarak bu çalışma, mevcut bilimsel paradigmanın terk edilmesini veya yeni paradigmanın başlangıçta doğru kabul edilmesini önermemektedir. Öneri, bilimsel düşüncenin, matematiğin, fiziğin ve teknolojinin Unified + Holistic bir yaklaşım içerisinde birbirlerini güncelleyebilmesidir. Bu sürecin devrimsel bir sonuca ulaşması bir ön koşul değildir. Araştırmacının savunduğu hedef, hesaplama düşüncesinin, ölçeklendirmenin ve matematiksel temsilin daha kapsamlı olanaklara açılmasıdır. Bunun gerçek bir bilimsel kazanıma dönüşüp dönüşmeyeceği, gelecekteki ispatlar, eşlenmiş karşılaştırmalar, yeniden üretilebilir hesaplamalar ve fiziksel deneyler tarafından belirlenecektir. ONL ailesi, bu düşüncenin tamamlanmış bir sonucu değil, araştırılmakta olan matematiksel gerçekleştirimidir. Araştırma, mevcut bilimsel bilginin kullanılmasına, yeni varsayımların geliştirilmesine, olumsuz sonuçların korunmasına ve bağımsız araştırmacıların eleştiri ve katkılarına açık olmalıdır.
+
+\medskip\hrule\medskip{\small
+Metin içindeki numaralı kaynaklar, önceki makale ve ONL-MASTER araştırma kayıtlarına karşılık gelir; [2]--[8] bağımsız hakemli yayın olarak sunulmamaktadır.
+
+[1] Öcal, N. (2026). \emph{How Far Can We Advance in Mathematics and Physics with a New Number Line and a New Element While Preserving Established Scientific Knowledge?}. Önceki araştırma makalesi, 2 Aralık.\par
+[2] Öcal, N. (2026). \emph{ONL-MASTER; ONL Kaynak Sıfırı Gösterim Kuralı / Source Zero Notation}. 8 Aralık, ONL-NOT-20261208-01.\par
+[3] Öcal, N. (2026). \emph{ONL-SIM R02: Kaynak referanslı karşılaştırmalı dört işlem tabloları / Source-referenced comparative arithmetic tables}. 9 Aralık; özgün CSV, JSON ve hesaplama kodu.\par
+[4] Öcal, N. (2026). \emph{ONL-ZERO-R1}. 8 Aralık; kaynak sıfırı hesaplama denetimi.\par
+[5] Öcal, N. (2026). \emph{ONL-SIM Dinamik R01 / Dynamic R01}. 9 Aralık; README, kesin aritmetik kontrolleri.\par
+[6] Öcal, N. (2026). \emph{ONL-UCM Bütünleşik / Unified R01}. 8 Aralık; README, results.csv, certificate.csv.\par
+[7] Öcal, N. (2026). \emph{OMNL R01}. 8 Aralık; öncelik karşılaştırması ve sonuçlar.\par
+[8] Öcal, N. (2026). \emph{OONL Kuantum SORT / Quantum SORT R02}. 8 Aralık; operatör ve ölçekleme örneği.\par
+}
+\end{document}

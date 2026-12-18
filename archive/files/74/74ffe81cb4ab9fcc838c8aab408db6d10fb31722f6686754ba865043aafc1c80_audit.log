@@ -1,0 +1,367 @@
+{
+  "models": {
+    "ONL": {
+      "propositions": 192,
+      "distinct_states": 108,
+      "not_involution": 192,
+      "AND_cases": 12288,
+      "AND_geometry_changes": 11952,
+      "AND_transport_noncommute": 1536,
+      "OR_cases": 12288,
+      "OR_geometry_changes": 11952,
+      "OR_transport_noncommute": 1536,
+      "XOR_cases": 12288,
+      "XOR_geometry_changes": 11664,
+      "XOR_transport_noncommute": 2400,
+      "IMP_cases": 12288,
+      "IMP_geometry_changes": 11952,
+      "IMP_transport_noncommute": 1536,
+      "EQ_cases": 12288,
+      "EQ_geometry_changes": 11664,
+      "EQ_transport_noncommute": 2400,
+      "de_morgan": 12288,
+      "commutative": 12288,
+      "same_projection_distinct": 7068,
+      "quantifier_duality": 12288,
+      "modus_ponens_counter": 8768,
+      "explosion_counter": 8768,
+      "excluded_middle_not_full": 192,
+      "null_propositions": 3,
+      "both_evidence_slots": 436,
+      "neither_slots": 660,
+      "nand_xor_diff": 3300,
+      "nand_and_matches": 12288,
+      "assoc": 786432,
+      "distribution": 786432,
+      "endpoint_vs_and": 6912,
+      "certified_edges": 192,
+      "feedback_changed": 4432,
+      "feedback_hidden": 4432,
+      "feedback_cases": 12288,
+      "cycles": {
+        "1": 7452,
+        "2": 3312,
+        "3": 1524
+      }
+    },
+    "OMNL": {
+      "propositions": 192,
+      "distinct_states": 68,
+      "not_involution": 192,
+      "AND_cases": 12288,
+      "AND_geometry_changes": 9616,
+      "AND_transport_noncommute": 1536,
+      "OR_cases": 12288,
+      "OR_geometry_changes": 9616,
+      "OR_transport_noncommute": 1536,
+      "XOR_cases": 12288,
+      "XOR_geometry_changes": 10672,
+      "XOR_transport_noncommute": 2400,
+      "IMP_cases": 12288,
+      "IMP_geometry_changes": 9616,
+      "IMP_transport_noncommute": 1536,
+      "EQ_cases": 12288,
+      "EQ_geometry_changes": 10672,
+      "EQ_transport_noncommute": 2400,
+      "de_morgan": 12288,
+      "commutative": 12288,
+      "same_projection_distinct": 6556,
+      "quantifier_duality": 12288,
+      "modus_ponens_counter": 5504,
+      "explosion_counter": 5504,
+      "excluded_middle_not_full": 192,
+      "null_propositions": 3,
+      "both_evidence_slots": 280,
+      "neither_slots": 984,
+      "nand_xor_diff": 2628,
+      "nand_and_matches": 12288,
+      "assoc": 786432,
+      "distribution": 786432,
+      "endpoint_vs_and": 2304,
+      "certified_edges": 192,
+      "feedback_changed": 4404,
+      "feedback_hidden": 4404,
+      "feedback_cases": 12288,
+      "cycles": {
+        "1": 7416,
+        "2": 3228,
+        "3": 1644
+      }
+    },
+    "OONL": {
+      "propositions": 192,
+      "distinct_states": 192,
+      "not_involution": 192,
+      "AND_cases": 12288,
+      "AND_geometry_changes": 6656,
+      "AND_transport_noncommute": 0,
+      "OR_cases": 12288,
+      "OR_geometry_changes": 6656,
+      "OR_transport_noncommute": 0,
+      "XOR_cases": 12288,
+      "XOR_geometry_changes": 5632,
+      "XOR_transport_noncommute": 0,
+      "IMP_cases": 12288,
+      "IMP_geometry_changes": 6656,
+      "IMP_transport_noncommute": 0,
+      "EQ_cases": 12288,
+      "EQ_geometry_changes": 5632,
+      "EQ_transport_noncommute": 0,
+      "de_morgan": 12288,
+      "commutative": 12288,
+      "same_projection_distinct": 7308,
+      "quantifier_duality": 12288,
+      "modus_ponens_counter": 5632,
+      "explosion_counter": 5632,
+      "excluded_middle_not_full": 192,
+      "null_propositions": 3,
+      "both_evidence_slots": 176,
+      "neither_slots": 1008,
+      "nand_xor_diff": 4056,
+      "nand_and_matches": 12288,
+      "assoc": 786432,
+      "distribution": 786432,
+      "endpoint_vs_and": 2048,
+      "certified_edges": 192,
+      "feedback_changed": 6116,
+      "feedback_hidden": 6116,
+      "feedback_cases": 12288,
+      "cycles": {
+        "1": 8004,
+        "2": 3972,
+        "3": 312
+      }
+    },
+    "ONNL+": {
+      "propositions": 192,
+      "distinct_states": 192,
+      "not_involution": 192,
+      "AND_cases": 12288,
+      "AND_geometry_changes": 6656,
+      "AND_transport_noncommute": 0,
+      "OR_cases": 12288,
+      "OR_geometry_changes": 6656,
+      "OR_transport_noncommute": 0,
+      "XOR_cases": 12288,
+      "XOR_geometry_changes": 5632,
+      "XOR_transport_noncommute": 0,
+      "IMP_cases": 12288,
+      "IMP_geometry_changes": 6656,
+      "IMP_transport_noncommute": 0,
+      "EQ_cases": 12288,
+      "EQ_geometry_changes": 5632,
+      "EQ_transport_noncommute": 0,
+      "de_morgan": 12288,
+      "commutative": 12288,
+      "same_projection_distinct": 7308,
+      "quantifier_duality": 12288,
+      "modus_ponens_counter": 5632,
+      "explosion_counter": 5632,
+      "excluded_middle_not_full": 192,
+      "null_propositions": 3,
+      "both_evidence_slots": 176,
+      "neither_slots": 1008,
+      "nand_xor_diff": 4056,
+      "nand_and_matches": 12288,
+      "assoc": 786432,
+      "distribution": 786432,
+      "endpoint_vs_and": 2048,
+      "certified_edges": 192,
+      "feedback_changed": 6116,
+      "feedback_hidden": 6116,
+      "feedback_cases": 12288,
+      "cycles": {
+        "1": 8004,
+        "2": 3972,
+        "3": 312
+      }
+    }
+  },
+  "classical_checks": 327936,
+  "single_error_checks": 8,
+  "double_error_failures": 6,
+  "pauli_residual": 0.0,
+  "contraction": {
+    "8": {
+      "residual": 1.4513737894400392e-17,
+      "tail_bound": 0.058925565098878974
+    },
+    "16": {
+      "residual": 1.457435518963317e-17,
+      "tail_bound": 0.003682847818679936
+    },
+    "32": {
+      "residual": 1.4579232465952533e-17,
+      "tail_bound": 1.43861242917185e-05
+    },
+    "64": {
+      "residual": 1.4579232468279928e-17,
+      "tail_bound": 2.195148359942398e-10
+    }
+  },
+  "pairs": {
+    "ONL / OMNL": 11952,
+    "ONL / OONL": 11952,
+    "ONL / ONNL+": 11952,
+    "OMNL / OONL": 10784,
+    "OMNL / ONNL+": 10784,
+    "OONL / ONNL+": 0
+  },
+  "scope": "finite evidence-set model (Belnap/Dunn style); geometric transport and feedback are candidate rules; not independent axiomatic consistency or physical QEC"
+}
+{
+  "models": {
+    "ONL": {
+      "strong_mp_checks": 98304,
+      "strong_mp_fail": 0,
+      "transitivity_checks": 786432,
+      "transitivity_fail": 0,
+      "circuit_cases": 12288,
+      "circuit_feedback_diff": 3728,
+      "circuit_fixed_classical_synthesis_diff": 8388,
+      "information_lost_pairs": 240,
+      "source_recovery_checks": 192,
+      "source_recovery_fail": 0,
+      "geometry_intersection_counter": 1536
+    },
+    "OMNL": {
+      "strong_mp_checks": 98304,
+      "strong_mp_fail": 0,
+      "transitivity_checks": 786432,
+      "transitivity_fail": 0,
+      "circuit_cases": 12288,
+      "circuit_feedback_diff": 3800,
+      "circuit_fixed_classical_synthesis_diff": 7428,
+      "information_lost_pairs": 752,
+      "source_recovery_checks": 192,
+      "source_recovery_fail": 0,
+      "geometry_intersection_counter": 1536
+    },
+    "OONL": {
+      "strong_mp_checks": 98304,
+      "strong_mp_fail": 0,
+      "transitivity_checks": 786432,
+      "transitivity_fail": 0,
+      "circuit_cases": 12288,
+      "circuit_feedback_diff": 5748,
+      "circuit_fixed_classical_synthesis_diff": 9288,
+      "information_lost_pairs": 0,
+      "source_recovery_checks": 192,
+      "source_recovery_fail": 0,
+      "geometry_intersection_counter": 0
+    },
+    "ONNL+": {
+      "strong_mp_checks": 98304,
+      "strong_mp_fail": 0,
+      "transitivity_checks": 786432,
+      "transitivity_fail": 0,
+      "circuit_cases": 12288,
+      "circuit_feedback_diff": 5748,
+      "circuit_fixed_classical_synthesis_diff": 9288,
+      "information_lost_pairs": 0,
+      "source_recovery_checks": 192,
+      "source_recovery_fail": 0,
+      "geometry_intersection_counter": 0
+    }
+  },
+  "witnesses": {
+    "ONL": {
+      "mp": {
+        "context": 0,
+        "a": 9,
+        "b": 0,
+        "event": 1,
+        "a_evidence": [
+          1,
+          1
+        ],
+        "b_evidence": [
+          0,
+          0
+        ]
+      },
+      "transport": {
+        "context": 0,
+        "inputs": [
+          1,
+          2
+        ]
+      }
+    },
+    "OMNL": {
+      "mp": {
+        "context": 0,
+        "a": 9,
+        "b": 0,
+        "event": 1,
+        "a_evidence": [
+          1,
+          1
+        ],
+        "b_evidence": [
+          0,
+          0
+        ]
+      },
+      "transport": {
+        "context": 0,
+        "inputs": [
+          1,
+          2
+        ]
+      }
+    },
+    "OONL": {
+      "mp": {
+        "context": 0,
+        "a": 9,
+        "b": 0,
+        "event": 1,
+        "a_evidence": [
+          1,
+          1
+        ],
+        "b_evidence": [
+          0,
+          0
+        ]
+      }
+    },
+    "ONNL+": {
+      "mp": {
+        "context": 0,
+        "a": 9,
+        "b": 0,
+        "event": 1,
+        "a_evidence": [
+          1,
+          1
+        ],
+        "b_evidence": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "threshold_scan": {
+    "0": {
+      "thresholds": 97,
+      "different_AND": 56,
+      "max_pair_diff": 3984,
+      "witness_threshold": 2.3437037982595026
+    },
+    "1": {
+      "thresholds": 109,
+      "different_AND": 46,
+      "max_pair_diff": 3328,
+      "witness_threshold": 1.3888330264658209
+    },
+    "2": {
+      "thresholds": 109,
+      "different_AND": 52,
+      "max_pair_diff": 3328,
+      "witness_threshold": 1.3163113659858734
+    }
+  }
+}

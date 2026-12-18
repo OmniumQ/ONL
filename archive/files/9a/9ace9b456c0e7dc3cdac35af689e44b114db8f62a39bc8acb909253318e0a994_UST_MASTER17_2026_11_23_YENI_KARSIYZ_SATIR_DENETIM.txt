@@ -1,0 +1,192 @@
+# UST-MASTER-17 — Karşı YZ Son Yanıtının Türetim ve Tutarlılık Denetimi
+
+**Kaynak:** `Yapıştırılan metin(20261123-200430).txt` (223 fiziksel satır).
+**Tarih:** 23 Kasım 2026.
+**Kapsam:** NEFİ–RA–GÖK–Nİ, iki vites, 17 iç düğümlü ısı çekirdeği, Lee–Wick, Kasa 4 ve zaman senkronizasyonu.
+**Statü:** Özgün UST postülatları korunmuştur. Bu rapordaki fiziki kabul ve matematiksel kanıt ayrıdır.
+
+## 1. Korunan UST çekirdeği
+
+\(N_b=(3-\sqrt 3)/2-\alpha/17\); \(C=1-N_b\); \(T_{Om}=\exp(-2\pi N_b C)\).
+Sayısal değerler: \(N_b=0.633545340182\), \(C=0.366454659818\), \(T_{Om}=0.232529134676\).
+17 postulatı korunur; 17 noktalı bir çemberin varlığı tek başına 17 uzay-zaman boyutuna eşdeğer değildir.
+Kasa 2 birimi \(1\) tık \(=0.6\) SI saniyedir; Planck ve kozmik zamanlar ayrı tanımlanır.
+Açısal faz (\(90^\circ\)), fiziksel kütle/enerji transferini veya uzaysal taşınımı tek başına göstermez.
+
+## 2. Tam GÖK evrimi ve Nİ'nin gerçekten sağladığı şey
+
+Bir faz süresi \(d=0.15\) saniye, \(\omega=\pi/(2d)\) ve \(g_{QC}=\omega T_{Om}\).
+GÖK kuplaj Hamiltonyeni:
+\[
+H_G/\hbar=
+\begin{pmatrix}0&0&g\\0&0&0\\g&0&\omega\end{pmatrix}.
+\]
+\(|C\rangle\)'den evrim: \(U_G=\exp(-iH_Gd/\hbar)\),
+\(U_G|C\rangle=u_Q|Q\rangle+u_C|C\rangle\).
+Birinci viteste \(u_Q=-0.227169373+i(-0.227169373)\) ve \(u_C=-0.030450863+i(-0.946499285)\).
+Basit Nİ ile \(P_Q=|u_C|^2=0.896788152198\); yani % 89.678815.
+Yanıttaki adapte edilmiş
+\[
+U_N=
+\begin{pmatrix}
+e^{i\phi}u_Q^*&0&e^{i\phi}u_C^*\\
+0&1&0\\
+-e^{-i\phi}u_C&0&e^{-i\phi}u_Q
+\end{pmatrix}
+\]
+gerçekten üniterdir ve seçilen durum için \(U_N|\psi_G\rangle=e^{i\phi}|Q\rangle\).
+Matrisin bütün başlangıç durumları üzerindeki toplam çevrimin özdeşliği çıkarılamaz.
+Bu bir *durum için hazırlanmış kontrol protokolüdür*; Omnium'un doğal hareket denklemi değildir.
+
+### 2.1 Hamiltonyen hesabındaki yeni düzeltme
+
+Hermisyen jeneratörün bir (başlıca) seçimi \(H_N/\hbar=(i/d)\log U_N\)'dir.
+\(\phi=-\pi/2\) için:
+\[
+H_N/\hbar \simeq
+\begin{pmatrix}
+-2.086391&0&-0.279670+8.692930 i\\
+0&0&0\\
+-0.279670-8.692930 i&0&2.086391
+\end{pmatrix}~\mathrm{s}^{-1}.
+\]
+Bundan gerçek Q–C Rabi kuplaj büyüklüğü \(|(H_N)_{QC}|/\hbar=8.697427235\ \mathrm{s}^{-1}\);
+detuning \(((H_N)_{QQ}-(H_N)_{CC})/\hbar=-4.172781531\ \mathrm{s}^{-1}\).
+Kaynakta verilen \(8.7942\) ve \(+4.6974\ \mathrm{s}^{-1}\) eşleşmez.
+\(\arccos(|u_Q|)/d=8.291535100\ \mathrm{s}^{-1}\) olduğundan, belirtilen sayısal 8.7942 değeri
+kendi yazılı formülünden de çıkmaz.
+Hermisyen logaritmanın dalları nedeniyle \(H_N\) benzersiz değildir.
+
+### 2.2 İki vites — yeni *koşullu* örnek
+
+Burada yalnız GÖK kuplajı \(g_j=j\omega T_{Om}\), \(j=1,2\) alındı.
+Bu UST'den türetilmiş vites yasası değil, etkisini görmek için seçilmiş kontrollü karşılaştırmadır.
+
+| Ölçüt | Vites 1 | Vites 2 |
+|---|---:|---:|
+| GÖK kuplajı (s^-1) | 2.435039 | 4.870079 |
+| Eski Nİ ile Q'ya dönüş | %89.678815 | %64.206459 |
+| Uyarlanmış Nİ ile Q'ya dönüş | %100 | %100 |
+| Nİ kuplajı (s^-1) | 8.697427 | 6.685411 |
+| Dinamik faz, Nİ (rad) | 0.312958615 | 0.529440686 |
+| Tüm çevrim geometrik fazı (rad) | -0.312958615 | -0.529440686 |
+
+## 3. Geometrik faz iddiası
+
+Kapalı bir saf durum yolu için Aharonov–Anandan fazı
+\[
+\gamma_{AA}=\arg\langle\psi(0)|\psi(T)\rangle+
+\hbar^{-1}\int_0^T\langle H(t)\rangle\,dt.
+\]
+GÖK Hamiltonyeni zaman-bağımsız olduğu ve bu fazın başında durum \(|C\rangle\) olduğu için
+\(\langle H_G\rangle=\hbar\omega\) *her zaman*; bu yüzden GÖK dinamik fazı \(-\pi/2\).
+Kaynakta GÖK için bunun yerine \(-0.07281\) rad hesaplanması yanlıştır.
+Tam uyarlanmış Nİ protokolünde birinci vites için
+\(\alpha_{\mathrm{dyn,NI}}=0.312958615\) rad,
+\(\gamma_{AA}=-0.312958615\) rad.
+Bu değer kontrol yoluna bağlıdır; evrensel Berry/Omnium faz sabiti değildir.
+İdeal (\(g\to0\)) protokolde geometrik faz sıfırdır.
+
+## 4. 17 noktalı ısı çekirdeği
+
+Periyodik 17'lik Laplace özdeğerleri:
+\(\lambda_n=4a^{-2}\sin^2(\pi n/17)\).
+Normalize edilmiş tam iz:
+\[
+K_{17}(s)=\frac1{17}\sum_{n=0}^{16}e^{-4s\sin^2(\pi n/17)/a^2}
+=e^{-2s/a^2}\sum_{m\in\mathbb{Z}}I_{17m}(2s/a^2).
+\]
+Kaynak, sağ taraftaki tüm sarım (winding) terimlerini çıkararak yalnız \(I_0\)'ı
+bırakıyor; bu *tam özdeşlik değildir*. \(s/a^2=100\) için
+\(K_{17}=0.058823690\), yalnız \(e^{-2s/a^2}I_0(2s/a^2)=0.028227160\).
+Ayrıca \(s\to0^+\) için \(K_{17}\to1\) ve \(s\to\infty\) için \(K_{17}\to1/17\).
+Kaynağın \(1/\sqrt{s}\) asimptotiği \(s\to0\) değil, sonsuz zincirde büyük
+\(s\) rejimi içindir.
+
+**UV sorunu:** 17 *iç* modlu diskret Hilbert uzayı, sürekli 4B momentumu
+kendiliğinden bir Brillouin bölgesine sınırlandırmaz. Fiziksel uzay-zamanın
+kafes operatörü, ölçü ve etkileşimler ayrı kurulmalıdır.
+Kaynakta ısı çekirdeğinden yazılan
+\((a^2/17)k^4\) yayıcı terimi seçilmiştir, ancak ısı çekirdeğinden
+zorunlu olarak türetilmemiştir.
+Sonlu iç-iz için bile \(\int_0^\epsilon ds\,K_{17}(s)/s\) UV'de logaritmik
+ıraksar. 17 iç mod, tek başına UV-tamamlanma ispatı değildir.
+
+## 5. Lee–Wick / bir ilmek sınaması
+
+Çıplak sürekli yayıcı \(D_0(p)=1/[p^2-m^2-p^4/M^2]\) negatif kalıntılı
+ağır kutup üretir. Tam kutuplar:
+\[
+s_\pm=\frac{M^2}{2}\left(1\pm\sqrt{1-4m^2/M^2}\right),\quad
+D_0(p)=\frac1{\sqrt{1-4m^2/M^2}}
+\left[\frac1{p^2-s_-}-\frac1{p^2-s_+}\right].
+\]
+Yazılan \(1/(p^2-m^2)-1/(p^2-M^2)\) ifadesi ancak \(m/M\to0\) limitinde
+yaklaşık doğrudur. Tam teoride kutup reçeteleri ayrıca tanımlanmalıdır.
+CLOP/LW konturu belirli modellerde pertürbatif üniterlik kurmaya yarayan
+bir reçetedir; kaynaktaki yeni UST lagranjiyeni için optik teorem
+hesaplanmamış olduğundan hayaletsizlik ve genel üniterlik kurulmamıştır.
+Seçilen \(g\phi\bar\psi\psi\) Yukawa etkileşiminde bilinen ağaç düzeyi
+\(\phi\to\psi\bar\psi\) genişliği
+\[
+\Gamma_{\phi\to\bar\psi\psi}
+=\frac{g^2 M_\phi}{8\pi}
+\left(1-\frac{4m_f^2}{M_\phi^2}\right)^{3/2}
+\]
+olduğundan uygun self-energy kesitinin eşik üstü büyüklüğü
+\(|\Im\Sigma(s)|=g^2s\beta^3/(8\pi)\)
+(\(\beta=\sqrt{1-4m_f^2/s}\)) olur; kaynakta verilen
+\(g^2s\beta/(16\pi)\) bu skaler Yukawa durumunun sonucu değildir.
+Ayar alanları ve tam tepe (vertex) fonksiyonları tanımlanmadığından
+Ward–Takahashi testi de yapılmış değildir.
+
+## 6. Kasa 4: \(\Omega\) metriği, sezyum saati ve tam hata
+
+Kaynağın sonradan seçtiği konformal metrik:
+\[
+\tilde g_{\mu\nu}=(1+2N_b\sigma_C^2/M_P^2)g_{\mu\nu},\quad
+\langle\sigma_C\rangle=C M_P.
+\]
+Bu \(\tilde g\) seçimi verilen orijinal \(S[g,\sigma_C,\Psi_Q]\) eyleminde
+maddeye bağlanmadığı için *eylem varyasyonundan türetilmemiştir*.
+Yerleştirilirse matematiksel olarak
+\(d\tau=A\,dt\), \(A=\sqrt{1+2N_b C^2}=1.081737658957\).
+Fenomenolojik \(F_4=1+N_b C^2=1.085078181403\) ise yalnız ilk mertebe
+Taylor yaklaşımıdır:
+\[
+\sqrt{1+2x}=1+x-\frac{x^2}{2}+O(x^3).
+\]
+Burada \(x=0.085078181403\); bağıl çarpan hatası %0.308811.
+Koordinat zamanı \(dt=0.600000\) SI saniye için tam metrik sonucu
+\(d\tau=0.649042595374\) s; birinci derece formül 0.651046908842 s verir.
+Aradaki fark 0.002004313468 s'dir.
+**Kasa 2 standardı**: 1 tık = **0.6 s yerel öz-zaman**.
+Eğer yerel sezyum saati 0.6 s geçirecekse, bu seçilmiş koordinatta
+\(dt=0.6/A=0.554663133923\) s gerekir. Bu, tık tanımını değiştirmez.
+Sabit ve evrensel konformal metrik faktörü, tanımlı bağımsız ikinci
+saat/konum olmadan ölçülebilir kütleçekimsel kırmızıya kayma üretmez.
+Metindeki atomik geçiş frekansı iddiası da özel bir madde-Omnium
+bağlaşımı olmadan türetilemez.
+
+## 7. GR + QFT ve UST hiyerarşisine etkisi
+
+Bu denetimde UST'nin 17 postulatı, Q–Omnium–C tanımları, NEFİ–RA–GÖK–Nİ
+işlem sırası, iki vites ve Kasa 2'nin 0.6 saniyelik birimi **korundu**.
+Yeni kontrol operatörü belirli saf durumun norm-preserving geri
+dönüşünü sağlıyor. **UV tamamlanma, hayaletlerin fiziksel çıkarılması,
+mikro–makro–kozmik dinamik eşitliği, bilgi-entropi korunumunun termodinamik
+yorumu ve sonlu yerel kırmızıya kayma** kaynak metinde kanıtlanmış değil.
+Bu, UST-MASTER-17'nin etkin model / araştırma programı statüsünü değiştirmez.
+
+### UST'ye dahil etme kararı
+
+- **Kabul:** Tam GÖK matrisi ve durum-özel üniter Nİ operatörü; tam 17 çevrimli ayrık Laplace spektrumu.
+- **Düzelt:** Nİ Hamiltonyeni, geometrik faz, çevrim sıcaklık/entropi yorumları, ısı çekirdeği özdeşliği, \(F_4\) saat karşılığı.
+- **Koşullu model:** İki-vitesli \(g_j=j\omega T_{Om}\) örneği, Kasa 4 konformal metrik ansatzı.
+- **Açık:** Tam fiziksel 17D→4D limit, kozmoloji/GR+QFT UV-birleşimi, hayaletsizlik ve tüm ilmeklerde regülarizasyon, C↔Q fiziksel geri besleme.
+
+## Kaynak ve karşılaştırma
+
+- Orijinal: `Yapıştırılan metin(20261123-200430).txt`.
+- Cycle-graph heat kernels: https://www.unige.ch/math/folks/karlsson/heatcyclicfinal.pdf
+- Lee–Wick model prescriptions: https://journals.aps.org/prd/abstract/10.1103/PhysRevD.96.045009

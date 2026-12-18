@@ -1,0 +1,15 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+ONL — KURUCU ONTOLOJİ
+
+ONL, klasik matematiğin geçerli sonuçlarını korumayı hedefleyen, kaynak merkezli bir genişleme araştırmasıdır. Önerilen ontolojide her sayı kendi içinde sonsuz bir kaynak niteliğindedir; sonlu sayısal görünüm onun tüm içsel durumlarını temsil etmek zorunda değildir. Ortak kaynak merkezi Ω₀ tek referanstır. −0 ve +0 bu merkeze ait yönlü içsel durumlardır; üç ayrı uzaysal merkez değildir.
+
+Sayı, küme, boş küme, işlem ve alan kaynak niteliği taşıyabilir. Kaynak durumlarının üretimi, geri dönüşü, koşula bağlı önceliği ve sonlanması araştırılır. İşlemler ve gözlem kaynak durumlarını etkileyebilir; ilişkiler, sınırlar, üyelikler ve temsiller anlık koşullara bağlı değişebilir. Eşzamanlı karşılıklı etkileşim ve geri besleme temel araştırma ilkeleridir. Mikroskobik değişim burada araştırma kabulüdür, ölçülmüş fiziksel süreç değildir.
+
+Geometri, topoloji, boyut, ölçek, metrik, yön ve açı değişebilir. Doğrusal/doğrusal olmayan, Öklidyen/Öklid dışı, ortogonal/ortogonal olmayan, sürekli/kesikli ve süperpozisyon benzeri veya olmayan durumlar kapsam içindedir. Matematiksel süperpozisyon benzetmesi fiziksel kuantum süperpozisyonuyla özdeş değildir.
+
+Kaynak sonsuzluğu ücretsiz erişim, sınırsız hesaplama, her bilginin otomatik geri kazanımı veya bütün kümelerin tek bir ZFC kümesinde toplanması anlamına gelmez. Kaynak referansı ile nesne eşitliği ayrıdır. Klasik matematiksel yapıların korunumu her işlem ve izdüşüm için ayrıca gösterilmelidir.
+
+Kaynak: Deney 20 SET R01, RAPOR_TR(20261215-175951).md; Source_Number_TR.pdf (12 Aralık 2026), §§4–8; ONL-MASTER 9 Aralık 2026.

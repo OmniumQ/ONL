@@ -1,0 +1,1 @@
+Original language-specific PNG and SVG copied byte-for-byte from Source-Element-R02/figures. Conceptual illustration, not measured geometry.

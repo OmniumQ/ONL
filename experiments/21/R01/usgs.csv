@@ -1,0 +1,9 @@
+id,utc,lat,lon,depth_km,magnitude,location_uncertainty_km,depth_uncertainty_km,utc_ms,source
+us7000m9g4,2024-04-02T23:58:12Z,23.836,121.598,40.0,7.4,4.7,1.9,2024-04-02T23:58:12.173Z,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9g4/origin/detail
+us7000mbhd,2024-04-03T00:09:31Z,24.174,121.737,32.3,5.0,,,,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mbhd
+us7000m9gc,2024-04-03T00:11:25Z,24.102,121.681,13.9,6.4,3.8,3.5,2024-04-03T00:11:25.266Z,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9gc/origin
+us7000mbev,2024-04-03T01:13:10Z,24.016,121.719,35.0,4.6,,,,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mbev
+us7000mbet,2024-04-03T01:15:29Z,23.617,121.699,35.0,4.2,,,,https://earthquake.usgs.gov/earthquakes/eventpage/us7000mbet
+us7000m9ib,2024-04-03T03:20:54Z,24.124,121.664,35.0,4.7,,,,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9ib
+us7000m9kb,2024-04-03T08:17:12Z,24.014,121.609,26.3,4.3,3.2,1.6,2024-04-03T08:17:12.045Z,https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9kb/origin
+us6000mu3y,2024-04-26T18:21:23Z,24.153,121.672,37.8,5.7,3.8,2.1,2024-04-26T18:21:23.639Z,https://earthquake.usgs.gov/earthquakes/eventpage/us6000mu3y/origin/detail

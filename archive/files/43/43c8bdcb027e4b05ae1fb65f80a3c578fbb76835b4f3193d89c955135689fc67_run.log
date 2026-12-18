@@ -1,0 +1,298 @@
+{
+  "geometry": {
+    "ONL": {
+      "samples": 276,
+      "positive_metric": 276,
+      "opposite_direction_changes": 276,
+      "nonorthogonal": 0
+    },
+    "OMNL": {
+      "samples": 1428,
+      "positive_metric": 1428,
+      "opposite_direction_changes": 740,
+      "nonorthogonal": 464
+    },
+    "OONL": {
+      "samples": 1428,
+      "positive_metric": 1428,
+      "opposite_direction_changes": 740,
+      "nonorthogonal": 464
+    }
+  },
+  "models": {
+    "ONL": {
+      "counts": {
+        "scenarios": 18432,
+        "checks": 92160,
+        "same": 43536,
+        "different": 48624,
+        "direction_effect": 13650,
+        "empty_intersection": 4374,
+        "empty_generated": 3498,
+        "both_empty_generated": 6,
+        "nonmonotone": 3000,
+        "feedback_changed": 3912,
+        "gain_loss": 84,
+        "same_cardinality_changed": 60,
+        "commutative_intersection": 18432
+      },
+      "operations": {
+        "union": {
+          "same": 10782,
+          "different": 7650,
+          "direction_effect": 2370
+        },
+        "intersection": {
+          "same": 1386,
+          "different": 17046,
+          "direction_effect": 4350
+        },
+        "difference": {
+          "same": 11760,
+          "different": 6672,
+          "direction_effect": 1362
+        },
+        "xor": {
+          "same": 10008,
+          "different": 8424,
+          "direction_effect": 2880
+        },
+        "complement": {
+          "same": 9600,
+          "different": 8832,
+          "direction_effect": 2688
+        }
+      },
+      "direction_effect_by_dimension": {
+        "1": 2275,
+        "2": 2275,
+        "3": 2275,
+        "4": 2275,
+        "5": 2275,
+        "8": 2275
+      },
+      "examples": {
+        "feedback": [
+          1,
+          0,
+          2,
+          [],
+          [],
+          [
+            -2
+          ],
+          []
+        ],
+        "direction": [
+          1,
+          0,
+          "union",
+          [],
+          [
+            -2,
+            0
+          ],
+          [
+            -2,
+            -1,
+            0
+          ],
+          [
+            -2,
+            0
+          ]
+        ]
+      }
+    },
+    "OMNL": {
+      "counts": {
+        "scenarios": 18432,
+        "checks": 92160,
+        "same": 45720,
+        "different": 46440,
+        "direction_effect": 16602,
+        "empty_intersection": 4374,
+        "empty_generated": 3462,
+        "both_empty_generated": 6,
+        "nonmonotone": 3300,
+        "feedback_changed": 3924,
+        "gain_loss": 156,
+        "same_cardinality_changed": 36,
+        "commutative_intersection": 18432
+      },
+      "operations": {
+        "union": {
+          "same": 11496,
+          "different": 6936,
+          "direction_effect": 3132
+        },
+        "intersection": {
+          "same": 1512,
+          "different": 16920,
+          "direction_effect": 5064
+        },
+        "difference": {
+          "same": 11976,
+          "different": 6456,
+          "direction_effect": 1614
+        },
+        "xor": {
+          "same": 10560,
+          "different": 7872,
+          "direction_effect": 3528
+        },
+        "complement": {
+          "same": 10176,
+          "different": 8256,
+          "direction_effect": 3264
+        }
+      },
+      "direction_effect_by_dimension": {
+        "1": 2767,
+        "2": 2767,
+        "3": 2767,
+        "4": 2767,
+        "5": 2767,
+        "8": 2767
+      },
+      "examples": {
+        "feedback": [
+          1,
+          0,
+          2,
+          [],
+          [],
+          [
+            -2
+          ],
+          []
+        ],
+        "direction": [
+          1,
+          0,
+          "union",
+          [],
+          [
+            -2,
+            0
+          ],
+          [
+            -2,
+            -1,
+            0
+          ],
+          [
+            -2,
+            0
+          ]
+        ]
+      }
+    },
+    "OONL": {
+      "counts": {
+        "scenarios": 18432,
+        "checks": 92160,
+        "same": 38382,
+        "different": 53778,
+        "direction_effect": 14580,
+        "empty_intersection": 4374,
+        "empty_generated": 3582,
+        "both_empty_generated": 6,
+        "nonmonotone": 2340,
+        "feedback_changed": 3018,
+        "gain_loss": 48,
+        "same_cardinality_changed": 24,
+        "commutative_intersection": 18432
+      },
+      "operations": {
+        "union": {
+          "same": 9570,
+          "different": 8862,
+          "direction_effect": 2784
+        },
+        "intersection": {
+          "same": 1098,
+          "different": 17334,
+          "direction_effect": 4536
+        },
+        "difference": {
+          "same": 11058,
+          "different": 7374,
+          "direction_effect": 1356
+        },
+        "xor": {
+          "same": 8592,
+          "different": 9840,
+          "direction_effect": 3024
+        },
+        "complement": {
+          "same": 8064,
+          "different": 10368,
+          "direction_effect": 2880
+        }
+      },
+      "direction_effect_by_dimension": {
+        "1": 2430,
+        "2": 2430,
+        "3": 2430,
+        "4": 2430,
+        "5": 2430,
+        "8": 2430
+      },
+      "examples": {
+        "feedback": [
+          1,
+          0,
+          2,
+          [],
+          [],
+          [
+            -2
+          ],
+          []
+        ],
+        "direction": [
+          1,
+          0,
+          "union",
+          [],
+          [
+            -2,
+            0
+          ],
+          [
+            -2,
+            -1,
+            0
+          ],
+          [
+            -2,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "sql": [
+    null,
+    null,
+    1,
+    0
+  ],
+  "null_candidate_sets": {
+    "true": 1,
+    "false": 15,
+    "unknown": 15,
+    "inconsistent": 1
+  },
+  "prefix_witnesses": 8190,
+  "dimensions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+  ],
+  "limitations": "Finite candidate only. 8D is not infinity. Direction rule and emission chosen by assistant. No general source law, actual physical simultaneity, or novel theorem established."
+}

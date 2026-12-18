@@ -1,0 +1,26 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+ONL — MANTIK KURAMI (R01–R05)
+
+R02 çok türlü dil: ortak Ω₀; olay E, bağlam C, önerme S, kaynak sonucu R, geometri G, durum Z, iz I. S=P(E)×P(E). Önerme a=(a⁺,a⁻) iki bağımsız kanıt kümesi taşır. Geometrik yön ve kanıt işareti ayrı kavramlardır. Yerel dört kanıt durumu: destek yok, yalnız olumlu, yalnız olumsuz, her ikisi. Bu, Belnap–Dunn tipi bilinen ürün gerçekleştirimidir.
+
+Sıra: a≤b ⇔ a⁺⊆b⁺ ve b⁻⊆a⁻.
+NOT(a)=(a⁻,a⁺)
+AND(a,b)=(a⁺∩b⁺,a⁻∪b⁻)
+OR(a,b)=(a⁺∪b⁺,a⁻∩b⁻)
+J(a,b)=((E\a⁺)∪b⁺, b⁻\a⁻)
+a∧b≤c ⇔ b≤J(a,c). Bu residüasyon üyelik eşdeğerliklerinden gelir. Klasik tamamlayıcı kanıt bölgesi (A,E\A) üzerinde J klasik gerektirmedir. Sabit alanda ∀=(∩P_x⁺,∪P_x⁻), ∃=(∪P_x⁺,∩P_x⁻). Dinamik bağlamda geçerlilik yeniden değerlendirilir.
+
+R03/R04 taşıma:
+T_K(A)={y:∃x∈A,xKy}
+G_K(B)={x:∀y,xKy⇒y∈B}
+T_K(A)⊆B ⇔ A⊆G_K(B).
+T birleşimleri, G kesişimleri korur; iki farklı bağıntının ortak tanığı bulunmadığında kesişim eşitliği bozulabilir. Geometrik taşıma mantıksal AND değildir.
+
+Sabit bağlamlı niceleyicisiz noktasal sıra ve eşitlik ifadeleri iki Boole değişkeni/atom ile çevrilebilir. Arşivde doğruluk tablosu/SAT üzerinden bu sınırlı dil için sağlamlık ve tamlık açıklanır. Bu sonuç genel dinamik veya birinci derece ONL mantığı için değildir. Yerel sonlu ariteli fonksiyonların DNF ile sentezi mümkündür; maliyet üstel olabilir.
+
+R02 raporunda maddi gerektirme için 25.536 olay düzeyi modus ponens karşı örneği; residüel gerektirme için seçili testlerde sıfır ihlal. OMNL için 432 bağlam geçişinde çıkarım kaybı. R03 hedef ilişkilerinde hatalar devam eder. R04 sonuçları belirli ilişkilerin iki uygulamasının uyumunu gösterir; genel ontolojik tutarlılık ispatı değildir.
+
+Kaynak: RAPOR_TR(20261215-194216).md, (20261215-195646).md, (20261215-200116).md, (20261215-202002).md, (20261215-202327).md.

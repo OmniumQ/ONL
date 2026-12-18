@@ -1,0 +1,95 @@
+{
+  "historical": {
+    "cases": 84,
+    "SAT": 68,
+    "fixed": {
+      "completed": 84,
+      "calls": 6558,
+      "expanded": 5087,
+      "restrictions": 6474,
+      "hits": 538,
+      "splits": 0,
+      "ms": 171.5081
+    },
+    "dynamic": {
+      "completed": 84,
+      "calls": 4188,
+      "expanded": 3295,
+      "restrictions": 4104,
+      "hits": 169,
+      "splits": 0,
+      "ms": 73.6961
+    },
+    "source": {
+      "completed": 84,
+      "calls": 3939,
+      "expanded": 3070,
+      "restrictions": 3782,
+      "hits": 311,
+      "splits": 36,
+      "ms": 156.6928
+    }
+  },
+  "new": {
+    "cases": 12,
+    "SAT": 10,
+    "fixed": {
+      "completed": 12,
+      "calls": 4780,
+      "expanded": 4078,
+      "restrictions": 4768,
+      "hits": 200,
+      "splits": 0,
+      "ms": 143.2604
+    },
+    "dynamic": {
+      "completed": 12,
+      "calls": 1652,
+      "expanded": 1409,
+      "restrictions": 1640,
+      "hits": 39,
+      "splits": 0,
+      "ms": 45.211
+    },
+    "source": {
+      "completed": 12,
+      "calls": 1564,
+      "expanded": 1332,
+      "restrictions": 1546,
+      "hits": 81,
+      "splits": 3,
+      "ms": 97.294
+    }
+  },
+  "structured": {
+    "cases": 21,
+    "SAT": 14,
+    "fixed": {
+      "completed": 9,
+      "calls": 787,
+      "expanded": 501,
+      "restrictions": 778,
+      "hits": 268,
+      "splits": 0,
+      "ms": 110.9513
+    },
+    "dynamic": {
+      "completed": 9,
+      "calls": 1365,
+      "expanded": 1076,
+      "restrictions": 1356,
+      "hits": 156,
+      "splits": 0,
+      "ms": 92.3415
+    },
+    "source": {
+      "completed": 21,
+      "calls": 7303,
+      "expanded": 6340,
+      "restrictions": 6437,
+      "hits": 914,
+      "splits": 7,
+      "ms": 7028.3482
+    }
+  }
+}

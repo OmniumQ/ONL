@@ -1,0 +1,2269 @@
+model,op,A,B,result,scalar_projection
+standard,+,-3,-3,-6,-6
+standard,+,-3,-2,-5,-5
+standard,+,-3,-1,-4,-4
+standard,+,-3,-0,-3,-3
+standard,+,-3,Omega,-3,-3
+standard,+,-3,+0,-3,-3
+standard,+,-3,+1,-2,-2
+standard,+,-3,+2,-1,-1
+standard,+,-3,+3,0,0
+standard,+,-2,-3,-5,-5
+standard,+,-2,-2,-4,-4
+standard,+,-2,-1,-3,-3
+standard,+,-2,-0,-2,-2
+standard,+,-2,Omega,-2,-2
+standard,+,-2,+0,-2,-2
+standard,+,-2,+1,-1,-1
+standard,+,-2,+2,0,0
+standard,+,-2,+3,1,1
+standard,+,-1,-3,-4,-4
+standard,+,-1,-2,-3,-3
+standard,+,-1,-1,-2,-2
+standard,+,-1,-0,-1,-1
+standard,+,-1,Omega,-1,-1
+standard,+,-1,+0,-1,-1
+standard,+,-1,+1,0,0
+standard,+,-1,+2,1,1
+standard,+,-1,+3,2,2
+standard,+,-0,-3,-3,-3
+standard,+,-0,-2,-2,-2
+standard,+,-0,-1,-1,-1
+standard,+,-0,-0,0,0
+standard,+,-0,Omega,0,0
+standard,+,-0,+0,0,0
+standard,+,-0,+1,1,1
+standard,+,-0,+2,2,2
+standard,+,-0,+3,3,3
+standard,+,Omega,-3,-3,-3
+standard,+,Omega,-2,-2,-2
+standard,+,Omega,-1,-1,-1
+standard,+,Omega,-0,0,0
+standard,+,Omega,Omega,0,0
+standard,+,Omega,+0,0,0
+standard,+,Omega,+1,1,1
+standard,+,Omega,+2,2,2
+standard,+,Omega,+3,3,3
+standard,+,+0,-3,-3,-3
+standard,+,+0,-2,-2,-2
+standard,+,+0,-1,-1,-1
+standard,+,+0,-0,0,0
+standard,+,+0,Omega,0,0
+standard,+,+0,+0,0,0
+standard,+,+0,+1,1,1
+standard,+,+0,+2,2,2
+standard,+,+0,+3,3,3
+standard,+,+1,-3,-2,-2
+standard,+,+1,-2,-1,-1
+standard,+,+1,-1,0,0
+standard,+,+1,-0,1,1
+standard,+,+1,Omega,1,1
+standard,+,+1,+0,1,1
+standard,+,+1,+1,2,2
+standard,+,+1,+2,3,3
+standard,+,+1,+3,4,4
+standard,+,+2,-3,-1,-1
+standard,+,+2,-2,0,0
+standard,+,+2,-1,1,1
+standard,+,+2,-0,2,2
+standard,+,+2,Omega,2,2
+standard,+,+2,+0,2,2
+standard,+,+2,+1,3,3
+standard,+,+2,+2,4,4
+standard,+,+2,+3,5,5
+standard,+,+3,-3,0,0
+standard,+,+3,-2,1,1
+standard,+,+3,-1,2,2
+standard,+,+3,-0,3,3
+standard,+,+3,Omega,3,3
+standard,+,+3,+0,3,3
+standard,+,+3,+1,4,4
+standard,+,+3,+2,5,5
+standard,+,+3,+3,6,6
+standard,-,-3,-3,0,0
+standard,-,-3,-2,-1,-1
+standard,-,-3,-1,-2,-2
+standard,-,-3,-0,-3,-3
+standard,-,-3,Omega,-3,-3
+standard,-,-3,+0,-3,-3
+standard,-,-3,+1,-4,-4
+standard,-,-3,+2,-5,-5
+standard,-,-3,+3,-6,-6
+standard,-,-2,-3,1,1
+standard,-,-2,-2,0,0
+standard,-,-2,-1,-1,-1
+standard,-,-2,-0,-2,-2
+standard,-,-2,Omega,-2,-2
+standard,-,-2,+0,-2,-2
+standard,-,-2,+1,-3,-3
+standard,-,-2,+2,-4,-4
+standard,-,-2,+3,-5,-5
+standard,-,-1,-3,2,2
+standard,-,-1,-2,1,1
+standard,-,-1,-1,0,0
+standard,-,-1,-0,-1,-1
+standard,-,-1,Omega,-1,-1
+standard,-,-1,+0,-1,-1
+standard,-,-1,+1,-2,-2
+standard,-,-1,+2,-3,-3
+standard,-,-1,+3,-4,-4
+standard,-,-0,-3,3,3
+standard,-,-0,-2,2,2
+standard,-,-0,-1,1,1
+standard,-,-0,-0,0,0
+standard,-,-0,Omega,0,0
+standard,-,-0,+0,0,0
+standard,-,-0,+1,-1,-1
+standard,-,-0,+2,-2,-2
+standard,-,-0,+3,-3,-3
+standard,-,Omega,-3,3,3
+standard,-,Omega,-2,2,2
+standard,-,Omega,-1,1,1
+standard,-,Omega,-0,0,0
+standard,-,Omega,Omega,0,0
+standard,-,Omega,+0,0,0
+standard,-,Omega,+1,-1,-1
+standard,-,Omega,+2,-2,-2
+standard,-,Omega,+3,-3,-3
+standard,-,+0,-3,3,3
+standard,-,+0,-2,2,2
+standard,-,+0,-1,1,1
+standard,-,+0,-0,0,0
+standard,-,+0,Omega,0,0
+standard,-,+0,+0,0,0
+standard,-,+0,+1,-1,-1
+standard,-,+0,+2,-2,-2
+standard,-,+0,+3,-3,-3
+standard,-,+1,-3,4,4
+standard,-,+1,-2,3,3
+standard,-,+1,-1,2,2
+standard,-,+1,-0,1,1
+standard,-,+1,Omega,1,1
+standard,-,+1,+0,1,1
+standard,-,+1,+1,0,0
+standard,-,+1,+2,-1,-1
+standard,-,+1,+3,-2,-2
+standard,-,+2,-3,5,5
+standard,-,+2,-2,4,4
+standard,-,+2,-1,3,3
+standard,-,+2,-0,2,2
+standard,-,+2,Omega,2,2
+standard,-,+2,+0,2,2
+standard,-,+2,+1,1,1
+standard,-,+2,+2,0,0
+standard,-,+2,+3,-1,-1
+standard,-,+3,-3,6,6
+standard,-,+3,-2,5,5
+standard,-,+3,-1,4,4
+standard,-,+3,-0,3,3
+standard,-,+3,Omega,3,3
+standard,-,+3,+0,3,3
+standard,-,+3,+1,2,2
+standard,-,+3,+2,1,1
+standard,-,+3,+3,0,0
+standard,*,-3,-3,9,9
+standard,*,-3,-2,6,6
+standard,*,-3,-1,3,3
+standard,*,-3,-0,0,0
+standard,*,-3,Omega,0,0
+standard,*,-3,+0,0,0
+standard,*,-3,+1,-3,-3
+standard,*,-3,+2,-6,-6
+standard,*,-3,+3,-9,-9
+standard,*,-2,-3,6,6
+standard,*,-2,-2,4,4
+standard,*,-2,-1,2,2
+standard,*,-2,-0,0,0
+standard,*,-2,Omega,0,0
+standard,*,-2,+0,0,0
+standard,*,-2,+1,-2,-2
+standard,*,-2,+2,-4,-4
+standard,*,-2,+3,-6,-6
+standard,*,-1,-3,3,3
+standard,*,-1,-2,2,2
+standard,*,-1,-1,1,1
+standard,*,-1,-0,0,0
+standard,*,-1,Omega,0,0
+standard,*,-1,+0,0,0
+standard,*,-1,+1,-1,-1
+standard,*,-1,+2,-2,-2
+standard,*,-1,+3,-3,-3
+standard,*,-0,-3,0,0
+standard,*,-0,-2,0,0
+standard,*,-0,-1,0,0
+standard,*,-0,-0,0,0
+standard,*,-0,Omega,0,0
+standard,*,-0,+0,0,0
+standard,*,-0,+1,0,0
+standard,*,-0,+2,0,0
+standard,*,-0,+3,0,0
+standard,*,Omega,-3,0,0
+standard,*,Omega,-2,0,0
+standard,*,Omega,-1,0,0
+standard,*,Omega,-0,0,0
+standard,*,Omega,Omega,0,0
+standard,*,Omega,+0,0,0
+standard,*,Omega,+1,0,0
+standard,*,Omega,+2,0,0
+standard,*,Omega,+3,0,0
+standard,*,+0,-3,0,0
+standard,*,+0,-2,0,0
+standard,*,+0,-1,0,0
+standard,*,+0,-0,0,0
+standard,*,+0,Omega,0,0
+standard,*,+0,+0,0,0
+standard,*,+0,+1,0,0
+standard,*,+0,+2,0,0
+standard,*,+0,+3,0,0
+standard,*,+1,-3,-3,-3
+standard,*,+1,-2,-2,-2
+standard,*,+1,-1,-1,-1
+standard,*,+1,-0,0,0
+standard,*,+1,Omega,0,0
+standard,*,+1,+0,0,0
+standard,*,+1,+1,1,1
+standard,*,+1,+2,2,2
+standard,*,+1,+3,3,3
+standard,*,+2,-3,-6,-6
+standard,*,+2,-2,-4,-4
+standard,*,+2,-1,-2,-2
+standard,*,+2,-0,0,0
+standard,*,+2,Omega,0,0
+standard,*,+2,+0,0,0
+standard,*,+2,+1,2,2
+standard,*,+2,+2,4,4
+standard,*,+2,+3,6,6
+standard,*,+3,-3,-9,-9
+standard,*,+3,-2,-6,-6
+standard,*,+3,-1,-3,-3
+standard,*,+3,-0,0,0
+standard,*,+3,Omega,0,0
+standard,*,+3,+0,0,0
+standard,*,+3,+1,3,3
+standard,*,+3,+2,6,6
+standard,*,+3,+3,9,9
+standard,/,-3,-3,1,1
+standard,/,-3,-2,3/2,3/2
+standard,/,-3,-1,3,3
+standard,/,-3,-0,UNDEFINED,
+standard,/,-3,Omega,UNDEFINED,
+standard,/,-3,+0,UNDEFINED,
+standard,/,-3,+1,-3,-3
+standard,/,-3,+2,-3/2,-3/2
+standard,/,-3,+3,-1,-1
+standard,/,-2,-3,2/3,2/3
+standard,/,-2,-2,1,1
+standard,/,-2,-1,2,2
+standard,/,-2,-0,UNDEFINED,
+standard,/,-2,Omega,UNDEFINED,
+standard,/,-2,+0,UNDEFINED,
+standard,/,-2,+1,-2,-2
+standard,/,-2,+2,-1,-1
+standard,/,-2,+3,-2/3,-2/3
+standard,/,-1,-3,1/3,1/3
+standard,/,-1,-2,1/2,1/2
+standard,/,-1,-1,1,1
+standard,/,-1,-0,UNDEFINED,
+standard,/,-1,Omega,UNDEFINED,
+standard,/,-1,+0,UNDEFINED,
+standard,/,-1,+1,-1,-1
+standard,/,-1,+2,-1/2,-1/2
+standard,/,-1,+3,-1/3,-1/3
+standard,/,-0,-3,0,0
+standard,/,-0,-2,0,0
+standard,/,-0,-1,0,0
+standard,/,-0,-0,UNDEFINED,
+standard,/,-0,Omega,UNDEFINED,
+standard,/,-0,+0,UNDEFINED,
+standard,/,-0,+1,0,0
+standard,/,-0,+2,0,0
+standard,/,-0,+3,0,0
+standard,/,Omega,-3,0,0
+standard,/,Omega,-2,0,0
+standard,/,Omega,-1,0,0
+standard,/,Omega,-0,UNDEFINED,
+standard,/,Omega,Omega,UNDEFINED,
+standard,/,Omega,+0,UNDEFINED,
+standard,/,Omega,+1,0,0
+standard,/,Omega,+2,0,0
+standard,/,Omega,+3,0,0
+standard,/,+0,-3,0,0
+standard,/,+0,-2,0,0
+standard,/,+0,-1,0,0
+standard,/,+0,-0,UNDEFINED,
+standard,/,+0,Omega,UNDEFINED,
+standard,/,+0,+0,UNDEFINED,
+standard,/,+0,+1,0,0
+standard,/,+0,+2,0,0
+standard,/,+0,+3,0,0
+standard,/,+1,-3,-1/3,-1/3
+standard,/,+1,-2,-1/2,-1/2
+standard,/,+1,-1,-1,-1
+standard,/,+1,-0,UNDEFINED,
+standard,/,+1,Omega,UNDEFINED,
+standard,/,+1,+0,UNDEFINED,
+standard,/,+1,+1,1,1
+standard,/,+1,+2,1/2,1/2
+standard,/,+1,+3,1/3,1/3
+standard,/,+2,-3,-2/3,-2/3
+standard,/,+2,-2,-1,-1
+standard,/,+2,-1,-2,-2
+standard,/,+2,-0,UNDEFINED,
+standard,/,+2,Omega,UNDEFINED,
+standard,/,+2,+0,UNDEFINED,
+standard,/,+2,+1,2,2
+standard,/,+2,+2,1,1
+standard,/,+2,+3,2/3,2/3
+standard,/,+3,-3,-1,-1
+standard,/,+3,-2,-3/2,-3/2
+standard,/,+3,-1,-3,-3
+standard,/,+3,-0,UNDEFINED,
+standard,/,+3,Omega,UNDEFINED,
+standard,/,+3,+0,UNDEFINED,
+standard,/,+3,+1,3,3
+standard,/,+3,+2,3/2,3/2
+standard,/,+3,+3,1,1
+quantum,+,-3,-3,-2*X - 6,-6
+quantum,+,-3,-2,-X - Z - 5,-5
+quantum,+,-3,-1,-X - Z - 4,-4
+quantum,+,-3,-0,-X - 3,-3
+quantum,+,-3,Omega,-X - 3,-3
+quantum,+,-3,+0,-X - 3,-3
+quantum,+,-3,+1,-X + Z - 2,-2
+quantum,+,-3,+2,-X + Z - 1,-1
+quantum,+,-3,+3,0,0
+quantum,+,-2,-3,-X - Z - 5,-5
+quantum,+,-2,-2,-2*Z - 4,-4
+quantum,+,-2,-1,-2*Z - 3,-3
+quantum,+,-2,-0,-Z - 2,-2
+quantum,+,-2,Omega,-Z - 2,-2
+quantum,+,-2,+0,-Z - 2,-2
+quantum,+,-2,+1,-1,-1
+quantum,+,-2,+2,0,0
+quantum,+,-2,+3,X - Z + 1,1
+quantum,+,-1,-3,-X - Z - 4,-4
+quantum,+,-1,-2,-2*Z - 3,-3
+quantum,+,-1,-1,-2*Z - 2,-2
+quantum,+,-1,-0,-Z - 1,-1
+quantum,+,-1,Omega,-Z - 1,-1
+quantum,+,-1,+0,-Z - 1,-1
+quantum,+,-1,+1,0,0
+quantum,+,-1,+2,1,1
+quantum,+,-1,+3,X - Z + 2,2
+quantum,+,-0,-3,-X - 3,-3
+quantum,+,-0,-2,-Z - 2,-2
+quantum,+,-0,-1,-Z - 1,-1
+quantum,+,-0,-0,0,0
+quantum,+,-0,Omega,0,0
+quantum,+,-0,+0,0,0
+quantum,+,-0,+1,Z + 1,1
+quantum,+,-0,+2,Z + 2,2
+quantum,+,-0,+3,X + 3,3
+quantum,+,Omega,-3,-X - 3,-3
+quantum,+,Omega,-2,-Z - 2,-2
+quantum,+,Omega,-1,-Z - 1,-1
+quantum,+,Omega,-0,0,0
+quantum,+,Omega,Omega,0,0
+quantum,+,Omega,+0,0,0
+quantum,+,Omega,+1,Z + 1,1
+quantum,+,Omega,+2,Z + 2,2
+quantum,+,Omega,+3,X + 3,3
+quantum,+,+0,-3,-X - 3,-3
+quantum,+,+0,-2,-Z - 2,-2
+quantum,+,+0,-1,-Z - 1,-1
+quantum,+,+0,-0,0,0
+quantum,+,+0,Omega,0,0
+quantum,+,+0,+0,0,0
+quantum,+,+0,+1,Z + 1,1
+quantum,+,+0,+2,Z + 2,2
+quantum,+,+0,+3,X + 3,3
+quantum,+,+1,-3,-X + Z - 2,-2
+quantum,+,+1,-2,-1,-1
+quantum,+,+1,-1,0,0
+quantum,+,+1,-0,Z + 1,1
+quantum,+,+1,Omega,Z + 1,1
+quantum,+,+1,+0,Z + 1,1
+quantum,+,+1,+1,2*Z + 2,2
+quantum,+,+1,+2,2*Z + 3,3
+quantum,+,+1,+3,X + Z + 4,4
+quantum,+,+2,-3,-X + Z - 1,-1
+quantum,+,+2,-2,0,0
+quantum,+,+2,-1,1,1
+quantum,+,+2,-0,Z + 2,2
+quantum,+,+2,Omega,Z + 2,2
+quantum,+,+2,+0,Z + 2,2
+quantum,+,+2,+1,2*Z + 3,3
+quantum,+,+2,+2,2*Z + 4,4
+quantum,+,+2,+3,X + Z + 5,5
+quantum,+,+3,-3,0,0
+quantum,+,+3,-2,X - Z + 1,1
+quantum,+,+3,-1,X - Z + 2,2
+quantum,+,+3,-0,X + 3,3
+quantum,+,+3,Omega,X + 3,3
+quantum,+,+3,+0,X + 3,3
+quantum,+,+3,+1,X + Z + 4,4
+quantum,+,+3,+2,X + Z + 5,5
+quantum,+,+3,+3,2*X + 6,6
+quantum,-,-3,-3,0,0
+quantum,-,-3,-2,-X + Z - 1,-1
+quantum,-,-3,-1,-X + Z - 2,-2
+quantum,-,-3,-0,-X - 3,-3
+quantum,-,-3,Omega,-X - 3,-3
+quantum,-,-3,+0,-X - 3,-3
+quantum,-,-3,+1,-X - Z - 4,-4
+quantum,-,-3,+2,-X - Z - 5,-5
+quantum,-,-3,+3,-2*X - 6,-6
+quantum,-,-2,-3,X - Z + 1,1
+quantum,-,-2,-2,0,0
+quantum,-,-2,-1,-1,-1
+quantum,-,-2,-0,-Z - 2,-2
+quantum,-,-2,Omega,-Z - 2,-2
+quantum,-,-2,+0,-Z - 2,-2
+quantum,-,-2,+1,-2*Z - 3,-3
+quantum,-,-2,+2,-2*Z - 4,-4
+quantum,-,-2,+3,-X - Z - 5,-5
+quantum,-,-1,-3,X - Z + 2,2
+quantum,-,-1,-2,1,1
+quantum,-,-1,-1,0,0
+quantum,-,-1,-0,-Z - 1,-1
+quantum,-,-1,Omega,-Z - 1,-1
+quantum,-,-1,+0,-Z - 1,-1
+quantum,-,-1,+1,-2*Z - 2,-2
+quantum,-,-1,+2,-2*Z - 3,-3
+quantum,-,-1,+3,-X - Z - 4,-4
+quantum,-,-0,-3,X + 3,3
+quantum,-,-0,-2,Z + 2,2
+quantum,-,-0,-1,Z + 1,1
+quantum,-,-0,-0,0,0
+quantum,-,-0,Omega,0,0
+quantum,-,-0,+0,0,0
+quantum,-,-0,+1,-Z - 1,-1
+quantum,-,-0,+2,-Z - 2,-2
+quantum,-,-0,+3,-X - 3,-3
+quantum,-,Omega,-3,X + 3,3
+quantum,-,Omega,-2,Z + 2,2
+quantum,-,Omega,-1,Z + 1,1
+quantum,-,Omega,-0,0,0
+quantum,-,Omega,Omega,0,0
+quantum,-,Omega,+0,0,0
+quantum,-,Omega,+1,-Z - 1,-1
+quantum,-,Omega,+2,-Z - 2,-2
+quantum,-,Omega,+3,-X - 3,-3
+quantum,-,+0,-3,X + 3,3
+quantum,-,+0,-2,Z + 2,2
+quantum,-,+0,-1,Z + 1,1
+quantum,-,+0,-0,0,0
+quantum,-,+0,Omega,0,0
+quantum,-,+0,+0,0,0
+quantum,-,+0,+1,-Z - 1,-1
+quantum,-,+0,+2,-Z - 2,-2
+quantum,-,+0,+3,-X - 3,-3
+quantum,-,+1,-3,X + Z + 4,4
+quantum,-,+1,-2,2*Z + 3,3
+quantum,-,+1,-1,2*Z + 2,2
+quantum,-,+1,-0,Z + 1,1
+quantum,-,+1,Omega,Z + 1,1
+quantum,-,+1,+0,Z + 1,1
+quantum,-,+1,+1,0,0
+quantum,-,+1,+2,-1,-1
+quantum,-,+1,+3,-X + Z - 2,-2
+quantum,-,+2,-3,X + Z + 5,5
+quantum,-,+2,-2,2*Z + 4,4
+quantum,-,+2,-1,2*Z + 3,3
+quantum,-,+2,-0,Z + 2,2
+quantum,-,+2,Omega,Z + 2,2
+quantum,-,+2,+0,Z + 2,2
+quantum,-,+2,+1,1,1
+quantum,-,+2,+2,0,0
+quantum,-,+2,+3,-X + Z - 1,-1
+quantum,-,+3,-3,2*X + 6,6
+quantum,-,+3,-2,X + Z + 5,5
+quantum,-,+3,-1,X + Z + 4,4
+quantum,-,+3,-0,X + 3,3
+quantum,-,+3,Omega,X + 3,3
+quantum,-,+3,+0,X + 3,3
+quantum,-,+3,+1,X - Z + 2,2
+quantum,-,+3,+2,X - Z + 1,1
+quantum,-,+3,+3,0,0
+quantum,*,-3,-3,6*X + 10,10
+quantum,*,-3,-2,2*X - I*Y + 3*Z + 6,6
+quantum,*,-3,-1,X - I*Y + 3*Z + 3,3
+quantum,*,-3,-0,0,0
+quantum,*,-3,Omega,0,0
+quantum,*,-3,+0,0,0
+quantum,*,-3,+1,-X + I*Y - 3*Z - 3,-3
+quantum,*,-3,+2,-2*X + I*Y - 3*Z - 6,-6
+quantum,*,-3,+3,-6*X - 10,-10
+quantum,*,-2,-3,2*X + I*Y + 3*Z + 6,6
+quantum,*,-2,-2,4*Z + 5,5
+quantum,*,-2,-1,3*Z + 3,3
+quantum,*,-2,-0,0,0
+quantum,*,-2,Omega,0,0
+quantum,*,-2,+0,0,0
+quantum,*,-2,+1,-3*Z - 3,-3
+quantum,*,-2,+2,-4*Z - 5,-5
+quantum,*,-2,+3,-2*X - I*Y - 3*Z - 6,-6
+quantum,*,-1,-3,X + I*Y + 3*Z + 3,3
+quantum,*,-1,-2,3*Z + 3,3
+quantum,*,-1,-1,2*Z + 2,2
+quantum,*,-1,-0,0,0
+quantum,*,-1,Omega,0,0
+quantum,*,-1,+0,0,0
+quantum,*,-1,+1,-2*Z - 2,-2
+quantum,*,-1,+2,-3*Z - 3,-3
+quantum,*,-1,+3,-X - I*Y - 3*Z - 3,-3
+quantum,*,-0,-3,0,0
+quantum,*,-0,-2,0,0
+quantum,*,-0,-1,0,0
+quantum,*,-0,-0,0,0
+quantum,*,-0,Omega,0,0
+quantum,*,-0,+0,0,0
+quantum,*,-0,+1,0,0
+quantum,*,-0,+2,0,0
+quantum,*,-0,+3,0,0
+quantum,*,Omega,-3,0,0
+quantum,*,Omega,-2,0,0
+quantum,*,Omega,-1,0,0
+quantum,*,Omega,-0,0,0
+quantum,*,Omega,Omega,0,0
+quantum,*,Omega,+0,0,0
+quantum,*,Omega,+1,0,0
+quantum,*,Omega,+2,0,0
+quantum,*,Omega,+3,0,0
+quantum,*,+0,-3,0,0
+quantum,*,+0,-2,0,0
+quantum,*,+0,-1,0,0
+quantum,*,+0,-0,0,0
+quantum,*,+0,Omega,0,0
+quantum,*,+0,+0,0,0
+quantum,*,+0,+1,0,0
+quantum,*,+0,+2,0,0
+quantum,*,+0,+3,0,0
+quantum,*,+1,-3,-X - I*Y - 3*Z - 3,-3
+quantum,*,+1,-2,-3*Z - 3,-3
+quantum,*,+1,-1,-2*Z - 2,-2
+quantum,*,+1,-0,0,0
+quantum,*,+1,Omega,0,0
+quantum,*,+1,+0,0,0
+quantum,*,+1,+1,2*Z + 2,2
+quantum,*,+1,+2,3*Z + 3,3
+quantum,*,+1,+3,X + I*Y + 3*Z + 3,3
+quantum,*,+2,-3,-2*X - I*Y - 3*Z - 6,-6
+quantum,*,+2,-2,-4*Z - 5,-5
+quantum,*,+2,-1,-3*Z - 3,-3
+quantum,*,+2,-0,0,0
+quantum,*,+2,Omega,0,0
+quantum,*,+2,+0,0,0
+quantum,*,+2,+1,3*Z + 3,3
+quantum,*,+2,+2,4*Z + 5,5
+quantum,*,+2,+3,2*X + I*Y + 3*Z + 6,6
+quantum,*,+3,-3,-6*X - 10,-10
+quantum,*,+3,-2,-2*X + I*Y - 3*Z - 6,-6
+quantum,*,+3,-1,-X + I*Y - 3*Z - 3,-3
+quantum,*,+3,-0,0,0
+quantum,*,+3,Omega,0,0
+quantum,*,+3,+0,0,0
+quantum,*,+3,+1,X - I*Y + 3*Z + 3,3
+quantum,*,+3,+2,2*X - I*Y + 3*Z + 6,6
+quantum,*,+3,+3,6*X + 10,10
+quantum,/,-3,-3,1,1
+quantum,/,-3,-2,2*X/3 + I*Y/3 - Z + 2,2
+quantum,/,-3,-1,UNDEFINED,
+quantum,/,-3,-0,UNDEFINED,
+quantum,/,-3,Omega,UNDEFINED,
+quantum,/,-3,+0,UNDEFINED,
+quantum,/,-3,+1,UNDEFINED,
+quantum,/,-3,+2,-2*X/3 - I*Y/3 + Z - 2,-2
+quantum,/,-3,+3,-1,-1
+quantum,/,-2,-3,-X/4 - I*Y/8 + 3*Z/8 + 3/4,3/4
+quantum,/,-2,-2,1,1
+quantum,/,-2,-1,UNDEFINED,
+quantum,/,-2,-0,UNDEFINED,
+quantum,/,-2,Omega,UNDEFINED,
+quantum,/,-2,+0,UNDEFINED,
+quantum,/,-2,+1,UNDEFINED,
+quantum,/,-2,+2,-1,-1
+quantum,/,-2,+3,X/4 + I*Y/8 - 3*Z/8 - 3/4,-3/4
+quantum,/,-1,-3,-X/8 - I*Y/8 + 3*Z/8 + 3/8,3/8
+quantum,/,-1,-2,Z/3 + 1/3,1/3
+quantum,/,-1,-1,UNDEFINED,
+quantum,/,-1,-0,UNDEFINED,
+quantum,/,-1,Omega,UNDEFINED,
+quantum,/,-1,+0,UNDEFINED,
+quantum,/,-1,+1,UNDEFINED,
+quantum,/,-1,+2,-Z/3 - 1/3,-1/3
+quantum,/,-1,+3,X/8 + I*Y/8 - 3*Z/8 - 3/8,-3/8
+quantum,/,-0,-3,0,0
+quantum,/,-0,-2,0,0
+quantum,/,-0,-1,UNDEFINED,
+quantum,/,-0,-0,UNDEFINED,
+quantum,/,-0,Omega,UNDEFINED,
+quantum,/,-0,+0,UNDEFINED,
+quantum,/,-0,+1,UNDEFINED,
+quantum,/,-0,+2,0,0
+quantum,/,-0,+3,0,0
+quantum,/,Omega,-3,0,0
+quantum,/,Omega,-2,0,0
+quantum,/,Omega,-1,UNDEFINED,
+quantum,/,Omega,-0,UNDEFINED,
+quantum,/,Omega,Omega,UNDEFINED,
+quantum,/,Omega,+0,UNDEFINED,
+quantum,/,Omega,+1,UNDEFINED,
+quantum,/,Omega,+2,0,0
+quantum,/,Omega,+3,0,0
+quantum,/,+0,-3,0,0
+quantum,/,+0,-2,0,0
+quantum,/,+0,-1,UNDEFINED,
+quantum,/,+0,-0,UNDEFINED,
+quantum,/,+0,Omega,UNDEFINED,
+quantum,/,+0,+0,UNDEFINED,
+quantum,/,+0,+1,UNDEFINED,
+quantum,/,+0,+2,0,0
+quantum,/,+0,+3,0,0
+quantum,/,+1,-3,X/8 + I*Y/8 - 3*Z/8 - 3/8,-3/8
+quantum,/,+1,-2,-Z/3 - 1/3,-1/3
+quantum,/,+1,-1,UNDEFINED,
+quantum,/,+1,-0,UNDEFINED,
+quantum,/,+1,Omega,UNDEFINED,
+quantum,/,+1,+0,UNDEFINED,
+quantum,/,+1,+1,UNDEFINED,
+quantum,/,+1,+2,Z/3 + 1/3,1/3
+quantum,/,+1,+3,-X/8 - I*Y/8 + 3*Z/8 + 3/8,3/8
+quantum,/,+2,-3,X/4 + I*Y/8 - 3*Z/8 - 3/4,-3/4
+quantum,/,+2,-2,-1,-1
+quantum,/,+2,-1,UNDEFINED,
+quantum,/,+2,-0,UNDEFINED,
+quantum,/,+2,Omega,UNDEFINED,
+quantum,/,+2,+0,UNDEFINED,
+quantum,/,+2,+1,UNDEFINED,
+quantum,/,+2,+2,1,1
+quantum,/,+2,+3,-X/4 - I*Y/8 + 3*Z/8 + 3/4,3/4
+quantum,/,+3,-3,-1,-1
+quantum,/,+3,-2,-2*X/3 - I*Y/3 + Z - 2,-2
+quantum,/,+3,-1,UNDEFINED,
+quantum,/,+3,-0,UNDEFINED,
+quantum,/,+3,Omega,UNDEFINED,
+quantum,/,+3,+0,UNDEFINED,
+quantum,/,+3,+1,UNDEFINED,
+quantum,/,+3,+2,2*X/3 + I*Y/3 - Z + 2,2
+quantum,/,+3,+3,1,1
+ONL_dual,+,-3,-3,-2*E - 6,-6
+ONL_dual,+,-3,-2,-2*E - 5,-5
+ONL_dual,+,-3,-1,-2*E - 4,-4
+ONL_dual,+,-3,-0,-2*E - 3,-3
+ONL_dual,+,-3,Omega,-3,-3
+ONL_dual,+,-3,+0,-3,-3
+ONL_dual,+,-3,+1,-2,-2
+ONL_dual,+,-3,+2,-1,-1
+ONL_dual,+,-3,+3,0,0
+ONL_dual,+,-2,-3,-2*E - 5,-5
+ONL_dual,+,-2,-2,-2*E - 4,-4
+ONL_dual,+,-2,-1,-2*E - 3,-3
+ONL_dual,+,-2,-0,-2*E - 2,-2
+ONL_dual,+,-2,Omega,-2,-2
+ONL_dual,+,-2,+0,-2,-2
+ONL_dual,+,-2,+1,-1,-1
+ONL_dual,+,-2,+2,0,0
+ONL_dual,+,-2,+3,1,1
+ONL_dual,+,-1,-3,-2*E - 4,-4
+ONL_dual,+,-1,-2,-2*E - 3,-3
+ONL_dual,+,-1,-1,-2*E - 2,-2
+ONL_dual,+,-1,-0,-2*E - 1,-1
+ONL_dual,+,-1,Omega,-1,-1
+ONL_dual,+,-1,+0,-1,-1
+ONL_dual,+,-1,+1,0,0
+ONL_dual,+,-1,+2,1,1
+ONL_dual,+,-1,+3,2,2
+ONL_dual,+,-0,-3,-2*E - 3,-3
+ONL_dual,+,-0,-2,-2*E - 2,-2
+ONL_dual,+,-0,-1,-2*E - 1,-1
+ONL_dual,+,-0,-0,-2*E,0
+ONL_dual,+,-0,Omega,0,0
+ONL_dual,+,-0,+0,0,0
+ONL_dual,+,-0,+1,1,1
+ONL_dual,+,-0,+2,2,2
+ONL_dual,+,-0,+3,3,3
+ONL_dual,+,Omega,-3,-3,-3
+ONL_dual,+,Omega,-2,-2,-2
+ONL_dual,+,Omega,-1,-1,-1
+ONL_dual,+,Omega,-0,0,0
+ONL_dual,+,Omega,Omega,2*E,0
+ONL_dual,+,Omega,+0,2*E,0
+ONL_dual,+,Omega,+1,2*E + 1,1
+ONL_dual,+,Omega,+2,2*E + 2,2
+ONL_dual,+,Omega,+3,2*E + 3,3
+ONL_dual,+,+0,-3,-3,-3
+ONL_dual,+,+0,-2,-2,-2
+ONL_dual,+,+0,-1,-1,-1
+ONL_dual,+,+0,-0,0,0
+ONL_dual,+,+0,Omega,2*E,0
+ONL_dual,+,+0,+0,2*E,0
+ONL_dual,+,+0,+1,2*E + 1,1
+ONL_dual,+,+0,+2,2*E + 2,2
+ONL_dual,+,+0,+3,2*E + 3,3
+ONL_dual,+,+1,-3,-2,-2
+ONL_dual,+,+1,-2,-1,-1
+ONL_dual,+,+1,-1,0,0
+ONL_dual,+,+1,-0,1,1
+ONL_dual,+,+1,Omega,2*E + 1,1
+ONL_dual,+,+1,+0,2*E + 1,1
+ONL_dual,+,+1,+1,2*E + 2,2
+ONL_dual,+,+1,+2,2*E + 3,3
+ONL_dual,+,+1,+3,2*E + 4,4
+ONL_dual,+,+2,-3,-1,-1
+ONL_dual,+,+2,-2,0,0
+ONL_dual,+,+2,-1,1,1
+ONL_dual,+,+2,-0,2,2
+ONL_dual,+,+2,Omega,2*E + 2,2
+ONL_dual,+,+2,+0,2*E + 2,2
+ONL_dual,+,+2,+1,2*E + 3,3
+ONL_dual,+,+2,+2,2*E + 4,4
+ONL_dual,+,+2,+3,2*E + 5,5
+ONL_dual,+,+3,-3,0,0
+ONL_dual,+,+3,-2,1,1
+ONL_dual,+,+3,-1,2,2
+ONL_dual,+,+3,-0,3,3
+ONL_dual,+,+3,Omega,2*E + 3,3
+ONL_dual,+,+3,+0,2*E + 3,3
+ONL_dual,+,+3,+1,2*E + 4,4
+ONL_dual,+,+3,+2,2*E + 5,5
+ONL_dual,+,+3,+3,2*E + 6,6
+ONL_dual,-,-3,-3,0,0
+ONL_dual,-,-3,-2,-1,-1
+ONL_dual,-,-3,-1,-2,-2
+ONL_dual,-,-3,-0,-3,-3
+ONL_dual,-,-3,Omega,-2*E - 3,-3
+ONL_dual,-,-3,+0,-2*E - 3,-3
+ONL_dual,-,-3,+1,-2*E - 4,-4
+ONL_dual,-,-3,+2,-2*E - 5,-5
+ONL_dual,-,-3,+3,-2*E - 6,-6
+ONL_dual,-,-2,-3,1,1
+ONL_dual,-,-2,-2,0,0
+ONL_dual,-,-2,-1,-1,-1
+ONL_dual,-,-2,-0,-2,-2
+ONL_dual,-,-2,Omega,-2*E - 2,-2
+ONL_dual,-,-2,+0,-2*E - 2,-2
+ONL_dual,-,-2,+1,-2*E - 3,-3
+ONL_dual,-,-2,+2,-2*E - 4,-4
+ONL_dual,-,-2,+3,-2*E - 5,-5
+ONL_dual,-,-1,-3,2,2
+ONL_dual,-,-1,-2,1,1
+ONL_dual,-,-1,-1,0,0
+ONL_dual,-,-1,-0,-1,-1
+ONL_dual,-,-1,Omega,-2*E - 1,-1
+ONL_dual,-,-1,+0,-2*E - 1,-1
+ONL_dual,-,-1,+1,-2*E - 2,-2
+ONL_dual,-,-1,+2,-2*E - 3,-3
+ONL_dual,-,-1,+3,-2*E - 4,-4
+ONL_dual,-,-0,-3,3,3
+ONL_dual,-,-0,-2,2,2
+ONL_dual,-,-0,-1,1,1
+ONL_dual,-,-0,-0,0,0
+ONL_dual,-,-0,Omega,-2*E,0
+ONL_dual,-,-0,+0,-2*E,0
+ONL_dual,-,-0,+1,-2*E - 1,-1
+ONL_dual,-,-0,+2,-2*E - 2,-2
+ONL_dual,-,-0,+3,-2*E - 3,-3
+ONL_dual,-,Omega,-3,2*E + 3,3
+ONL_dual,-,Omega,-2,2*E + 2,2
+ONL_dual,-,Omega,-1,2*E + 1,1
+ONL_dual,-,Omega,-0,2*E,0
+ONL_dual,-,Omega,Omega,0,0
+ONL_dual,-,Omega,+0,0,0
+ONL_dual,-,Omega,+1,-1,-1
+ONL_dual,-,Omega,+2,-2,-2
+ONL_dual,-,Omega,+3,-3,-3
+ONL_dual,-,+0,-3,2*E + 3,3
+ONL_dual,-,+0,-2,2*E + 2,2
+ONL_dual,-,+0,-1,2*E + 1,1
+ONL_dual,-,+0,-0,2*E,0
+ONL_dual,-,+0,Omega,0,0
+ONL_dual,-,+0,+0,0,0
+ONL_dual,-,+0,+1,-1,-1
+ONL_dual,-,+0,+2,-2,-2
+ONL_dual,-,+0,+3,-3,-3
+ONL_dual,-,+1,-3,2*E + 4,4
+ONL_dual,-,+1,-2,2*E + 3,3
+ONL_dual,-,+1,-1,2*E + 2,2
+ONL_dual,-,+1,-0,2*E + 1,1
+ONL_dual,-,+1,Omega,1,1
+ONL_dual,-,+1,+0,1,1
+ONL_dual,-,+1,+1,0,0
+ONL_dual,-,+1,+2,-1,-1
+ONL_dual,-,+1,+3,-2,-2
+ONL_dual,-,+2,-3,2*E + 5,5
+ONL_dual,-,+2,-2,2*E + 4,4
+ONL_dual,-,+2,-1,2*E + 3,3
+ONL_dual,-,+2,-0,2*E + 2,2
+ONL_dual,-,+2,Omega,2,2
+ONL_dual,-,+2,+0,2,2
+ONL_dual,-,+2,+1,1,1
+ONL_dual,-,+2,+2,0,0
+ONL_dual,-,+2,+3,-1,-1
+ONL_dual,-,+3,-3,2*E + 6,6
+ONL_dual,-,+3,-2,2*E + 5,5
+ONL_dual,-,+3,-1,2*E + 4,4
+ONL_dual,-,+3,-0,2*E + 3,3
+ONL_dual,-,+3,Omega,3,3
+ONL_dual,-,+3,+0,3,3
+ONL_dual,-,+3,+1,2,2
+ONL_dual,-,+3,+2,1,1
+ONL_dual,-,+3,+3,0,0
+ONL_dual,*,-3,-3,6*E + 9,9
+ONL_dual,*,-3,-2,5*E + 6,6
+ONL_dual,*,-3,-1,4*E + 3,3
+ONL_dual,*,-3,-0,3*E,0
+ONL_dual,*,-3,Omega,-3*E,0
+ONL_dual,*,-3,+0,-3*E,0
+ONL_dual,*,-3,+1,-4*E - 3,-3
+ONL_dual,*,-3,+2,-5*E - 6,-6
+ONL_dual,*,-3,+3,-6*E - 9,-9
+ONL_dual,*,-2,-3,5*E + 6,6
+ONL_dual,*,-2,-2,4*E + 4,4
+ONL_dual,*,-2,-1,3*E + 2,2
+ONL_dual,*,-2,-0,2*E,0
+ONL_dual,*,-2,Omega,-2*E,0
+ONL_dual,*,-2,+0,-2*E,0
+ONL_dual,*,-2,+1,-3*E - 2,-2
+ONL_dual,*,-2,+2,-4*E - 4,-4
+ONL_dual,*,-2,+3,-5*E - 6,-6
+ONL_dual,*,-1,-3,4*E + 3,3
+ONL_dual,*,-1,-2,3*E + 2,2
+ONL_dual,*,-1,-1,2*E + 1,1
+ONL_dual,*,-1,-0,E,0
+ONL_dual,*,-1,Omega,-E,0
+ONL_dual,*,-1,+0,-E,0
+ONL_dual,*,-1,+1,-2*E - 1,-1
+ONL_dual,*,-1,+2,-3*E - 2,-2
+ONL_dual,*,-1,+3,-4*E - 3,-3
+ONL_dual,*,-0,-3,3*E,0
+ONL_dual,*,-0,-2,2*E,0
+ONL_dual,*,-0,-1,E,0
+ONL_dual,*,-0,-0,0,0
+ONL_dual,*,-0,Omega,0,0
+ONL_dual,*,-0,+0,0,0
+ONL_dual,*,-0,+1,-E,0
+ONL_dual,*,-0,+2,-2*E,0
+ONL_dual,*,-0,+3,-3*E,0
+ONL_dual,*,Omega,-3,-3*E,0
+ONL_dual,*,Omega,-2,-2*E,0
+ONL_dual,*,Omega,-1,-E,0
+ONL_dual,*,Omega,-0,0,0
+ONL_dual,*,Omega,Omega,0,0
+ONL_dual,*,Omega,+0,0,0
+ONL_dual,*,Omega,+1,E,0
+ONL_dual,*,Omega,+2,2*E,0
+ONL_dual,*,Omega,+3,3*E,0
+ONL_dual,*,+0,-3,-3*E,0
+ONL_dual,*,+0,-2,-2*E,0
+ONL_dual,*,+0,-1,-E,0
+ONL_dual,*,+0,-0,0,0
+ONL_dual,*,+0,Omega,0,0
+ONL_dual,*,+0,+0,0,0
+ONL_dual,*,+0,+1,E,0
+ONL_dual,*,+0,+2,2*E,0
+ONL_dual,*,+0,+3,3*E,0
+ONL_dual,*,+1,-3,-4*E - 3,-3
+ONL_dual,*,+1,-2,-3*E - 2,-2
+ONL_dual,*,+1,-1,-2*E - 1,-1
+ONL_dual,*,+1,-0,-E,0
+ONL_dual,*,+1,Omega,E,0
+ONL_dual,*,+1,+0,E,0
+ONL_dual,*,+1,+1,2*E + 1,1
+ONL_dual,*,+1,+2,3*E + 2,2
+ONL_dual,*,+1,+3,4*E + 3,3
+ONL_dual,*,+2,-3,-5*E - 6,-6
+ONL_dual,*,+2,-2,-4*E - 4,-4
+ONL_dual,*,+2,-1,-3*E - 2,-2
+ONL_dual,*,+2,-0,-2*E,0
+ONL_dual,*,+2,Omega,2*E,0
+ONL_dual,*,+2,+0,2*E,0
+ONL_dual,*,+2,+1,3*E + 2,2
+ONL_dual,*,+2,+2,4*E + 4,4
+ONL_dual,*,+2,+3,5*E + 6,6
+ONL_dual,*,+3,-3,-6*E - 9,-9
+ONL_dual,*,+3,-2,-5*E - 6,-6
+ONL_dual,*,+3,-1,-4*E - 3,-3
+ONL_dual,*,+3,-0,-3*E,0
+ONL_dual,*,+3,Omega,3*E,0
+ONL_dual,*,+3,+0,3*E,0
+ONL_dual,*,+3,+1,4*E + 3,3
+ONL_dual,*,+3,+2,5*E + 6,6
+ONL_dual,*,+3,+3,6*E + 9,9
+ONL_dual,/,-3,-3,1,1
+ONL_dual,/,-3,-2,3/2 - E/4,3/2
+ONL_dual,/,-3,-1,3 - 2*E,3
+ONL_dual,/,-3,-0,UNDEFINED,
+ONL_dual,/,-3,Omega,UNDEFINED,
+ONL_dual,/,-3,+0,UNDEFINED,
+ONL_dual,/,-3,+1,2*E - 3,-3
+ONL_dual,/,-3,+2,E/4 - 3/2,-3/2
+ONL_dual,/,-3,+3,-1,-1
+ONL_dual,/,-2,-3,E/9 + 2/3,2/3
+ONL_dual,/,-2,-2,1,1
+ONL_dual,/,-2,-1,2 - E,2
+ONL_dual,/,-2,-0,UNDEFINED,
+ONL_dual,/,-2,Omega,UNDEFINED,
+ONL_dual,/,-2,+0,UNDEFINED,
+ONL_dual,/,-2,+1,E - 2,-2
+ONL_dual,/,-2,+2,-1,-1
+ONL_dual,/,-2,+3,-E/9 - 2/3,-2/3
+ONL_dual,/,-1,-3,2*E/9 + 1/3,1/3
+ONL_dual,/,-1,-2,E/4 + 1/2,1/2
+ONL_dual,/,-1,-1,1,1
+ONL_dual,/,-1,-0,UNDEFINED,
+ONL_dual,/,-1,Omega,UNDEFINED,
+ONL_dual,/,-1,+0,UNDEFINED,
+ONL_dual,/,-1,+1,-1,-1
+ONL_dual,/,-1,+2,-E/4 - 1/2,-1/2
+ONL_dual,/,-1,+3,-2*E/9 - 1/3,-1/3
+ONL_dual,/,-0,-3,E/3,0
+ONL_dual,/,-0,-2,E/2,0
+ONL_dual,/,-0,-1,E,0
+ONL_dual,/,-0,-0,UNDEFINED,
+ONL_dual,/,-0,Omega,UNDEFINED,
+ONL_dual,/,-0,+0,UNDEFINED,
+ONL_dual,/,-0,+1,-E,0
+ONL_dual,/,-0,+2,-E/2,0
+ONL_dual,/,-0,+3,-E/3,0
+ONL_dual,/,Omega,-3,-E/3,0
+ONL_dual,/,Omega,-2,-E/2,0
+ONL_dual,/,Omega,-1,-E,0
+ONL_dual,/,Omega,-0,UNDEFINED,
+ONL_dual,/,Omega,Omega,UNDEFINED,
+ONL_dual,/,Omega,+0,UNDEFINED,
+ONL_dual,/,Omega,+1,E,0
+ONL_dual,/,Omega,+2,E/2,0
+ONL_dual,/,Omega,+3,E/3,0
+ONL_dual,/,+0,-3,-E/3,0
+ONL_dual,/,+0,-2,-E/2,0
+ONL_dual,/,+0,-1,-E,0
+ONL_dual,/,+0,-0,UNDEFINED,
+ONL_dual,/,+0,Omega,UNDEFINED,
+ONL_dual,/,+0,+0,UNDEFINED,
+ONL_dual,/,+0,+1,E,0
+ONL_dual,/,+0,+2,E/2,0
+ONL_dual,/,+0,+3,E/3,0
+ONL_dual,/,+1,-3,-2*E/9 - 1/3,-1/3
+ONL_dual,/,+1,-2,-E/4 - 1/2,-1/2
+ONL_dual,/,+1,-1,-1,-1
+ONL_dual,/,+1,-0,UNDEFINED,
+ONL_dual,/,+1,Omega,UNDEFINED,
+ONL_dual,/,+1,+0,UNDEFINED,
+ONL_dual,/,+1,+1,1,1
+ONL_dual,/,+1,+2,E/4 + 1/2,1/2
+ONL_dual,/,+1,+3,2*E/9 + 1/3,1/3
+ONL_dual,/,+2,-3,-E/9 - 2/3,-2/3
+ONL_dual,/,+2,-2,-1,-1
+ONL_dual,/,+2,-1,E - 2,-2
+ONL_dual,/,+2,-0,UNDEFINED,
+ONL_dual,/,+2,Omega,UNDEFINED,
+ONL_dual,/,+2,+0,UNDEFINED,
+ONL_dual,/,+2,+1,2 - E,2
+ONL_dual,/,+2,+2,1,1
+ONL_dual,/,+2,+3,E/9 + 2/3,2/3
+ONL_dual,/,+3,-3,-1,-1
+ONL_dual,/,+3,-2,E/4 - 3/2,-3/2
+ONL_dual,/,+3,-1,2*E - 3,-3
+ONL_dual,/,+3,-0,UNDEFINED,
+ONL_dual,/,+3,Omega,UNDEFINED,
+ONL_dual,/,+3,+0,UNDEFINED,
+ONL_dual,/,+3,+1,3 - 2*E,3
+ONL_dual,/,+3,+2,3/2 - E/4,3/2
+ONL_dual,/,+3,+3,1,1
+OMNL_split,+,-3,-3,-2*E - 6,-6
+OMNL_split,+,-3,-2,-2*E - 5,-5
+OMNL_split,+,-3,-1,-2*E - 4,-4
+OMNL_split,+,-3,-0,-2*E - 3,-3
+OMNL_split,+,-3,Omega,-3,-3
+OMNL_split,+,-3,+0,-3,-3
+OMNL_split,+,-3,+1,-2,-2
+OMNL_split,+,-3,+2,-1,-1
+OMNL_split,+,-3,+3,0,0
+OMNL_split,+,-2,-3,-2*E - 5,-5
+OMNL_split,+,-2,-2,-2*E - 4,-4
+OMNL_split,+,-2,-1,-2*E - 3,-3
+OMNL_split,+,-2,-0,-2*E - 2,-2
+OMNL_split,+,-2,Omega,-2,-2
+OMNL_split,+,-2,+0,-2,-2
+OMNL_split,+,-2,+1,-1,-1
+OMNL_split,+,-2,+2,0,0
+OMNL_split,+,-2,+3,1,1
+OMNL_split,+,-1,-3,-2*E - 4,-4
+OMNL_split,+,-1,-2,-2*E - 3,-3
+OMNL_split,+,-1,-1,-2*E - 2,-2
+OMNL_split,+,-1,-0,-2*E - 1,-1
+OMNL_split,+,-1,Omega,-1,-1
+OMNL_split,+,-1,+0,-1,-1
+OMNL_split,+,-1,+1,0,0
+OMNL_split,+,-1,+2,1,1
+OMNL_split,+,-1,+3,2,2
+OMNL_split,+,-0,-3,-2*E - 3,-3
+OMNL_split,+,-0,-2,-2*E - 2,-2
+OMNL_split,+,-0,-1,-2*E - 1,-1
+OMNL_split,+,-0,-0,-2*E,0
+OMNL_split,+,-0,Omega,0,0
+OMNL_split,+,-0,+0,0,0
+OMNL_split,+,-0,+1,1,1
+OMNL_split,+,-0,+2,2,2
+OMNL_split,+,-0,+3,3,3
+OMNL_split,+,Omega,-3,-3,-3
+OMNL_split,+,Omega,-2,-2,-2
+OMNL_split,+,Omega,-1,-1,-1
+OMNL_split,+,Omega,-0,0,0
+OMNL_split,+,Omega,Omega,2*E,0
+OMNL_split,+,Omega,+0,2*E,0
+OMNL_split,+,Omega,+1,2*E + 1,1
+OMNL_split,+,Omega,+2,2*E + 2,2
+OMNL_split,+,Omega,+3,2*E + 3,3
+OMNL_split,+,+0,-3,-3,-3
+OMNL_split,+,+0,-2,-2,-2
+OMNL_split,+,+0,-1,-1,-1
+OMNL_split,+,+0,-0,0,0
+OMNL_split,+,+0,Omega,2*E,0
+OMNL_split,+,+0,+0,2*E,0
+OMNL_split,+,+0,+1,2*E + 1,1
+OMNL_split,+,+0,+2,2*E + 2,2
+OMNL_split,+,+0,+3,2*E + 3,3
+OMNL_split,+,+1,-3,-2,-2
+OMNL_split,+,+1,-2,-1,-1
+OMNL_split,+,+1,-1,0,0
+OMNL_split,+,+1,-0,1,1
+OMNL_split,+,+1,Omega,2*E + 1,1
+OMNL_split,+,+1,+0,2*E + 1,1
+OMNL_split,+,+1,+1,2*E + 2,2
+OMNL_split,+,+1,+2,2*E + 3,3
+OMNL_split,+,+1,+3,2*E + 4,4
+OMNL_split,+,+2,-3,-1,-1
+OMNL_split,+,+2,-2,0,0
+OMNL_split,+,+2,-1,1,1
+OMNL_split,+,+2,-0,2,2
+OMNL_split,+,+2,Omega,2*E + 2,2
+OMNL_split,+,+2,+0,2*E + 2,2
+OMNL_split,+,+2,+1,2*E + 3,3
+OMNL_split,+,+2,+2,2*E + 4,4
+OMNL_split,+,+2,+3,2*E + 5,5
+OMNL_split,+,+3,-3,0,0
+OMNL_split,+,+3,-2,1,1
+OMNL_split,+,+3,-1,2,2
+OMNL_split,+,+3,-0,3,3
+OMNL_split,+,+3,Omega,2*E + 3,3
+OMNL_split,+,+3,+0,2*E + 3,3
+OMNL_split,+,+3,+1,2*E + 4,4
+OMNL_split,+,+3,+2,2*E + 5,5
+OMNL_split,+,+3,+3,2*E + 6,6
+OMNL_split,-,-3,-3,0,0
+OMNL_split,-,-3,-2,-1,-1
+OMNL_split,-,-3,-1,-2,-2
+OMNL_split,-,-3,-0,-3,-3
+OMNL_split,-,-3,Omega,-2*E - 3,-3
+OMNL_split,-,-3,+0,-2*E - 3,-3
+OMNL_split,-,-3,+1,-2*E - 4,-4
+OMNL_split,-,-3,+2,-2*E - 5,-5
+OMNL_split,-,-3,+3,-2*E - 6,-6
+OMNL_split,-,-2,-3,1,1
+OMNL_split,-,-2,-2,0,0
+OMNL_split,-,-2,-1,-1,-1
+OMNL_split,-,-2,-0,-2,-2
+OMNL_split,-,-2,Omega,-2*E - 2,-2
+OMNL_split,-,-2,+0,-2*E - 2,-2
+OMNL_split,-,-2,+1,-2*E - 3,-3
+OMNL_split,-,-2,+2,-2*E - 4,-4
+OMNL_split,-,-2,+3,-2*E - 5,-5
+OMNL_split,-,-1,-3,2,2
+OMNL_split,-,-1,-2,1,1
+OMNL_split,-,-1,-1,0,0
+OMNL_split,-,-1,-0,-1,-1
+OMNL_split,-,-1,Omega,-2*E - 1,-1
+OMNL_split,-,-1,+0,-2*E - 1,-1
+OMNL_split,-,-1,+1,-2*E - 2,-2
+OMNL_split,-,-1,+2,-2*E - 3,-3
+OMNL_split,-,-1,+3,-2*E - 4,-4
+OMNL_split,-,-0,-3,3,3
+OMNL_split,-,-0,-2,2,2
+OMNL_split,-,-0,-1,1,1
+OMNL_split,-,-0,-0,0,0
+OMNL_split,-,-0,Omega,-2*E,0
+OMNL_split,-,-0,+0,-2*E,0
+OMNL_split,-,-0,+1,-2*E - 1,-1
+OMNL_split,-,-0,+2,-2*E - 2,-2
+OMNL_split,-,-0,+3,-2*E - 3,-3
+OMNL_split,-,Omega,-3,2*E + 3,3
+OMNL_split,-,Omega,-2,2*E + 2,2
+OMNL_split,-,Omega,-1,2*E + 1,1
+OMNL_split,-,Omega,-0,2*E,0
+OMNL_split,-,Omega,Omega,0,0
+OMNL_split,-,Omega,+0,0,0
+OMNL_split,-,Omega,+1,-1,-1
+OMNL_split,-,Omega,+2,-2,-2
+OMNL_split,-,Omega,+3,-3,-3
+OMNL_split,-,+0,-3,2*E + 3,3
+OMNL_split,-,+0,-2,2*E + 2,2
+OMNL_split,-,+0,-1,2*E + 1,1
+OMNL_split,-,+0,-0,2*E,0
+OMNL_split,-,+0,Omega,0,0
+OMNL_split,-,+0,+0,0,0
+OMNL_split,-,+0,+1,-1,-1
+OMNL_split,-,+0,+2,-2,-2
+OMNL_split,-,+0,+3,-3,-3
+OMNL_split,-,+1,-3,2*E + 4,4
+OMNL_split,-,+1,-2,2*E + 3,3
+OMNL_split,-,+1,-1,2*E + 2,2
+OMNL_split,-,+1,-0,2*E + 1,1
+OMNL_split,-,+1,Omega,1,1
+OMNL_split,-,+1,+0,1,1
+OMNL_split,-,+1,+1,0,0
+OMNL_split,-,+1,+2,-1,-1
+OMNL_split,-,+1,+3,-2,-2
+OMNL_split,-,+2,-3,2*E + 5,5
+OMNL_split,-,+2,-2,2*E + 4,4
+OMNL_split,-,+2,-1,2*E + 3,3
+OMNL_split,-,+2,-0,2*E + 2,2
+OMNL_split,-,+2,Omega,2,2
+OMNL_split,-,+2,+0,2,2
+OMNL_split,-,+2,+1,1,1
+OMNL_split,-,+2,+2,0,0
+OMNL_split,-,+2,+3,-1,-1
+OMNL_split,-,+3,-3,2*E + 6,6
+OMNL_split,-,+3,-2,2*E + 5,5
+OMNL_split,-,+3,-1,2*E + 4,4
+OMNL_split,-,+3,-0,2*E + 3,3
+OMNL_split,-,+3,Omega,3,3
+OMNL_split,-,+3,+0,3,3
+OMNL_split,-,+3,+1,2,2
+OMNL_split,-,+3,+2,1,1
+OMNL_split,-,+3,+3,0,0
+OMNL_split,*,-3,-3,6*E + 10,10
+OMNL_split,*,-3,-2,5*E + 7,7
+OMNL_split,*,-3,-1,4*E + 4,4
+OMNL_split,*,-3,-0,3*E + 1,1
+OMNL_split,*,-3,Omega,-3*E - 1,-1
+OMNL_split,*,-3,+0,-3*E - 1,-1
+OMNL_split,*,-3,+1,-4*E - 4,-4
+OMNL_split,*,-3,+2,-5*E - 7,-7
+OMNL_split,*,-3,+3,-6*E - 10,-10
+OMNL_split,*,-2,-3,5*E + 7,7
+OMNL_split,*,-2,-2,4*E + 5,5
+OMNL_split,*,-2,-1,3*E + 3,3
+OMNL_split,*,-2,-0,2*E + 1,1
+OMNL_split,*,-2,Omega,-2*E - 1,-1
+OMNL_split,*,-2,+0,-2*E - 1,-1
+OMNL_split,*,-2,+1,-3*E - 3,-3
+OMNL_split,*,-2,+2,-4*E - 5,-5
+OMNL_split,*,-2,+3,-5*E - 7,-7
+OMNL_split,*,-1,-3,4*E + 4,4
+OMNL_split,*,-1,-2,3*E + 3,3
+OMNL_split,*,-1,-1,2*E + 2,2
+OMNL_split,*,-1,-0,E + 1,1
+OMNL_split,*,-1,Omega,-E - 1,-1
+OMNL_split,*,-1,+0,-E - 1,-1
+OMNL_split,*,-1,+1,-2*E - 2,-2
+OMNL_split,*,-1,+2,-3*E - 3,-3
+OMNL_split,*,-1,+3,-4*E - 4,-4
+OMNL_split,*,-0,-3,3*E + 1,1
+OMNL_split,*,-0,-2,2*E + 1,1
+OMNL_split,*,-0,-1,E + 1,1
+OMNL_split,*,-0,-0,1,1
+OMNL_split,*,-0,Omega,-1,-1
+OMNL_split,*,-0,+0,-1,-1
+OMNL_split,*,-0,+1,-E - 1,-1
+OMNL_split,*,-0,+2,-2*E - 1,-1
+OMNL_split,*,-0,+3,-3*E - 1,-1
+OMNL_split,*,Omega,-3,-3*E - 1,-1
+OMNL_split,*,Omega,-2,-2*E - 1,-1
+OMNL_split,*,Omega,-1,-E - 1,-1
+OMNL_split,*,Omega,-0,-1,-1
+OMNL_split,*,Omega,Omega,1,1
+OMNL_split,*,Omega,+0,1,1
+OMNL_split,*,Omega,+1,E + 1,1
+OMNL_split,*,Omega,+2,2*E + 1,1
+OMNL_split,*,Omega,+3,3*E + 1,1
+OMNL_split,*,+0,-3,-3*E - 1,-1
+OMNL_split,*,+0,-2,-2*E - 1,-1
+OMNL_split,*,+0,-1,-E - 1,-1
+OMNL_split,*,+0,-0,-1,-1
+OMNL_split,*,+0,Omega,1,1
+OMNL_split,*,+0,+0,1,1
+OMNL_split,*,+0,+1,E + 1,1
+OMNL_split,*,+0,+2,2*E + 1,1
+OMNL_split,*,+0,+3,3*E + 1,1
+OMNL_split,*,+1,-3,-4*E - 4,-4
+OMNL_split,*,+1,-2,-3*E - 3,-3
+OMNL_split,*,+1,-1,-2*E - 2,-2
+OMNL_split,*,+1,-0,-E - 1,-1
+OMNL_split,*,+1,Omega,E + 1,1
+OMNL_split,*,+1,+0,E + 1,1
+OMNL_split,*,+1,+1,2*E + 2,2
+OMNL_split,*,+1,+2,3*E + 3,3
+OMNL_split,*,+1,+3,4*E + 4,4
+OMNL_split,*,+2,-3,-5*E - 7,-7
+OMNL_split,*,+2,-2,-4*E - 5,-5
+OMNL_split,*,+2,-1,-3*E - 3,-3
+OMNL_split,*,+2,-0,-2*E - 1,-1
+OMNL_split,*,+2,Omega,2*E + 1,1
+OMNL_split,*,+2,+0,2*E + 1,1
+OMNL_split,*,+2,+1,3*E + 3,3
+OMNL_split,*,+2,+2,4*E + 5,5
+OMNL_split,*,+2,+3,5*E + 7,7
+OMNL_split,*,+3,-3,-6*E - 10,-10
+OMNL_split,*,+3,-2,-5*E - 7,-7
+OMNL_split,*,+3,-1,-4*E - 4,-4
+OMNL_split,*,+3,-0,-3*E - 1,-1
+OMNL_split,*,+3,Omega,3*E + 1,1
+OMNL_split,*,+3,+0,3*E + 1,1
+OMNL_split,*,+3,+1,4*E + 4,4
+OMNL_split,*,+3,+2,5*E + 7,7
+OMNL_split,*,+3,+3,6*E + 10,10
+OMNL_split,/,-3,-3,1,1
+OMNL_split,/,-3,-2,5/3 - E/3,5/3
+OMNL_split,/,-3,-1,UNDEFINED,
+OMNL_split,/,-3,-0,3*E + 1,1
+OMNL_split,/,-3,Omega,-3*E - 1,-1
+OMNL_split,/,-3,+0,-3*E - 1,-1
+OMNL_split,/,-3,+1,UNDEFINED,
+OMNL_split,/,-3,+2,E/3 - 5/3,-5/3
+OMNL_split,/,-3,+3,-1,-1
+OMNL_split,/,-2,-3,E/8 + 5/8,5/8
+OMNL_split,/,-2,-2,1,1
+OMNL_split,/,-2,-1,UNDEFINED,
+OMNL_split,/,-2,-0,2*E + 1,1
+OMNL_split,/,-2,Omega,-2*E - 1,-1
+OMNL_split,/,-2,+0,-2*E - 1,-1
+OMNL_split,/,-2,+1,UNDEFINED,
+OMNL_split,/,-2,+2,-1,-1
+OMNL_split,/,-2,+3,-E/8 - 5/8,-5/8
+OMNL_split,/,-1,-3,E/4 + 1/4,1/4
+OMNL_split,/,-1,-2,E/3 + 1/3,1/3
+OMNL_split,/,-1,-1,UNDEFINED,
+OMNL_split,/,-1,-0,E + 1,1
+OMNL_split,/,-1,Omega,-E - 1,-1
+OMNL_split,/,-1,+0,-E - 1,-1
+OMNL_split,/,-1,+1,UNDEFINED,
+OMNL_split,/,-1,+2,-E/3 - 1/3,-1/3
+OMNL_split,/,-1,+3,-E/4 - 1/4,-1/4
+OMNL_split,/,-0,-3,3*E/8 - 1/8,-1/8
+OMNL_split,/,-0,-2,2*E/3 - 1/3,-1/3
+OMNL_split,/,-0,-1,UNDEFINED,
+OMNL_split,/,-0,-0,1,1
+OMNL_split,/,-0,Omega,-1,-1
+OMNL_split,/,-0,+0,-1,-1
+OMNL_split,/,-0,+1,UNDEFINED,
+OMNL_split,/,-0,+2,1/3 - 2*E/3,1/3
+OMNL_split,/,-0,+3,1/8 - 3*E/8,1/8
+OMNL_split,/,Omega,-3,1/8 - 3*E/8,1/8
+OMNL_split,/,Omega,-2,1/3 - 2*E/3,1/3
+OMNL_split,/,Omega,-1,UNDEFINED,
+OMNL_split,/,Omega,-0,-1,-1
+OMNL_split,/,Omega,Omega,1,1
+OMNL_split,/,Omega,+0,1,1
+OMNL_split,/,Omega,+1,UNDEFINED,
+OMNL_split,/,Omega,+2,2*E/3 - 1/3,-1/3
+OMNL_split,/,Omega,+3,3*E/8 - 1/8,-1/8
+OMNL_split,/,+0,-3,1/8 - 3*E/8,1/8
+OMNL_split,/,+0,-2,1/3 - 2*E/3,1/3
+OMNL_split,/,+0,-1,UNDEFINED,
+OMNL_split,/,+0,-0,-1,-1
+OMNL_split,/,+0,Omega,1,1
+OMNL_split,/,+0,+0,1,1
+OMNL_split,/,+0,+1,UNDEFINED,
+OMNL_split,/,+0,+2,2*E/3 - 1/3,-1/3
+OMNL_split,/,+0,+3,3*E/8 - 1/8,-1/8
+OMNL_split,/,+1,-3,-E/4 - 1/4,-1/4
+OMNL_split,/,+1,-2,-E/3 - 1/3,-1/3
+OMNL_split,/,+1,-1,UNDEFINED,
+OMNL_split,/,+1,-0,-E - 1,-1
+OMNL_split,/,+1,Omega,E + 1,1
+OMNL_split,/,+1,+0,E + 1,1
+OMNL_split,/,+1,+1,UNDEFINED,
+OMNL_split,/,+1,+2,E/3 + 1/3,1/3
+OMNL_split,/,+1,+3,E/4 + 1/4,1/4
+OMNL_split,/,+2,-3,-E/8 - 5/8,-5/8
+OMNL_split,/,+2,-2,-1,-1
+OMNL_split,/,+2,-1,UNDEFINED,
+OMNL_split,/,+2,-0,-2*E - 1,-1
+OMNL_split,/,+2,Omega,2*E + 1,1
+OMNL_split,/,+2,+0,2*E + 1,1
+OMNL_split,/,+2,+1,UNDEFINED,
+OMNL_split,/,+2,+2,1,1
+OMNL_split,/,+2,+3,E/8 + 5/8,5/8
+OMNL_split,/,+3,-3,-1,-1
+OMNL_split,/,+3,-2,E/3 - 5/3,-5/3
+OMNL_split,/,+3,-1,UNDEFINED,
+OMNL_split,/,+3,-0,-3*E - 1,-1
+OMNL_split,/,+3,Omega,3*E + 1,1
+OMNL_split,/,+3,+0,3*E + 1,1
+OMNL_split,/,+3,+1,UNDEFINED,
+OMNL_split,/,+3,+2,5/3 - E/3,5/3
+OMNL_split,/,+3,+3,1,1
+OONL,+,-3,-3,-2*X - 6,-6
+OONL,+,-3,-2,-X - Z - 5,-5
+OONL,+,-3,-1,-X - Z - 4,-4
+OONL,+,-3,-0,-X - Z - 3,-3
+OONL,+,-3,Omega,-X + Y - 3,-3
+OONL,+,-3,+0,-X + Z - 3,-3
+OONL,+,-3,+1,-X + Z - 2,-2
+OONL,+,-3,+2,-X + Z - 1,-1
+OONL,+,-3,+3,0,0
+OONL,+,-2,-3,-X - Z - 5,-5
+OONL,+,-2,-2,-2*Z - 4,-4
+OONL,+,-2,-1,-2*Z - 3,-3
+OONL,+,-2,-0,-2*Z - 2,-2
+OONL,+,-2,Omega,Y - Z - 2,-2
+OONL,+,-2,+0,-2,-2
+OONL,+,-2,+1,-1,-1
+OONL,+,-2,+2,0,0
+OONL,+,-2,+3,X - Z + 1,1
+OONL,+,-1,-3,-X - Z - 4,-4
+OONL,+,-1,-2,-2*Z - 3,-3
+OONL,+,-1,-1,-2*Z - 2,-2
+OONL,+,-1,-0,-2*Z - 1,-1
+OONL,+,-1,Omega,Y - Z - 1,-1
+OONL,+,-1,+0,-1,-1
+OONL,+,-1,+1,0,0
+OONL,+,-1,+2,1,1
+OONL,+,-1,+3,X - Z + 2,2
+OONL,+,-0,-3,-X - Z - 3,-3
+OONL,+,-0,-2,-2*Z - 2,-2
+OONL,+,-0,-1,-2*Z - 1,-1
+OONL,+,-0,-0,-2*Z,0
+OONL,+,-0,Omega,Y - Z,0
+OONL,+,-0,+0,0,0
+OONL,+,-0,+1,1,1
+OONL,+,-0,+2,2,2
+OONL,+,-0,+3,X - Z + 3,3
+OONL,+,Omega,-3,-X + Y - 3,-3
+OONL,+,Omega,-2,Y - Z - 2,-2
+OONL,+,Omega,-1,Y - Z - 1,-1
+OONL,+,Omega,-0,Y - Z,0
+OONL,+,Omega,Omega,2*Y,0
+OONL,+,Omega,+0,Y + Z,0
+OONL,+,Omega,+1,Y + Z + 1,1
+OONL,+,Omega,+2,Y + Z + 2,2
+OONL,+,Omega,+3,X + Y + 3,3
+OONL,+,+0,-3,-X + Z - 3,-3
+OONL,+,+0,-2,-2,-2
+OONL,+,+0,-1,-1,-1
+OONL,+,+0,-0,0,0
+OONL,+,+0,Omega,Y + Z,0
+OONL,+,+0,+0,2*Z,0
+OONL,+,+0,+1,2*Z + 1,1
+OONL,+,+0,+2,2*Z + 2,2
+OONL,+,+0,+3,X + Z + 3,3
+OONL,+,+1,-3,-X + Z - 2,-2
+OONL,+,+1,-2,-1,-1
+OONL,+,+1,-1,0,0
+OONL,+,+1,-0,1,1
+OONL,+,+1,Omega,Y + Z + 1,1
+OONL,+,+1,+0,2*Z + 1,1
+OONL,+,+1,+1,2*Z + 2,2
+OONL,+,+1,+2,2*Z + 3,3
+OONL,+,+1,+3,X + Z + 4,4
+OONL,+,+2,-3,-X + Z - 1,-1
+OONL,+,+2,-2,0,0
+OONL,+,+2,-1,1,1
+OONL,+,+2,-0,2,2
+OONL,+,+2,Omega,Y + Z + 2,2
+OONL,+,+2,+0,2*Z + 2,2
+OONL,+,+2,+1,2*Z + 3,3
+OONL,+,+2,+2,2*Z + 4,4
+OONL,+,+2,+3,X + Z + 5,5
+OONL,+,+3,-3,0,0
+OONL,+,+3,-2,X - Z + 1,1
+OONL,+,+3,-1,X - Z + 2,2
+OONL,+,+3,-0,X - Z + 3,3
+OONL,+,+3,Omega,X + Y + 3,3
+OONL,+,+3,+0,X + Z + 3,3
+OONL,+,+3,+1,X + Z + 4,4
+OONL,+,+3,+2,X + Z + 5,5
+OONL,+,+3,+3,2*X + 6,6
+OONL,-,-3,-3,0,0
+OONL,-,-3,-2,-X + Z - 1,-1
+OONL,-,-3,-1,-X + Z - 2,-2
+OONL,-,-3,-0,-X + Z - 3,-3
+OONL,-,-3,Omega,-X - Y - 3,-3
+OONL,-,-3,+0,-X - Z - 3,-3
+OONL,-,-3,+1,-X - Z - 4,-4
+OONL,-,-3,+2,-X - Z - 5,-5
+OONL,-,-3,+3,-2*X - 6,-6
+OONL,-,-2,-3,X - Z + 1,1
+OONL,-,-2,-2,0,0
+OONL,-,-2,-1,-1,-1
+OONL,-,-2,-0,-2,-2
+OONL,-,-2,Omega,-Y - Z - 2,-2
+OONL,-,-2,+0,-2*Z - 2,-2
+OONL,-,-2,+1,-2*Z - 3,-3
+OONL,-,-2,+2,-2*Z - 4,-4
+OONL,-,-2,+3,-X - Z - 5,-5
+OONL,-,-1,-3,X - Z + 2,2
+OONL,-,-1,-2,1,1
+OONL,-,-1,-1,0,0
+OONL,-,-1,-0,-1,-1
+OONL,-,-1,Omega,-Y - Z - 1,-1
+OONL,-,-1,+0,-2*Z - 1,-1
+OONL,-,-1,+1,-2*Z - 2,-2
+OONL,-,-1,+2,-2*Z - 3,-3
+OONL,-,-1,+3,-X - Z - 4,-4
+OONL,-,-0,-3,X - Z + 3,3
+OONL,-,-0,-2,2,2
+OONL,-,-0,-1,1,1
+OONL,-,-0,-0,0,0
+OONL,-,-0,Omega,-Y - Z,0
+OONL,-,-0,+0,-2*Z,0
+OONL,-,-0,+1,-2*Z - 1,-1
+OONL,-,-0,+2,-2*Z - 2,-2
+OONL,-,-0,+3,-X - Z - 3,-3
+OONL,-,Omega,-3,X + Y + 3,3
+OONL,-,Omega,-2,Y + Z + 2,2
+OONL,-,Omega,-1,Y + Z + 1,1
+OONL,-,Omega,-0,Y + Z,0
+OONL,-,Omega,Omega,0,0
+OONL,-,Omega,+0,Y - Z,0
+OONL,-,Omega,+1,Y - Z - 1,-1
+OONL,-,Omega,+2,Y - Z - 2,-2
+OONL,-,Omega,+3,-X + Y - 3,-3
+OONL,-,+0,-3,X + Z + 3,3
+OONL,-,+0,-2,2*Z + 2,2
+OONL,-,+0,-1,2*Z + 1,1
+OONL,-,+0,-0,2*Z,0
+OONL,-,+0,Omega,-Y + Z,0
+OONL,-,+0,+0,0,0
+OONL,-,+0,+1,-1,-1
+OONL,-,+0,+2,-2,-2
+OONL,-,+0,+3,-X + Z - 3,-3
+OONL,-,+1,-3,X + Z + 4,4
+OONL,-,+1,-2,2*Z + 3,3
+OONL,-,+1,-1,2*Z + 2,2
+OONL,-,+1,-0,2*Z + 1,1
+OONL,-,+1,Omega,-Y + Z + 1,1
+OONL,-,+1,+0,1,1
+OONL,-,+1,+1,0,0
+OONL,-,+1,+2,-1,-1
+OONL,-,+1,+3,-X + Z - 2,-2
+OONL,-,+2,-3,X + Z + 5,5
+OONL,-,+2,-2,2*Z + 4,4
+OONL,-,+2,-1,2*Z + 3,3
+OONL,-,+2,-0,2*Z + 2,2
+OONL,-,+2,Omega,-Y + Z + 2,2
+OONL,-,+2,+0,2,2
+OONL,-,+2,+1,1,1
+OONL,-,+2,+2,0,0
+OONL,-,+2,+3,-X + Z - 1,-1
+OONL,-,+3,-3,2*X + 6,6
+OONL,-,+3,-2,X + Z + 5,5
+OONL,-,+3,-1,X + Z + 4,4
+OONL,-,+3,-0,X + Z + 3,3
+OONL,-,+3,Omega,X - Y + 3,3
+OONL,-,+3,+0,X - Z + 3,3
+OONL,-,+3,+1,X - Z + 2,2
+OONL,-,+3,+2,X - Z + 1,1
+OONL,-,+3,+3,0,0
+OONL,*,-3,-3,6*X + 10,10
+OONL,*,-3,-2,2*X - I*Y + 3*Z + 6,6
+OONL,*,-3,-1,X - I*Y + 3*Z + 3,3
+OONL,*,-3,-0,-I*Y + 3*Z,0
+OONL,*,-3,Omega,-3*Y - I*Z,0
+OONL,*,-3,+0,I*Y - 3*Z,0
+OONL,*,-3,+1,-X + I*Y - 3*Z - 3,-3
+OONL,*,-3,+2,-2*X + I*Y - 3*Z - 6,-6
+OONL,*,-3,+3,-6*X - 10,-10
+OONL,*,-2,-3,2*X + I*Y + 3*Z + 6,6
+OONL,*,-2,-2,4*Z + 5,5
+OONL,*,-2,-1,3*Z + 3,3
+OONL,*,-2,-0,2*Z + 1,1
+OONL,*,-2,Omega,I*X - 2*Y,0
+OONL,*,-2,+0,-2*Z - 1,-1
+OONL,*,-2,+1,-3*Z - 3,-3
+OONL,*,-2,+2,-4*Z - 5,-5
+OONL,*,-2,+3,-2*X - I*Y - 3*Z - 6,-6
+OONL,*,-1,-3,X + I*Y + 3*Z + 3,3
+OONL,*,-1,-2,3*Z + 3,3
+OONL,*,-1,-1,2*Z + 2,2
+OONL,*,-1,-0,Z + 1,1
+OONL,*,-1,Omega,I*X - Y,0
+OONL,*,-1,+0,-Z - 1,-1
+OONL,*,-1,+1,-2*Z - 2,-2
+OONL,*,-1,+2,-3*Z - 3,-3
+OONL,*,-1,+3,-X - I*Y - 3*Z - 3,-3
+OONL,*,-0,-3,I*Y + 3*Z,0
+OONL,*,-0,-2,2*Z + 1,1
+OONL,*,-0,-1,Z + 1,1
+OONL,*,-0,-0,1,1
+OONL,*,-0,Omega,I*X,0
+OONL,*,-0,+0,-1,-1
+OONL,*,-0,+1,-Z - 1,-1
+OONL,*,-0,+2,-2*Z - 1,-1
+OONL,*,-0,+3,-I*Y - 3*Z,0
+OONL,*,Omega,-3,-3*Y + I*Z,0
+OONL,*,Omega,-2,-I*X - 2*Y,0
+OONL,*,Omega,-1,-I*X - Y,0
+OONL,*,Omega,-0,-I*X,0
+OONL,*,Omega,Omega,1,1
+OONL,*,Omega,+0,I*X,0
+OONL,*,Omega,+1,I*X + Y,0
+OONL,*,Omega,+2,I*X + 2*Y,0
+OONL,*,Omega,+3,3*Y - I*Z,0
+OONL,*,+0,-3,-I*Y - 3*Z,0
+OONL,*,+0,-2,-2*Z - 1,-1
+OONL,*,+0,-1,-Z - 1,-1
+OONL,*,+0,-0,-1,-1
+OONL,*,+0,Omega,-I*X,0
+OONL,*,+0,+0,1,1
+OONL,*,+0,+1,Z + 1,1
+OONL,*,+0,+2,2*Z + 1,1
+OONL,*,+0,+3,I*Y + 3*Z,0
+OONL,*,+1,-3,-X - I*Y - 3*Z - 3,-3
+OONL,*,+1,-2,-3*Z - 3,-3
+OONL,*,+1,-1,-2*Z - 2,-2
+OONL,*,+1,-0,-Z - 1,-1
+OONL,*,+1,Omega,-I*X + Y,0
+OONL,*,+1,+0,Z + 1,1
+OONL,*,+1,+1,2*Z + 2,2
+OONL,*,+1,+2,3*Z + 3,3
+OONL,*,+1,+3,X + I*Y + 3*Z + 3,3
+OONL,*,+2,-3,-2*X - I*Y - 3*Z - 6,-6
+OONL,*,+2,-2,-4*Z - 5,-5
+OONL,*,+2,-1,-3*Z - 3,-3
+OONL,*,+2,-0,-2*Z - 1,-1
+OONL,*,+2,Omega,-I*X + 2*Y,0
+OONL,*,+2,+0,2*Z + 1,1
+OONL,*,+2,+1,3*Z + 3,3
+OONL,*,+2,+2,4*Z + 5,5
+OONL,*,+2,+3,2*X + I*Y + 3*Z + 6,6
+OONL,*,+3,-3,-6*X - 10,-10
+OONL,*,+3,-2,-2*X + I*Y - 3*Z - 6,-6
+OONL,*,+3,-1,-X + I*Y - 3*Z - 3,-3
+OONL,*,+3,-0,I*Y - 3*Z,0
+OONL,*,+3,Omega,3*Y + I*Z,0
+OONL,*,+3,+0,-I*Y + 3*Z,0
+OONL,*,+3,+1,X - I*Y + 3*Z + 3,3
+OONL,*,+3,+2,2*X - I*Y + 3*Z + 6,6
+OONL,*,+3,+3,6*X + 10,10
+OONL,/,-3,-3,1,1
+OONL,/,-3,-2,2*X/3 + I*Y/3 - Z + 2,2
+OONL,/,-3,-1,UNDEFINED,
+OONL,/,-3,-0,-I*Y + 3*Z,0
+OONL,/,-3,Omega,-3*Y - I*Z,0
+OONL,/,-3,+0,I*Y - 3*Z,0
+OONL,/,-3,+1,UNDEFINED,
+OONL,/,-3,+2,-2*X/3 - I*Y/3 + Z - 2,-2
+OONL,/,-3,+3,-1,-1
+OONL,/,-2,-3,-X/4 - I*Y/8 + 3*Z/8 + 3/4,3/4
+OONL,/,-2,-2,1,1
+OONL,/,-2,-1,UNDEFINED,
+OONL,/,-2,-0,2*Z + 1,1
+OONL,/,-2,Omega,I*X - 2*Y,0
+OONL,/,-2,+0,-2*Z - 1,-1
+OONL,/,-2,+1,UNDEFINED,
+OONL,/,-2,+2,-1,-1
+OONL,/,-2,+3,X/4 + I*Y/8 - 3*Z/8 - 3/4,-3/4
+OONL,/,-1,-3,-X/8 - I*Y/8 + 3*Z/8 + 3/8,3/8
+OONL,/,-1,-2,Z/3 + 1/3,1/3
+OONL,/,-1,-1,UNDEFINED,
+OONL,/,-1,-0,Z + 1,1
+OONL,/,-1,Omega,I*X - Y,0
+OONL,/,-1,+0,-Z - 1,-1
+OONL,/,-1,+1,UNDEFINED,
+OONL,/,-1,+2,-Z/3 - 1/3,-1/3
+OONL,/,-1,+3,X/8 + I*Y/8 - 3*Z/8 - 3/8,-3/8
+OONL,/,-0,-3,-I*Y/8 + 3*Z/8,0
+OONL,/,-0,-2,2*Z/3 - 1/3,-1/3
+OONL,/,-0,-1,UNDEFINED,
+OONL,/,-0,-0,1,1
+OONL,/,-0,Omega,I*X,0
+OONL,/,-0,+0,-1,-1
+OONL,/,-0,+1,UNDEFINED,
+OONL,/,-0,+2,1/3 - 2*Z/3,1/3
+OONL,/,-0,+3,I*Y/8 - 3*Z/8,0
+OONL,/,Omega,-3,-3*Y/8 - I*Z/8,0
+OONL,/,Omega,-2,I*X/3 - 2*Y/3,0
+OONL,/,Omega,-1,UNDEFINED,
+OONL,/,Omega,-0,-I*X,0
+OONL,/,Omega,Omega,1,1
+OONL,/,Omega,+0,I*X,0
+OONL,/,Omega,+1,UNDEFINED,
+OONL,/,Omega,+2,-I*X/3 + 2*Y/3,0
+OONL,/,Omega,+3,3*Y/8 + I*Z/8,0
+OONL,/,+0,-3,I*Y/8 - 3*Z/8,0
+OONL,/,+0,-2,1/3 - 2*Z/3,1/3
+OONL,/,+0,-1,UNDEFINED,
+OONL,/,+0,-0,-1,-1
+OONL,/,+0,Omega,-I*X,0
+OONL,/,+0,+0,1,1
+OONL,/,+0,+1,UNDEFINED,
+OONL,/,+0,+2,2*Z/3 - 1/3,-1/3
+OONL,/,+0,+3,-I*Y/8 + 3*Z/8,0
+OONL,/,+1,-3,X/8 + I*Y/8 - 3*Z/8 - 3/8,-3/8
+OONL,/,+1,-2,-Z/3 - 1/3,-1/3
+OONL,/,+1,-1,UNDEFINED,
+OONL,/,+1,-0,-Z - 1,-1
+OONL,/,+1,Omega,-I*X + Y,0
+OONL,/,+1,+0,Z + 1,1
+OONL,/,+1,+1,UNDEFINED,
+OONL,/,+1,+2,Z/3 + 1/3,1/3
+OONL,/,+1,+3,-X/8 - I*Y/8 + 3*Z/8 + 3/8,3/8
+OONL,/,+2,-3,X/4 + I*Y/8 - 3*Z/8 - 3/4,-3/4
+OONL,/,+2,-2,-1,-1
+OONL,/,+2,-1,UNDEFINED,
+OONL,/,+2,-0,-2*Z - 1,-1
+OONL,/,+2,Omega,-I*X + 2*Y,0
+OONL,/,+2,+0,2*Z + 1,1
+OONL,/,+2,+1,UNDEFINED,
+OONL,/,+2,+2,1,1
+OONL,/,+2,+3,-X/4 - I*Y/8 + 3*Z/8 + 3/4,3/4
+OONL,/,+3,-3,-1,-1
+OONL,/,+3,-2,-2*X/3 - I*Y/3 + Z - 2,-2
+OONL,/,+3,-1,UNDEFINED,
+OONL,/,+3,-0,I*Y - 3*Z,0
+OONL,/,+3,Omega,3*Y + I*Z,0
+OONL,/,+3,+0,-I*Y + 3*Z,0
+OONL,/,+3,+1,UNDEFINED,
+OONL,/,+3,+2,2*X/3 + I*Y/3 - Z + 2,2
+OONL,/,+3,+3,1,1
+quantum_matched,+,-3,-3,-2*X - 6,-6
+quantum_matched,+,-3,-2,-X - Z - 5,-5
+quantum_matched,+,-3,-1,-X - Z - 4,-4
+quantum_matched,+,-3,-0,-X - Z - 3,-3
+quantum_matched,+,-3,Omega,-X + Y - 3,-3
+quantum_matched,+,-3,+0,-X + Z - 3,-3
+quantum_matched,+,-3,+1,-X + Z - 2,-2
+quantum_matched,+,-3,+2,-X + Z - 1,-1
+quantum_matched,+,-3,+3,0,0
+quantum_matched,+,-2,-3,-X - Z - 5,-5
+quantum_matched,+,-2,-2,-2*Z - 4,-4
+quantum_matched,+,-2,-1,-2*Z - 3,-3
+quantum_matched,+,-2,-0,-2*Z - 2,-2
+quantum_matched,+,-2,Omega,Y - Z - 2,-2
+quantum_matched,+,-2,+0,-2,-2
+quantum_matched,+,-2,+1,-1,-1
+quantum_matched,+,-2,+2,0,0
+quantum_matched,+,-2,+3,X - Z + 1,1
+quantum_matched,+,-1,-3,-X - Z - 4,-4
+quantum_matched,+,-1,-2,-2*Z - 3,-3
+quantum_matched,+,-1,-1,-2*Z - 2,-2
+quantum_matched,+,-1,-0,-2*Z - 1,-1
+quantum_matched,+,-1,Omega,Y - Z - 1,-1
+quantum_matched,+,-1,+0,-1,-1
+quantum_matched,+,-1,+1,0,0
+quantum_matched,+,-1,+2,1,1
+quantum_matched,+,-1,+3,X - Z + 2,2
+quantum_matched,+,-0,-3,-X - Z - 3,-3
+quantum_matched,+,-0,-2,-2*Z - 2,-2
+quantum_matched,+,-0,-1,-2*Z - 1,-1
+quantum_matched,+,-0,-0,-2*Z,0
+quantum_matched,+,-0,Omega,Y - Z,0
+quantum_matched,+,-0,+0,0,0
+quantum_matched,+,-0,+1,1,1
+quantum_matched,+,-0,+2,2,2
+quantum_matched,+,-0,+3,X - Z + 3,3
+quantum_matched,+,Omega,-3,-X + Y - 3,-3
+quantum_matched,+,Omega,-2,Y - Z - 2,-2
+quantum_matched,+,Omega,-1,Y - Z - 1,-1
+quantum_matched,+,Omega,-0,Y - Z,0
+quantum_matched,+,Omega,Omega,2*Y,0
+quantum_matched,+,Omega,+0,Y + Z,0
+quantum_matched,+,Omega,+1,Y + Z + 1,1
+quantum_matched,+,Omega,+2,Y + Z + 2,2
+quantum_matched,+,Omega,+3,X + Y + 3,3
+quantum_matched,+,+0,-3,-X + Z - 3,-3
+quantum_matched,+,+0,-2,-2,-2
+quantum_matched,+,+0,-1,-1,-1
+quantum_matched,+,+0,-0,0,0
+quantum_matched,+,+0,Omega,Y + Z,0
+quantum_matched,+,+0,+0,2*Z,0
+quantum_matched,+,+0,+1,2*Z + 1,1
+quantum_matched,+,+0,+2,2*Z + 2,2
+quantum_matched,+,+0,+3,X + Z + 3,3
+quantum_matched,+,+1,-3,-X + Z - 2,-2
+quantum_matched,+,+1,-2,-1,-1
+quantum_matched,+,+1,-1,0,0
+quantum_matched,+,+1,-0,1,1
+quantum_matched,+,+1,Omega,Y + Z + 1,1
+quantum_matched,+,+1,+0,2*Z + 1,1
+quantum_matched,+,+1,+1,2*Z + 2,2
+quantum_matched,+,+1,+2,2*Z + 3,3
+quantum_matched,+,+1,+3,X + Z + 4,4
+quantum_matched,+,+2,-3,-X + Z - 1,-1
+quantum_matched,+,+2,-2,0,0
+quantum_matched,+,+2,-1,1,1
+quantum_matched,+,+2,-0,2,2
+quantum_matched,+,+2,Omega,Y + Z + 2,2
+quantum_matched,+,+2,+0,2*Z + 2,2
+quantum_matched,+,+2,+1,2*Z + 3,3
+quantum_matched,+,+2,+2,2*Z + 4,4
+quantum_matched,+,+2,+3,X + Z + 5,5
+quantum_matched,+,+3,-3,0,0
+quantum_matched,+,+3,-2,X - Z + 1,1
+quantum_matched,+,+3,-1,X - Z + 2,2
+quantum_matched,+,+3,-0,X - Z + 3,3
+quantum_matched,+,+3,Omega,X + Y + 3,3
+quantum_matched,+,+3,+0,X + Z + 3,3
+quantum_matched,+,+3,+1,X + Z + 4,4
+quantum_matched,+,+3,+2,X + Z + 5,5
+quantum_matched,+,+3,+3,2*X + 6,6
+quantum_matched,-,-3,-3,0,0
+quantum_matched,-,-3,-2,-X + Z - 1,-1
+quantum_matched,-,-3,-1,-X + Z - 2,-2
+quantum_matched,-,-3,-0,-X + Z - 3,-3
+quantum_matched,-,-3,Omega,-X - Y - 3,-3
+quantum_matched,-,-3,+0,-X - Z - 3,-3
+quantum_matched,-,-3,+1,-X - Z - 4,-4
+quantum_matched,-,-3,+2,-X - Z - 5,-5
+quantum_matched,-,-3,+3,-2*X - 6,-6
+quantum_matched,-,-2,-3,X - Z + 1,1
+quantum_matched,-,-2,-2,0,0
+quantum_matched,-,-2,-1,-1,-1
+quantum_matched,-,-2,-0,-2,-2
+quantum_matched,-,-2,Omega,-Y - Z - 2,-2
+quantum_matched,-,-2,+0,-2*Z - 2,-2
+quantum_matched,-,-2,+1,-2*Z - 3,-3
+quantum_matched,-,-2,+2,-2*Z - 4,-4
+quantum_matched,-,-2,+3,-X - Z - 5,-5
+quantum_matched,-,-1,-3,X - Z + 2,2
+quantum_matched,-,-1,-2,1,1
+quantum_matched,-,-1,-1,0,0
+quantum_matched,-,-1,-0,-1,-1
+quantum_matched,-,-1,Omega,-Y - Z - 1,-1
+quantum_matched,-,-1,+0,-2*Z - 1,-1
+quantum_matched,-,-1,+1,-2*Z - 2,-2
+quantum_matched,-,-1,+2,-2*Z - 3,-3
+quantum_matched,-,-1,+3,-X - Z - 4,-4
+quantum_matched,-,-0,-3,X - Z + 3,3
+quantum_matched,-,-0,-2,2,2
+quantum_matched,-,-0,-1,1,1
+quantum_matched,-,-0,-0,0,0
+quantum_matched,-,-0,Omega,-Y - Z,0
+quantum_matched,-,-0,+0,-2*Z,0
+quantum_matched,-,-0,+1,-2*Z - 1,-1
+quantum_matched,-,-0,+2,-2*Z - 2,-2
+quantum_matched,-,-0,+3,-X - Z - 3,-3
+quantum_matched,-,Omega,-3,X + Y + 3,3
+quantum_matched,-,Omega,-2,Y + Z + 2,2
+quantum_matched,-,Omega,-1,Y + Z + 1,1
+quantum_matched,-,Omega,-0,Y + Z,0
+quantum_matched,-,Omega,Omega,0,0
+quantum_matched,-,Omega,+0,Y - Z,0
+quantum_matched,-,Omega,+1,Y - Z - 1,-1
+quantum_matched,-,Omega,+2,Y - Z - 2,-2
+quantum_matched,-,Omega,+3,-X + Y - 3,-3
+quantum_matched,-,+0,-3,X + Z + 3,3
+quantum_matched,-,+0,-2,2*Z + 2,2
+quantum_matched,-,+0,-1,2*Z + 1,1
+quantum_matched,-,+0,-0,2*Z,0
+quantum_matched,-,+0,Omega,-Y + Z,0
+quantum_matched,-,+0,+0,0,0
+quantum_matched,-,+0,+1,-1,-1
+quantum_matched,-,+0,+2,-2,-2
+quantum_matched,-,+0,+3,-X + Z - 3,-3
+quantum_matched,-,+1,-3,X + Z + 4,4
+quantum_matched,-,+1,-2,2*Z + 3,3
+quantum_matched,-,+1,-1,2*Z + 2,2
+quantum_matched,-,+1,-0,2*Z + 1,1
+quantum_matched,-,+1,Omega,-Y + Z + 1,1
+quantum_matched,-,+1,+0,1,1
+quantum_matched,-,+1,+1,0,0
+quantum_matched,-,+1,+2,-1,-1
+quantum_matched,-,+1,+3,-X + Z - 2,-2
+quantum_matched,-,+2,-3,X + Z + 5,5
+quantum_matched,-,+2,-2,2*Z + 4,4
+quantum_matched,-,+2,-1,2*Z + 3,3
+quantum_matched,-,+2,-0,2*Z + 2,2
+quantum_matched,-,+2,Omega,-Y + Z + 2,2
+quantum_matched,-,+2,+0,2,2
+quantum_matched,-,+2,+1,1,1
+quantum_matched,-,+2,+2,0,0
+quantum_matched,-,+2,+3,-X + Z - 1,-1
+quantum_matched,-,+3,-3,2*X + 6,6
+quantum_matched,-,+3,-2,X + Z + 5,5
+quantum_matched,-,+3,-1,X + Z + 4,4
+quantum_matched,-,+3,-0,X + Z + 3,3
+quantum_matched,-,+3,Omega,X - Y + 3,3
+quantum_matched,-,+3,+0,X - Z + 3,3
+quantum_matched,-,+3,+1,X - Z + 2,2
+quantum_matched,-,+3,+2,X - Z + 1,1
+quantum_matched,-,+3,+3,0,0
+quantum_matched,*,-3,-3,6*X + 10,10
+quantum_matched,*,-3,-2,2*X - I*Y + 3*Z + 6,6
+quantum_matched,*,-3,-1,X - I*Y + 3*Z + 3,3
+quantum_matched,*,-3,-0,-I*Y + 3*Z,0
+quantum_matched,*,-3,Omega,-3*Y - I*Z,0
+quantum_matched,*,-3,+0,I*Y - 3*Z,0
+quantum_matched,*,-3,+1,-X + I*Y - 3*Z - 3,-3
+quantum_matched,*,-3,+2,-2*X + I*Y - 3*Z - 6,-6
+quantum_matched,*,-3,+3,-6*X - 10,-10
+quantum_matched,*,-2,-3,2*X + I*Y + 3*Z + 6,6
+quantum_matched,*,-2,-2,4*Z + 5,5
+quantum_matched,*,-2,-1,3*Z + 3,3
+quantum_matched,*,-2,-0,2*Z + 1,1
+quantum_matched,*,-2,Omega,I*X - 2*Y,0
+quantum_matched,*,-2,+0,-2*Z - 1,-1
+quantum_matched,*,-2,+1,-3*Z - 3,-3
+quantum_matched,*,-2,+2,-4*Z - 5,-5
+quantum_matched,*,-2,+3,-2*X - I*Y - 3*Z - 6,-6
+quantum_matched,*,-1,-3,X + I*Y + 3*Z + 3,3
+quantum_matched,*,-1,-2,3*Z + 3,3
+quantum_matched,*,-1,-1,2*Z + 2,2
+quantum_matched,*,-1,-0,Z + 1,1
+quantum_matched,*,-1,Omega,I*X - Y,0
+quantum_matched,*,-1,+0,-Z - 1,-1
+quantum_matched,*,-1,+1,-2*Z - 2,-2
+quantum_matched,*,-1,+2,-3*Z - 3,-3
+quantum_matched,*,-1,+3,-X - I*Y - 3*Z - 3,-3
+quantum_matched,*,-0,-3,I*Y + 3*Z,0
+quantum_matched,*,-0,-2,2*Z + 1,1
+quantum_matched,*,-0,-1,Z + 1,1
+quantum_matched,*,-0,-0,1,1
+quantum_matched,*,-0,Omega,I*X,0
+quantum_matched,*,-0,+0,-1,-1
+quantum_matched,*,-0,+1,-Z - 1,-1
+quantum_matched,*,-0,+2,-2*Z - 1,-1
+quantum_matched,*,-0,+3,-I*Y - 3*Z,0
+quantum_matched,*,Omega,-3,-3*Y + I*Z,0
+quantum_matched,*,Omega,-2,-I*X - 2*Y,0
+quantum_matched,*,Omega,-1,-I*X - Y,0
+quantum_matched,*,Omega,-0,-I*X,0
+quantum_matched,*,Omega,Omega,1,1
+quantum_matched,*,Omega,+0,I*X,0
+quantum_matched,*,Omega,+1,I*X + Y,0
+quantum_matched,*,Omega,+2,I*X + 2*Y,0
+quantum_matched,*,Omega,+3,3*Y - I*Z,0
+quantum_matched,*,+0,-3,-I*Y - 3*Z,0
+quantum_matched,*,+0,-2,-2*Z - 1,-1
+quantum_matched,*,+0,-1,-Z - 1,-1
+quantum_matched,*,+0,-0,-1,-1
+quantum_matched,*,+0,Omega,-I*X,0
+quantum_matched,*,+0,+0,1,1
+quantum_matched,*,+0,+1,Z + 1,1
+quantum_matched,*,+0,+2,2*Z + 1,1
+quantum_matched,*,+0,+3,I*Y + 3*Z,0
+quantum_matched,*,+1,-3,-X - I*Y - 3*Z - 3,-3
+quantum_matched,*,+1,-2,-3*Z - 3,-3
+quantum_matched,*,+1,-1,-2*Z - 2,-2
+quantum_matched,*,+1,-0,-Z - 1,-1
+quantum_matched,*,+1,Omega,-I*X + Y,0
+quantum_matched,*,+1,+0,Z + 1,1
+quantum_matched,*,+1,+1,2*Z + 2,2
+quantum_matched,*,+1,+2,3*Z + 3,3
+quantum_matched,*,+1,+3,X + I*Y + 3*Z + 3,3
+quantum_matched,*,+2,-3,-2*X - I*Y - 3*Z - 6,-6
+quantum_matched,*,+2,-2,-4*Z - 5,-5
+quantum_matched,*,+2,-1,-3*Z - 3,-3
+quantum_matched,*,+2,-0,-2*Z - 1,-1
+quantum_matched,*,+2,Omega,-I*X + 2*Y,0
+quantum_matched,*,+2,+0,2*Z + 1,1
+quantum_matched,*,+2,+1,3*Z + 3,3
+quantum_matched,*,+2,+2,4*Z + 5,5
+quantum_matched,*,+2,+3,2*X + I*Y + 3*Z + 6,6
+quantum_matched,*,+3,-3,-6*X - 10,-10
+quantum_matched,*,+3,-2,-2*X + I*Y - 3*Z - 6,-6
+quantum_matched,*,+3,-1,-X + I*Y - 3*Z - 3,-3
+quantum_matched,*,+3,-0,I*Y - 3*Z,0
+quantum_matched,*,+3,Omega,3*Y + I*Z,0
+quantum_matched,*,+3,+0,-I*Y + 3*Z,0
+quantum_matched,*,+3,+1,X - I*Y + 3*Z + 3,3
+quantum_matched,*,+3,+2,2*X - I*Y + 3*Z + 6,6
+quantum_matched,*,+3,+3,6*X + 10,10
+quantum_matched,/,-3,-3,1,1
+quantum_matched,/,-3,-2,2*X/3 + I*Y/3 - Z + 2,2
+quantum_matched,/,-3,-1,UNDEFINED,
+quantum_matched,/,-3,-0,-I*Y + 3*Z,0
+quantum_matched,/,-3,Omega,-3*Y - I*Z,0
+quantum_matched,/,-3,+0,I*Y - 3*Z,0
+quantum_matched,/,-3,+1,UNDEFINED,
+quantum_matched,/,-3,+2,-2*X/3 - I*Y/3 + Z - 2,-2
+quantum_matched,/,-3,+3,-1,-1
+quantum_matched,/,-2,-3,-X/4 - I*Y/8 + 3*Z/8 + 3/4,3/4
+quantum_matched,/,-2,-2,1,1
+quantum_matched,/,-2,-1,UNDEFINED,
+quantum_matched,/,-2,-0,2*Z + 1,1
+quantum_matched,/,-2,Omega,I*X - 2*Y,0
+quantum_matched,/,-2,+0,-2*Z - 1,-1
+quantum_matched,/,-2,+1,UNDEFINED,
+quantum_matched,/,-2,+2,-1,-1
+quantum_matched,/,-2,+3,X/4 + I*Y/8 - 3*Z/8 - 3/4,-3/4
+quantum_matched,/,-1,-3,-X/8 - I*Y/8 + 3*Z/8 + 3/8,3/8
+quantum_matched,/,-1,-2,Z/3 + 1/3,1/3
+quantum_matched,/,-1,-1,UNDEFINED,
+quantum_matched,/,-1,-0,Z + 1,1
+quantum_matched,/,-1,Omega,I*X - Y,0
+quantum_matched,/,-1,+0,-Z - 1,-1
+quantum_matched,/,-1,+1,UNDEFINED,
+quantum_matched,/,-1,+2,-Z/3 - 1/3,-1/3
+quantum_matched,/,-1,+3,X/8 + I*Y/8 - 3*Z/8 - 3/8,-3/8
+quantum_matched,/,-0,-3,-I*Y/8 + 3*Z/8,0
+quantum_matched,/,-0,-2,2*Z/3 - 1/3,-1/3
+quantum_matched,/,-0,-1,UNDEFINED,
+quantum_matched,/,-0,-0,1,1
+quantum_matched,/,-0,Omega,I*X,0
+quantum_matched,/,-0,+0,-1,-1
+quantum_matched,/,-0,+1,UNDEFINED,
+quantum_matched,/,-0,+2,1/3 - 2*Z/3,1/3
+quantum_matched,/,-0,+3,I*Y/8 - 3*Z/8,0
+quantum_matched,/,Omega,-3,-3*Y/8 - I*Z/8,0
+quantum_matched,/,Omega,-2,I*X/3 - 2*Y/3,0
+quantum_matched,/,Omega,-1,UNDEFINED,
+quantum_matched,/,Omega,-0,-I*X,0
+quantum_matched,/,Omega,Omega,1,1
+quantum_matched,/,Omega,+0,I*X,0
+quantum_matched,/,Omega,+1,UNDEFINED,
+quantum_matched,/,Omega,+2,-I*X/3 + 2*Y/3,0
+quantum_matched,/,Omega,+3,3*Y/8 + I*Z/8,0
+quantum_matched,/,+0,-3,I*Y/8 - 3*Z/8,0
+quantum_matched,/,+0,-2,1/3 - 2*Z/3,1/3
+quantum_matched,/,+0,-1,UNDEFINED,
+quantum_matched,/,+0,-0,-1,-1
+quantum_matched,/,+0,Omega,-I*X,0
+quantum_matched,/,+0,+0,1,1
+quantum_matched,/,+0,+1,UNDEFINED,
+quantum_matched,/,+0,+2,2*Z/3 - 1/3,-1/3
+quantum_matched,/,+0,+3,-I*Y/8 + 3*Z/8,0
+quantum_matched,/,+1,-3,X/8 + I*Y/8 - 3*Z/8 - 3/8,-3/8
+quantum_matched,/,+1,-2,-Z/3 - 1/3,-1/3
+quantum_matched,/,+1,-1,UNDEFINED,
+quantum_matched,/,+1,-0,-Z - 1,-1
+quantum_matched,/,+1,Omega,-I*X + Y,0
+quantum_matched,/,+1,+0,Z + 1,1
+quantum_matched,/,+1,+1,UNDEFINED,
+quantum_matched,/,+1,+2,Z/3 + 1/3,1/3
+quantum_matched,/,+1,+3,-X/8 - I*Y/8 + 3*Z/8 + 3/8,3/8
+quantum_matched,/,+2,-3,X/4 + I*Y/8 - 3*Z/8 - 3/4,-3/4
+quantum_matched,/,+2,-2,-1,-1
+quantum_matched,/,+2,-1,UNDEFINED,
+quantum_matched,/,+2,-0,-2*Z - 1,-1
+quantum_matched,/,+2,Omega,-I*X + 2*Y,0
+quantum_matched,/,+2,+0,2*Z + 1,1
+quantum_matched,/,+2,+1,UNDEFINED,
+quantum_matched,/,+2,+2,1,1
+quantum_matched,/,+2,+3,-X/4 - I*Y/8 + 3*Z/8 + 3/4,3/4
+quantum_matched,/,+3,-3,-1,-1
+quantum_matched,/,+3,-2,-2*X/3 - I*Y/3 + Z - 2,-2
+quantum_matched,/,+3,-1,UNDEFINED,
+quantum_matched,/,+3,-0,I*Y - 3*Z,0
+quantum_matched,/,+3,Omega,3*Y + I*Z,0
+quantum_matched,/,+3,+0,-I*Y + 3*Z,0
+quantum_matched,/,+3,+1,UNDEFINED,
+quantum_matched,/,+3,+2,2*X/3 + I*Y/3 - Z + 2,2
+quantum_matched,/,+3,+3,1,1
+ONL_tau_minus1,+,-3,-3,-2*E - 6,-6
+ONL_tau_minus1,+,-3,-2,-2*E - 5,-5
+ONL_tau_minus1,+,-3,-1,-2*E - 4,-4
+ONL_tau_minus1,+,-3,-0,-2*E - 3,-3
+ONL_tau_minus1,+,-3,Omega,-3,-3
+ONL_tau_minus1,+,-3,+0,-3,-3
+ONL_tau_minus1,+,-3,+1,-2,-2
+ONL_tau_minus1,+,-3,+2,-1,-1
+ONL_tau_minus1,+,-3,+3,0,0
+ONL_tau_minus1,+,-2,-3,-2*E - 5,-5
+ONL_tau_minus1,+,-2,-2,-2*E - 4,-4
+ONL_tau_minus1,+,-2,-1,-2*E - 3,-3
+ONL_tau_minus1,+,-2,-0,-2*E - 2,-2
+ONL_tau_minus1,+,-2,Omega,-2,-2
+ONL_tau_minus1,+,-2,+0,-2,-2
+ONL_tau_minus1,+,-2,+1,-1,-1
+ONL_tau_minus1,+,-2,+2,0,0
+ONL_tau_minus1,+,-2,+3,1,1
+ONL_tau_minus1,+,-1,-3,-2*E - 4,-4
+ONL_tau_minus1,+,-1,-2,-2*E - 3,-3
+ONL_tau_minus1,+,-1,-1,-2*E - 2,-2
+ONL_tau_minus1,+,-1,-0,-2*E - 1,-1
+ONL_tau_minus1,+,-1,Omega,-1,-1
+ONL_tau_minus1,+,-1,+0,-1,-1
+ONL_tau_minus1,+,-1,+1,0,0
+ONL_tau_minus1,+,-1,+2,1,1
+ONL_tau_minus1,+,-1,+3,2,2
+ONL_tau_minus1,+,-0,-3,-2*E - 3,-3
+ONL_tau_minus1,+,-0,-2,-2*E - 2,-2
+ONL_tau_minus1,+,-0,-1,-2*E - 1,-1
+ONL_tau_minus1,+,-0,-0,-2*E,0
+ONL_tau_minus1,+,-0,Omega,0,0
+ONL_tau_minus1,+,-0,+0,0,0
+ONL_tau_minus1,+,-0,+1,1,1
+ONL_tau_minus1,+,-0,+2,2,2
+ONL_tau_minus1,+,-0,+3,3,3
+ONL_tau_minus1,+,Omega,-3,-3,-3
+ONL_tau_minus1,+,Omega,-2,-2,-2
+ONL_tau_minus1,+,Omega,-1,-1,-1
+ONL_tau_minus1,+,Omega,-0,0,0
+ONL_tau_minus1,+,Omega,Omega,2*E,0
+ONL_tau_minus1,+,Omega,+0,2*E,0
+ONL_tau_minus1,+,Omega,+1,2*E + 1,1
+ONL_tau_minus1,+,Omega,+2,2*E + 2,2
+ONL_tau_minus1,+,Omega,+3,2*E + 3,3
+ONL_tau_minus1,+,+0,-3,-3,-3
+ONL_tau_minus1,+,+0,-2,-2,-2
+ONL_tau_minus1,+,+0,-1,-1,-1
+ONL_tau_minus1,+,+0,-0,0,0
+ONL_tau_minus1,+,+0,Omega,2*E,0
+ONL_tau_minus1,+,+0,+0,2*E,0
+ONL_tau_minus1,+,+0,+1,2*E + 1,1
+ONL_tau_minus1,+,+0,+2,2*E + 2,2
+ONL_tau_minus1,+,+0,+3,2*E + 3,3
+ONL_tau_minus1,+,+1,-3,-2,-2
+ONL_tau_minus1,+,+1,-2,-1,-1
+ONL_tau_minus1,+,+1,-1,0,0
+ONL_tau_minus1,+,+1,-0,1,1
+ONL_tau_minus1,+,+1,Omega,2*E + 1,1
+ONL_tau_minus1,+,+1,+0,2*E + 1,1
+ONL_tau_minus1,+,+1,+1,2*E + 2,2
+ONL_tau_minus1,+,+1,+2,2*E + 3,3
+ONL_tau_minus1,+,+1,+3,2*E + 4,4
+ONL_tau_minus1,+,+2,-3,-1,-1
+ONL_tau_minus1,+,+2,-2,0,0
+ONL_tau_minus1,+,+2,-1,1,1
+ONL_tau_minus1,+,+2,-0,2,2
+ONL_tau_minus1,+,+2,Omega,2*E + 2,2
+ONL_tau_minus1,+,+2,+0,2*E + 2,2
+ONL_tau_minus1,+,+2,+1,2*E + 3,3
+ONL_tau_minus1,+,+2,+2,2*E + 4,4
+ONL_tau_minus1,+,+2,+3,2*E + 5,5
+ONL_tau_minus1,+,+3,-3,0,0
+ONL_tau_minus1,+,+3,-2,1,1
+ONL_tau_minus1,+,+3,-1,2,2
+ONL_tau_minus1,+,+3,-0,3,3
+ONL_tau_minus1,+,+3,Omega,2*E + 3,3
+ONL_tau_minus1,+,+3,+0,2*E + 3,3
+ONL_tau_minus1,+,+3,+1,2*E + 4,4
+ONL_tau_minus1,+,+3,+2,2*E + 5,5
+ONL_tau_minus1,+,+3,+3,2*E + 6,6
+ONL_tau_minus1,-,-3,-3,0,0
+ONL_tau_minus1,-,-3,-2,-1,-1
+ONL_tau_minus1,-,-3,-1,-2,-2
+ONL_tau_minus1,-,-3,-0,-3,-3
+ONL_tau_minus1,-,-3,Omega,-2*E - 3,-3
+ONL_tau_minus1,-,-3,+0,-2*E - 3,-3
+ONL_tau_minus1,-,-3,+1,-2*E - 4,-4
+ONL_tau_minus1,-,-3,+2,-2*E - 5,-5
+ONL_tau_minus1,-,-3,+3,-2*E - 6,-6
+ONL_tau_minus1,-,-2,-3,1,1
+ONL_tau_minus1,-,-2,-2,0,0
+ONL_tau_minus1,-,-2,-1,-1,-1
+ONL_tau_minus1,-,-2,-0,-2,-2
+ONL_tau_minus1,-,-2,Omega,-2*E - 2,-2
+ONL_tau_minus1,-,-2,+0,-2*E - 2,-2
+ONL_tau_minus1,-,-2,+1,-2*E - 3,-3
+ONL_tau_minus1,-,-2,+2,-2*E - 4,-4
+ONL_tau_minus1,-,-2,+3,-2*E - 5,-5
+ONL_tau_minus1,-,-1,-3,2,2
+ONL_tau_minus1,-,-1,-2,1,1
+ONL_tau_minus1,-,-1,-1,0,0
+ONL_tau_minus1,-,-1,-0,-1,-1
+ONL_tau_minus1,-,-1,Omega,-2*E - 1,-1
+ONL_tau_minus1,-,-1,+0,-2*E - 1,-1
+ONL_tau_minus1,-,-1,+1,-2*E - 2,-2
+ONL_tau_minus1,-,-1,+2,-2*E - 3,-3
+ONL_tau_minus1,-,-1,+3,-2*E - 4,-4
+ONL_tau_minus1,-,-0,-3,3,3
+ONL_tau_minus1,-,-0,-2,2,2
+ONL_tau_minus1,-,-0,-1,1,1
+ONL_tau_minus1,-,-0,-0,0,0
+ONL_tau_minus1,-,-0,Omega,-2*E,0
+ONL_tau_minus1,-,-0,+0,-2*E,0
+ONL_tau_minus1,-,-0,+1,-2*E - 1,-1
+ONL_tau_minus1,-,-0,+2,-2*E - 2,-2
+ONL_tau_minus1,-,-0,+3,-2*E - 3,-3
+ONL_tau_minus1,-,Omega,-3,2*E + 3,3
+ONL_tau_minus1,-,Omega,-2,2*E + 2,2
+ONL_tau_minus1,-,Omega,-1,2*E + 1,1
+ONL_tau_minus1,-,Omega,-0,2*E,0
+ONL_tau_minus1,-,Omega,Omega,0,0
+ONL_tau_minus1,-,Omega,+0,0,0
+ONL_tau_minus1,-,Omega,+1,-1,-1
+ONL_tau_minus1,-,Omega,+2,-2,-2
+ONL_tau_minus1,-,Omega,+3,-3,-3
+ONL_tau_minus1,-,+0,-3,2*E + 3,3
+ONL_tau_minus1,-,+0,-2,2*E + 2,2
+ONL_tau_minus1,-,+0,-1,2*E + 1,1
+ONL_tau_minus1,-,+0,-0,2*E,0
+ONL_tau_minus1,-,+0,Omega,0,0
+ONL_tau_minus1,-,+0,+0,0,0
+ONL_tau_minus1,-,+0,+1,-1,-1
+ONL_tau_minus1,-,+0,+2,-2,-2
+ONL_tau_minus1,-,+0,+3,-3,-3
+ONL_tau_minus1,-,+1,-3,2*E + 4,4
+ONL_tau_minus1,-,+1,-2,2*E + 3,3
+ONL_tau_minus1,-,+1,-1,2*E + 2,2
+ONL_tau_minus1,-,+1,-0,2*E + 1,1
+ONL_tau_minus1,-,+1,Omega,1,1
+ONL_tau_minus1,-,+1,+0,1,1
+ONL_tau_minus1,-,+1,+1,0,0
+ONL_tau_minus1,-,+1,+2,-1,-1
+ONL_tau_minus1,-,+1,+3,-2,-2
+ONL_tau_minus1,-,+2,-3,2*E + 5,5
+ONL_tau_minus1,-,+2,-2,2*E + 4,4
+ONL_tau_minus1,-,+2,-1,2*E + 3,3
+ONL_tau_minus1,-,+2,-0,2*E + 2,2
+ONL_tau_minus1,-,+2,Omega,2,2
+ONL_tau_minus1,-,+2,+0,2,2
+ONL_tau_minus1,-,+2,+1,1,1
+ONL_tau_minus1,-,+2,+2,0,0
+ONL_tau_minus1,-,+2,+3,-1,-1
+ONL_tau_minus1,-,+3,-3,2*E + 6,6
+ONL_tau_minus1,-,+3,-2,2*E + 5,5
+ONL_tau_minus1,-,+3,-1,2*E + 4,4
+ONL_tau_minus1,-,+3,-0,2*E + 3,3
+ONL_tau_minus1,-,+3,Omega,3,3
+ONL_tau_minus1,-,+3,+0,3,3
+ONL_tau_minus1,-,+3,+1,2,2
+ONL_tau_minus1,-,+3,+2,1,1
+ONL_tau_minus1,-,+3,+3,0,0
+ONL_tau_minus1,*,-3,-3,6*E + 8,8
+ONL_tau_minus1,*,-3,-2,5*E + 5,5
+ONL_tau_minus1,*,-3,-1,4*E + 2,2
+ONL_tau_minus1,*,-3,-0,3*E - 1,-1
+ONL_tau_minus1,*,-3,Omega,1 - 3*E,1
+ONL_tau_minus1,*,-3,+0,1 - 3*E,1
+ONL_tau_minus1,*,-3,+1,-4*E - 2,-2
+ONL_tau_minus1,*,-3,+2,-5*E - 5,-5
+ONL_tau_minus1,*,-3,+3,-6*E - 8,-8
+ONL_tau_minus1,*,-2,-3,5*E + 5,5
+ONL_tau_minus1,*,-2,-2,4*E + 3,3
+ONL_tau_minus1,*,-2,-1,3*E + 1,1
+ONL_tau_minus1,*,-2,-0,2*E - 1,-1
+ONL_tau_minus1,*,-2,Omega,1 - 2*E,1
+ONL_tau_minus1,*,-2,+0,1 - 2*E,1
+ONL_tau_minus1,*,-2,+1,-3*E - 1,-1
+ONL_tau_minus1,*,-2,+2,-4*E - 3,-3
+ONL_tau_minus1,*,-2,+3,-5*E - 5,-5
+ONL_tau_minus1,*,-1,-3,4*E + 2,2
+ONL_tau_minus1,*,-1,-2,3*E + 1,1
+ONL_tau_minus1,*,-1,-1,2*E,0
+ONL_tau_minus1,*,-1,-0,E - 1,-1
+ONL_tau_minus1,*,-1,Omega,1 - E,1
+ONL_tau_minus1,*,-1,+0,1 - E,1
+ONL_tau_minus1,*,-1,+1,-2*E,0
+ONL_tau_minus1,*,-1,+2,-3*E - 1,-1
+ONL_tau_minus1,*,-1,+3,-4*E - 2,-2
+ONL_tau_minus1,*,-0,-3,3*E - 1,-1
+ONL_tau_minus1,*,-0,-2,2*E - 1,-1
+ONL_tau_minus1,*,-0,-1,E - 1,-1
+ONL_tau_minus1,*,-0,-0,-1,-1
+ONL_tau_minus1,*,-0,Omega,1,1
+ONL_tau_minus1,*,-0,+0,1,1
+ONL_tau_minus1,*,-0,+1,1 - E,1
+ONL_tau_minus1,*,-0,+2,1 - 2*E,1
+ONL_tau_minus1,*,-0,+3,1 - 3*E,1
+ONL_tau_minus1,*,Omega,-3,1 - 3*E,1
+ONL_tau_minus1,*,Omega,-2,1 - 2*E,1
+ONL_tau_minus1,*,Omega,-1,1 - E,1
+ONL_tau_minus1,*,Omega,-0,1,1
+ONL_tau_minus1,*,Omega,Omega,-1,-1
+ONL_tau_minus1,*,Omega,+0,-1,-1
+ONL_tau_minus1,*,Omega,+1,E - 1,-1
+ONL_tau_minus1,*,Omega,+2,2*E - 1,-1
+ONL_tau_minus1,*,Omega,+3,3*E - 1,-1
+ONL_tau_minus1,*,+0,-3,1 - 3*E,1
+ONL_tau_minus1,*,+0,-2,1 - 2*E,1
+ONL_tau_minus1,*,+0,-1,1 - E,1
+ONL_tau_minus1,*,+0,-0,1,1
+ONL_tau_minus1,*,+0,Omega,-1,-1
+ONL_tau_minus1,*,+0,+0,-1,-1
+ONL_tau_minus1,*,+0,+1,E - 1,-1
+ONL_tau_minus1,*,+0,+2,2*E - 1,-1
+ONL_tau_minus1,*,+0,+3,3*E - 1,-1
+ONL_tau_minus1,*,+1,-3,-4*E - 2,-2
+ONL_tau_minus1,*,+1,-2,-3*E - 1,-1
+ONL_tau_minus1,*,+1,-1,-2*E,0
+ONL_tau_minus1,*,+1,-0,1 - E,1
+ONL_tau_minus1,*,+1,Omega,E - 1,-1
+ONL_tau_minus1,*,+1,+0,E - 1,-1
+ONL_tau_minus1,*,+1,+1,2*E,0
+ONL_tau_minus1,*,+1,+2,3*E + 1,1
+ONL_tau_minus1,*,+1,+3,4*E + 2,2
+ONL_tau_minus1,*,+2,-3,-5*E - 5,-5
+ONL_tau_minus1,*,+2,-2,-4*E - 3,-3
+ONL_tau_minus1,*,+2,-1,-3*E - 1,-1
+ONL_tau_minus1,*,+2,-0,1 - 2*E,1
+ONL_tau_minus1,*,+2,Omega,2*E - 1,-1
+ONL_tau_minus1,*,+2,+0,2*E - 1,-1
+ONL_tau_minus1,*,+2,+1,3*E + 1,1
+ONL_tau_minus1,*,+2,+2,4*E + 3,3
+ONL_tau_minus1,*,+2,+3,5*E + 5,5
+ONL_tau_minus1,*,+3,-3,-6*E - 8,-8
+ONL_tau_minus1,*,+3,-2,-5*E - 5,-5
+ONL_tau_minus1,*,+3,-1,-4*E - 2,-2
+ONL_tau_minus1,*,+3,-0,1 - 3*E,1
+ONL_tau_minus1,*,+3,Omega,3*E - 1,-1
+ONL_tau_minus1,*,+3,+0,3*E - 1,-1
+ONL_tau_minus1,*,+3,+1,4*E + 2,2
+ONL_tau_minus1,*,+3,+2,5*E + 5,5
+ONL_tau_minus1,*,+3,+3,6*E + 8,8
+ONL_tau_minus1,/,-3,-3,1,1
+ONL_tau_minus1,/,-3,-2,7/5 - E/5,7/5
+ONL_tau_minus1,/,-3,-1,2 - E,2
+ONL_tau_minus1,/,-3,-0,1 - 3*E,1
+ONL_tau_minus1,/,-3,Omega,3*E - 1,-1
+ONL_tau_minus1,/,-3,+0,3*E - 1,-1
+ONL_tau_minus1,/,-3,+1,E - 2,-2
+ONL_tau_minus1,/,-3,+2,E/5 - 7/5,-7/5
+ONL_tau_minus1,/,-3,+3,-1,-1
+ONL_tau_minus1,/,-2,-3,E/10 + 7/10,7/10
+ONL_tau_minus1,/,-2,-2,1,1
+ONL_tau_minus1,/,-2,-1,3/2 - E/2,3/2
+ONL_tau_minus1,/,-2,-0,1 - 2*E,1
+ONL_tau_minus1,/,-2,Omega,2*E - 1,-1
+ONL_tau_minus1,/,-2,+0,2*E - 1,-1
+ONL_tau_minus1,/,-2,+1,E/2 - 3/2,-3/2
+ONL_tau_minus1,/,-2,+2,-1,-1
+ONL_tau_minus1,/,-2,+3,-E/10 - 7/10,-7/10
+ONL_tau_minus1,/,-1,-3,E/5 + 2/5,2/5
+ONL_tau_minus1,/,-1,-2,E/5 + 3/5,3/5
+ONL_tau_minus1,/,-1,-1,1,1
+ONL_tau_minus1,/,-1,-0,1 - E,1
+ONL_tau_minus1,/,-1,Omega,E - 1,-1
+ONL_tau_minus1,/,-1,+0,E - 1,-1
+ONL_tau_minus1,/,-1,+1,-1,-1
+ONL_tau_minus1,/,-1,+2,-E/5 - 3/5,-3/5
+ONL_tau_minus1,/,-1,+3,-E/5 - 2/5,-2/5
+ONL_tau_minus1,/,-0,-3,3*E/10 + 1/10,1/10
+ONL_tau_minus1,/,-0,-2,2*E/5 + 1/5,1/5
+ONL_tau_minus1,/,-0,-1,E/2 + 1/2,1/2
+ONL_tau_minus1,/,-0,-0,1,1
+ONL_tau_minus1,/,-0,Omega,-1,-1
+ONL_tau_minus1,/,-0,+0,-1,-1
+ONL_tau_minus1,/,-0,+1,-E/2 - 1/2,-1/2
+ONL_tau_minus1,/,-0,+2,-2*E/5 - 1/5,-1/5
+ONL_tau_minus1,/,-0,+3,-3*E/10 - 1/10,-1/10
+ONL_tau_minus1,/,Omega,-3,-3*E/10 - 1/10,-1/10
+ONL_tau_minus1,/,Omega,-2,-2*E/5 - 1/5,-1/5
+ONL_tau_minus1,/,Omega,-1,-E/2 - 1/2,-1/2
+ONL_tau_minus1,/,Omega,-0,-1,-1
+ONL_tau_minus1,/,Omega,Omega,1,1
+ONL_tau_minus1,/,Omega,+0,1,1
+ONL_tau_minus1,/,Omega,+1,E/2 + 1/2,1/2
+ONL_tau_minus1,/,Omega,+2,2*E/5 + 1/5,1/5
+ONL_tau_minus1,/,Omega,+3,3*E/10 + 1/10,1/10
+ONL_tau_minus1,/,+0,-3,-3*E/10 - 1/10,-1/10
+ONL_tau_minus1,/,+0,-2,-2*E/5 - 1/5,-1/5
+ONL_tau_minus1,/,+0,-1,-E/2 - 1/2,-1/2
+ONL_tau_minus1,/,+0,-0,-1,-1
+ONL_tau_minus1,/,+0,Omega,1,1
+ONL_tau_minus1,/,+0,+0,1,1
+ONL_tau_minus1,/,+0,+1,E/2 + 1/2,1/2
+ONL_tau_minus1,/,+0,+2,2*E/5 + 1/5,1/5
+ONL_tau_minus1,/,+0,+3,3*E/10 + 1/10,1/10
+ONL_tau_minus1,/,+1,-3,-E/5 - 2/5,-2/5
+ONL_tau_minus1,/,+1,-2,-E/5 - 3/5,-3/5
+ONL_tau_minus1,/,+1,-1,-1,-1
+ONL_tau_minus1,/,+1,-0,E - 1,-1
+ONL_tau_minus1,/,+1,Omega,1 - E,1
+ONL_tau_minus1,/,+1,+0,1 - E,1
+ONL_tau_minus1,/,+1,+1,1,1
+ONL_tau_minus1,/,+1,+2,E/5 + 3/5,3/5
+ONL_tau_minus1,/,+1,+3,E/5 + 2/5,2/5
+ONL_tau_minus1,/,+2,-3,-E/10 - 7/10,-7/10
+ONL_tau_minus1,/,+2,-2,-1,-1
+ONL_tau_minus1,/,+2,-1,E/2 - 3/2,-3/2
+ONL_tau_minus1,/,+2,-0,2*E - 1,-1
+ONL_tau_minus1,/,+2,Omega,1 - 2*E,1
+ONL_tau_minus1,/,+2,+0,1 - 2*E,1
+ONL_tau_minus1,/,+2,+1,3/2 - E/2,3/2
+ONL_tau_minus1,/,+2,+2,1,1
+ONL_tau_minus1,/,+2,+3,E/10 + 7/10,7/10
+ONL_tau_minus1,/,+3,-3,-1,-1
+ONL_tau_minus1,/,+3,-2,E/5 - 7/5,-7/5
+ONL_tau_minus1,/,+3,-1,E - 2,-2
+ONL_tau_minus1,/,+3,-0,3*E - 1,-1
+ONL_tau_minus1,/,+3,Omega,1 - 3*E,1
+ONL_tau_minus1,/,+3,+0,1 - 3*E,1
+ONL_tau_minus1,/,+3,+1,2 - E,2
+ONL_tau_minus1,/,+3,+2,7/5 - E/5,7/5
+ONL_tau_minus1,/,+3,+3,1,1

@@ -1,0 +1,53 @@
+# UST 17: Dört Kasa, NEFİ–RA–GÖK–Nİ, iki vites, tünelleme ve rezervuar testi
+Tarih: 24 Kasım 2026. **Durum:** Koşullu model / sayısal karşılaştırma, fiziksel doğrulama değil.
+
+## Kaynaklar ve kaynak sadakati
+- `Yapıştırılan metin (2)(1).txt`: NEFİ mühürleme, RA hasat/kodlama, GÖK iletim, Nİ geri oluşturma. Eski sıfır-gecikme iddiası güncel nedensellik kısıtlarıyla doğrulanmış kabul edilmez.
+- `Yapıştırılan metin(20261123-195414).txt`: üç-durum işlem Hamiltonyenleri ve 0,15 s'lik örnek protokol.
+- `Yapıştırılan metin(20261123-200430).txt`: tam GÖK matris üsteli, yaklaşık ideal GÖK'ten fark, Nİ'nin başlangıç durumuna göre geri alma işlemi.
+- `Yapıştırılan metin(20261124-135006).txt`: Kasa 1 mikro, Kasa 2 sezyum/laboratuvar, Kasa 3 FLRW, Kasa 4 toplam/senkronizasyon. Başka TXT sürümlerinde Kasa 4 toplam sistem olarak geçer; F4 ile özdeşliği zorunlu değildir.
+- Kaynak TXT dosyaları farklı sürümlerin sentezleridir: ileri sürülen fiziksel ispatları bağımsız doğrulanmış saymıyoruz.
+
+## Sayısal model
+17 iç mod Q,O,C + 14 ek mod. 18. durum gerçek 17. fiziksel mod değil, sisteme dışarıdan eklenen absorbsiyon rezervuarı |G>.
+17 halkalı graf Laplasyeni ve küçük yerel potansiyel bozukluğu H0 üzerinden 14 mod dinamiğe bağlıdır. 4 işlemli parça-parça sürüş (NEFİ Q-O; RA O-C; GÖK C detuning, sürekli Q-C; Nİ O-C ve Q-O ters sürüş) ile tüm işlem sürelerinde süren çift yönlü bağlantılar kullanıldı.
+Vites k1=πNb, k2=2πNb. Bu kaynaklarda bir adaydır; diğer sürümde ikinci vites πCcb kullanılmıştır.
+Tünel açıkken Q-C bağının gücü (örnek) 0.6 k_v T_Om; sürekli Q-O ve O-C bağlarının güçleri 0.14 k_v Ccb ve 0.14 k_v Nb'dir.
+Harmonik faz açık örneği φ(u)=0.6sin(2πu)+0.25sin(4πu). **Bu kaynak tarafından türetilmiş bir UST faz kanunu değil, dışarıdan seçilmiş karşılaştırma kontrolüdür.**
+İşlem aralığı u∈[0,1] boyutsuz. Fiziksel 0.6 saniyelik UST saatiyle hiçbir bağlantı kalibrasyonu yapılmamıştır.
+Gürültü: Q'dan dışarı γQ=0.06, O'dan γO=0.025, Q lokal saf faz kaybı γφ=0.05; C drenajı açılırsa κC=0.85. Bütün hızlar boyutsuz simülasyon hızı. Termal geri uyarılma yok: sıfır sıcaklıklı, Markovian sınırdır.
+Ana denklem dρ/du = -i[H(u),ρ] + Σj γj D[|G><j|]ρ + γφ D[|Q><Q|]ρ.
+Ayrı kümülatif sayımlar dNj/du=γj ρjj; PG=Σ Nj. Bu sayılar *rezervuara boşaltılmış uyarılma olasılığı* olup otomatik olarak joule cinsinden ısı değildir.
+Olasılık iz hatası <9e-16; en küçük özdeğer yaklaşık -1.5e-17 (floating point); rezervuar sayım farkı <9e-17.
+
+## Fiziksel yorum
+- C drenajı Q durumunun mantıksal bilgisini sıklıkla da boşaltıyor. Korunan altuzayın, seçici hata sendromu ile değil yalnızca C doluluğuyla eşleştirilmesi yeterli değil.
+- Bilgi kazanımı/dekoherens giderimi değerlendirilemez: referansla dolanık Choi durumu, mantıksal gate fidelity, diamond norm, T1/T2 ve karşılaştırmalı ısı soğutma verimliliği henüz yok.
+- Vites ve harmonik sürüş parametrelerinin örnek seçimi, UST'nin fiziksel tahminini oluşturmaz.
+- Sayısal sonuçlar `ust_16_senaryo.csv` ve `ust_senaryo_zaman_serileri.json` dosyalarındadır; kaynak kodu `ust_case_phase.py`.
+
+## Dört Kasa'yı tüm sektörlere genişletme: dikkatli formalizm
+Bir tek fiziksel toplam enerji-momentum tensörü Tμν = Σ_s T_s μν (s = baryon, radyasyon, karanlık madde, karanlık enerji, Omnium, kontrol ve rezervuar) alınır; Kasa 1–3 farklı ölçek ve gözlem haritaları M_a; Kasa 4 bu haritaları uzlaştıran toplam kayıt/korunum seviyesidir. Kasa 4 **dördüncü kez eklenen enerji kaynağı değildir**.
+Öneri: T_s^(a) = P_a T_s; a=1,2,3 için uygun örtüşen/birlikte normalize edilmiş ölçek filtreleri Σ_a P_a=I ve genel olarak ∇μ(P_a T_s μν) = P_a ∇μT_s μν + [∇μ,P_a]T_s μν. Uzay-zamana bağlı filtrelerde komütatör terimleri zorunludur. Eğer ölçek filtreleri fiziksel açıklanabilir değişkenlere ayrılmazsa aynı enerji birden fazla kasa altında sayılabilir.
+Etkileşim kaynakları ∇μT_s μν = J_s ν ve toplam ∑_s J_s ν =0; Omnium nonminimal eğrilik kuplajındaki geometrik terimler birleşik difeomorfizm varyasyonuyla tutarlı ele alınmalıdır.
+
+## Bağımsız sınır testi: ölçek aktarımı ve genişleme
+Sabit bir başlangıç a_i=0.5 ve ρ_b,i=8×0.049; ρ_DM,i=8×0.266; ρ_DE,i=0.685, ρ_O,i=0 alınır. Bu sayılar deneysel UST sonucu değil örnek normalizasyonlardır.
+DM→Omnium için Q=ηHρ_DM, η=.02 seçildi.
+DM: dρ_DM/dln a +3ρ_DM=-ηρ_DM; çözüm ρ_DM(a)=ρ_DM,i (a/a_i)^(-3-η).
+Omnium basınçsız toz w_O=0 olursa dρ_O/dln a+3ρ_O=ηρ_DM, dolayısıyla ρ_O(a)= (a/a_i)^-3 [ρ_O,i+ρ_DM,i(1-(a/a_i)^-η)].
+a=1: ρ_DM=0.2623378994; ρ_O=0.0036621006; toplam DM+O=0.266. Dolayısıyla *aynı w=0*, bu aktarım H(z) farkını otomatik üretmiyor.
+Omnium w_O=-1 seçilirse dρ_O/dln a =ηρ_DM ve çözüm ρ_O(a)=ρ_O,i+ηρ_DM,i/(3+η)[1-(a/a_i)^(-3-η)].
+a=1: ρ_O=0.01235537815; ρ_DM=0.2623378994; ρ_b=0.049, ρ_DE=0.685; ρ_toplam=1.00869327754; referans 1'e göre H farkı √1.0086933-1≈0.4337%. Bu fark η=.02 ve başlangıç koşulu seçiminden gelir, UST gözlem tahmini değildir; sabit referans toplam H0'ı karşılaştırabilmek için kozmik arka plan parametreleri tutarlı tekrar uydurulmalıdır.
+
+## F4 metriğine ilişkin kaynak sürüm farkı
+Nb=0.63354534018, Ccb=0.36645465982; x=Nb*Ccb²=0.08507818140.
+Birinci mertebe F4=1+x=1.0850781814; √(1+2x)=1.0817376590; 0.6 s için fark 2.004313 ms. F4 ile tam lapse aynı nicelik değildir. Özellikle tüm parçacıkların fiziksel saatlerini F4 ile evrensel çarpmanın zorunluluğu kaynaklardan türemiyor.
+
+## Devam için sınama kriteri
+(1) Kaynak fazların operatörleri için tüm genel süperpozisyonlarda en az 2D kod uzayı sadakati; (2) çevreyle etkileşimde sonlu sıcaklık, ayrıntılı denge ve net kontrol işi; (3) sistem + rezervuarın enerji bütçesi; (4) 17 mod + dinamik gμν kovaryant geri etki; (5) Omnium/C sektörü için gerçek donanımla ölçülebilir kuplaj tanımı. Bu şartlar olmadan gürültü yok edilmesi, soğutma maliyeti kazanımı veya GR+QFT'nin kuantum donanımında yeni fiziksel etkisi iddia edilemez.
+
+## Bağımsız literatür
+- arXiv:2210.13406 engineered dissipation ve otonom hata düzeltme.
+- arXiv:2303.00760 Zeno gates dissipative cat qubits.
+- arXiv:quant-ph/0301032 decoherence-free subsystems.

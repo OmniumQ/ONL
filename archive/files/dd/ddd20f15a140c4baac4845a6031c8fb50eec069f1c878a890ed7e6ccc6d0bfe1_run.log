@@ -1,0 +1,109 @@
+{
+  "models": {
+    "Klasik": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 0,
+      "different_exact_events": 10080,
+      "median_batch_ms": 0.31569599923386704,
+      "relation_true_edges": 114
+    },
+    "ONL": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 8928,
+      "different_exact_events": 4608,
+      "median_batch_ms": 0.317869000355131,
+      "relation_true_edges": 40
+    },
+    "OMNL": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 8928,
+      "different_exact_events": 4608,
+      "median_batch_ms": 0.33756799894035794,
+      "relation_true_edges": 40
+    },
+    "OONL": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 10080,
+      "different_exact_events": 0,
+      "median_batch_ms": 0.3375979995325906,
+      "relation_true_edges": 28
+    },
+    "ONNL+": {
+      "cases": 12288,
+      "commutative": 12288,
+      "monotonic": 36864,
+      "different_scalar": 10080,
+      "different_exact_events": 0,
+      "median_batch_ms": 0.3411429988773307,
+      "relation_true_edges": 28
+    }
+  },
+  "bridges": {
+    "event_identity_roundtrip": 768,
+    "scalar_unique": 8,
+    "max_fiber": 15,
+    "min_trace_bits": 4,
+    "collision_pairs": 420
+  },
+  "feedback": {
+    "cases": 4096,
+    "fixed": 4096,
+    "max_steps": 2,
+    "nonempty": 3421,
+    "different_initial_consensus": 0,
+    "rule": "accumulation + context from cardinality; no loss permitted in this candidate"
+  },
+  "sensitivity": {
+    "Klasik": {
+      "scale": 0,
+      "origin": 0,
+      "resolution": 0
+    },
+    "ONL": {
+      "scale": 4608,
+      "origin": 3840,
+      "resolution": 0
+    },
+    "OMNL": {
+      "scale": 4608,
+      "origin": 0,
+      "resolution": 0
+    },
+    "OONL": {
+      "scale": 0,
+      "origin": 0,
+      "resolution": 0
+    },
+    "ONNL+": {
+      "scale": 0,
+      "origin": 0,
+      "resolution": 0
+    }
+  },
+  "axioms": {
+    "priority_differences": {
+      "Klasik": 3456,
+      "ONL": 3072,
+      "OMNL": 0,
+      "OONL": 0,
+      "ONNL+": 0
+    },
+    "boolean_checks": 8192,
+    "scalar_oracle_checks": 12288,
+    "source_event_count": 8,
+    "selectable_events": 6,
+    "latent_events_not_activated": 2,
+    "all_fields_preserved": true,
+    "scope": "candidate finite relational realization, not all 64 axioms proved"
+  },
+  "runtime_seconds": 0.7893297249993338
+}
+{'scalar': {'train_selected': 'Klasik', 'train_errors': 0, 'test_errors': 0, 'single_selected': 'Klasik', 'single_test_errors': 0, 'test_cases': 4096, 'oracle_best_test_errors': 0}, 'event': {'train_selected': 'ONNL+', 'train_errors': 0, 'test_errors': 0, 'single_selected': 'ONNL+', 'single_test_errors': 0, 'test_cases': 4096, 'oracle_best_test_errors': 0}, 'upper': {'train_selected': 'OMNL', 'train_errors': 3072, 'test_errors': 1536, 'single_selected': 'OMNL', 'single_test_errors': 1536, 'test_cases': 4096, 'oracle_best_test_errors': 1536}, 'angle': {'train_selected': 'ONNL+', 'train_errors': 3072, 'test_errors': 1536, 'single_selected': 'ONNL+', 'single_test_errors': 1536, 'test_cases': 4096, 'oracle_best_test_errors': 1536}, 'radial': {'train_selected': 'ONNL+', 'train_errors': 3072, 'test_errors': 1536, 'single_selected': 'ONNL+', 'single_test_errors': 1536, 'test_cases': 4096, 'oracle_best_test_errors': 1536}, 'all_endpoints': {'train_selected': 'Klasik', 'train_errors': 6132, 'test_errors': 3066, 'single_selected': 'Klasik', 'single_test_errors': 3066, 'test_cases': 4096, 'oracle_best_test_errors': 3066}}

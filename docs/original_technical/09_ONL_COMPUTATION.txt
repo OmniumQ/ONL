@@ -1,0 +1,17 @@
+Niyazi Öcal | Bağımsız araştırmacı | 17 Aralık 2026
+https://github.com/OmniumQ
+Arşiv temelli araştırma açıklaması; bağımsız doğrulama veya tamamlanmış teori iddiası değildir.
+
+ONL — HESAPLAMA YÖNTEMİ VE ÖRNEKLER
+
+Mevcut testlerde klasik cebir, küme teorisi, ilişkisel matematik, NumPy ve SymPy gibi yerleşik araçlar kullanılmıştır. Bu altyapı geçici gerçekleştirimdir; yeni bir cebirin tamamlandığı anlamına gelmez.
+
+Örnek 1 (SET R01): A={(0,−)}, B={(0,+)}, p(0,−)=p(0,+)=0. A∩B=∅ fakat p(A)∩p(B)={0}. Kaynak durumları korunursa ayrım görünür kalır. Bu örnek klasik etiketli kümelerle de gerçekleştirilebilir; özgünlük veya hızlanma kanıtı değildir.
+
+Örnek 2 (LOGIC R02): iki kanıt kümesi üzerinde AND, OR, NOT ve residüel gerektirme 04 belgesinde tanımlıdır. Sabit bağlamda klasik küme işlemleriyle gerçekleştirilebilir. Geometrik taşıma ve mantık ayrı katmanlardır.
+
+Tarihsel aritmetik adayı MT v0.1: a⊗χb=(a+χ)(b+χ)−χ; a⊘χb=(a+χ)/(b+χ)−χ, b+χ≠0. Arşiv örneğinde 2⊗χ2 için χ=−1,0,1,2,3 değerleri sırasıyla 2,4,8,14,22. Bu bir koordinat/işlem dönüşümü örneğidir; genel ONL cebiri veya klasik sıfıra bölmenin çözümü değildir. Deney 20'nin yeni kurucu yasası olarak aktarılmamıştır.
+
+Test sayıları yeni teoremler değildir. Hesaplamalar, seçilmiş uygulamaların tutarlılığı, hata davranışı ve sınırlarını incelemek için yapılmıştır. Aynı veride iki uygulamanın uyumu bağımsız bilimsel doğrulama sayılmaz. Gerçek üstünlük iddiası için eşdeğer klasik yöntem, aynı doğruluk, toplam zaman, bellek, veri hazırlama ve enerji maliyeti ile kıyas gerekir.
+
+Kaynak: SET R01, LOGIC R02 raporları; SOHBET_DEVIR_KAYDI_20261215.md §3. Yeni kod veya deney çalıştırılmadı.

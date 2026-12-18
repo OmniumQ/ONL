@@ -1,0 +1,82 @@
+method,case,error,bound,passed
+"fixed/dynamic/multiple reference, affine transport",2,6.707437923744493e-16,1e-12,True
+differential linear operator / change of frame,2,3.3766115072321297e-16,1e-12,True
+nonorthogonal coordinate chart,2,0.0,1e-12,True
+"arbitrary/fast angle, norm",2:0.01,0.0,1e-12,True
+"arbitrary/fast angle, norm",2:0.33,0.0,1e-12,True
+"arbitrary/fast angle, norm",2:1.2,1.1102230246251565e-16,1e-12,True
+"arbitrary/fast angle, norm",2:2.7,1.1102230246251565e-16,1e-12,True
+"arbitrary/fast angle, norm",2:1000.0,1.1102230246251565e-16,1e-12,True
+"arbitrary/fast angle, norm",2:1000000000000.0,1.1102230246251565e-16,1e-12,True
+orthogonal projection / error identity,2,0.0,1e-12,True
+integral / moving origin,2,5.551115123125783e-17,1e-12,True
+"fixed/dynamic/multiple reference, affine transport",3,1.751641271108875e-16,1e-12,True
+differential linear operator / change of frame,3,1.5796464744355657e-16,1e-12,True
+nonorthogonal coordinate chart,3,1.1123893155135927e-16,1e-12,True
+"arbitrary/fast angle, norm",3:0.01,0.0,1e-12,True
+"arbitrary/fast angle, norm",3:0.33,0.0,1e-12,True
+"arbitrary/fast angle, norm",3:1.2,0.0,1e-12,True
+"arbitrary/fast angle, norm",3:2.7,0.0,1e-12,True
+"arbitrary/fast angle, norm",3:1000.0,1.1102230246251565e-16,1e-12,True
+"arbitrary/fast angle, norm",3:1000000000000.0,1.1102230246251565e-16,1e-12,True
+orthogonal projection / error identity,3,1.1102230246251565e-16,1e-12,True
+integral / moving origin,3,5.551115123125783e-17,1e-12,True
+"fixed/dynamic/multiple reference, affine transport",4,1.4951988093376423e-15,1e-12,True
+differential linear operator / change of frame,4,1.0418512929668255e-15,1e-12,True
+nonorthogonal coordinate chart,4,1.2412670766236366e-16,1e-12,True
+"arbitrary/fast angle, norm",4:0.01,0.0,1e-12,True
+"arbitrary/fast angle, norm",4:0.33,0.0,1e-12,True
+"arbitrary/fast angle, norm",4:1.2,0.0,1e-12,True
+"arbitrary/fast angle, norm",4:2.7,0.0,1e-12,True
+"arbitrary/fast angle, norm",4:1000.0,0.0,1e-12,True
+"arbitrary/fast angle, norm",4:1000000000000.0,1.1102230246251565e-16,1e-12,True
+orthogonal projection / error identity,4,2.220446049250313e-16,1e-12,True
+integral / moving origin,4,5.551115123125783e-17,1e-12,True
+"fixed/dynamic/multiple reference, affine transport",5,1.414938982938537e-15,1e-12,True
+differential linear operator / change of frame,5,3.938089749761706e-16,1e-12,True
+nonorthogonal coordinate chart,5,6.798699777552591e-17,1e-12,True
+"arbitrary/fast angle, norm",5:0.01,1.1102230246251565e-16,1e-12,True
+"arbitrary/fast angle, norm",5:0.33,1.1102230246251565e-16,1e-12,True
+"arbitrary/fast angle, norm",5:1.2,1.1102230246251565e-16,1e-12,True
+"arbitrary/fast angle, norm",5:2.7,0.0,1e-12,True
+"arbitrary/fast angle, norm",5:1000.0,0.0,1e-12,True
+"arbitrary/fast angle, norm",5:1000000000000.0,1.1102230246251565e-16,1e-12,True
+orthogonal projection / error identity,5,1.1102230246251565e-16,1e-12,True
+integral / moving origin,5,5.551115123125783e-17,1e-12,True
+"fixed/dynamic/multiple reference, affine transport",16,3.1508340307456235e-15,1e-12,True
+differential linear operator / change of frame,16,5.024877407534176e-16,1e-12,True
+nonorthogonal coordinate chart,16,1.775148559480786e-16,1e-12,True
+"arbitrary/fast angle, norm",16:0.01,0.0,1e-12,True
+"arbitrary/fast angle, norm",16:0.33,0.0,1e-12,True
+"arbitrary/fast angle, norm",16:1.2,0.0,1e-12,True
+"arbitrary/fast angle, norm",16:2.7,0.0,1e-12,True
+"arbitrary/fast angle, norm",16:1000.0,5.551115123125783e-17,1e-12,True
+"arbitrary/fast angle, norm",16:1000000000000.0,5.551115123125783e-17,1e-12,True
+orthogonal projection / error identity,16,4.440892098500626e-16,1e-12,True
+integral / moving origin,16,5.551115123125783e-17,1e-12,True
+"fixed/dynamic/multiple reference, affine transport",64,9.239933678944925e-15,1e-12,True
+differential linear operator / change of frame,64,6.921821896311036e-16,1e-12,True
+nonorthogonal coordinate chart,64,2.3085414697548667e-16,1e-12,True
+"arbitrary/fast angle, norm",64:0.01,0.0,1e-12,True
+"arbitrary/fast angle, norm",64:0.33,0.0,1e-12,True
+"arbitrary/fast angle, norm",64:1.2,0.0,1e-12,True
+"arbitrary/fast angle, norm",64:2.7,0.0,1e-12,True
+"arbitrary/fast angle, norm",64:1000.0,0.0,1e-12,True
+"arbitrary/fast angle, norm",64:1000000000000.0,0.0,1e-12,True
+orthogonal projection / error identity,64,0.0,1e-12,True
+integral / moving origin,64,5.551115123125783e-17,1e-12,True
+infinite l2 tail / adaptive dimension,0.2:9,5.120000000000002e-07,1e-06,True
+infinite l2 tail / adaptive dimension,0.2:13,8.192000000000005e-10,1e-09,True
+infinite l2 tail / adaptive dimension,0.2:18,2.6214400000000027e-13,1e-12,True
+infinite l2 tail / adaptive dimension,0.5:20,9.5367431640625e-07,1e-06,True
+infinite l2 tail / adaptive dimension,0.5:30,9.313225746154785e-10,1e-09,True
+infinite l2 tail / adaptive dimension,0.5:40,9.094947017729282e-13,1e-12,True
+infinite l2 tail / adaptive dimension,0.8:62,9.807971461541723e-07,1e-06,True
+infinite l2 tail / adaptive dimension,0.8:93,9.713344461128696e-10,1e-09,True
+infinite l2 tail / adaptive dimension,0.8:124,9.619630419041687e-13,1e-12,True
+infinite l2 tail / adaptive dimension,0.95:270,9.668818947912806e-07,1e-06,True
+infinite l2 tail / adaptive dimension,0.95:405,9.507364444573428e-10,1e-09,True
+infinite l2 tail / adaptive dimension,0.95:539,9.840637878686076e-13,1e-12,True
+infinite l2 tail / adaptive dimension,0.99:1375,9.963056005479228e-07,1e-06,True
+infinite l2 tail / adaptive dimension,0.99:2062,9.99473445704817e-10,1e-09,True
+infinite l2 tail / adaptive dimension,0.99:2750,9.926248496831571e-13,1e-12,True

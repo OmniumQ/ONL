@@ -1,0 +1,61 @@
+# UST–ONL–17, asal/Weil örüntüsü ve GR+QFT bir-döngü denetimi
+
+27 Kasım 2026. Statü: koşullu matematiksel model ve doğrulanan sayısal hesap; GR+QFT fiziksel birleşmesi veya RH ispatı değildir.
+
+## Kaynaklar ve yerleşik ayrımlar
+
+- `UST_Core_Mathematics_tex.pdf` Bölüm 2–3, 7–8: ONL = R- ∪{-0}∪{Ω0}∪{+0}∪ R+, üçlü Q–Ω–C Hamiltonyeni.
+- `UST_MASTER17_BUTUN_MODELLER_BIRLESIK_KURULUS_2026-11-24.md`: 17 çember, halka sıfır modu, kovaryant test eylemi, 2 vites ve durum bağımlı fazların ayrımı.
+- `UST_MASTER17_0_ELEMENT_HERYERDE_GRQFT_LORENTZ_UNITERLIK_2026-11-24.md`: 17 alanın her uzay-zaman noktasına atanması ve Omnium alanının o^T X olması.
+- `UST_P0_P1_DOKTORA_DUZEYI_BAGIMSIZ_DENETIM_2026-11-24.md`: 1/17 katsayısı standart Seeley–DeWitt katsayısı değildir; yüksek türevli propagatör 4B'de hâlâ logaritmik ıraksar.
+- `UST_WEIL_ONL17_MATEMATIKSEL_DENETIM.md`: von Mangoldt ağırlıkları, Weil tipi form; sabit sonlu log-harmonikler RH iptal sınırı sağlamaz.
+
+ONT: Ω0 ontolojik 0. Element, |O> ∈ C^17 uniform iç vektör, Φ_O(x)=o^T X(x) etkin yerel skaler, bunlar özdeş nesneler değildir.
+
+## 1. Spektral iç yapı
+
+S_17 döngü kaydırması, L_17=2I-S-S†. Sıfır mod o=(1,..,1)/sqrt17. Özdeğerler 4sin²(pi k/17). rank L=16, Tr L=34, Tr L²=102.
+
+N_b=(3−sqrt3)/2−α/17 = 0.6335453401820732, b=1−N_b=0.3664546598179268, T_Om=exp(-2π N_b b)=0.2325291346755397, κ_v=vπN_b (v=1,2).
+
+q_δ(j)=sqrt(2/17)cos(2πj/17−δ), c_δ(j)=sqrt(2/17)cos(4πj/17−2δ). Hermisyen W(δ)=b(|q><o|+h.c.)+N_b(|c><o|+h.c.). K_v(δ)=(N_b/T_Om)L_17+κ_v W(δ). İki yönlülük W=W† tarafından sağlanır.
+
+δ(t)=0 veya 0.6 sin(κ_v t)+0.25 sin(2κ_v t) veya 0.6 sin(κ_v t)+0.25 sin(φ κ_v t), φ=(1+sqrt5)/2. Bu faz kuralı kaynak postulatından çıkmamış test seçimidir. t=0.37 anında örnekleri karşılaştırıldı.
+
+Fourier sin/cos ikililerinde yapılan üniter dönüşüm R_δ, L_17 ile komütatiftir; R_δ o=o; R_δ q_0=q_δ, R_δ c_0=c_δ. Dolayısıyla K_v(δ)=R_δ K_v(0)R_δ†, sabit δ için tüm spektral izler δ-bağımsızdır. Zaman/uzay bağımlı δ için R(x)†∇R(x) bağıntısı ve fazın gerçek alan dinamiği gerekir; yalnız fazın sabit kesitte spektrumu değiştirmesi gerekmez.
+
+## 2. 4B kuantum alan operatörü, bir-döngü ve eğrilik
+
+4B Öklidyen (Wick-döndürülmüş) *seçilmiş* 17 reel skaler test modeli:
+
+S_E=∫ sqrt(g)[−(Mbar_P²/2)R+Λ+ (1/2)g^{μν}∂_μX^T∂_νX+(1/2)X^T M_v²X+(ξ/2)R X^T P_O X+V_NL(X)+ ...].
+
+Kütle matrisi M_v²=m_0²I+μ² K_v(δ)², hesapta m_0²=μ²=1 seçilmiştir (boyutsuz). Pozitiftir. D_v=−∇²I+M_v²+ξR P_O. Etkin eylem Γ_1=(1/2)Tr log D_v. Eğri uzay Einstein denklemi kaynak  Γ metrik varyasyonuyla kurulur; tam bir kuantum kütleçekimi teorisi değildir.
+
+Sabit R, sabit M² ve bağlantısı sıfır olan 4B yerel ısı izi:
+
+Tr e^{−tD_v} ∼ (4πt)^−2∫ sqrt(g) {17+t[(17/6−ξ)R−Tr M_v²]+O(t²)}.
+
+Alternatif ξR I_17 seçilirse R katsayısı 17(1/6−ξ)=1/6 (ξ=8/51), kaynak yalnız Omnium kuplajı ξR P_O için ise (17/6−ξ)=2.676470588. Bu iki fiziksel model eşdeğer değildir; yanlışlıkla 1/17 Seeley katsayısı denemez.
+
+Çarpım özdeşliği: Tr K_v²=(N_b/T_Om)² Tr L² + 2κ_v² (N_b²+b²). Tr L²=102. Δ_v=Tr M_v²; v1=778.42700338328; v2=791.1591807821052. Fark 12.7321773988252. Altın oran/tam harmonik/faz kapalı aynı v için aynı spektral izleri verir (hesap özdeğer farkı <1.1×10^-14).
+
+Düz 4B Öklidyen hacim yoğunluğu için K_v seçimi altında ısıl iz çarpanı f_v(t)=Tr_17 exp(−tM_v²). t=.1: v1=4.768092122366, v2=4.154948391513; azalma ~12.86%. Bu bir **referans modele ait iç ısı izi**dir, deneysel sıcaklık, ısınma veya UV sonluluk kanıtı değildir.
+
+MS-bar tipinde 1-döngü sabit-alan potansiyeli (düz ve 17 reel skaler, μ_R²=1, boyutsuz): V_1=(64π²)^−1 Σ_i m_i⁴(log(m_i²/μ_R²)−3/2). v1=323.978894615214, v2=324.345126128838, fark 0.366231513624. Şemaya, ölçeğe, karşıterimlere ve sabit dış koşullara bağlıdır; ölçülebilir mutlak kozmolojik sabit değildir.
+
+Kısa t limitinde e^{−tM²}→I, Tr→17; 4B integrand (4πt)^−2 × 17. Vakum enerji integrali t→0 yakınında ıraksar. 17 sonlu iç boyut fiziksel UV tamamlanma sağlamaz. Kaynak Lee-Wick örneği ∫d⁴p [(p²)⁻¹−(p²+M_O²)⁻¹]∝logΛ ile ıraksar.
+
+## 3. Asal/Weil operatörünü QFT ısı izine doğrudan bağlama denetimi
+
+A_arit |p,k>=k log(p)|p,k>, W_arit |p,k>=log(p)|p,k>. Tr W_arit e^{−sA_arit}=−ζ'(s)/ζ(s) ancak Re s>1 için. A_arit'i fiziksel pozitif 4B dalga operatörüne doğrudan tensorize edersek, kısa proper-time t→0 için aritmetik iz diverjan (Tr exp(−tA_arit)=Σ_{p,k}p^{−tk} sadece t>1 için sonludur). Bu tek başına UV düzenleme değildir, çekirdek fiziksel operatörü de ilk ilkelerden türetilmiş değildir.
+
+Riemann-Weil formu, kutup + asal kuvvet + Gamma terimlerini birlikte içerir; UST 17-üniter sabit dönüşümünden yeni pozitiflik çıkmaz, daha önceki `UST_WEIL_ONL17_MATEMATIKSEL_DENETIM.md` raporundaki engel geçerlidir. Asal sayıların 'log p' ölçekleri ile yerel alan dalga sayısı p_μ fizikte farklı nesnelerdir; özdeşleştirme yeni eylem/ölçü gerektirir.
+
+## 4. Sonuç ve ispat durumu
+
+1. Matematiksel olarak gösterilenler: 16+1 halka sıfır modu, Hermisyen çift yönlü köprü, viteslere bağlı iç spektral moment farkı, fazdaki isospektrallik, 4B ısı çekirdeğinin 17 ile başlayan UV katsayısı.
+2. Koşullu model: 17 skaler + eğri metrik kovaryant eylem, pozitif kütle matrisi, bir-döngü ısı izi ve renormalize potansiyel örneği.
+3. Eksikler: Standart Model ayar/fermiyon içeriği ve kuantum kütleçekim BRST/ADM anomali kapanışı; dinamik metriğin tüm döngüleri; nonlineer kuantum öz-enerjiler; nedensellik; sistemden bağımsız RH-düzeyi asal iptal tahmini; 17/Omnium'un benzersiz fiziksel kaynağı; ölçek ve renormalizasyon.
+
+Bu rapor ciddi hesaplanan örüntülerin kapsamını tanımlar; GR+QFT'nin tamamlanmış birleşimi, RH ispatı ve deneysel veri iddiası değildir.

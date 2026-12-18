@@ -1,0 +1,23 @@
+0
+10
+20
+30
+40
+50
+60
+70
+original baseline 64 64 {'nodes': 1914, 'branches': 925, 'affine_merges': 0, 'splits': 0, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 1850, 'seconds': 0.30846972999825084}
+original structural 64 64 {'nodes': 394, 'branches': 165, 'affine_merges': 456, 'splits': 0, 'wfa_calls': 6, 'transitions': 1028, 'cofactors': 330, 'seconds': 0.15962813799706055}
+original onl 64 64 {'nodes': 618, 'branches': 277, 'affine_merges': 501, 'splits': 0, 'wfa_calls': 11, 'transitions': 1322, 'cofactors': 3038, 'seconds': 0.39573819199722493}
+original structural_cached 64 64 {'nodes': 394, 'branches': 165, 'affine_merges': 456, 'splits': 0, 'wfa_calls': 6, 'transitions': 1028, 'cofactors': 330, 'seconds': 0.17881566100550117}
+original onl_cached 64 64 {'nodes': 618, 'branches': 277, 'affine_merges': 501, 'splits': 0, 'wfa_calls': 11, 'transitions': 1322, 'cofactors': 3038, 'seconds': 0.3653628340034629}
+extra baseline 12 6 {'nodes': 2270, 'branches': 1182, 'affine_merges': 0, 'splits': 0, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 2364, 'seconds': 3.39559509499486}
+extra structural 12 12 {'nodes': 552, 'branches': 240, 'affine_merges': 480, 'splits': 8, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 480, 'seconds': 0.06628947699755372}
+extra onl 12 12 {'nodes': 672, 'branches': 300, 'affine_merges': 498, 'splits': 8, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 3600, 'seconds': 0.16929275399888866}
+extra structural_cached 12 12 {'nodes': 136, 'branches': 32, 'affine_merges': 480, 'splits': 8, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 64, 'seconds': 0.03132173800076998}
+extra onl_cached 12 12 {'nodes': 152, 'branches': 40, 'affine_merges': 486, 'splits': 8, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 480, 'seconds': 0.04738315100075852}
+all baseline 76 70 {'nodes': 4184, 'branches': 2107, 'affine_merges': 0, 'splits': 0, 'wfa_calls': 0, 'transitions': 0, 'cofactors': 4214, 'seconds': 3.704064824993111}
+all structural 76 76 {'nodes': 946, 'branches': 405, 'affine_merges': 936, 'splits': 8, 'wfa_calls': 6, 'transitions': 1028, 'cofactors': 810, 'seconds': 0.22591761499461427}
+all onl 76 76 {'nodes': 1290, 'branches': 577, 'affine_merges': 999, 'splits': 8, 'wfa_calls': 11, 'transitions': 1322, 'cofactors': 6638, 'seconds': 0.5650309459961136}
+all structural_cached 76 76 {'nodes': 530, 'branches': 197, 'affine_merges': 936, 'splits': 8, 'wfa_calls': 6, 'transitions': 1028, 'cofactors': 394, 'seconds': 0.21013739900627115}
+all onl_cached 76 76 {'nodes': 770, 'branches': 317, 'affine_merges': 987, 'splits': 8, 'wfa_calls': 11, 'transitions': 1322, 'cofactors': 3518, 'seconds': 0.41274598500422144}

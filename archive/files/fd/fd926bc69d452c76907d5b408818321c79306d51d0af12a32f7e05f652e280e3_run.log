@@ -1,0 +1,138 @@
+{
+  "seed": 20261209,
+  "r01_code_sha256": "6fc10e1f4f0b43f202cd9ede7c430c8c7da2bbd9fd9fc0991a3afa5cd31cc878",
+  "tests": {
+    "arithmetic": {
+      "N": 32768,
+      "classical_transported_ms": 0.14092699984757928,
+      "models": {
+        "orbit": {
+          "projection_max_by_op": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "matrix_check": 2.220446049250313e-16,
+          "ms": 0.19911300023522926,
+          "output_bytes": 2097152
+        },
+        "directed_dual": {
+          "projection_max_by_op": [
+            0.0,
+            0.0,
+            0.0,
+            2.220446049250313e-16
+          ],
+          "matrix_check": 4.440892098500626e-16,
+          "ms": 1.4761459997316706,
+          "output_bytes": 4194304
+        },
+        "directed_split": {
+          "projection_max_by_op": [
+            0.0,
+            0.0,
+            0.4816992581536912,
+            0.010103860024004319
+          ],
+          "matrix_check": 1.7763568394002505e-15,
+          "ms": 1.7010059991662274,
+          "output_bytes": 4194304
+        },
+        "directed_complex": {
+          "projection_max_by_op": [
+            0.0,
+            0.0,
+            0.4816992581536912,
+            0.008875212504223517
+          ],
+          "matrix_check": 1.7763568394002505e-15,
+          "ms": 1.8005530000664294,
+          "output_bytes": 4194304
+        },
+        "directed_pauli": {
+          "projection_max_by_op": [
+            0.0,
+            0.0,
+            0.48340460793638407,
+            0.06779036619829959
+          ],
+          "matrix_check": 3.553147333202946e-15,
+          "ms": 7.445586999892839,
+          "output_bytes": 8388608
+        }
+      }
+    },
+    "derivative": {
+      "N": 16384,
+      "fd_error": 4.1679903972635657e-10,
+      "root_dual_error": 1.7763568394002505e-15,
+      "root_value_error": 1.7763568394002505e-15,
+      "analytic_ms": 0.39354799991997425,
+      "fd_ms": 0.47137199999269797,
+      "dual_ms": 0.6112269993536756
+    },
+    "newton": {
+      "N": 1024,
+      "analytic": {
+        "error": 4.1522341120980855e-14,
+        "residual": 9.969802761133906e-14,
+        "mean_steps": 5.9853515625,
+        "max_steps": 8
+      },
+      "fd": {
+        "error": 4.163336342344337e-14,
+        "residual": 9.992007221626409e-14,
+        "mean_steps": 5.9853515625,
+        "max_steps": 8
+      },
+      "dual": {
+        "error": 4.1522341120980855e-14,
+        "residual": 9.969802761133906e-14,
+        "mean_steps": 5.9853515625,
+        "max_steps": 8
+      }
+    },
+    "integral": {
+      "N": 1024,
+      "nodes": 24,
+      "fd_error": 1.459599108244447e-11,
+      "root_error": 3.2751579226442118e-15,
+      "analytic_integrand_error": 3.2751579226442118e-15,
+      "matched_difference": 0.0
+    },
+    "ode": {
+      "N": 1024,
+      "steps": 128,
+      "root_state_error": 3.829890640738576e-10,
+      "root_sensitivity_error": 2.6215812160002017e-10,
+      "fd_sensitivity_error": 2.6695699817391727e-10,
+      "matched_difference": 2.220446049250313e-16
+    },
+    "linear": {
+      "N": 2048,
+      "root_derivative_residual": 1.5265566588595902e-16,
+      "fd_derivative_residual": 1.0908682984700491e-10,
+      "root_value_residual": 1.1102230246251565e-15,
+      "matched_classical_implicit_difference": 0.0,
+      "note": "Identical formula, not an independent algorithm."
+    },
+    "stability": {
+      "N": 4096,
+      "threshold": 0.001,
+      "direct_max_relative": 1.0,
+      "root_max_relative": 2.937377426340549e-13,
+      "direct_zero_count": 1029,
+      "root_zero_count": 0,
+      "matched_difference": 0.0,
+      "note": "Stable identity used as floating reference, not independent high precision."
+    },
+    "zero": {
+      "N": 1024,
+      "nonzero_trace_zero_inverse_error": 3.3364853337988153e-16,
+      "division_residual": 6.698317306929679e-16,
+      "ordinary_zero_invertible": false,
+      "note": "ROOT-B and standard Pauli control same operator; no true-zero inverse."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "records": 200,
+  "numeric_scalar_matches": 161,
+  "symbolic_or_other_matches": 39,
+  "unmatched": [],
+  "numeric_rtol": 1e-05,
+  "numeric_atol": 1e-08,
+  "note": "Formula checks only; some rows are identity evaluations or limiting approximations, not independent validation."
+}

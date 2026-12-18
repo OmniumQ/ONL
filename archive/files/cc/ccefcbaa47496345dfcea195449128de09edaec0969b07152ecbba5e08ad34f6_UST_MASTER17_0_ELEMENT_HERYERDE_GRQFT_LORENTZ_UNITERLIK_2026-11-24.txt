@@ -1,0 +1,101 @@
+# UST-MASTER-17 — 0. Element'in evrensel sıfır-mod temsili, Lorentzian geometri ve üniterlik
+
+**24 Kasım 2026.** **Kapsam:** UST'nin önceki 17, ONL, Q–C, Kasa 1, Kasa 4, dört faz ve kovaryant eylem verilerinden bir **açık matematiksel gerçekleştirim** oluşturmak. İlk ilkelerden tam kuantum kütleçekimi ispatı iddiası yoktur. Önceki üç fermiyon nesli/girişim hipotezi bu çalışmaya dahil değildir.
+
+## 1. Temel nicelikler
+
+`a=(3−√3)/2−α/17=0.6335453401820732`, `b=1−a=0.3664546598179268`, `T=exp(−2πab)=0.2325291346755397`, `κ1=πa=1.9903413864320476`, `ℓ_O=ℓ_P/a`, `τ1=t_P/T≈2.31852537856071e−43 s`. `ξ=8/51` önceden önerilmiş, bağımsız türetimi henüz yapılmamış konformal sapma katsayısıdır. **Önemli:** `Mbar_P²=(8πG)⁻¹` indirgenmiş Planck kütlesi; `E_P=(ℏc⁵/G)^{1/2}` normal Planck enerjisidir. İkisini karıştırmamak gerekir.
+
+## 2. 17'li çemberin her düğümüne yayılan tekil Omnium
+
+`L17=2I−S−S†`; `|O>=17^{-1/2}Σ_j|j>`; `L17|O>=0` ve `S|O>=|O>`. 17'li halka bağlı olduğundan sıfır özdeğer tek kattır. Dolayısıyla **tam spektral ayrışım** `C^17=im(L17)⊕ker(L17) ≅ C^16⊕C^1`. `P_O=|O><O|`; `[L17,P_O]=0`. Bu, önceki *tek fiziksel grid düğümü = Omnium* temsilinden farklıdır; önceki tek-düğüm modelinin dokuz erişilebilir modu bu yeni temsile ait değildir. 0. Element'in *iç* grid boyunca eşit yayılımını modelleyen doğal bir seçenektir, bütün kozmik uzay-zamanda kendiliğinden varlık kanıtı değil.
+
+17 tek-parçacık durumunun azami karışık entropisi `Smax=k_B ln17`, bilgi kapasitesi `log2(17)=4.08746284` bit. Sonsuz bölgeli bir alan teorisinin toplam Hilbert/Fock uzayı sonsuz boyutlu olabilir; ancak sonlu enerji ve hacim için bilgi ve enerji sınırsız kabul edilemez.
+
+## 3. Mevcut Q–O–C bağlantısının tam 17'li gömülmesi
+
+Seçilmiş eşlenik iki ortonormal reel Fourier mod:
+
+`q_j=√(2/17) cos(2πj/17)` ve `c_j=√(2/17) cos(4πj/17)`, `o_j=1/√17`.
+
+`W=b(|q><o|+|o><q|)+a(|c><o|+|o><c|)`. Bütün katsayılar UST'den; q/c mod seçimi **model tercihidir**, zorunlu teorem değil. Birleşik 17x17 Hermit Hamiltonyen:
+
+`A=τ1 H17/ℏ=(a/T)L17+κ1 W`. İlk katsayı `(a/T)=cτ1/ℓ_O=2.7245847754`, mevcut Kasa1 ve grid ölçeklerinin oranından çıkar. `B=[q,o,c]` için `A B = B A3` tam; `A3=B†AB`:
+
+```
+[[0.367970271, 0.729369876, 0],
+ [0.729369876, 0,           1.260971512],
+ [0,           1.260971512, 1.422184663]]
+```
+
+Sayısal ||A B−B A3|| ≈5.36e−15. Hermitiklik tam olduğundan `U17(u)=exp(−iu A)` üniter; sayısal ||U†U−I|| ≤5.06e−15 (`u<=1`). `u=1` ve başlangıç `q` için `(P_Q,P_O,P_C)=(0.60929397,0.25651410,0.13419193)`.
+
+Bu model, seçilmiş iki Fourier modu ve evrensel sıfır modu için *kayıpsız* 3D gömme oluşturur. Salt `L17` içinde Q–Omnium geçişi **yoktur**; geçiş `W` etkileşiminden doğar. `W` halkanın tam `Z17` kaydırma simetrisini korumaz; eğer tam 17'li iç simetri tüm Hamiltonyen için korunacaksa bir-parçacık off-diagonal sıfır-mod kuplajı olanaksızdır. Böyle durumda mevcut daha önce tanımlanmış çok-alanlı portal etkileşimleri değerlendirilmelidir.
+
+## 4. Aynı 17D operatörün stabil kuadratik alan kuramı
+
+`λ_* = min spec(A) ≈ −1.02932274855905` bir hesaplanan özdeğerdir, ek parametre değildir. `A_+=A−λ_* I` pozitif yarı-tanımlı. Doğal birimlerde (`ℏ=c=1`):
+
+`M17²= A_+²/τ1²`, böylece `M17²≥0` ve `sqrt(M17²)=A_+/τ1`.
+
+`H_1p(p=0)=ℏ sqrt(M17²)=H17−(ℏλ_*/τ1)I`; evrimler ortak bir faz kadar farklıdır. Yalnızca **homojen, bir-parçacık normal-mod sektöründe** tam eşleme; bütün eğri uzay amplitüdlerini özdeşleştirmez. Pozitif kütle matrisi seçimi, daha önce belirlenmemiş kolektif alan kütle-karışım matrisine verilen **somut bir gerçekleştirim**dir.
+
+## 5. 0. Element'in bütün fiziksel noktalardaki temsil edilmesi
+
+Her `x∈M_4` noktasında 17 alan bileşeni `X_j(x)` tanımlansın. `Φ_O(x)=o^T X(x)=17^{-1/2} Σ_j X_j(x)` gridden bağımsız, halka simetrisi altında singlet skaler alan. Bu tanım Omnium'un bütün fiziksel noktalarda bir **yerel alan serbestlik derecesi** olmasını modeller. `Φ_O(x)`'in değeri her yerde sabit/eşit olma zorunluluğu yoktur. Bir kuantum durumda `<Φ_O(x)>` sıfır bile olabilir; var olan operatör ile alanın kondanse olması farklıdır.
+
+## 6. Mevcut kovaryant eylem altında Lorentzian geri etkileşim
+
+`F(Φ_O)=Mbar_P²−ξΦ_O²`, `ξ=8/51` UST'nin önceden seçilmiş katsayı adayı. Yalnız iki türevli sektörde:
+
+```
+S=∫d⁴x√−g{ ½F(Φ_O) R − Mbar_P²Λ
+                  −½g^{μν}∂_μX^T∂_νX −½X^T M17² X
+                  +L_SM+L_previous_phases }.
+```
+
+Bu eylem, `g` ve `X` **bağımsız alan değişkenleriyken** genel kovaryanttır. `ξRΦ²` pozitif 17D kütle matrisiyle aynı mikroskobik terimden kanıtlanmış olarak çıkmıyor; önceden seçilmiş kuplajla birlikte kullanılıyor.
+
+Alan denklemi:
+`□X−M17²X−ξR Φ_O o=0` (işaret konvansiyonu: `□=g^{μν}∇_μ∇_ν` ve eylem `−½ ξR Φ_O²`). Homojen FLRW'de:
+`X¨+3H X˙+M17²X+ξ R Φ_O o=0`, `R=6(H˙+2H²)`.
+
+Einstein denklemi:
+`F G_{μν}=T^{X,kin+pot}_{μν}+T^SM_{μν} +∇_μ∇_ν F−g_{μν}□F−Mbar_P²Λ g_{μν}`.
+
+Düz FLRW'de:
+`3F H²=½|X˙|²+½X^T M17²X+ρ_SM+Mbar_P²Λ−3H F˙`.
+
+Bunlar aynı mevcut katsayılarla **mikro alan → dinamik Lorentzian metrik → karşılıklı geri etkileşim** denklemleridir. Enerji-momentumun kovaryant korunumu Bianchi özdeşliği ve alan denklemleriyle uyumludur. İlgili katsayıların tek temel operatörden zorunlu türetimi henüz yoktur.
+
+## 7. Graviton iki-türevli üniterlik alt-testi
+
+`Φ_0=Mbar_P √a` için `F(Φ0)/Mbar_P²=1−ξa=0.900620338795>0`. FLRW üzerinde tensör kuadratik eylemi:
+
+`S_TT^(2)=(1/8)∫dt d³x a³F(Φ_O){(h˙_ij^TT)²−a^(−2)(∂_k h_ij^TT)²}`.
+
+Bu düzeyde spin-2 kinetik terimi pozitif ve `c_T=c`. Einstein çerçevesinde 17 skaler kinetik matris
+
+`G^E_AB=(Mbar_P²/F)δ_AB+(3Mbar_P²/(2F²))(∂_A F)(∂_B F)`
+
+`F>0` ise pozitif tanımlıdır. Omnium yönü için boyutsuz kinetik katsayı, mevcut vakum genliğiyle `1.2256605941>0`. Bu, seçilen **iki-türevli** alan sektöründe negatif normlu yerel kinetik mod bulunmadığına ilişkin dar bir matematiksel sonuçtur; yüksek türevli Lee–Wick sektörü, tüm döngüler, fiziksel gravitasyonel durumlar ve tam optik teorem için bir ispat değildir.
+
+## 8. ADM kısıtları ve tam kuantum kütleçekimin statüsü
+
+Lorentzian metrik `ds²=−N²dt²+h_ij(dx^i+N^i dt)(dx^j+N^j dt)`; kanonik toplam Hamiltonyen `H_ADM=∫d³x(N H_⊥+N^i H_i)+H_boundary`. Sabit-`F` indirgenmesinde kütleçekim kısmı `H_⊥^grav=2/(F√h)(π_ijπ^ij−π²/2)−F√h R^(3)/2 +Mbar_P²Λ√h`; 17 skaler kısmı `H_⊥^X=Π_X²/(2√h)+√h h^{ij}∂_iX^T∂_jX/2+√h X^T M17²X/2`. `F(Φ)` değişken olduğunda graviton/skaler kanonik momentumlarında karışma vardır; bu sabit-`F` gösterimi tam Hamiltonyen değildir.
+
+Kuantum durum işlevi `Ψ[h_ij(x),X_j(x)]`, kısıtlar `Ĥ_⊥Ψ=0`, `Ĥ_i Ψ=0`. Pozitif fiziksel iç çarpım, kapalı kuantum kısıt cebiri ve ilişkisel fiziksel zaman bağımsız olarak kurulmalıdır. Sabit bir metriktе Hermit `A` için `U†U=I` ile **fiziksel tam graviton S-matrisinin üniterliği** eşdeğer değildir.
+
+Kasa4 zamanını lapse ile ifade etmek mümkün: `dτ=Ndt` (kayma yok, sabit konum). Önceki `N=√(1+2ab²)` ve `N=F4=1+ab²` iki ayrı metrik seçimine karşılık gelir; ikisini aynı olay için otomatik özdeşleştirmemek gerekir. Kasa1 mikro zaman `τ1`, Kasa2 `τ2=0.6s`, oran `τ2/τ1≈2.59×10^42`; bu bir zaman **ölçek oranı**, otomatik coarse-graining veya kozmolojik entropi teoremi değildir. Dört işlem fazı için önceki kapıların zamana göre sıralı çarpımı gerekir; sabit-H evrimiyle aynı sayılmaz.
+
+## 9. Sınırsız kaynak ve yerel bilgi
+
+U∞ sınırsız kaynak UST'nin ontolojik postulatı olarak korunabilir; `⊗_{x∈Σ} C^17_x` ve Fock alan modelinde küresel serbestliklerin sayısı sonsuz olabilir. **Her bir 17D tek-parçacık iç uzayının sonlu bilgi boyutu vardır** ve sonlu bölgelerde sabit enerjiyle erişilebilen termodinamik bilgi, Bekenstein/holografik sınırların koşullarına tabidir. Küresel sınırsızlık lokal keyfi enerji yoğunluğu, negatif-norm kutuplarının yokluğu veya dinamik Lorentzian üniterlik anlamına gelmez.
+
+## 10. Doğrulanmış ve açık sonuçlar
+
+**Tam doğrulanan:** 17→16+1 sıfır-mod spektral ayrışımı; sıfır-modun halka simetrisi; tanımlanan `A` için tam 17→3 değişmez altuzay; 17D Hermit Hamiltonyenin norm koruması; seçilen `A_+²/τ1²` ile homojen tek-parçacık alan spektrumu; önceden seçilmiş eylemin varyasyonundan Einstein+alan geri etkileşimi; `F>0` ise iki-türevli spin-2/17 skaler pozitif kinetik.
+
+**Seçim/kapanmayan:** Q ve C'nin hangi Fourier modları olduğu; `W` operatörünün tam temel 17 postulatından zorunlu çıkışı; ξ ve tam kovaryant eylemin aynı mikroskobik kaynaktan tekilliği; enerji ölçekleme ve dört Kasa fiziksel saat eşlemesi; GR'nin tüm fiziksel kısıtlarını ve tüm yüksek enerjili kuantum durumlarını içeren üniter UV-tamamlama.
+
+**Yeniden üretim:** `UST_MASTER17_OMNIUM_HERYERDE_LORENTZ_UNITERLIK_DOGRULAMA.py`.

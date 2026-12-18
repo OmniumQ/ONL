@@ -1,0 +1,222 @@
+# UST-MASTER-17 — Eşzamanlı, Zaman Sıralı, Doğrusal ve Doğrusal Olmayan Ortak Evrim
+
+**Tarih:** 24 Kasım 2026  
+**Statü:** UST'nin daha önce seçilmiş operatörlerinin ve eylem adayının hesaplanabilir *birleşik gerçekleştirimi*. Tekil, UV-tamamlanmış kuantum kütleçekim ispatı değildir. İptal edilen üç fermiyon nesli–girişim hipotezi kullanılmadı.
+
+## 1. Kaynak ve kurucu nicelikler
+
+İncelenen mevcut UST materyali: `UST_Core_Mathematics_tex.txt`, `UST_Constitution_v1_tex.txt`, `UST_MASTER17_0_ELEMENT_HERYERDE_GRQFT_LORENTZ_UNITERLIK_2026-11-24.md`, `UST_MASTER17_KUANTUM_KISIT_ZAMAN_DOGRUSAL_NONLINEER_RAPOR_2026-11-24.md`, önceki dört faz kapılarını belirleyen `ust_fourphase_validation.py`, önceki ONL–grid–Kasa–GRQFT birleşme raporları.
+
+17 UST'nin kurucu kabulüdür. Bu hesapta yeni ayarlanabilir sayısal kuplaj eklenmedi. Kullanılan Fourier Q ve C modları, Omnium uniform sıfır özmodu, Q–O fazının seçimi, dört kontrol kapısının belirlenmiş uygulanışı ve eylemdeki kütle matrisi daha önce tanımlanmış **model seçimleridir**, 17'nin zorunlu fiziksel teoremleri değildir.
+
+\[
+ a=N_b=\frac{3-\sqrt3}{2}-\frac\alpha{17}=0.6335453401820732,\quad
+ b=C_{cb}=1-a=0.3664546598179268,
+\]
+\[
+ T=T_{Om}=e^{-2\pi ab}=0.2325291346755397,\quad
+ \Delta=2a-1=0.2670906803641464,
+\]
+\[
+ \kappa_1=\pi a=1.9903413864320476,\quad
+ \kappa_2=2\kappa_1=3.980682772864095.
+\]
+
+Kasa 1 zaman adayı \(\tau_1=t_P/T=2.31852537856071\times10^{-43}\,\mathrm s\), Kasa 2 tıkı \(\tau_2=0.6\,\mathrm s\); oran \(\varepsilon=\tau_1/\tau_2=3.86420896426785\times10^{-43}\). Dört Kasa-2 işlem evresi \(0.15\,\mathrm s\) sürer. Kasa 4 önceki iki **alternatif** zaman katsayısı \(A_4=\sqrt{1+2ab^2}=1.081737658957016\) ve \(F_4=1+ab^2=1.085078181402903\). Aynı lapse olarak eşzamanlı uygulanamazlar.
+
+## 2. ONL, 0. Element ve sonlu 17 gridi
+
+ONL'nin \(-0,\Omega_0,+0\) yönlü yapısı kurucu yorum olarak korunuyor. Herhangi bir referans hareketi \(r(t)\) altında \(y=x-r(t)\) ve kuantum referans operatörü \(R(t)\) için
+
+\[
+ H_R=RHR^\dagger+i\hbar(\partial_tR)R^\dagger.
+\]
+
+Bu **tam referans dönüşümüdür**; kaynak sayısının referans kayması tek başına fiziksel enerji yaratmaz.
+
+\[
+ L_{17}=2I-S-S^\dagger,\quad o_j=1/\sqrt{17},\quad
+ q_j=\sqrt{2/17}\cos(2\pi j/17),\quad
+ c_j=\sqrt{2/17}\cos(4\pi j/17).
+\]
+
+\(L_{17}o=0\), \(\operatorname{rank}L_{17}=16\), \(\mathbb C^{17}=\ker L_{17}\oplus(\ker L_{17})^\perp\). Uniform Omnium sıfır modu bütün **iç grid** düğümlerine yayılır. Bütün fiziksel uzay-zamanda bir alan operatörü tanımlanması ayrıca \(X_j(x)\) ile yapılır.
+
+## 3. Birleşik 17 boyutlu Hamiltonyen ve çift yönlü kuplaj
+
+\[
+ W(\delta)=b(e^{i\delta}|q\rangle\langle o|+e^{-i\delta}|o\rangle\langle q|)
+ +a(|c\rangle\langle o|+|o\rangle\langle c|),
+\]
+\[
+ \boxed{A_{17}(\delta)=\frac aT L_{17}+\kappa_jW(\delta)},
+ \quad A_{17}(\delta)^\dagger=A_{17}(\delta).
+\]
+
+Bu \(A_{17}\), önceki 17'li dinamik gerçekleştirimden gelmektedir. \((q,o,c)\) altuzayı **tam değişmezdir**; \(\|A_{17}B-BA_3\|_F\lesssim5.3\times10^{-15}\). Hem Q→C hem C→Q geçişleri tek Hermisyen kuplajdan çıkar. Grid ve geçiş birlikte çalışır, komütatör normu \(\|[L_{17},W]\|_2=0.3343822723\neq0\). Kontrol kapıları için \(\|[QO,OC]\|_2=1\).
+
+## 4. Zaman-sıralı NEFİ–RA–GÖK–Nİ kontrolü
+
+Önceki kapı protokolü korunmuştur. \(u=t/\tau_2\) için her aralıkta grid ve Q–C etkileşimi **durmadan** etkindir; kontrol operatörü \(G_4(u)\) eklenir:
+
+| Aralık \(u\) | İşlem | Kontrol Hamiltonyeni (boyutsuz) |
+|---|---|---|
+| 0–0.25 | NEFİ | \(\kappa_j(|Q\rangle\langle O|+h.c.)\) |
+| 0.25–0.50 | RA | \(\kappa_j(|O\rangle\langle C|+h.c.)\) |
+| 0.50–0.75 | GÖK | \(-2\pi|C\rangle\langle C|\) (sonunda \(+i\) fazı) |
+| 0.75–0.875 | Nİ birinci alt adım | \(-2\kappa_j(|O\rangle\langle C|+h.c.)\) |
+| 0.875–1.00 | Nİ ikinci alt adım | \(-2\kappa_j(|Q\rangle\langle O|+h.c.)\) |
+
+Nİ'nin iki ters kapıya bölünmesi, eski \(U_{QO}^\dagger U_{OC}^\dagger U_GU_{OC}U_{QO}\) protokolünü son çeyrek zaman içinde çalıştırmanın açık bir zaman-sıralı gerçekleştirimidir. Bu tek fiziksel mümkün uygulama değildir; kuplaj viteslerini ve evre açılarını değiştirmez.
+
+\[
+ i\frac{d\psi}{du}=N_4\big[A_{17}(\delta)+G_4(u)\big]\psi,
+ \qquad
+ \frac{d\delta}{du}=N_4\big[\pi\Delta-2T\sin\delta\big].
+\]
+
+Burada \(N_4=1\) referans seçimi; \(A_4\) veya \(F_4\) alternatif Kasa-4 lapse denemeleri olup **aynı anda kullanılmaz**. Doğrusal kıyas \(\delta=0\); lineerleştirilmiş model \(\delta'=A-B\delta\); doğrusal olmayan model \(\delta'=A-B\sin\delta\). Her ikisi aynı mikro Q–C matrisini kullanır. Doğrusal olmayan fazda bir tık sonunda \(\delta=0.6770917317\,\mathrm{rad}=38.7945^\circ\); doğrusallaştırmada yaklaşık \(38.4461^\circ\).
+
+Tüm adımlarda matris Hermisyendir; sayısal norm hataları \(<2.1\times10^{-13}\). Ayrı kontrol kapıları genel olarak komüte etmez; dolayısıyla sonradan basit olasılık toplamı yapmak yerine **zaman-sıralı üstel çarpımı** zorunludur.
+
+### 4.1 Bir tıklık sonuçlar (Kasa 2'ye kalibre edilmiş sınama)
+
+| Vites | Durum modeli | Kontrol | \(P_Q\) | \(P_O\) | \(P_C\) |
+|---|---|---|---:|---:|---:|
+| 1 | Sabit faz | Yok | 0.609294 | 0.256514 | 0.134192 |
+| 1 | Doğrusal olmayan | Yok | 0.640676 | 0.225177 | 0.134147 |
+| 1 | Doğrusal olmayan | 4 faz | **0.555229** | **0.039356** | **0.405415** |
+| 2 | Sabit faz | Yok | 0.270888 | 0.071754 | 0.657358 |
+| 2 | Doğrusal olmayan | Yok | 0.323246 | 0.016627 | 0.660127 |
+| 2 | Doğrusal olmayan | 4 faz | **0.028836** | **0.508423** | **0.462741** |
+
+Tüm sayılar koşullu **model olasılıklarıdır**, evrenin madde oranları değildir. Dört-faz kontrolünü doğrudan \(H_{17}\)'ye ekleme protokolünün özel sonucudur. Önceki rapordaki salt kapı çarpımıyla aynı değildir, çünkü bu hesapta grid ve temel kuplajlar kapılar sırasında açık kalıyor.
+
+### 4.2 Kasa 4 seçenekleri
+
+Doğrusal olmayan faz + dört faz, Vites 1:
+
+- \(N_4=1\): \((P_Q,P_O,P_C)=(0.555229,0.039356,0.405415)\).
+- \(N_4=A_4\): \((0.481444,0.019193,0.499363)\).
+- \(N_4=F_4\): \((0.478305,0.018477,0.503218)\).
+
+Bu fark gerçek bir fiziksel kısıt gösterir: hangi Kasa-4 zaman eşlemesinin metrik varyasyonundan çıktığı sabitlenmeden tek bir fiziksel tahmin ilan edilemez.
+
+### 4.3 Sürücü enerji bilançosu
+
+Zamanla değişen Hamiltonyen için \(d\langle H\rangle/du=\langle\partial_uH\rangle\). Kontrol kapılarının anlık değiştiği sınırlarda ayrıca enerji değişimi bulunur:
+
+\[
+ \Delta E=\int \dot\delta\langle\partial_\delta A\rangle du
+ +\sum_{s\ \mathrm{switch}}\langle G_{s^+}-G_{s^-}\rangle.
+\]
+
+Vites 1 doğrusal olmayan dört-faz örneğinde boyutsuz faz sürücüsünün işi **0.27085593**, kapı değişimlerinin işi **0.09255663**; toplam enerji değişimi **0.36341256**. Vites 2 için sırasıyla **0.11161985** ve **−2.80473632**, toplam **−2.69311647**. Sayısal bilanço artıkları \(<3\times10^{-13}\). **Önemli:** Norm korunumu, açık olarak sürülen alt sistemin enerjisinin sabit olması anlamına gelmez. Tam Einstein–Bianchi korunumuna geçerken saat/kontrolün enerji-momentum bütçesi de sisteme katılmalıdır.
+
+## 5. Kasa 1'in hızlı zamanı: tam gauge indirgemesi ve spektral makro sınır
+
+Mikroskobik zaman \(s=t/\tau_1\). Kasa 2'deki faz \(u=t/\tau_2=\varepsilon s\). Operatörün özel faz yapısından:
+
+\[
+ D(\delta)=e^{i\delta P_Q},\quad
+ A_{17}(\delta)=D(\delta)A_{17}(0)D^\dagger(\delta).
+\]
+
+Bu eşitlik tamdır: halka Laplasyeni seçilmiş Q özmod projektörüyle komüte eder. \(\psi=D\chi\) alındığında:
+
+\[
+ \boxed{i\frac{d\chi}{ds}=\Big[A_{17}(0)+\varepsilon\big(A-B\sin\delta\big)P_Q\Big]\chi.}
+\]
+
+Sistem **gerçekten aynı anda** hem ultra hızlı iç Hamiltonyeni hem çok yavaş dairesel fazı içerir. Mikrodan makroya ölçek ayrımının kesin küçük parametresi \(\varepsilon=3.8642\times10^{-43}\). Sadece bu modelin üç erişilebilir modunda minimum özdeğer farkları Vites 1 için **1.61206765**, Vites 2 için **2.97406131**; boyutsuz adyabatik gösterge sırasıyla yaklaşık **1.41×10^-43** ve **8.31×10^-44**. Bu, belirtilen spektral boşluk altında adyabatik davranış için güçlü koşullu bir göstergedir; kütleçekimsel kısıt operatörleri için teorem değildir.
+
+Başlangıç Q durumunun bir mikro zaman \(t=\tau_1\) sonunda olasılıkları:
+
+| Vites | Q | Omnium | C |
+|---|---:|---:|---:|
+| 1 | 0.609294 | 0.256514 | 0.134192 |
+| 2 | 0.270888 | 0.071754 | 0.657358 |
+
+Mikro zamanın çok sayıda çevrimini çözünürlük dışında bırakan matematiksel zaman ortalaması (üç ayrık özenerjili durumda \(\overline\rho=\sum_nP_n\rho_0P_n\)):
+
+| Vites | \(\overline P_Q\) | \(\overline P_O\) | \(\overline P_C\) |
+|---|---:|---:|---:|
+| 1 | **0.641365** | **0.180155** | **0.178480** |
+| 2 | **0.608657** | **0.142461** | **0.248882** |
+
+Bu ortalama kesin koşullu **uzun-zaman gözlenebilir sonucu**, tek bir makro anın kuantum durumunun tam değerini belirlemez; mikro Hamiltonyenin hızla değişen fazları ve kontrolün rezonans yapısı önemlidir. Dört tane 0.15 saniyelik **yavaş** kontrol evresinin, 10^-43 saniyelik iç geçişlere otomatik olarak rezonanslı bir kapı uyguladığı varsayılamaz. Kasa1 ve Kasa2 aynı fiziksel frekans kalibrasyonuna zorlanmamalıdır.
+
+## 6. Lorentzian alan–geometri geri etkisini eşzamanlı çözme
+
+Önceki UST eylem adayının **iki türevli** bölümü kullanıldı:
+
+\[
+ S=\int d^4x\sqrt{-g}\Big[\tfrac12F(\Phi)R
+ -\tfrac12\nabla_\mu X^\dagger\nabla^\mu X
+ -\tfrac12X^\dagger\mathsf M^2X+\mathcal L_{SM}\Big],
+\]
+\[
+ F(\Phi)=\bar M_P^2-\xi|\Phi|^2,\quad \Phi=o^\dagger X,
+ \quad\xi=8/51,\quad
+ \mathsf M^2=(A_{17}(0)-\lambda_{\min}I)^2/\tau_1^2.
+\]
+
+\(X\) kompleks vektör olarak tanımlandığında, \(1/2\) katsayıları reel/imaginer serbestliklerin normalizasyonu olarak seçilir. \(\xi\) değeri ve kütle-kare matrisinin bu biçimi önceden seçilmiş **etkin gerçekleştirimlerdir**; ilk ilkelerden zorunlu kanıt değildir. Metriğin Lorentzian olması ve dinamik olarak varyasyonlanması korunuyor.
+
+Homojen düz FLRW için fiziksel zamanla:
+
+\[
+ \ddot X+3H\dot X+\mathsf M^2X+\xi R\Phi o=0,
+ \qquad R=6(\dot H+2H^2),
+\]
+\[
+ 3FH^2=\tfrac12|\dot X|^2+\tfrac12X^\dagger\mathsf M^2X
+ +\rho_{SM}+\bar M_P^2\Lambda-3H\dot F.
+\]
+
+Raychaudhuri denklemi, alan denklemiyle birlikte çözülür. Kullanılan ilk veri (ayarlanmış sayı değil, **bir kontrollü koşullu deneme**): \(X(0)=\sqrt{N_b}\,\bar M_P o\), \(\dot X(0)=0\), \(a_{FLRW}(0)=1\), \(H(0)>0\) Friedmann kısıtından; diğer madde ve \(\Lambda\) başlangıçta sıfır seçildi. Bu başlangıç verileri gerçek evren için kanıtlanmış değildir.
+
+\(s=t/\tau_1\) ve \(\mathcal H=H\tau_1\) ile **alan–geometri eşzamanlı çözüm**:
+
+| Vites | \(s\) | \(a_{FLRW}\) | \(\Phi/\bar M_P\) | \(F/\bar M_P^2\) | \(H\tau_1\) |
+|---|---:|---:|---:|---:|---:|
+| 1 | 0 | 1.0000 | 0.79596 | 0.90062 | 0.61075 |
+| 1 | 0.50 | 1.28922 | 0.58123 | 0.94701 | 0.39296 |
+| 1 | 1.00 | **1.52468** | **0.39484** | **0.97555** | **0.32438** |
+| 2 | 0 | 1.0000 | 0.79596 | 0.90062 | 1.29666 |
+| 2 | 0.50 | 1.55505 | 0.30470 | 0.98544 | 0.63170 |
+| 2 | 1.00 | **2.08336** | **0.52029** | **0.95754** | **0.44950** |
+
+Bu başlangıç-veri çözümünde Friedmann kısıtının mutlak sayısal hatası Vites 1 için yaklaşık \(4.3\times10^{-12}\), Vites 2 için \(8.8\times10^{-12}\) düzeyindedir. Bu yalnızca **homojen klasik Lorentzian geri etkileşim denklemlerinin** sayısal tutarlılık testidir. Ölçülen evrenin büyümesi ya da tam kuantum kütleçekim sonuçları değildir.
+
+**Tek ODE'de eşzamanlı deneme** de yapıldı: \((X,\dot X,a,H,\psi_{17},\delta)\) aynı integratörle birlikte yürütüldü. Alan ↔ FLRW kütleçekimi karşılıklı bağlıdır; 17'li kuantum tek-parçacık durumu bu örnekte **test-probe** olup metriğe geri katkısı dahil edilmemiştir (uygun düzenlenmiş \(\langle T_{\mu\nu}\rangle\) ve hacim normalizasyonu tanımlanmadığından). Bu tek-ODE deneyinde kuantum norm hatası \(<3\times10^{-14}\), Friedmann artığı \(<9\times10^{-12}\). Kasa-2 faz ilerlemesi bir mikro zamanda yalnızca \(2.43\times10^{-42}\) radyandır: Kasa-2'de 90°'lik kapı, Kasa-1'in tek mikro adımına sığmaz. Farkı korumak fizikseldir.
+
+## 7. Pozitif iç çarpım, bilgi ve fiziksel kısıtlar
+
+Çember akışı \(\delta'=A-B\sin\delta\), \(A>B>0\) için normalize invariant ölçü
+
+\[
+ d\mu(\delta)=\frac{d\delta}{T_{\delta}(A-B\sin\delta)},\quad
+ T_\delta=\frac{2\pi}{\sqrt{A^2-B^2}}=8.9962615068\ \mathrm{tık}.
+\]
+
+\(\mathcal H_{\rm joint}=\mathbb C^{17}\otimes L^2(S^1,d\mu)\) üzerinde \(-i v(\delta)\partial_\delta+A_{17}(\delta)\) uygun tanım kümesinde öz-eşlenik olabilir; buna göre pozitif normlu üniter **iç sistem** elde edilir. Bu matematiksel sonuç, kuantum kütleçekimin bütün fiziksel ADM kısıtlarının \([\widehat H(N),\widehat H(M)]\) kapanışı değildir.
+
+Bir tek-uyarılmalı Fock mod ayrımı yapılırsa son Q-alt sistem entropisi Vites 1 dört-faz çözümünde yaklaşık **0.99118 bit**, Vites 2 için **0.18852 bit**. Bu yalnızca belirtilen mod tensör ayrımı altında dolanıklılık entropisidir; kozmolojik bilgi/entropi teoremi değildir.
+
+Klasik ADM kısıtlarının hiperyüzey-deformasyon cebri, eylem düzgün ve difeomorfizm invaryant ise kapalıdır. Ancak kuantum ADM anomali operatörü
+
+\[
+ \mathcal A[N,M]=\frac1{i\hbar}[\widehat H[N],\widehat H[M]]
+ -\widehat D[h^{ij}(N\partial_jM-M\partial_jN)]
+\]
+
+bu çalışmada fiziksel kısıt Hilbert uzayında \(0\) olarak ispatlanmadı. Aynı biçimde 17×17 sonlu üniter evrim, fiziksel graviton \(S\)-matrisinin tüm enerjilerde üniterliği değildir. Bu ayrımlar UST için çözülmemiş temel birleşme koşullarıdır.
+
+## 8. Sonuç ve gerçek matematiksel kazanım
+
+- **Tam hesap:** 17 gridi ve Omnium sıfır modunda, iki vitesli Hermisyen kuantum evrimi ile fazı değiştiren Q–C etkileşimi; dört kapının zaman sıralı ortak etkisi; norm ve sürücü enerji bilançosu; Kasa-1 mikro spektrumu ve koşullu zaman ortalaması; homojen Lorentzian alan ↔ geometri geri etkileşimi.
+- **Temel yeni bağıntı:** \(A(\delta)=D(\delta)A(0)D^\dagger\) ve \(i\chi'=[A(0)+\varepsilon v(\delta)P_Q]\chi\), yani mevcut UST modeli için mikro–makro zaman dinamiğinin tam gauge indirgemesi.
+- **Açık fiziksel kapanış:** Kuantum alanların düzenlenmiş enerji-momentumunun gravitasyona geri etkisi, bütün ADM kuantum kısıtlarının anomaliden arınmış temsili, Planck üstünde hayaletsiz graviton yayıcısı ve fiziksel \(S\)-matrisi; Kasa 1–2 gerçek renormalizasyon/ölçek eşlemesi ve 4 faz kapılarının mikroskobik kaynak operatörden benzersiz türetimi.
+
+Bu hesap **birden fazla doğru UST modelini aynı yerde buluşturmuş**, fakat aynı model ile tam kuantum kütleçekimi fizik teoreminin mantıksal olarak eşit olmadığını da göstermiştir. Kaynak kod ve bütün örnekleme anlarının sayısal çıktıları ekli dosyalardadır.

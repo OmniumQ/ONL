@@ -1,0 +1,188 @@
+{
+  "n": 8,
+  "origin": "us7000m9gc",
+  "timestamp_seconds": {
+    "fp32_absolute": {
+      "mae": 15.0,
+      "max": 37.0
+    },
+    "fp64_absolute": {
+      "mae": 0.0,
+      "max": 0.0
+    },
+    "source_fp32": {
+      "mae": 0.0,
+      "max": 0.0
+    },
+    "classical_centered_fp32": {
+      "mae": 0.0,
+      "max": 0.0
+    }
+  },
+  "millisecond_subset": {
+    "n": 4,
+    "absolute_fp32_ms": {
+      "mae": 16577.25,
+      "max": 48795.0
+    },
+    "absolute_fp64_ms": {
+      "mae": 0.0,
+      "max": 0.0
+    },
+    "fixed_source_fp32_ms": {
+      "mae": 7.0,
+      "max": 27.0
+    },
+    "daily_source_int32_ms": {
+      "mae": 0.0,
+      "max": 0.0
+    },
+    "fixed_source_int64_ms": {
+      "mae": 0.0,
+      "max": 0.0
+    }
+  },
+  "distance_m": {
+    "absolute_fp32_coords": {
+      "mae": 0.08052823650376695,
+      "max": 0.15192619657318573
+    },
+    "source_fp32_coords": {
+      "mae": 0.0003248469348022809,
+      "max": 0.001587071266840212
+    },
+    "classical_centered_fp32_coords": {
+      "mae": 0.0003248469348022809,
+      "max": 0.001587071266840212
+    }
+  },
+  "int16_coordinate_roundtrip": true,
+  "counting": {
+    "traditional_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "zero_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "relative_source_indices": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "storage_seconds_bytes": {
+    "absolute_int64": 64,
+    "source_int32_with_one_int64_anchor": 40
+  },
+  "hash_distinct": {
+    "absolute": 8,
+    "source": 8,
+    "zero_without_context": 1,
+    "zero_with_context": 8
+  },
+  "cpu": {
+    "n_repeated": 800000,
+    "median_ms": {
+      "absolute_int64_subtract": 0.1182,
+      "centered_preencoded_int32_decode": 0.0961,
+      "centered_encode_decode": 0.4291
+    },
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "ulp_seconds_absolute_fp32": 128.0,
+  "ulp_seconds_local_fp32_max": 0.125,
+  "records": [
+    {
+      "id": "us7000m9g4",
+      "relative_seconds": -793,
+      "fp32_absolute_seconds": -768.0,
+      "distance_m": 30756.61968953587,
+      "absolute_fp32_distance_m": 30756.500786225926,
+      "source_fp32_distance_m": 30756.61988199263
+    },
+    {
+      "id": "us7000mbhd",
+      "relative_seconds": -114,
+      "fp32_absolute_seconds": -128.0,
+      "distance_m": 9817.68143375189,
+      "absolute_fp32_distance_m": 9817.712766109898,
+      "source_fp32_distance_m": 9817.681254266616
+    },
+    {
+      "id": "us7000m9gc",
+      "relative_seconds": 0,
+      "fp32_absolute_seconds": 0.0,
+      "distance_m": 0.0,
+      "absolute_fp32_distance_m": 0.0,
+      "source_fp32_distance_m": 0.0
+    },
+    {
+      "id": "us7000mbev",
+      "relative_seconds": 3705,
+      "fp32_absolute_seconds": 3712.0,
+      "distance_m": 10311.796811993441,
+      "absolute_fp32_distance_m": 10311.722283204415,
+      "source_fp32_distance_m": 10311.797066757736
+    },
+    {
+      "id": "us7000mbet",
+      "relative_seconds": 3844,
+      "fp32_absolute_seconds": 3840.0,
+      "distance_m": 53960.5946430956,
+      "absolute_fp32_distance_m": 53960.44271689903,
+      "source_fp32_distance_m": 53960.59623016687
+    },
+    {
+      "id": "us7000m9ib",
+      "relative_seconds": 11369,
+      "fp32_absolute_seconds": 11392.0,
+      "distance_m": 2993.529844430489,
+      "absolute_fp32_distance_m": 2993.544965495486,
+      "source_fp32_distance_m": 2993.529887642471
+    },
+    {
+      "id": "us7000m9kb",
+      "relative_seconds": 29147,
+      "fp32_absolute_seconds": 29184.0,
+      "distance_m": 12214.4889854382,
+      "absolute_fp32_distance_m": 12214.345240790793,
+      "source_fp32_distance_m": 12214.488754597765
+    },
+    {
+      "id": "us6000mu3y",
+      "relative_seconds": 2052598,
+      "fp32_absolute_seconds": 2052608.0,
+      "distance_m": 5744.017759163723,
+      "absolute_fp32_distance_m": 5744.126428689799,
+      "source_fp32_distance_m": 5744.017648218255
+    }
+  ],
+  "aes_gcm": {
+    "absolute_bytes_with_nonce_and_tag": 92,
+    "source_bytes_with_nonce_and_tag": 68,
+    "both_roundtrip": true,
+    "both_reject_one_bit_tamper": true,
+    "security_improvement_established": false
+  }
+}

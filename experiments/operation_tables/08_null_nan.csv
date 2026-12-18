@@ -1,0 +1,7 @@
+İşlem,Klasik,ONL,OMNL,OONL,ONNL+
+NULL+7,NULL: IEEE kapsamı dışı,ABSENT (eksik veri),ABSENT (eksik veri),ABSENT (eksik veri),ABSENT (eksik veri)
+NaN+7,NaN,INVALID (ifade yok),INVALID (ifade yok),INVALID (ifade yok),INVALID (ifade yok)
+tam 0/0 (bağlam yok),NaN,FORMAL (kaynak koşulu yok),FORMAL (kaynak koşulu yok),FORMAL (kaynak koşulu yok),FORMAL (kaynak koşulu yok)
+yalnız ham NaN geri kazanımı,NaN: ifade yok,INVALID: kaynak izi yok,INVALID: kaynak izi yok,INVALID: kaynak izi yok,INVALID: kaynak izi yok
+iz saklanmış h/h,NaN (önce izdüşüm),1 (saklanan kaynak ifadesi),1 (saklanan kaynak ifadesi),1 (saklanan kaynak ifadesi),1 (saklanan kaynak ifadesi)
+NULL için doğrulanmış S(7) geldi,dış bağlam gerekir,PRESENT: ε + 7 (dış kanıtla),PRESENT: 2*ε + 7 (dış kanıtla),PRESENT: 7 - ε (dış kanıtla),PRESENT: ε^2 + 7 (dış kanıtla)
